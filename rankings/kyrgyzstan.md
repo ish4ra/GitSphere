@@ -4,39 +4,42 @@
 
 # 🇰🇬 Kyrgyzstan
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/kyrgyzstan.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/kyrgyzstan.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br>Developers<br><sub>🟡 796</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br>Contributors<br><sub>🟡 111</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/KG.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 7.6k | Python | 10 Dec 2026 | <a href="../data/KG.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/eszdman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eszdman/PhotonCamera"><b>eszdman/PhotonCamera</b></a><br><sub>Android Camera that uses Enhanced image processing</sub></td>
 <td align="right"><b>1,146</b></td>
 <td align="right">113</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/artur-shaik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artur-shaik/vim-javacomplete2"><b>artur-shaik/vim-javacomplete2</b></a><br><sub>DEPRECATED in favor of jc.nvim</sub></td>
 <td align="right"><b>963</b></td>
 <td align="right">79</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/dontsovcmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dontsovcmc/waterius"><b>dontsovcmc/waterius</b></a><br><sub>Передача показаний воды по Wi-Fi. Watermeter Wi-Fi transmitter.</sub></td>
 <td align="right"><b>688</b></td>
 <td align="right">118</td>
@@ -724,6 +727,45 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>29 languages</b> — led by Python (24 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 24 | ████████ | 2.3k | #3 <a href="https://github.com/dontsovcmc/waterius">dontsovcmc/waterius</a> |
+| JavaScript | 11 | ███▋ | 465 | #12 <a href="https://github.com/CyberLight/caninclude">CyberLight/caninclude</a> |
+| No language detected | 11 | ███▋ | 185 | #30 <a href="https://github.com/temirovazat/temirovazat">temirovazat/temirovazat</a> |
+| C++ | 5 | █▋ | 1.5k | #1 <a href="https://github.com/eszdman/PhotonCamera">eszdman/PhotonCamera</a> |
+| PHP | 4 | █▍ | 368 | #6 <a href="https://github.com/intelliants/subrion">intelliants/subrion</a> |
+| TypeScript | 4 | █▍ | 40 | #44 <a href="https://github.com/emilov2501/restify">emilov2501/restify</a> |
+| Objective-C | 3 | █ | 328 | #17 <a href="https://github.com/Antol/APPaginalTableView">Antol/APPaginalTableView</a> |
+| Pascal | 3 | █ | 307 | #15 <a href="https://github.com/AlexanderBagel/ProcessMemoryMap">AlexanderBagel/ProcessMemoryMap</a> |
+| C# | 3 | █ | 81 | #25 <a href="https://github.com/vagrod/zara">vagrod/zara</a> |
+| Go | 3 | █ | 34 | #42 <a href="https://github.com/Iliiasik/Blockchain">Iliiasik/Blockchain</a> |
+| Java | 3 | █ | 22 | #51 <a href="https://github.com/alexcustos/linkasanote">alexcustos/linkasanote</a> |
+| Dart | 3 | █ | 21 | #45 <a href="https://github.com/mustafanabiev/create_plan">mustafanabiev/create&#95;plan</a> |
+| Kotlin | 2 | ▋ | 80 | #24 <a href="https://github.com/4inodev/Neomorphic-FrameLayout-Android">4inodev/Neomorphic-FrameLayout-Android</a> |
+| Swift | 2 | ▋ | 58 | #32 <a href="https://github.com/ekamalov/EKLongPress">ekamalov/EKLongPress</a> |
+| HTML | 2 | ▋ | 20 | #46 <a href="https://github.com/zhanybekovich/students-list-kelechek">zhanybekovich/students-list-kelechek</a> |
+| Shell | 2 | ▋ | 11 | #68 <a href="https://github.com/aluvse/pokefetch">aluvse/pokefetch</a> |
+| C | 2 | ▋ | 9 | #80 <a href="https://github.com/ShadowBOB12345/flipperzero-firmware">ShadowBOB12345/flipperzero-firmware</a> |
+| Jupyter Notebook | 2 | ▋ | 8 | #71 <a href="https://github.com/Tamplier/llm_safety_guardian">Tamplier/llm&#95;safety&#95;guardian</a> |
+| Vim Script | 1 | ▍ | 963 | #2 <a href="https://github.com/artur-shaik/vim-javacomplete2">artur-shaik/vim-javacomplete2</a> |
+| Rust | 1 | ▍ | 359 | #4 <a href="https://github.com/teimurjan/blazediff">teimurjan/blazediff</a> |
+| Pug | 1 | ▍ | 258 | #7 <a href="https://github.com/zoxon/gulp-front">zoxon/gulp-front</a> |
+| Clojure | 1 | ▍ | 117 | #19 <a href="https://github.com/spacegangster/page-renderer">spacegangster/page-renderer</a> |
+| SCSS | 1 | ▍ | 28 | #33 <a href="https://github.com/Problem-With-Pr0blems/flowers">Problem-With-Pr0blems/flowers</a> |
+| Blade | 1 | ▍ | 5 | #75 <a href="https://github.com/DevDuulat/laravel-quiz-app">DevDuulat/laravel-quiz-app</a> |
+| CoffeeScript | 1 | ▍ | 5 | #79 <a href="https://github.com/Oziabr/privateer">Oziabr/privateer</a> |
+| Ruby | 1 | ▍ | 4 | #87 <a href="https://github.com/fomichov/store_method">fomichov/store&#95;method</a> |
+| Vue | 1 | ▍ | 4 | #92 <a href="https://github.com/Nurseit03/weather-app">Nurseit03/weather-app</a> |
+| CSS | 1 | ▍ | 3 | #97 <a href="https://github.com/venera-k/twitter-clone.github.io">venera-k/twitter-clone.github.io</a> |
+| Lua | 1 | ▍ | 3 | #95 <a href="https://github.com/exzoc/trollsandelves">exzoc/trollsandelves</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +778,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central Asia:</b> 🇰🇿 <a href="./kazakhstan.md">Kazakhstan</a> · 🇹🇯 <a href="./tajikistan.md">Tajikistan</a> · 🇹🇲 <a href="./turkmenistan.md">Turkmenistan</a> · 🇺🇿 <a href="./uzbekistan.md">Uzbekistan</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./kuwait.md">← 🇰🇼 Kuwait</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./laos.md">🇱🇦 Laos →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

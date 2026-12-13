@@ -4,39 +4,42 @@
 
 # 🇫🇰 Falkland Islands
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><a href="../falkland-islands.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/falkland-islands.md">Top Contributors</a></sub>
+| <a href="../falkland-islands.md">⭐<br>Repositories<br><sub>🟡 15</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 18</sub> | <a href="../contributors/falkland-islands.md">🔥<br>Contributors<br><sub>🟢 4</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **18** | 07 Dec 2026 | <a href="../../data/developers/FK.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **18** | 17 | 07 Dec 2026 | <a href="../../data/developers/FK.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/trrt54999"><img src="https://avatars.githubusercontent.com/u/144596981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trrt54999"><b>trrt54999</b></a><br><sub>&#64;trrt54999</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">13</td>
 <td><sub>Falkland Islands</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/OwenRF"><img src="https://avatars.githubusercontent.com/u/22940525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OwenRF"><b>OwenRF</b></a><br><sub>&#64;OwenRF</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td><sub>Falkland Islands</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Dunedayl"><img src="https://avatars.githubusercontent.com/u/17353673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dunedayl"><b>Valentine Romantsov</b></a><br><sub>&#64;Dunedayl</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
@@ -161,7 +164,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./ethiopia.md">← 🇪🇹 Ethiopia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./faroe-islands.md">🇫🇴 Faroe Islands →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

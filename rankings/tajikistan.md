@@ -4,39 +4,42 @@
 
 # 🇹🇯 Tajikistan
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/tajikistan.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/tajikistan.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br>Developers<br><sub>🟡 452</sub></a> | <a href="./contributors/tajikistan.md">🔥<br>Contributors<br><sub>🟡 118</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/TJ.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 1.1k | Go | 10 Dec 2026 | <a href="../data/TJ.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/shukkkur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shukkkur/VolleyVision"><b>shukkkur/VolleyVision</b></a><br><sub>Applying Deep Learning Approaches to Volleyball Data</sub></td>
 <td align="right"><b>342</b></td>
 <td align="right">59</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/Bookkeeping"><b>abdullokhonz/Bookkeeping</b></a><br><sub>📊 Modern full-stack bookkeeping and financial control dashboard built with ASP.NET Core, Blazor, and PostgreSQL.</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">8</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/bakhtiyor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bakhtiyor/leetcode-challenge"><b>bakhtiyor/leetcode-challenge</b></a><br><sub>I challenged myself to solve one leetcode.com problem every day. You can give me more motivation by giving this github…</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">0</td>
@@ -724,6 +727,33 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>17 languages</b> — led by Go (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Go | 19 | ████████ | 109 | #10 <a href="https://github.com/icoder-new/goBomber">icoder-new/goBomber</a> |
+| JavaScript | 18 | ███████▋ | 144 | #5 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
+| Python | 16 | ██████▊ | 442 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
+| C# | 12 | █████ | 130 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
+| PHP | 7 | ███ | 98 | #3 <a href="https://github.com/bakhtiyor/leetcode-challenge">bakhtiyor/leetcode-challenge</a> |
+| No language detected | 7 | ███ | 31 | #16 <a href="https://github.com/RahimovAbdurahmon/RahimovAbdurahmon">RahimovAbdurahmon/RahimovAbdurahmon</a> |
+| C++ | 3 | █▎ | 18 | #20 <a href="https://github.com/kurushqosimi/Hamming">kurushqosimi/Hamming</a> |
+| TypeScript | 3 | █▎ | 12 | #34 <a href="https://github.com/SuhrobKholmurodov/monkeytype">SuhrobKholmurodov/monkeytype</a> |
+| HTML | 3 | █▎ | 11 | #43 <a href="https://github.com/AlisherARI/light-vue3-validation">AlisherARI/light-vue3-validation</a> |
+| Shell | 2 | ▉ | 16 | #12 <a href="https://github.com/sr-44/dots">sr-44/dots</a> |
+| Java | 2 | ▉ | 10 | #37 <a href="https://github.com/dalerazimov/CashCodeJava">dalerazimov/CashCodeJava</a> |
+| Kotlin | 2 | ▉ | 10 | #28 <a href="https://github.com/behruzbahromzoda97/OtpView">behruzbahromzoda97/OtpView</a> |
+| Dart | 2 | ▉ | 8 | #42 <a href="https://github.com/faridun-dev/learn-english-app">faridun-dev/learn-english-app</a> |
+| Rust | 1 | ▍ | 56 | #4 <a href="https://github.com/veyxov/qanata">veyxov/qanata</a> |
+| Swift | 1 | ▍ | 17 | #8 <a href="https://github.com/behruzinho/MacSense">behruzinho/MacSense</a> |
+| CSS | 1 | ▍ | 3 | #67 <a href="https://github.com/abbossm/Final">abbossm/Final</a> |
+| Vue | 1 | ▍ | 2 | #90 <a href="https://github.com/brimmann/sketchycodeglyn">brimmann/sketchycodeglyn</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +766,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central Asia:</b> 🇰🇿 <a href="./kazakhstan.md">Kazakhstan</a> · 🇰🇬 <a href="./kyrgyzstan.md">Kyrgyzstan</a> · 🇹🇲 <a href="./turkmenistan.md">Turkmenistan</a> · 🇺🇿 <a href="./uzbekistan.md">Uzbekistan</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./taiwan.md">← 🇹🇼 Taiwan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./tanzania.md">🇹🇿 Tanzania →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

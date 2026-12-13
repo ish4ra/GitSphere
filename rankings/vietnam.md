@@ -4,39 +4,42 @@
 
 # 🇻🇳 Vietnam
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/vietnam.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/vietnam.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br>Contributors<br><sub>🟡 133</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/VN.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 491k | Python | 10 Dec 2026 | <a href="../data/VN.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/nextlevelbuilder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"><b>nextlevelbuilder/ui-ux-pro-max-skill</b></a><br><sub>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</sub></td>
 <td align="right"><b>163,025</b></td>
 <td align="right">17,118</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/ZuzooVn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZuzooVn/machine-learning-for-software-engineers"><b>ZuzooVn/machine-learning-for-software-engineers</b></a><br><sub>A complete daily plan for studying to become a machine learning engineer.</sub></td>
 <td align="right"><b>28,890</b></td>
 <td align="right">6,130</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/thangchung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thangchung/awesome-dotnet-core"><b>thangchung/awesome-dotnet-core</b></a><br><sub>:honeybee: A collection of awesome .NET core libraries, tools, frameworks and software</sub></td>
 <td align="right"><b>21,488</b></td>
 <td align="right">2,948</td>
@@ -724,6 +727,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by Python (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 18 | ████████ | 210k | #1 <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">nextlevelbuilder/ui-ux-pro-max-skill</a> |
+| TypeScript | 13 | █████▊ | 22k | #30 <a href="https://github.com/hudy9x/namviek">hudy9x/namviek</a> |
+| C# | 9 | ████ | 62k | #3 <a href="https://github.com/thangchung/awesome-dotnet-core">thangchung/awesome-dotnet-core</a> |
+| No language detected | 8 | ███▌ | 56k | #2 <a href="https://github.com/ZuzooVn/machine-learning-for-software-engineers">ZuzooVn/machine-learning-for-software-e…</a> |
+| JavaScript | 7 | ███▏ | 18k | #7 <a href="https://github.com/evolus/pencil">evolus/pencil</a> |
+| Dart | 7 | ███▏ | 11k | #32 <a href="https://github.com/hungps/flutter_pokedex">hungps/flutter&#95;pokedex</a> |
+| Go | 5 | ██▎ | 14k | #19 <a href="https://github.com/thangchung/go-coffeeshop">thangchung/go-coffeeshop</a> |
+| Kotlin | 4 | █▊ | 21k | #4 <a href="https://github.com/maxrave-dev/SimpMusic">maxrave-dev/SimpMusic</a> |
+| Java | 4 | █▊ | 11k | #14 <a href="https://github.com/rey5137/material">rey5137/material</a> |
+| C | 3 | █▍ | 11k | #12 <a href="https://github.com/hathach/tinyusb">hathach/tinyusb</a> |
+| HTML | 3 | █▍ | 5.7k | #29 <a href="https://github.com/anonystick/anonystick">anonystick/anonystick</a> |
+| PHP | 3 | █▍ | 4.6k | #51 <a href="https://github.com/anhskohbo/no-captcha">anhskohbo/no-captcha</a> |
+| Lua | 2 | ▉ | 6.3k | #20 <a href="https://github.com/windwp/nvim-autopairs">windwp/nvim-autopairs</a> |
+| Rust | 2 | ▉ | 5.9k | #17 <a href="https://github.com/nguyenphutrong/quotio">nguyenphutrong/quotio</a> |
+| Swift | 2 | ▉ | 4.8k | #23 <a href="https://github.com/duongductrong/Snapzy">duongductrong/Snapzy</a> |
+| Shell | 2 | ▉ | 2.9k | #49 <a href="https://github.com/tungbq/devops-basics">tungbq/devops-basics</a> |
+| C++ | 2 | ▉ | 2.1k | #87 <a href="https://github.com/truong-bui/AsyncLoadingScreen">truong-bui/AsyncLoadingScreen</a> |
+| TeX | 1 | ▌ | 14k | #6 <a href="https://github.com/tuhdo/os01">tuhdo/os01</a> |
+| SCSS | 1 | ▌ | 2.5k | #33 <a href="https://github.com/khang-nd/7.css">khang-nd/7.css</a> |
+| Vue | 1 | ▌ | 2.2k | #40 <a href="https://github.com/tuandm/laravue">tuandm/laravue</a> |
+| PLpgSQL | 1 | ▌ | 1.9k | #48 <a href="https://github.com/thanglequoc/vietnamese-provinces-database">thanglequoc/vietnamese-provinces-databa…</a> |
+| Elixir | 1 | ▌ | 1.1k | #90 <a href="https://github.com/bluzky/salad_ui">bluzky/salad&#95;ui</a> |
+| Svelte | 1 | ▌ | 1.0k | #95 <a href="https://github.com/vnphanquang/svelte-put">vnphanquang/svelte-put</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South-eastern Asia:</b> 🇧🇳 <a href="./brunei.md">Brunei</a> · 🇰🇭 <a href="./cambodia.md">Cambodia</a> · 🇮🇩 <a href="./indonesia.md">Indonesia</a> · 🇱🇦 <a href="./laos.md">Laos</a> · 🇲🇾 <a href="./malaysia.md">Malaysia</a> · 🇲🇲 <a href="./myanmar-burma.md">Myanmar (Burma)</a> · 🇵🇭 <a href="./philippines.md">Philippines</a> · 🇸🇬 <a href="./singapore.md">Singapore</a> · 🇹🇭 <a href="./thailand.md">Thailand</a> · 🇹🇱 <a href="./timor-leste.md">Timor-Leste</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./venezuela.md">← 🇻🇪 Venezuela</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./wallis-futuna.md">🇼🇫 Wallis &amp; Futuna →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

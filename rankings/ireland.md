@@ -4,39 +4,42 @@
 
 # 🇮🇪 Ireland
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/ireland.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/ireland.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br>Contributors<br><sub>🟡 162</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/IE.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 518k | Python | 10 Dec 2026 | <a href="../data/IE.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/MunGell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MunGell/awesome-for-beginners"><b>MunGell/awesome-for-beginners</b></a><br><sub>A list of awesome beginners-friendly projects.</sub></td>
 <td align="right"><b>92,378</b></td>
 <td align="right">8,098</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/tashfeenahmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tashfeenahmed/freellmapi"><b>tashfeenahmed/freellmapi</b></a><br><sub>10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any…</sub></td>
 <td align="right"><b>64,624</b></td>
 <td align="right">9,651</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/rufus"><b>pbatard/rufus</b></a><br><sub>The Reliable USB Formatting Utility</sub></td>
 <td align="right"><b>38,675</b></td>
 <td align="right">3,224</td>
@@ -724,6 +727,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by Python (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 19 | ████████ | 58k | #8 <a href="https://github.com/miguelgrinberg/flasky">miguelgrinberg/flasky</a> |
+| TypeScript | 13 | █████▌ | 139k | #2 <a href="https://github.com/tashfeenahmed/freellmapi">tashfeenahmed/freellmapi</a> |
+| C | 12 | █████ | 76k | #3 <a href="https://github.com/pbatard/rufus">pbatard/rufus</a> |
+| JavaScript | 7 | ███ | 21k | #12 <a href="https://github.com/techfort/LokiJS">techfort/LokiJS</a> |
+| Go | 7 | ███ | 20k | #13 <a href="https://github.com/arp242/goatcounter">arp242/goatcounter</a> |
+| No language detected | 6 | ██▌ | 106k | #1 <a href="https://github.com/MunGell/awesome-for-beginners">MunGell/awesome-for-beginners</a> |
+| Java | 6 | ██▌ | 11k | #38 <a href="https://github.com/gcacace/android-signaturepad">gcacace/android-signaturepad</a> |
+| Swift | 4 | █▋ | 7.6k | #47 <a href="https://github.com/mattdonnelly/Swifter">mattdonnelly/Swifter</a> |
+| C++ | 3 | █▎ | 5.7k | #49 <a href="https://github.com/moneymanagerex/moneymanagerex">moneymanagerex/moneymanagerex</a> |
+| Kotlin | 2 | ▉ | 9.0k | #14 <a href="https://github.com/Tapadoo/Alerter">Tapadoo/Alerter</a> |
+| Emacs Lisp | 2 | ▉ | 8.7k | #11 <a href="https://github.com/purcell/emacs.d">purcell/emacs.d</a> |
+| Lua | 2 | ▉ | 7.0k | #27 <a href="https://github.com/rcarriga/nvim-notify">rcarriga/nvim-notify</a> |
+| Rust | 2 | ▉ | 6.4k | #20 <a href="https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display">witnessmenow/ESP32-Cheap-Yellow-Display</a> |
+| PowerShell | 2 | ▉ | 4.8k | #35 <a href="https://github.com/pbatard/Fido">pbatard/Fido</a> |
+| Shell | 2 | ▉ | 4.0k | #57 <a href="https://github.com/greymd/tmux-xpanes">greymd/tmux-xpanes</a> |
+| Jupyter Notebook | 2 | ▉ | 3.9k | #43 <a href="https://github.com/markdregan/Bayesian-Modelling-in-Python">markdregan/Bayesian-Modelling-in-Python</a> |
+| Objective-C | 2 | ▉ | 3.9k | #56 <a href="https://github.com/nsomar/OAStackView">nsomar/OAStackView</a> |
+| HTML | 2 | ▉ | 3.7k | #66 <a href="https://github.com/rampatra/wedding-website">rampatra/wedding-website</a> |
+| CMake | 1 | ▍ | 13k | #6 <a href="https://github.com/ttroy50/cmake-examples">ttroy50/cmake-examples</a> |
+| PHP | 1 | ▍ | 4.2k | #23 <a href="https://github.com/HiEventsDev/Hi.Events">HiEventsDev/Hi.Events</a> |
+| Ruby | 1 | ▍ | 2.2k | #52 <a href="https://github.com/syxanash/awesome-web-desktops">syxanash/awesome-web-desktops</a> |
+| CSS | 1 | ▍ | 1.4k | #95 <a href="https://github.com/usablica/kissui.scrollanim">usablica/kissui.scrollanim</a> |
+| GDScript | 1 | ▍ | 1.4k | #99 <a href="https://github.com/Arnklit/Waterways">Arnklit/Waterways</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./iraq.md">← 🇮🇶 Iraq</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./isle-of-man.md">🇮🇲 Isle of Man →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

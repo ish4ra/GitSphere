@@ -4,39 +4,42 @@
 
 # 🇰🇲 Comoros
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><a href="../comoros.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/comoros.md">Top Contributors</a></sub>
+| <a href="../comoros.md">⭐<br>Repositories<br><sub>🟡 43</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 53</sub> | <a href="../contributors/comoros.md">🔥<br>Contributors<br><sub>🟡 24</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **53** | 06 Dec 2026 | <a href="../../data/developers/KM.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **53** | 35 | 06 Dec 2026 | <a href="../../data/developers/KM.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/linkhousni"><img src="https://avatars.githubusercontent.com/u/4360789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linkhousni"><b>Housni Issouffa</b></a><br><sub>&#64;linkhousni</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
 <td><sub>Moroni - Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/faustfizz"><img src="https://avatars.githubusercontent.com/u/39981884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faustfizz"><b>Youssouf Mbaé AS</b></a><br><sub>&#64;faustfizz</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">245</td>
 <td><sub>Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/azad-YM"><img src="https://avatars.githubusercontent.com/u/72213526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azad-YM"><b>Abdoul-wahid</b></a><br><sub>&#64;azad-YM</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">17</td>
@@ -395,6 +398,21 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 3 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Comores | 16 | ████████ | #3 <a href="https://github.com/azad-YM">&#64;azad-YM</a> |
+| Moroni | 6 | ███ | #8 <a href="https://github.com/yvssineyh269">&#64;yvssineyh269</a> |
+| Comoros (KM) | 4 | ██ | #13 <a href="https://github.com/intospacemrgenry">&#64;intospacemrgenry</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -406,7 +424,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./colombia.md">← 🇨🇴 Colombia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./cook-islands.md">🇨🇰 Cook Islands →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

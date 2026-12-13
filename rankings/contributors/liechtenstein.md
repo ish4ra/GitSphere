@@ -4,19 +4,22 @@
 
 # 🇱🇮 Liechtenstein
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-<sub><a href="../liechtenstein.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/liechtenstein.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../liechtenstein.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/liechtenstein.md">👥<br>Developers<br><sub>🟡 288</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 79</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **79** | 26 Nov 2026 | <a href="../../data/contributors/LI.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **79** | 11k | 26 Nov 2026 | <a href="../../data/contributors/LI.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/oscardvs"><img src="https://avatars.githubusercontent.com/u/59517821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscardvs"><b>Oscar Devos</b></a><br><sub>&#64;oscardvs · 15 followers</sub></td>
 <td align="right"><b>2,164</b></td>
 <td align="right">2,072</td>
@@ -33,7 +36,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/marsop"><img src="https://avatars.githubusercontent.com/u/1566219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marsop"><b>Alberto Gregorio</b></a><br><sub>&#64;marsop · 20 followers</sub></td>
 <td align="right"><b>1,670</b></td>
 <td align="right">1,155</td>
@@ -42,7 +45,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/niklasfrick"><img src="https://avatars.githubusercontent.com/u/19509178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niklasfrick"><b>Niklas Frick</b></a><br><sub>&#64;niklasfrick · 11 followers</sub></td>
 <td align="right"><b>1,034</b></td>
 <td align="right">833</td>
@@ -737,6 +740,62 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **486** | #2 |
+| 🥈 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **144** | #5 |
+| 🥉 | [Niklas Frick](https://github.com/niklasfrick) <sub>&#64;niklasfrick</sub> | **134** | #3 |
+| 4 | [denkfabrik-li](https://github.com/denkfabrik-li) <sub>&#64;denkfabrik-li</sub> | **92** | #13 |
+| 5 | [Oscar Devos](https://github.com/oscardvs) <sub>&#64;oscardvs</sub> | **66** | #1 |
+| 6 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **52** | #8 |
+| 7 | [Felix Jankowski](https://github.com/FeeJai) <sub>&#64;FeeJai</sub> | **23** | #10 |
+| 8 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **17** | #16 |
+| 9 | [Dan Heron](https://github.com/danheron) <sub>&#64;danheron</sub> | **12** | #23 |
+| 10 | [Colin Frick](https://github.com/ColinFrick) <sub>&#64;ColinFrick</sub> | **12** | #30 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Nicolas Eberle](https://github.com/archham) <sub>&#64;archham</sub> | **126** | #7 |
+| 🥈 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **104** | #8 |
+| 🥉 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **66** | #5 |
+| 4 | [Alberto Gregorio](https://github.com/marsop) <sub>&#64;marsop</sub> | **20** | #2 |
+| 5 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **8** | #11 |
+| 6 | [IronWallet-admin](https://github.com/ironwallet-admin) <sub>&#64;ironwallet-admin</sub> | **7** | #24 |
+| 7 | [Niklas Frick](https://github.com/niklasfrick) <sub>&#64;niklasfrick</sub> | **2** | #3 |
+| 8 | [Wilhelm Fritsche](https://github.com/SubmitCode) <sub>&#64;SubmitCode</sub> | **2** | #37 |
+| 9 | [Andrin Haldner](https://github.com/AHaldner) <sub>&#64;AHaldner</sub> | **1** | #16 |
+| 10 | [xenok1](https://github.com/xenok69) <sub>&#64;xenok69</sub> | **1** | #21 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Niklas Frick](https://github.com/niklasfrick) <sub>&#64;niklasfrick</sub> | **58** | #3 |
+| 🥈 | [Brian](https://github.com/masteradhoc) <sub>&#64;masteradhoc</sub> | **58** | #5 |
+| 🥉 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **57** | #11 |
+| 4 | [Harry Pfleger](https://github.com/iwhp) <sub>&#64;iwhp</sub> | **17** | #4 |
+| 5 | [Philipp H. Gerber](https://github.com/PhilippHGerber) <sub>&#64;PhilippHGerber</sub> | **13** | #6 |
+| 6 | [Moritz Sanft](https://github.com/msanft) <sub>&#64;msanft</sub> | **11** | #8 |
+| 7 | [Meret](https://github.com/meretracz) <sub>&#64;meretracz</sub> | **8** | #48 |
+| 8 | [Nicolas Eberle](https://github.com/archham) <sub>&#64;archham</sub> | **7** | #7 |
+| 9 | [Oscar Devos](https://github.com/oscardvs) <sub>&#64;oscardvs</sub> | **6** | #1 |
+| 10 | [denkfabrik-li](https://github.com/denkfabrik-li) <sub>&#64;denkfabrik-li</sub> | **6** | #13 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -749,7 +808,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Europe:</b> 🇦🇹 <a href="./austria.md">Austria</a> · 🇧🇪 <a href="./belgium.md">Belgium</a> · 🇫🇷 <a href="./france.md">France</a> · 🇩🇪 <a href="./germany.md">Germany</a> · 🇱🇺 <a href="./luxembourg.md">Luxembourg</a> · 🇲🇨 <a href="./monaco.md">Monaco</a> · 🇳🇱 <a href="./netherlands.md">Netherlands</a> · 🇨🇭 <a href="./switzerland.md">Switzerland</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./libya.md">← 🇱🇾 Libya</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./lithuania.md">🇱🇹 Lithuania →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

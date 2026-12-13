@@ -4,39 +4,42 @@
 
 # 🇬🇸 South Georgia &amp; South Sandwich Islands
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-<sub><a href="../south-georgia-south-sandwich-islands.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/south-georgia-south-sandwich-islands.md">Top Contributors</a></sub>
+| <a href="../south-georgia-south-sandwich-islands.md">⭐<br>Repositories<br><sub>🟡 5</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 15</sub> | <a href="../contributors/south-georgia-south-sandwich-islands.md">🔥<br>Contributors<br><sub>🟢 3</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **15** | 06 Dec 2026 | <a href="../../data/developers/GS.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **15** | 36 | 06 Dec 2026 | <a href="../../data/developers/GS.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Voblit"><img src="https://avatars.githubusercontent.com/u/246580686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Voblit"><b>Voblit</b></a><br><sub>&#64;Voblit</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">26</td>
 <td><sub>SIQQ 1ZZ, South Georgia &amp; South Sandwich Islands</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/PlewaHugo"><img src="https://avatars.githubusercontent.com/u/90031766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PlewaHugo"><b>HugoPlewa</b></a><br><sub>&#64;PlewaHugo</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">17</td>
 <td><sub>Georgia Południowa i Sandwich Południowy</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/yuptune"><img src="https://avatars.githubusercontent.com/u/106561594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuptune"><b>yuptune</b></a><br><sub>&#64;yuptune</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">26</td>
@@ -140,7 +143,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Antarctica and sub-Antarctic islands:</b> 🇦🇶 <a href="./antarctica.md">Antarctica</a> · 🇧🇻 <a href="./bouvet-island.md">Bouvet Island</a> · 🇹🇫 <a href="./french-southern-territories.md">French Southern Territories</a> · 🇭🇲 <a href="./heard-mcdonald-islands.md">Heard &amp; McDonald Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./south-africa.md">← 🇿🇦 South Africa</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/antarctica.md">🧊 Antarctica</a> &nbsp;·&nbsp; <a href="./south-korea.md">🇰🇷 South Korea →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

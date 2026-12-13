@@ -4,19 +4,22 @@
 
 # 🇵🇳 Pitcairn Islands
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><a href="../pitcairn-islands.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/pitcairn-islands.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../pitcairn-islands.md">⭐<br>Repositories<br><sub>🟡 5</sub></a> | <a href="../developers/pitcairn-islands.md">👥<br>Developers<br><sub>🟢 16</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 2</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **2** | 06 Dec 2026 | <a href="../../data/contributors/PN.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **2** | 363 | 06 Dec 2026 | <a href="../../data/contributors/PN.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Hi30MC"><img src="https://avatars.githubusercontent.com/u/63116788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hi30MC"><b>Ash Duimstra</b></a><br><sub>&#64;Hi30MC · 4 followers</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">220</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/ghost0x02"><img src="https://avatars.githubusercontent.com/u/120325383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghost0x02"><b>enesxsec</b></a><br><sub>&#64;ghost0x02 · 7 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">131</td>
@@ -43,6 +46,17 @@
 </tr>
 </tbody>
 </table>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Ash Duimstra](https://github.com/Hi30MC) <sub>&#64;Hi30MC</sub> | **1** | #1 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -56,7 +70,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./philippines.md">← 🇵🇭 Philippines</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./poland.md">🇵🇱 Poland →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

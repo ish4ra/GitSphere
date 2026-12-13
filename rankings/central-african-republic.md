@@ -4,41 +4,44 @@
 
 # 🇨🇫 Central African Republic
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/central-african-republic.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/central-african-republic.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 26</sub> | <a href="./developers/central-african-republic.md">👥<br>Developers<br><sub>🟡 33</sub></a> | <a href="./contributors/central-african-republic.md">🔥<br>Contributors<br><sub>🟡 12</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **26** | 10 Dec 2026 | <a href="../data/CF.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **26** | ★ 1.3k | TypeScript | 10 Dec 2026 | <a href="../data/CF.json">JSON</a> |
 
 > **Not yet re-verified.** 16 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/xusenlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xusenlin/vue-element-ui-admin"><b>xusenlin/vue-element-ui-admin</b></a><br><sub>:maple&#95;leaf: 一个基于Vue 3(ScriptSetup) + TS + Vite + ElementPlus + Pinia + VueRouter + Axios的后台模板，做了目录结构的整理和常用方法的封装，开箱即用 :)</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">114</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/xusenlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xusenlin/marewood"><b>xusenlin/marewood</b></a><br><sub>🌻marewood is an open source automatic packaging deployment tool for front-end</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Oefenweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oefenweb/ansible-postfix"><b>Oefenweb/ansible-postfix</b></a><br><sub>Ansible role to set up postfix in Debian-like systems</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">91</td>
@@ -208,6 +211,26 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>10 languages</b> — led by No language detected (11 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 11 | ████████ | 0 | #11 <a href="https://github.com/SUNATOR-ADTEAM/vim">SUNATOR-ADTEAM/vim</a> |
+| TypeScript | 3 | ██▏ | 229 | #2 <a href="https://github.com/xusenlin/marewood">xusenlin/marewood</a> |
+| Jinja | 2 | █▌ | 308 | #3 <a href="https://github.com/Oefenweb/ansible-postfix">Oefenweb/ansible-postfix</a> |
+| JavaScript | 2 | █▌ | 114 | #5 <a href="https://github.com/xusenlin/vue-multiple-pages">xusenlin/vue-multiple-pages</a> |
+| Go | 2 | █▌ | 108 | #6 <a href="https://github.com/xusenlin/forest-blog">xusenlin/forest-blog</a> |
+| HTML | 2 | █▌ | 3 | #9 <a href="https://github.com/ikoueorg/formation-codes-web">ikoueorg/formation-codes-web</a> |
+| Vue | 1 | ▊ | 475 | #1 <a href="https://github.com/xusenlin/vue-element-ui-admin">xusenlin/vue-element-ui-admin</a> |
+| Shell | 1 | ▊ | 80 | #7 <a href="https://github.com/Oefenweb/ansible-wordpress">Oefenweb/ansible-wordpress</a> |
+| PHP | 1 | ▊ | 4 | #8 <a href="https://github.com/platine-php/docx-template">platine-php/docx-template</a> |
+| C++ | 1 | ▊ | 0 | #26 <a href="https://github.com/wandaralab/LiquidCrystal_I2C">wandaralab/LiquidCrystal&#95;I2C</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -221,7 +244,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇶 <a href="./equatorial-guinea.md">Equatorial Guinea</a> · 🇬🇦 <a href="./gabon.md">Gabon</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a> · 🇸🇹 <a href="./sao-tome-principe.md">São Tomé &amp; Príncipe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./cayman-islands.md">← 🇰🇾 Cayman Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./chad.md">🇹🇩 Chad →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,42 @@
 
 # 🇵🇹 Portugal
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/portugal.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/portugal.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br>Contributors<br><sub>🟡 153</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/PT.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 310k | JavaScript | 10 Dec 2026 | <a href="../data/PT.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/complete-javascript-course"><b>jonasschmedtmann/complete-javascript-course</b></a><br><sub>Starter files, final projects, and FAQ for my Complete JavaScript course</sub></td>
 <td align="right"><b>17,289</b></td>
 <td align="right">17,382</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/filp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filp/whoops"><b>filp/whoops</b></a><br><sub>PHP errors for cool kids</sub></td>
 <td align="right"><b>13,228</b></td>
 <td align="right">601</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/english-words"><b>dwyl/english-words</b></a><br><sub>:memo: A text file containing 479k English words for all your dictionary/word-based projects e.g: auto-completion / aut…</sub></td>
 <td align="right"><b>12,368</b></td>
 <td align="right">2,010</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by JavaScript (20 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 20 | ████████ | 74k | #1 <a href="https://github.com/jonasschmedtmann/complete-javascript-course">jonasschmedtmann/complete-javascript-co…</a> |
+| No language detected | 10 | ████ | 31k | #4 <a href="https://github.com/mxssl/sre-interview-prep-guide">mxssl/sre-interview-prep-guide</a> |
+| TypeScript | 10 | ████ | 22k | #27 <a href="https://github.com/alixaxel/chrome-aws-lambda">alixaxel/chrome-aws-lambda</a> |
+| Python | 9 | ███▋ | 30k | #3 <a href="https://github.com/dwyl/english-words">dwyl/english-words</a> |
+| HTML | 8 | ███▎ | 27k | #7 <a href="https://github.com/vasturiano/3d-force-graph">vasturiano/3d-force-graph</a> |
+| PHP | 6 | ██▍ | 30k | #2 <a href="https://github.com/filp/whoops">filp/whoops</a> |
+| CSS | 5 | ██ | 12k | #13 <a href="https://github.com/jonasschmedtmann/advanced-css-course">jonasschmedtmann/advanced-css-course</a> |
+| Emacs Lisp | 5 | ██ | 12k | #33 <a href="https://github.com/joaotavora/yasnippet">joaotavora/yasnippet</a> |
+| Go | 4 | █▋ | 13k | #8 <a href="https://github.com/filhodanuvem/gitql">filhodanuvem/gitql</a> |
+| Swift | 3 | █▎ | 9.5k | #10 <a href="https://github.com/pedrommcarrasco/Brooklyn">pedrommcarrasco/Brooklyn</a> |
+| Java | 3 | █▎ | 6.6k | #24 <a href="https://github.com/andremion/Music-Player">andremion/Music-Player</a> |
+| C# | 3 | █▎ | 4.9k | #75 <a href="https://github.com/sn4k3/UVtools">sn4k3/UVtools</a> |
+| Shell | 2 | ▊ | 6.6k | #15 <a href="https://github.com/rawfilejson/awesome-osint-arsenal">rawfilejson/awesome-osint-arsenal</a> |
+| Rust | 2 | ▊ | 5.2k | #22 <a href="https://github.com/maciejhirsz/logos">maciejhirsz/logos</a> |
+| Kotlin | 2 | ▊ | 5.2k | #26 <a href="https://github.com/raamcosta/compose-destinations">raamcosta/compose-destinations</a> |
+| C | 2 | ▊ | 4.6k | #38 <a href="https://github.com/gdbinit/MachOView">gdbinit/MachOView</a> |
+| Jupyter Notebook | 2 | ▊ | 3.4k | #60 <a href="https://github.com/INESCTEC/yake">INESCTEC/yake</a> |
+| Astro | 1 | ▍ | 7.4k | #5 <a href="https://github.com/andrew--r/frontend-case-studies">andrew--r/frontend-case-studies</a> |
+| Elixir | 1 | ▍ | 1.7k | #72 <a href="https://github.com/dwyl/learn-elixir">dwyl/learn-elixir</a> |
+| PowerShell | 1 | ▍ | 1.5k | #87 <a href="https://github.com/sandroasp/Microsoft-Integration-and-Azure-Stencils-Pack-for-Visio">sandroasp/Microsoft-Integration-and-Azu…</a> |
+| Common Lisp | 1 | ▍ | 1.5k | #95 <a href="https://github.com/joaotavora/sly">joaotavora/sly</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./poland.md">← 🇵🇱 Poland</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./puerto-rico.md">🇵🇷 Puerto Rico →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

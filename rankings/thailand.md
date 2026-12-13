@@ -4,39 +4,42 @@
 
 # 🇹🇭 Thailand
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/thailand.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/thailand.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br>Contributors<br><sub>🟡 140</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/TH.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 197k | Python | 10 Dec 2026 | <a href="../data/TH.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/elysiajs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elysiajs/elysia"><b>elysiajs/elysia</b></a><br><sub>Ergonomic Framework for Humans</sub></td>
 <td align="right"><b>19,548</b></td>
 <td align="right">634</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/shadcn-admin"><b>satnaing/shadcn-admin</b></a><br><sub>Admin Dashboard UI built with Shadcn and Vite.</sub></td>
 <td align="right"><b>17,316</b></td>
 <td align="right">2,587</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/StockSharp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StockSharp/StockSharp"><b>StockSharp/StockSharp</b></a><br><sub>Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, cryp…</sub></td>
 <td align="right"><b>11,235</b></td>
 <td align="right">2,331</td>
@@ -724,6 +727,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by Python (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 16 | ████████ | 26k | #4 <a href="https://github.com/danyuchn/asd-ste100-skill">danyuchn/asd-ste100-skill</a> |
+| No language detected | 14 | ███████ | 17k | #15 <a href="https://github.com/insthync/awesome-unity3d">insthync/awesome-unity3d</a> |
+| TypeScript | 10 | █████ | 49k | #1 <a href="https://github.com/elysiajs/elysia">elysiajs/elysia</a> |
+| JavaScript | 10 | █████ | 16k | #11 <a href="https://github.com/plugin87/ux-ui-agent-skills">plugin87/ux-ui-agent-skills</a> |
+| C# | 6 | ███ | 17k | #3 <a href="https://github.com/StockSharp/StockSharp">StockSharp/StockSharp</a> |
+| Go | 6 | ███ | 12k | #9 <a href="https://github.com/parnurzeal/gorequest">parnurzeal/gorequest</a> |
+| Kotlin | 4 | ██ | 5.5k | #16 <a href="https://github.com/akexorcist/round-corner-progress-bar">akexorcist/round-corner-progress-bar</a> |
+| C++ | 4 | ██ | 5.3k | #14 <a href="https://github.com/worawit/blutter">worawit/blutter</a> |
+| Objective-C | 4 | ██ | 4.5k | #19 <a href="https://github.com/zoonooz/ZFDragableModalTransition">zoonooz/ZFDragableModalTransition</a> |
+| HTML | 4 | ██ | 3.2k | #45 <a href="https://github.com/syabro/neat-annotations">syabro/neat-annotations</a> |
+| Shell | 3 | █▌ | 9.9k | #5 <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules">Aethersailor/Custom&#95;OpenClash&#95;Rules</a> |
+| Vue | 3 | █▌ | 4.7k | #23 <a href="https://github.com/ratiw/vuetable-2">ratiw/vuetable-2</a> |
+| Java | 3 | █▌ | 3.5k | #30 <a href="https://github.com/akexorcist/BluetoothSPPLibrary">akexorcist/BluetoothSPPLibrary</a> |
+| Rust | 3 | █▌ | 2.7k | #43 <a href="https://github.com/thClaws/thClaws">thClaws/thClaws</a> |
+| CSS | 2 | █ | 7.6k | #6 <a href="https://github.com/Aikoyori/ProgrammingVTuberLogos">Aikoyori/ProgrammingVTuberLogos</a> |
+| Astro | 1 | ▌ | 5.2k | #7 <a href="https://github.com/satnaing/astro-paper">satnaing/astro-paper</a> |
+| Dockerfile | 1 | ▌ | 2.0k | #25 <a href="https://github.com/lukechilds/dockerpi">lukechilds/dockerpi</a> |
+| Game Maker Language | 1 | ▌ | 1.5k | #38 <a href="https://github.com/Ttanasart-pt/Pixel-Composer">Ttanasart-pt/Pixel-Composer</a> |
+| Swift | 1 | ▌ | 1.4k | #41 <a href="https://github.com/zoonooz/ZFRippleButton">zoonooz/ZFRippleButton</a> |
+| Elixir | 1 | ▌ | 1.3k | #42 <a href="https://github.com/riverrun/comeonin">riverrun/comeonin</a> |
+| Ruby | 1 | ▌ | 1.1k | #48 <a href="https://github.com/james2m/seedbank">james2m/seedbank</a> |
+| Zig | 1 | ▌ | 668 | #83 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
+| C | 1 | ▌ | 646 | #85 <a href="https://github.com/DevL0rd/SkyNX">DevL0rd/SkyNX</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South-eastern Asia:</b> 🇧🇳 <a href="./brunei.md">Brunei</a> · 🇰🇭 <a href="./cambodia.md">Cambodia</a> · 🇮🇩 <a href="./indonesia.md">Indonesia</a> · 🇱🇦 <a href="./laos.md">Laos</a> · 🇲🇾 <a href="./malaysia.md">Malaysia</a> · 🇲🇲 <a href="./myanmar-burma.md">Myanmar (Burma)</a> · 🇵🇭 <a href="./philippines.md">Philippines</a> · 🇸🇬 <a href="./singapore.md">Singapore</a> · 🇹🇱 <a href="./timor-leste.md">Timor-Leste</a> · 🇻🇳 <a href="./vietnam.md">Vietnam</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./tanzania.md">← 🇹🇿 Tanzania</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./timor-leste.md">🇹🇱 Timor-Leste →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

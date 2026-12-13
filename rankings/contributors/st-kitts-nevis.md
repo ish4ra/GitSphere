@@ -4,19 +4,22 @@
 
 # 🇰🇳 St. Kitts &amp; Nevis
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../st-kitts-nevis.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/st-kitts-nevis.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../st-kitts-nevis.md">⭐<br>Repositories<br><sub>🟡 86</sub></a> | <a href="../developers/st-kitts-nevis.md">👥<br>Developers<br><sub>🟡 58</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 18</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 05 Dec 2026 | <a href="../../data/contributors/KN.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **18** | 1.3k | 05 Dec 2026 | <a href="../../data/contributors/KN.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Thutmose"><img src="https://avatars.githubusercontent.com/u/2363472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thutmose"><b>Thutmose</b></a><br><sub>&#64;Thutmose · 41 followers</sub></td>
 <td align="right"><b>709</b></td>
 <td align="right">703</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/haydenjames"><img src="https://avatars.githubusercontent.com/u/6467408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haydenjames"><b>Hayden James</b></a><br><sub>&#64;haydenjames · 65 followers</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">119</td>
@@ -42,7 +45,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/SusuChief"><img src="https://avatars.githubusercontent.com/u/89018211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SusuChief"><b>SusuChief</b></a><br><sub>&#64;SusuChief · 0 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">113</td>
@@ -188,6 +191,43 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [VALYGO](https://github.com/VYO-Labs) <sub>&#64;VYO-Labs</sub> | **10** | #9 |
+| 🥈 | [BankCoin Admin](https://github.com/bankcoincapital) <sub>&#64;bankcoincapital</sub> | **4** | #8 |
+| 🥉 | [Gabriella LaPlace](https://github.com/GabriellaLaPlace) <sub>&#64;GabriellaLaPlace</sub> | **3** | #10 |
+| 4 | [Hsieh Chin Fan](https://github.com/typebrook) <sub>&#64;typebrook</sub> | **1** | #5 |
+| 5 | [VeniGroup Holdings](https://github.com/VeniGroup) <sub>&#64;VeniGroup</sub> | **1** | #15 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Thutmose](https://github.com/Thutmose) <sub>&#64;Thutmose</sub> | **6** | #1 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Gabriella LaPlace](https://github.com/GabriellaLaPlace) <sub>&#64;GabriellaLaPlace</sub> | **5** | #10 |
+| 🥈 | [Hakim Boyles](https://github.com/Volkanite) <sub>&#64;Volkanite</sub> | **2** | #6 |
+| 🥉 | [VALYGO](https://github.com/VYO-Labs) <sub>&#64;VYO-Labs</sub> | **2** | #9 |
+| 4 | [Hayden James](https://github.com/haydenjames) <sub>&#64;haydenjames</sub> | **1** | #2 |
+| 5 | [Hsieh Chin Fan](https://github.com/typebrook) <sub>&#64;typebrook</sub> | **1** | #5 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -200,7 +240,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./st-helena.md">← 🇸🇭 St. Helena</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./st-lucia.md">🇱🇨 St. Lucia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

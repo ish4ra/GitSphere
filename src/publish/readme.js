@@ -3,7 +3,11 @@
 
 import { PROJECT_DESCRIPTION, PROJECT_TAGLINE, REPOSITORY_URL } from '../core/identity.js';
 import { COUNTRIES } from '../countries.js';
-import { formatDate, formatNumber, MODE_META, STATUS_LABELS } from './format.js';
+import { regionGrid } from './explore.js';
+import { compactNumber, formatDate, formatNumber, MODE_META, relative, STATUS_LABELS } from './format.js';
+import { anchor, countryLink, countryScore, GLOBAL, leaderboard, medal, MODES, SCORE_DEPTH, siteNav, top } from './layout.js';
+import { rankCountries } from './pages.js';
+import { REGION_INDEX } from './regions.js';
 
 const CARDS = ['repositories', 'developers', 'contributors'];
 
@@ -26,7 +30,7 @@ export function freshness(summary) {
   return text;
 }
 
-export function renderRootReadme(summary) {
+export function renderRootReadme(summary, { rankings = null } = {}) {
   const modes = summary?.modes || {};
   const scans = summary?.scans || {};
 
@@ -69,6 +73,8 @@ export function renderRootReadme(summary) {
     '',
     `<a href="${REPOSITORY_URL}/actions/workflows/pipeline.yml"><img src="${REPOSITORY_URL}/actions/workflows/pipeline.yml/badge.svg" alt="Pipeline status"></a>`,
     '',
+    `<sub>${siteNav('README.md', 'home')}</sub>`,
+    '',
     '</div>',
     '',
     '<br>',
@@ -85,7 +91,8 @@ export function renderRootReadme(summary) {
     '',
     '</div>',
     '',
-    '## Coverage',
+    ...(rankings ? discovery(rankings) : []),
+    '## 📊 Coverage',
     '',
     `| Ranking | ${['published', 'provisional', 'building', 'stale', 'empty', 'blocked'].map((status) => `${STATUS_LABELS[status].dot} ${STATUS_LABELS[status].label}`).join(' | ')} | Total |`,
     '| :-- | --: | --: | --: | --: | --: | --: | --: |',
@@ -93,7 +100,7 @@ export function renderRootReadme(summary) {
     '',
     'Every country has exactly one status per ranking. **Published** means coverage was established by the scans; **Provisional** rankings are verified results while deeper discovery continues. Nothing is presented as complete unless the scan establishes it.',
     '',
-    '## How it works',
+    '## 🧭 How it works',
     '',
     '- **Country attribution** comes from the public GitHub profile location — of the repository owner or of the developer — resolved by one shared, population-aware gazetteer of 250 countries and territories, 5,800+ subdivisions and 700,000+ places with native and alternate names. Ambiguous locations such as `Portland` or `Georgia` are never forced into a country.',
     '- **Repositories** are discovered by a continuous global scan of public non-fork repositories in descending star order, recursively partitioned by stars and creation time to work within GitHub’s 1,000-result search window, plus per-country location discovery for smaller ecosystems.',
@@ -101,7 +108,7 @@ export function renderRootReadme(summary) {
     '- **Contributors** are ranked by public contributions over a rolling 12-month window (contribution-calendar total minus restricted private contributions), measured independently of follower rankings.',
     '- Every candidate is re-verified by stable GitHub node ID before publication, so renamed, transferred, deleted and relocated repositories and accounts are handled.',
     '',
-    '## Data',
+    '## 📦 Data',
     '',
     '| Resource | Description |',
     '| :-- | :-- |',
@@ -124,9 +131,62 @@ export function renderRootReadme(summary) {
     '',
     '</details>',
     '',
-    '## License',
+    '## 📄 License',
     '',
     'GitSphere code is released under the [MIT License](./LICENSE). Geography data: Countries States Cities Database (ODbL-1.0) and GeoNames (CC BY 4.0). Ranking data is derived from public GitHub profiles and repositories. GitSphere is an independent open-source project and is not affiliated with or endorsed by GitHub.',
   ];
   return lines.join('\n');
+}
+
+
+const FILE = 'README.md';
+
+/** Landing-page discovery: find a country, then the global leaderboards. */
+function discovery(rankings) {
+  const link = (target, label) => `<a href="${relative(FILE, target)}">${label}</a>`;
+  const popular = rankCountries('repositories', rankings.repositories).filter((item) => item.score > 0).slice(0, 12);
+  const azLinks = MODES.map((mode) => link(`${MODE_META[mode].directory}#${anchor('🔤 A–Z index')}`, MODE_META[mode].short)).join(' · ');
+  const lines = [
+    '## 🌐 Find a country',
+    '',
+    ...regionGrid(FILE, { extra: `${link(REGION_INDEX, '📚<br><b>All regions</b>')}<br><sub>one-page index</sub>` }),
+  ];
+  if (popular.length) {
+    lines.push(`**Most active:** ${popular.map((item) => countryLink(FILE, 'repositories', item.country)).join(' · ')}`, '');
+  }
+  lines.push(
+    `<sub>Prefer alphabetical? A–Z index for ${azLinks}. Tip: open the outline menu (☰) at the top of any page, or press <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>F</kbd>.</sub>`,
+    '',
+    '## 🏆 Global leaderboards',
+    '',
+    `<sub>Pooled from every country. ${link(GLOBAL.hub, 'All leaderboards and sort options →')}</sub>`,
+    '',
+    '### ⭐ Top repositories',
+    '',
+    ...leaderboard(FILE, 'repositories', top(rankings, 'repositories', 10), { description: false }),
+    `<sub>${link(GLOBAL.repositories, 'Top 100 →')} &nbsp;·&nbsp; ${link(GLOBAL.repositoriesByForks, 'by forks')} &nbsp;·&nbsp; ${link(GLOBAL.languages, 'by language')}</sub>`,
+    '',
+    '### 👥 Top developers',
+    '',
+    ...leaderboard(FILE, 'developers', top(rankings, 'developers', 10)),
+    `<sub>${link(GLOBAL.developers, 'Top 100 →')}</sub>`,
+    '',
+    '### 🔥 Top contributors',
+    '',
+    ...leaderboard(FILE, 'contributors', top(rankings, 'contributors', 10)),
+    `<sub>${link(GLOBAL.contributors, 'Top 100 →')} &nbsp;·&nbsp; ${link(GLOBAL.contributorsByPullRequests, 'by pull requests')} &nbsp;·&nbsp; ${link(GLOBAL.contributorsByReviews, 'by code reviews')}</sub>`,
+    '',
+    '### 🌐 Leading countries',
+    '',
+    `<sub>Combined metric of each country’s top ${SCORE_DEPTH} entries per ranking. Sort the full scoreboard by ${link(GLOBAL.countries.repositories, '★ stars')}, ${link(GLOBAL.countries.developers, '👥 followers')} or ${link(GLOBAL.countries.contributors, '🔥 contributions')}.</sub>`,
+    '',
+    '| # | Country | ★ Stars | 👥 Followers | 🔥 Contributions |',
+    '| --: | :-- | --: | --: | --: |',
+    ...popular.slice(0, 10).map((item, index) => `| ${medal(index + 1)} | ${countryLink(FILE, 'repositories', item.country)} | **${compactNumber(item.score)}** | ${MODES.slice(1).map((mode) => {
+      const score = countryScore(mode, rankings[mode].get(item.country.code));
+      return score ? compactNumber(score) : '—';
+    }).join(' | ')} |`),
+    '',
+  );
+  return lines;
 }

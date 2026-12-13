@@ -4,39 +4,42 @@
 
 # 🇬🇭 Ghana
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/ghana.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/ghana.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br>Developers<br><sub>🟡 551</sub></a> | <a href="./contributors/ghana.md">🔥<br>Contributors<br><sub>🟡 148</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GH.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 13k | JavaScript | 10 Dec 2026 | <a href="../data/GH.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/emonney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emonney/QuickApp"><b>emonney/QuickApp</b></a><br><sub>AI-ready reference architecture for Angular / ASP.NET Core projects. A hardened foundation with secure authentication,…</sub></td>
 <td align="right"><b>1,352</b></td>
 <td align="right">619</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/kossisoroyce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kossisoroyce/timber"><b>kossisoroyce/timber</b></a><br><sub>Ollama for classical ML models. AOT compiler that turns XGBoost, LightGBM, scikit-learn, CatBoost &amp; ONNX models into na…</sub></td>
 <td align="right"><b>693</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/akornor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akornor/playlistor"><b>akornor/playlistor</b></a><br><sub>🎶Apple Music ↔️ Spotify playlist convertor.</sub></td>
 <td align="right"><b>675</b></td>
 <td align="right">50</td>
@@ -724,6 +727,33 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>17 languages</b> — led by JavaScript (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 18 | ████████ | 1.5k | #16 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
+| TypeScript | 14 | ██████▎ | 2.4k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
+| Dart | 11 | ████▉ | 2.0k | #4 <a href="https://github.com/blackmann/story_view">blackmann/story&#95;view</a> |
+| Python | 9 | ████ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
+| No language detected | 8 | ███▌ | 750 | #12 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
+| PHP | 7 | ███▏ | 1.2k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
+| Java | 7 | ███▏ | 747 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
+| C# | 7 | ███▏ | 239 | #31 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
+| C++ | 3 | █▍ | 384 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
+| Go | 3 | █▍ | 268 | #28 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
+| HTML | 3 | █▍ | 183 | #35 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
+| CSS | 3 | █▍ | 153 | #42 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
+| Jupyter Notebook | 3 | █▍ | 124 | #38 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
+| Lua | 1 | ▌ | 248 | #13 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
+| Rust | 1 | ▌ | 96 | #46 <a href="https://github.com/1mrnewton/cutlass">1mrnewton/cutlass</a> |
+| Shell | 1 | ▌ | 90 | #50 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
+| Svelte | 1 | ▌ | 11 | #77 <a href="https://github.com/topboyasante/omni">topboyasante/omni</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +766,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./germany.md">← 🇩🇪 Germany</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./gibraltar.md">🇬🇮 Gibraltar →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

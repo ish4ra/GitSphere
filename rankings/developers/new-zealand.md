@@ -4,39 +4,42 @@
 
 # 🇳🇿 New Zealand
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-<sub><a href="../new-zealand.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/new-zealand.md">Top Contributors</a></sub>
+| <a href="../new-zealand.md">⭐<br>Repositories<br><sub>🟢 100</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br>Contributors<br><sub>🟡 145</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **1,000** | 06 Dec 2026 | <a href="../../data/developers/NZ.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **1,000** | 155k | 06 Dec 2026 | <a href="../../data/developers/NZ.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/ageron"><img src="https://avatars.githubusercontent.com/u/76661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ageron"><b>Aurélien Geron</b></a><br><sub>&#64;ageron</sub></td>
 <td align="right"><b>18,073</b></td>
 <td align="right">111</td>
 <td><sub>Auckland</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/ChenYilong"><img src="https://avatars.githubusercontent.com/u/2911921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChenYilong"><b>ChenYilong</b></a><br><sub>&#64;ChenYilong</sub></td>
 <td align="right"><b>8,565</b></td>
 <td align="right">37</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/dominictarr"><img src="https://avatars.githubusercontent.com/u/259374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dominictarr"><b>Dominic Tarr</b></a><br><sub>&#64;dominictarr</sub></td>
 <td align="right"><b>3,710</b></td>
 <td align="right">893</td>
@@ -721,6308 +724,966 @@
 <td align="right">101</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/cyplx"><img src="https://avatars.githubusercontent.com/u/86808954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyplx"><b>cyplx</b></a><br><sub>&#64;cyplx</sub></td>
-<td align="right"><b>280</b></td>
-<td align="right">9</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/PlagueHO"><img src="https://avatars.githubusercontent.com/u/7589164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PlagueHO"><b>Daniel Scott-Raynsford</b></a><br><sub>&#64;PlagueHO</sub></td>
-<td align="right"><b>277</b></td>
-<td align="right">131</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/Windos"><img src="https://avatars.githubusercontent.com/u/6955786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Windos"><b>Josh King</b></a><br><sub>&#64;Windos</sub></td>
-<td align="right"><b>275</b></td>
-<td align="right">62</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/schell"><img src="https://avatars.githubusercontent.com/u/24942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schell"><b>Schell Carl Scivally</b></a><br><sub>&#64;schell</sub></td>
-<td align="right"><b>271</b></td>
-<td align="right">266</td>
-<td><sub>Nelson, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/chelseafarley"><img src="https://avatars.githubusercontent.com/u/2008152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chelseafarley"><b>Chelsea Farley</b></a><br><sub>&#64;chelseafarley</sub></td>
-<td align="right"><b>263</b></td>
-<td align="right">158</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/ChanMeng666"><img src="https://avatars.githubusercontent.com/u/150320866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChanMeng666"><b>Chan Meng</b></a><br><sub>&#64;ChanMeng666</sub></td>
-<td align="right"><b>261</b></td>
-<td align="right">89</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/MohamedHNoor"><img src="https://avatars.githubusercontent.com/u/97671133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedHNoor"><b>Mohamed Noor</b></a><br><sub>&#64;MohamedHNoor</sub></td>
-<td align="right"><b>253</b></td>
-<td align="right">136</td>
-<td><sub>Wellington New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/rocallahan"><img src="https://avatars.githubusercontent.com/u/296135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rocallahan"><b>Robert O&#39;Callahan</b></a><br><sub>&#64;rocallahan</sub></td>
-<td align="right"><b>251</b></td>
-<td align="right">33</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/dreamineering"><img src="https://avatars.githubusercontent.com/u/668167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreamineering"><b>howzus</b></a><br><sub>&#64;dreamineering</sub></td>
-<td align="right"><b>248</b></td>
-<td align="right">111</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/dylanmckay"><img src="https://avatars.githubusercontent.com/u/7722159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dylanmckay"><b>Dylan McKay</b></a><br><sub>&#64;dylanmckay</sub></td>
-<td align="right"><b>248</b></td>
-<td align="right">102</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/ur5us"><img src="https://avatars.githubusercontent.com/u/453776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ur5us"><b>Juri Hahn</b></a><br><sub>&#64;ur5us</sub></td>
-<td align="right"><b>247</b></td>
-<td align="right">81</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/chandoo-org"><img src="https://avatars.githubusercontent.com/u/40683581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chandoo-org"><b>Chandoo</b></a><br><sub>&#64;chandoo-org</sub></td>
-<td align="right"><b>247</b></td>
-<td align="right">6</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/saddam213"><img src="https://avatars.githubusercontent.com/u/4353684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saddam213"><b>Adam Clark</b></a><br><sub>&#64;saddam213</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">12</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/brendanhay"><img src="https://avatars.githubusercontent.com/u/4493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brendanhay"><b>Brendan Hay</b></a><br><sub>&#64;brendanhay</sub></td>
-<td align="right"><b>243</b></td>
-<td align="right">67</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/nataliapanferova"><img src="https://avatars.githubusercontent.com/u/15342922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nataliapanferova"><b>Natalia Panferova</b></a><br><sub>&#64;nataliapanferova</sub></td>
-<td align="right"><b>243</b></td>
-<td align="right">7</td>
-<td><sub>Alexandra, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/sebastien"><img src="https://avatars.githubusercontent.com/u/14598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastien"><b>Sébastien Pierre</b></a><br><sub>&#64;sebastien</sub></td>
-<td align="right"><b>241</b></td>
-<td align="right">116</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/drminnaar"><img src="https://avatars.githubusercontent.com/u/33935506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drminnaar"><b>Douglas Minnaar</b></a><br><sub>&#64;drminnaar</sub></td>
-<td align="right"><b>228</b></td>
-<td align="right">42</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/kesara"><img src="https://avatars.githubusercontent.com/u/1027692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kesara"><b>Kesara Rathnayake</b></a><br><sub>&#64;kesara</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">140</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/jeremycook123"><img src="https://avatars.githubusercontent.com/u/534321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeremycook123"><b>Jeremy Cook</b></a><br><sub>&#64;jeremycook123</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">124</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/bitshifter"><img src="https://avatars.githubusercontent.com/u/135700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bitshifter"><b>Cameron Hart</b></a><br><sub>&#64;bitshifter</sub></td>
-<td align="right"><b>224</b></td>
-<td align="right">48</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">121</td>
-<td><a href="https://github.com/CyberFlameGO"><img src="https://avatars.githubusercontent.com/u/24910512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberFlameGO"><b>CyberFlame</b></a><br><sub>&#64;CyberFlameGO</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">10,441</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">122</td>
-<td><a href="https://github.com/chrisforbes"><img src="https://avatars.githubusercontent.com/u/128877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisforbes"><b>Chris Forbes</b></a><br><sub>&#64;chrisforbes</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">83</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/layerssss"><img src="https://avatars.githubusercontent.com/u/1559832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/layerssss"><b>Michael Yin</b></a><br><sub>&#64;layerssss</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">128</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/ablaom"><img src="https://avatars.githubusercontent.com/u/30517088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ablaom"><b>Anthony Blaom, PhD</b></a><br><sub>&#64;ablaom</sub></td>
-<td align="right"><b>220</b></td>
-<td align="right">97</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/ShinChven"><img src="https://avatars.githubusercontent.com/u/3351486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShinChven"><b>ShinChven ✨</b></a><br><sub>&#64;ShinChven</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">216</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/benjamincburns"><img src="https://avatars.githubusercontent.com/u/803016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benjamincburns"><b>Ben Burns</b></a><br><sub>&#64;benjamincburns</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">107</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">127</td>
-<td><a href="https://github.com/hardbyte"><img src="https://avatars.githubusercontent.com/u/855189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hardbyte"><b>Brian Thorne</b></a><br><sub>&#64;hardbyte</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">105</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/denandz"><img src="https://avatars.githubusercontent.com/u/5291556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denandz"><b>DoI</b></a><br><sub>&#64;denandz</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">31</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">129</td>
-<td><a href="https://github.com/EionRobb"><img src="https://avatars.githubusercontent.com/u/1063865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EionRobb"><b>Eion Robb</b></a><br><sub>&#64;EionRobb</sub></td>
-<td align="right"><b>217</b></td>
-<td align="right">141</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">130</td>
-<td><a href="https://github.com/nglthu"><img src="https://avatars.githubusercontent.com/u/10757059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nglthu"><b>Le Thu Nguyen</b></a><br><sub>&#64;nglthu</sub></td>
-<td align="right"><b>214</b></td>
-<td align="right">167</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/axllent"><img src="https://avatars.githubusercontent.com/u/1463435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axllent"><b>Ralph Slooten</b></a><br><sub>&#64;axllent</sub></td>
-<td align="right"><b>214</b></td>
-<td align="right">71</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">132</td>
-<td><a href="https://github.com/don-smith"><img src="https://avatars.githubusercontent.com/u/228761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/don-smith"><b>Don Smith</b></a><br><sub>&#64;don-smith</sub></td>
-<td align="right"><b>213</b></td>
-<td align="right">157</td>
-<td><sub>Tākaka, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">133</td>
-<td><a href="https://github.com/eyeplum"><img src="https://avatars.githubusercontent.com/u/988437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eyeplum"><b>Yan Li</b></a><br><sub>&#64;eyeplum</sub></td>
-<td align="right"><b>212</b></td>
-<td align="right">40</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">134</td>
-<td><a href="https://github.com/Taiko2k"><img src="https://avatars.githubusercontent.com/u/17271572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taiko2k"><b>James</b></a><br><sub>&#64;Taiko2k</sub></td>
-<td align="right"><b>211</b></td>
-<td align="right">16</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">135</td>
-<td><a href="https://github.com/Zaneham"><img src="https://avatars.githubusercontent.com/u/222171382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zaneham"><b>Zane Hambly</b></a><br><sub>&#64;Zaneham</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">110</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">136</td>
-<td><a href="https://github.com/chilts"><img src="https://avatars.githubusercontent.com/u/3048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chilts"><b>Andrew Chilton</b></a><br><sub>&#64;chilts</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">224</td>
-<td><sub>Palmerston North, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">137</td>
-<td><a href="https://github.com/ElementZoom"><img src="https://avatars.githubusercontent.com/u/68408920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElementZoom"><b>Rey</b></a><br><sub>&#64;ElementZoom</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">5</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">138</td>
-<td><a href="https://github.com/nicolasfauchereau"><img src="https://avatars.githubusercontent.com/u/2539828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicolasfauchereau"><b>Nicolas Fauchereau</b></a><br><sub>&#64;nicolasfauchereau</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">83</td>
-<td><sub>Wellington, Aotearoa (New Zealand)</sub></td>
-</tr>
-<tr>
-<td align="right">139</td>
-<td><a href="https://github.com/chuangbo"><img src="https://avatars.githubusercontent.com/u/179978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chuangbo"><b>Chuangbo Li</b></a><br><sub>&#64;chuangbo</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">41</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">140</td>
-<td><a href="https://github.com/jesselau76"><img src="https://avatars.githubusercontent.com/u/40444824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesselau76"><b>jesselau76</b></a><br><sub>&#64;jesselau76</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">75</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">141</td>
-<td><a href="https://github.com/ydnar"><img src="https://avatars.githubusercontent.com/u/34146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ydnar"><b>Randy Reddig</b></a><br><sub>&#64;ydnar</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">45</td>
-<td><sub>California and New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">142</td>
-<td><a href="https://github.com/mikedilger"><img src="https://avatars.githubusercontent.com/u/1669069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikedilger"><b>Michael Dilger</b></a><br><sub>&#64;mikedilger</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">89</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">143</td>
-<td><a href="https://github.com/gregsdennis"><img src="https://avatars.githubusercontent.com/u/2676804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gregsdennis"><b>Greg Dennis</b></a><br><sub>&#64;gregsdennis</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">47</td>
-<td><sub>Auckland, NZ, Earth, Sector ZZ9 Plural Z Alpha</sub></td>
-</tr>
-<tr>
-<td align="right">144</td>
-<td><a href="https://github.com/dm-p"><img src="https://avatars.githubusercontent.com/u/10572054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dm-p"><b>Daniel Marsh-Patrick</b></a><br><sub>&#64;dm-p</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">45</td>
-<td><sub>Canterbury, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">145</td>
-<td><a href="https://github.com/eborghi10"><img src="https://avatars.githubusercontent.com/u/3400230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eborghi10"><b>Emiliano Borghi</b></a><br><sub>&#64;eborghi10</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">138</td>
-<td><sub>Blenheim, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">146</td>
-<td><a href="https://github.com/kdenhartog"><img src="https://avatars.githubusercontent.com/u/23125059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdenhartog"><b>Kyle Den Hartog</b></a><br><sub>&#64;kdenhartog</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">108</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">147</td>
-<td><a href="https://github.com/yackermann"><img src="https://avatars.githubusercontent.com/u/1636116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yackermann"><b>Ackermann Yuriy</b></a><br><sub>&#64;yackermann</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">79</td>
-<td><sub>Aotearoa / NZ</sub></td>
-</tr>
-<tr>
-<td align="right">148</td>
-<td><a href="https://github.com/wildlyinaccurate"><img src="https://avatars.githubusercontent.com/u/794263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wildlyinaccurate"><b>Joseph Wynn</b></a><br><sub>&#64;wildlyinaccurate</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">78</td>
-<td><sub>Ōtautahi</sub></td>
-</tr>
-<tr>
-<td align="right">149</td>
-<td><a href="https://github.com/anderslanglands"><img src="https://avatars.githubusercontent.com/u/1935453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anderslanglands"><b>Anders Langlands</b></a><br><sub>&#64;anderslanglands</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">89</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">150</td>
-<td><a href="https://github.com/shadowspawn"><img src="https://avatars.githubusercontent.com/u/15719847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadowspawn"><b>John Gee</b></a><br><sub>&#64;shadowspawn</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">18</td>
-<td><sub>Dunedin, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">151</td>
-<td><a href="https://github.com/karlvr"><img src="https://avatars.githubusercontent.com/u/1086005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karlvr"><b>Karl von Randow</b></a><br><sub>&#64;karlvr</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">209</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">152</td>
-<td><a href="https://github.com/0xpourya"><img src="https://avatars.githubusercontent.com/u/13979489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xpourya"><b>Pourya</b></a><br><sub>&#64;0xpourya</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">38</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">153</td>
-<td><a href="https://github.com/bscottnz"><img src="https://avatars.githubusercontent.com/u/24649589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bscottnz"><b>Ben</b></a><br><sub>&#64;bscottnz</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">22</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">154</td>
-<td><a href="https://github.com/ivanvanderbyl"><img src="https://avatars.githubusercontent.com/u/24278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanvanderbyl"><b>Ivan Vanderbyl</b></a><br><sub>&#64;ivanvanderbyl</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">271</td>
-<td><sub>Queenstown, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">155</td>
-<td><a href="https://github.com/eggplantbren"><img src="https://avatars.githubusercontent.com/u/1578298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eggplantbren"><b>Brendon J. Brewer</b></a><br><sub>&#64;eggplantbren</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">165</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">156</td>
-<td><a href="https://github.com/aaronpearce"><img src="https://avatars.githubusercontent.com/u/422836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaronpearce"><b>Aaron Pearce</b></a><br><sub>&#64;aaronpearce</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">36</td>
-<td><sub>Rotorua, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">157</td>
-<td><a href="https://github.com/hacktheclown"><img src="https://avatars.githubusercontent.com/u/173666623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hacktheclown"><b>Hack the Clown</b></a><br><sub>&#64;hacktheclown</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">158</td>
-<td><a href="https://github.com/mwtoews"><img src="https://avatars.githubusercontent.com/u/895458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwtoews"><b>Mike Taves</b></a><br><sub>&#64;mwtoews</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">255</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">159</td>
-<td><a href="https://github.com/jeffreyhanson"><img src="https://avatars.githubusercontent.com/u/3610005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeffreyhanson"><b>Jeff Hanson</b></a><br><sub>&#64;jeffreyhanson</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">103</td>
-<td><sub>Palmerston North, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">160</td>
-<td><a href="https://github.com/wilr"><img src="https://avatars.githubusercontent.com/u/101629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilr"><b>Will Rossiter</b></a><br><sub>&#64;wilr</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">34</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">161</td>
-<td><a href="https://github.com/iforce2d"><img src="https://avatars.githubusercontent.com/u/2474537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iforce2d"><b>iforce2d</b></a><br><sub>&#64;iforce2d</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">24</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">162</td>
-<td><a href="https://github.com/neon-ninja"><img src="https://avatars.githubusercontent.com/u/3378822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neon-ninja"><b>Nick Young</b></a><br><sub>&#64;neon-ninja</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">109</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">163</td>
-<td><a href="https://github.com/MrFuFuFu"><img src="https://avatars.githubusercontent.com/u/6850766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrFuFuFu"><b>Yuan Fu</b></a><br><sub>&#64;MrFuFuFu</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">35</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">164</td>
-<td><a href="https://github.com/mtongnz"><img src="https://avatars.githubusercontent.com/u/19972940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtongnz"><b>Matt</b></a><br><sub>&#64;mtongnz</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">18</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">165</td>
-<td><a href="https://github.com/ghewgill"><img src="https://avatars.githubusercontent.com/u/17221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghewgill"><b>Greg Hewgill</b></a><br><sub>&#64;ghewgill</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">84</td>
-<td><sub>Ōtautahi, Aotearoa</sub></td>
-</tr>
-<tr>
-<td align="right">166</td>
-<td><a href="https://github.com/christophercrouzet"><img src="https://avatars.githubusercontent.com/u/1691255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christophercrouzet"><b>Christopher Crouzet</b></a><br><sub>&#64;christophercrouzet</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">19</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">167</td>
-<td><a href="https://github.com/DavePearce"><img src="https://avatars.githubusercontent.com/u/484459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavePearce"><b>David Pearce</b></a><br><sub>&#64;DavePearce</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">78</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">168</td>
-<td><a href="https://github.com/amdrew"><img src="https://avatars.githubusercontent.com/u/52581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amdrew"><b>Andrew Munro</b></a><br><sub>&#64;amdrew</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">25</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">169</td>
-<td><a href="https://github.com/phire"><img src="https://avatars.githubusercontent.com/u/138484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phire"><b>Scott Mansell</b></a><br><sub>&#64;phire</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">81</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">170</td>
-<td><a href="https://github.com/WindZZzzZZzz"><img src="https://avatars.githubusercontent.com/u/165386224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WindZZzzZZzz"><b>Leo Zhang</b></a><br><sub>&#64;WindZZzzZZzz</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">28</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">171</td>
-<td><a href="https://github.com/AndrewFarley"><img src="https://avatars.githubusercontent.com/u/470163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrewFarley"><b>Farley Farley (yes, really)</b></a><br><sub>&#64;AndrewFarley</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">105</td>
-<td><sub>New Plymouth, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">172</td>
-<td><a href="https://github.com/MinChanSike"><img src="https://avatars.githubusercontent.com/u/2868221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MinChanSike"><b>MinChanSike</b></a><br><sub>&#64;MinChanSike</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">43</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">173</td>
-<td><a href="https://github.com/AmeerBamigbayan"><img src="https://avatars.githubusercontent.com/u/76779409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmeerBamigbayan"><b>Ameer&#95;105</b></a><br><sub>&#64;AmeerBamigbayan</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">62</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">174</td>
-<td><a href="https://github.com/yo-WASSUP"><img src="https://avatars.githubusercontent.com/u/52742733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yo-WASSUP"><b>Spike Don</b></a><br><sub>&#64;yo-WASSUP</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">24</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">175</td>
-<td><a href="https://github.com/jchanvfx"><img src="https://avatars.githubusercontent.com/u/7546915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jchanvfx"><b>Johnny Chan</b></a><br><sub>&#64;jchanvfx</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">9</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">176</td>
-<td><a href="https://github.com/utdemir"><img src="https://avatars.githubusercontent.com/u/928084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utdemir"><b>Utku Demir</b></a><br><sub>&#64;utdemir</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">102</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">177</td>
-<td><a href="https://github.com/faceleg"><img src="https://avatars.githubusercontent.com/u/1000759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faceleg"><b>Michael Robinson</b></a><br><sub>&#64;faceleg</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">249</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">178</td>
-<td><a href="https://github.com/baptiste"><img src="https://avatars.githubusercontent.com/u/18970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baptiste"><b>baptiste</b></a><br><sub>&#64;baptiste</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">109</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">179</td>
-<td><a href="https://github.com/imsoroban"><img src="https://avatars.githubusercontent.com/u/247510551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imsoroban"><b>Kaylyn</b></a><br><sub>&#64;imsoroban</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">16</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">180</td>
-<td><a href="https://github.com/artisdom"><img src="https://avatars.githubusercontent.com/u/100931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artisdom"><b>Ted Feng</b></a><br><sub>&#64;artisdom</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">2,532</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">181</td>
-<td><a href="https://github.com/todofixthis"><img src="https://avatars.githubusercontent.com/u/202040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/todofixthis"><b>Phoenix</b></a><br><sub>&#64;todofixthis</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">31</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">182</td>
-<td><a href="https://github.com/yanxiaodi"><img src="https://avatars.githubusercontent.com/u/3395915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yanxiaodi"><b>Xiaodi Yan</b></a><br><sub>&#64;yanxiaodi</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">94</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">183</td>
-<td><a href="https://github.com/mattreecebentley"><img src="https://avatars.githubusercontent.com/u/4833954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattreecebentley"><b>Matt Bentley</b></a><br><sub>&#64;mattreecebentley</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">17</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">184</td>
-<td><a href="https://github.com/ENDESGA"><img src="https://avatars.githubusercontent.com/u/38831818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ENDESGA"><b>ENDESGA</b></a><br><sub>&#64;ENDESGA</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">5</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">185</td>
-<td><a href="https://github.com/Vaei"><img src="https://avatars.githubusercontent.com/u/7063500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vaei"><b>Jared Taylor</b></a><br><sub>&#64;Vaei</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">81</td>
-<td><sub>Orewa, Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">186</td>
-<td><a href="https://github.com/danmarsden"><img src="https://avatars.githubusercontent.com/u/362798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danmarsden"><b>Dan Marsden</b></a><br><sub>&#64;danmarsden</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">102</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">187</td>
-<td><a href="https://github.com/sirselim"><img src="https://avatars.githubusercontent.com/u/5932864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirselim"><b>Miles</b></a><br><sub>&#64;sirselim</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">57</td>
-<td><sub>Taranaki, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">188</td>
-<td><a href="https://github.com/snikch"><img src="https://avatars.githubusercontent.com/u/115958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snikch"><b>Mal Curtis</b></a><br><sub>&#64;snikch</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">165</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">189</td>
-<td><a href="https://github.com/jsdecena"><img src="https://avatars.githubusercontent.com/u/2285625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsdecena"><b>Jeff Decena</b></a><br><sub>&#64;jsdecena</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">107</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">190</td>
-<td><a href="https://github.com/chillu"><img src="https://avatars.githubusercontent.com/u/111025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chillu"><b>Ingo Schommer</b></a><br><sub>&#64;chillu</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">45</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">191</td>
-<td><a href="https://github.com/RedCMD"><img src="https://avatars.githubusercontent.com/u/33529441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedCMD"><b>RedCMD</b></a><br><sub>&#64;RedCMD</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">37</td>
-<td><sub>NZ</sub></td>
-</tr>
-<tr>
-<td align="right">192</td>
-<td><a href="https://github.com/scissorsneedfoodtoo"><img src="https://avatars.githubusercontent.com/u/2051070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scissorsneedfoodtoo"><b>Kristofer Koishigawa</b></a><br><sub>&#64;scissorsneedfoodtoo</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">145</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">193</td>
-<td><a href="https://github.com/sminnee"><img src="https://avatars.githubusercontent.com/u/59968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sminnee"><b>Sam Minnée</b></a><br><sub>&#64;sminnee</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">165</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">194</td>
-<td><a href="https://github.com/jmarshall"><img src="https://avatars.githubusercontent.com/u/70921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmarshall"><b>John Marshall</b></a><br><sub>&#64;jmarshall</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">65</td>
-<td><sub>Wānaka, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">195</td>
-<td><a href="https://github.com/cursive-ghost"><img src="https://avatars.githubusercontent.com/u/5589171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cursive-ghost"><b>Colin Fleming</b></a><br><sub>&#64;cursive-ghost</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">38</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">196</td>
-<td><a href="https://github.com/tiehuis"><img src="https://avatars.githubusercontent.com/u/4605603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiehuis"><b>Marc Tiehuis</b></a><br><sub>&#64;tiehuis</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">84</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">197</td>
-<td><a href="https://github.com/SamJoan"><img src="https://avatars.githubusercontent.com/u/152786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamJoan"><b>Sam Joan Roque-Worcel</b></a><br><sub>&#64;SamJoan</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">72</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">198</td>
-<td><a href="https://github.com/ttom795"><img src="https://avatars.githubusercontent.com/u/69662271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttom795"><b>Toby Tomkinson</b></a><br><sub>&#64;ttom795</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">21</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">199</td>
-<td><a href="https://github.com/ThorstenBux"><img src="https://avatars.githubusercontent.com/u/16772796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThorstenBux"><b>Thorsten Bux</b></a><br><sub>&#64;ThorstenBux</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">108</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">200</td>
-<td><a href="https://github.com/cky"><img src="https://avatars.githubusercontent.com/u/42980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cky"><b>C. K. Young</b></a><br><sub>&#64;cky</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">23</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">201</td>
-<td><a href="https://github.com/rjocoleman"><img src="https://avatars.githubusercontent.com/u/154176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rjocoleman"><b>Robert Coleman</b></a><br><sub>&#64;rjocoleman</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">304</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">202</td>
-<td><a href="https://github.com/seanjsong"><img src="https://avatars.githubusercontent.com/u/229229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seanjsong"><b>Sean Song</b></a><br><sub>&#64;seanjsong</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">30</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">203</td>
-<td><a href="https://github.com/Porges"><img src="https://avatars.githubusercontent.com/u/12575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Porges"><b>George Pollard</b></a><br><sub>&#64;Porges</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">153</td>
-<td><sub>Auckland, Aotearoa &#91;New Zealand&#93;</sub></td>
-</tr>
-<tr>
-<td align="right">204</td>
-<td><a href="https://github.com/cloudrac3r"><img src="https://avatars.githubusercontent.com/u/28467304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cloudrac3r"><b>Cadence Ember</b></a><br><sub>&#64;cloudrac3r</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">116</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">205</td>
-<td><a href="https://github.com/rbygrave"><img src="https://avatars.githubusercontent.com/u/208973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbygrave"><b>Rob Bygrave</b></a><br><sub>&#64;rbygrave</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">48</td>
-<td><sub>Aotearoa New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">206</td>
-<td><a href="https://github.com/olesiaMartushkanova"><img src="https://avatars.githubusercontent.com/u/48032815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olesiaMartushkanova"><b>Olesia</b></a><br><sub>&#64;olesiaMartushkanova</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">15</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">207</td>
-<td><a href="https://github.com/deividfortuna"><img src="https://avatars.githubusercontent.com/u/2691587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deividfortuna"><b>Deivid Fortuna</b></a><br><sub>&#64;deividfortuna</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">31</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">208</td>
-<td><a href="https://github.com/ringerc"><img src="https://avatars.githubusercontent.com/u/274337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ringerc"><b>Craig Ringer</b></a><br><sub>&#64;ringerc</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">126</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">209</td>
-<td><a href="https://github.com/hengzhe-zhang"><img src="https://avatars.githubusercontent.com/u/18747119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hengzhe-zhang"><b>Hengzhe Zhang</b></a><br><sub>&#64;hengzhe-zhang</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">77</td>
-<td><sub>New-Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">210</td>
-<td><a href="https://github.com/SeanCassiere"><img src="https://avatars.githubusercontent.com/u/33615041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeanCassiere"><b>Sean Cassiere</b></a><br><sub>&#64;SeanCassiere</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">40</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">211</td>
-<td><a href="https://github.com/igorcosta"><img src="https://avatars.githubusercontent.com/u/1169752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorcosta"><b>Igor Costa</b></a><br><sub>&#64;igorcosta</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">364</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">212</td>
-<td><a href="https://github.com/mullikine"><img src="https://avatars.githubusercontent.com/u/1020987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mullikine"><b>Shane Mulligan</b></a><br><sub>&#64;mullikine</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">0</td>
-<td><sub>Dunedin, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">213</td>
-<td><a href="https://github.com/pigeonhands"><img src="https://avatars.githubusercontent.com/u/7800766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pigeonhands"><b>Sam</b></a><br><sub>&#64;pigeonhands</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">54</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">214</td>
-<td><a href="https://github.com/lee101"><img src="https://avatars.githubusercontent.com/u/2122616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lee101"><b>Lee Penkman</b></a><br><sub>&#64;lee101</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">793</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">215</td>
-<td><a href="https://github.com/craSH"><img src="https://avatars.githubusercontent.com/u/127512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craSH"><b>Ian Gallagher</b></a><br><sub>&#64;craSH</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">66</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">216</td>
-<td><a href="https://github.com/philip-lamb"><img src="https://avatars.githubusercontent.com/u/5752887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philip-lamb"><b>Philip Lamb</b></a><br><sub>&#64;philip-lamb</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">22</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">217</td>
-<td><a href="https://github.com/tbotnz"><img src="https://avatars.githubusercontent.com/u/23552972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tbotnz"><b>tbotnz</b></a><br><sub>&#64;tbotnz</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">85</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">218</td>
-<td><a href="https://github.com/simonswain"><img src="https://avatars.githubusercontent.com/u/2321421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonswain"><b>Simon Swain</b></a><br><sub>&#64;simonswain</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">43</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">219</td>
-<td><a href="https://github.com/ultraq"><img src="https://avatars.githubusercontent.com/u/1686920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ultraq"><b>Emanuel Rabina</b></a><br><sub>&#64;ultraq</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">65</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">220</td>
-<td><a href="https://github.com/crazytonyli"><img src="https://avatars.githubusercontent.com/u/1101828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crazytonyli"><b>Tony Li</b></a><br><sub>&#64;crazytonyli</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">37</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">221</td>
-<td><a href="https://github.com/acrmp"><img src="https://avatars.githubusercontent.com/u/444264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acrmp"><b>Andrew Crump</b></a><br><sub>&#64;acrmp</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">23</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">222</td>
-<td><a href="https://github.com/abnegate"><img src="https://avatars.githubusercontent.com/u/5857008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abnegate"><b>Jake Barnby</b></a><br><sub>&#64;abnegate</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">99</td>
-<td><sub>Tauranga, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">223</td>
-<td><a href="https://github.com/scottmckendry"><img src="https://avatars.githubusercontent.com/u/39483124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scottmckendry"><b>Scott McKendry</b></a><br><sub>&#64;scottmckendry</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">81</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">224</td>
-<td><a href="https://github.com/sanjay900"><img src="https://avatars.githubusercontent.com/u/1862720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjay900"><b>Sanjay Govind</b></a><br><sub>&#64;sanjay900</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">217</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">225</td>
-<td><a href="https://github.com/dwinter"><img src="https://avatars.githubusercontent.com/u/103573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwinter"><b>David Winter</b></a><br><sub>&#64;dwinter</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">72</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">226</td>
-<td><a href="https://github.com/hadynz"><img src="https://avatars.githubusercontent.com/u/315585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hadynz"><b>Hady Osman</b></a><br><sub>&#64;hadynz</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">67</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">227</td>
-<td><a href="https://github.com/robertdkirkby"><img src="https://avatars.githubusercontent.com/u/6177968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertdkirkby"><b>Robert Kirkby</b></a><br><sub>&#64;robertdkirkby</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">48</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">228</td>
-<td><a href="https://github.com/hustKiwi"><img src="https://avatars.githubusercontent.com/u/123074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hustKiwi"><b>Nick Qi</b></a><br><sub>&#64;hustKiwi</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">41</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">229</td>
-<td><a href="https://github.com/ss23"><img src="https://avatars.githubusercontent.com/u/191510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ss23"><b>☃ Stephen Shkardoon ☃</b></a><br><sub>&#64;ss23</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">87</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">230</td>
-<td><a href="https://github.com/ICWallis"><img src="https://avatars.githubusercontent.com/u/40555331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ICWallis"><b>Irene Wallis</b></a><br><sub>&#64;ICWallis</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">24</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">231</td>
-<td><a href="https://github.com/shiv19"><img src="https://avatars.githubusercontent.com/u/9407019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiv19"><b>Shiva Prasad</b></a><br><sub>&#64;shiv19</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">151</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">232</td>
-<td><a href="https://github.com/jerrypnz"><img src="https://avatars.githubusercontent.com/u/292028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerrypnz"><b>Jerry Peng</b></a><br><sub>&#64;jerrypnz</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">53</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">233</td>
-<td><a href="https://github.com/BobyMCbobs"><img src="https://avatars.githubusercontent.com/u/8588826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BobyMCbobs"><b>Caleb Woodbine</b></a><br><sub>&#64;BobyMCbobs</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">124</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">234</td>
-<td><a href="https://github.com/chasm"><img src="https://avatars.githubusercontent.com/u/29755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chasm"><b>Charles F. Munat</b></a><br><sub>&#64;chasm</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">235</td>
-<td><a href="https://github.com/alexcheng1982"><img src="https://avatars.githubusercontent.com/u/1171472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexcheng1982"><b>Fu Cheng</b></a><br><sub>&#64;alexcheng1982</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">97</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">236</td>
-<td><a href="https://github.com/AlgorithmicPV"><img src="https://avatars.githubusercontent.com/u/158988533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlgorithmicPV"><b>Pasindu Vidunitha</b></a><br><sub>&#64;AlgorithmicPV</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">7</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">237</td>
-<td><a href="https://github.com/gardner"><img src="https://avatars.githubusercontent.com/u/787026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gardner"><b>Gardner Bickford</b></a><br><sub>&#64;gardner</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">430</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">238</td>
-<td><a href="https://github.com/fujin"><img src="https://avatars.githubusercontent.com/u/6873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fujin"><b>AJ Christensen</b></a><br><sub>&#64;fujin</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">143</td>
-<td><sub>Rotorua, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">239</td>
-<td><a href="https://github.com/369gtech"><img src="https://avatars.githubusercontent.com/u/73673561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/369gtech"><b>Steven Mcleod</b></a><br><sub>&#64;369gtech</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">122</td>
-<td><sub>Hamilton, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">240</td>
-<td><a href="https://github.com/azriel91"><img src="https://avatars.githubusercontent.com/u/2993230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azriel91"><b>Azriel Hoh</b></a><br><sub>&#64;azriel91</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">223</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">241</td>
-<td><a href="https://github.com/marcus-crane"><img src="https://avatars.githubusercontent.com/u/14816406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcus-crane"><b>Marcus Crane</b></a><br><sub>&#64;marcus-crane</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">170</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">242</td>
-<td><a href="https://github.com/taslim-a-hussain"><img src="https://avatars.githubusercontent.com/u/44105360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taslim-a-hussain"><b>Taslim A Hussain</b></a><br><sub>&#64;taslim-a-hussain</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">89</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">243</td>
-<td><a href="https://github.com/LIV2"><img src="https://avatars.githubusercontent.com/u/955874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LIV2"><b>Matt Harlum</b></a><br><sub>&#64;LIV2</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">74</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">244</td>
-<td><a href="https://github.com/pietgeursen"><img src="https://avatars.githubusercontent.com/u/10556538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pietgeursen"><b>Piet Geursen</b></a><br><sub>&#64;pietgeursen</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">179</td>
-<td><sub>Wellington NZ</sub></td>
-</tr>
-<tr>
-<td align="right">245</td>
-<td><a href="https://github.com/chrisbarrett"><img src="https://avatars.githubusercontent.com/u/836504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisbarrett"><b>Chris Barrett</b></a><br><sub>&#64;chrisbarrett</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">69</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">246</td>
-<td><a href="https://github.com/Anigulig"><img src="https://avatars.githubusercontent.com/u/65026933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anigulig"><b>Anigulig</b></a><br><sub>&#64;Anigulig</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">22</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">247</td>
-<td><a href="https://github.com/chopfitzroy"><img src="https://avatars.githubusercontent.com/u/2978850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chopfitzroy"><b>Otis Sutton</b></a><br><sub>&#64;chopfitzroy</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">97</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">248</td>
-<td><a href="https://github.com/richardschneider"><img src="https://avatars.githubusercontent.com/u/631061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richardschneider"><b>Richard Schneider</b></a><br><sub>&#64;richardschneider</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">92</td>
-<td><sub>Alive and well in Whangaroa Harbour, The Far No…</sub></td>
-</tr>
-<tr>
-<td align="right">249</td>
-<td><a href="https://github.com/sunhuachuang"><img src="https://avatars.githubusercontent.com/u/12514343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunhuachuang"><b>Neo Sun</b></a><br><sub>&#64;sunhuachuang</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">83</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">250</td>
-<td><a href="https://github.com/alangrainger"><img src="https://avatars.githubusercontent.com/u/16197738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alangrainger"><b>Alan Grainger</b></a><br><sub>&#64;alangrainger</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">38</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">251</td>
-<td><a href="https://github.com/artemnovitckii"><img src="https://avatars.githubusercontent.com/u/52527600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artemnovitckii"><b>Artem Novitckii</b></a><br><sub>&#64;artemnovitckii</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">32</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">252</td>
-<td><a href="https://github.com/robert-ancell"><img src="https://avatars.githubusercontent.com/u/126560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robert-ancell"><b>Robert Ancell</b></a><br><sub>&#64;robert-ancell</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">164</td>
-<td><sub>Napier, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">253</td>
-<td><a href="https://github.com/hamishmack"><img src="https://avatars.githubusercontent.com/u/620450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamishmack"><b>Hamish Mackenzie</b></a><br><sub>&#64;hamishmack</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">146</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">254</td>
-<td><a href="https://github.com/kaarthik108"><img src="https://avatars.githubusercontent.com/u/53030784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaarthik108"><b>Kaarthik Andavar</b></a><br><sub>&#64;kaarthik108</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">47</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">255</td>
-<td><a href="https://github.com/golxzn"><img src="https://avatars.githubusercontent.com/u/42336163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/golxzn"><b>Ruslan Golovinskii</b></a><br><sub>&#64;golxzn</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">40</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">256</td>
-<td><a href="https://github.com/fracpete"><img src="https://avatars.githubusercontent.com/u/1026180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fracpete"><b>Peter Reutemann</b></a><br><sub>&#64;fracpete</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">164</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">257</td>
-<td><a href="https://github.com/felixSchl"><img src="https://avatars.githubusercontent.com/u/2703310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixSchl"><b>Felix Schlitter</b></a><br><sub>&#64;felixSchl</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">163</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">258</td>
-<td><a href="https://github.com/edsrzf"><img src="https://avatars.githubusercontent.com/u/369904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edsrzf"><b>Evan Shaw</b></a><br><sub>&#64;edsrzf</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">77</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">259</td>
-<td><a href="https://github.com/hishnash"><img src="https://avatars.githubusercontent.com/u/838127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hishnash"><b>Matthaus Woolard</b></a><br><sub>&#64;hishnash</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">63</td>
-<td><sub>Alexandra, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">260</td>
-<td><a href="https://github.com/dlbeer"><img src="https://avatars.githubusercontent.com/u/1704462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dlbeer"><b>Daniel Beer</b></a><br><sub>&#64;dlbeer</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">18</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">261</td>
-<td><a href="https://github.com/sinnovah"><img src="https://avatars.githubusercontent.com/u/85276154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinnovah"><b>sinnovah</b></a><br><sub>&#64;sinnovah</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">2</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">262</td>
-<td><a href="https://github.com/olitreadwell"><img src="https://avatars.githubusercontent.com/u/3107864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olitreadwell"><b>Oli Treadwell (he/him)</b></a><br><sub>&#64;olitreadwell</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">323</td>
-<td><sub>Te Whanganui-a-Tara Wellington, Aotearoa New Ze…</sub></td>
-</tr>
-<tr>
-<td align="right">263</td>
-<td><a href="https://github.com/talios"><img src="https://avatars.githubusercontent.com/u/19093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/talios"><b>Mark Derricutt</b></a><br><sub>&#64;talios</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">103</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">264</td>
-<td><a href="https://github.com/lucassaldanha"><img src="https://avatars.githubusercontent.com/u/1766440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucassaldanha"><b>Lucas Saldanha</b></a><br><sub>&#64;lucassaldanha</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">102</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">265</td>
-<td><a href="https://github.com/ryanmaxwell"><img src="https://avatars.githubusercontent.com/u/718440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryanmaxwell"><b>Ryan Maxwell</b></a><br><sub>&#64;ryanmaxwell</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">61</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">266</td>
-<td><a href="https://github.com/iamjono"><img src="https://avatars.githubusercontent.com/u/3789179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamjono"><b>Jonathan Guthrie</b></a><br><sub>&#64;iamjono</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">74</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">267</td>
-<td><a href="https://github.com/Slackermanz"><img src="https://avatars.githubusercontent.com/u/67849878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Slackermanz"><b>Slackermanz</b></a><br><sub>&#64;Slackermanz</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">268</td>
-<td><a href="https://github.com/astubbs"><img src="https://avatars.githubusercontent.com/u/3414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astubbs"><b>Antony Stubbs</b></a><br><sub>&#64;astubbs</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">87</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">269</td>
-<td><a href="https://github.com/Kevnz"><img src="https://avatars.githubusercontent.com/u/62547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kevnz"><b>Kevin Isom</b></a><br><sub>&#64;Kevnz</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">779</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">270</td>
-<td><a href="https://github.com/richdougherty"><img src="https://avatars.githubusercontent.com/u/14750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richdougherty"><b>Rich Dougherty</b></a><br><sub>&#64;richdougherty</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">130</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">271</td>
-<td><a href="https://github.com/eileenmcnaughton"><img src="https://avatars.githubusercontent.com/u/336308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eileenmcnaughton"><b>Eileen McNaughton</b></a><br><sub>&#64;eileenmcnaughton</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">251</td>
-<td><sub>Whangarei</sub></td>
-</tr>
-<tr>
-<td align="right">272</td>
-<td><a href="https://github.com/lukesUbuntu"><img src="https://avatars.githubusercontent.com/u/6184757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukesUbuntu"><b>Luke Hardiman</b></a><br><sub>&#64;lukesUbuntu</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">63</td>
-<td><sub>Palmerston North</sub></td>
-</tr>
-<tr>
-<td align="right">273</td>
-<td><a href="https://github.com/aschroder"><img src="https://avatars.githubusercontent.com/u/387235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aschroder"><b>Ashley Schroder</b></a><br><sub>&#64;aschroder</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">18</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">274</td>
-<td><a href="https://github.com/ilovemycomputr"><img src="https://avatars.githubusercontent.com/u/157584374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilovemycomputr"><b>ilovemycomputr</b></a><br><sub>&#64;ilovemycomputr</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">2</td>
-<td><sub>🇳🇿</sub></td>
-</tr>
-<tr>
-<td align="right">275</td>
-<td><a href="https://github.com/flukejones"><img src="https://avatars.githubusercontent.com/u/2015870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flukejones"><b>Luke Jones</b></a><br><sub>&#64;flukejones</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">127</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">276</td>
-<td><a href="https://github.com/nigel-sampson"><img src="https://avatars.githubusercontent.com/u/1256017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nigel-sampson"><b>Nigel Sampson</b></a><br><sub>&#64;nigel-sampson</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">32</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">277</td>
-<td><a href="https://github.com/imranismail"><img src="https://avatars.githubusercontent.com/u/6883647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imranismail"><b>Imran Ismail</b></a><br><sub>&#64;imranismail</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">135</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">278</td>
-<td><a href="https://github.com/heytrav"><img src="https://avatars.githubusercontent.com/u/64812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heytrav"><b>Travis Holton</b></a><br><sub>&#64;heytrav</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">84</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">279</td>
-<td><a href="https://github.com/Excigma"><img src="https://avatars.githubusercontent.com/u/30280397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Excigma"><b>Excigma</b></a><br><sub>&#64;Excigma</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">21</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">280</td>
-<td><a href="https://github.com/JDCRecomendable"><img src="https://avatars.githubusercontent.com/u/41513577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JDCRecomendable"><b>Jared Recomendable</b></a><br><sub>&#64;JDCRecomendable</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">40</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">281</td>
-<td><a href="https://github.com/Rowno"><img src="https://avatars.githubusercontent.com/u/605501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rowno"><b>Roland Warmerdam</b></a><br><sub>&#64;Rowno</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">24</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">282</td>
-<td><a href="https://github.com/leafypout"><img src="https://avatars.githubusercontent.com/u/29857559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leafypout"><b>Levi</b></a><br><sub>&#64;leafypout</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">11</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">283</td>
-<td><a href="https://github.com/SimonGreenhill"><img src="https://avatars.githubusercontent.com/u/220169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimonGreenhill"><b>Simon J Greenhill</b></a><br><sub>&#64;SimonGreenhill</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">103</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">284</td>
-<td><a href="https://github.com/sysr-q"><img src="https://avatars.githubusercontent.com/u/1192957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sysr-q"><b>Chris</b></a><br><sub>&#64;sysr-q</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">41</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">285</td>
-<td><a href="https://github.com/guoqiao"><img src="https://avatars.githubusercontent.com/u/1306111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guoqiao"><b>Guo Qiao</b></a><br><sub>&#64;guoqiao</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">179</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">286</td>
-<td><a href="https://github.com/ShaunLawrie"><img src="https://avatars.githubusercontent.com/u/13159458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShaunLawrie"><b>Shaun Lawrie</b></a><br><sub>&#64;ShaunLawrie</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">48</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">287</td>
-<td><a href="https://github.com/bmgjet"><img src="https://avatars.githubusercontent.com/u/50484759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmgjet"><b>bmgjet</b></a><br><sub>&#64;bmgjet</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">130</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">288</td>
-<td><a href="https://github.com/waltzaround"><img src="https://avatars.githubusercontent.com/u/9004833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waltzaround"><b>Walter Lim</b></a><br><sub>&#64;waltzaround</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">90</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">289</td>
-<td><a href="https://github.com/tclark"><img src="https://avatars.githubusercontent.com/u/56340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tclark"><b>Tom Clark</b></a><br><sub>&#64;tclark</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">23</td>
-<td><sub>Dunedin, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">290</td>
-<td><a href="https://github.com/EvgeneOskin"><img src="https://avatars.githubusercontent.com/u/1742201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EvgeneOskin"><b>Eugene Oskin</b></a><br><sub>&#64;EvgeneOskin</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">144</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">291</td>
-<td><a href="https://github.com/janlarres"><img src="https://avatars.githubusercontent.com/u/465527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janlarres"><b>Jan Larres</b></a><br><sub>&#64;janlarres</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">35</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">292</td>
-<td><a href="https://github.com/anarkiwi"><img src="https://avatars.githubusercontent.com/u/4725207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anarkiwi"><b>Josh Bailey</b></a><br><sub>&#64;anarkiwi</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">172</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">293</td>
-<td><a href="https://github.com/laher"><img src="https://avatars.githubusercontent.com/u/125845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laher"><b>Amir Laher</b></a><br><sub>&#64;laher</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">129</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">294</td>
-<td><a href="https://github.com/G-Rath"><img src="https://avatars.githubusercontent.com/u/3151613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/G-Rath"><b>Gareth Jones</b></a><br><sub>&#64;G-Rath</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">83</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">295</td>
-<td><a href="https://github.com/js-kyle"><img src="https://avatars.githubusercontent.com/u/23022619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/js-kyle"><b>Kyle Martin</b></a><br><sub>&#64;js-kyle</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">29</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">296</td>
-<td><a href="https://github.com/musawakiliML"><img src="https://avatars.githubusercontent.com/u/19978292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musawakiliML"><b>Musa Adamu Wakili</b></a><br><sub>&#64;musawakiliML</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">24</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">297</td>
-<td><a href="https://github.com/tonnylitao"><img src="https://avatars.githubusercontent.com/u/3170134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonnylitao"><b>Tonny</b></a><br><sub>&#64;tonnylitao</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">17</td>
-<td><sub>Auckland NZ</sub></td>
-</tr>
-<tr>
-<td align="right">298</td>
-<td><a href="https://github.com/phillip-haydon"><img src="https://avatars.githubusercontent.com/u/895629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phillip-haydon"><b>Phillip Haydon</b></a><br><sub>&#64;phillip-haydon</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">73</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">299</td>
-<td><a href="https://github.com/holloway"><img src="https://avatars.githubusercontent.com/u/620580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holloway"><b>Matthew Holloway</b></a><br><sub>&#64;holloway</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">41</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">300</td>
-<td><a href="https://github.com/fesh0r"><img src="https://avatars.githubusercontent.com/u/1683440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fesh0r"><b>Andrew McRae</b></a><br><sub>&#64;fesh0r</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">30</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">301</td>
-<td><a href="https://github.com/Phenomite"><img src="https://avatars.githubusercontent.com/u/8285537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phenomite"><b>Phenomite</b></a><br><sub>&#64;Phenomite</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">21</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">302</td>
-<td><a href="https://github.com/darktrojan"><img src="https://avatars.githubusercontent.com/u/1540303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darktrojan"><b>Geoff Lankow</b></a><br><sub>&#64;darktrojan</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">46</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">303</td>
-<td><a href="https://github.com/TomKellyGenetics"><img src="https://avatars.githubusercontent.com/u/5493325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomKellyGenetics"><b>Tom Kelly</b></a><br><sub>&#64;TomKellyGenetics</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">140</td>
-<td><sub>Otago, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">304</td>
-<td><a href="https://github.com/Protoneer"><img src="https://avatars.githubusercontent.com/u/3835171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Protoneer"><b>Bertus Kruger</b></a><br><sub>&#64;Protoneer</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">89</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">305</td>
-<td><a href="https://github.com/madeleineostoja"><img src="https://avatars.githubusercontent.com/u/6374876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madeleineostoja"><b>Mads</b></a><br><sub>&#64;madeleineostoja</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">57</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">306</td>
-<td><a href="https://github.com/zhangxinyu-xyz"><img src="https://avatars.githubusercontent.com/u/17929089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhangxinyu-xyz"><b>Xinyu Zhang</b></a><br><sub>&#64;zhangxinyu-xyz</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">47</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">307</td>
-<td><a href="https://github.com/monotech"><img src="https://avatars.githubusercontent.com/u/39644890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monotech"><b>monotech</b></a><br><sub>&#64;monotech</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">20</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">308</td>
-<td><a href="https://github.com/jacobtread"><img src="https://avatars.githubusercontent.com/u/33708767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jacobtread"><b>Jacob</b></a><br><sub>&#64;jacobtread</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">180</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">309</td>
-<td><a href="https://github.com/Jatinder-Singh-1168919"><img src="https://avatars.githubusercontent.com/u/42909839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jatinder-Singh-1168919"><b>Jatinder-Singh-1168919</b></a><br><sub>&#64;Jatinder-Singh-1168919</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">93</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">310</td>
-<td><a href="https://github.com/ldo"><img src="https://avatars.githubusercontent.com/u/37975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ldo"><b>Lawrence D&#39;Oliveiro</b></a><br><sub>&#64;ldo</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">90</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">311</td>
-<td><a href="https://github.com/PauloMigAlmeida"><img src="https://avatars.githubusercontent.com/u/1011868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PauloMigAlmeida"><b>Paulo Almeida</b></a><br><sub>&#64;PauloMigAlmeida</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">85</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">312</td>
-<td><a href="https://github.com/sorenbouma"><img src="https://avatars.githubusercontent.com/u/18227234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sorenbouma"><b>Soren Bouma</b></a><br><sub>&#64;sorenbouma</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">18</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">313</td>
-<td><a href="https://github.com/rjmackay"><img src="https://avatars.githubusercontent.com/u/7965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rjmackay"><b>Robbie Mackay</b></a><br><sub>&#64;rjmackay</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">109</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">314</td>
-<td><a href="https://github.com/neibla"><img src="https://avatars.githubusercontent.com/u/6055551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neibla"><b>Neil Blake</b></a><br><sub>&#64;neibla</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">75</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">315</td>
-<td><a href="https://github.com/DOSull"><img src="https://avatars.githubusercontent.com/u/8213420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DOSull"><b>David O&#39;Sullivan</b></a><br><sub>&#64;DOSull</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">37</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">316</td>
-<td><a href="https://github.com/jacobtoye"><img src="https://avatars.githubusercontent.com/u/984586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jacobtoye"><b>Jacob Toye</b></a><br><sub>&#64;jacobtoye</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">22</td>
-<td><sub>Hamilton, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">317</td>
-<td><a href="https://github.com/raquelxmoss"><img src="https://avatars.githubusercontent.com/u/7959274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raquelxmoss"><b>Raquel Moss</b></a><br><sub>&#64;raquelxmoss</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">73</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">318</td>
-<td><a href="https://github.com/hafriedlander"><img src="https://avatars.githubusercontent.com/u/114769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hafriedlander"><b>Hamish Friedlander</b></a><br><sub>&#64;hafriedlander</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">71</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">319</td>
-<td><a href="https://github.com/b1412"><img src="https://avatars.githubusercontent.com/u/1953719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b1412"><b>LeonZhou</b></a><br><sub>&#64;b1412</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">32</td>
-<td><sub>Auckland,NewZealand</sub></td>
-</tr>
-<tr>
-<td align="right">320</td>
-<td><a href="https://github.com/alto"><img src="https://avatars.githubusercontent.com/u/3209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alto"><b>Thorsten Böttger</b></a><br><sub>&#64;alto</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">65</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">321</td>
-<td><a href="https://github.com/ranok"><img src="https://avatars.githubusercontent.com/u/66790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ranok"><b>Jacob Torrey</b></a><br><sub>&#64;ranok</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">65</td>
-<td><sub>NZ</sub></td>
-</tr>
-<tr>
-<td align="right">322</td>
-<td><a href="https://github.com/evan-liu"><img src="https://avatars.githubusercontent.com/u/126383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evan-liu"><b>Evan Liu</b></a><br><sub>&#64;evan-liu</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">53</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">323</td>
-<td><a href="https://github.com/kormyen"><img src="https://avatars.githubusercontent.com/u/836507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kormyen"><b>Hamish MacDonald</b></a><br><sub>&#64;kormyen</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">16</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">324</td>
-<td><a href="https://github.com/coppinger"><img src="https://avatars.githubusercontent.com/u/8434307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coppinger"><b>Charlie Coppinger</b></a><br><sub>&#64;coppinger</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">85</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">325</td>
-<td><a href="https://github.com/frankmullenger"><img src="https://avatars.githubusercontent.com/u/50590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankmullenger"><b>Frank Mullenger</b></a><br><sub>&#64;frankmullenger</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">44</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">326</td>
-<td><a href="https://github.com/tanem"><img src="https://avatars.githubusercontent.com/u/464864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanem"><b>Tane Morgan</b></a><br><sub>&#64;tanem</sub></td>
-<td align="right"><b>98</b></td>
-<td align="right">78</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">327</td>
-<td><a href="https://github.com/FusionSid"><img src="https://avatars.githubusercontent.com/u/28945611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FusionSid"><b>Siddhesh Zantye</b></a><br><sub>&#64;FusionSid</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">74</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">328</td>
-<td><a href="https://github.com/TechyNilesh"><img src="https://avatars.githubusercontent.com/u/49296182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TechyNilesh"><b>Nilesh Verma</b></a><br><sub>&#64;TechyNilesh</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">46</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">329</td>
-<td><a href="https://github.com/fabiancook"><img src="https://avatars.githubusercontent.com/u/4337080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabiancook"><b>Fabian Cook</b></a><br><sub>&#64;fabiancook</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">109</td>
-<td><sub>Napier, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">330</td>
-<td><a href="https://github.com/jamesmoriarty"><img src="https://avatars.githubusercontent.com/u/96487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesmoriarty"><b>James Moriarty</b></a><br><sub>&#64;jamesmoriarty</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">100</td>
-<td><sub>Hawke&#39;s Bay / Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">331</td>
-<td><a href="https://github.com/davidlu1001"><img src="https://avatars.githubusercontent.com/u/1622825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidlu1001"><b>David Lu</b></a><br><sub>&#64;davidlu1001</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">72</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">332</td>
-<td><a href="https://github.com/RaidTheWeb"><img src="https://avatars.githubusercontent.com/u/58895392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaidTheWeb"><b>RaidTheWeb</b></a><br><sub>&#64;RaidTheWeb</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">59</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">333</td>
-<td><a href="https://github.com/srynot4sale"><img src="https://avatars.githubusercontent.com/u/14250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srynot4sale"><b>Aaron Barnes</b></a><br><sub>&#64;srynot4sale</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">48</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">334</td>
-<td><a href="https://github.com/calum-chamberlain"><img src="https://avatars.githubusercontent.com/u/10913395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/calum-chamberlain"><b>Calum Chamberlain</b></a><br><sub>&#64;calum-chamberlain</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">39</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">335</td>
-<td><a href="https://github.com/sl1pm4t"><img src="https://avatars.githubusercontent.com/u/8053182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sl1pm4t"><b>Matt Morrison</b></a><br><sub>&#64;sl1pm4t</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">336</td>
-<td><a href="https://github.com/RebeccaStevens"><img src="https://avatars.githubusercontent.com/u/7224206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RebeccaStevens"><b>Rebecca Stevens</b></a><br><sub>&#64;RebeccaStevens</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">99</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">337</td>
-<td><a href="https://github.com/jason-shen"><img src="https://avatars.githubusercontent.com/u/1794291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jason-shen"><b>Jason Shen</b></a><br><sub>&#64;jason-shen</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">72</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">338</td>
-<td><a href="https://github.com/jethrocarr"><img src="https://avatars.githubusercontent.com/u/622282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jethrocarr"><b>Jethro Carr</b></a><br><sub>&#64;jethrocarr</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">65</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">339</td>
-<td><a href="https://github.com/brucehoult"><img src="https://avatars.githubusercontent.com/u/851040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brucehoult"><b>Bruce Hoult</b></a><br><sub>&#64;brucehoult</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">60</td>
-<td><sub>Kerikeri, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">340</td>
-<td><a href="https://github.com/simran2104"><img src="https://avatars.githubusercontent.com/u/56031500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simran2104"><b>Simran Dhiman</b></a><br><sub>&#64;simran2104</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">37</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">341</td>
-<td><a href="https://github.com/jasonwryan"><img src="https://avatars.githubusercontent.com/u/126317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasonwryan"><b>Jason Ryan</b></a><br><sub>&#64;jasonwryan</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">11</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">342</td>
-<td><a href="https://github.com/rusq"><img src="https://avatars.githubusercontent.com/u/16064414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rusq"><b>Rustam</b></a><br><sub>&#64;rusq</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">112</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">343</td>
-<td><a href="https://github.com/RedSparr0w"><img src="https://avatars.githubusercontent.com/u/7288322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedSparr0w"><b>Danial</b></a><br><sub>&#64;RedSparr0w</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">155</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">344</td>
-<td><a href="https://github.com/bglw"><img src="https://avatars.githubusercontent.com/u/40188355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bglw"><b>Liam Bigelow</b></a><br><sub>&#64;bglw</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">137</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">345</td>
-<td><a href="https://github.com/yan9a"><img src="https://avatars.githubusercontent.com/u/22450162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yan9a"><b>Yan Naing Aye</b></a><br><sub>&#64;yan9a</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">54</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">346</td>
-<td><a href="https://github.com/intellecat"><img src="https://avatars.githubusercontent.com/u/103502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/intellecat"><b>geecat</b></a><br><sub>&#64;intellecat</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">34</td>
-<td><sub>NZ</sub></td>
-</tr>
-<tr>
-<td align="right">347</td>
-<td><a href="https://github.com/HexF"><img src="https://avatars.githubusercontent.com/u/11236933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HexF"><b>Thomas Hobson</b></a><br><sub>&#64;HexF</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">117</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">348</td>
-<td><a href="https://github.com/josh-burton"><img src="https://avatars.githubusercontent.com/u/848767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josh-burton"><b>Josh Burton</b></a><br><sub>&#64;josh-burton</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">99</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">349</td>
-<td><a href="https://github.com/trampgeek"><img src="https://avatars.githubusercontent.com/u/1101142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trampgeek"><b>Richard Lobb</b></a><br><sub>&#64;trampgeek</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">27</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">350</td>
-<td><a href="https://github.com/aizhimou"><img src="https://avatars.githubusercontent.com/u/19943786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aizhimou"><b>Zemo Ai</b></a><br><sub>&#64;aizhimou</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">26</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">351</td>
-<td><a href="https://github.com/WilcoTerink"><img src="https://avatars.githubusercontent.com/u/12557062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WilcoTerink"><b>Wilco Terink</b></a><br><sub>&#64;WilcoTerink</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">20</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">352</td>
-<td><a href="https://github.com/mjdave"><img src="https://avatars.githubusercontent.com/u/31744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjdave"><b>Dave Frampton</b></a><br><sub>&#64;mjdave</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">9</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">353</td>
-<td><a href="https://github.com/k-yle"><img src="https://avatars.githubusercontent.com/u/16009897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k-yle"><b>Kyℓe Hensel</b></a><br><sub>&#64;k-yle</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">72</td>
-<td><sub>Tāmaki Makaurau, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">354</td>
-<td><a href="https://github.com/aurynn"><img src="https://avatars.githubusercontent.com/u/165099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aurynn"><b>Aurynn Shaw</b></a><br><sub>&#64;aurynn</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">31</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">355</td>
-<td><a href="https://github.com/stephenandrews"><img src="https://avatars.githubusercontent.com/u/13844325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephenandrews"><b>Stephen Andrews</b></a><br><sub>&#64;stephenandrews</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">20</td>
-<td><sub>Tauranga, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">356</td>
-<td><a href="https://github.com/simpsonjulian"><img src="https://avatars.githubusercontent.com/u/35637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simpsonjulian"><b>Julian Simpson</b></a><br><sub>&#64;simpsonjulian</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">117</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">357</td>
-<td><a href="https://github.com/mludvig"><img src="https://avatars.githubusercontent.com/u/745857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mludvig"><b>Michael Ludvig</b></a><br><sub>&#64;mludvig</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">92</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">358</td>
-<td><a href="https://github.com/mattcurrie"><img src="https://avatars.githubusercontent.com/u/455505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattcurrie"><b>Matt Currie</b></a><br><sub>&#64;mattcurrie</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">26</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">359</td>
-<td><a href="https://github.com/stevie-mayhew"><img src="https://avatars.githubusercontent.com/u/1953220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevie-mayhew"><b>Stevie Mayhew</b></a><br><sub>&#64;stevie-mayhew</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">97</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">360</td>
-<td><a href="https://github.com/LdDl"><img src="https://avatars.githubusercontent.com/u/8864477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LdDl"><b>Dimitriy Lopanov</b></a><br><sub>&#64;LdDl</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">85</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">361</td>
-<td><a href="https://github.com/MoonbaseOtago"><img src="https://avatars.githubusercontent.com/u/1715325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoonbaseOtago"><b>Paul Campbell</b></a><br><sub>&#64;MoonbaseOtago</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">26</td>
-<td><sub>Dunedin NZ</sub></td>
-</tr>
-<tr>
-<td align="right">362</td>
-<td><a href="https://github.com/changchang"><img src="https://avatars.githubusercontent.com/u/883248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/changchang"><b>Thomas Zhou</b></a><br><sub>&#64;changchang</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">20</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">363</td>
-<td><a href="https://github.com/diemax"><img src="https://avatars.githubusercontent.com/u/2607767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diemax"><b>Diego Maximiliano</b></a><br><sub>&#64;diemax</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">14</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">364</td>
-<td><a href="https://github.com/donbavand"><img src="https://avatars.githubusercontent.com/u/16585192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donbavand"><b>Daniel Donbavand</b></a><br><sub>&#64;donbavand</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">11</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">365</td>
-<td><a href="https://github.com/DavidAntliff"><img src="https://avatars.githubusercontent.com/u/11261038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidAntliff"><b>David Antliff</b></a><br><sub>&#64;DavidAntliff</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">99</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">366</td>
-<td><a href="https://github.com/shaneholloman"><img src="https://avatars.githubusercontent.com/u/1563909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaneholloman"><b>Shane Holloman</b></a><br><sub>&#64;shaneholloman</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">2,801</td>
-<td><sub>Wellington, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">367</td>
-<td><a href="https://github.com/jessicah"><img src="https://avatars.githubusercontent.com/u/274082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jessicah"><b>Jessica Hamilton</b></a><br><sub>&#64;jessicah</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">197</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">368</td>
-<td><a href="https://github.com/shivan-s"><img src="https://avatars.githubusercontent.com/u/51132467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shivan-s"><b>Shivan Sivakumaran</b></a><br><sub>&#64;shivan-s</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">72</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">369</td>
-<td><a href="https://github.com/hmgomes"><img src="https://avatars.githubusercontent.com/u/7343198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmgomes"><b>Heitor Murilo Gomes</b></a><br><sub>&#64;hmgomes</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">23</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">370</td>
-<td><a href="https://github.com/harbassan"><img src="https://avatars.githubusercontent.com/u/84175605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harbassan"><b>Hartej Bassan</b></a><br><sub>&#64;harbassan</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">19</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">371</td>
-<td><a href="https://github.com/PeteGoo"><img src="https://avatars.githubusercontent.com/u/367914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeteGoo"><b>Peter Goodman</b></a><br><sub>&#64;PeteGoo</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">88</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">372</td>
-<td><a href="https://github.com/scorpionknifes"><img src="https://avatars.githubusercontent.com/u/23299540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scorpionknifes"><b>Cheng-Zhen (CZ) Yang</b></a><br><sub>&#64;scorpionknifes</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">75</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">373</td>
-<td><a href="https://github.com/puzza007"><img src="https://avatars.githubusercontent.com/u/1278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puzza007"><b>Paul Oliver</b></a><br><sub>&#64;puzza007</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">164</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">374</td>
-<td><a href="https://github.com/sadikovi"><img src="https://avatars.githubusercontent.com/u/7788766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadikovi"><b>Ivan</b></a><br><sub>&#64;sadikovi</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">98</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">375</td>
-<td><a href="https://github.com/imdevarsh"><img src="https://avatars.githubusercontent.com/u/75148774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imdevarsh"><b>Devarsh</b></a><br><sub>&#64;imdevarsh</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">40</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">376</td>
-<td><a href="https://github.com/feilongcheng"><img src="https://avatars.githubusercontent.com/u/13689916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/feilongcheng"><b>Felix</b></a><br><sub>&#64;feilongcheng</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">11</td>
-<td><sub>Hamilton, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">377</td>
-<td><a href="https://github.com/zeman"><img src="https://avatars.githubusercontent.com/u/204268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeman"><b>Mark Zeman</b></a><br><sub>&#64;zeman</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">8</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">378</td>
-<td><a href="https://github.com/Husky-Devel"><img src="https://avatars.githubusercontent.com/u/75509373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Husky-Devel"><b>Peter Gallwas</b></a><br><sub>&#64;Husky-Devel</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">2</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">379</td>
-<td><a href="https://github.com/steveh"><img src="https://avatars.githubusercontent.com/u/535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steveh"><b>Steve Hoeksema</b></a><br><sub>&#64;steveh</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">151</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">380</td>
-<td><a href="https://github.com/pvlugter"><img src="https://avatars.githubusercontent.com/u/59895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pvlugter"><b>Peter Vlugter</b></a><br><sub>&#64;pvlugter</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">104</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">381</td>
-<td><a href="https://github.com/developius"><img src="https://avatars.githubusercontent.com/u/5836587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developius"><b>Finnian Anderson</b></a><br><sub>&#64;developius</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">79</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">382</td>
-<td><a href="https://github.com/cgbarlow"><img src="https://avatars.githubusercontent.com/u/959402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cgbarlow"><b>Chris Barlow</b></a><br><sub>&#64;cgbarlow</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">73</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">383</td>
-<td><a href="https://github.com/macdice"><img src="https://avatars.githubusercontent.com/u/150350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macdice"><b>Thomas Munro</b></a><br><sub>&#64;macdice</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">70</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">384</td>
-<td><a href="https://github.com/Silverarmor"><img src="https://avatars.githubusercontent.com/u/23619946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Silverarmor"><b>Jayden</b></a><br><sub>&#64;Silverarmor</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">23</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">385</td>
-<td><a href="https://github.com/zhai-xiao"><img src="https://avatars.githubusercontent.com/u/7610945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhai-xiao"><b>Xiao Zhai</b></a><br><sub>&#64;zhai-xiao</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">12</td>
-<td><sub>Wellington, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">386</td>
-<td><a href="https://github.com/lucashfreitas"><img src="https://avatars.githubusercontent.com/u/11416392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucashfreitas"><b>Lucas Santos</b></a><br><sub>&#64;lucashfreitas</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">10</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">387</td>
-<td><a href="https://github.com/PrototypeAlex"><img src="https://avatars.githubusercontent.com/u/666638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrototypeAlex"><b>PrototypeAlex</b></a><br><sub>&#64;PrototypeAlex</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">6</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">388</td>
-<td><a href="https://github.com/ZhangXinNan"><img src="https://avatars.githubusercontent.com/u/3959778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZhangXinNan"><b>Xin Zhang</b></a><br><sub>&#64;ZhangXinNan</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">481</td>
-<td><sub>Hamilton, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">389</td>
-<td><a href="https://github.com/jguhlin"><img src="https://avatars.githubusercontent.com/u/1838344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jguhlin"><b>Joseph Guhlin</b></a><br><sub>&#64;jguhlin</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">155</td>
-<td><sub>Dunedin, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">390</td>
-<td><a href="https://github.com/Mystfit"><img src="https://avatars.githubusercontent.com/u/795851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mystfit"><b>Mystfit</b></a><br><sub>&#64;Mystfit</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">122</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">391</td>
-<td><a href="https://github.com/tmolteno"><img src="https://avatars.githubusercontent.com/u/85630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmolteno"><b>Tim Molteno</b></a><br><sub>&#64;tmolteno</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">73</td>
-<td><sub>Dunedin, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">392</td>
-<td><a href="https://github.com/pzurek"><img src="https://avatars.githubusercontent.com/u/10070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pzurek"><b>Piotr Zurek</b></a><br><sub>&#64;pzurek</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">65</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">393</td>
-<td><a href="https://github.com/akibarika"><img src="https://avatars.githubusercontent.com/u/1177678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akibarika"><b>Rika</b></a><br><sub>&#64;akibarika</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">51</td>
-<td><sub>AKL, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">394</td>
-<td><a href="https://github.com/camh96"><img src="https://avatars.githubusercontent.com/u/6056384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/camh96"><b>Cameron Hovell</b></a><br><sub>&#64;camh96</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">25</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">395</td>
-<td><a href="https://github.com/robguthrie"><img src="https://avatars.githubusercontent.com/u/486367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robguthrie"><b>Robert Guthrie</b></a><br><sub>&#64;robguthrie</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">6</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">396</td>
-<td><a href="https://github.com/ro-savage"><img src="https://avatars.githubusercontent.com/u/9244507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ro-savage"><b>Rowan Savage</b></a><br><sub>&#64;ro-savage</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">124</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">397</td>
-<td><a href="https://github.com/polarathene"><img src="https://avatars.githubusercontent.com/u/5098581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polarathene"><b>Brennan Kinney</b></a><br><sub>&#64;polarathene</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">117</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">398</td>
-<td><a href="https://github.com/pvandervelde"><img src="https://avatars.githubusercontent.com/u/96201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pvandervelde"><b>Patrick van der Velde</b></a><br><sub>&#64;pvandervelde</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">97</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">399</td>
-<td><a href="https://github.com/microamp"><img src="https://avatars.githubusercontent.com/u/1378791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/microamp"><b>Sangho Na</b></a><br><sub>&#64;microamp</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">95</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">400</td>
-<td><a href="https://github.com/richardwestenra"><img src="https://avatars.githubusercontent.com/u/1155816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richardwestenra"><b>Richard Westenra</b></a><br><sub>&#64;richardwestenra</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">77</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">401</td>
-<td><a href="https://github.com/vectrixdevelops"><img src="https://avatars.githubusercontent.com/u/12867785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vectrixdevelops"><b>Connor</b></a><br><sub>&#64;vectrixdevelops</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">17</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">402</td>
-<td><a href="https://github.com/emarref"><img src="https://avatars.githubusercontent.com/u/556594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emarref"><b>Malcolm Fell</b></a><br><sub>&#64;emarref</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">403</td>
-<td><a href="https://github.com/Josh5"><img src="https://avatars.githubusercontent.com/u/8370197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josh5"><b>Josh Sunnex</b></a><br><sub>&#64;Josh5</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">152</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">404</td>
-<td><a href="https://github.com/Skelmis"><img src="https://avatars.githubusercontent.com/u/47520067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skelmis"><b>Ethan</b></a><br><sub>&#64;Skelmis</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">68</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">405</td>
-<td><a href="https://github.com/Neon22"><img src="https://avatars.githubusercontent.com/u/899355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Neon22"><b>Neon22</b></a><br><sub>&#64;Neon22</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">62</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">406</td>
-<td><a href="https://github.com/adamreisnz"><img src="https://avatars.githubusercontent.com/u/490562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamreisnz"><b>Adam Reis</b></a><br><sub>&#64;adamreisnz</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">16</td>
-<td><sub>Tauranga, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">407</td>
-<td><a href="https://github.com/NickGeek"><img src="https://avatars.githubusercontent.com/u/3462055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickGeek"><b>Nick Webster</b></a><br><sub>&#64;NickGeek</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">50</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">408</td>
-<td><a href="https://github.com/sideshow"><img src="https://avatars.githubusercontent.com/u/137756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sideshow"><b>Adam Jones</b></a><br><sub>&#64;sideshow</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">43</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">409</td>
-<td><a href="https://github.com/damar-glh"><img src="https://avatars.githubusercontent.com/u/114411272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damar-glh"><b>Damar Galih</b></a><br><sub>&#64;damar-glh</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">39</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">410</td>
-<td><a href="https://github.com/alexeid"><img src="https://avatars.githubusercontent.com/u/906825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexeid"><b>Alexei Drummond</b></a><br><sub>&#64;alexeid</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">38</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">411</td>
-<td><a href="https://github.com/pierreroudier"><img src="https://avatars.githubusercontent.com/u/515259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pierreroudier"><b>Pierre Roudier</b></a><br><sub>&#64;pierreroudier</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">33</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">412</td>
-<td><a href="https://github.com/XiaoFaye"><img src="https://avatars.githubusercontent.com/u/6334728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XiaoFaye"><b>James Yang</b></a><br><sub>&#64;XiaoFaye</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">16</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">413</td>
-<td><a href="https://github.com/dcervelli"><img src="https://avatars.githubusercontent.com/u/1100312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcervelli"><b>Dan Cervelli</b></a><br><sub>&#64;dcervelli</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">5</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">414</td>
-<td><a href="https://github.com/Aupajo"><img src="https://avatars.githubusercontent.com/u/14123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aupajo"><b>Pete Nicholls</b></a><br><sub>&#64;Aupajo</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">129</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">415</td>
-<td><a href="https://github.com/satindergrewal"><img src="https://avatars.githubusercontent.com/u/12998093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/satindergrewal"><b>Satinder Grewal</b></a><br><sub>&#64;satindergrewal</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">125</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">416</td>
-<td><a href="https://github.com/timhaines"><img src="https://avatars.githubusercontent.com/u/19700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timhaines"><b>Tim Haines</b></a><br><sub>&#64;timhaines</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">102</td>
-<td><sub>Wanaka, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">417</td>
-<td><a href="https://github.com/NakaokaRei"><img src="https://avatars.githubusercontent.com/u/39183069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NakaokaRei"><b>Nakaoka Rei</b></a><br><sub>&#64;NakaokaRei</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">91</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">418</td>
-<td><a href="https://github.com/darth10"><img src="https://avatars.githubusercontent.com/u/1171466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darth10"><b>Akhil Wali</b></a><br><sub>&#64;darth10</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">90</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">419</td>
-<td><a href="https://github.com/saucecode"><img src="https://avatars.githubusercontent.com/u/1284702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saucecode"><b>Julian</b></a><br><sub>&#64;saucecode</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">38</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">420</td>
-<td><a href="https://github.com/indpurvesh"><img src="https://avatars.githubusercontent.com/u/4218702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/indpurvesh"><b>Purvesh</b></a><br><sub>&#64;indpurvesh</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">37</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">421</td>
-<td><a href="https://github.com/Marques-079"><img src="https://avatars.githubusercontent.com/u/176580274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marques-079"><b>Marcus</b></a><br><sub>&#64;Marques-079</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">18</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">422</td>
-<td><a href="https://github.com/JasonMortonNZ"><img src="https://avatars.githubusercontent.com/u/2790269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasonMortonNZ"><b>Jason Morton</b></a><br><sub>&#64;JasonMortonNZ</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">11</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">423</td>
-<td><a href="https://github.com/russoz"><img src="https://avatars.githubusercontent.com/u/103110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/russoz"><b>Alexei Znamensky</b></a><br><sub>&#64;russoz</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">153</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">424</td>
-<td><a href="https://github.com/fabito"><img src="https://avatars.githubusercontent.com/u/308613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabito"><b>Fábio Franco Uechi</b></a><br><sub>&#64;fabito</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">116</td>
-<td><sub>Auckland - New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">425</td>
-<td><a href="https://github.com/blacha"><img src="https://avatars.githubusercontent.com/u/1082761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blacha"><b>Blayne Chard</b></a><br><sub>&#64;blacha</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">87</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">426</td>
-<td><a href="https://github.com/alexkorban"><img src="https://avatars.githubusercontent.com/u/128337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexkorban"><b>Alex Korban</b></a><br><sub>&#64;alexkorban</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">56</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">427</td>
-<td><a href="https://github.com/jacobmontiel"><img src="https://avatars.githubusercontent.com/u/17923265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jacobmontiel"><b>Jacob</b></a><br><sub>&#64;jacobmontiel</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">23</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">428</td>
-<td><a href="https://github.com/jontio"><img src="https://avatars.githubusercontent.com/u/13667843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jontio"><b>Jonti Olds</b></a><br><sub>&#64;jontio</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">22</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">429</td>
-<td><a href="https://github.com/flexpaper"><img src="https://avatars.githubusercontent.com/u/232264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flexpaper"><b>FlowPaper Team (formerly FlexPaper)</b></a><br><sub>&#64;flexpaper</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">21</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">430</td>
-<td><a href="https://github.com/dlond"><img src="https://avatars.githubusercontent.com/u/225239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dlond"><b>Daniel Lond</b></a><br><sub>&#64;dlond</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">20</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">431</td>
-<td><a href="https://github.com/obrl-soil"><img src="https://avatars.githubusercontent.com/u/17308388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obrl-soil"><b>obrl&#95;soil</b></a><br><sub>&#64;obrl-soil</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">17</td>
-<td><sub>Palmerston North, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">432</td>
-<td><a href="https://github.com/xenolightning"><img src="https://avatars.githubusercontent.com/u/6000196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xenolightning"><b>Sean Chapman</b></a><br><sub>&#64;xenolightning</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">14</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">433</td>
-<td><a href="https://github.com/sticks-stuff"><img src="https://avatars.githubusercontent.com/u/4157860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sticks-stuff"><b>sharlot</b></a><br><sub>&#64;sticks-stuff</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">111</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">434</td>
-<td><a href="https://github.com/ErnWong"><img src="https://avatars.githubusercontent.com/u/2609018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErnWong"><b>Ernest Wong</b></a><br><sub>&#64;ErnWong</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">96</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">435</td>
-<td><a href="https://github.com/craigds"><img src="https://avatars.githubusercontent.com/u/32112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craigds"><b>Craig de Stigter</b></a><br><sub>&#64;craigds</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">71</td>
-<td><sub>Aotearoa / New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">436</td>
-<td><a href="https://github.com/nicwise"><img src="https://avatars.githubusercontent.com/u/127924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicwise"><b>Nic Wise</b></a><br><sub>&#64;nicwise</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">60</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">437</td>
-<td><a href="https://github.com/andrew-meads"><img src="https://avatars.githubusercontent.com/u/48777624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrew-meads"><b>Andrew Meads</b></a><br><sub>&#64;andrew-meads</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">12</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">438</td>
-<td><a href="https://github.com/oneoy"><img src="https://avatars.githubusercontent.com/u/38435398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oneoy"><b>oneoy</b></a><br><sub>&#64;oneoy</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">186</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">439</td>
-<td><a href="https://github.com/csrail"><img src="https://avatars.githubusercontent.com/u/16495574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csrail"><b>csrail</b></a><br><sub>&#64;csrail</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">46</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">440</td>
-<td><a href="https://github.com/meiyi1986"><img src="https://avatars.githubusercontent.com/u/9969912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meiyi1986"><b>Yi Mei</b></a><br><sub>&#64;meiyi1986</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">22</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">441</td>
-<td><a href="https://github.com/chaoyangnz"><img src="https://avatars.githubusercontent.com/u/4645331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chaoyangnz"><b>Chao Y</b></a><br><sub>&#64;chaoyangnz</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">442</td>
-<td><a href="https://github.com/gizmoguy"><img src="https://avatars.githubusercontent.com/u/383287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gizmoguy"><b>Brad Cowie</b></a><br><sub>&#64;gizmoguy</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">127</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">443</td>
-<td><a href="https://github.com/andrewjamesford"><img src="https://avatars.githubusercontent.com/u/941182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewjamesford"><b>Andrew Ford</b></a><br><sub>&#64;andrewjamesford</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">113</td>
-<td><sub>Tauranga, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">444</td>
-<td><a href="https://github.com/carbonatedcaffeine"><img src="https://avatars.githubusercontent.com/u/31677287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carbonatedcaffeine"><b>Camden</b></a><br><sub>&#64;carbonatedcaffeine</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">42</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">445</td>
-<td><a href="https://github.com/Vorlias"><img src="https://avatars.githubusercontent.com/u/10781792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vorlias"><b>Jonathan Holmes</b></a><br><sub>&#64;Vorlias</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">31</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">446</td>
-<td><a href="https://github.com/elfnor"><img src="https://avatars.githubusercontent.com/u/7930130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elfnor"><b>Eleanor Howick</b></a><br><sub>&#64;elfnor</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">30</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">447</td>
-<td><a href="https://github.com/zerkms"><img src="https://avatars.githubusercontent.com/u/302295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zerkms"><b>Ivan Kurnosov</b></a><br><sub>&#64;zerkms</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">150</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">448</td>
-<td><a href="https://github.com/cbare"><img src="https://avatars.githubusercontent.com/u/170360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbare"><b>Christopher Bare</b></a><br><sub>&#64;cbare</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">76</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">449</td>
-<td><a href="https://github.com/zhao-ji"><img src="https://avatars.githubusercontent.com/u/4225596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhao-ji"><b>Trevor Max</b></a><br><sub>&#64;zhao-ji</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">41</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">450</td>
-<td><a href="https://github.com/xiaoxinghu"><img src="https://avatars.githubusercontent.com/u/1196745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaoxinghu"><b>Xiaoxing Hu</b></a><br><sub>&#64;xiaoxinghu</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">451</td>
-<td><a href="https://github.com/timrodz"><img src="https://avatars.githubusercontent.com/u/7434353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timrodz"><b>Juan Morais</b></a><br><sub>&#64;timrodz</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">132</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">452</td>
-<td><a href="https://github.com/johndowns"><img src="https://avatars.githubusercontent.com/u/5916377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johndowns"><b>John Downs</b></a><br><sub>&#64;johndowns</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">101</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">453</td>
-<td><a href="https://github.com/jmshal"><img src="https://avatars.githubusercontent.com/u/4710291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmshal"><b>Jacob Marshall</b></a><br><sub>&#64;jmshal</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">51</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">454</td>
-<td><a href="https://github.com/Nixinova"><img src="https://avatars.githubusercontent.com/u/42429413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nixinova"><b>Nixinova</b></a><br><sub>&#64;Nixinova</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">38</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">455</td>
-<td><a href="https://github.com/ZACHSTRIVES"><img src="https://avatars.githubusercontent.com/u/54759064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZACHSTRIVES"><b>Zach Wang</b></a><br><sub>&#64;ZACHSTRIVES</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">36</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">456</td>
-<td><a href="https://github.com/Tharaneetharan7"><img src="https://avatars.githubusercontent.com/u/181107864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tharaneetharan7"><b>Tharaneetharan Thavarasan</b></a><br><sub>&#64;Tharaneetharan7</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">11</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">457</td>
-<td><a href="https://github.com/zakhenry"><img src="https://avatars.githubusercontent.com/u/721513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakhenry"><b>Zak Henry</b></a><br><sub>&#64;zakhenry</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">144</td>
-<td><sub>Wānaka, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">458</td>
-<td><a href="https://github.com/adamreeve"><img src="https://avatars.githubusercontent.com/u/626438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamreeve"><b>Adam Reeve</b></a><br><sub>&#64;adamreeve</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">93</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">459</td>
-<td><a href="https://github.com/mjs"><img src="https://avatars.githubusercontent.com/u/14993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjs"><b>Menno Finlay-Smits</b></a><br><sub>&#64;mjs</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">91</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">460</td>
-<td><a href="https://github.com/rattfieldnz"><img src="https://avatars.githubusercontent.com/u/2468863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rattfieldnz"><b>Rob Attfield</b></a><br><sub>&#64;rattfieldnz</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">77</td>
-<td><sub>Dunedin, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">461</td>
-<td><a href="https://github.com/alex-zige"><img src="https://avatars.githubusercontent.com/u/352244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alex-zige"><b>Alex Z. Li</b></a><br><sub>&#64;alex-zige</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">35</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">462</td>
-<td><a href="https://github.com/grawlinson"><img src="https://avatars.githubusercontent.com/u/4408051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grawlinson"><b>George Rawlinson</b></a><br><sub>&#64;grawlinson</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">33</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">463</td>
-<td><a href="https://github.com/Nition"><img src="https://avatars.githubusercontent.com/u/7365628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nition"><b>Nition</b></a><br><sub>&#64;Nition</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">5</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">464</td>
-<td><a href="https://github.com/kylesnowschwartz"><img src="https://avatars.githubusercontent.com/u/11069001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kylesnowschwartz"><b>kylesnowschwartz</b></a><br><sub>&#64;kylesnowschwartz</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">84</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">465</td>
-<td><a href="https://github.com/gsmcmullin"><img src="https://avatars.githubusercontent.com/u/466364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsmcmullin"><b>Gareth McMullin</b></a><br><sub>&#64;gsmcmullin</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">32</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">466</td>
-<td><a href="https://github.com/jakefb"><img src="https://avatars.githubusercontent.com/u/6836282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakefb"><b>Jake Fulton</b></a><br><sub>&#64;jakefb</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">24</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">467</td>
-<td><a href="https://github.com/FishOfPrey"><img src="https://avatars.githubusercontent.com/u/2396092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FishOfPrey"><b>Daniel Ballinger</b></a><br><sub>&#64;FishOfPrey</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">21</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">468</td>
-<td><a href="https://github.com/KiwiHawk"><img src="https://avatars.githubusercontent.com/u/59639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KiwiHawk"><b>KiwiHawk</b></a><br><sub>&#64;KiwiHawk</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">18</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">469</td>
-<td><a href="https://github.com/Novynn"><img src="https://avatars.githubusercontent.com/u/1468831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Novynn"><b>Rory</b></a><br><sub>&#64;Novynn</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">16</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">470</td>
-<td><a href="https://github.com/clinton-hall"><img src="https://avatars.githubusercontent.com/u/1888006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clinton-hall"><b>Clinton Hall</b></a><br><sub>&#64;clinton-hall</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">9</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">471</td>
-<td><a href="https://github.com/BigBadaboom"><img src="https://avatars.githubusercontent.com/u/840288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BigBadaboom"><b>Paul LeBeau</b></a><br><sub>&#64;BigBadaboom</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">0</td>
-<td><sub>Christchurch, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">472</td>
-<td><a href="https://github.com/oliver-batchelor"><img src="https://avatars.githubusercontent.com/u/1128677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oliver-batchelor"><b>Oliver Batchelor</b></a><br><sub>&#64;oliver-batchelor</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">133</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">473</td>
-<td><a href="https://github.com/john2x"><img src="https://avatars.githubusercontent.com/u/332885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/john2x"><b>John Louis Del Rosario</b></a><br><sub>&#64;john2x</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">84</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">474</td>
-<td><a href="https://github.com/ahnwarez"><img src="https://avatars.githubusercontent.com/u/7552088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahnwarez"><b>ahnwarez</b></a><br><sub>&#64;ahnwarez</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">62</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">475</td>
-<td><a href="https://github.com/rocwang"><img src="https://avatars.githubusercontent.com/u/1286164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rocwang"><b>Roc Wong</b></a><br><sub>&#64;rocwang</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">24</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">476</td>
-<td><a href="https://github.com/AlphaDelta"><img src="https://avatars.githubusercontent.com/u/2088238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlphaDelta"><b>Prime</b></a><br><sub>&#64;AlphaDelta</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">21</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">477</td>
-<td><a href="https://github.com/alissonsales"><img src="https://avatars.githubusercontent.com/u/17289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alissonsales"><b>Alisson Sales</b></a><br><sub>&#64;alissonsales</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">9</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">478</td>
-<td><a href="https://github.com/mwhelan"><img src="https://avatars.githubusercontent.com/u/187802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwhelan"><b>Michael Whelan</b></a><br><sub>&#64;mwhelan</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">78</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">479</td>
-<td><a href="https://github.com/Chizuui"><img src="https://avatars.githubusercontent.com/u/127862333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chizuui"><b>Akamiya Chizui</b></a><br><sub>&#64;Chizuui</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">77</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">480</td>
-<td><a href="https://github.com/becarpenter"><img src="https://avatars.githubusercontent.com/u/5808719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/becarpenter"><b>Brian E Carpenter</b></a><br><sub>&#64;becarpenter</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">27</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">481</td>
-<td><a href="https://github.com/GitFiend"><img src="https://avatars.githubusercontent.com/u/47970508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GitFiend"><b>Toby Suggate</b></a><br><sub>&#64;GitFiend</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">9</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">482</td>
-<td><a href="https://github.com/anthonix"><img src="https://avatars.githubusercontent.com/u/1224566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonix"><b>anthonix</b></a><br><sub>&#64;anthonix</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">2</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">483</td>
-<td><a href="https://github.com/qfgaohao"><img src="https://avatars.githubusercontent.com/u/1721472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qfgaohao"><b>Hao</b></a><br><sub>&#64;qfgaohao</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">0</td>
-<td><sub>Auckland NZ</sub></td>
-</tr>
-<tr>
-<td align="right">484</td>
-<td><a href="https://github.com/sheadawson"><img src="https://avatars.githubusercontent.com/u/1166136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheadawson"><b>SheaDawson</b></a><br><sub>&#64;sheadawson</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">127</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">485</td>
-<td><a href="https://github.com/jmarshallnz"><img src="https://avatars.githubusercontent.com/u/406571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmarshallnz"><b>Jonathan Marshall</b></a><br><sub>&#64;jmarshallnz</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">113</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">486</td>
-<td><a href="https://github.com/jpcaparas"><img src="https://avatars.githubusercontent.com/u/2406808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpcaparas"><b>JP Caparas</b></a><br><sub>&#64;jpcaparas</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">108</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">487</td>
-<td><a href="https://github.com/gdpelican"><img src="https://avatars.githubusercontent.com/u/750477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdpelican"><b>James Kiesel</b></a><br><sub>&#64;gdpelican</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">104</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">488</td>
-<td><a href="https://github.com/hamishcampbell"><img src="https://avatars.githubusercontent.com/u/295074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamishcampbell"><b>Hamish Campbell</b></a><br><sub>&#64;hamishcampbell</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">52</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">489</td>
-<td><a href="https://github.com/ZaneA"><img src="https://avatars.githubusercontent.com/u/77331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZaneA"><b>Zane Ashby</b></a><br><sub>&#64;ZaneA</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">42</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">490</td>
-<td><a href="https://github.com/buildmaster"><img src="https://avatars.githubusercontent.com/u/19946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buildmaster"><b>Owen Evans</b></a><br><sub>&#64;buildmaster</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">41</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">491</td>
-<td><a href="https://github.com/nomand"><img src="https://avatars.githubusercontent.com/u/90112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nomand"><b>nomand</b></a><br><sub>&#64;nomand</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">32</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">492</td>
-<td><a href="https://github.com/HuJiawei-David"><img src="https://avatars.githubusercontent.com/u/174968227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HuJiawei-David"><b>Hu Jiawei</b></a><br><sub>&#64;HuJiawei-David</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">16</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">493</td>
-<td><a href="https://github.com/ellenbauer"><img src="https://avatars.githubusercontent.com/u/17613630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ellenbauer"><b>Ellen Bauer</b></a><br><sub>&#64;ellenbauer</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">8</td>
-<td><sub>Aotearoa New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">494</td>
-<td><a href="https://github.com/bloomen"><img src="https://avatars.githubusercontent.com/u/12487970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bloomen"><b>Christian Blume</b></a><br><sub>&#64;bloomen</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">44</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">495</td>
-<td><a href="https://github.com/heymatthew"><img src="https://avatars.githubusercontent.com/u/45738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heymatthew"><b>Matty G</b></a><br><sub>&#64;heymatthew</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">30</td>
-<td><sub>New Plymouth, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">496</td>
-<td><a href="https://github.com/EmperorJack"><img src="https://avatars.githubusercontent.com/u/3691755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmperorJack"><b>Jack Purvis</b></a><br><sub>&#64;EmperorJack</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">23</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">497</td>
-<td><a href="https://github.com/weka511"><img src="https://avatars.githubusercontent.com/u/10902262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weka511"><b>Simon Crase</b></a><br><sub>&#64;weka511</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">22</td>
-<td><sub>Whakatū Nelson 7010, Aotearoa New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">498</td>
-<td><a href="https://github.com/jch254"><img src="https://avatars.githubusercontent.com/u/3821107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jch254"><b>Jordan Hornblow</b></a><br><sub>&#64;jch254</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">19</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">499</td>
-<td><a href="https://github.com/CephalonCosmic"><img src="https://avatars.githubusercontent.com/u/38097053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CephalonCosmic"><b>Storm Anderson</b></a><br><sub>&#64;CephalonCosmic</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">14</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">500</td>
-<td><a href="https://github.com/d18c7db"><img src="https://avatars.githubusercontent.com/u/911870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d18c7db"><b>Alex</b></a><br><sub>&#64;d18c7db</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">0</td>
-<td><sub>NZ</sub></td>
-</tr>
-<tr>
-<td align="right">501</td>
-<td><a href="https://github.com/mikey0000"><img src="https://avatars.githubusercontent.com/u/1455933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikey0000"><b>Michael Arthur</b></a><br><sub>&#64;mikey0000</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">206</td>
-<td><sub>Te Awamutu New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">502</td>
-<td><a href="https://github.com/rpaschoal"><img src="https://avatars.githubusercontent.com/u/12396249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rpaschoal"><b>Rafael Carvalho</b></a><br><sub>&#64;rpaschoal</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">32</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">503</td>
-<td><a href="https://github.com/halfer53"><img src="https://avatars.githubusercontent.com/u/5958912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halfer53"><b>Bruce</b></a><br><sub>&#64;halfer53</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">20</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">504</td>
-<td><a href="https://github.com/clpsz"><img src="https://avatars.githubusercontent.com/u/8751942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clpsz"><b>Peter Zuo</b></a><br><sub>&#64;clpsz</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">14</td>
-<td><sub>Hamilton, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">505</td>
-<td><a href="https://github.com/grantm"><img src="https://avatars.githubusercontent.com/u/39456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grantm"><b>Grant McLean</b></a><br><sub>&#64;grantm</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">506</td>
-<td><a href="https://github.com/martynsmith"><img src="https://avatars.githubusercontent.com/u/276501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martynsmith"><b>Martyn Smith</b></a><br><sub>&#64;martynsmith</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">507</td>
-<td><a href="https://github.com/axclogo"><img src="https://avatars.githubusercontent.com/u/18309238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axclogo"><b>AxcLogo</b></a><br><sub>&#64;axclogo</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">19</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">508</td>
-<td><a href="https://github.com/jblance"><img src="https://avatars.githubusercontent.com/u/1266998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jblance"><b>John Blance</b></a><br><sub>&#64;jblance</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">14</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">509</td>
-<td><a href="https://github.com/kellymilligan"><img src="https://avatars.githubusercontent.com/u/6025493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kellymilligan"><b>Kelly Milligan</b></a><br><sub>&#64;kellymilligan</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">510</td>
-<td><a href="https://github.com/wseagar"><img src="https://avatars.githubusercontent.com/u/9096644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wseagar"><b>William Seagar</b></a><br><sub>&#64;wseagar</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">511</td>
-<td><a href="https://github.com/soundasleep"><img src="https://avatars.githubusercontent.com/u/3889656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soundasleep"><b>Jevon Wright</b></a><br><sub>&#64;soundasleep</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">211</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">512</td>
-<td><a href="https://github.com/fallaciousreasoning"><img src="https://avatars.githubusercontent.com/u/7678024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fallaciousreasoning"><b>Jay Harris</b></a><br><sub>&#64;fallaciousreasoning</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">121</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">513</td>
-<td><a href="https://github.com/staugaard"><img src="https://avatars.githubusercontent.com/u/4300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/staugaard"><b>Mick Staugaard</b></a><br><sub>&#64;staugaard</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">85</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">514</td>
-<td><a href="https://github.com/mauricevancooten"><img src="https://avatars.githubusercontent.com/u/3711313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauricevancooten"><b>Maurice van Cooten</b></a><br><sub>&#64;mauricevancooten</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">17</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">515</td>
-<td><a href="https://github.com/tien"><img src="https://avatars.githubusercontent.com/u/19813755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tien"><b>Tiến Nguyễn Khắc</b></a><br><sub>&#64;tien</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">516</td>
-<td><a href="https://github.com/tomzo"><img src="https://avatars.githubusercontent.com/u/5710970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomzo"><b>Tom Setkowski</b></a><br><sub>&#64;tomzo</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">95</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">517</td>
-<td><a href="https://github.com/acroucher"><img src="https://avatars.githubusercontent.com/u/1060785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acroucher"><b>Adrian Croucher</b></a><br><sub>&#64;acroucher</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">518</td>
-<td><a href="https://github.com/joshmcarthur"><img src="https://avatars.githubusercontent.com/u/292020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshmcarthur"><b>Josh McArthur</b></a><br><sub>&#64;joshmcarthur</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">519</td>
-<td><a href="https://github.com/mwh"><img src="https://avatars.githubusercontent.com/u/118498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwh"><b>Michael Homer</b></a><br><sub>&#64;mwh</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">520</td>
-<td><a href="https://github.com/thekiwicoder0"><img src="https://avatars.githubusercontent.com/u/1235536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thekiwicoder0"><b>TheKiwiCoder</b></a><br><sub>&#64;thekiwicoder0</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">14</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">521</td>
-<td><a href="https://github.com/hamishforbes"><img src="https://avatars.githubusercontent.com/u/1282135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamishforbes"><b>Hamish Forbes</b></a><br><sub>&#64;hamishforbes</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">0</td>
-<td><sub>Christchurch, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">522</td>
-<td><a href="https://github.com/phage-nz"><img src="https://avatars.githubusercontent.com/u/18238564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phage-nz"><b>Chris</b></a><br><sub>&#64;phage-nz</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">5</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">523</td>
-<td><a href="https://github.com/stecman"><img src="https://avatars.githubusercontent.com/u/2230769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stecman"><b>Stephen Holdaway</b></a><br><sub>&#64;stecman</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">27</td>
-<td><sub>Wellington, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">524</td>
-<td><a href="https://github.com/yswery"><img src="https://avatars.githubusercontent.com/u/6571918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yswery"><b>Yif Swery</b></a><br><sub>&#64;yswery</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">21</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">525</td>
-<td><a href="https://github.com/ntduan"><img src="https://avatars.githubusercontent.com/u/7029338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntduan"><b>Nantian</b></a><br><sub>&#64;ntduan</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">17</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">526</td>
-<td><a href="https://github.com/brehaut"><img src="https://avatars.githubusercontent.com/u/52446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brehaut"><b>Andrew Brehaut</b></a><br><sub>&#64;brehaut</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">8</td>
-<td><sub>Hamilton, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">527</td>
-<td><a href="https://github.com/14H034160212"><img src="https://avatars.githubusercontent.com/u/23516191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/14H034160212"><b>Qiming Bao</b></a><br><sub>&#64;14H034160212</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">528</td>
-<td><a href="https://github.com/fredcooke"><img src="https://avatars.githubusercontent.com/u/36983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredcooke"><b>Fred Cooke</b></a><br><sub>&#64;fredcooke</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">529</td>
-<td><a href="https://github.com/matt-auckland"><img src="https://avatars.githubusercontent.com/u/12672050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matt-auckland"><b>Mathew</b></a><br><sub>&#64;matt-auckland</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">60</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">530</td>
-<td><a href="https://github.com/theunrepentantgeek"><img src="https://avatars.githubusercontent.com/u/1272094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theunrepentantgeek"><b>Bevan Arps</b></a><br><sub>&#64;theunrepentantgeek</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">52</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">531</td>
-<td><a href="https://github.com/synap5e"><img src="https://avatars.githubusercontent.com/u/2515062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/synap5e"><b>Simon Pinfold</b></a><br><sub>&#64;synap5e</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">46</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">532</td>
-<td><a href="https://github.com/Aatch"><img src="https://avatars.githubusercontent.com/u/342416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aatch"><b>James Miller</b></a><br><sub>&#64;Aatch</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">39</td>
-<td><sub>Wellington, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">533</td>
-<td><a href="https://github.com/phicau"><img src="https://avatars.githubusercontent.com/u/8100593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phicau"><b>Pablo Higuera</b></a><br><sub>&#64;phicau</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">534</td>
-<td><a href="https://github.com/Yortw"><img src="https://avatars.githubusercontent.com/u/6725891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yortw"><b>Troy Willmot</b></a><br><sub>&#64;Yortw</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">44</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">535</td>
-<td><a href="https://github.com/South-Paw"><img src="https://avatars.githubusercontent.com/u/2154764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/South-Paw"><b>Alex Gabites</b></a><br><sub>&#64;South-Paw</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">37</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">536</td>
-<td><a href="https://github.com/brendon"><img src="https://avatars.githubusercontent.com/u/81871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brendon"><b>Brendon Muir</b></a><br><sub>&#64;brendon</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">0</td>
-<td><sub>Hamilton, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">537</td>
-<td><a href="https://github.com/caofanCPU"><img src="https://avatars.githubusercontent.com/u/26968137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caofanCPU"><b>D8ger</b></a><br><sub>&#64;caofanCPU</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">484</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">538</td>
-<td><a href="https://github.com/DominicMaas"><img src="https://avatars.githubusercontent.com/u/5589453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominicMaas"><b>Dominic Maas</b></a><br><sub>&#64;DominicMaas</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">29</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">539</td>
-<td><a href="https://github.com/ascent12"><img src="https://avatars.githubusercontent.com/u/5235114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ascent12"><b>Scott Anderson</b></a><br><sub>&#64;ascent12</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">24</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">540</td>
-<td><a href="https://github.com/H4TIUX"><img src="https://avatars.githubusercontent.com/u/162725013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/H4TIUX"><b>H4TIUX</b></a><br><sub>&#64;H4TIUX</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">12</td>
-<td><sub>Hamilton, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">541</td>
-<td><a href="https://github.com/eccentricdevotion"><img src="https://avatars.githubusercontent.com/u/1841924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eccentricdevotion"><b>Eccentric Devotion</b></a><br><sub>&#64;eccentricdevotion</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">542</td>
-<td><a href="https://github.com/gnurio"><img src="https://avatars.githubusercontent.com/u/6743730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gnurio"><b>George Nurijanian</b></a><br><sub>&#64;gnurio</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">543</td>
-<td><a href="https://github.com/jeansfish"><img src="https://avatars.githubusercontent.com/u/2324586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeansfish"><b>Zhaofeng Yu</b></a><br><sub>&#64;jeansfish</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">544</td>
-<td><a href="https://github.com/willbryant"><img src="https://avatars.githubusercontent.com/u/12062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willbryant"><b>Will Bryant</b></a><br><sub>&#64;willbryant</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">56</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">545</td>
-<td><a href="https://github.com/VikOlliver"><img src="https://avatars.githubusercontent.com/u/4644768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VikOlliver"><b>Vik Olliver</b></a><br><sub>&#64;VikOlliver</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">20</td>
-<td><sub>NZ</sub></td>
-</tr>
-<tr>
-<td align="right">546</td>
-<td><a href="https://github.com/avkonst"><img src="https://avatars.githubusercontent.com/u/3971413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avkonst"><b>Andrey</b></a><br><sub>&#64;avkonst</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">547</td>
-<td><a href="https://github.com/gregplaysguitar"><img src="https://avatars.githubusercontent.com/u/23109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gregplaysguitar"><b>Greg Brown</b></a><br><sub>&#64;gregplaysguitar</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">0</td>
-<td><sub>Christchurch, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">548</td>
-<td><a href="https://github.com/vinhnglx"><img src="https://avatars.githubusercontent.com/u/1997137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinhnglx"><b>Vincent Nguyen</b></a><br><sub>&#64;vinhnglx</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">128</td>
-<td><sub>Hamilton, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">549</td>
-<td><a href="https://github.com/tacshi"><img src="https://avatars.githubusercontent.com/u/9602839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tacshi"><b>Rocky Shi</b></a><br><sub>&#64;tacshi</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">29</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">550</td>
-<td><a href="https://github.com/rowanoulton"><img src="https://avatars.githubusercontent.com/u/185649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rowanoulton"><b>Rowan Oulton</b></a><br><sub>&#64;rowanoulton</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">551</td>
-<td><a href="https://github.com/fauxparse"><img src="https://avatars.githubusercontent.com/u/530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fauxparse"><b>Matt Powell</b></a><br><sub>&#64;fauxparse</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">155</td>
-<td><sub>Te Whanganui-a-Tara, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">552</td>
-<td><a href="https://github.com/datacute"><img src="https://avatars.githubusercontent.com/u/325854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datacute"><b>Stephen Denne</b></a><br><sub>&#64;datacute</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">35</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">553</td>
-<td><a href="https://github.com/davetimmins"><img src="https://avatars.githubusercontent.com/u/1118347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davetimmins"><b>Dave Timmins</b></a><br><sub>&#64;davetimmins</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">554</td>
-<td><a href="https://github.com/jonnnnyw"><img src="https://avatars.githubusercontent.com/u/5824499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonnnnyw"><b>Jonny Wenmoth</b></a><br><sub>&#64;jonnnnyw</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">555</td>
-<td><a href="https://github.com/kyhwana"><img src="https://avatars.githubusercontent.com/u/1559707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyhwana"><b>Kyhwana Pardus</b></a><br><sub>&#64;kyhwana</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">556</td>
-<td><a href="https://github.com/pmachapman"><img src="https://avatars.githubusercontent.com/u/8665431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmachapman"><b>Peter Chapman</b></a><br><sub>&#64;pmachapman</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">557</td>
-<td><a href="https://github.com/severity1"><img src="https://avatars.githubusercontent.com/u/1973846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/severity1"><b>John Reilly Pospos</b></a><br><sub>&#64;severity1</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">558</td>
-<td><a href="https://github.com/snicolast"><img src="https://avatars.githubusercontent.com/u/34808101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snicolast"><b>Sergi Nicolás</b></a><br><sub>&#64;snicolast</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">559</td>
-<td><a href="https://github.com/stoic1979"><img src="https://avatars.githubusercontent.com/u/391709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stoic1979"><b>Navjot Singh</b></a><br><sub>&#64;stoic1979</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">160</td>
-<td><sub>Hamilton, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">560</td>
-<td><a href="https://github.com/hipsterjazzbo"><img src="https://avatars.githubusercontent.com/u/231361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hipsterjazzbo"><b>Hazel Fidecaro</b></a><br><sub>&#64;hipsterjazzbo</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">125</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">561</td>
-<td><a href="https://github.com/ghiden"><img src="https://avatars.githubusercontent.com/u/17842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghiden"><b>Hidenari Nozaki</b></a><br><sub>&#64;ghiden</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">75</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">562</td>
-<td><a href="https://github.com/stoggi"><img src="https://avatars.githubusercontent.com/u/5227285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stoggi"><b>Jeremy Stott</b></a><br><sub>&#64;stoggi</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">47</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">563</td>
-<td><a href="https://github.com/SovGVD"><img src="https://avatars.githubusercontent.com/u/1747488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SovGVD"><b>Gleb Niner</b></a><br><sub>&#64;SovGVD</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">52</td>
-<td><sub>New Zealand, Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">564</td>
-<td><a href="https://github.com/sleemanj"><img src="https://avatars.githubusercontent.com/u/207209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sleemanj"><b>James Sleeman</b></a><br><sub>&#64;sleemanj</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">45</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">565</td>
-<td><a href="https://github.com/stormtek"><img src="https://avatars.githubusercontent.com/u/1317080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stormtek"><b>stormtek</b></a><br><sub>&#64;stormtek</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">15</td>
-<td><sub>Dunedin, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">566</td>
-<td><a href="https://github.com/simeonpilgrim"><img src="https://avatars.githubusercontent.com/u/3347507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simeonpilgrim"><b>Simeon Pilgrim</b></a><br><sub>&#64;simeonpilgrim</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">14</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">567</td>
-<td><a href="https://github.com/psiphi75"><img src="https://avatars.githubusercontent.com/u/2125796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/psiphi75"><b>Simon Werner</b></a><br><sub>&#64;psiphi75</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">568</td>
-<td><a href="https://github.com/CDFER"><img src="https://avatars.githubusercontent.com/u/24196189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CDFER"><b>Chris</b></a><br><sub>&#64;CDFER</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">44</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">569</td>
-<td><a href="https://github.com/tugascript"><img src="https://avatars.githubusercontent.com/u/64930104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tugascript"><b>Afonso Barracha</b></a><br><sub>&#64;tugascript</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">28</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">570</td>
-<td><a href="https://github.com/dclelland"><img src="https://avatars.githubusercontent.com/u/967985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dclelland"><b>Daniel Clelland</b></a><br><sub>&#64;dclelland</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">571</td>
-<td><a href="https://github.com/jaedb"><img src="https://avatars.githubusercontent.com/u/1711444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaedb"><b>James Barnsley</b></a><br><sub>&#64;jaedb</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">0</td>
-<td><sub>Marlborough, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">572</td>
-<td><a href="https://github.com/mattfrear"><img src="https://avatars.githubusercontent.com/u/169179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattfrear"><b>Matt Frear</b></a><br><sub>&#64;mattfrear</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">7</td>
-<td><sub>Tauranga, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">573</td>
-<td><a href="https://github.com/maknz"><img src="https://avatars.githubusercontent.com/u/992356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maknz"><b>Regan McEntyre</b></a><br><sub>&#64;maknz</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">574</td>
-<td><a href="https://github.com/timburgess"><img src="https://avatars.githubusercontent.com/u/28915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timburgess"><b>Tim Burgess</b></a><br><sub>&#64;timburgess</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">0</td>
-<td><sub>Dunedin, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">575</td>
-<td><a href="https://github.com/walter"><img src="https://avatars.githubusercontent.com/u/10767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walter"><b>Walter McGinnis</b></a><br><sub>&#64;walter</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">576</td>
-<td><a href="https://github.com/douglasbagnall"><img src="https://avatars.githubusercontent.com/u/131030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/douglasbagnall"><b>Douglas Bagnall</b></a><br><sub>&#64;douglasbagnall</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">38</td>
-<td><sub>Wellington, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">577</td>
-<td><a href="https://github.com/gchan"><img src="https://avatars.githubusercontent.com/u/1182969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gchan"><b>Gordon Chan</b></a><br><sub>&#64;gchan</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">578</td>
-<td><a href="https://github.com/myquay"><img src="https://avatars.githubusercontent.com/u/629527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/myquay"><b>Michael McKenna</b></a><br><sub>&#64;myquay</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">0</td>
-<td><sub>Hawke&#39;s Bay</sub></td>
-</tr>
-<tr>
-<td align="right">579</td>
-<td><a href="https://github.com/ScreamingHawk"><img src="https://avatars.githubusercontent.com/u/1460552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScreamingHawk"><b>Michael Standen</b></a><br><sub>&#64;ScreamingHawk</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">170</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">580</td>
-<td><a href="https://github.com/bittercoder"><img src="https://avatars.githubusercontent.com/u/156155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bittercoder"><b>Alex Henderson</b></a><br><sub>&#64;bittercoder</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">78</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">581</td>
-<td><a href="https://github.com/Tom-Alexander"><img src="https://avatars.githubusercontent.com/u/1132330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tom-Alexander"><b>Tom Alexander</b></a><br><sub>&#64;Tom-Alexander</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">37</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">582</td>
-<td><a href="https://github.com/aidin36"><img src="https://avatars.githubusercontent.com/u/3810651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aidin36"><b>Aidin Gharibnavaz</b></a><br><sub>&#64;aidin36</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">583</td>
-<td><a href="https://github.com/newzealandpaul"><img src="https://avatars.githubusercontent.com/u/9672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/newzealandpaul"><b>Paul</b></a><br><sub>&#64;newzealandpaul</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">584</td>
-<td><a href="https://github.com/stojg"><img src="https://avatars.githubusercontent.com/u/485130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stojg"><b>Stig Lindqvist</b></a><br><sub>&#64;stojg</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">58</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">585</td>
-<td><a href="https://github.com/mirnovov"><img src="https://avatars.githubusercontent.com/u/73574818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirnovov"><b>mirnovov</b></a><br><sub>&#64;mirnovov</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">22</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">586</td>
-<td><a href="https://github.com/revenz"><img src="https://avatars.githubusercontent.com/u/958400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revenz"><b>John Andrews</b></a><br><sub>&#64;revenz</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">14</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">587</td>
-<td><a href="https://github.com/jinthagerman"><img src="https://avatars.githubusercontent.com/u/1154508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jinthagerman"><b>Jin Budelmann</b></a><br><sub>&#64;jinthagerman</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">588</td>
-<td><a href="https://github.com/JJJollyjim"><img src="https://avatars.githubusercontent.com/u/691552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JJJollyjim"><b>Jamie</b></a><br><sub>&#64;JJJollyjim</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">589</td>
-<td><a href="https://github.com/patrickdavey"><img src="https://avatars.githubusercontent.com/u/549469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patrickdavey"><b>Patrick Davey</b></a><br><sub>&#64;patrickdavey</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">117</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">590</td>
-<td><a href="https://github.com/cdave1"><img src="https://avatars.githubusercontent.com/u/157290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdave1"><b>David Petrie</b></a><br><sub>&#64;cdave1</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">92</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">591</td>
-<td><a href="https://github.com/justinlatimer"><img src="https://avatars.githubusercontent.com/u/479785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justinlatimer"><b>Justin Latimer</b></a><br><sub>&#64;justinlatimer</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">42</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">592</td>
-<td><a href="https://github.com/janithl"><img src="https://avatars.githubusercontent.com/u/930416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janithl"><b>Janith Leanage</b></a><br><sub>&#64;janithl</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">593</td>
-<td><a href="https://github.com/xuwupeng2000"><img src="https://avatars.githubusercontent.com/u/2241982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xuwupeng2000"><b>Jack Wu</b></a><br><sub>&#64;xuwupeng2000</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">594</td>
-<td><a href="https://github.com/jamsch"><img src="https://avatars.githubusercontent.com/u/12927717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamsch"><b>jamsch</b></a><br><sub>&#64;jamsch</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">86</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">595</td>
-<td><a href="https://github.com/nmaquet"><img src="https://avatars.githubusercontent.com/u/248304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nmaquet"><b>Nicolas Maquet</b></a><br><sub>&#64;nmaquet</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">35</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">596</td>
-<td><a href="https://github.com/isaac-udy"><img src="https://avatars.githubusercontent.com/u/18519051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaac-udy"><b>Isaac Udy</b></a><br><sub>&#64;isaac-udy</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">20</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">597</td>
-<td><a href="https://github.com/k0d13"><img src="https://avatars.githubusercontent.com/u/40654585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k0d13"><b>Kodie</b></a><br><sub>&#64;k0d13</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">91</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">598</td>
-<td><a href="https://github.com/LXGaming"><img src="https://avatars.githubusercontent.com/u/10443061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LXGaming"><b>Alex Thomson</b></a><br><sub>&#64;LXGaming</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">63</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">599</td>
-<td><a href="https://github.com/Dabomstew"><img src="https://avatars.githubusercontent.com/u/4035468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dabomstew"><b>Dabomstew</b></a><br><sub>&#64;Dabomstew</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">25</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">600</td>
-<td><a href="https://github.com/fengnz"><img src="https://avatars.githubusercontent.com/u/48372088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fengnz"><b>YufengDeng峰哥</b></a><br><sub>&#64;fengnz</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">18</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">601</td>
-<td><a href="https://github.com/sethyates"><img src="https://avatars.githubusercontent.com/u/29878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sethyates"><b>Seth Yates</b></a><br><sub>&#64;sethyates</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">602</td>
-<td><a href="https://github.com/johndeverall"><img src="https://avatars.githubusercontent.com/u/3393900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johndeverall"><b>John Deverall</b></a><br><sub>&#64;johndeverall</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">25</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">603</td>
-<td><a href="https://github.com/pamidur"><img src="https://avatars.githubusercontent.com/u/4095184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pamidur"><b>Oleksandr Hulyi</b></a><br><sub>&#64;pamidur</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">23</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">604</td>
-<td><a href="https://github.com/jonny12375"><img src="https://avatars.githubusercontent.com/u/2999736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonny12375"><b>Jonathan Clark</b></a><br><sub>&#64;jonny12375</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">6</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">605</td>
-<td><a href="https://github.com/chriswiggins"><img src="https://avatars.githubusercontent.com/u/2830609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chriswiggins"><b>Chris Wiggins</b></a><br><sub>&#64;chriswiggins</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">606</td>
-<td><a href="https://github.com/eadz"><img src="https://avatars.githubusercontent.com/u/11939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eadz"><b>Eaden McKee</b></a><br><sub>&#64;eadz</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand / Global</sub></td>
-</tr>
-<tr>
-<td align="right">607</td>
-<td><a href="https://github.com/JakeTheRabbit"><img src="https://avatars.githubusercontent.com/u/123831499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JakeTheRabbit"><b>Jake The Rabbit</b></a><br><sub>&#64;JakeTheRabbit</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">0</td>
-<td><sub>NZ</sub></td>
-</tr>
-<tr>
-<td align="right">608</td>
-<td><a href="https://github.com/matthewbuchanan"><img src="https://avatars.githubusercontent.com/u/531516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matthewbuchanan"><b>Matthew Buchanan</b></a><br><sub>&#64;matthewbuchanan</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">609</td>
-<td><a href="https://github.com/ncjones"><img src="https://avatars.githubusercontent.com/u/1155592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ncjones"><b>Nathan Jones</b></a><br><sub>&#64;ncjones</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">0</td>
-<td><sub>Waikato</sub></td>
-</tr>
-<tr>
-<td align="right">610</td>
-<td><a href="https://github.com/PaulNieuwelaar"><img src="https://avatars.githubusercontent.com/u/14048382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulNieuwelaar"><b>Paul Nieuwelaar</b></a><br><sub>&#64;PaulNieuwelaar</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">0</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">611</td>
-<td><a href="https://github.com/bohwaz"><img src="https://avatars.githubusercontent.com/u/584819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bohwaz"><b>BohwaZ</b></a><br><sub>&#64;bohwaz</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">113</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">612</td>
-<td><a href="https://github.com/kylewetton"><img src="https://avatars.githubusercontent.com/u/40445966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kylewetton"><b>Kyle Wetton</b></a><br><sub>&#64;kylewetton</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">37</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">613</td>
-<td><a href="https://github.com/mikevoets"><img src="https://avatars.githubusercontent.com/u/4422159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikevoets"><b>Mike Voets</b></a><br><sub>&#64;mikevoets</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">25</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">614</td>
-<td><a href="https://github.com/ChiriVulpes"><img src="https://avatars.githubusercontent.com/u/6081834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChiriVulpes"><b>Chiri Vulpes</b></a><br><sub>&#64;ChiriVulpes</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">615</td>
-<td><a href="https://github.com/jyruzicka"><img src="https://avatars.githubusercontent.com/u/2096454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jyruzicka"><b>Jan-Yves Ruzicka</b></a><br><sub>&#64;jyruzicka</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">616</td>
-<td><a href="https://github.com/rob42"><img src="https://avatars.githubusercontent.com/u/3239261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rob42"><b>rob42</b></a><br><sub>&#64;rob42</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">0</td>
-<td><sub>NZ</sub></td>
-</tr>
-<tr>
-<td align="right">617</td>
-<td><a href="https://github.com/tveastman"><img src="https://avatars.githubusercontent.com/u/1849162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tveastman"><b>Tom Eastman</b></a><br><sub>&#64;tveastman</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">618</td>
-<td><a href="https://github.com/phpsa"><img src="https://avatars.githubusercontent.com/u/952595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phpsa"><b>Craig Smith</b></a><br><sub>&#64;phpsa</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">200</td>
-<td><sub>Christchurch New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">619</td>
-<td><a href="https://github.com/matthewhartstonge"><img src="https://avatars.githubusercontent.com/u/6119549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matthewhartstonge"><b>Matthew Hartstonge</b></a><br><sub>&#64;matthewhartstonge</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">76</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">620</td>
-<td><a href="https://github.com/tim-field"><img src="https://avatars.githubusercontent.com/u/1326910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tim-field"><b>Tim Field</b></a><br><sub>&#64;tim-field</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">41</td>
-<td><sub>Dunedin New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">621</td>
-<td><a href="https://github.com/Lerc"><img src="https://avatars.githubusercontent.com/u/139390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lerc"><b>Neil Graham</b></a><br><sub>&#64;Lerc</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">29</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">622</td>
-<td><a href="https://github.com/eoinkelly"><img src="https://avatars.githubusercontent.com/u/599867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eoinkelly"><b>Eoin Kelly</b></a><br><sub>&#64;eoinkelly</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">88</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">623</td>
-<td><a href="https://github.com/rock3125"><img src="https://avatars.githubusercontent.com/u/10509162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rock3125"><b>Rock de Vocht</b></a><br><sub>&#64;rock3125</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">57</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">624</td>
-<td><a href="https://github.com/Kizari"><img src="https://avatars.githubusercontent.com/u/25322543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kizari"><b>Kizari</b></a><br><sub>&#64;Kizari</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">12</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">625</td>
-<td><a href="https://github.com/jonathancurrie"><img src="https://avatars.githubusercontent.com/u/4051369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathancurrie"><b>Jonathan Currie</b></a><br><sub>&#64;jonathancurrie</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">9</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">626</td>
-<td><a href="https://github.com/kamilhepner"><img src="https://avatars.githubusercontent.com/u/64246548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamilhepner"><b>Kamil Hepner</b></a><br><sub>&#64;kamilhepner</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">627</td>
-<td><a href="https://github.com/aegis1980"><img src="https://avatars.githubusercontent.com/u/4284988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aegis1980"><b>Jon Robinson</b></a><br><sub>&#64;aegis1980</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">628</td>
-<td><a href="https://github.com/araichev"><img src="https://avatars.githubusercontent.com/u/4087432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/araichev"><b>Alexander Raichev</b></a><br><sub>&#64;araichev</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">629</td>
-<td><a href="https://github.com/billforsternz"><img src="https://avatars.githubusercontent.com/u/6622282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/billforsternz"><b>Bill Forster</b></a><br><sub>&#64;billforsternz</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">630</td>
-<td><a href="https://github.com/cravall"><img src="https://avatars.githubusercontent.com/u/525090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cravall"><b>Charles Vallance</b></a><br><sub>&#64;cravall</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">49</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">631</td>
-<td><a href="https://github.com/chrusty"><img src="https://avatars.githubusercontent.com/u/1902132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrusty"><b>Prawn</b></a><br><sub>&#64;chrusty</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">46</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">632</td>
-<td><a href="https://github.com/jrestall"><img src="https://avatars.githubusercontent.com/u/6826786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrestall"><b>James Restall</b></a><br><sub>&#64;jrestall</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">31</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">633</td>
-<td><a href="https://github.com/sno6"><img src="https://avatars.githubusercontent.com/u/8223143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sno6"><b>Farley</b></a><br><sub>&#64;sno6</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">31</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">634</td>
-<td><a href="https://github.com/geoffleyland"><img src="https://avatars.githubusercontent.com/u/691516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geoffleyland"><b>Geoff Leyland</b></a><br><sub>&#64;geoffleyland</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">23</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">635</td>
-<td><a href="https://github.com/zarocknz"><img src="https://avatars.githubusercontent.com/u/7462446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zarocknz"><b>DouG</b></a><br><sub>&#64;zarocknz</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">14</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">636</td>
-<td><a href="https://github.com/HardCoreCodin"><img src="https://avatars.githubusercontent.com/u/2188218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HardCoreCodin"><b>Arnon Marcus</b></a><br><sub>&#64;HardCoreCodin</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">637</td>
-<td><a href="https://github.com/hailwood"><img src="https://avatars.githubusercontent.com/u/709773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hailwood"><b>Matthew Hailwood</b></a><br><sub>&#64;hailwood</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">62</td>
-<td><sub>Napier, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">638</td>
-<td><a href="https://github.com/wangyeee"><img src="https://avatars.githubusercontent.com/u/3351714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wangyeee"><b>Ye Wang</b></a><br><sub>&#64;wangyeee</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">28</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">639</td>
-<td><a href="https://github.com/ajrgodfrey"><img src="https://avatars.githubusercontent.com/u/12948762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajrgodfrey"><b>Jonathan Godfrey</b></a><br><sub>&#64;ajrgodfrey</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">17</td>
-<td><sub>Palmerston North, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">640</td>
-<td><a href="https://github.com/samcook"><img src="https://avatars.githubusercontent.com/u/223639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samcook"><b>Sam Cook</b></a><br><sub>&#64;samcook</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">641</td>
-<td><a href="https://github.com/wfxiaolong"><img src="https://avatars.githubusercontent.com/u/10876445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wfxiaolong"><b>Horton</b></a><br><sub>&#64;wfxiaolong</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">642</td>
-<td><a href="https://github.com/sydcanem"><img src="https://avatars.githubusercontent.com/u/646857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sydcanem"><b>JSantos</b></a><br><sub>&#64;sydcanem</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">73</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">643</td>
-<td><a href="https://github.com/DavidMoore"><img src="https://avatars.githubusercontent.com/u/141396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidMoore"><b>David Moore</b></a><br><sub>&#64;DavidMoore</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">23</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">644</td>
-<td><a href="https://github.com/bpceee"><img src="https://avatars.githubusercontent.com/u/4188573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpceee"><b>Ken Bi</b></a><br><sub>&#64;bpceee</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">645</td>
-<td><a href="https://github.com/ChathuraHettiarachchi"><img src="https://avatars.githubusercontent.com/u/13764097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChathuraHettiarachchi"><b>Choota</b></a><br><sub>&#64;ChathuraHettiarachchi</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">101</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">646</td>
-<td><a href="https://github.com/andruhon"><img src="https://avatars.githubusercontent.com/u/1694497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andruhon"><b>Andrew Kondratev</b></a><br><sub>&#64;andruhon</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">35</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">647</td>
-<td><a href="https://github.com/krolaw"><img src="https://avatars.githubusercontent.com/u/3317970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krolaw"><b>Richard Warburton</b></a><br><sub>&#64;krolaw</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">27</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">648</td>
-<td><a href="https://github.com/coop182"><img src="https://avatars.githubusercontent.com/u/1443208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coop182"><b>Matt Cooper</b></a><br><sub>&#64;coop182</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">15</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">649</td>
-<td><a href="https://github.com/peterburk"><img src="https://avatars.githubusercontent.com/u/766724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterburk"><b>Peter Burkimsher</b></a><br><sub>&#64;peterburk</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">650</td>
-<td><a href="https://github.com/shermp"><img src="https://avatars.githubusercontent.com/u/14854761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shermp"><b>Sherman Perry</b></a><br><sub>&#64;shermp</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">45</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">651</td>
-<td><a href="https://github.com/terrymacdonald"><img src="https://avatars.githubusercontent.com/u/5721772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terrymacdonald"><b>terrymacdonald</b></a><br><sub>&#64;terrymacdonald</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">32</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">652</td>
-<td><a href="https://github.com/BFrizzleFoShizzle"><img src="https://avatars.githubusercontent.com/u/3278884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BFrizzleFoShizzle"><b>Bryden Frizzell</b></a><br><sub>&#64;BFrizzleFoShizzle</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">27</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">653</td>
-<td><a href="https://github.com/cwbaker"><img src="https://avatars.githubusercontent.com/u/681179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cwbaker"><b>Charles Baker</b></a><br><sub>&#64;cwbaker</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">654</td>
-<td><a href="https://github.com/tilln"><img src="https://avatars.githubusercontent.com/u/19366960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tilln"><b>Till Neunast</b></a><br><sub>&#64;tilln</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">655</td>
-<td><a href="https://github.com/ygweric"><img src="https://avatars.githubusercontent.com/u/2714474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ygweric"><b>国wei（Eric）</b></a><br><sub>&#64;ygweric</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">107</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">656</td>
-<td><a href="https://github.com/wulfsolter"><img src="https://avatars.githubusercontent.com/u/1692132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wulfsolter"><b>Wulf Sölter</b></a><br><sub>&#64;wulfsolter</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">36</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">657</td>
-<td><a href="https://github.com/christiandavid"><img src="https://avatars.githubusercontent.com/u/709340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christiandavid"><b>cнrιѕтιan davιd™</b></a><br><sub>&#64;christiandavid</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">10</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">658</td>
-<td><a href="https://github.com/matthewfx"><img src="https://avatars.githubusercontent.com/u/3390107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matthewfx"><b>Mat Nuckowski</b></a><br><sub>&#64;matthewfx</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">6</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">659</td>
-<td><a href="https://github.com/madleech"><img src="https://avatars.githubusercontent.com/u/1756799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madleech"><b>Michael Adams</b></a><br><sub>&#64;madleech</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">0</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">660</td>
-<td><a href="https://github.com/xxgreg"><img src="https://avatars.githubusercontent.com/u/704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xxgreg"><b>Greg Lowe</b></a><br><sub>&#64;xxgreg</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">661</td>
-<td><a href="https://github.com/ejrh"><img src="https://avatars.githubusercontent.com/u/2296764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ejrh"><b>Edmund Horner</b></a><br><sub>&#64;ejrh</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">44</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">662</td>
-<td><a href="https://github.com/xDarkzx"><img src="https://avatars.githubusercontent.com/u/35842612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xDarkzx"><b>Dan</b></a><br><sub>&#64;xDarkzx</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">33</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">663</td>
-<td><a href="https://github.com/bergice"><img src="https://avatars.githubusercontent.com/u/541886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bergice"><b>Andre Kiste</b></a><br><sub>&#64;bergice</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">26</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">664</td>
-<td><a href="https://github.com/thudugala"><img src="https://avatars.githubusercontent.com/u/4112014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thudugala"><b>Elvin (Tharindu) Thudugala</b></a><br><sub>&#64;thudugala</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">21</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">665</td>
-<td><a href="https://github.com/Rhym"><img src="https://avatars.githubusercontent.com/u/1136811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rhym"><b>Ryan Potter</b></a><br><sub>&#64;Rhym</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">20</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">666</td>
-<td><a href="https://github.com/caiobiodere"><img src="https://avatars.githubusercontent.com/u/1935649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caiobiodere"><b>Caio Biodere</b></a><br><sub>&#64;caiobiodere</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">13</td>
-<td><sub>Hamilton, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">667</td>
-<td><a href="https://github.com/danilocastronz"><img src="https://avatars.githubusercontent.com/u/28717893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danilocastronz"><b>Dan Castro</b></a><br><sub>&#64;danilocastronz</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">668</td>
-<td><a href="https://github.com/gahingwoo"><img src="https://avatars.githubusercontent.com/u/143924640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gahingwoo"><b>Ga Hing Woo (Jiaxing Hu)</b></a><br><sub>&#64;gahingwoo</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">669</td>
-<td><a href="https://github.com/jaminNZx"><img src="https://avatars.githubusercontent.com/u/21000749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaminNZx"><b>Jamin</b></a><br><sub>&#64;jaminNZx</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">670</td>
-<td><a href="https://github.com/jlaundry"><img src="https://avatars.githubusercontent.com/u/8847896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlaundry"><b>Jed Laundry</b></a><br><sub>&#64;jlaundry</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">671</td>
-<td><a href="https://github.com/jviney"><img src="https://avatars.githubusercontent.com/u/7051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jviney"><b>Jonathan Viney</b></a><br><sub>&#64;jviney</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">59</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">672</td>
-<td><a href="https://github.com/dvalenciar"><img src="https://avatars.githubusercontent.com/u/31270029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvalenciar"><b>David Valencia</b></a><br><sub>&#64;dvalenciar</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">9</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">673</td>
-<td><a href="https://github.com/sketchy-squirrel"><img src="https://avatars.githubusercontent.com/u/127152568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sketchy-squirrel"><b>Sketchy Squirrel</b></a><br><sub>&#64;sketchy-squirrel</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">2</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">674</td>
-<td><a href="https://github.com/fkleon"><img src="https://avatars.githubusercontent.com/u/448110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fkleon"><b>Frederik Leonhardt</b></a><br><sub>&#64;fkleon</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">675</td>
-<td><a href="https://github.com/kaelemc"><img src="https://avatars.githubusercontent.com/u/62122480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaelemc"><b>Kaelem</b></a><br><sub>&#64;kaelemc</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">676</td>
-<td><a href="https://github.com/leighghunt"><img src="https://avatars.githubusercontent.com/u/349153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leighghunt"><b>Leigh Hunt</b></a><br><sub>&#64;leighghunt</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">0</td>
-<td><sub>Whitby, Porirua, Wellington</sub></td>
-</tr>
-<tr>
-<td align="right">677</td>
-<td><a href="https://github.com/waigani"><img src="https://avatars.githubusercontent.com/u/33275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waigani"><b>Jesse Meek</b></a><br><sub>&#64;waigani</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">678</td>
-<td><a href="https://github.com/Codex-"><img src="https://avatars.githubusercontent.com/u/8297838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Codex-"><b>Alex Miller</b></a><br><sub>&#64;Codex-</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">679</td>
-<td><a href="https://github.com/MichaelGreenNZ"><img src="https://avatars.githubusercontent.com/u/10362074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichaelGreenNZ"><b>Michael Green</b></a><br><sub>&#64;MichaelGreenNZ</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">680</td>
-<td><a href="https://github.com/rikitanone"><img src="https://avatars.githubusercontent.com/u/7113880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rikitanone"><b>Riki</b></a><br><sub>&#64;rikitanone</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">681</td>
-<td><a href="https://github.com/chrk623"><img src="https://avatars.githubusercontent.com/u/31636428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrk623"><b>Charco Hui</b></a><br><sub>&#64;chrk623</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">682</td>
-<td><a href="https://github.com/jnimmo"><img src="https://avatars.githubusercontent.com/u/60687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jnimmo"><b>James Nimmo</b></a><br><sub>&#64;jnimmo</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">683</td>
-<td><a href="https://github.com/Qizhan7"><img src="https://avatars.githubusercontent.com/u/208612137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qizhan7"><b>QZ&amp;North</b></a><br><sub>&#64;Qizhan7</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">684</td>
-<td><a href="https://github.com/lockekk"><img src="https://avatars.githubusercontent.com/u/5400132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lockekk"><b>someone</b></a><br><sub>&#64;lockekk</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">7</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">685</td>
-<td><a href="https://github.com/cowboy-bebug"><img src="https://avatars.githubusercontent.com/u/6591791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cowboy-bebug"><b>Eric Lim</b></a><br><sub>&#64;cowboy-bebug</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">686</td>
-<td><a href="https://github.com/georgephillips"><img src="https://avatars.githubusercontent.com/u/435107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgephillips"><b>George Phillips</b></a><br><sub>&#64;georgephillips</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">0</td>
-<td><sub>Dunedin, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">687</td>
-<td><a href="https://github.com/lokifer"><img src="https://avatars.githubusercontent.com/u/1106701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lokifer"><b>Adam</b></a><br><sub>&#64;lokifer</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">688</td>
-<td><a href="https://github.com/paulkinzett"><img src="https://avatars.githubusercontent.com/u/1943617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulkinzett"><b>Paul Kinzett</b></a><br><sub>&#64;paulkinzett</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">689</td>
-<td><a href="https://github.com/Techdox"><img src="https://avatars.githubusercontent.com/u/33345295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Techdox"><b>Nick Wilkinson</b></a><br><sub>&#64;Techdox</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">690</td>
-<td><a href="https://github.com/ZenWZY"><img src="https://avatars.githubusercontent.com/u/928027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZenWZY"><b>ZW</b></a><br><sub>&#64;ZenWZY</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">87</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">691</td>
-<td><a href="https://github.com/vj2201"><img src="https://avatars.githubusercontent.com/u/93169265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vj2201"><b>vj2201</b></a><br><sub>&#64;vj2201</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">67</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">692</td>
-<td><a href="https://github.com/drawers"><img src="https://avatars.githubusercontent.com/u/11054916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drawers"><b>David Rawson</b></a><br><sub>&#64;drawers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">36</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">693</td>
-<td><a href="https://github.com/tlconnor"><img src="https://avatars.githubusercontent.com/u/37422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tlconnor"><b>Tim Connor</b></a><br><sub>&#64;tlconnor</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">694</td>
-<td><a href="https://github.com/JoshBarr"><img src="https://avatars.githubusercontent.com/u/1715456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshBarr"><b>Josh Barr</b></a><br><sub>&#64;JoshBarr</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">43</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">695</td>
-<td><a href="https://github.com/alattanzio"><img src="https://avatars.githubusercontent.com/u/38122259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alattanzio"><b>Antonio Lattanzio</b></a><br><sub>&#64;alattanzio</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">22</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">696</td>
-<td><a href="https://github.com/blackrabbit17"><img src="https://avatars.githubusercontent.com/u/75771953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackrabbit17"><b>Alain Richardt</b></a><br><sub>&#64;blackrabbit17</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">21</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">697</td>
-<td><a href="https://github.com/peterjthomson"><img src="https://avatars.githubusercontent.com/u/9357736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterjthomson"><b>Peter Thomson</b></a><br><sub>&#64;peterjthomson</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">10</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">698</td>
-<td><a href="https://github.com/borland"><img src="https://avatars.githubusercontent.com/u/6362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borland"><b>Orion Edwards</b></a><br><sub>&#64;borland</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">699</td>
-<td><a href="https://github.com/brentdc-nz"><img src="https://avatars.githubusercontent.com/u/24502224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brentdc-nz"><b>BDC</b></a><br><sub>&#64;brentdc-nz</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">700</td>
-<td><a href="https://github.com/scott-the-programmer"><img src="https://avatars.githubusercontent.com/u/19235440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scott-the-programmer"><b>Scott Murray</b></a><br><sub>&#64;scott-the-programmer</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">701</td>
-<td><a href="https://github.com/xakepnz"><img src="https://avatars.githubusercontent.com/u/26149256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xakepnz"><b>xakepnz</b></a><br><sub>&#64;xakepnz</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">702</td>
-<td><a href="https://github.com/Mozketo"><img src="https://avatars.githubusercontent.com/u/50687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mozketo"><b>Ben Clark-Robinson</b></a><br><sub>&#64;Mozketo</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">27</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">703</td>
-<td><a href="https://github.com/GaaraZhu"><img src="https://avatars.githubusercontent.com/u/2144805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaaraZhu"><b>Gary Zhu</b></a><br><sub>&#64;GaaraZhu</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">26</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">704</td>
-<td><a href="https://github.com/paultuckey"><img src="https://avatars.githubusercontent.com/u/1170968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paultuckey"><b>Paul Tuckey</b></a><br><sub>&#64;paultuckey</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">13</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">705</td>
-<td><a href="https://github.com/mike007jd"><img src="https://avatars.githubusercontent.com/u/31256541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mike007jd"><b>BubuAi</b></a><br><sub>&#64;mike007jd</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">12</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">706</td>
-<td><a href="https://github.com/spiroharvey"><img src="https://avatars.githubusercontent.com/u/147545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spiroharvey"><b>Spiro Harvey</b></a><br><sub>&#64;spiroharvey</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">6</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">707</td>
-<td><a href="https://github.com/elilambnz"><img src="https://avatars.githubusercontent.com/u/14214838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elilambnz"><b>Eli Lamb</b></a><br><sub>&#64;elilambnz</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">5</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">708</td>
-<td><a href="https://github.com/JPrisk"><img src="https://avatars.githubusercontent.com/u/22569730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JPrisk"><b>Joe Prisk</b></a><br><sub>&#64;JPrisk</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">0</td>
-<td><sub>NZ</sub></td>
-</tr>
-<tr>
-<td align="right">709</td>
-<td><a href="https://github.com/mobile-ar"><img src="https://avatars.githubusercontent.com/u/758096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mobile-ar"><b>Fernando Romiti</b></a><br><sub>&#64;mobile-ar</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">710</td>
-<td><a href="https://github.com/chrisb2"><img src="https://avatars.githubusercontent.com/u/3087703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisb2"><b>Chris Borrill</b></a><br><sub>&#64;chrisb2</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">42</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">711</td>
-<td><a href="https://github.com/meld-cp"><img src="https://avatars.githubusercontent.com/u/18450687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meld-cp"><b>meld-cp</b></a><br><sub>&#64;meld-cp</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">25</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">712</td>
-<td><a href="https://github.com/MRL-00"><img src="https://avatars.githubusercontent.com/u/2846782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MRL-00"><b>Matt</b></a><br><sub>&#64;MRL-00</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">23</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">713</td>
-<td><a href="https://github.com/shalskar"><img src="https://avatars.githubusercontent.com/u/6150129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shalskar"><b>Vincent Te Tau</b></a><br><sub>&#64;shalskar</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">16</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">714</td>
-<td><a href="https://github.com/finalduty"><img src="https://avatars.githubusercontent.com/u/4401489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/finalduty"><b>Andy Dustin</b></a><br><sub>&#64;finalduty</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">9</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">715</td>
-<td><a href="https://github.com/ddbullfrog"><img src="https://avatars.githubusercontent.com/u/8954314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ddbullfrog"><b>ddbullfrog</b></a><br><sub>&#64;ddbullfrog</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">1</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">716</td>
-<td><a href="https://github.com/alwex"><img src="https://avatars.githubusercontent.com/u/63174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alwex"><b>Alexandre</b></a><br><sub>&#64;alwex</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">35</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">717</td>
-<td><a href="https://github.com/hauptmech"><img src="https://avatars.githubusercontent.com/u/33941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hauptmech"><b>Hauptmech</b></a><br><sub>&#64;hauptmech</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">718</td>
-<td><a href="https://github.com/mattsroufe"><img src="https://avatars.githubusercontent.com/u/1907959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattsroufe"><b>Matt Sroufe</b></a><br><sub>&#64;mattsroufe</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">41</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">719</td>
-<td><a href="https://github.com/stuartbnz"><img src="https://avatars.githubusercontent.com/u/8148381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stuartbnz"><b>Stuart B</b></a><br><sub>&#64;stuartbnz</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">1</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">720</td>
-<td><a href="https://github.com/tomshanley"><img src="https://avatars.githubusercontent.com/u/7007620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomshanley"><b>Tom Shanley</b></a><br><sub>&#64;tomshanley</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">0</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">721</td>
-<td><a href="https://github.com/Vadoola"><img src="https://avatars.githubusercontent.com/u/299418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vadoola"><b>Carl</b></a><br><sub>&#64;Vadoola</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">722</td>
-<td><a href="https://github.com/codewpf"><img src="https://avatars.githubusercontent.com/u/11781913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codewpf"><b>Alex Wang</b></a><br><sub>&#64;codewpf</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">60</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">723</td>
-<td><a href="https://github.com/nzbasic"><img src="https://avatars.githubusercontent.com/u/54062686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nzbasic"><b>nzbasic</b></a><br><sub>&#64;nzbasic</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">32</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">724</td>
-<td><a href="https://github.com/saint-lascivious"><img src="https://avatars.githubusercontent.com/u/1484933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saint-lascivious"><b>Hayden Pearce</b></a><br><sub>&#64;saint-lascivious</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">29</td>
-<td><sub>Christchurch 8011, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">725</td>
-<td><a href="https://github.com/gregharding"><img src="https://avatars.githubusercontent.com/u/150406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gregharding"><b>greg harding</b></a><br><sub>&#64;gregharding</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">21</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">726</td>
-<td><a href="https://github.com/mrcrowl"><img src="https://avatars.githubusercontent.com/u/1796256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrcrowl"><b>mrcrowl</b></a><br><sub>&#64;mrcrowl</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">13</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">727</td>
-<td><a href="https://github.com/sawcordwell"><img src="https://avatars.githubusercontent.com/u/4156900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sawcordwell"><b>Steven Cordwell</b></a><br><sub>&#64;sawcordwell</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">7</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">728</td>
-<td><a href="https://github.com/BerndWessels"><img src="https://avatars.githubusercontent.com/u/1776695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BerndWessels"><b>Bernd Wessels</b></a><br><sub>&#64;BerndWessels</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">729</td>
-<td><a href="https://github.com/brogan89"><img src="https://avatars.githubusercontent.com/u/8637789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brogan89"><b>brogan</b></a><br><sub>&#64;brogan89</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">730</td>
-<td><a href="https://github.com/FeroxFoxxo"><img src="https://avatars.githubusercontent.com/u/51069105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FeroxFoxxo"><b>Daniel Munn</b></a><br><sub>&#64;FeroxFoxxo</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">731</td>
-<td><a href="https://github.com/keithn"><img src="https://avatars.githubusercontent.com/u/86080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithn"><b>Keith Nicholas</b></a><br><sub>&#64;keithn</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">732</td>
-<td><a href="https://github.com/rushmore"><img src="https://avatars.githubusercontent.com/u/175225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rushmore"><b>rushmore</b></a><br><sub>&#64;rushmore</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">0</td>
-<td><sub>Hamilton, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">733</td>
-<td><a href="https://github.com/JamesVeug"><img src="https://avatars.githubusercontent.com/u/7586886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamesVeug"><b>James Veugelaers</b></a><br><sub>&#64;JamesVeug</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">60</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">734</td>
-<td><a href="https://github.com/sinclairnick"><img src="https://avatars.githubusercontent.com/u/11885983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinclairnick"><b>Nick Sinclair</b></a><br><sub>&#64;sinclairnick</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">52</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">735</td>
-<td><a href="https://github.com/CarlosNZ"><img src="https://avatars.githubusercontent.com/u/5456533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlosNZ"><b>Carl Smith</b></a><br><sub>&#64;CarlosNZ</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">23</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">736</td>
-<td><a href="https://github.com/RyanWelly"><img src="https://avatars.githubusercontent.com/u/100173972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanWelly"><b>Ryan Winter</b></a><br><sub>&#64;RyanWelly</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">17</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">737</td>
-<td><a href="https://github.com/jeb5"><img src="https://avatars.githubusercontent.com/u/26765018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeb5"><b>Jeb Nicholson</b></a><br><sub>&#64;jeb5</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">16</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">738</td>
-<td><a href="https://github.com/damonlynch"><img src="https://avatars.githubusercontent.com/u/1749868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damonlynch"><b>Damon Lynch</b></a><br><sub>&#64;damonlynch</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">10</td>
-<td><sub>Lower Hutt, Aotearoa New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">739</td>
-<td><a href="https://github.com/ZZ-Cat"><img src="https://avatars.githubusercontent.com/u/48301275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZZ-Cat"><b>Cassandra &quot;ZZ Cat&quot; Robinson</b></a><br><sub>&#64;ZZ-Cat</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">10</td>
-<td><sub>Whangārei, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">740</td>
-<td><a href="https://github.com/csgoh"><img src="https://avatars.githubusercontent.com/u/20867152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csgoh"><b>CS Goh</b></a><br><sub>&#64;csgoh</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">6</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">741</td>
-<td><a href="https://github.com/adamshand"><img src="https://avatars.githubusercontent.com/u/130651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamshand"><b>Adam Shand</b></a><br><sub>&#64;adamshand</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">0</td>
-<td><sub>Kāpiti Coast, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">742</td>
-<td><a href="https://github.com/albertnis"><img src="https://avatars.githubusercontent.com/u/4309984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertnis"><b>Albert Nisbet</b></a><br><sub>&#64;albertnis</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">0</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">743</td>
-<td><a href="https://github.com/formigarafa"><img src="https://avatars.githubusercontent.com/u/160616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/formigarafa"><b>Rafael Santos</b></a><br><sub>&#64;formigarafa</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">744</td>
-<td><a href="https://github.com/Llewelyn62"><img src="https://avatars.githubusercontent.com/u/8051980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Llewelyn62"><b>Llewelyn Ward</b></a><br><sub>&#64;Llewelyn62</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">0</td>
-<td><sub>Rotorua, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">745</td>
-<td><a href="https://github.com/ozeetee"><img src="https://avatars.githubusercontent.com/u/1011863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozeetee"><b>Gaurav Tiwari</b></a><br><sub>&#64;ozeetee</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">746</td>
-<td><a href="https://github.com/maxazure"><img src="https://avatars.githubusercontent.com/u/405711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxazure"><b>Liu Jie</b></a><br><sub>&#64;maxazure</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">132</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">747</td>
-<td><a href="https://github.com/kotajacob"><img src="https://avatars.githubusercontent.com/u/5645934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kotajacob"><b>kota</b></a><br><sub>&#64;kotajacob</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">96</td>
-<td><sub>NZ</sub></td>
-</tr>
-<tr>
-<td align="right">748</td>
-<td><a href="https://github.com/crazyscot"><img src="https://avatars.githubusercontent.com/u/551990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crazyscot"><b>Ross Younger</b></a><br><sub>&#64;crazyscot</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">34</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">749</td>
-<td><a href="https://github.com/TooonyChen"><img src="https://avatars.githubusercontent.com/u/26252739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TooonyChen"><b>Tony Chen</b></a><br><sub>&#64;TooonyChen</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">25</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">750</td>
-<td><a href="https://github.com/catalsdevelop"><img src="https://avatars.githubusercontent.com/u/10252221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/catalsdevelop"><b>Z.Liu</b></a><br><sub>&#64;catalsdevelop</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">751</td>
-<td><a href="https://github.com/ChrisNZL"><img src="https://avatars.githubusercontent.com/u/280814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrisNZL"><b>Chris McFarland</b></a><br><sub>&#64;ChrisNZL</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">752</td>
-<td><a href="https://github.com/DjCrqss"><img src="https://avatars.githubusercontent.com/u/25734612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DjCrqss"><b>DJ Cross</b></a><br><sub>&#64;DjCrqss</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">753</td>
-<td><a href="https://github.com/itsmejoeeey"><img src="https://avatars.githubusercontent.com/u/9375730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsmejoeeey"><b>Joey Miller</b></a><br><sub>&#64;itsmejoeeey</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">754</td>
-<td><a href="https://github.com/AlexB52"><img src="https://avatars.githubusercontent.com/u/7149034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexB52"><b>Alexandre Barret</b></a><br><sub>&#64;AlexB52</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">30</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">755</td>
-<td><a href="https://github.com/jonnonz1"><img src="https://avatars.githubusercontent.com/u/3807219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonnonz1"><b>John Gregoriadis</b></a><br><sub>&#64;jonnonz1</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">26</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">756</td>
-<td><a href="https://github.com/allister-grange"><img src="https://avatars.githubusercontent.com/u/18430086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allister-grange"><b>Allister Grange</b></a><br><sub>&#64;allister-grange</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">16</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">757</td>
-<td><a href="https://github.com/gligorkot"><img src="https://avatars.githubusercontent.com/u/7002604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gligorkot"><b>Gligor Kotushevski</b></a><br><sub>&#64;gligorkot</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">16</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">758</td>
-<td><a href="https://github.com/samuelmehr"><img src="https://avatars.githubusercontent.com/u/41483946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelmehr"><b>Samuel Mehr</b></a><br><sub>&#64;samuelmehr</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">759</td>
-<td><a href="https://github.com/sujee81"><img src="https://avatars.githubusercontent.com/u/659991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sujee81"><b>Sujeevan Nagarajah</b></a><br><sub>&#64;sujee81</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">760</td>
-<td><a href="https://github.com/Animeboynz"><img src="https://avatars.githubusercontent.com/u/40583749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Animeboynz"><b>Roshan Varughese</b></a><br><sub>&#64;Animeboynz</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">761</td>
-<td><a href="https://github.com/jessehhydee"><img src="https://avatars.githubusercontent.com/u/44277280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jessehhydee"><b>jessehhydee</b></a><br><sub>&#64;jessehhydee</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">0</td>
-<td><sub>Queenstown, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">762</td>
-<td><a href="https://github.com/kyle-wannacott"><img src="https://avatars.githubusercontent.com/u/49783296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyle-wannacott"><b>Kyle Wannacott</b></a><br><sub>&#64;kyle-wannacott</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">763</td>
-<td><a href="https://github.com/staspiter"><img src="https://avatars.githubusercontent.com/u/55160011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/staspiter"><b>staspiter</b></a><br><sub>&#64;staspiter</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">764</td>
-<td><a href="https://github.com/jamessewell"><img src="https://avatars.githubusercontent.com/u/1216931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamessewell"><b>James Sewell</b></a><br><sub>&#64;jamessewell</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">50</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">765</td>
-<td><a href="https://github.com/leonbreedt"><img src="https://avatars.githubusercontent.com/u/167841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonbreedt"><b>Leon Breedt</b></a><br><sub>&#64;leonbreedt</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">38</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">766</td>
-<td><a href="https://github.com/Hoverth"><img src="https://avatars.githubusercontent.com/u/31601374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hoverth"><b>Thomas Dickson</b></a><br><sub>&#64;Hoverth</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">20</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">767</td>
-<td><a href="https://github.com/nullpainter"><img src="https://avatars.githubusercontent.com/u/1732347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nullpainter"><b>Matt Painter</b></a><br><sub>&#64;nullpainter</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">20</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">768</td>
-<td><a href="https://github.com/genbattle"><img src="https://avatars.githubusercontent.com/u/483375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/genbattle"><b>Nick Sarten</b></a><br><sub>&#64;genbattle</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">18</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">769</td>
-<td><a href="https://github.com/shupershuff"><img src="https://avatars.githubusercontent.com/u/63577525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shupershuff"><b>shupershuff</b></a><br><sub>&#64;shupershuff</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">8</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">770</td>
-<td><a href="https://github.com/csMACnz"><img src="https://avatars.githubusercontent.com/u/1768046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csMACnz"><b>Mark Clearwater</b></a><br><sub>&#64;csMACnz</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">0</td>
-<td><sub>NZ</sub></td>
-</tr>
-<tr>
-<td align="right">771</td>
-<td><a href="https://github.com/davidrg"><img src="https://avatars.githubusercontent.com/u/1887527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidrg"><b>David Goodwin</b></a><br><sub>&#64;davidrg</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">772</td>
-<td><a href="https://github.com/tesujimath"><img src="https://avatars.githubusercontent.com/u/4411912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tesujimath"><b>Simon Guest</b></a><br><sub>&#64;tesujimath</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">773</td>
-<td><a href="https://github.com/rawiriblundell"><img src="https://avatars.githubusercontent.com/u/1708071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rawiriblundell"><b>Rawiri Blundell</b></a><br><sub>&#64;rawiriblundell</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">16</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">774</td>
-<td><a href="https://github.com/ctrlaltwill"><img src="https://avatars.githubusercontent.com/u/54405168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ctrlaltwill"><b>Will</b></a><br><sub>&#64;ctrlaltwill</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">11</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">775</td>
-<td><a href="https://github.com/atidyshirt"><img src="https://avatars.githubusercontent.com/u/20514752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atidyshirt"><b>Jordan Pyott</b></a><br><sub>&#64;atidyshirt</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">0</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">776</td>
-<td><a href="https://github.com/choasma"><img src="https://avatars.githubusercontent.com/u/8385806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/choasma"><b>Leopad</b></a><br><sub>&#64;choasma</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">777</td>
-<td><a href="https://github.com/hadleyrich"><img src="https://avatars.githubusercontent.com/u/816757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hadleyrich"><b>Hadley</b></a><br><sub>&#64;hadleyrich</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">778</td>
-<td><a href="https://github.com/pond"><img src="https://avatars.githubusercontent.com/u/188364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pond"><b>Andrew Hodgkinson</b></a><br><sub>&#64;pond</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">779</td>
-<td><a href="https://github.com/razorRun"><img src="https://avatars.githubusercontent.com/u/21232912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/razorRun"><b>Roshan Milinda</b></a><br><sub>&#64;razorRun</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">25</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">780</td>
-<td><a href="https://github.com/oseiler2"><img src="https://avatars.githubusercontent.com/u/3577835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oseiler2"><b>Oliver Seiler</b></a><br><sub>&#64;oseiler2</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">12</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">781</td>
-<td><a href="https://github.com/luckybulldozer"><img src="https://avatars.githubusercontent.com/u/6688357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luckybulldozer"><b>dan-lb</b></a><br><sub>&#64;luckybulldozer</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">5</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">782</td>
-<td><a href="https://github.com/noponies"><img src="https://avatars.githubusercontent.com/u/7235916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noponies"><b>Dale Sattler</b></a><br><sub>&#64;noponies</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">783</td>
-<td><a href="https://github.com/histefanhere"><img src="https://avatars.githubusercontent.com/u/23431724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/histefanhere"><b>Stefan</b></a><br><sub>&#64;histefanhere</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">41</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">784</td>
-<td><a href="https://github.com/tariknz"><img src="https://avatars.githubusercontent.com/u/1115631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tariknz"><b>Tarik Alani</b></a><br><sub>&#64;tariknz</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">33</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">785</td>
-<td><a href="https://github.com/markabrahams"><img src="https://avatars.githubusercontent.com/u/6055650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markabrahams"><b>Mark Abrahams</b></a><br><sub>&#64;markabrahams</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">19</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">786</td>
-<td><a href="https://github.com/arunahk"><img src="https://avatars.githubusercontent.com/u/1442701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arunahk"><b>Aruna Halviti Kankanamge</b></a><br><sub>&#64;arunahk</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td><sub>Rolleston, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">787</td>
-<td><a href="https://github.com/DarkZek"><img src="https://avatars.githubusercontent.com/u/17287100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarkZek"><b>Marshall Scott</b></a><br><sub>&#64;DarkZek</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">788</td>
-<td><a href="https://github.com/dnsl48"><img src="https://avatars.githubusercontent.com/u/9313746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnsl48"><b>Serge Latyntsev</b></a><br><sub>&#64;dnsl48</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">789</td>
-<td><a href="https://github.com/hohonu-vicml"><img src="https://avatars.githubusercontent.com/u/124740107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hohonu-vicml"><b>Hōhonu VicML</b></a><br><sub>&#64;hohonu-vicml</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">790</td>
-<td><a href="https://github.com/RamblingMadMan"><img src="https://avatars.githubusercontent.com/u/4089287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RamblingMadMan"><b>Keith Hammond</b></a><br><sub>&#64;RamblingMadMan</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">791</td>
-<td><a href="https://github.com/Superbstingray"><img src="https://avatars.githubusercontent.com/u/74171114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Superbstingray"><b>Superbstingray</b></a><br><sub>&#64;Superbstingray</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">792</td>
-<td><a href="https://github.com/Roshanzs"><img src="https://avatars.githubusercontent.com/u/16437928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roshanzs"><b>Jason</b></a><br><sub>&#64;Roshanzs</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">25</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">793</td>
-<td><a href="https://github.com/haydenwoodhead"><img src="https://avatars.githubusercontent.com/u/21234170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haydenwoodhead"><b>Hayden Woodhead</b></a><br><sub>&#64;haydenwoodhead</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">16</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">794</td>
-<td><a href="https://github.com/weichch"><img src="https://avatars.githubusercontent.com/u/5677857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weichch"><b>Wei Chen</b></a><br><sub>&#64;weichch</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">13</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">795</td>
-<td><a href="https://github.com/kpol"><img src="https://avatars.githubusercontent.com/u/1158031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpol"><b>Kirill Polishchuk</b></a><br><sub>&#64;kpol</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">12</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">796</td>
-<td><a href="https://github.com/aspamers"><img src="https://avatars.githubusercontent.com/u/24506723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aspamers"><b>Abram Spamers</b></a><br><sub>&#64;aspamers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">0</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">797</td>
-<td><a href="https://github.com/guysherman"><img src="https://avatars.githubusercontent.com/u/387100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guysherman"><b>Guy Sherman</b></a><br><sub>&#64;guysherman</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">798</td>
-<td><a href="https://github.com/digitaltrails"><img src="https://avatars.githubusercontent.com/u/5510901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitaltrails"><b>Michael Hamilton</b></a><br><sub>&#64;digitaltrails</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">15</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">799</td>
-<td><a href="https://github.com/chadbyte"><img src="https://avatars.githubusercontent.com/u/236304852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chadbyte"><b>ChadByte</b></a><br><sub>&#64;chadbyte</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">12</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">800</td>
-<td><a href="https://github.com/jiangyang5157"><img src="https://avatars.githubusercontent.com/u/4372854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiangyang5157"><b>Yang JIANG</b></a><br><sub>&#64;jiangyang5157</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">801</td>
-<td><a href="https://github.com/oselz"><img src="https://avatars.githubusercontent.com/u/17741107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oselz"><b>Daniel Brownlees</b></a><br><sub>&#64;oselz</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">15</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">802</td>
-<td><a href="https://github.com/osess"><img src="https://avatars.githubusercontent.com/u/4022671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osess"><b>Osess</b></a><br><sub>&#64;osess</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">10</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">803</td>
-<td><a href="https://github.com/eolant"><img src="https://avatars.githubusercontent.com/u/1523110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eolant"><b>Vitaly Kasymov</b></a><br><sub>&#64;eolant</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">6</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">804</td>
-<td><a href="https://github.com/BenLeon2001"><img src="https://avatars.githubusercontent.com/u/92138786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenLeon2001"><b>Ben Leon</b></a><br><sub>&#64;BenLeon2001</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">3</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">805</td>
-<td><a href="https://github.com/Adam-Langley"><img src="https://avatars.githubusercontent.com/u/16373742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adam-Langley"><b>Adam Langley</b></a><br><sub>&#64;Adam-Langley</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">806</td>
-<td><a href="https://github.com/dinther"><img src="https://avatars.githubusercontent.com/u/1192916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dinther"><b>Paul van Dinther</b></a><br><sub>&#64;dinther</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">807</td>
-<td><a href="https://github.com/mhssmnn"><img src="https://avatars.githubusercontent.com/u/883839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhssmnn"><b>Mark Haussmann</b></a><br><sub>&#64;mhssmnn</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">40</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">808</td>
-<td><a href="https://github.com/voodoocreation"><img src="https://avatars.githubusercontent.com/u/10587466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voodoocreation"><b>Voodoo Creation</b></a><br><sub>&#64;voodoocreation</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">10</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">809</td>
-<td><a href="https://github.com/rmfisher"><img src="https://avatars.githubusercontent.com/u/5398403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmfisher"><b>Robert Fisher</b></a><br><sub>&#64;rmfisher</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">810</td>
-<td><a href="https://github.com/MonstaApps"><img src="https://avatars.githubusercontent.com/u/10569474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MonstaApps"><b>Monsta</b></a><br><sub>&#64;MonstaApps</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">811</td>
-<td><a href="https://github.com/coding-by-feng"><img src="https://avatars.githubusercontent.com/u/22954596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coding-by-feng"><b>Kason Zhan</b></a><br><sub>&#64;coding-by-feng</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">812</td>
-<td><a href="https://github.com/DoggyDoggyDoggy"><img src="https://avatars.githubusercontent.com/u/165385842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoggyDoggyDoggy"><b>Denys Pedan</b></a><br><sub>&#64;DoggyDoggyDoggy</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">813</td>
-<td><a href="https://github.com/gimelfarb"><img src="https://avatars.githubusercontent.com/u/6202109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gimelfarb"><b>Lev Gimelfarb</b></a><br><sub>&#64;gimelfarb</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td><sub>Nelson, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">814</td>
-<td><a href="https://github.com/Leapward-Koex"><img src="https://avatars.githubusercontent.com/u/30615050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leapward-Koex"><b>Leapward-Koex</b></a><br><sub>&#64;Leapward-Koex</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">815</td>
-<td><a href="https://github.com/vivekhnz"><img src="https://avatars.githubusercontent.com/u/17512262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vivekhnz"><b>Vivek Hari</b></a><br><sub>&#64;vivekhnz</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">23</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">816</td>
-<td><a href="https://github.com/chrisfisher"><img src="https://avatars.githubusercontent.com/u/11012882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisfisher"><b>Chris Fisher</b></a><br><sub>&#64;chrisfisher</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">10</td>
-<td><sub>Auckland, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">817</td>
-<td><a href="https://github.com/straff2002"><img src="https://avatars.githubusercontent.com/u/6445732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/straff2002"><b>Skunk0</b></a><br><sub>&#64;straff2002</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">9</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">818</td>
-<td><a href="https://github.com/jonohill"><img src="https://avatars.githubusercontent.com/u/4335965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonohill"><b>Jono Hill</b></a><br><sub>&#64;jonohill</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">819</td>
-<td><a href="https://github.com/MarlinDiary"><img src="https://avatars.githubusercontent.com/u/50492264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarlinDiary"><b>Chenye Ni</b></a><br><sub>&#64;MarlinDiary</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">820</td>
-<td><a href="https://github.com/marvinli001"><img src="https://avatars.githubusercontent.com/u/44795725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marvinli001"><b>Nian Hoihan</b></a><br><sub>&#64;marvinli001</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">821</td>
-<td><a href="https://github.com/peter-suggate"><img src="https://avatars.githubusercontent.com/u/19371198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peter-suggate"><b>Peter Suggate</b></a><br><sub>&#64;peter-suggate</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td><sub>Dunedin, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">822</td>
-<td><a href="https://github.com/argenkiwi"><img src="https://avatars.githubusercontent.com/u/7042976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/argenkiwi"><b>Leandro</b></a><br><sub>&#64;argenkiwi</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">50</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">823</td>
-<td><a href="https://github.com/coen-h"><img src="https://avatars.githubusercontent.com/u/105825347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coen-h"><b>coen</b></a><br><sub>&#64;coen-h</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">19</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">824</td>
-<td><a href="https://github.com/antidamage"><img src="https://avatars.githubusercontent.com/u/6414153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antidamage"><b>Adeline Cook</b></a><br><sub>&#64;antidamage</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">825</td>
-<td><a href="https://github.com/chibiace"><img src="https://avatars.githubusercontent.com/u/21996875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chibiace"><b>chibiace</b></a><br><sub>&#64;chibiace</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">826</td>
-<td><a href="https://github.com/tenfef"><img src="https://avatars.githubusercontent.com/u/1075450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tenfef"><b>Jordan</b></a><br><sub>&#64;tenfef</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">827</td>
-<td><a href="https://github.com/tkhyn"><img src="https://avatars.githubusercontent.com/u/6889068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkhyn"><b>Thomas Khyn</b></a><br><sub>&#64;tkhyn</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">828</td>
-<td><a href="https://github.com/ZingZing001"><img src="https://avatars.githubusercontent.com/u/160359809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZingZing001"><b>Johnson Zhang</b></a><br><sub>&#64;ZingZing001</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">829</td>
-<td><a href="https://github.com/Malitha123"><img src="https://avatars.githubusercontent.com/u/52202304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Malitha123"><b>Malitha Gunawardhana</b></a><br><sub>&#64;Malitha123</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">26</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">830</td>
-<td><a href="https://github.com/cdmdotnet"><img src="https://avatars.githubusercontent.com/u/135006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdmdotnet"><b>cdmdotnet</b></a><br><sub>&#64;cdmdotnet</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">15</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">831</td>
-<td><a href="https://github.com/Fawxy"><img src="https://avatars.githubusercontent.com/u/9826062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fawxy"><b>Chris Byatt</b></a><br><sub>&#64;Fawxy</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">15</td>
-<td><sub>Wellington, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">832</td>
-<td><a href="https://github.com/zonkypop"><img src="https://avatars.githubusercontent.com/u/80193663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zonkypop"><b>ZonkyPop</b></a><br><sub>&#64;zonkypop</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">8</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">833</td>
-<td><a href="https://github.com/cmp-202"><img src="https://avatars.githubusercontent.com/u/8508800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmp-202"><b>Andrew McMurtrie</b></a><br><sub>&#64;cmp-202</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">834</td>
-<td><a href="https://github.com/kndhjk"><img src="https://avatars.githubusercontent.com/u/33120817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kndhjk"><b>Ming Zhao</b></a><br><sub>&#64;kndhjk</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">835</td>
-<td><a href="https://github.com/masonyc"><img src="https://avatars.githubusercontent.com/u/18006944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masonyc"><b>Mason Chen</b></a><br><sub>&#64;masonyc</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td><sub>Auckland,New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">836</td>
-<td><a href="https://github.com/pmckeown"><img src="https://avatars.githubusercontent.com/u/574865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmckeown"><b>Paul McKeown</b></a><br><sub>&#64;pmckeown</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td><sub>Wellington, NZ</sub></td>
-</tr>
-<tr>
-<td align="right">837</td>
-<td><a href="https://github.com/Shadylukin"><img src="https://avatars.githubusercontent.com/u/172102118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shadylukin"><b>Lukin Ackroyd</b></a><br><sub>&#64;Shadylukin</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">838</td>
-<td><a href="https://github.com/superartificial"><img src="https://avatars.githubusercontent.com/u/7084845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/superartificial"><b>superartificial</b></a><br><sub>&#64;superartificial</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">839</td>
-<td><a href="https://github.com/vijay-prema"><img src="https://avatars.githubusercontent.com/u/30308768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vijay-prema"><b>Vijay Prema</b></a><br><sub>&#64;vijay-prema</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">840</td>
-<td><a href="https://github.com/liamgilbey"><img src="https://avatars.githubusercontent.com/u/8405101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liamgilbey"><b>Liam Gilbey</b></a><br><sub>&#64;liamgilbey</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">841</td>
-<td><a href="https://github.com/ali312"><img src="https://avatars.githubusercontent.com/u/5349612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali312"><b>Anton Kuznetsov</b></a><br><sub>&#64;ali312</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">19</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">842</td>
-<td><a href="https://github.com/robinAKL"><img src="https://avatars.githubusercontent.com/u/264873742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robinAKL"><b>RobinAKL</b></a><br><sub>&#64;robinAKL</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">14</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">843</td>
-<td><a href="https://github.com/madushans"><img src="https://avatars.githubusercontent.com/u/2970078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madushans"><b>Madushan Siriwardena</b></a><br><sub>&#64;madushans</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">844</td>
-<td><a href="https://github.com/danjm-dev"><img src="https://avatars.githubusercontent.com/u/27175579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danjm-dev"><b>Dan</b></a><br><sub>&#64;danjm-dev</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">845</td>
-<td><a href="https://github.com/miachillgood"><img src="https://avatars.githubusercontent.com/u/186450805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miachillgood"><b>Mia Miao</b></a><br><sub>&#64;miachillgood</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td><sub>Auckland</sub></td>
-</tr>
-<tr>
-<td align="right">846</td>
-<td><a href="https://github.com/Greminn"><img src="https://avatars.githubusercontent.com/u/81659316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Greminn"><b>Greminn</b></a><br><sub>&#64;Greminn</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">10</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">847</td>
-<td><a href="https://github.com/tomdoeslinux"><img src="https://avatars.githubusercontent.com/u/129924903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomdoeslinux"><b>Tom</b></a><br><sub>&#64;tomdoeslinux</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">6</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">848</td>
-<td><a href="https://github.com/sdua078"><img src="https://avatars.githubusercontent.com/u/121912387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdua078"><b>Sduan</b></a><br><sub>&#64;sdua078</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">849</td>
-<td><a href="https://github.com/hansk112"><img src="https://avatars.githubusercontent.com/u/5553069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hansk112"><b>Hans Kalders</b></a><br><sub>&#64;hansk112</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">850</td>
-<td><a href="https://github.com/murd"><img src="https://avatars.githubusercontent.com/u/6807403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/murd"><b>Murdoch Carpenter</b></a><br><sub>&#64;murd</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">851</td>
-<td><a href="https://github.com/SoominHan"><img src="https://avatars.githubusercontent.com/u/17259632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoominHan"><b>Soo Min, Han</b></a><br><sub>&#64;SoominHan</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">852</td>
-<td><a href="https://github.com/sameerkhnl"><img src="https://avatars.githubusercontent.com/u/19925977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerkhnl"><b>Sameer Khanal</b></a><br><sub>&#64;sameerkhnl</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">853</td>
-<td><a href="https://github.com/tatouagesamoapolynesien"><img src="https://avatars.githubusercontent.com/u/6995245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatouagesamoapolynesien"><b>Tatouage Samoa Maori à Tahiti Polynesia</b></a><br><sub>&#64;tatouagesamoapolynesien</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Papeete Tahiti Hawaii Samoa Marquesas Moorea an…</sub></td>
-</tr>
-<tr>
-<td align="right">854</td>
-<td><a href="https://github.com/jLynx"><img src="https://avatars.githubusercontent.com/u/4393979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jLynx"><b>jLynx</b></a><br><sub>&#64;jLynx</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">70</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">855</td>
-<td><a href="https://github.com/Brynkr"><img src="https://avatars.githubusercontent.com/u/11382154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brynkr"><b>Bryn</b></a><br><sub>&#64;Brynkr</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">856</td>
-<td><a href="https://github.com/adrian-baker"><img src="https://avatars.githubusercontent.com/u/19352496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrian-baker"><b>Adrian Baker</b></a><br><sub>&#64;adrian-baker</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">857</td>
-<td><a href="https://github.com/bryanhou"><img src="https://avatars.githubusercontent.com/u/7886460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryanhou"><b>Bryan Houliston</b></a><br><sub>&#64;bryanhou</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">858</td>
-<td><a href="https://github.com/BarneyRumble78"><img src="https://avatars.githubusercontent.com/u/29515363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BarneyRumble78"><b>Chris</b></a><br><sub>&#64;BarneyRumble78</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Auckland New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">859</td>
-<td><a href="https://github.com/psryland"><img src="https://avatars.githubusercontent.com/u/1477018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/psryland"><b>Paul Ryland</b></a><br><sub>&#64;psryland</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">860</td>
-<td><a href="https://github.com/0nyx-blast3r"><img src="https://avatars.githubusercontent.com/u/13604977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0nyx-blast3r"><b>Onyx</b></a><br><sub>&#64;0nyx-blast3r</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">861</td>
-<td><a href="https://github.com/a-mar"><img src="https://avatars.githubusercontent.com/u/12543519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-mar"><b>A C O N</b></a><br><sub>&#64;a-mar</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">862</td>
-<td><a href="https://github.com/ACyberNinja"><img src="https://avatars.githubusercontent.com/u/163265009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACyberNinja"><b>Josh Campbell</b></a><br><sub>&#64;ACyberNinja</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Waikato, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">863</td>
-<td><a href="https://github.com/aelsnz"><img src="https://avatars.githubusercontent.com/u/19675223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aelsnz"><b>Anton Els</b></a><br><sub>&#64;aelsnz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">864</td>
-<td><a href="https://github.com/akashSE"><img src="https://avatars.githubusercontent.com/u/2330963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akashSE"><b>akashSE</b></a><br><sub>&#64;akashSE</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">865</td>
-<td><a href="https://github.com/akhilpaul009"><img src="https://avatars.githubusercontent.com/u/19223126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akhilpaul009"><b>AKHIL</b></a><br><sub>&#64;akhilpaul009</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>NEW ZEALAND</sub></td>
-</tr>
-<tr>
-<td align="right">866</td>
-<td><a href="https://github.com/akulpa"><img src="https://avatars.githubusercontent.com/u/5963531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akulpa"><b>Paul Akula</b></a><br><sub>&#64;akulpa</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">867</td>
-<td><a href="https://github.com/Alex-Scott-NZ"><img src="https://avatars.githubusercontent.com/u/5893980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alex-Scott-NZ"><b>Alex Scott</b></a><br><sub>&#64;Alex-Scott-NZ</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">868</td>
-<td><a href="https://github.com/AmyJoseph"><img src="https://avatars.githubusercontent.com/u/6777758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmyJoseph"><b>Amy Joseph</b></a><br><sub>&#64;AmyJoseph</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">869</td>
-<td><a href="https://github.com/andre-lichtsteiner"><img src="https://avatars.githubusercontent.com/u/11905184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andre-lichtsteiner"><b>Andre Lichtsteiner</b></a><br><sub>&#64;andre-lichtsteiner</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">870</td>
-<td><a href="https://github.com/ArchPrime"><img src="https://avatars.githubusercontent.com/u/17014496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArchPrime"><b>ArchPrime</b></a><br><sub>&#64;ArchPrime</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">871</td>
-<td><a href="https://github.com/ArminRuckstuhl"><img src="https://avatars.githubusercontent.com/u/168376578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArminRuckstuhl"><b>Armin Ruckstuhl</b></a><br><sub>&#64;ArminRuckstuhl</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">872</td>
-<td><a href="https://github.com/ayodad"><img src="https://avatars.githubusercontent.com/u/32779671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayodad"><b>ChrisD</b></a><br><sub>&#64;ayodad</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">873</td>
-<td><a href="https://github.com/azureralis"><img src="https://avatars.githubusercontent.com/u/16730784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azureralis"><b>Thomas Chance</b></a><br><sub>&#64;azureralis</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">874</td>
-<td><a href="https://github.com/Bambusstock"><img src="https://avatars.githubusercontent.com/u/1397252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bambusstock"><b>Bambusstock</b></a><br><sub>&#64;Bambusstock</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">875</td>
-<td><a href="https://github.com/baynewc1"><img src="https://avatars.githubusercontent.com/u/7177740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baynewc1"><b>Warwick Bayne</b></a><br><sub>&#64;baynewc1</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">876</td>
-<td><a href="https://github.com/benbishopnz"><img src="https://avatars.githubusercontent.com/u/1631516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benbishopnz"><b>Ben Bishop</b></a><br><sub>&#64;benbishopnz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Dunedin, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">877</td>
-<td><a href="https://github.com/benmyob"><img src="https://avatars.githubusercontent.com/u/30136889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benmyob"><b>Ben Caldwell</b></a><br><sub>&#64;benmyob</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">878</td>
-<td><a href="https://github.com/bernardvds"><img src="https://avatars.githubusercontent.com/u/15990632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bernardvds"><b>Bernard</b></a><br><sub>&#64;bernardvds</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">879</td>
-<td><a href="https://github.com/Bobkatt"><img src="https://avatars.githubusercontent.com/u/8771244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bobkatt"><b>Scott</b></a><br><sub>&#64;Bobkatt</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Te Puke, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">880</td>
-<td><a href="https://github.com/bowenluo"><img src="https://avatars.githubusercontent.com/u/3523754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bowenluo"><b>Bowen Luo</b></a><br><sub>&#64;bowenluo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">881</td>
-<td><a href="https://github.com/BrendanLester"><img src="https://avatars.githubusercontent.com/u/30704437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrendanLester"><b>BrendanLester</b></a><br><sub>&#64;BrendanLester</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">882</td>
-<td><a href="https://github.com/brittanyteei"><img src="https://avatars.githubusercontent.com/u/18299236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brittanyteei"><b>BTeei</b></a><br><sub>&#64;brittanyteei</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">883</td>
-<td><a href="https://github.com/BrokenRunner"><img src="https://avatars.githubusercontent.com/u/12441069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrokenRunner"><b>Doug Watson</b></a><br><sub>&#64;BrokenRunner</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">884</td>
-<td><a href="https://github.com/brunokm41"><img src="https://avatars.githubusercontent.com/u/5953390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunokm41"><b>Bruno Miranda</b></a><br><sub>&#64;brunokm41</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">885</td>
-<td><a href="https://github.com/buckleyhannah"><img src="https://avatars.githubusercontent.com/u/13001306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buckleyhannah"><b>Hannah Buckley</b></a><br><sub>&#64;buckleyhannah</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">886</td>
-<td><a href="https://github.com/buddike1112"><img src="https://avatars.githubusercontent.com/u/17754962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buddike1112"><b>Buddike</b></a><br><sub>&#64;buddike1112</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">887</td>
-<td><a href="https://github.com/Buzzliteyear"><img src="https://avatars.githubusercontent.com/u/5303925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buzzliteyear"><b>Brett</b></a><br><sub>&#64;Buzzliteyear</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Kaukapakapa,New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">888</td>
-<td><a href="https://github.com/bwd39"><img src="https://avatars.githubusercontent.com/u/7295887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bwd39"><b>Blair</b></a><br><sub>&#64;bwd39</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">889</td>
-<td><a href="https://github.com/ByronBos"><img src="https://avatars.githubusercontent.com/u/2667681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ByronBos"><b>Byron Bos</b></a><br><sub>&#64;ByronBos</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">890</td>
-<td><a href="https://github.com/Charl-Sparks"><img src="https://avatars.githubusercontent.com/u/5695206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Charl-Sparks"><b>Charl Sparks</b></a><br><sub>&#64;Charl-Sparks</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">891</td>
-<td><a href="https://github.com/chitarth"><img src="https://avatars.githubusercontent.com/u/18588910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chitarth"><b>Sid</b></a><br><sub>&#64;chitarth</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">892</td>
-<td><a href="https://github.com/chocolatemurderer"><img src="https://avatars.githubusercontent.com/u/5136160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chocolatemurderer"><b>Lingzi Xue</b></a><br><sub>&#64;chocolatemurderer</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">893</td>
-<td><a href="https://github.com/ChrisSparshott"><img src="https://avatars.githubusercontent.com/u/10178785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrisSparshott"><b>Chris</b></a><br><sub>&#64;ChrisSparshott</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">894</td>
-<td><a href="https://github.com/christophnz"><img src="https://avatars.githubusercontent.com/u/9528140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christophnz"><b>Chris Kim</b></a><br><sub>&#64;christophnz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">895</td>
-<td><a href="https://github.com/cjsamodiaz"><img src="https://avatars.githubusercontent.com/u/10490291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjsamodiaz"><b>Cj Diaz</b></a><br><sub>&#64;cjsamodiaz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">896</td>
-<td><a href="https://github.com/clanmousedev"><img src="https://avatars.githubusercontent.com/u/2502464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clanmousedev"><b>Navishkar Rao</b></a><br><sub>&#64;clanmousedev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">897</td>
-<td><a href="https://github.com/clarkjam"><img src="https://avatars.githubusercontent.com/u/10217705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clarkjam"><b>Jamie Clark</b></a><br><sub>&#64;clarkjam</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">898</td>
-<td><a href="https://github.com/coolruk"><img src="https://avatars.githubusercontent.com/u/34731252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coolruk"><b>Ray Kim</b></a><br><sub>&#64;coolruk</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">899</td>
-<td><a href="https://github.com/Dalmathus"><img src="https://avatars.githubusercontent.com/u/10837768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dalmathus"><b>James Luxton</b></a><br><sub>&#64;Dalmathus</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Whanganui, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">900</td>
-<td><a href="https://github.com/deangelisp"><img src="https://avatars.githubusercontent.com/u/13579060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deangelisp"><b>Deangelis Pedro</b></a><br><sub>&#64;deangelisp</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">901</td>
-<td><a href="https://github.com/dp-eax"><img src="https://avatars.githubusercontent.com/u/2315954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dp-eax"><b>Kay Dee</b></a><br><sub>&#64;dp-eax</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">902</td>
-<td><a href="https://github.com/IdeanetToken"><img src="https://avatars.githubusercontent.com/u/91517261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IdeanetToken"><b>IdeanetToken</b></a><br><sub>&#64;IdeanetToken</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">903</td>
-<td><a href="https://github.com/JamesAndClark"><img src="https://avatars.githubusercontent.com/u/32214281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamesAndClark"><b>James Clark</b></a><br><sub>&#64;JamesAndClark</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">904</td>
-<td><a href="https://github.com/jlove-nz"><img src="https://avatars.githubusercontent.com/u/16073282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlove-nz"><b>Jamie Love</b></a><br><sub>&#64;jlove-nz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">905</td>
-<td><a href="https://github.com/kevinwongai"><img src="https://avatars.githubusercontent.com/u/11553959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinwongai"><b>Kevin</b></a><br><sub>&#64;kevinwongai</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">906</td>
-<td><a href="https://github.com/kimberleycollins"><img src="https://avatars.githubusercontent.com/u/6821741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimberleycollins"><b>Kimberley Collins</b></a><br><sub>&#64;kimberleycollins</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">907</td>
-<td><a href="https://github.com/klparrot"><img src="https://avatars.githubusercontent.com/u/12688409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klparrot"><b>Graydon</b></a><br><sub>&#64;klparrot</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">908</td>
-<td><a href="https://github.com/malcolmhutchinson"><img src="https://avatars.githubusercontent.com/u/27378995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malcolmhutchinson"><b>Malcolm Hutchinson</b></a><br><sub>&#64;malcolmhutchinson</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Hamilton, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">909</td>
-<td><a href="https://github.com/mgershko"><img src="https://avatars.githubusercontent.com/u/9946372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgershko"><b>Michael Gershkovich</b></a><br><sub>&#64;mgershko</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">910</td>
-<td><a href="https://github.com/michael1502"><img src="https://avatars.githubusercontent.com/u/28653092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michael1502"><b>Michael Zhang</b></a><br><sub>&#64;michael1502</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">911</td>
-<td><a href="https://github.com/milkdudz21"><img src="https://avatars.githubusercontent.com/u/12666053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milkdudz21"><b>Sinsinister</b></a><br><sub>&#64;milkdudz21</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">912</td>
-<td><a href="https://github.com/mrjimmynz"><img src="https://avatars.githubusercontent.com/u/5874134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrjimmynz"><b>Jimmy</b></a><br><sub>&#64;mrjimmynz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">913</td>
-<td><a href="https://github.com/pcarden"><img src="https://avatars.githubusercontent.com/u/11152780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pcarden"><b>Philip Carden</b></a><br><sub>&#64;pcarden</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">914</td>
-<td><a href="https://github.com/Raymond4444"><img src="https://avatars.githubusercontent.com/u/15223486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raymond4444"><b>Raymond Johnson</b></a><br><sub>&#64;Raymond4444</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">915</td>
-<td><a href="https://github.com/seandobs"><img src="https://avatars.githubusercontent.com/u/6572445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seandobs"><b>Sean Dobson</b></a><br><sub>&#64;seandobs</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">916</td>
-<td><a href="https://github.com/SMERKY"><img src="https://avatars.githubusercontent.com/u/7133279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SMERKY"><b>Aaron Leggett</b></a><br><sub>&#64;SMERKY</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">917</td>
-<td><a href="https://github.com/tenbaset"><img src="https://avatars.githubusercontent.com/u/22339684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tenbaset"><b>tenbaset</b></a><br><sub>&#64;tenbaset</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">918</td>
-<td><a href="https://github.com/vduoba"><img src="https://avatars.githubusercontent.com/u/7677027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vduoba"><b>Vic Duoba</b></a><br><sub>&#64;vduoba</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">919</td>
-<td><a href="https://github.com/zachspreston"><img src="https://avatars.githubusercontent.com/u/20566606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zachspreston"><b>Zach Preston</b></a><br><sub>&#64;zachspreston</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">920</td>
-<td><a href="https://github.com/8pq8"><img src="https://avatars.githubusercontent.com/u/30542800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/8pq8"><b>kian</b></a><br><sub>&#64;8pq8</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">921</td>
-<td><a href="https://github.com/aaishkamal"><img src="https://avatars.githubusercontent.com/u/17682681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaishkamal"><b>Mohammad Aaish Kamal</b></a><br><sub>&#64;aaishkamal</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland , New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">922</td>
-<td><a href="https://github.com/agencymantell"><img src="https://avatars.githubusercontent.com/u/19926166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agencymantell"><b>MANTELL</b></a><br><sub>&#64;agencymantell</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland : New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">923</td>
-<td><a href="https://github.com/ahmedzakis"><img src="https://avatars.githubusercontent.com/u/1237138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedzakis"><b>Zaki</b></a><br><sub>&#64;ahmedzakis</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">924</td>
-<td><a href="https://github.com/AhsenCabral"><img src="https://avatars.githubusercontent.com/u/33271762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhsenCabral"><b>Loku Cabral</b></a><br><sub>&#64;AhsenCabral</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">925</td>
-<td><a href="https://github.com/alan45"><img src="https://avatars.githubusercontent.com/u/24239390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alan45"><b>Alan Matheson</b></a><br><sub>&#64;alan45</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">926</td>
-<td><a href="https://github.com/AlatronZ"><img src="https://avatars.githubusercontent.com/u/28530660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlatronZ"><b>Alastair</b></a><br><sub>&#64;AlatronZ</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">927</td>
-<td><a href="https://github.com/AldrinRoy"><img src="https://avatars.githubusercontent.com/u/31199649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AldrinRoy"><b>Aldrin Roy James</b></a><br><sub>&#64;AldrinRoy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">928</td>
-<td><a href="https://github.com/alexisbenitez"><img src="https://avatars.githubusercontent.com/u/12077239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexisbenitez"><b>Alexis</b></a><br><sub>&#64;alexisbenitez</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">929</td>
-<td><a href="https://github.com/aliciacoupe"><img src="https://avatars.githubusercontent.com/u/22251123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliciacoupe"><b>Alicia Coupe</b></a><br><sub>&#64;aliciacoupe</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">930</td>
-<td><a href="https://github.com/alistairakastefano"><img src="https://avatars.githubusercontent.com/u/22531095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alistairakastefano"><b>alistairakastefano</b></a><br><sub>&#64;alistairakastefano</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">931</td>
-<td><a href="https://github.com/AlmasZ"><img src="https://avatars.githubusercontent.com/u/7086284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlmasZ"><b>Almas</b></a><br><sub>&#64;AlmasZ</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">932</td>
-<td><a href="https://github.com/alsahahari"><img src="https://avatars.githubusercontent.com/u/9761555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alsahahari"><b>Harith Al-Sahaf</b></a><br><sub>&#64;alsahahari</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">933</td>
-<td><a href="https://github.com/Alunb"><img src="https://avatars.githubusercontent.com/u/11816030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alunb"><b>Alun Baines</b></a><br><sub>&#64;Alunb</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Dunedin, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">934</td>
-<td><a href="https://github.com/ameliaroyce"><img src="https://avatars.githubusercontent.com/u/18649626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameliaroyce"><b>Amelia</b></a><br><sub>&#64;ameliaroyce</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">935</td>
-<td><a href="https://github.com/andrew-mills"><img src="https://avatars.githubusercontent.com/u/7504902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrew-mills"><b>Andrew Mills</b></a><br><sub>&#64;andrew-mills</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">936</td>
-<td><a href="https://github.com/AndyD328"><img src="https://avatars.githubusercontent.com/u/11844373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndyD328"><b>Andy Dopleach</b></a><br><sub>&#64;AndyD328</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">937</td>
-<td><a href="https://github.com/andygchen"><img src="https://avatars.githubusercontent.com/u/7698405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andygchen"><b>Andy Chen</b></a><br><sub>&#64;andygchen</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">938</td>
-<td><a href="https://github.com/AngelaPrieto"><img src="https://avatars.githubusercontent.com/u/11037525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelaPrieto"><b>Angela Prieto</b></a><br><sub>&#64;AngelaPrieto</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">939</td>
-<td><a href="https://github.com/anna-nz"><img src="https://avatars.githubusercontent.com/u/31054990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anna-nz"><b>Anna</b></a><br><sub>&#64;anna-nz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">940</td>
-<td><a href="https://github.com/anonimito"><img src="https://avatars.githubusercontent.com/u/6926581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonimito"><b>Rafael Nicdao</b></a><br><sub>&#64;anonimito</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">941</td>
-<td><a href="https://github.com/anotherjacob1"><img src="https://avatars.githubusercontent.com/u/99386237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anotherjacob1"><b>Jacob</b></a><br><sub>&#64;anotherjacob1</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">942</td>
-<td><a href="https://github.com/antonknee"><img src="https://avatars.githubusercontent.com/u/20369405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonknee"><b>Anthony Harris</b></a><br><sub>&#64;antonknee</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">943</td>
-<td><a href="https://github.com/aopa672"><img src="https://avatars.githubusercontent.com/u/14271246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aopa672"><b>Asel Opata</b></a><br><sub>&#64;aopa672</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">944</td>
-<td><a href="https://github.com/ApthNZ"><img src="https://avatars.githubusercontent.com/u/24648796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ApthNZ"><b>ApthNZ</b></a><br><sub>&#64;ApthNZ</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">945</td>
-<td><a href="https://github.com/Arjanno"><img src="https://avatars.githubusercontent.com/u/16566547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arjanno"><b>Arjan Noordhoek</b></a><br><sub>&#64;Arjanno</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">946</td>
-<td><a href="https://github.com/ashin-wilson"><img src="https://avatars.githubusercontent.com/u/20397716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashin-wilson"><b>Ashin Wilson</b></a><br><sub>&#64;ashin-wilson</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">947</td>
-<td><a href="https://github.com/ashishpamula"><img src="https://avatars.githubusercontent.com/u/27315295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashishpamula"><b>Ashish</b></a><br><sub>&#64;ashishpamula</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">948</td>
-<td><a href="https://github.com/ashitrathore88"><img src="https://avatars.githubusercontent.com/u/9698357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashitrathore88"><b>Ash Rathore</b></a><br><sub>&#64;ashitrathore88</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">949</td>
-<td><a href="https://github.com/ashokkumar-sm"><img src="https://avatars.githubusercontent.com/u/24520775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashokkumar-sm"><b>Ashok Kumar</b></a><br><sub>&#64;ashokkumar-sm</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">950</td>
-<td><a href="https://github.com/bbstudios"><img src="https://avatars.githubusercontent.com/u/22498345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbstudios"><b>bbstudios</b></a><br><sub>&#64;bbstudios</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">951</td>
-<td><a href="https://github.com/BennyBolton"><img src="https://avatars.githubusercontent.com/u/2167337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BennyBolton"><b>Benjamin Bolton</b></a><br><sub>&#64;BennyBolton</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">952</td>
-<td><a href="https://github.com/bevanw"><img src="https://avatars.githubusercontent.com/u/9945007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bevanw"><b>Bevan Wheeler</b></a><br><sub>&#64;bevanw</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">953</td>
-<td><a href="https://github.com/bgoodger"><img src="https://avatars.githubusercontent.com/u/1876401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgoodger"><b>Ben Goodger</b></a><br><sub>&#64;bgoodger</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">954</td>
-<td><a href="https://github.com/BiaoBee"><img src="https://avatars.githubusercontent.com/u/10876263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BiaoBee"><b>Beebee</b></a><br><sub>&#64;BiaoBee</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">955</td>
-<td><a href="https://github.com/BlairMcc"><img src="https://avatars.githubusercontent.com/u/16471369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlairMcc"><b>Blair McClelland</b></a><br><sub>&#64;BlairMcc</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">956</td>
-<td><a href="https://github.com/boboivancich"><img src="https://avatars.githubusercontent.com/u/11022181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boboivancich"><b>Alessandro Dal Sasso</b></a><br><sub>&#64;boboivancich</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">957</td>
-<td><a href="https://github.com/brettnzl"><img src="https://avatars.githubusercontent.com/u/13056905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brettnzl"><b>Brett Ransley</b></a><br><sub>&#64;brettnzl</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">958</td>
-<td><a href="https://github.com/BrickBross"><img src="https://avatars.githubusercontent.com/u/21284921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrickBross"><b>Richard</b></a><br><sub>&#64;BrickBross</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">959</td>
-<td><a href="https://github.com/brownltess"><img src="https://avatars.githubusercontent.com/u/13009534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brownltess"><b>Tessa Brownlee</b></a><br><sub>&#64;brownltess</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">960</td>
-<td><a href="https://github.com/Bryan-Busby"><img src="https://avatars.githubusercontent.com/u/34082586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bryan-Busby"><b>Bryan Busby</b></a><br><sub>&#64;Bryan-Busby</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">961</td>
-<td><a href="https://github.com/CaitF"><img src="https://avatars.githubusercontent.com/u/8989102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CaitF"><b>Cait</b></a><br><sub>&#64;CaitF</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">962</td>
-<td><a href="https://github.com/cashelcomputers"><img src="https://avatars.githubusercontent.com/u/6221698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cashelcomputers"><b>Tim Buchanan</b></a><br><sub>&#64;cashelcomputers</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">963</td>
-<td><a href="https://github.com/CasparvdBroek"><img src="https://avatars.githubusercontent.com/u/12407733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CasparvdBroek"><b>Caspar van den Broek</b></a><br><sub>&#64;CasparvdBroek</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">964</td>
-<td><a href="https://github.com/catch-software"><img src="https://avatars.githubusercontent.com/u/2360938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/catch-software"><b>Catch Software</b></a><br><sub>&#64;catch-software</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">965</td>
-<td><a href="https://github.com/catyjayne"><img src="https://avatars.githubusercontent.com/u/24556493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/catyjayne"><b>Catherine</b></a><br><sub>&#64;catyjayne</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">966</td>
-<td><a href="https://github.com/celine-may"><img src="https://avatars.githubusercontent.com/u/6712742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/celine-may"><b>Céline Rufener</b></a><br><sub>&#64;celine-may</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">967</td>
-<td><a href="https://github.com/cheenagcboy"><img src="https://avatars.githubusercontent.com/u/170859918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheenagcboy"><b>Manzar Abbas</b></a><br><sub>&#64;cheenagcboy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">968</td>
-<td><a href="https://github.com/chemitweez"><img src="https://avatars.githubusercontent.com/u/7710814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chemitweez"><b>Viktor Latukha</b></a><br><sub>&#64;chemitweez</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">969</td>
-<td><a href="https://github.com/chestnutcommunities"><img src="https://avatars.githubusercontent.com/u/3667156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chestnutcommunities"><b>Chestnut Communities</b></a><br><sub>&#64;chestnutcommunities</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">970</td>
-<td><a href="https://github.com/chijindu"><img src="https://avatars.githubusercontent.com/u/8954508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chijindu"><b>Chijindu Onuoha</b></a><br><sub>&#64;chijindu</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">971</td>
-<td><a href="https://github.com/chris-hl"><img src="https://avatars.githubusercontent.com/u/16764652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chris-hl"><b>Chris Hollis-Locke</b></a><br><sub>&#64;chris-hl</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">972</td>
-<td><a href="https://github.com/chris786"><img src="https://avatars.githubusercontent.com/u/16897771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chris786"><b>Gurjant Singh (Chris)</b></a><br><sub>&#64;chris786</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">973</td>
-<td><a href="https://github.com/Claudia-Lange"><img src="https://avatars.githubusercontent.com/u/16039846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Claudia-Lange"><b>clange</b></a><br><sub>&#64;Claudia-Lange</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">974</td>
-<td><a href="https://github.com/CommanderNZ"><img src="https://avatars.githubusercontent.com/u/10164520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CommanderNZ"><b>The Commander</b></a><br><sub>&#64;CommanderNZ</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">975</td>
-<td><a href="https://github.com/DanRickerby"><img src="https://avatars.githubusercontent.com/u/29809846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanRickerby"><b>Daniel Rickerby</b></a><br><sub>&#64;DanRickerby</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">976</td>
-<td><a href="https://github.com/DevLoyola"><img src="https://avatars.githubusercontent.com/u/28525707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevLoyola"><b>Danielle Loyola</b></a><br><sub>&#64;DevLoyola</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">977</td>
-<td><a href="https://github.com/dsarratt"><img src="https://avatars.githubusercontent.com/u/14116804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dsarratt"><b>Donald Sarratt</b></a><br><sub>&#64;dsarratt</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">978</td>
-<td><a href="https://github.com/dthoreau"><img src="https://avatars.githubusercontent.com/u/9157154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dthoreau"><b>Dominic Thoreau</b></a><br><sub>&#64;dthoreau</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">979</td>
-<td><a href="https://github.com/elliott-f"><img src="https://avatars.githubusercontent.com/u/14896903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elliott-f"><b>Fiona Elliott</b></a><br><sub>&#64;elliott-f</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">980</td>
-<td><a href="https://github.com/gfmcgrath"><img src="https://avatars.githubusercontent.com/u/5346432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gfmcgrath"><b>Gary McGrath</b></a><br><sub>&#64;gfmcgrath</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">981</td>
-<td><a href="https://github.com/GreatSambino"><img src="https://avatars.githubusercontent.com/u/34613974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GreatSambino"><b>Sambino</b></a><br><sub>&#64;GreatSambino</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">982</td>
-<td><a href="https://github.com/Jakuar"><img src="https://avatars.githubusercontent.com/u/3233108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jakuar"><b>Jack Bell</b></a><br><sub>&#64;Jakuar</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">983</td>
-<td><a href="https://github.com/lesscode"><img src="https://avatars.githubusercontent.com/u/885342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesscode"><b>Less Code</b></a><br><sub>&#64;lesscode</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">984</td>
-<td><a href="https://github.com/LiamScottNZ"><img src="https://avatars.githubusercontent.com/u/18272386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LiamScottNZ"><b>Liam Scott</b></a><br><sub>&#64;LiamScottNZ</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">985</td>
-<td><a href="https://github.com/MrMatthewSimmons"><img src="https://avatars.githubusercontent.com/u/10750461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrMatthewSimmons"><b>Matthew Simmons</b></a><br><sub>&#64;MrMatthewSimmons</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">986</td>
-<td><a href="https://github.com/ophereon"><img src="https://avatars.githubusercontent.com/u/20118153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ophereon"><b>Tom</b></a><br><sub>&#64;ophereon</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">987</td>
-<td><a href="https://github.com/pilotdes"><img src="https://avatars.githubusercontent.com/u/5161987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pilotdes"><b>Desmond Ching</b></a><br><sub>&#64;pilotdes</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">988</td>
-<td><a href="https://github.com/purushottamkumarjha"><img src="https://avatars.githubusercontent.com/u/15371825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/purushottamkumarjha"><b>Purushottam Jha</b></a><br><sub>&#64;purushottamkumarjha</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">989</td>
-<td><a href="https://github.com/rezakalbasi"><img src="https://avatars.githubusercontent.com/u/25784060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rezakalbasi"><b>Reza Kalbasi</b></a><br><sub>&#64;rezakalbasi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">990</td>
-<td><a href="https://github.com/rossgstanley"><img src="https://avatars.githubusercontent.com/u/4239266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rossgstanley"><b>Ross Stanley</b></a><br><sub>&#64;rossgstanley</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">991</td>
-<td><a href="https://github.com/SadViper"><img src="https://avatars.githubusercontent.com/u/19719611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SadViper"><b>Charles Shum</b></a><br><sub>&#64;SadViper</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">992</td>
-<td><a href="https://github.com/sameeenz"><img src="https://avatars.githubusercontent.com/u/4569021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameeenz"><b>Sam</b></a><br><sub>&#64;sameeenz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">993</td>
-<td><a href="https://github.com/slin829"><img src="https://avatars.githubusercontent.com/u/8101875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slin829"><b>shelly</b></a><br><sub>&#64;slin829</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">994</td>
-<td><a href="https://github.com/stevelooo"><img src="https://avatars.githubusercontent.com/u/25629286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevelooo"><b>Steven Liu</b></a><br><sub>&#64;stevelooo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">995</td>
-<td><a href="https://github.com/TacticalAnarchy"><img src="https://avatars.githubusercontent.com/u/13562369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TacticalAnarchy"><b>Tim Edwards</b></a><br><sub>&#64;TacticalAnarchy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Auckland, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">996</td>
-<td><a href="https://github.com/theveug"><img src="https://avatars.githubusercontent.com/u/7692340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theveug"><b>The Veug</b></a><br><sub>&#64;theveug</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">997</td>
-<td><a href="https://github.com/twentyhub"><img src="https://avatars.githubusercontent.com/u/1821707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twentyhub"><b>Jack Cunningham</b></a><br><sub>&#64;twentyhub</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">998</td>
-<td><a href="https://github.com/vonkoda"><img src="https://avatars.githubusercontent.com/u/19515133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vonkoda"><b>Kodachrome</b></a><br><sub>&#64;vonkoda</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">999</td>
-<td><a href="https://github.com/9ra6ce"><img src="https://avatars.githubusercontent.com/u/18078788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/9ra6ce"><b>Grace Wu</b></a><br><sub>&#64;9ra6ce</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">1000</td>
-<td><a href="https://github.com/abcdylan"><img src="https://avatars.githubusercontent.com/u/9109583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abcdylan"><b>Dylan Chapman</b></a><br><sub>&#64;abcdylan</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Wellington, New Zealand</sub></td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–1,000
+
+<details>
+<summary><b>Ranks 101–250</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 101 | [cyplx](https://github.com/cyplx) <sub>&#64;cyplx</sub> | **280** | 9 | <sub>Auckland, New Zealand</sub> |
+| 102 | [Daniel Scott-Raynsford](https://github.com/PlagueHO) <sub>&#64;PlagueHO</sub> | **277** | 131 | <sub>Auckland, New Zealand</sub> |
+| 103 | [Josh King](https://github.com/Windos) <sub>&#64;Windos</sub> | **275** | 62 | <sub>New Zealand</sub> |
+| 104 | [Schell Carl Scivally](https://github.com/schell) <sub>&#64;schell</sub> | **271** | 266 | <sub>Nelson, New Zealand</sub> |
+| 105 | [Chelsea Farley](https://github.com/chelseafarley) <sub>&#64;chelseafarley</sub> | **263** | 158 | <sub>Auckland</sub> |
+| 106 | [Chan Meng](https://github.com/ChanMeng666) <sub>&#64;ChanMeng666</sub> | **261** | 89 | <sub>New Zealand</sub> |
+| 107 | [Mohamed Noor](https://github.com/MohamedHNoor) <sub>&#64;MohamedHNoor</sub> | **253** | 136 | <sub>Wellington New Zealand</sub> |
+| 108 | [Robert O&#39;Callahan](https://github.com/rocallahan) <sub>&#64;rocallahan</sub> | **251** | 33 | <sub>Auckland, New Zealand</sub> |
+| 109 | [howzus](https://github.com/dreamineering) <sub>&#64;dreamineering</sub> | **248** | 111 | <sub>New Zealand</sub> |
+| 110 | [Dylan McKay](https://github.com/dylanmckay) <sub>&#64;dylanmckay</sub> | **248** | 102 | <sub>Wellington, New Zealand</sub> |
+| 111 | [Juri Hahn](https://github.com/ur5us) <sub>&#64;ur5us</sub> | **247** | 81 | <sub>Auckland, NZ</sub> |
+| 112 | [Chandoo](https://github.com/chandoo-org) <sub>&#64;chandoo-org</sub> | **247** | 6 | <sub>Wellington, New Zealand</sub> |
+| 113 | [Adam Clark](https://github.com/saddam213) <sub>&#64;saddam213</sub> | **244** | 12 | <sub>New Zealand</sub> |
+| 114 | [Brendan Hay](https://github.com/brendanhay) <sub>&#64;brendanhay</sub> | **243** | 67 | <sub>Christchurch, New Zealand</sub> |
+| 115 | [Natalia Panferova](https://github.com/nataliapanferova) <sub>&#64;nataliapanferova</sub> | **243** | 7 | <sub>Alexandra, New Zealand</sub> |
+| 116 | [Sébastien Pierre](https://github.com/sebastien) <sub>&#64;sebastien</sub> | **241** | 116 | <sub>Wellington, New Zealand</sub> |
+| 117 | [Douglas Minnaar](https://github.com/drminnaar) <sub>&#64;drminnaar</sub> | **228** | 42 | <sub>New Zealand</sub> |
+| 118 | [Kesara Rathnayake](https://github.com/kesara) <sub>&#64;kesara</sub> | **226** | 140 | <sub>Wellington, New Zealand</sub> |
+| 119 | [Jeremy Cook](https://github.com/jeremycook123) <sub>&#64;jeremycook123</sub> | **224** | 124 | <sub>New Zealand</sub> |
+| 120 | [Cameron Hart](https://github.com/bitshifter) <sub>&#64;bitshifter</sub> | **224** | 48 | <sub>Wellington, New Zealand</sub> |
+| 121 | [CyberFlame](https://github.com/CyberFlameGO) <sub>&#64;CyberFlameGO</sub> | **222** | 10,441 | <sub>Wellington, New Zealand</sub> |
+| 122 | [Chris Forbes](https://github.com/chrisforbes) <sub>&#64;chrisforbes</sub> | **222** | 83 | <sub>Wellington, New Zealand</sub> |
+| 123 | [Michael Yin](https://github.com/layerssss) <sub>&#64;layerssss</sub> | **221** | 128 | <sub>Auckland, New Zealand</sub> |
+| 124 | [Anthony Blaom, PhD](https://github.com/ablaom) <sub>&#64;ablaom</sub> | **220** | 97 | <sub>Auckland</sub> |
+| 125 | [ShinChven ✨](https://github.com/ShinChven) <sub>&#64;ShinChven</sub> | **219** | 216 | <sub>Auckland, New Zealand</sub> |
+| 126 | [Ben Burns](https://github.com/benjamincburns) <sub>&#64;benjamincburns</sub> | **219** | 107 | <sub>Christchurch, New Zealand</sub> |
+| 127 | [Brian Thorne](https://github.com/hardbyte) <sub>&#64;hardbyte</sub> | **219** | 105 | <sub>Christchurch, New Zealand</sub> |
+| 128 | [DoI](https://github.com/denandz) <sub>&#64;denandz</sub> | **219** | 31 | <sub>Auckland, New Zealand</sub> |
+| 129 | [Eion Robb](https://github.com/EionRobb) <sub>&#64;EionRobb</sub> | **217** | 141 | <sub>Christchurch, New Zealand</sub> |
+| 130 | [Le Thu Nguyen](https://github.com/nglthu) <sub>&#64;nglthu</sub> | **214** | 167 | <sub>Auckland, NZ</sub> |
+| 131 | [Ralph Slooten](https://github.com/axllent) <sub>&#64;axllent</sub> | **214** | 71 | <sub>New Zealand</sub> |
+| 132 | [Don Smith](https://github.com/don-smith) <sub>&#64;don-smith</sub> | **213** | 157 | <sub>Tākaka, NZ</sub> |
+| 133 | [Yan Li](https://github.com/eyeplum) <sub>&#64;eyeplum</sub> | **212** | 40 | <sub>Auckland, New Zealand</sub> |
+| 134 | [James](https://github.com/Taiko2k) <sub>&#64;Taiko2k</sub> | **211** | 16 | <sub>New Zealand</sub> |
+| 135 | [Zane Hambly](https://github.com/Zaneham) <sub>&#64;Zaneham</sub> | **210** | 110 | <sub>Auckland, New Zealand</sub> |
+| 136 | [Andrew Chilton](https://github.com/chilts) <sub>&#64;chilts</sub> | **209** | 224 | <sub>Palmerston North, New Zealand</sub> |
+| 137 | [Rey](https://github.com/ElementZoom) <sub>&#64;ElementZoom</sub> | **206** | 5 | <sub>New Zealand</sub> |
+| 138 | [Nicolas Fauchereau](https://github.com/nicolasfauchereau) <sub>&#64;nicolasfauchereau</sub> | **205** | 83 | <sub>Wellington, Aotearoa (New Zeala…</sub> |
+| 139 | [Chuangbo Li](https://github.com/chuangbo) <sub>&#64;chuangbo</sub> | **205** | 41 | <sub>New Zealand</sub> |
+| 140 | [jesselau76](https://github.com/jesselau76) <sub>&#64;jesselau76</sub> | **203** | 75 | <sub>New Zealand</sub> |
+| 141 | [Randy Reddig](https://github.com/ydnar) <sub>&#64;ydnar</sub> | **197** | 45 | <sub>California and New Zealand</sub> |
+| 142 | [Michael Dilger](https://github.com/mikedilger) <sub>&#64;mikedilger</sub> | **196** | 89 | <sub>New Zealand</sub> |
+| 143 | [Greg Dennis](https://github.com/gregsdennis) <sub>&#64;gregsdennis</sub> | **195** | 47 | <sub>Auckland, NZ, Earth, Sector ZZ9…</sub> |
+| 144 | [Daniel Marsh-Patrick](https://github.com/dm-p) <sub>&#64;dm-p</sub> | **194** | 45 | <sub>Canterbury, New Zealand</sub> |
+| 145 | [Emiliano Borghi](https://github.com/eborghi10) <sub>&#64;eborghi10</sub> | **192** | 138 | <sub>Blenheim, New Zealand</sub> |
+| 146 | [Kyle Den Hartog](https://github.com/kdenhartog) <sub>&#64;kdenhartog</sub> | **192** | 108 | <sub>Christchurch, New Zealand</sub> |
+| 147 | [Ackermann Yuriy](https://github.com/yackermann) <sub>&#64;yackermann</sub> | **190** | 79 | <sub>Aotearoa / NZ</sub> |
+| 148 | [Joseph Wynn](https://github.com/wildlyinaccurate) <sub>&#64;wildlyinaccurate</sub> | **190** | 78 | <sub>Ōtautahi</sub> |
+| 149 | [Anders Langlands](https://github.com/anderslanglands) <sub>&#64;anderslanglands</sub> | **187** | 89 | <sub>Wellington, New Zealand</sub> |
+| 150 | [John Gee](https://github.com/shadowspawn) <sub>&#64;shadowspawn</sub> | **185** | 18 | <sub>Dunedin, New Zealand</sub> |
+| 151 | [Karl von Randow](https://github.com/karlvr) <sub>&#64;karlvr</sub> | **184** | 209 | <sub>Auckland, New Zealand</sub> |
+| 152 | [Pourya](https://github.com/0xpourya) <sub>&#64;0xpourya</sub> | **182** | 38 | <sub>New Zealand</sub> |
+| 153 | [Ben](https://github.com/bscottnz) <sub>&#64;bscottnz</sub> | **181** | 22 | <sub>New Zealand</sub> |
+| 154 | [Ivan Vanderbyl](https://github.com/ivanvanderbyl) <sub>&#64;ivanvanderbyl</sub> | **179** | 271 | <sub>Queenstown, New Zealand</sub> |
+| 155 | [Brendon J. Brewer](https://github.com/eggplantbren) <sub>&#64;eggplantbren</sub> | **179** | 165 | <sub>Auckland, New Zealand</sub> |
+| 156 | [Aaron Pearce](https://github.com/aaronpearce) <sub>&#64;aaronpearce</sub> | **178** | 36 | <sub>Rotorua, New Zealand</sub> |
+| 157 | [Hack the Clown](https://github.com/hacktheclown) <sub>&#64;hacktheclown</sub> | **178** | 4 | <sub>New Zealand</sub> |
+| 158 | [Mike Taves](https://github.com/mwtoews) <sub>&#64;mwtoews</sub> | **177** | 255 | <sub>Wellington, New Zealand</sub> |
+| 159 | [Jeff Hanson](https://github.com/jeffreyhanson) <sub>&#64;jeffreyhanson</sub> | **177** | 103 | <sub>Palmerston North, New Zealand</sub> |
+| 160 | [Will Rossiter](https://github.com/wilr) <sub>&#64;wilr</sub> | **175** | 34 | <sub>New Zealand</sub> |
+| 161 | [iforce2d](https://github.com/iforce2d) <sub>&#64;iforce2d</sub> | **175** | 24 | <sub>New Zealand</sub> |
+| 162 | [Nick Young](https://github.com/neon-ninja) <sub>&#64;neon-ninja</sub> | **173** | 109 | <sub>Auckland, NZ</sub> |
+| 163 | [Yuan Fu](https://github.com/MrFuFuFu) <sub>&#64;MrFuFuFu</sub> | **173** | 35 | <sub>New Zealand</sub> |
+| 164 | [Matt](https://github.com/mtongnz) <sub>&#64;mtongnz</sub> | **171** | 18 | <sub>Auckland, New Zealand</sub> |
+| 165 | [Greg Hewgill](https://github.com/ghewgill) <sub>&#64;ghewgill</sub> | **169** | 84 | <sub>Ōtautahi, Aotearoa</sub> |
+| 166 | [Christopher Crouzet](https://github.com/christophercrouzet) <sub>&#64;christophercrouzet</sub> | **168** | 19 | <sub>Wellington, New Zealand</sub> |
+| 167 | [David Pearce](https://github.com/DavePearce) <sub>&#64;DavePearce</sub> | **167** | 78 | <sub>New Zealand</sub> |
+| 168 | [Andrew Munro](https://github.com/amdrew) <sub>&#64;amdrew</sub> | **167** | 25 | <sub>New Zealand</sub> |
+| 169 | [Scott Mansell](https://github.com/phire) <sub>&#64;phire</sub> | **166** | 81 | <sub>New Zealand</sub> |
+| 170 | [Leo Zhang](https://github.com/WindZZzzZZzz) <sub>&#64;WindZZzzZZzz</sub> | **166** | 28 | <sub>Auckland, New Zealand</sub> |
+| 171 | [Farley Farley (yes, really)](https://github.com/AndrewFarley) <sub>&#64;AndrewFarley</sub> | **165** | 105 | <sub>New Plymouth, New Zealand</sub> |
+| 172 | [MinChanSike](https://github.com/MinChanSike) <sub>&#64;MinChanSike</sub> | **164** | 43 | <sub>Auckland</sub> |
+| 173 | [Ameer&#95;105](https://github.com/AmeerBamigbayan) <sub>&#64;AmeerBamigbayan</sub> | **163** | 62 | <sub>New Zealand</sub> |
+| 174 | [Spike Don](https://github.com/yo-WASSUP) <sub>&#64;yo-WASSUP</sub> | **163** | 24 | <sub>New Zealand</sub> |
+| 175 | [Johnny Chan](https://github.com/jchanvfx) <sub>&#64;jchanvfx</sub> | **163** | 9 | <sub>Wellington, New Zealand</sub> |
+| 176 | [Utku Demir](https://github.com/utdemir) <sub>&#64;utdemir</sub> | **162** | 102 | <sub>Auckland</sub> |
+| 177 | [Michael Robinson](https://github.com/faceleg) <sub>&#64;faceleg</sub> | **161** | 249 | <sub>Auckland, New Zealand</sub> |
+| 178 | [baptiste](https://github.com/baptiste) <sub>&#64;baptiste</sub> | **161** | 109 | <sub>Wellington, New Zealand</sub> |
+| 179 | [Kaylyn](https://github.com/imsoroban) <sub>&#64;imsoroban</sub> | **161** | 16 | <sub>New Zealand</sub> |
+| 180 | [Ted Feng](https://github.com/artisdom) <sub>&#64;artisdom</sub> | **160** | 2,532 | <sub>Auckland</sub> |
+| 181 | [Phoenix](https://github.com/todofixthis) <sub>&#64;todofixthis</sub> | **159** | 31 | <sub>Auckland, New Zealand</sub> |
+| 182 | [Xiaodi Yan](https://github.com/yanxiaodi) <sub>&#64;yanxiaodi</sub> | **158** | 94 | <sub>Wellington, New Zealand</sub> |
+| 183 | [Matt Bentley](https://github.com/mattreecebentley) <sub>&#64;mattreecebentley</sub> | **158** | 17 | <sub>New Zealand</sub> |
+| 184 | [ENDESGA](https://github.com/ENDESGA) <sub>&#64;ENDESGA</sub> | **158** | 5 | <sub>New Zealand</sub> |
+| 185 | [Jared Taylor](https://github.com/Vaei) <sub>&#64;Vaei</sub> | **157** | 81 | <sub>Orewa, Auckland, New Zealand</sub> |
+| 186 | [Dan Marsden](https://github.com/danmarsden) <sub>&#64;danmarsden</sub> | **156** | 102 | <sub>Christchurch, New Zealand</sub> |
+| 187 | [Miles](https://github.com/sirselim) <sub>&#64;sirselim</sub> | **156** | 57 | <sub>Taranaki, New Zealand</sub> |
+| 188 | [Mal Curtis](https://github.com/snikch) <sub>&#64;snikch</sub> | **155** | 165 | <sub>Auckland, New Zealand</sub> |
+| 189 | [Jeff Decena](https://github.com/jsdecena) <sub>&#64;jsdecena</sub> | **155** | 107 | <sub>New Zealand</sub> |
+| 190 | [Ingo Schommer](https://github.com/chillu) <sub>&#64;chillu</sub> | **154** | 45 | <sub>Wellington, New Zealand</sub> |
+| 191 | [RedCMD](https://github.com/RedCMD) <sub>&#64;RedCMD</sub> | **154** | 37 | <sub>NZ</sub> |
+| 192 | [Kristofer Koishigawa](https://github.com/scissorsneedfoodtoo) <sub>&#64;scissorsneedfoodtoo</sub> | **153** | 145 | <sub>Auckland, New Zealand</sub> |
+| 193 | [Sam Minnée](https://github.com/sminnee) <sub>&#64;sminnee</sub> | **152** | 165 | <sub>Wellington, New Zealand</sub> |
+| 194 | [John Marshall](https://github.com/jmarshall) <sub>&#64;jmarshall</sub> | **152** | 65 | <sub>Wānaka, New Zealand</sub> |
+| 195 | [Colin Fleming](https://github.com/cursive-ghost) <sub>&#64;cursive-ghost</sub> | **152** | 38 | <sub>New Zealand</sub> |
+| 196 | [Marc Tiehuis](https://github.com/tiehuis) <sub>&#64;tiehuis</sub> | **151** | 84 | <sub>New Zealand</sub> |
+| 197 | [Sam Joan Roque-Worcel](https://github.com/SamJoan) <sub>&#64;SamJoan</sub> | **151** | 72 | <sub>New Zealand</sub> |
+| 198 | [Toby Tomkinson](https://github.com/ttom795) <sub>&#64;ttom795</sub> | **151** | 21 | <sub>Auckland, New Zealand</sub> |
+| 199 | [Thorsten Bux](https://github.com/ThorstenBux) <sub>&#64;ThorstenBux</sub> | **150** | 108 | <sub>Christchurch, New Zealand</sub> |
+| 200 | [C. K. Young](https://github.com/cky) <sub>&#64;cky</sub> | **150** | 23 | <sub>Auckland</sub> |
+| 201 | [Robert Coleman](https://github.com/rjocoleman) <sub>&#64;rjocoleman</sub> | **149** | 304 | <sub>Christchurch, New Zealand</sub> |
+| 202 | [Sean Song](https://github.com/seanjsong) <sub>&#64;seanjsong</sub> | **148** | 30 | <sub>Christchurch, New Zealand</sub> |
+| 203 | [George Pollard](https://github.com/Porges) <sub>&#64;Porges</sub> | **147** | 153 | <sub>Auckland, Aotearoa &#91;New Zealand&#93;</sub> |
+| 204 | [Cadence Ember](https://github.com/cloudrac3r) <sub>&#64;cloudrac3r</sub> | **147** | 116 | <sub>New Zealand</sub> |
+| 205 | [Rob Bygrave](https://github.com/rbygrave) <sub>&#64;rbygrave</sub> | **147** | 48 | <sub>Aotearoa New Zealand</sub> |
+| 206 | [Olesia](https://github.com/olesiaMartushkanova) <sub>&#64;olesiaMartushkanova</sub> | **147** | 15 | <sub>Auckland, NZ</sub> |
+| 207 | [Deivid Fortuna](https://github.com/deividfortuna) <sub>&#64;deividfortuna</sub> | **146** | 31 | <sub>Auckland, New Zealand</sub> |
+| 208 | [Craig Ringer](https://github.com/ringerc) <sub>&#64;ringerc</sub> | **145** | 126 | <sub>Wellington, New Zealand</sub> |
+| 209 | [Hengzhe Zhang](https://github.com/hengzhe-zhang) <sub>&#64;hengzhe-zhang</sub> | **145** | 77 | <sub>New-Zealand</sub> |
+| 210 | [Sean Cassiere](https://github.com/SeanCassiere) <sub>&#64;SeanCassiere</sub> | **145** | 40 | <sub>Wellington, New Zealand</sub> |
+| 211 | [Igor Costa](https://github.com/igorcosta) <sub>&#64;igorcosta</sub> | **144** | 364 | <sub>New Zealand</sub> |
+| 212 | [Shane Mulligan](https://github.com/mullikine) <sub>&#64;mullikine</sub> | **143** | 0 | <sub>Dunedin, NZ</sub> |
+| 213 | [Sam](https://github.com/pigeonhands) <sub>&#64;pigeonhands</sub> | **141** | 54 | <sub>New Zealand</sub> |
+| 214 | [Lee Penkman](https://github.com/lee101) <sub>&#64;lee101</sub> | **140** | 793 | <sub>New Zealand</sub> |
+| 215 | [Ian Gallagher](https://github.com/craSH) <sub>&#64;craSH</sub> | **140** | 66 | <sub>New Zealand</sub> |
+| 216 | [Philip Lamb](https://github.com/philip-lamb) <sub>&#64;philip-lamb</sub> | **140** | 22 | <sub>Christchurch, New Zealand</sub> |
+| 217 | [tbotnz](https://github.com/tbotnz) <sub>&#64;tbotnz</sub> | **139** | 85 | <sub>New Zealand</sub> |
+| 218 | [Simon Swain](https://github.com/simonswain) <sub>&#64;simonswain</sub> | **139** | 43 | <sub>New Zealand</sub> |
+| 219 | [Emanuel Rabina](https://github.com/ultraq) <sub>&#64;ultraq</sub> | **138** | 65 | <sub>New Zealand</sub> |
+| 220 | [Tony Li](https://github.com/crazytonyli) <sub>&#64;crazytonyli</sub> | **137** | 37 | <sub>Wellington, New Zealand</sub> |
+| 221 | [Andrew Crump](https://github.com/acrmp) <sub>&#64;acrmp</sub> | **137** | 23 | <sub>New Zealand</sub> |
+| 222 | [Jake Barnby](https://github.com/abnegate) <sub>&#64;abnegate</sub> | **136** | 99 | <sub>Tauranga, New Zealand</sub> |
+| 223 | [Scott McKendry](https://github.com/scottmckendry) <sub>&#64;scottmckendry</sub> | **136** | 81 | <sub>New Zealand</sub> |
+| 224 | [Sanjay Govind](https://github.com/sanjay900) <sub>&#64;sanjay900</sub> | **135** | 217 | <sub>Wellington, New Zealand</sub> |
+| 225 | [David Winter](https://github.com/dwinter) <sub>&#64;dwinter</sub> | **135** | 72 | <sub>Wellington, New Zealand</sub> |
+| 226 | [Hady Osman](https://github.com/hadynz) <sub>&#64;hadynz</sub> | **135** | 67 | <sub>Auckland, New Zealand</sub> |
+| 227 | [Robert Kirkby](https://github.com/robertdkirkby) <sub>&#64;robertdkirkby</sub> | **135** | 48 | <sub>Wellington, New Zealand</sub> |
+| 228 | [Nick Qi](https://github.com/hustKiwi) <sub>&#64;hustKiwi</sub> | **135** | 41 | <sub>Auckland, New Zealand</sub> |
+| 229 | [☃ Stephen Shkardoon ☃](https://github.com/ss23) <sub>&#64;ss23</sub> | **134** | 87 | <sub>Wellington, New Zealand</sub> |
+| 230 | [Irene Wallis](https://github.com/ICWallis) <sub>&#64;ICWallis</sub> | **134** | 24 | <sub>New Zealand</sub> |
+| 231 | [Shiva Prasad](https://github.com/shiv19) <sub>&#64;shiv19</sub> | **133** | 151 | <sub>Auckland</sub> |
+| 232 | [Jerry Peng](https://github.com/jerrypnz) <sub>&#64;jerrypnz</sub> | **133** | 53 | <sub>Auckland, New Zealand</sub> |
+| 233 | [Caleb Woodbine](https://github.com/BobyMCbobs) <sub>&#64;BobyMCbobs</sub> | **131** | 124 | <sub>Wellington, New Zealand</sub> |
+| 234 | [Charles F. Munat](https://github.com/chasm) <sub>&#64;chasm</sub> | **131** | 3 | <sub>New Zealand</sub> |
+| 235 | [Fu Cheng](https://github.com/alexcheng1982) <sub>&#64;alexcheng1982</sub> | **130** | 97 | <sub>Auckland, New Zealand</sub> |
+| 236 | [Pasindu Vidunitha](https://github.com/AlgorithmicPV) <sub>&#64;AlgorithmicPV</sub> | **130** | 7 | <sub>New Zealand</sub> |
+| 237 | [Gardner Bickford](https://github.com/gardner) <sub>&#64;gardner</sub> | **129** | 430 | <sub>New Zealand</sub> |
+| 238 | [AJ Christensen](https://github.com/fujin) <sub>&#64;fujin</sub> | **129** | 143 | <sub>Rotorua, New Zealand</sub> |
+| 239 | [Steven Mcleod](https://github.com/369gtech) <sub>&#64;369gtech</sub> | **129** | 122 | <sub>Hamilton, New Zealand</sub> |
+| 240 | [Azriel Hoh](https://github.com/azriel91) <sub>&#64;azriel91</sub> | **128** | 223 | <sub>New Zealand</sub> |
+| 241 | [Marcus Crane](https://github.com/marcus-crane) <sub>&#64;marcus-crane</sub> | **128** | 170 | <sub>Auckland, New Zealand</sub> |
+| 242 | [Taslim A Hussain](https://github.com/taslim-a-hussain) <sub>&#64;taslim-a-hussain</sub> | **128** | 89 | <sub>Auckland, New Zealand</sub> |
+| 243 | [Matt Harlum](https://github.com/LIV2) <sub>&#64;LIV2</sub> | **128** | 74 | <sub>Auckland, NZ</sub> |
+| 244 | [Piet Geursen](https://github.com/pietgeursen) <sub>&#64;pietgeursen</sub> | **126** | 179 | <sub>Wellington NZ</sub> |
+| 245 | [Chris Barrett](https://github.com/chrisbarrett) <sub>&#64;chrisbarrett</sub> | **126** | 69 | <sub>Auckland, NZ</sub> |
+| 246 | [Anigulig](https://github.com/Anigulig) <sub>&#64;Anigulig</sub> | **126** | 22 | <sub>New Zealand</sub> |
+| 247 | [Otis Sutton](https://github.com/chopfitzroy) <sub>&#64;chopfitzroy</sub> | **125** | 97 | <sub>New Zealand</sub> |
+| 248 | [Richard Schneider](https://github.com/richardschneider) <sub>&#64;richardschneider</sub> | **125** | 92 | <sub>Alive and well in Whangaroa Har…</sub> |
+| 249 | [Neo Sun](https://github.com/sunhuachuang) <sub>&#64;sunhuachuang</sub> | **125** | 83 | <sub>Auckland, NZ</sub> |
+| 250 | [Alan Grainger](https://github.com/alangrainger) <sub>&#64;alangrainger</sub> | **125** | 38 | <sub>New Zealand</sub> |
+
+</details>
+
+<details>
+<summary><b>Ranks 251–500</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 251 | [Artem Novitckii](https://github.com/artemnovitckii) <sub>&#64;artemnovitckii</sub> | **125** | 32 | <sub>Auckland, New Zealand</sub> |
+| 252 | [Robert Ancell](https://github.com/robert-ancell) <sub>&#64;robert-ancell</sub> | **124** | 164 | <sub>Napier, New Zealand</sub> |
+| 253 | [Hamish Mackenzie](https://github.com/hamishmack) <sub>&#64;hamishmack</sub> | **124** | 146 | <sub>New Zealand</sub> |
+| 254 | [Kaarthik Andavar](https://github.com/kaarthik108) <sub>&#64;kaarthik108</sub> | **124** | 47 | <sub>New Zealand</sub> |
+| 255 | [Ruslan Golovinskii](https://github.com/golxzn) <sub>&#64;golxzn</sub> | **124** | 40 | <sub>Auckland, New Zealand</sub> |
+| 256 | [Peter Reutemann](https://github.com/fracpete) <sub>&#64;fracpete</sub> | **123** | 164 | <sub>New Zealand</sub> |
+| 257 | [Felix Schlitter](https://github.com/felixSchl) <sub>&#64;felixSchl</sub> | **123** | 163 | <sub>Auckland, New Zealand</sub> |
+| 258 | [Evan Shaw](https://github.com/edsrzf) <sub>&#64;edsrzf</sub> | **123** | 77 | <sub>Auckland, New Zealand</sub> |
+| 259 | [Matthaus Woolard](https://github.com/hishnash) <sub>&#64;hishnash</sub> | **123** | 63 | <sub>Alexandra, New Zealand</sub> |
+| 260 | [Daniel Beer](https://github.com/dlbeer) <sub>&#64;dlbeer</sub> | **123** | 18 | <sub>New Zealand</sub> |
+| 261 | [sinnovah](https://github.com/sinnovah) <sub>&#64;sinnovah</sub> | **123** | 2 | <sub>New Zealand</sub> |
+| 262 | [Oli Treadwell (he/him)](https://github.com/olitreadwell) <sub>&#64;olitreadwell</sub> | **122** | 323 | <sub>Te Whanganui-a-Tara Wellington,…</sub> |
+| 263 | [Mark Derricutt](https://github.com/talios) <sub>&#64;talios</sub> | **122** | 103 | <sub>Auckland, New Zealand</sub> |
+| 264 | [Lucas Saldanha](https://github.com/lucassaldanha) <sub>&#64;lucassaldanha</sub> | **122** | 102 | <sub>New Zealand</sub> |
+| 265 | [Ryan Maxwell](https://github.com/ryanmaxwell) <sub>&#64;ryanmaxwell</sub> | **122** | 61 | <sub>Auckland, New Zealand</sub> |
+| 266 | [Jonathan Guthrie](https://github.com/iamjono) <sub>&#64;iamjono</sub> | **121** | 74 | <sub>Auckland, New Zealand</sub> |
+| 267 | [Slackermanz](https://github.com/Slackermanz) <sub>&#64;Slackermanz</sub> | **121** | 3 | <sub>New Zealand</sub> |
+| 268 | [Antony Stubbs](https://github.com/astubbs) <sub>&#64;astubbs</sub> | **120** | 87 | <sub>Auckland, New Zealand</sub> |
+| 269 | [Kevin Isom](https://github.com/Kevnz) <sub>&#64;Kevnz</sub> | **117** | 779 | <sub>New Zealand</sub> |
+| 270 | [Rich Dougherty](https://github.com/richdougherty) <sub>&#64;richdougherty</sub> | **117** | 130 | <sub>New Zealand</sub> |
+| 271 | [Eileen McNaughton](https://github.com/eileenmcnaughton) <sub>&#64;eileenmcnaughton</sub> | **116** | 251 | <sub>Whangarei</sub> |
+| 272 | [Luke Hardiman](https://github.com/lukesUbuntu) <sub>&#64;lukesUbuntu</sub> | **116** | 63 | <sub>Palmerston North</sub> |
+| 273 | [Ashley Schroder](https://github.com/aschroder) <sub>&#64;aschroder</sub> | **116** | 18 | <sub>Auckland</sub> |
+| 274 | [ilovemycomputr](https://github.com/ilovemycomputr) <sub>&#64;ilovemycomputr</sub> | **116** | 2 | <sub>🇳🇿</sub> |
+| 275 | [Luke Jones](https://github.com/flukejones) <sub>&#64;flukejones</sub> | **115** | 127 | <sub>New Zealand</sub> |
+| 276 | [Nigel Sampson](https://github.com/nigel-sampson) <sub>&#64;nigel-sampson</sub> | **115** | 32 | <sub>Auckland, New Zealand</sub> |
+| 277 | [Imran Ismail](https://github.com/imranismail) <sub>&#64;imranismail</sub> | **114** | 135 | <sub>New Zealand</sub> |
+| 278 | [Travis Holton](https://github.com/heytrav) <sub>&#64;heytrav</sub> | **114** | 84 | <sub>Wellington, New Zealand</sub> |
+| 279 | [Excigma](https://github.com/Excigma) <sub>&#64;Excigma</sub> | **114** | 21 | <sub>Auckland, New Zealand</sub> |
+| 280 | [Jared Recomendable](https://github.com/JDCRecomendable) <sub>&#64;JDCRecomendable</sub> | **113** | 40 | <sub>Auckland, New Zealand</sub> |
+| 281 | [Roland Warmerdam](https://github.com/Rowno) <sub>&#64;Rowno</sub> | **113** | 24 | <sub>Wellington, New Zealand</sub> |
+| 282 | [Levi](https://github.com/leafypout) <sub>&#64;leafypout</sub> | **112** | 11 | <sub>New Zealand</sub> |
+| 283 | [Simon J Greenhill](https://github.com/SimonGreenhill) <sub>&#64;SimonGreenhill</sub> | **111** | 103 | <sub>Auckland</sub> |
+| 284 | [Chris](https://github.com/sysr-q) <sub>&#64;sysr-q</sub> | **111** | 41 | <sub>Auckland, New Zealand</sub> |
+| 285 | [Guo Qiao](https://github.com/guoqiao) <sub>&#64;guoqiao</sub> | **110** | 179 | <sub>Auckland, New Zealand</sub> |
+| 286 | [Shaun Lawrie](https://github.com/ShaunLawrie) <sub>&#64;ShaunLawrie</sub> | **110** | 48 | <sub>New Zealand</sub> |
+| 287 | [bmgjet](https://github.com/bmgjet) <sub>&#64;bmgjet</sub> | **109** | 130 | <sub>New Zealand</sub> |
+| 288 | [Walter Lim](https://github.com/waltzaround) <sub>&#64;waltzaround</sub> | **109** | 90 | <sub>Auckland, New Zealand</sub> |
+| 289 | [Tom Clark](https://github.com/tclark) <sub>&#64;tclark</sub> | **109** | 23 | <sub>Dunedin, New Zealand</sub> |
+| 290 | [Eugene Oskin](https://github.com/EvgeneOskin) <sub>&#64;EvgeneOskin</sub> | **108** | 144 | <sub>Auckland, New Zealand</sub> |
+| 291 | [Jan Larres](https://github.com/janlarres) <sub>&#64;janlarres</sub> | **108** | 35 | <sub>New Zealand</sub> |
+| 292 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **107** | 172 | <sub>Wellington, New Zealand</sub> |
+| 293 | [Amir Laher](https://github.com/laher) <sub>&#64;laher</sub> | **107** | 129 | <sub>Auckland</sub> |
+| 294 | [Gareth Jones](https://github.com/G-Rath) <sub>&#64;G-Rath</sub> | **107** | 83 | <sub>New Zealand</sub> |
+| 295 | [Kyle Martin](https://github.com/js-kyle) <sub>&#64;js-kyle</sub> | **107** | 29 | <sub>Wellington, New Zealand</sub> |
+| 296 | [Musa Adamu Wakili](https://github.com/musawakiliML) <sub>&#64;musawakiliML</sub> | **107** | 24 | <sub>Christchurch, New Zealand</sub> |
+| 297 | [Tonny](https://github.com/tonnylitao) <sub>&#64;tonnylitao</sub> | **107** | 17 | <sub>Auckland NZ</sub> |
+| 298 | [Phillip Haydon](https://github.com/phillip-haydon) <sub>&#64;phillip-haydon</sub> | **106** | 73 | <sub>New Zealand</sub> |
+| 299 | [Matthew Holloway](https://github.com/holloway) <sub>&#64;holloway</sub> | **106** | 41 | <sub>Wellington, New Zealand</sub> |
+| 300 | [Andrew McRae](https://github.com/fesh0r) <sub>&#64;fesh0r</sub> | **106** | 30 | <sub>New Zealand</sub> |
+| 301 | [Phenomite](https://github.com/Phenomite) <sub>&#64;Phenomite</sub> | **106** | 21 | <sub>New Zealand</sub> |
+| 302 | [Geoff Lankow](https://github.com/darktrojan) <sub>&#64;darktrojan</sub> | **105** | 46 | <sub>Auckland, New Zealand</sub> |
+| 303 | [Tom Kelly](https://github.com/TomKellyGenetics) <sub>&#64;TomKellyGenetics</sub> | **104** | 140 | <sub>Otago, New Zealand</sub> |
+| 304 | [Bertus Kruger](https://github.com/Protoneer) <sub>&#64;Protoneer</sub> | **104** | 89 | <sub>Wellington, New Zealand</sub> |
+| 305 | [Mads](https://github.com/madeleineostoja) <sub>&#64;madeleineostoja</sub> | **104** | 57 | <sub>Auckland, New Zealand</sub> |
+| 306 | [Xinyu Zhang](https://github.com/zhangxinyu-xyz) <sub>&#64;zhangxinyu-xyz</sub> | **104** | 47 | <sub>New Zealand</sub> |
+| 307 | [monotech](https://github.com/monotech) <sub>&#64;monotech</sub> | **104** | 20 | <sub>New Zealand</sub> |
+| 308 | [Jacob](https://github.com/jacobtread) <sub>&#64;jacobtread</sub> | **103** | 180 | <sub>New Zealand</sub> |
+| 309 | [Jatinder-Singh-1168919](https://github.com/Jatinder-Singh-1168919) <sub>&#64;Jatinder-Singh-1168919</sub> | **103** | 93 | <sub>Auckland, New Zealand</sub> |
+| 310 | [Lawrence D&#39;Oliveiro](https://github.com/ldo) <sub>&#64;ldo</sub> | **103** | 90 | <sub>New Zealand</sub> |
+| 311 | [Paulo Almeida](https://github.com/PauloMigAlmeida) <sub>&#64;PauloMigAlmeida</sub> | **103** | 85 | <sub>New Zealand</sub> |
+| 312 | [Soren Bouma](https://github.com/sorenbouma) <sub>&#64;sorenbouma</sub> | **103** | 18 | <sub>Auckland, New Zealand</sub> |
+| 313 | [Robbie Mackay](https://github.com/rjmackay) <sub>&#64;rjmackay</sub> | **102** | 109 | <sub>Auckland, NZ</sub> |
+| 314 | [Neil Blake](https://github.com/neibla) <sub>&#64;neibla</sub> | **102** | 75 | <sub>Auckland, New Zealand</sub> |
+| 315 | [David O&#39;Sullivan](https://github.com/DOSull) <sub>&#64;DOSull</sub> | **102** | 37 | <sub>Wellington, New Zealand</sub> |
+| 316 | [Jacob Toye](https://github.com/jacobtoye) <sub>&#64;jacobtoye</sub> | **102** | 22 | <sub>Hamilton, New Zealand</sub> |
+| 317 | [Raquel Moss](https://github.com/raquelxmoss) <sub>&#64;raquelxmoss</sub> | **101** | 73 | <sub>Auckland, NZ</sub> |
+| 318 | [Hamish Friedlander](https://github.com/hafriedlander) <sub>&#64;hafriedlander</sub> | **101** | 71 | <sub>Auckland, New Zealand</sub> |
+| 319 | [LeonZhou](https://github.com/b1412) <sub>&#64;b1412</sub> | **101** | 32 | <sub>Auckland,NewZealand</sub> |
+| 320 | [Thorsten Böttger](https://github.com/alto) <sub>&#64;alto</sub> | **100** | 65 | <sub>Wellington, New Zealand</sub> |
+| 321 | [Jacob Torrey](https://github.com/ranok) <sub>&#64;ranok</sub> | **100** | 65 | <sub>NZ</sub> |
+| 322 | [Evan Liu](https://github.com/evan-liu) <sub>&#64;evan-liu</sub> | **100** | 53 | <sub>Auckland, New Zealand</sub> |
+| 323 | [Hamish MacDonald](https://github.com/kormyen) <sub>&#64;kormyen</sub> | **100** | 16 | <sub>New Zealand</sub> |
+| 324 | [Charlie Coppinger](https://github.com/coppinger) <sub>&#64;coppinger</sub> | **99** | 85 | <sub>Wellington, New Zealand</sub> |
+| 325 | [Frank Mullenger](https://github.com/frankmullenger) <sub>&#64;frankmullenger</sub> | **99** | 44 | <sub>Auckland, New Zealand</sub> |
+| 326 | [Tane Morgan](https://github.com/tanem) <sub>&#64;tanem</sub> | **98** | 78 | <sub>New Zealand</sub> |
+| 327 | [Siddhesh Zantye](https://github.com/FusionSid) <sub>&#64;FusionSid</sub> | **97** | 74 | <sub>Auckland, New Zealand</sub> |
+| 328 | [Nilesh Verma](https://github.com/TechyNilesh) <sub>&#64;TechyNilesh</sub> | **97** | 46 | <sub>Auckland, New Zealand</sub> |
+| 329 | [Fabian Cook](https://github.com/fabiancook) <sub>&#64;fabiancook</sub> | **96** | 109 | <sub>Napier, New Zealand</sub> |
+| 330 | [James Moriarty](https://github.com/jamesmoriarty) <sub>&#64;jamesmoriarty</sub> | **96** | 100 | <sub>Hawke&#39;s Bay / Wellington, New Z…</sub> |
+| 331 | [David Lu](https://github.com/davidlu1001) <sub>&#64;davidlu1001</sub> | **96** | 72 | <sub>Auckland, New Zealand</sub> |
+| 332 | [RaidTheWeb](https://github.com/RaidTheWeb) <sub>&#64;RaidTheWeb</sub> | **96** | 59 | <sub>New Zealand</sub> |
+| 333 | [Aaron Barnes](https://github.com/srynot4sale) <sub>&#64;srynot4sale</sub> | **96** | 48 | <sub>Wellington, New Zealand</sub> |
+| 334 | [Calum Chamberlain](https://github.com/calum-chamberlain) <sub>&#64;calum-chamberlain</sub> | **96** | 39 | <sub>Wellington, New Zealand</sub> |
+| 335 | [Matt Morrison](https://github.com/sl1pm4t) <sub>&#64;sl1pm4t</sub> | **96** | 0 | <sub>Auckland</sub> |
+| 336 | [Rebecca Stevens](https://github.com/RebeccaStevens) <sub>&#64;RebeccaStevens</sub> | **95** | 99 | <sub>Wellington, New Zealand</sub> |
+| 337 | [Jason Shen](https://github.com/jason-shen) <sub>&#64;jason-shen</sub> | **95** | 72 | <sub>Auckland, New Zealand</sub> |
+| 338 | [Jethro Carr](https://github.com/jethrocarr) <sub>&#64;jethrocarr</sub> | **95** | 65 | <sub>Wellington, New Zealand</sub> |
+| 339 | [Bruce Hoult](https://github.com/brucehoult) <sub>&#64;brucehoult</sub> | **95** | 60 | <sub>Kerikeri, New Zealand</sub> |
+| 340 | [Simran Dhiman](https://github.com/simran2104) <sub>&#64;simran2104</sub> | **95** | 37 | <sub>Wellington, New Zealand</sub> |
+| 341 | [Jason Ryan](https://github.com/jasonwryan) <sub>&#64;jasonwryan</sub> | **95** | 11 | <sub>New Zealand</sub> |
+| 342 | [Rustam](https://github.com/rusq) <sub>&#64;rusq</sub> | **94** | 112 | <sub>New Zealand</sub> |
+| 343 | [Danial](https://github.com/RedSparr0w) <sub>&#64;RedSparr0w</sub> | **93** | 155 | <sub>New Zealand</sub> |
+| 344 | [Liam Bigelow](https://github.com/bglw) <sub>&#64;bglw</sub> | **93** | 137 | <sub>New Zealand</sub> |
+| 345 | [Yan Naing Aye](https://github.com/yan9a) <sub>&#64;yan9a</sub> | **93** | 54 | <sub>New Zealand</sub> |
+| 346 | [geecat](https://github.com/intellecat) <sub>&#64;intellecat</sub> | **93** | 34 | <sub>NZ</sub> |
+| 347 | [Thomas Hobson](https://github.com/HexF) <sub>&#64;HexF</sub> | **92** | 117 | <sub>Christchurch, New Zealand</sub> |
+| 348 | [Josh Burton](https://github.com/josh-burton) <sub>&#64;josh-burton</sub> | **92** | 99 | <sub>Auckland, New Zealand</sub> |
+| 349 | [Richard Lobb](https://github.com/trampgeek) <sub>&#64;trampgeek</sub> | **92** | 27 | <sub>Christchurch, New Zealand</sub> |
+| 350 | [Zemo Ai](https://github.com/aizhimou) <sub>&#64;aizhimou</sub> | **92** | 26 | <sub>Auckland, New Zealand</sub> |
+| 351 | [Wilco Terink](https://github.com/WilcoTerink) <sub>&#64;WilcoTerink</sub> | **92** | 20 | <sub>Christchurch, New Zealand</sub> |
+| 352 | [Dave Frampton](https://github.com/mjdave) <sub>&#64;mjdave</sub> | **92** | 9 | <sub>New Zealand</sub> |
+| 353 | [Kyℓe Hensel](https://github.com/k-yle) <sub>&#64;k-yle</sub> | **91** | 72 | <sub>Tāmaki Makaurau, New Zealand</sub> |
+| 354 | [Aurynn Shaw](https://github.com/aurynn) <sub>&#64;aurynn</sub> | **91** | 31 | <sub>Wellington, New Zealand</sub> |
+| 355 | [Stephen Andrews](https://github.com/stephenandrews) <sub>&#64;stephenandrews</sub> | **91** | 20 | <sub>Tauranga, New Zealand</sub> |
+| 356 | [Julian Simpson](https://github.com/simpsonjulian) <sub>&#64;simpsonjulian</sub> | **90** | 117 | <sub>Auckland, New Zealand</sub> |
+| 357 | [Michael Ludvig](https://github.com/mludvig) <sub>&#64;mludvig</sub> | **90** | 92 | <sub>Auckland</sub> |
+| 358 | [Matt Currie](https://github.com/mattcurrie) <sub>&#64;mattcurrie</sub> | **90** | 26 | <sub>New Zealand</sub> |
+| 359 | [Stevie Mayhew](https://github.com/stevie-mayhew) <sub>&#64;stevie-mayhew</sub> | **89** | 97 | <sub>Auckland, New Zealand</sub> |
+| 360 | [Dimitriy Lopanov](https://github.com/LdDl) <sub>&#64;LdDl</sub> | **89** | 85 | <sub>New Zealand</sub> |
+| 361 | [Paul Campbell](https://github.com/MoonbaseOtago) <sub>&#64;MoonbaseOtago</sub> | **89** | 26 | <sub>Dunedin NZ</sub> |
+| 362 | [Thomas Zhou](https://github.com/changchang) <sub>&#64;changchang</sub> | **89** | 20 | <sub>Auckland, New Zealand</sub> |
+| 363 | [Diego Maximiliano](https://github.com/diemax) <sub>&#64;diemax</sub> | **89** | 14 | <sub>New Zealand</sub> |
+| 364 | [Daniel Donbavand](https://github.com/donbavand) <sub>&#64;donbavand</sub> | **89** | 11 | <sub>New Zealand</sub> |
+| 365 | [David Antliff](https://github.com/DavidAntliff) <sub>&#64;DavidAntliff</sub> | **88** | 99 | <sub>New Zealand</sub> |
+| 366 | [Shane Holloman](https://github.com/shaneholloman) <sub>&#64;shaneholloman</sub> | **87** | 2,801 | <sub>Wellington, NZ</sub> |
+| 367 | [Jessica Hamilton](https://github.com/jessicah) <sub>&#64;jessicah</sub> | **87** | 197 | <sub>New Zealand</sub> |
+| 368 | [Shivan Sivakumaran](https://github.com/shivan-s) <sub>&#64;shivan-s</sub> | **87** | 72 | <sub>New Zealand</sub> |
+| 369 | [Heitor Murilo Gomes](https://github.com/hmgomes) <sub>&#64;hmgomes</sub> | **87** | 23 | <sub>New Zealand</sub> |
+| 370 | [Hartej Bassan](https://github.com/harbassan) <sub>&#64;harbassan</sub> | **87** | 19 | <sub>New Zealand</sub> |
+| 371 | [Peter Goodman](https://github.com/PeteGoo) <sub>&#64;PeteGoo</sub> | **86** | 88 | <sub>Auckland, New Zealand</sub> |
+| 372 | [Cheng-Zhen (CZ) Yang](https://github.com/scorpionknifes) <sub>&#64;scorpionknifes</sub> | **86** | 75 | <sub>Auckland, New Zealand</sub> |
+| 373 | [Paul Oliver](https://github.com/puzza007) <sub>&#64;puzza007</sub> | **85** | 164 | <sub>Auckland</sub> |
+| 374 | [Ivan](https://github.com/sadikovi) <sub>&#64;sadikovi</sub> | **85** | 98 | <sub>New Zealand</sub> |
+| 375 | [Devarsh](https://github.com/imdevarsh) <sub>&#64;imdevarsh</sub> | **85** | 40 | <sub>New Zealand</sub> |
+| 376 | [Felix](https://github.com/feilongcheng) <sub>&#64;feilongcheng</sub> | **85** | 11 | <sub>Hamilton, NZ</sub> |
+| 377 | [Mark Zeman](https://github.com/zeman) <sub>&#64;zeman</sub> | **85** | 8 | <sub>Auckland, New Zealand</sub> |
+| 378 | [Peter Gallwas](https://github.com/Husky-Devel) <sub>&#64;Husky-Devel</sub> | **85** | 2 | <sub>New Zealand</sub> |
+| 379 | [Steve Hoeksema](https://github.com/steveh) <sub>&#64;steveh</sub> | **84** | 151 | <sub>Wellington, New Zealand</sub> |
+| 380 | [Peter Vlugter](https://github.com/pvlugter) <sub>&#64;pvlugter</sub> | **84** | 104 | <sub>New Zealand</sub> |
+| 381 | [Finnian Anderson](https://github.com/developius) <sub>&#64;developius</sub> | **84** | 79 | <sub>New Zealand</sub> |
+| 382 | [Chris Barlow](https://github.com/cgbarlow) <sub>&#64;cgbarlow</sub> | **84** | 73 | <sub>Wellington, New Zealand</sub> |
+| 383 | [Thomas Munro](https://github.com/macdice) <sub>&#64;macdice</sub> | **84** | 70 | <sub>New Zealand</sub> |
+| 384 | [Jayden](https://github.com/Silverarmor) <sub>&#64;Silverarmor</sub> | **84** | 23 | <sub>New Zealand</sub> |
+| 385 | [Xiao Zhai](https://github.com/zhai-xiao) <sub>&#64;zhai-xiao</sub> | **84** | 12 | <sub>Wellington, NZ</sub> |
+| 386 | [Lucas Santos](https://github.com/lucashfreitas) <sub>&#64;lucashfreitas</sub> | **84** | 10 | <sub>New Zealand</sub> |
+| 387 | [PrototypeAlex](https://github.com/PrototypeAlex) <sub>&#64;PrototypeAlex</sub> | **84** | 6 | <sub>Wellington, New Zealand</sub> |
+| 388 | [Xin Zhang](https://github.com/ZhangXinNan) <sub>&#64;ZhangXinNan</sub> | **83** | 481 | <sub>Hamilton, New Zealand</sub> |
+| 389 | [Joseph Guhlin](https://github.com/jguhlin) <sub>&#64;jguhlin</sub> | **83** | 155 | <sub>Dunedin, New Zealand</sub> |
+| 390 | [Mystfit](https://github.com/Mystfit) <sub>&#64;Mystfit</sub> | **83** | 122 | <sub>New Zealand</sub> |
+| 391 | [Tim Molteno](https://github.com/tmolteno) <sub>&#64;tmolteno</sub> | **83** | 73 | <sub>Dunedin, New Zealand</sub> |
+| 392 | [Piotr Zurek](https://github.com/pzurek) <sub>&#64;pzurek</sub> | **83** | 65 | <sub>Auckland, New Zealand</sub> |
+| 393 | [Rika](https://github.com/akibarika) <sub>&#64;akibarika</sub> | **83** | 51 | <sub>AKL, New Zealand</sub> |
+| 394 | [Cameron Hovell](https://github.com/camh96) <sub>&#64;camh96</sub> | **83** | 25 | <sub>Wellington, New Zealand</sub> |
+| 395 | [Robert Guthrie](https://github.com/robguthrie) <sub>&#64;robguthrie</sub> | **83** | 6 | <sub>Wellington, New Zealand</sub> |
+| 396 | [Rowan Savage](https://github.com/ro-savage) <sub>&#64;ro-savage</sub> | **82** | 124 | <sub>New Zealand</sub> |
+| 397 | [Brennan Kinney](https://github.com/polarathene) <sub>&#64;polarathene</sub> | **82** | 117 | <sub>Auckland, New Zealand</sub> |
+| 398 | [Patrick van der Velde](https://github.com/pvandervelde) <sub>&#64;pvandervelde</sub> | **82** | 97 | <sub>New Zealand</sub> |
+| 399 | [Sangho Na](https://github.com/microamp) <sub>&#64;microamp</sub> | **82** | 95 | <sub>Auckland, New Zealand</sub> |
+| 400 | [Richard Westenra](https://github.com/richardwestenra) <sub>&#64;richardwestenra</sub> | **82** | 77 | <sub>New Zealand</sub> |
+| 401 | [Connor](https://github.com/vectrixdevelops) <sub>&#64;vectrixdevelops</sub> | **82** | 17 | <sub>New Zealand</sub> |
+| 402 | [Malcolm Fell](https://github.com/emarref) <sub>&#64;emarref</sub> | **82** | 0 | <sub>Auckland</sub> |
+| 403 | [Josh Sunnex](https://github.com/Josh5) <sub>&#64;Josh5</sub> | **81** | 152 | <sub>New Zealand</sub> |
+| 404 | [Ethan](https://github.com/Skelmis) <sub>&#64;Skelmis</sub> | **81** | 68 | <sub>New Zealand</sub> |
+| 405 | [Neon22](https://github.com/Neon22) <sub>&#64;Neon22</sub> | **81** | 62 | <sub>New Zealand</sub> |
+| 406 | [Adam Reis](https://github.com/adamreisnz) <sub>&#64;adamreisnz</sub> | **81** | 16 | <sub>Tauranga, New Zealand</sub> |
+| 407 | [Nick Webster](https://github.com/NickGeek) <sub>&#64;NickGeek</sub> | **80** | 50 | <sub>New Zealand</sub> |
+| 408 | [Adam Jones](https://github.com/sideshow) <sub>&#64;sideshow</sub> | **80** | 43 | <sub>Wellington, New Zealand</sub> |
+| 409 | [Damar Galih](https://github.com/damar-glh) <sub>&#64;damar-glh</sub> | **80** | 39 | <sub>New Zealand</sub> |
+| 410 | [Alexei Drummond](https://github.com/alexeid) <sub>&#64;alexeid</sub> | **80** | 38 | <sub>Auckland, New Zealand</sub> |
+| 411 | [Pierre Roudier](https://github.com/pierreroudier) <sub>&#64;pierreroudier</sub> | **80** | 33 | <sub>New Zealand</sub> |
+| 412 | [James Yang](https://github.com/XiaoFaye) <sub>&#64;XiaoFaye</sub> | **80** | 16 | <sub>New Zealand</sub> |
+| 413 | [Dan Cervelli](https://github.com/dcervelli) <sub>&#64;dcervelli</sub> | **80** | 5 | <sub>New Zealand</sub> |
+| 414 | [Pete Nicholls](https://github.com/Aupajo) <sub>&#64;Aupajo</sub> | **79** | 129 | <sub>Christchurch, New Zealand</sub> |
+| 415 | [Satinder Grewal](https://github.com/satindergrewal) <sub>&#64;satindergrewal</sub> | **79** | 125 | <sub>New Zealand</sub> |
+| 416 | [Tim Haines](https://github.com/timhaines) <sub>&#64;timhaines</sub> | **79** | 102 | <sub>Wanaka, New Zealand</sub> |
+| 417 | [Nakaoka Rei](https://github.com/NakaokaRei) <sub>&#64;NakaokaRei</sub> | **79** | 91 | <sub>Auckland, New Zealand</sub> |
+| 418 | [Akhil Wali](https://github.com/darth10) <sub>&#64;darth10</sub> | **79** | 90 | <sub>Wellington, New Zealand</sub> |
+| 419 | [Julian](https://github.com/saucecode) <sub>&#64;saucecode</sub> | **79** | 38 | <sub>New Zealand</sub> |
+| 420 | [Purvesh](https://github.com/indpurvesh) <sub>&#64;indpurvesh</sub> | **79** | 37 | <sub>Auckland, New Zealand</sub> |
+| 421 | [Marcus](https://github.com/Marques-079) <sub>&#64;Marques-079</sub> | **79** | 18 | <sub>New Zealand</sub> |
+| 422 | [Jason Morton](https://github.com/JasonMortonNZ) <sub>&#64;JasonMortonNZ</sub> | **79** | 11 | <sub>New Zealand</sub> |
+| 423 | [Alexei Znamensky](https://github.com/russoz) <sub>&#64;russoz</sub> | **78** | 153 | <sub>Auckland, New Zealand</sub> |
+| 424 | [Fábio Franco Uechi](https://github.com/fabito) <sub>&#64;fabito</sub> | **78** | 116 | <sub>Auckland - New Zealand</sub> |
+| 425 | [Blayne Chard](https://github.com/blacha) <sub>&#64;blacha</sub> | **78** | 87 | <sub>Wellington, New Zealand</sub> |
+| 426 | [Alex Korban](https://github.com/alexkorban) <sub>&#64;alexkorban</sub> | **78** | 56 | <sub>Wellington, New Zealand</sub> |
+| 427 | [Jacob](https://github.com/jacobmontiel) <sub>&#64;jacobmontiel</sub> | **78** | 23 | <sub>New Zealand</sub> |
+| 428 | [Jonti Olds](https://github.com/jontio) <sub>&#64;jontio</sub> | **78** | 22 | <sub>New Zealand</sub> |
+| 429 | [FlowPaper Team (formerly FlexPaper)](https://github.com/flexpaper) <sub>&#64;flexpaper</sub> | **78** | 21 | <sub>Auckland, New Zealand</sub> |
+| 430 | [Daniel Lond](https://github.com/dlond) <sub>&#64;dlond</sub> | **78** | 20 | <sub>New Zealand</sub> |
+| 431 | [obrl&#95;soil](https://github.com/obrl-soil) <sub>&#64;obrl-soil</sub> | **78** | 17 | <sub>Palmerston North, New Zealand</sub> |
+| 432 | [Sean Chapman](https://github.com/xenolightning) <sub>&#64;xenolightning</sub> | **78** | 14 | <sub>New Zealand</sub> |
+| 433 | [sharlot](https://github.com/sticks-stuff) <sub>&#64;sticks-stuff</sub> | **77** | 111 | <sub>Wellington, New Zealand</sub> |
+| 434 | [Ernest Wong](https://github.com/ErnWong) <sub>&#64;ErnWong</sub> | **77** | 96 | <sub>Auckland, New Zealand</sub> |
+| 435 | [Craig de Stigter](https://github.com/craigds) <sub>&#64;craigds</sub> | **77** | 71 | <sub>Aotearoa / New Zealand</sub> |
+| 436 | [Nic Wise](https://github.com/nicwise) <sub>&#64;nicwise</sub> | **77** | 60 | <sub>Auckland, New Zealand</sub> |
+| 437 | [Andrew Meads](https://github.com/andrew-meads) <sub>&#64;andrew-meads</sub> | **77** | 12 | <sub>Auckland, New Zealand</sub> |
+| 438 | [oneoy](https://github.com/oneoy) <sub>&#64;oneoy</sub> | **76** | 186 | <sub>New Zealand</sub> |
+| 439 | [csrail](https://github.com/csrail) <sub>&#64;csrail</sub> | **76** | 46 | <sub>New Zealand</sub> |
+| 440 | [Yi Mei](https://github.com/meiyi1986) <sub>&#64;meiyi1986</sub> | **76** | 22 | <sub>Wellington, New Zealand</sub> |
+| 441 | [Chao Y](https://github.com/chaoyangnz) <sub>&#64;chaoyangnz</sub> | **76** | 0 | <sub>Auckland</sub> |
+| 442 | [Brad Cowie](https://github.com/gizmoguy) <sub>&#64;gizmoguy</sub> | **75** | 127 | <sub>New Zealand</sub> |
+| 443 | [Andrew Ford](https://github.com/andrewjamesford) <sub>&#64;andrewjamesford</sub> | **75** | 113 | <sub>Tauranga, New Zealand</sub> |
+| 444 | [Camden](https://github.com/carbonatedcaffeine) <sub>&#64;carbonatedcaffeine</sub> | **75** | 42 | <sub>New Zealand</sub> |
+| 445 | [Jonathan Holmes](https://github.com/Vorlias) <sub>&#64;Vorlias</sub> | **75** | 31 | <sub>New Zealand</sub> |
+| 446 | [Eleanor Howick](https://github.com/elfnor) <sub>&#64;elfnor</sub> | **75** | 30 | <sub>New Zealand</sub> |
+| 447 | [Ivan Kurnosov](https://github.com/zerkms) <sub>&#64;zerkms</sub> | **74** | 150 | <sub>Wellington, New Zealand</sub> |
+| 448 | [Christopher Bare](https://github.com/cbare) <sub>&#64;cbare</sub> | **74** | 76 | <sub>Wellington, New Zealand</sub> |
+| 449 | [Trevor Max](https://github.com/zhao-ji) <sub>&#64;zhao-ji</sub> | **74** | 41 | <sub>Auckland, New Zealand</sub> |
+| 450 | [Xiaoxing Hu](https://github.com/xiaoxinghu) <sub>&#64;xiaoxinghu</sub> | **74** | 0 | <sub>Auckland</sub> |
+| 451 | [Juan Morais](https://github.com/timrodz) <sub>&#64;timrodz</sub> | **73** | 132 | <sub>New Zealand</sub> |
+| 452 | [John Downs](https://github.com/johndowns) <sub>&#64;johndowns</sub> | **73** | 101 | <sub>Auckland, New Zealand</sub> |
+| 453 | [Jacob Marshall](https://github.com/jmshal) <sub>&#64;jmshal</sub> | **73** | 51 | <sub>New Zealand</sub> |
+| 454 | [Nixinova](https://github.com/Nixinova) <sub>&#64;Nixinova</sub> | **73** | 38 | <sub>New Zealand</sub> |
+| 455 | [Zach Wang](https://github.com/ZACHSTRIVES) <sub>&#64;ZACHSTRIVES</sub> | **73** | 36 | <sub>Auckland, New Zealand</sub> |
+| 456 | [Tharaneetharan Thavarasan](https://github.com/Tharaneetharan7) <sub>&#64;Tharaneetharan7</sub> | **73** | 11 | <sub>Auckland, New Zealand</sub> |
+| 457 | [Zak Henry](https://github.com/zakhenry) <sub>&#64;zakhenry</sub> | **72** | 144 | <sub>Wānaka, New Zealand</sub> |
+| 458 | [Adam Reeve](https://github.com/adamreeve) <sub>&#64;adamreeve</sub> | **72** | 93 | <sub>Auckland, New Zealand</sub> |
+| 459 | [Menno Finlay-Smits](https://github.com/mjs) <sub>&#64;mjs</sub> | **72** | 91 | <sub>Christchurch, New Zealand</sub> |
+| 460 | [Rob Attfield](https://github.com/rattfieldnz) <sub>&#64;rattfieldnz</sub> | **72** | 77 | <sub>Dunedin, New Zealand</sub> |
+| 461 | [Alex Z. Li](https://github.com/alex-zige) <sub>&#64;alex-zige</sub> | **72** | 35 | <sub>Wellington, New Zealand</sub> |
+| 462 | [George Rawlinson](https://github.com/grawlinson) <sub>&#64;grawlinson</sub> | **72** | 33 | <sub>New Zealand</sub> |
+| 463 | [Nition](https://github.com/Nition) <sub>&#64;Nition</sub> | **72** | 5 | <sub>New Zealand</sub> |
+| 464 | [kylesnowschwartz](https://github.com/kylesnowschwartz) <sub>&#64;kylesnowschwartz</sub> | **71** | 84 | <sub>New Zealand</sub> |
+| 465 | [Gareth McMullin](https://github.com/gsmcmullin) <sub>&#64;gsmcmullin</sub> | **71** | 32 | <sub>Auckland, New Zealand</sub> |
+| 466 | [Jake Fulton](https://github.com/jakefb) <sub>&#64;jakefb</sub> | **71** | 24 | <sub>New Zealand</sub> |
+| 467 | [Daniel Ballinger](https://github.com/FishOfPrey) <sub>&#64;FishOfPrey</sub> | **71** | 21 | <sub>New Zealand</sub> |
+| 468 | [KiwiHawk](https://github.com/KiwiHawk) <sub>&#64;KiwiHawk</sub> | **71** | 18 | <sub>New Zealand</sub> |
+| 469 | [Rory](https://github.com/Novynn) <sub>&#64;Novynn</sub> | **71** | 16 | <sub>New Zealand</sub> |
+| 470 | [Clinton Hall](https://github.com/clinton-hall) <sub>&#64;clinton-hall</sub> | **71** | 9 | <sub>Wellington, New Zealand</sub> |
+| 471 | [Paul LeBeau](https://github.com/BigBadaboom) <sub>&#64;BigBadaboom</sub> | **71** | 0 | <sub>Christchurch, NZ</sub> |
+| 472 | [Oliver Batchelor](https://github.com/oliver-batchelor) <sub>&#64;oliver-batchelor</sub> | **70** | 133 | <sub>Christchurch, New Zealand</sub> |
+| 473 | [John Louis Del Rosario](https://github.com/john2x) <sub>&#64;john2x</sub> | **70** | 84 | <sub>Auckland, New Zealand</sub> |
+| 474 | [ahnwarez](https://github.com/ahnwarez) <sub>&#64;ahnwarez</sub> | **70** | 62 | <sub>New Zealand</sub> |
+| 475 | [Roc Wong](https://github.com/rocwang) <sub>&#64;rocwang</sub> | **70** | 24 | <sub>Auckland, New Zealand</sub> |
+| 476 | [Prime](https://github.com/AlphaDelta) <sub>&#64;AlphaDelta</sub> | **70** | 21 | <sub>New Zealand</sub> |
+| 477 | [Alisson Sales](https://github.com/alissonsales) <sub>&#64;alissonsales</sub> | **70** | 9 | <sub>Wellington, New Zealand</sub> |
+| 478 | [Michael Whelan](https://github.com/mwhelan) <sub>&#64;mwhelan</sub> | **69** | 78 | <sub>New Zealand</sub> |
+| 479 | [Akamiya Chizui](https://github.com/Chizuui) <sub>&#64;Chizuui</sub> | **69** | 77 | <sub>New Zealand</sub> |
+| 480 | [Brian E Carpenter](https://github.com/becarpenter) <sub>&#64;becarpenter</sub> | **69** | 27 | <sub>Auckland, NZ</sub> |
+| 481 | [Toby Suggate](https://github.com/GitFiend) <sub>&#64;GitFiend</sub> | **69** | 9 | <sub>New Zealand</sub> |
+| 482 | [anthonix](https://github.com/anthonix) <sub>&#64;anthonix</sub> | **69** | 2 | <sub>New Zealand</sub> |
+| 483 | [Hao](https://github.com/qfgaohao) <sub>&#64;qfgaohao</sub> | **69** | 0 | <sub>Auckland NZ</sub> |
+| 484 | [SheaDawson](https://github.com/sheadawson) <sub>&#64;sheadawson</sub> | **68** | 127 | <sub>New Zealand</sub> |
+| 485 | [Jonathan Marshall](https://github.com/jmarshallnz) <sub>&#64;jmarshallnz</sub> | **68** | 113 | <sub>New Zealand</sub> |
+| 486 | [JP Caparas](https://github.com/jpcaparas) <sub>&#64;jpcaparas</sub> | **68** | 108 | <sub>Auckland</sub> |
+| 487 | [James Kiesel](https://github.com/gdpelican) <sub>&#64;gdpelican</sub> | **68** | 104 | <sub>Wellington, New Zealand</sub> |
+| 488 | [Hamish Campbell](https://github.com/hamishcampbell) <sub>&#64;hamishcampbell</sub> | **68** | 52 | <sub>Auckland, New Zealand</sub> |
+| 489 | [Zane Ashby](https://github.com/ZaneA) <sub>&#64;ZaneA</sub> | **68** | 42 | <sub>New Zealand</sub> |
+| 490 | [Owen Evans](https://github.com/buildmaster) <sub>&#64;buildmaster</sub> | **68** | 41 | <sub>Wellington, New Zealand</sub> |
+| 491 | [nomand](https://github.com/nomand) <sub>&#64;nomand</sub> | **68** | 32 | <sub>New Zealand</sub> |
+| 492 | [Hu Jiawei](https://github.com/HuJiawei-David) <sub>&#64;HuJiawei-David</sub> | **68** | 16 | <sub>Auckland, New Zealand</sub> |
+| 493 | [Ellen Bauer](https://github.com/ellenbauer) <sub>&#64;ellenbauer</sub> | **68** | 8 | <sub>Aotearoa New Zealand</sub> |
+| 494 | [Christian Blume](https://github.com/bloomen) <sub>&#64;bloomen</sub> | **67** | 44 | <sub>Auckland, New Zealand</sub> |
+| 495 | [Matty G](https://github.com/heymatthew) <sub>&#64;heymatthew</sub> | **67** | 30 | <sub>New Plymouth, New Zealand</sub> |
+| 496 | [Jack Purvis](https://github.com/EmperorJack) <sub>&#64;EmperorJack</sub> | **67** | 23 | <sub>Wellington, New Zealand</sub> |
+| 497 | [Simon Crase](https://github.com/weka511) <sub>&#64;weka511</sub> | **67** | 22 | <sub>Whakatū Nelson 7010, Aotearoa N…</sub> |
+| 498 | [Jordan Hornblow](https://github.com/jch254) <sub>&#64;jch254</sub> | **67** | 19 | <sub>New Zealand</sub> |
+| 499 | [Storm Anderson](https://github.com/CephalonCosmic) <sub>&#64;CephalonCosmic</sub> | **67** | 14 | <sub>Auckland, New Zealand</sub> |
+| 500 | [Alex](https://github.com/d18c7db) <sub>&#64;d18c7db</sub> | **67** | 0 | <sub>NZ</sub> |
+
+</details>
+
+<details>
+<summary><b>Ranks 501–750</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 501 | [Michael Arthur](https://github.com/mikey0000) <sub>&#64;mikey0000</sub> | **66** | 206 | <sub>Te Awamutu New Zealand</sub> |
+| 502 | [Rafael Carvalho](https://github.com/rpaschoal) <sub>&#64;rpaschoal</sub> | **66** | 32 | <sub>New Zealand</sub> |
+| 503 | [Bruce](https://github.com/halfer53) <sub>&#64;halfer53</sub> | **66** | 20 | <sub>Auckland, NZ</sub> |
+| 504 | [Peter Zuo](https://github.com/clpsz) <sub>&#64;clpsz</sub> | **66** | 14 | <sub>Hamilton, New Zealand</sub> |
+| 505 | [Grant McLean](https://github.com/grantm) <sub>&#64;grantm</sub> | **66** | 0 | <sub>Wellington, New Zealand</sub> |
+| 506 | [Martyn Smith](https://github.com/martynsmith) <sub>&#64;martynsmith</sub> | **66** | 0 | <sub>Wellington, New Zealand</sub> |
+| 507 | [AxcLogo](https://github.com/axclogo) <sub>&#64;axclogo</sub> | **65** | 19 | <sub>New Zealand</sub> |
+| 508 | [John Blance](https://github.com/jblance) <sub>&#64;jblance</sub> | **65** | 14 | <sub>Wellington, New Zealand</sub> |
+| 509 | [Kelly Milligan](https://github.com/kellymilligan) <sub>&#64;kellymilligan</sub> | **65** | 0 | <sub>Auckland, New Zealand</sub> |
+| 510 | [William Seagar](https://github.com/wseagar) <sub>&#64;wseagar</sub> | **65** | 0 | <sub>Auckland, New Zealand</sub> |
+| 511 | [Jevon Wright](https://github.com/soundasleep) <sub>&#64;soundasleep</sub> | **64** | 211 | <sub>Wellington, New Zealand</sub> |
+| 512 | [Jay Harris](https://github.com/fallaciousreasoning) <sub>&#64;fallaciousreasoning</sub> | **64** | 121 | <sub>Christchurch, New Zealand</sub> |
+| 513 | [Mick Staugaard](https://github.com/staugaard) <sub>&#64;staugaard</sub> | **64** | 85 | <sub>Auckland, New Zealand</sub> |
+| 514 | [Maurice van Cooten](https://github.com/mauricevancooten) <sub>&#64;mauricevancooten</sub> | **64** | 17 | <sub>Auckland, New Zealand</sub> |
+| 515 | [Tiến Nguyễn Khắc](https://github.com/tien) <sub>&#64;tien</sub> | **64** | 0 | <sub>Auckland, New Zealand</sub> |
+| 516 | [Tom Setkowski](https://github.com/tomzo) <sub>&#64;tomzo</sub> | **63** | 95 | <sub>New Zealand</sub> |
+| 517 | [Adrian Croucher](https://github.com/acroucher) <sub>&#64;acroucher</sub> | **63** | 0 | <sub>New Zealand</sub> |
+| 518 | [Josh McArthur](https://github.com/joshmcarthur) <sub>&#64;joshmcarthur</sub> | **63** | 0 | <sub>Wellington, NZ</sub> |
+| 519 | [Michael Homer](https://github.com/mwh) <sub>&#64;mwh</sub> | **63** | 0 | <sub>Wellington, NZ</sub> |
+| 520 | [TheKiwiCoder](https://github.com/thekiwicoder0) <sub>&#64;thekiwicoder0</sub> | **62** | 14 | <sub>New Zealand</sub> |
+| 521 | [Hamish Forbes](https://github.com/hamishforbes) <sub>&#64;hamishforbes</sub> | **62** | 0 | <sub>Christchurch, NZ</sub> |
+| 522 | [Chris](https://github.com/phage-nz) <sub>&#64;phage-nz</sub> | **61** | 5 | <sub>New Zealand</sub> |
+| 523 | [Stephen Holdaway](https://github.com/stecman) <sub>&#64;stecman</sub> | **60** | 27 | <sub>Wellington, NZ</sub> |
+| 524 | [Yif Swery](https://github.com/yswery) <sub>&#64;yswery</sub> | **60** | 21 | <sub>New Zealand</sub> |
+| 525 | [Nantian](https://github.com/ntduan) <sub>&#64;ntduan</sub> | **60** | 17 | <sub>Christchurch, New Zealand</sub> |
+| 526 | [Andrew Brehaut](https://github.com/brehaut) <sub>&#64;brehaut</sub> | **59** | 8 | <sub>Hamilton, New Zealand</sub> |
+| 527 | [Qiming Bao](https://github.com/14H034160212) <sub>&#64;14H034160212</sub> | **59** | 0 | <sub>Auckland, New Zealand</sub> |
+| 528 | [Fred Cooke](https://github.com/fredcooke) <sub>&#64;fredcooke</sub> | **59** | 0 | <sub>Auckland, New Zealand</sub> |
+| 529 | [Mathew](https://github.com/matt-auckland) <sub>&#64;matt-auckland</sub> | **58** | 60 | <sub>Auckland, New Zealand</sub> |
+| 530 | [Bevan Arps](https://github.com/theunrepentantgeek) <sub>&#64;theunrepentantgeek</sub> | **58** | 52 | <sub>Wellington, New Zealand</sub> |
+| 531 | [Simon Pinfold](https://github.com/synap5e) <sub>&#64;synap5e</sub> | **58** | 46 | <sub>New Zealand</sub> |
+| 532 | [James Miller](https://github.com/Aatch) <sub>&#64;Aatch</sub> | **58** | 39 | <sub>Wellington, NZ</sub> |
+| 533 | [Pablo Higuera](https://github.com/phicau) <sub>&#64;phicau</sub> | **58** | 0 | <sub>Auckland</sub> |
+| 534 | [Troy Willmot](https://github.com/Yortw) <sub>&#64;Yortw</sub> | **57** | 44 | <sub>Auckland</sub> |
+| 535 | [Alex Gabites](https://github.com/South-Paw) <sub>&#64;South-Paw</sub> | **57** | 37 | <sub>Christchurch, New Zealand</sub> |
+| 536 | [Brendon Muir](https://github.com/brendon) <sub>&#64;brendon</sub> | **57** | 0 | <sub>Hamilton, New Zealand</sub> |
+| 537 | [D8ger](https://github.com/caofanCPU) <sub>&#64;caofanCPU</sub> | **56** | 484 | <sub>Wellington, New Zealand</sub> |
+| 538 | [Dominic Maas](https://github.com/DominicMaas) <sub>&#64;DominicMaas</sub> | **56** | 29 | <sub>New Zealand</sub> |
+| 539 | [Scott Anderson](https://github.com/ascent12) <sub>&#64;ascent12</sub> | **56** | 24 | <sub>New Zealand</sub> |
+| 540 | [H4TIUX](https://github.com/H4TIUX) <sub>&#64;H4TIUX</sub> | **56** | 12 | <sub>Hamilton, New Zealand</sub> |
+| 541 | [Eccentric Devotion](https://github.com/eccentricdevotion) <sub>&#64;eccentricdevotion</sub> | **56** | 0 | <sub>New Zealand</sub> |
+| 542 | [George Nurijanian](https://github.com/gnurio) <sub>&#64;gnurio</sub> | **56** | 0 | <sub>New Zealand</sub> |
+| 543 | [Zhaofeng Yu](https://github.com/jeansfish) <sub>&#64;jeansfish</sub> | **56** | 0 | <sub>Auckland, New Zealand</sub> |
+| 544 | [Will Bryant](https://github.com/willbryant) <sub>&#64;willbryant</sub> | **55** | 56 | <sub>Wellington, New Zealand</sub> |
+| 545 | [Vik Olliver](https://github.com/VikOlliver) <sub>&#64;VikOlliver</sub> | **55** | 20 | <sub>NZ</sub> |
+| 546 | [Andrey](https://github.com/avkonst) <sub>&#64;avkonst</sub> | **55** | 0 | <sub>New Zealand</sub> |
+| 547 | [Greg Brown](https://github.com/gregplaysguitar) <sub>&#64;gregplaysguitar</sub> | **55** | 0 | <sub>Christchurch, NZ</sub> |
+| 548 | [Vincent Nguyen](https://github.com/vinhnglx) <sub>&#64;vinhnglx</sub> | **54** | 128 | <sub>Hamilton, New Zealand</sub> |
+| 549 | [Rocky Shi](https://github.com/tacshi) <sub>&#64;tacshi</sub> | **54** | 29 | <sub>Auckland</sub> |
+| 550 | [Rowan Oulton](https://github.com/rowanoulton) <sub>&#64;rowanoulton</sub> | **54** | 0 | <sub>Auckland, New Zealand</sub> |
+| 551 | [Matt Powell](https://github.com/fauxparse) <sub>&#64;fauxparse</sub> | **53** | 155 | <sub>Te Whanganui-a-Tara, New Zealand</sub> |
+| 552 | [Stephen Denne](https://github.com/datacute) <sub>&#64;datacute</sub> | **53** | 35 | <sub>Christchurch, New Zealand</sub> |
+| 553 | [Dave Timmins](https://github.com/davetimmins) <sub>&#64;davetimmins</sub> | **53** | 0 | <sub>Wellington, New Zealand</sub> |
+| 554 | [Jonny Wenmoth](https://github.com/jonnnnyw) <sub>&#64;jonnnnyw</sub> | **53** | 0 | <sub>New Zealand</sub> |
+| 555 | [Kyhwana Pardus](https://github.com/kyhwana) <sub>&#64;kyhwana</sub> | **53** | 0 | <sub>New Zealand</sub> |
+| 556 | [Peter Chapman](https://github.com/pmachapman) <sub>&#64;pmachapman</sub> | **53** | 0 | <sub>New Zealand</sub> |
+| 557 | [John Reilly Pospos](https://github.com/severity1) <sub>&#64;severity1</sub> | **53** | 0 | <sub>Auckland, New Zealand</sub> |
+| 558 | [Sergi Nicolás](https://github.com/snicolast) <sub>&#64;snicolast</sub> | **53** | 0 | <sub>New Zealand</sub> |
+| 559 | [Navjot Singh](https://github.com/stoic1979) <sub>&#64;stoic1979</sub> | **52** | 160 | <sub>Hamilton, New Zealand</sub> |
+| 560 | [Hazel Fidecaro](https://github.com/hipsterjazzbo) <sub>&#64;hipsterjazzbo</sub> | **52** | 125 | <sub>Auckland, New Zealand</sub> |
+| 561 | [Hidenari Nozaki](https://github.com/ghiden) <sub>&#64;ghiden</sub> | **52** | 75 | <sub>Auckland, New Zealand</sub> |
+| 562 | [Jeremy Stott](https://github.com/stoggi) <sub>&#64;stoggi</sub> | **52** | 47 | <sub>New Zealand</sub> |
+| 563 | [Gleb Niner](https://github.com/SovGVD) <sub>&#64;SovGVD</sub> | **51** | 52 | <sub>New Zealand, Auckland</sub> |
+| 564 | [James Sleeman](https://github.com/sleemanj) <sub>&#64;sleemanj</sub> | **51** | 45 | <sub>Christchurch, New Zealand</sub> |
+| 565 | [stormtek](https://github.com/stormtek) <sub>&#64;stormtek</sub> | **51** | 15 | <sub>Dunedin, New Zealand</sub> |
+| 566 | [Simeon Pilgrim](https://github.com/simeonpilgrim) <sub>&#64;simeonpilgrim</sub> | **51** | 14 | <sub>Christchurch, New Zealand</sub> |
+| 567 | [Simon Werner](https://github.com/psiphi75) <sub>&#64;psiphi75</sub> | **51** | 0 | <sub>Auckland, New Zealand</sub> |
+| 568 | [Chris](https://github.com/CDFER) <sub>&#64;CDFER</sub> | **50** | 44 | <sub>Auckland, New Zealand</sub> |
+| 569 | [Afonso Barracha](https://github.com/tugascript) <sub>&#64;tugascript</sub> | **50** | 28 | <sub>Auckland, New Zealand</sub> |
+| 570 | [Daniel Clelland](https://github.com/dclelland) <sub>&#64;dclelland</sub> | **50** | 0 | <sub>Wellington, New Zealand</sub> |
+| 571 | [James Barnsley](https://github.com/jaedb) <sub>&#64;jaedb</sub> | **50** | 0 | <sub>Marlborough, New Zealand</sub> |
+| 572 | [Matt Frear](https://github.com/mattfrear) <sub>&#64;mattfrear</sub> | **49** | 7 | <sub>Tauranga, New Zealand</sub> |
+| 573 | [Regan McEntyre](https://github.com/maknz) <sub>&#64;maknz</sub> | **49** | 0 | <sub>New Zealand</sub> |
+| 574 | [Tim Burgess](https://github.com/timburgess) <sub>&#64;timburgess</sub> | **49** | 0 | <sub>Dunedin, New Zealand</sub> |
+| 575 | [Walter McGinnis](https://github.com/walter) <sub>&#64;walter</sub> | **49** | 0 | <sub>Wellington, New Zealand</sub> |
+| 576 | [Douglas Bagnall](https://github.com/douglasbagnall) <sub>&#64;douglasbagnall</sub> | **48** | 38 | <sub>Wellington, NZ</sub> |
+| 577 | [Gordon Chan](https://github.com/gchan) <sub>&#64;gchan</sub> | **48** | 0 | <sub>Wellington, New Zealand</sub> |
+| 578 | [Michael McKenna](https://github.com/myquay) <sub>&#64;myquay</sub> | **48** | 0 | <sub>Hawke&#39;s Bay</sub> |
+| 579 | [Michael Standen](https://github.com/ScreamingHawk) <sub>&#64;ScreamingHawk</sub> | **47** | 170 | <sub>Auckland, New Zealand</sub> |
+| 580 | [Alex Henderson](https://github.com/bittercoder) <sub>&#64;bittercoder</sub> | **47** | 78 | <sub>Auckland, New Zealand</sub> |
+| 581 | [Tom Alexander](https://github.com/Tom-Alexander) <sub>&#64;Tom-Alexander</sub> | **47** | 37 | <sub>Auckland, New Zealand</sub> |
+| 582 | [Aidin Gharibnavaz](https://github.com/aidin36) <sub>&#64;aidin36</sub> | **47** | 0 | <sub>New Zealand</sub> |
+| 583 | [Paul](https://github.com/newzealandpaul) <sub>&#64;newzealandpaul</sub> | **47** | 0 | <sub>New Zealand</sub> |
+| 584 | [Stig Lindqvist](https://github.com/stojg) <sub>&#64;stojg</sub> | **46** | 58 | <sub>New Zealand</sub> |
+| 585 | [mirnovov](https://github.com/mirnovov) <sub>&#64;mirnovov</sub> | **46** | 22 | <sub>New Zealand</sub> |
+| 586 | [John Andrews](https://github.com/revenz) <sub>&#64;revenz</sub> | **46** | 14 | <sub>New Zealand</sub> |
+| 587 | [Jin Budelmann](https://github.com/jinthagerman) <sub>&#64;jinthagerman</sub> | **46** | 0 | <sub>Auckland</sub> |
+| 588 | [Jamie](https://github.com/JJJollyjim) <sub>&#64;JJJollyjim</sub> | **46** | 0 | <sub>Wellington, New Zealand</sub> |
+| 589 | [Patrick Davey](https://github.com/patrickdavey) <sub>&#64;patrickdavey</sub> | **45** | 117 | <sub>Christchurch, New Zealand</sub> |
+| 590 | [David Petrie](https://github.com/cdave1) <sub>&#64;cdave1</sub> | **45** | 92 | <sub>Wellington, New Zealand</sub> |
+| 591 | [Justin Latimer](https://github.com/justinlatimer) <sub>&#64;justinlatimer</sub> | **45** | 42 | <sub>Auckland, New Zealand</sub> |
+| 592 | [Janith Leanage](https://github.com/janithl) <sub>&#64;janithl</sub> | **45** | 0 | <sub>Auckland, New Zealand</sub> |
+| 593 | [Jack Wu](https://github.com/xuwupeng2000) <sub>&#64;xuwupeng2000</sub> | **45** | 0 | <sub>Auckland</sub> |
+| 594 | [jamsch](https://github.com/jamsch) <sub>&#64;jamsch</sub> | **44** | 86 | <sub>New Zealand</sub> |
+| 595 | [Nicolas Maquet](https://github.com/nmaquet) <sub>&#64;nmaquet</sub> | **44** | 35 | <sub>Auckland, New Zealand</sub> |
+| 596 | [Isaac Udy](https://github.com/isaac-udy) <sub>&#64;isaac-udy</sub> | **44** | 20 | <sub>Wellington, New Zealand</sub> |
+| 597 | [Kodie](https://github.com/k0d13) <sub>&#64;k0d13</sub> | **43** | 91 | <sub>New Zealand</sub> |
+| 598 | [Alex Thomson](https://github.com/LXGaming) <sub>&#64;LXGaming</sub> | **43** | 63 | <sub>New Zealand</sub> |
+| 599 | [Dabomstew](https://github.com/Dabomstew) <sub>&#64;Dabomstew</sub> | **43** | 25 | <sub>New Zealand</sub> |
+| 600 | [YufengDeng峰哥](https://github.com/fengnz) <sub>&#64;fengnz</sub> | **43** | 18 | <sub>Auckland</sub> |
+| 601 | [Seth Yates](https://github.com/sethyates) <sub>&#64;sethyates</sub> | **43** | 0 | <sub>Auckland, New Zealand</sub> |
+| 602 | [John Deverall](https://github.com/johndeverall) <sub>&#64;johndeverall</sub> | **42** | 25 | <sub>Wellington, New Zealand</sub> |
+| 603 | [Oleksandr Hulyi](https://github.com/pamidur) <sub>&#64;pamidur</sub> | **42** | 23 | <sub>New Zealand</sub> |
+| 604 | [Jonathan Clark](https://github.com/jonny12375) <sub>&#64;jonny12375</sub> | **42** | 6 | <sub>Auckland, New Zealand</sub> |
+| 605 | [Chris Wiggins](https://github.com/chriswiggins) <sub>&#64;chriswiggins</sub> | **42** | 0 | <sub>Auckland, New Zealand</sub> |
+| 606 | [Eaden McKee](https://github.com/eadz) <sub>&#64;eadz</sub> | **42** | 0 | <sub>New Zealand / Global</sub> |
+| 607 | [Jake The Rabbit](https://github.com/JakeTheRabbit) <sub>&#64;JakeTheRabbit</sub> | **42** | 0 | <sub>NZ</sub> |
+| 608 | [Matthew Buchanan](https://github.com/matthewbuchanan) <sub>&#64;matthewbuchanan</sub> | **42** | 0 | <sub>Auckland, New Zealand</sub> |
+| 609 | [Nathan Jones](https://github.com/ncjones) <sub>&#64;ncjones</sub> | **42** | 0 | <sub>Waikato</sub> |
+| 610 | [Paul Nieuwelaar](https://github.com/PaulNieuwelaar) <sub>&#64;PaulNieuwelaar</sub> | **42** | 0 | <sub>Christchurch, New Zealand</sub> |
+| 611 | [BohwaZ](https://github.com/bohwaz) <sub>&#64;bohwaz</sub> | **41** | 113 | <sub>Auckland</sub> |
+| 612 | [Kyle Wetton](https://github.com/kylewetton) <sub>&#64;kylewetton</sub> | **41** | 37 | <sub>Auckland, New Zealand</sub> |
+| 613 | [Mike Voets](https://github.com/mikevoets) <sub>&#64;mikevoets</sub> | **41** | 25 | <sub>Wellington, New Zealand</sub> |
+| 614 | [Chiri Vulpes](https://github.com/ChiriVulpes) <sub>&#64;ChiriVulpes</sub> | **41** | 0 | <sub>New Zealand</sub> |
+| 615 | [Jan-Yves Ruzicka](https://github.com/jyruzicka) <sub>&#64;jyruzicka</sub> | **41** | 0 | <sub>New Zealand</sub> |
+| 616 | [rob42](https://github.com/rob42) <sub>&#64;rob42</sub> | **41** | 0 | <sub>NZ</sub> |
+| 617 | [Tom Eastman](https://github.com/tveastman) <sub>&#64;tveastman</sub> | **41** | 0 | <sub>Wellington, New Zealand</sub> |
+| 618 | [Craig Smith](https://github.com/phpsa) <sub>&#64;phpsa</sub> | **40** | 200 | <sub>Christchurch New Zealand</sub> |
+| 619 | [Matthew Hartstonge](https://github.com/matthewhartstonge) <sub>&#64;matthewhartstonge</sub> | **40** | 76 | <sub>Christchurch, New Zealand</sub> |
+| 620 | [Tim Field](https://github.com/tim-field) <sub>&#64;tim-field</sub> | **40** | 41 | <sub>Dunedin New Zealand</sub> |
+| 621 | [Neil Graham](https://github.com/Lerc) <sub>&#64;Lerc</sub> | **40** | 29 | <sub>New Zealand</sub> |
+| 622 | [Eoin Kelly](https://github.com/eoinkelly) <sub>&#64;eoinkelly</sub> | **39** | 88 | <sub>Wellington, New Zealand</sub> |
+| 623 | [Rock de Vocht](https://github.com/rock3125) <sub>&#64;rock3125</sub> | **39** | 57 | <sub>New Zealand</sub> |
+| 624 | [Kizari](https://github.com/Kizari) <sub>&#64;Kizari</sub> | **39** | 12 | <sub>New Zealand</sub> |
+| 625 | [Jonathan Currie](https://github.com/jonathancurrie) <sub>&#64;jonathancurrie</sub> | **39** | 9 | <sub>New Zealand</sub> |
+| 626 | [Kamil Hepner](https://github.com/kamilhepner) <sub>&#64;kamilhepner</sub> | **39** | 3 | <sub>New Zealand</sub> |
+| 627 | [Jon Robinson](https://github.com/aegis1980) <sub>&#64;aegis1980</sub> | **39** | 0 | <sub>New Zealand</sub> |
+| 628 | [Alexander Raichev](https://github.com/araichev) <sub>&#64;araichev</sub> | **39** | 0 | <sub>Auckland, New Zealand</sub> |
+| 629 | [Bill Forster](https://github.com/billforsternz) <sub>&#64;billforsternz</sub> | **39** | 0 | <sub>Wellington, New Zealand</sub> |
+| 630 | [Charles Vallance](https://github.com/cravall) <sub>&#64;cravall</sub> | **38** | 49 | <sub>New Zealand</sub> |
+| 631 | [Prawn](https://github.com/chrusty) <sub>&#64;chrusty</sub> | **38** | 46 | <sub>New Zealand</sub> |
+| 632 | [James Restall](https://github.com/jrestall) <sub>&#64;jrestall</sub> | **38** | 31 | <sub>Auckland, New Zealand</sub> |
+| 633 | [Farley](https://github.com/sno6) <sub>&#64;sno6</sub> | **38** | 31 | <sub>New Zealand</sub> |
+| 634 | [Geoff Leyland](https://github.com/geoffleyland) <sub>&#64;geoffleyland</sub> | **38** | 23 | <sub>Auckland, New Zealand</sub> |
+| 635 | [DouG](https://github.com/zarocknz) <sub>&#64;zarocknz</sub> | **38** | 14 | <sub>Wellington, New Zealand</sub> |
+| 636 | [Arnon Marcus](https://github.com/HardCoreCodin) <sub>&#64;HardCoreCodin</sub> | **38** | 0 | <sub>New Zealand</sub> |
+| 637 | [Matthew Hailwood](https://github.com/hailwood) <sub>&#64;hailwood</sub> | **37** | 62 | <sub>Napier, New Zealand</sub> |
+| 638 | [Ye Wang](https://github.com/wangyeee) <sub>&#64;wangyeee</sub> | **37** | 28 | <sub>Auckland, New Zealand</sub> |
+| 639 | [Jonathan Godfrey](https://github.com/ajrgodfrey) <sub>&#64;ajrgodfrey</sub> | **37** | 17 | <sub>Palmerston North, New Zealand</sub> |
+| 640 | [Sam Cook](https://github.com/samcook) <sub>&#64;samcook</sub> | **37** | 0 | <sub>Auckland, NZ</sub> |
+| 641 | [Horton](https://github.com/wfxiaolong) <sub>&#64;wfxiaolong</sub> | **37** | 0 | <sub>Auckland, New Zealand</sub> |
+| 642 | [JSantos](https://github.com/sydcanem) <sub>&#64;sydcanem</sub> | **36** | 73 | <sub>New Zealand</sub> |
+| 643 | [David Moore](https://github.com/DavidMoore) <sub>&#64;DavidMoore</sub> | **36** | 23 | <sub>New Zealand</sub> |
+| 644 | [Ken Bi](https://github.com/bpceee) <sub>&#64;bpceee</sub> | **36** | 0 | <sub>Auckland, New Zealand</sub> |
+| 645 | [Choota](https://github.com/ChathuraHettiarachchi) <sub>&#64;ChathuraHettiarachchi</sub> | **35** | 101 | <sub>New Zealand</sub> |
+| 646 | [Andrew Kondratev](https://github.com/andruhon) <sub>&#64;andruhon</sub> | **35** | 35 | <sub>Auckland, New Zealand</sub> |
+| 647 | [Richard Warburton](https://github.com/krolaw) <sub>&#64;krolaw</sub> | **35** | 27 | <sub>Auckland, New Zealand</sub> |
+| 648 | [Matt Cooper](https://github.com/coop182) <sub>&#64;coop182</sub> | **35** | 15 | <sub>Auckland, New Zealand</sub> |
+| 649 | [Peter Burkimsher](https://github.com/peterburk) <sub>&#64;peterburk</sub> | **35** | 0 | <sub>Auckland, New Zealand</sub> |
+| 650 | [Sherman Perry](https://github.com/shermp) <sub>&#64;shermp</sub> | **34** | 45 | <sub>New Zealand</sub> |
+| 651 | [terrymacdonald](https://github.com/terrymacdonald) <sub>&#64;terrymacdonald</sub> | **34** | 32 | <sub>New Zealand</sub> |
+| 652 | [Bryden Frizzell](https://github.com/BFrizzleFoShizzle) <sub>&#64;BFrizzleFoShizzle</sub> | **34** | 27 | <sub>New Zealand</sub> |
+| 653 | [Charles Baker](https://github.com/cwbaker) <sub>&#64;cwbaker</sub> | **34** | 0 | <sub>Wellington, New Zealand</sub> |
+| 654 | [Till Neunast](https://github.com/tilln) <sub>&#64;tilln</sub> | **34** | 0 | <sub>Wellington, New Zealand</sub> |
+| 655 | [国wei（Eric）](https://github.com/ygweric) <sub>&#64;ygweric</sub> | **33** | 107 | <sub>Auckland, New Zealand</sub> |
+| 656 | [Wulf Sölter](https://github.com/wulfsolter) <sub>&#64;wulfsolter</sub> | **33** | 36 | <sub>New Zealand</sub> |
+| 657 | [cнrιѕтιan davιd™](https://github.com/christiandavid) <sub>&#64;christiandavid</sub> | **33** | 10 | <sub>New Zealand</sub> |
+| 658 | [Mat Nuckowski](https://github.com/matthewfx) <sub>&#64;matthewfx</sub> | **33** | 6 | <sub>Auckland</sub> |
+| 659 | [Michael Adams](https://github.com/madleech) <sub>&#64;madleech</sub> | **33** | 0 | <sub>Christchurch, New Zealand</sub> |
+| 660 | [Greg Lowe](https://github.com/xxgreg) <sub>&#64;xxgreg</sub> | **33** | 0 | <sub>Wellington, New Zealand</sub> |
+| 661 | [Edmund Horner](https://github.com/ejrh) <sub>&#64;ejrh</sub> | **32** | 44 | <sub>Wellington, New Zealand</sub> |
+| 662 | [Dan](https://github.com/xDarkzx) <sub>&#64;xDarkzx</sub> | **32** | 33 | <sub>New Zealand</sub> |
+| 663 | [Andre Kiste](https://github.com/bergice) <sub>&#64;bergice</sub> | **32** | 26 | <sub>Auckland, New Zealand</sub> |
+| 664 | [Elvin (Tharindu) Thudugala](https://github.com/thudugala) <sub>&#64;thudugala</sub> | **32** | 21 | <sub>Auckland, New Zealand</sub> |
+| 665 | [Ryan Potter](https://github.com/Rhym) <sub>&#64;Rhym</sub> | **32** | 20 | <sub>Auckland, New Zealand</sub> |
+| 666 | [Caio Biodere](https://github.com/caiobiodere) <sub>&#64;caiobiodere</sub> | **32** | 13 | <sub>Hamilton, New Zealand</sub> |
+| 667 | [Dan Castro](https://github.com/danilocastronz) <sub>&#64;danilocastronz</sub> | **32** | 0 | <sub>New Zealand</sub> |
+| 668 | [Ga Hing Woo (Jiaxing Hu)](https://github.com/gahingwoo) <sub>&#64;gahingwoo</sub> | **32** | 0 | <sub>Auckland, NZ</sub> |
+| 669 | [Jamin](https://github.com/jaminNZx) <sub>&#64;jaminNZx</sub> | **32** | 0 | <sub>New Zealand</sub> |
+| 670 | [Jed Laundry](https://github.com/jlaundry) <sub>&#64;jlaundry</sub> | **32** | 0 | <sub>New Zealand</sub> |
+| 671 | [Jonathan Viney](https://github.com/jviney) <sub>&#64;jviney</sub> | **31** | 59 | <sub>Auckland, New Zealand</sub> |
+| 672 | [David Valencia](https://github.com/dvalenciar) <sub>&#64;dvalenciar</sub> | **31** | 9 | <sub>New Zealand</sub> |
+| 673 | [Sketchy Squirrel](https://github.com/sketchy-squirrel) <sub>&#64;sketchy-squirrel</sub> | **31** | 2 | <sub>New Zealand</sub> |
+| 674 | [Frederik Leonhardt](https://github.com/fkleon) <sub>&#64;fkleon</sub> | **31** | 0 | <sub>Wellington, New Zealand</sub> |
+| 675 | [Kaelem](https://github.com/kaelemc) <sub>&#64;kaelemc</sub> | **31** | 0 | <sub>Auckland</sub> |
+| 676 | [Leigh Hunt](https://github.com/leighghunt) <sub>&#64;leighghunt</sub> | **31** | 0 | <sub>Whitby, Porirua, Wellington</sub> |
+| 677 | [Jesse Meek](https://github.com/waigani) <sub>&#64;waigani</sub> | **31** | 0 | <sub>New Zealand</sub> |
+| 678 | [Alex Miller](https://github.com/Codex-) <sub>&#64;Codex-</sub> | **30** | 0 | <sub>New Zealand</sub> |
+| 679 | [Michael Green](https://github.com/MichaelGreenNZ) <sub>&#64;MichaelGreenNZ</sub> | **30** | 0 | <sub>Auckland, New Zealand</sub> |
+| 680 | [Riki](https://github.com/rikitanone) <sub>&#64;rikitanone</sub> | **29** | 4 | <sub>New Zealand</sub> |
+| 681 | [Charco Hui](https://github.com/chrk623) <sub>&#64;chrk623</sub> | **29** | 0 | <sub>Auckland, New Zealand</sub> |
+| 682 | [James Nimmo](https://github.com/jnimmo) <sub>&#64;jnimmo</sub> | **29** | 0 | <sub>New Zealand</sub> |
+| 683 | [QZ&amp;North](https://github.com/Qizhan7) <sub>&#64;Qizhan7</sub> | **29** | 0 | <sub>Auckland, NZ</sub> |
+| 684 | [someone](https://github.com/lockekk) <sub>&#64;lockekk</sub> | **28** | 7 | <sub>Auckland</sub> |
+| 685 | [Eric Lim](https://github.com/cowboy-bebug) <sub>&#64;cowboy-bebug</sub> | **28** | 0 | <sub>New Zealand</sub> |
+| 686 | [George Phillips](https://github.com/georgephillips) <sub>&#64;georgephillips</sub> | **28** | 0 | <sub>Dunedin, New Zealand</sub> |
+| 687 | [Adam](https://github.com/lokifer) <sub>&#64;lokifer</sub> | **28** | 0 | <sub>Auckland, New Zealand</sub> |
+| 688 | [Paul Kinzett](https://github.com/paulkinzett) <sub>&#64;paulkinzett</sub> | **28** | 0 | <sub>Wellington, New Zealand</sub> |
+| 689 | [Nick Wilkinson](https://github.com/Techdox) <sub>&#64;Techdox</sub> | **28** | 0 | <sub>New Zealand</sub> |
+| 690 | [ZW](https://github.com/ZenWZY) <sub>&#64;ZenWZY</sub> | **27** | 87 | <sub>Auckland, New Zealand</sub> |
+| 691 | [vj2201](https://github.com/vj2201) <sub>&#64;vj2201</sub> | **27** | 67 | <sub>Auckland</sub> |
+| 692 | [David Rawson](https://github.com/drawers) <sub>&#64;drawers</sub> | **27** | 36 | <sub>Auckland, New Zealand</sub> |
+| 693 | [Tim Connor](https://github.com/tlconnor) <sub>&#64;tlconnor</sub> | **27** | 0 | <sub>Wellington, New Zealand</sub> |
+| 694 | [Josh Barr](https://github.com/JoshBarr) <sub>&#64;JoshBarr</sub> | **26** | 43 | <sub>Wellington, New Zealand</sub> |
+| 695 | [Antonio Lattanzio](https://github.com/alattanzio) <sub>&#64;alattanzio</sub> | **26** | 22 | <sub>Auckland, NZ</sub> |
+| 696 | [Alain Richardt](https://github.com/blackrabbit17) <sub>&#64;blackrabbit17</sub> | **26** | 21 | <sub>Auckland, NZ</sub> |
+| 697 | [Peter Thomson](https://github.com/peterjthomson) <sub>&#64;peterjthomson</sub> | **26** | 10 | <sub>Auckland, New Zealand</sub> |
+| 698 | [Orion Edwards](https://github.com/borland) <sub>&#64;borland</sub> | **26** | 0 | <sub>New Zealand</sub> |
+| 699 | [BDC](https://github.com/brentdc-nz) <sub>&#64;brentdc-nz</sub> | **26** | 0 | <sub>New Zealand</sub> |
+| 700 | [Scott Murray](https://github.com/scott-the-programmer) <sub>&#64;scott-the-programmer</sub> | **26** | 0 | <sub>Auckland, New Zealand</sub> |
+| 701 | [xakepnz](https://github.com/xakepnz) <sub>&#64;xakepnz</sub> | **26** | 0 | <sub>New Zealand</sub> |
+| 702 | [Ben Clark-Robinson](https://github.com/Mozketo) <sub>&#64;Mozketo</sub> | **25** | 27 | <sub>New Zealand</sub> |
+| 703 | [Gary Zhu](https://github.com/GaaraZhu) <sub>&#64;GaaraZhu</sub> | **25** | 26 | <sub>Auckland, New Zealand</sub> |
+| 704 | [Paul Tuckey](https://github.com/paultuckey) <sub>&#64;paultuckey</sub> | **25** | 13 | <sub>New Zealand</sub> |
+| 705 | [BubuAi](https://github.com/mike007jd) <sub>&#64;mike007jd</sub> | **25** | 12 | <sub>New Zealand</sub> |
+| 706 | [Spiro Harvey](https://github.com/spiroharvey) <sub>&#64;spiroharvey</sub> | **25** | 6 | <sub>New Zealand</sub> |
+| 707 | [Eli Lamb](https://github.com/elilambnz) <sub>&#64;elilambnz</sub> | **25** | 5 | <sub>New Zealand</sub> |
+| 708 | [Joe Prisk](https://github.com/JPrisk) <sub>&#64;JPrisk</sub> | **25** | 0 | <sub>NZ</sub> |
+| 709 | [Fernando Romiti](https://github.com/mobile-ar) <sub>&#64;mobile-ar</sub> | **25** | 0 | <sub>Auckland, New Zealand</sub> |
+| 710 | [Chris Borrill](https://github.com/chrisb2) <sub>&#64;chrisb2</sub> | **24** | 42 | <sub>Christchurch, New Zealand</sub> |
+| 711 | [meld-cp](https://github.com/meld-cp) <sub>&#64;meld-cp</sub> | **24** | 25 | <sub>New Zealand</sub> |
+| 712 | [Matt](https://github.com/MRL-00) <sub>&#64;MRL-00</sub> | **24** | 23 | <sub>New Zealand</sub> |
+| 713 | [Vincent Te Tau](https://github.com/shalskar) <sub>&#64;shalskar</sub> | **24** | 16 | <sub>Auckland</sub> |
+| 714 | [Andy Dustin](https://github.com/finalduty) <sub>&#64;finalduty</sub> | **24** | 9 | <sub>Auckland, NZ</sub> |
+| 715 | [ddbullfrog](https://github.com/ddbullfrog) <sub>&#64;ddbullfrog</sub> | **24** | 1 | <sub>Auckland, New Zealand</sub> |
+| 716 | [Alexandre](https://github.com/alwex) <sub>&#64;alwex</sub> | **23** | 35 | <sub>New Zealand</sub> |
+| 717 | [Hauptmech](https://github.com/hauptmech) <sub>&#64;hauptmech</sub> | **23** | 0 | <sub>Wellington, NZ</sub> |
+| 718 | [Matt Sroufe](https://github.com/mattsroufe) <sub>&#64;mattsroufe</sub> | **22** | 41 | <sub>Wellington, New Zealand</sub> |
+| 719 | [Stuart B](https://github.com/stuartbnz) <sub>&#64;stuartbnz</sub> | **22** | 1 | <sub>New Zealand</sub> |
+| 720 | [Tom Shanley](https://github.com/tomshanley) <sub>&#64;tomshanley</sub> | **22** | 0 | <sub>Christchurch, New Zealand</sub> |
+| 721 | [Carl](https://github.com/Vadoola) <sub>&#64;Vadoola</sub> | **22** | 0 | <sub>Auckland, New Zealand</sub> |
+| 722 | [Alex Wang](https://github.com/codewpf) <sub>&#64;codewpf</sub> | **21** | 60 | <sub>Auckland, New Zealand</sub> |
+| 723 | [nzbasic](https://github.com/nzbasic) <sub>&#64;nzbasic</sub> | **21** | 32 | <sub>New Zealand</sub> |
+| 724 | [Hayden Pearce](https://github.com/saint-lascivious) <sub>&#64;saint-lascivious</sub> | **21** | 29 | <sub>Christchurch 8011, New Zealand</sub> |
+| 725 | [greg harding](https://github.com/gregharding) <sub>&#64;gregharding</sub> | **21** | 21 | <sub>New Zealand</sub> |
+| 726 | [mrcrowl](https://github.com/mrcrowl) <sub>&#64;mrcrowl</sub> | **21** | 13 | <sub>New Zealand</sub> |
+| 727 | [Steven Cordwell](https://github.com/sawcordwell) <sub>&#64;sawcordwell</sub> | **21** | 7 | <sub>New Zealand</sub> |
+| 728 | [Bernd Wessels](https://github.com/BerndWessels) <sub>&#64;BerndWessels</sub> | **21** | 0 | <sub>New Zealand</sub> |
+| 729 | [brogan](https://github.com/brogan89) <sub>&#64;brogan89</sub> | **21** | 0 | <sub>New Zealand</sub> |
+| 730 | [Daniel Munn](https://github.com/FeroxFoxxo) <sub>&#64;FeroxFoxxo</sub> | **21** | 0 | <sub>New Zealand</sub> |
+| 731 | [Keith Nicholas](https://github.com/keithn) <sub>&#64;keithn</sub> | **21** | 0 | <sub>Auckland, New Zealand</sub> |
+| 732 | [rushmore](https://github.com/rushmore) <sub>&#64;rushmore</sub> | **21** | 0 | <sub>Hamilton, New Zealand</sub> |
+| 733 | [James Veugelaers](https://github.com/JamesVeug) <sub>&#64;JamesVeug</sub> | **20** | 60 | <sub>Wellington, New Zealand</sub> |
+| 734 | [Nick Sinclair](https://github.com/sinclairnick) <sub>&#64;sinclairnick</sub> | **20** | 52 | <sub>New Zealand</sub> |
+| 735 | [Carl Smith](https://github.com/CarlosNZ) <sub>&#64;CarlosNZ</sub> | **20** | 23 | <sub>Auckland, New Zealand</sub> |
+| 736 | [Ryan Winter](https://github.com/RyanWelly) <sub>&#64;RyanWelly</sub> | **20** | 17 | <sub>Wellington, New Zealand</sub> |
+| 737 | [Jeb Nicholson](https://github.com/jeb5) <sub>&#64;jeb5</sub> | **20** | 16 | <sub>New Zealand</sub> |
+| 738 | [Damon Lynch](https://github.com/damonlynch) <sub>&#64;damonlynch</sub> | **20** | 10 | <sub>Lower Hutt, Aotearoa New Zealand</sub> |
+| 739 | [Cassandra &quot;ZZ Cat&quot; Robinson](https://github.com/ZZ-Cat) <sub>&#64;ZZ-Cat</sub> | **20** | 10 | <sub>Whangārei, New Zealand</sub> |
+| 740 | [CS Goh](https://github.com/csgoh) <sub>&#64;csgoh</sub> | **20** | 6 | <sub>Wellington, New Zealand</sub> |
+| 741 | [Adam Shand](https://github.com/adamshand) <sub>&#64;adamshand</sub> | **20** | 0 | <sub>Kāpiti Coast, New Zealand</sub> |
+| 742 | [Albert Nisbet](https://github.com/albertnis) <sub>&#64;albertnis</sub> | **20** | 0 | <sub>Christchurch, New Zealand</sub> |
+| 743 | [Rafael Santos](https://github.com/formigarafa) <sub>&#64;formigarafa</sub> | **20** | 0 | <sub>Wellington, New Zealand</sub> |
+| 744 | [Llewelyn Ward](https://github.com/Llewelyn62) <sub>&#64;Llewelyn62</sub> | **20** | 0 | <sub>Rotorua, New Zealand</sub> |
+| 745 | [Gaurav Tiwari](https://github.com/ozeetee) <sub>&#64;ozeetee</sub> | **20** | 0 | <sub>Auckland</sub> |
+| 746 | [Liu Jie](https://github.com/maxazure) <sub>&#64;maxazure</sub> | **19** | 132 | <sub>Auckland, New Zealand</sub> |
+| 747 | [kota](https://github.com/kotajacob) <sub>&#64;kotajacob</sub> | **19** | 96 | <sub>NZ</sub> |
+| 748 | [Ross Younger](https://github.com/crazyscot) <sub>&#64;crazyscot</sub> | **19** | 34 | <sub>Christchurch, New Zealand</sub> |
+| 749 | [Tony Chen](https://github.com/TooonyChen) <sub>&#64;TooonyChen</sub> | **19** | 25 | <sub>Auckland, New Zealand</sub> |
+| 750 | [Z.Liu](https://github.com/catalsdevelop) <sub>&#64;catalsdevelop</sub> | **19** | 0 | <sub>Auckland, NZ</sub> |
+
+</details>
+
+<details>
+<summary><b>Ranks 751–1,000</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 751 | [Chris McFarland](https://github.com/ChrisNZL) <sub>&#64;ChrisNZL</sub> | **19** | 0 | <sub>Auckland, New Zealand</sub> |
+| 752 | [DJ Cross](https://github.com/DjCrqss) <sub>&#64;DjCrqss</sub> | **19** | 0 | <sub>Wellington, New Zealand</sub> |
+| 753 | [Joey Miller](https://github.com/itsmejoeeey) <sub>&#64;itsmejoeeey</sub> | **19** | 0 | <sub>New Zealand</sub> |
+| 754 | [Alexandre Barret](https://github.com/AlexB52) <sub>&#64;AlexB52</sub> | **18** | 30 | <sub>Christchurch, New Zealand</sub> |
+| 755 | [John Gregoriadis](https://github.com/jonnonz1) <sub>&#64;jonnonz1</sub> | **18** | 26 | <sub>New Zealand</sub> |
+| 756 | [Allister Grange](https://github.com/allister-grange) <sub>&#64;allister-grange</sub> | **18** | 16 | <sub>New Zealand</sub> |
+| 757 | [Gligor Kotushevski](https://github.com/gligorkot) <sub>&#64;gligorkot</sub> | **18** | 16 | <sub>Auckland, New Zealand</sub> |
+| 758 | [Samuel Mehr](https://github.com/samuelmehr) <sub>&#64;samuelmehr</sub> | **18** | 0 | <sub>Auckland, NZ</sub> |
+| 759 | [Sujeevan Nagarajah](https://github.com/sujee81) <sub>&#64;sujee81</sub> | **18** | 0 | <sub>Auckland</sub> |
+| 760 | [Roshan Varughese](https://github.com/Animeboynz) <sub>&#64;Animeboynz</sub> | **17** | 0 | <sub>Auckland, New Zealand</sub> |
+| 761 | [jessehhydee](https://github.com/jessehhydee) <sub>&#64;jessehhydee</sub> | **17** | 0 | <sub>Queenstown, New Zealand</sub> |
+| 762 | [Kyle Wannacott](https://github.com/kyle-wannacott) <sub>&#64;kyle-wannacott</sub> | **17** | 0 | <sub>New Zealand</sub> |
+| 763 | [staspiter](https://github.com/staspiter) <sub>&#64;staspiter</sub> | **17** | 0 | <sub>Auckland, NZ</sub> |
+| 764 | [James Sewell](https://github.com/jamessewell) <sub>&#64;jamessewell</sub> | **16** | 50 | <sub>Auckland, New Zealand</sub> |
+| 765 | [Leon Breedt](https://github.com/leonbreedt) <sub>&#64;leonbreedt</sub> | **16** | 38 | <sub>New Zealand</sub> |
+| 766 | [Thomas Dickson](https://github.com/Hoverth) <sub>&#64;Hoverth</sub> | **16** | 20 | <sub>Auckland, New Zealand</sub> |
+| 767 | [Matt Painter](https://github.com/nullpainter) <sub>&#64;nullpainter</sub> | **16** | 20 | <sub>Wellington, New Zealand</sub> |
+| 768 | [Nick Sarten](https://github.com/genbattle) <sub>&#64;genbattle</sub> | **16** | 18 | <sub>Auckland</sub> |
+| 769 | [shupershuff](https://github.com/shupershuff) <sub>&#64;shupershuff</sub> | **16** | 8 | <sub>New Zealand</sub> |
+| 770 | [Mark Clearwater](https://github.com/csMACnz) <sub>&#64;csMACnz</sub> | **16** | 0 | <sub>NZ</sub> |
+| 771 | [David Goodwin](https://github.com/davidrg) <sub>&#64;davidrg</sub> | **16** | 0 | <sub>New Zealand</sub> |
+| 772 | [Simon Guest](https://github.com/tesujimath) <sub>&#64;tesujimath</sub> | **16** | 0 | <sub>New Zealand</sub> |
+| 773 | [Rawiri Blundell](https://github.com/rawiriblundell) <sub>&#64;rawiriblundell</sub> | **15** | 16 | <sub>Wellington, New Zealand</sub> |
+| 774 | [Will](https://github.com/ctrlaltwill) <sub>&#64;ctrlaltwill</sub> | **15** | 11 | <sub>New Zealand</sub> |
+| 775 | [Jordan Pyott](https://github.com/atidyshirt) <sub>&#64;atidyshirt</sub> | **15** | 0 | <sub>Christchurch, New Zealand</sub> |
+| 776 | [Leopad](https://github.com/choasma) <sub>&#64;choasma</sub> | **15** | 0 | <sub>New Zealand</sub> |
+| 777 | [Hadley](https://github.com/hadleyrich) <sub>&#64;hadleyrich</sub> | **15** | 0 | <sub>New Zealand</sub> |
+| 778 | [Andrew Hodgkinson](https://github.com/pond) <sub>&#64;pond</sub> | **15** | 0 | <sub>Wellington, NZ</sub> |
+| 779 | [Roshan Milinda](https://github.com/razorRun) <sub>&#64;razorRun</sub> | **14** | 25 | <sub>Auckland</sub> |
+| 780 | [Oliver Seiler](https://github.com/oseiler2) <sub>&#64;oseiler2</sub> | **14** | 12 | <sub>New Zealand</sub> |
+| 781 | [dan-lb](https://github.com/luckybulldozer) <sub>&#64;luckybulldozer</sub> | **14** | 5 | <sub>New Zealand</sub> |
+| 782 | [Dale Sattler](https://github.com/noponies) <sub>&#64;noponies</sub> | **14** | 0 | <sub>New Zealand</sub> |
+| 783 | [Stefan](https://github.com/histefanhere) <sub>&#64;histefanhere</sub> | **13** | 41 | <sub>Auckland, New Zealand</sub> |
+| 784 | [Tarik Alani](https://github.com/tariknz) <sub>&#64;tariknz</sub> | **13** | 33 | <sub>New Zealand</sub> |
+| 785 | [Mark Abrahams](https://github.com/markabrahams) <sub>&#64;markabrahams</sub> | **13** | 19 | <sub>Auckland, New Zealand</sub> |
+| 786 | [Aruna Halviti Kankanamge](https://github.com/arunahk) <sub>&#64;arunahk</sub> | **13** | 0 | <sub>Rolleston, New Zealand</sub> |
+| 787 | [Marshall Scott](https://github.com/DarkZek) <sub>&#64;DarkZek</sub> | **13** | 0 | <sub>New Zealand</sub> |
+| 788 | [Serge Latyntsev](https://github.com/dnsl48) <sub>&#64;dnsl48</sub> | **13** | 0 | <sub>New Zealand</sub> |
+| 789 | [Hōhonu VicML](https://github.com/hohonu-vicml) <sub>&#64;hohonu-vicml</sub> | **13** | 0 | <sub>New Zealand</sub> |
+| 790 | [Keith Hammond](https://github.com/RamblingMadMan) <sub>&#64;RamblingMadMan</sub> | **13** | 0 | <sub>New Zealand</sub> |
+| 791 | [Superbstingray](https://github.com/Superbstingray) <sub>&#64;Superbstingray</sub> | **13** | 0 | <sub>New Zealand</sub> |
+| 792 | [Jason](https://github.com/Roshanzs) <sub>&#64;Roshanzs</sub> | **12** | 25 | <sub>Auckland</sub> |
+| 793 | [Hayden Woodhead](https://github.com/haydenwoodhead) <sub>&#64;haydenwoodhead</sub> | **12** | 16 | <sub>Auckland, NZ</sub> |
+| 794 | [Wei Chen](https://github.com/weichch) <sub>&#64;weichch</sub> | **12** | 13 | <sub>Christchurch, New Zealand</sub> |
+| 795 | [Kirill Polishchuk](https://github.com/kpol) <sub>&#64;kpol</sub> | **12** | 12 | <sub>New Zealand</sub> |
+| 796 | [Abram Spamers](https://github.com/aspamers) <sub>&#64;aspamers</sub> | **12** | 0 | <sub>Christchurch, New Zealand</sub> |
+| 797 | [Guy Sherman](https://github.com/guysherman) <sub>&#64;guysherman</sub> | **12** | 0 | <sub>Auckland, New Zealand</sub> |
+| 798 | [Michael Hamilton](https://github.com/digitaltrails) <sub>&#64;digitaltrails</sub> | **11** | 15 | <sub>New Zealand</sub> |
+| 799 | [ChadByte](https://github.com/chadbyte) <sub>&#64;chadbyte</sub> | **11** | 12 | <sub>Auckland, New Zealand</sub> |
+| 800 | [Yang JIANG](https://github.com/jiangyang5157) <sub>&#64;jiangyang5157</sub> | **11** | 0 | <sub>Auckland, New Zealand</sub> |
+| 801 | [Daniel Brownlees](https://github.com/oselz) <sub>&#64;oselz</sub> | **10** | 15 | <sub>Christchurch, New Zealand</sub> |
+| 802 | [Osess](https://github.com/osess) <sub>&#64;osess</sub> | **10** | 10 | <sub>Auckland</sub> |
+| 803 | [Vitaly Kasymov](https://github.com/eolant) <sub>&#64;eolant</sub> | **10** | 6 | <sub>New Zealand</sub> |
+| 804 | [Ben Leon](https://github.com/BenLeon2001) <sub>&#64;BenLeon2001</sub> | **10** | 3 | <sub>Auckland</sub> |
+| 805 | [Adam Langley](https://github.com/Adam-Langley) <sub>&#64;Adam-Langley</sub> | **10** | 0 | <sub>Auckland, New Zealand</sub> |
+| 806 | [Paul van Dinther](https://github.com/dinther) <sub>&#64;dinther</sub> | **10** | 0 | <sub>Auckland, New Zealand</sub> |
+| 807 | [Mark Haussmann](https://github.com/mhssmnn) <sub>&#64;mhssmnn</sub> | **9** | 40 | <sub>New Zealand</sub> |
+| 808 | [Voodoo Creation](https://github.com/voodoocreation) <sub>&#64;voodoocreation</sub> | **9** | 10 | <sub>New Zealand</sub> |
+| 809 | [Robert Fisher](https://github.com/rmfisher) <sub>&#64;rmfisher</sub> | **9** | 4 | <sub>Auckland, New Zealand</sub> |
+| 810 | [Monsta](https://github.com/MonstaApps) <sub>&#64;MonstaApps</sub> | **9** | 3 | <sub>New Zealand</sub> |
+| 811 | [Kason Zhan](https://github.com/coding-by-feng) <sub>&#64;coding-by-feng</sub> | **9** | 0 | <sub>Auckland</sub> |
+| 812 | [Denys Pedan](https://github.com/DoggyDoggyDoggy) <sub>&#64;DoggyDoggyDoggy</sub> | **9** | 0 | <sub>New Zealand</sub> |
+| 813 | [Lev Gimelfarb](https://github.com/gimelfarb) <sub>&#64;gimelfarb</sub> | **9** | 0 | <sub>Nelson, New Zealand</sub> |
+| 814 | [Leapward-Koex](https://github.com/Leapward-Koex) <sub>&#64;Leapward-Koex</sub> | **9** | 0 | <sub>New Zealand</sub> |
+| 815 | [Vivek Hari](https://github.com/vivekhnz) <sub>&#64;vivekhnz</sub> | **8** | 23 | <sub>Christchurch, New Zealand</sub> |
+| 816 | [Chris Fisher](https://github.com/chrisfisher) <sub>&#64;chrisfisher</sub> | **8** | 10 | <sub>Auckland, NZ</sub> |
+| 817 | [Skunk0](https://github.com/straff2002) <sub>&#64;straff2002</sub> | **8** | 9 | <sub>Auckland, New Zealand</sub> |
+| 818 | [Jono Hill](https://github.com/jonohill) <sub>&#64;jonohill</sub> | **8** | 0 | <sub>Auckland</sub> |
+| 819 | [Chenye Ni](https://github.com/MarlinDiary) <sub>&#64;MarlinDiary</sub> | **8** | 0 | <sub>Auckland</sub> |
+| 820 | [Nian Hoihan](https://github.com/marvinli001) <sub>&#64;marvinli001</sub> | **8** | 0 | <sub>Auckland, New Zealand</sub> |
+| 821 | [Peter Suggate](https://github.com/peter-suggate) <sub>&#64;peter-suggate</sub> | **8** | 0 | <sub>Dunedin, New Zealand</sub> |
+| 822 | [Leandro](https://github.com/argenkiwi) <sub>&#64;argenkiwi</sub> | **7** | 50 | <sub>Christchurch, New Zealand</sub> |
+| 823 | [coen](https://github.com/coen-h) <sub>&#64;coen-h</sub> | **7** | 19 | <sub>Auckland</sub> |
+| 824 | [Adeline Cook](https://github.com/antidamage) <sub>&#64;antidamage</sub> | **7** | 0 | <sub>Auckland, New Zealand</sub> |
+| 825 | [chibiace](https://github.com/chibiace) <sub>&#64;chibiace</sub> | **7** | 0 | <sub>Auckland, New Zealand</sub> |
+| 826 | [Jordan](https://github.com/tenfef) <sub>&#64;tenfef</sub> | **7** | 0 | <sub>Auckland, New Zealand</sub> |
+| 827 | [Thomas Khyn](https://github.com/tkhyn) <sub>&#64;tkhyn</sub> | **7** | 0 | <sub>Auckland, New Zealand</sub> |
+| 828 | [Johnson Zhang](https://github.com/ZingZing001) <sub>&#64;ZingZing001</sub> | **7** | 0 | <sub>Auckland</sub> |
+| 829 | [Malitha Gunawardhana](https://github.com/Malitha123) <sub>&#64;Malitha123</sub> | **6** | 26 | <sub>Auckland, New Zealand</sub> |
+| 830 | [cdmdotnet](https://github.com/cdmdotnet) <sub>&#64;cdmdotnet</sub> | **6** | 15 | <sub>Auckland, New Zealand</sub> |
+| 831 | [Chris Byatt](https://github.com/Fawxy) <sub>&#64;Fawxy</sub> | **6** | 15 | <sub>Wellington, NZ</sub> |
+| 832 | [ZonkyPop](https://github.com/zonkypop) <sub>&#64;zonkypop</sub> | **6** | 8 | <sub>New Zealand</sub> |
+| 833 | [Andrew McMurtrie](https://github.com/cmp-202) <sub>&#64;cmp-202</sub> | **6** | 0 | <sub>New Zealand</sub> |
+| 834 | [Ming Zhao](https://github.com/kndhjk) <sub>&#64;kndhjk</sub> | **6** | 0 | <sub>Auckland, New Zealand</sub> |
+| 835 | [Mason Chen](https://github.com/masonyc) <sub>&#64;masonyc</sub> | **6** | 0 | <sub>Auckland,New Zealand</sub> |
+| 836 | [Paul McKeown](https://github.com/pmckeown) <sub>&#64;pmckeown</sub> | **6** | 0 | <sub>Wellington, NZ</sub> |
+| 837 | [Lukin Ackroyd](https://github.com/Shadylukin) <sub>&#64;Shadylukin</sub> | **6** | 0 | <sub>Auckland, New Zealand</sub> |
+| 838 | [superartificial](https://github.com/superartificial) <sub>&#64;superartificial</sub> | **6** | 0 | <sub>New Zealand</sub> |
+| 839 | [Vijay Prema](https://github.com/vijay-prema) <sub>&#64;vijay-prema</sub> | **6** | 0 | <sub>Auckland, New Zealand</sub> |
+| 840 | [Liam Gilbey](https://github.com/liamgilbey) <sub>&#64;liamgilbey</sub> | **5** | 0 | <sub>Auckland, New Zealand</sub> |
+| 841 | [Anton Kuznetsov](https://github.com/ali312) <sub>&#64;ali312</sub> | **4** | 19 | <sub>Auckland</sub> |
+| 842 | [RobinAKL](https://github.com/robinAKL) <sub>&#64;robinAKL</sub> | **4** | 14 | <sub>New Zealand</sub> |
+| 843 | [Madushan Siriwardena](https://github.com/madushans) <sub>&#64;madushans</sub> | **4** | 2 | <sub>New Zealand</sub> |
+| 844 | [Dan](https://github.com/danjm-dev) <sub>&#64;danjm-dev</sub> | **4** | 0 | <sub>New Zealand</sub> |
+| 845 | [Mia Miao](https://github.com/miachillgood) <sub>&#64;miachillgood</sub> | **4** | 0 | <sub>Auckland</sub> |
+| 846 | [Greminn](https://github.com/Greminn) <sub>&#64;Greminn</sub> | **3** | 10 | <sub>New Zealand</sub> |
+| 847 | [Tom](https://github.com/tomdoeslinux) <sub>&#64;tomdoeslinux</sub> | **3** | 6 | <sub>Christchurch, New Zealand</sub> |
+| 848 | [Sduan](https://github.com/sdua078) <sub>&#64;sdua078</sub> | **3** | 0 | <sub>New Zealand</sub> |
+| 849 | [Hans Kalders](https://github.com/hansk112) <sub>&#64;hansk112</sub> | **2** | 0 | <sub>Auckland, New Zealand</sub> |
+| 850 | [Murdoch Carpenter](https://github.com/murd) <sub>&#64;murd</sub> | **2** | 0 | <sub>New Zealand</sub> |
+| 851 | [Soo Min, Han](https://github.com/SoominHan) <sub>&#64;SoominHan</sub> | **2** | 0 | <sub>Auckland, New Zealand</sub> |
+| 852 | [Sameer Khanal](https://github.com/sameerkhnl) <sub>&#64;sameerkhnl</sub> | **1** | 1 | <sub>Auckland, New Zealand</sub> |
+| 853 | [Tatouage Samoa Maori à Tahiti Polynesia](https://github.com/tatouagesamoapolynesien) <sub>&#64;tatouagesamoapolynesien</sub> | **1** | 1 | <sub>Papeete Tahiti Hawaii Samoa Mar…</sub> |
+| 854 | [jLynx](https://github.com/jLynx) <sub>&#64;jLynx</sub> | **0** | 70 | <sub>New Zealand</sub> |
+| 855 | [Bryn](https://github.com/Brynkr) <sub>&#64;Brynkr</sub> | **0** | 7 | <sub>Christchurch, New Zealand</sub> |
+| 856 | [Adrian Baker](https://github.com/adrian-baker) <sub>&#64;adrian-baker</sub> | **0** | 6 | <sub>New Zealand</sub> |
+| 857 | [Bryan Houliston](https://github.com/bryanhou) <sub>&#64;bryanhou</sub> | **0** | 6 | <sub>Auckland, New Zealand</sub> |
+| 858 | [Chris](https://github.com/BarneyRumble78) <sub>&#64;BarneyRumble78</sub> | **0** | 5 | <sub>Auckland New Zealand</sub> |
+| 859 | [Paul Ryland](https://github.com/psryland) <sub>&#64;psryland</sub> | **0** | 5 | <sub>Christchurch, New Zealand</sub> |
+| 860 | [Onyx](https://github.com/0nyx-blast3r) <sub>&#64;0nyx-blast3r</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 861 | [A C O N](https://github.com/a-mar) <sub>&#64;a-mar</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 862 | [Josh Campbell](https://github.com/ACyberNinja) <sub>&#64;ACyberNinja</sub> | **0** | 4 | <sub>Waikato, New Zealand</sub> |
+| 863 | [Anton Els](https://github.com/aelsnz) <sub>&#64;aelsnz</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 864 | [akashSE](https://github.com/akashSE) <sub>&#64;akashSE</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 865 | [AKHIL](https://github.com/akhilpaul009) <sub>&#64;akhilpaul009</sub> | **0** | 4 | <sub>NEW ZEALAND</sub> |
+| 866 | [Paul Akula](https://github.com/akulpa) <sub>&#64;akulpa</sub> | **0** | 4 | <sub>Wellington, New Zealand</sub> |
+| 867 | [Alex Scott](https://github.com/Alex-Scott-NZ) <sub>&#64;Alex-Scott-NZ</sub> | **0** | 4 | <sub>Wellington, New Zealand</sub> |
+| 868 | [Amy Joseph](https://github.com/AmyJoseph) <sub>&#64;AmyJoseph</sub> | **0** | 4 | <sub>Wellington, New Zealand</sub> |
+| 869 | [Andre Lichtsteiner](https://github.com/andre-lichtsteiner) <sub>&#64;andre-lichtsteiner</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 870 | [ArchPrime](https://github.com/ArchPrime) <sub>&#64;ArchPrime</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 871 | [Armin Ruckstuhl](https://github.com/ArminRuckstuhl) <sub>&#64;ArminRuckstuhl</sub> | **0** | 4 | <sub>Wellington, New Zealand</sub> |
+| 872 | [ChrisD](https://github.com/ayodad) <sub>&#64;ayodad</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 873 | [Thomas Chance](https://github.com/azureralis) <sub>&#64;azureralis</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 874 | [Bambusstock](https://github.com/Bambusstock) <sub>&#64;Bambusstock</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 875 | [Warwick Bayne](https://github.com/baynewc1) <sub>&#64;baynewc1</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 876 | [Ben Bishop](https://github.com/benbishopnz) <sub>&#64;benbishopnz</sub> | **0** | 4 | <sub>Dunedin, New Zealand</sub> |
+| 877 | [Ben Caldwell](https://github.com/benmyob) <sub>&#64;benmyob</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 878 | [Bernard](https://github.com/bernardvds) <sub>&#64;bernardvds</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 879 | [Scott](https://github.com/Bobkatt) <sub>&#64;Bobkatt</sub> | **0** | 4 | <sub>Te Puke, New Zealand</sub> |
+| 880 | [Bowen Luo](https://github.com/bowenluo) <sub>&#64;bowenluo</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 881 | [BrendanLester](https://github.com/BrendanLester) <sub>&#64;BrendanLester</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 882 | [BTeei](https://github.com/brittanyteei) <sub>&#64;brittanyteei</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 883 | [Doug Watson](https://github.com/BrokenRunner) <sub>&#64;BrokenRunner</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 884 | [Bruno Miranda](https://github.com/brunokm41) <sub>&#64;brunokm41</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 885 | [Hannah Buckley](https://github.com/buckleyhannah) <sub>&#64;buckleyhannah</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 886 | [Buddike](https://github.com/buddike1112) <sub>&#64;buddike1112</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 887 | [Brett](https://github.com/Buzzliteyear) <sub>&#64;Buzzliteyear</sub> | **0** | 4 | <sub>Kaukapakapa,New Zealand</sub> |
+| 888 | [Blair](https://github.com/bwd39) <sub>&#64;bwd39</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 889 | [Byron Bos](https://github.com/ByronBos) <sub>&#64;ByronBos</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 890 | [Charl Sparks](https://github.com/Charl-Sparks) <sub>&#64;Charl-Sparks</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 891 | [Sid](https://github.com/chitarth) <sub>&#64;chitarth</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 892 | [Lingzi Xue](https://github.com/chocolatemurderer) <sub>&#64;chocolatemurderer</sub> | **0** | 4 | <sub>Wellington, New Zealand</sub> |
+| 893 | [Chris](https://github.com/ChrisSparshott) <sub>&#64;ChrisSparshott</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 894 | [Chris Kim](https://github.com/christophnz) <sub>&#64;christophnz</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 895 | [Cj Diaz](https://github.com/cjsamodiaz) <sub>&#64;cjsamodiaz</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 896 | [Navishkar Rao](https://github.com/clanmousedev) <sub>&#64;clanmousedev</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 897 | [Jamie Clark](https://github.com/clarkjam) <sub>&#64;clarkjam</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 898 | [Ray Kim](https://github.com/coolruk) <sub>&#64;coolruk</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 899 | [James Luxton](https://github.com/Dalmathus) <sub>&#64;Dalmathus</sub> | **0** | 4 | <sub>Whanganui, New Zealand</sub> |
+| 900 | [Deangelis Pedro](https://github.com/deangelisp) <sub>&#64;deangelisp</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 901 | [Kay Dee](https://github.com/dp-eax) <sub>&#64;dp-eax</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 902 | [IdeanetToken](https://github.com/IdeanetToken) <sub>&#64;IdeanetToken</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 903 | [James Clark](https://github.com/JamesAndClark) <sub>&#64;JamesAndClark</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 904 | [Jamie Love](https://github.com/jlove-nz) <sub>&#64;jlove-nz</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 905 | [Kevin](https://github.com/kevinwongai) <sub>&#64;kevinwongai</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 906 | [Kimberley Collins](https://github.com/kimberleycollins) <sub>&#64;kimberleycollins</sub> | **0** | 4 | <sub>Wellington, New Zealand</sub> |
+| 907 | [Graydon](https://github.com/klparrot) <sub>&#64;klparrot</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 908 | [Malcolm Hutchinson](https://github.com/malcolmhutchinson) <sub>&#64;malcolmhutchinson</sub> | **0** | 4 | <sub>Hamilton, New Zealand</sub> |
+| 909 | [Michael Gershkovich](https://github.com/mgershko) <sub>&#64;mgershko</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 910 | [Michael Zhang](https://github.com/michael1502) <sub>&#64;michael1502</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 911 | [Sinsinister](https://github.com/milkdudz21) <sub>&#64;milkdudz21</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 912 | [Jimmy](https://github.com/mrjimmynz) <sub>&#64;mrjimmynz</sub> | **0** | 4 | <sub>Christchurch, New Zealand</sub> |
+| 913 | [Philip Carden](https://github.com/pcarden) <sub>&#64;pcarden</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 914 | [Raymond Johnson](https://github.com/Raymond4444) <sub>&#64;Raymond4444</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 915 | [Sean Dobson](https://github.com/seandobs) <sub>&#64;seandobs</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 916 | [Aaron Leggett](https://github.com/SMERKY) <sub>&#64;SMERKY</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 917 | [tenbaset](https://github.com/tenbaset) <sub>&#64;tenbaset</sub> | **0** | 4 | <sub>Auckland, New Zealand</sub> |
+| 918 | [Vic Duoba](https://github.com/vduoba) <sub>&#64;vduoba</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 919 | [Zach Preston](https://github.com/zachspreston) <sub>&#64;zachspreston</sub> | **0** | 4 | <sub>New Zealand</sub> |
+| 920 | [kian](https://github.com/8pq8) <sub>&#64;8pq8</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 921 | [Mohammad Aaish Kamal](https://github.com/aaishkamal) <sub>&#64;aaishkamal</sub> | **0** | 3 | <sub>Auckland , New Zealand</sub> |
+| 922 | [MANTELL](https://github.com/agencymantell) <sub>&#64;agencymantell</sub> | **0** | 3 | <sub>Auckland : New Zealand</sub> |
+| 923 | [Zaki](https://github.com/ahmedzakis) <sub>&#64;ahmedzakis</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 924 | [Loku Cabral](https://github.com/AhsenCabral) <sub>&#64;AhsenCabral</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 925 | [Alan Matheson](https://github.com/alan45) <sub>&#64;alan45</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 926 | [Alastair](https://github.com/AlatronZ) <sub>&#64;AlatronZ</sub> | **0** | 3 | <sub>Wellington, New Zealand</sub> |
+| 927 | [Aldrin Roy James](https://github.com/AldrinRoy) <sub>&#64;AldrinRoy</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 928 | [Alexis](https://github.com/alexisbenitez) <sub>&#64;alexisbenitez</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 929 | [Alicia Coupe](https://github.com/aliciacoupe) <sub>&#64;aliciacoupe</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 930 | [alistairakastefano](https://github.com/alistairakastefano) <sub>&#64;alistairakastefano</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 931 | [Almas](https://github.com/AlmasZ) <sub>&#64;AlmasZ</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 932 | [Harith Al-Sahaf](https://github.com/alsahahari) <sub>&#64;alsahahari</sub> | **0** | 3 | <sub>Wellington, New Zealand</sub> |
+| 933 | [Alun Baines](https://github.com/Alunb) <sub>&#64;Alunb</sub> | **0** | 3 | <sub>Dunedin, New Zealand</sub> |
+| 934 | [Amelia](https://github.com/ameliaroyce) <sub>&#64;ameliaroyce</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 935 | [Andrew Mills](https://github.com/andrew-mills) <sub>&#64;andrew-mills</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 936 | [Andy Dopleach](https://github.com/AndyD328) <sub>&#64;AndyD328</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 937 | [Andy Chen](https://github.com/andygchen) <sub>&#64;andygchen</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 938 | [Angela Prieto](https://github.com/AngelaPrieto) <sub>&#64;AngelaPrieto</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 939 | [Anna](https://github.com/anna-nz) <sub>&#64;anna-nz</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 940 | [Rafael Nicdao](https://github.com/anonimito) <sub>&#64;anonimito</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 941 | [Jacob](https://github.com/anotherjacob1) <sub>&#64;anotherjacob1</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 942 | [Anthony Harris](https://github.com/antonknee) <sub>&#64;antonknee</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 943 | [Asel Opata](https://github.com/aopa672) <sub>&#64;aopa672</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 944 | [ApthNZ](https://github.com/ApthNZ) <sub>&#64;ApthNZ</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 945 | [Arjan Noordhoek](https://github.com/Arjanno) <sub>&#64;Arjanno</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 946 | [Ashin Wilson](https://github.com/ashin-wilson) <sub>&#64;ashin-wilson</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 947 | [Ashish](https://github.com/ashishpamula) <sub>&#64;ashishpamula</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 948 | [Ash Rathore](https://github.com/ashitrathore88) <sub>&#64;ashitrathore88</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 949 | [Ashok Kumar](https://github.com/ashokkumar-sm) <sub>&#64;ashokkumar-sm</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 950 | [bbstudios](https://github.com/bbstudios) <sub>&#64;bbstudios</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 951 | [Benjamin Bolton](https://github.com/BennyBolton) <sub>&#64;BennyBolton</sub> | **0** | 3 | <sub>Christchurch, New Zealand</sub> |
+| 952 | [Bevan Wheeler](https://github.com/bevanw) <sub>&#64;bevanw</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 953 | [Ben Goodger](https://github.com/bgoodger) <sub>&#64;bgoodger</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 954 | [Beebee](https://github.com/BiaoBee) <sub>&#64;BiaoBee</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 955 | [Blair McClelland](https://github.com/BlairMcc) <sub>&#64;BlairMcc</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 956 | [Alessandro Dal Sasso](https://github.com/boboivancich) <sub>&#64;boboivancich</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 957 | [Brett Ransley](https://github.com/brettnzl) <sub>&#64;brettnzl</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 958 | [Richard](https://github.com/BrickBross) <sub>&#64;BrickBross</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 959 | [Tessa Brownlee](https://github.com/brownltess) <sub>&#64;brownltess</sub> | **0** | 3 | <sub>Wellington, New Zealand</sub> |
+| 960 | [Bryan Busby](https://github.com/Bryan-Busby) <sub>&#64;Bryan-Busby</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 961 | [Cait](https://github.com/CaitF) <sub>&#64;CaitF</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 962 | [Tim Buchanan](https://github.com/cashelcomputers) <sub>&#64;cashelcomputers</sub> | **0** | 3 | <sub>Christchurch, New Zealand</sub> |
+| 963 | [Caspar van den Broek](https://github.com/CasparvdBroek) <sub>&#64;CasparvdBroek</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 964 | [Catch Software](https://github.com/catch-software) <sub>&#64;catch-software</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 965 | [Catherine](https://github.com/catyjayne) <sub>&#64;catyjayne</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 966 | [Céline Rufener](https://github.com/celine-may) <sub>&#64;celine-may</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 967 | [Manzar Abbas](https://github.com/cheenagcboy) <sub>&#64;cheenagcboy</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 968 | [Viktor Latukha](https://github.com/chemitweez) <sub>&#64;chemitweez</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 969 | [Chestnut Communities](https://github.com/chestnutcommunities) <sub>&#64;chestnutcommunities</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 970 | [Chijindu Onuoha](https://github.com/chijindu) <sub>&#64;chijindu</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 971 | [Chris Hollis-Locke](https://github.com/chris-hl) <sub>&#64;chris-hl</sub> | **0** | 3 | <sub>Christchurch, New Zealand</sub> |
+| 972 | [Gurjant Singh (Chris)](https://github.com/chris786) <sub>&#64;chris786</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 973 | [clange](https://github.com/Claudia-Lange) <sub>&#64;Claudia-Lange</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 974 | [The Commander](https://github.com/CommanderNZ) <sub>&#64;CommanderNZ</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 975 | [Daniel Rickerby](https://github.com/DanRickerby) <sub>&#64;DanRickerby</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 976 | [Danielle Loyola](https://github.com/DevLoyola) <sub>&#64;DevLoyola</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 977 | [Donald Sarratt](https://github.com/dsarratt) <sub>&#64;dsarratt</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 978 | [Dominic Thoreau](https://github.com/dthoreau) <sub>&#64;dthoreau</sub> | **0** | 3 | <sub>Wellington, New Zealand</sub> |
+| 979 | [Fiona Elliott](https://github.com/elliott-f) <sub>&#64;elliott-f</sub> | **0** | 3 | <sub>Wellington, New Zealand</sub> |
+| 980 | [Gary McGrath](https://github.com/gfmcgrath) <sub>&#64;gfmcgrath</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 981 | [Sambino](https://github.com/GreatSambino) <sub>&#64;GreatSambino</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 982 | [Jack Bell](https://github.com/Jakuar) <sub>&#64;Jakuar</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 983 | [Less Code](https://github.com/lesscode) <sub>&#64;lesscode</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 984 | [Liam Scott](https://github.com/LiamScottNZ) <sub>&#64;LiamScottNZ</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 985 | [Matthew Simmons](https://github.com/MrMatthewSimmons) <sub>&#64;MrMatthewSimmons</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 986 | [Tom](https://github.com/ophereon) <sub>&#64;ophereon</sub> | **0** | 3 | <sub>Wellington, New Zealand</sub> |
+| 987 | [Desmond Ching](https://github.com/pilotdes) <sub>&#64;pilotdes</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 988 | [Purushottam Jha](https://github.com/purushottamkumarjha) <sub>&#64;purushottamkumarjha</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 989 | [Reza Kalbasi](https://github.com/rezakalbasi) <sub>&#64;rezakalbasi</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 990 | [Ross Stanley](https://github.com/rossgstanley) <sub>&#64;rossgstanley</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 991 | [Charles Shum](https://github.com/SadViper) <sub>&#64;SadViper</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 992 | [Sam](https://github.com/sameeenz) <sub>&#64;sameeenz</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 993 | [shelly](https://github.com/slin829) <sub>&#64;slin829</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 994 | [Steven Liu](https://github.com/stevelooo) <sub>&#64;stevelooo</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 995 | [Tim Edwards](https://github.com/TacticalAnarchy) <sub>&#64;TacticalAnarchy</sub> | **0** | 3 | <sub>Auckland, New Zealand</sub> |
+| 996 | [The Veug](https://github.com/theveug) <sub>&#64;theveug</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 997 | [Jack Cunningham](https://github.com/twentyhub) <sub>&#64;twentyhub</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 998 | [Kodachrome](https://github.com/vonkoda) <sub>&#64;vonkoda</sub> | **0** | 3 | <sub>New Zealand</sub> |
+| 999 | [Grace Wu](https://github.com/9ra6ce) <sub>&#64;9ra6ce</sub> | **0** | 2 | <sub>New Zealand</sub> |
+| 1000 | [Dylan Chapman](https://github.com/abcdylan) <sub>&#64;abcdylan</sub> | **0** | 2 | <sub>Wellington, New Zealand</sub> |
+
+</details>
+
+## 📍 By city
+
+<details>
+<summary><b>Top 12 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Auckland | 308 | ████████ | #1 <a href="https://github.com/ageron">&#64;ageron</a> |
+| Wellington | 138 | ███▋ | #10 <a href="https://github.com/yangzhongke">&#64;yangzhongke</a> |
+| Christchurch | 51 | █▍ | #9 <a href="https://github.com/Arachnid">&#64;Arachnid</a> |
+| Hamilton | 15 | ▍ | #36 <a href="https://github.com/Tyler-Barham">&#64;Tyler-Barham</a> |
+| Dunedin | 14 | ▍ | #21 <a href="https://github.com/cortesi">&#64;cortesi</a> |
+| NZ | 10 | ▎ | #191 <a href="https://github.com/RedCMD">&#64;RedCMD</a> |
+| Tauranga | 6 | ▏ | #22 <a href="https://github.com/tim-smart">&#64;tim-smart</a> |
+| Palmerston North | 5 | ▏ | #136 <a href="https://github.com/chilts">&#64;chilts</a> |
+| Ōtautahi | 3 | ▏ | #13 <a href="https://github.com/ioquatix">&#64;ioquatix</a> |
+| Aotearoa | 3 | ▏ | #42 <a href="https://github.com/meshcollider">&#64;meshcollider</a> |
+| Rotorua | 3 | ▏ | #156 <a href="https://github.com/aaronpearce">&#64;aaronpearce</a> |
+| Napier | 3 | ▏ | #252 <a href="https://github.com/robert-ancell">&#64;robert-ancell</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -7035,7 +1696,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Australia and New Zealand:</b> 🇦🇺 <a href="./australia.md">Australia</a> · 🇨🇽 <a href="./christmas-island.md">Christmas Island</a> · 🇨🇨 <a href="./cocos-keeling-islands.md">Cocos (Keeling) Islands</a> · 🇳🇫 <a href="./norfolk-island.md">Norfolk Island</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./new-caledonia.md">← 🇳🇨 New Caledonia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./nicaragua.md">🇳🇮 Nicaragua →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

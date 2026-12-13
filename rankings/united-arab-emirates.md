@@ -4,39 +4,42 @@
 
 # 🇦🇪 United Arab Emirates
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/united-arab-emirates.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/united-arab-emirates.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br>Contributors<br><sub>🟡 136</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/AE.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 255k | Python | 10 Dec 2026 | <a href="../data/AE.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/vxcontrol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vxcontrol/pentagi"><b>vxcontrol/pentagi</b></a><br><sub>Fully autonomous AI Agents system capable of performing complex penetration testing tasks</sub></td>
 <td align="right"><b>36,126</b></td>
 <td align="right">5,940</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/anefzaoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anefzaoui/misterdownloadmanager"><b>anefzaoui/misterdownloadmanager</b></a><br><sub>misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Wind…</sub></td>
 <td align="right"><b>23,567</b></td>
 <td align="right">1,993</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/0x4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4m4/hexstrike-ai"><b>0x4m4/hexstrike-ai</b></a><br><sub>HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150…</sub></td>
 <td align="right"><b>14,422</b></td>
 <td align="right">3,032</td>
@@ -724,6 +727,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by Python (21 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 21 | ████████ | 40k | #3 <a href="https://github.com/0x4m4/hexstrike-ai">0x4m4/hexstrike-ai</a> |
+| No language detected | 12 | ████▋ | 24k | #9 <a href="https://github.com/ombharatiya/FAANG-Coding-Interview-Questions">ombharatiya/FAANG-Coding-Interview-Ques…</a> |
+| PHP | 12 | ████▋ | 14k | #23 <a href="https://github.com/saleem-hadad/larecipe">saleem-hadad/larecipe</a> |
+| JavaScript | 11 | ████▎ | 28k | #4 <a href="https://github.com/arasatasaygin/is.js">arasatasaygin/is.js</a> |
+| Go | 8 | ███ | 55k | #1 <a href="https://github.com/vxcontrol/pentagi">vxcontrol/pentagi</a> |
+| Swift | 6 | ██▎ | 13k | #13 <a href="https://github.com/Ahmed-Ali/JSONExport">Ahmed-Ali/JSONExport</a> |
+| TypeScript | 5 | █▉ | 16k | #7 <a href="https://github.com/builderz-labs/mission-control">builderz-labs/mission-control</a> |
+| Shell | 4 | █▌ | 10k | #15 <a href="https://github.com/Gictorbit/photoshopCClinux">Gictorbit/photoshopCClinux</a> |
+| C# | 3 | █▏ | 3.0k | #48 <a href="https://github.com/leap71/PicoGK">leap71/PicoGK</a> |
+| Rust | 2 | ▊ | 25k | #2 <a href="https://github.com/anefzaoui/misterdownloadmanager">anefzaoui/misterdownloadmanager</a> |
+| Objective-C | 2 | ▊ | 7.6k | #6 <a href="https://github.com/swisspol/GCDWebServer">swisspol/GCDWebServer</a> |
+| C++ | 2 | ▊ | 1.9k | #54 <a href="https://github.com/d35ha/CallObfuscator">d35ha/CallObfuscator</a> |
+| Java | 2 | ▊ | 1.7k | #64 <a href="https://github.com/hieuvp/react-native-fingerprint-scanner">hieuvp/react-native-fingerprint-scanner</a> |
+| Vue | 1 | ▍ | 2.9k | #20 <a href="https://github.com/themsaid/wink">themsaid/wink</a> |
+| CSS | 1 | ▍ | 1.8k | #30 <a href="https://github.com/kumailht/flakes">kumailht/flakes</a> |
+| Lua | 1 | ▍ | 1.7k | #34 <a href="https://github.com/onsails/lspkind.nvim">onsails/lspkind.nvim</a> |
+| HCL | 1 | ▍ | 1.6k | #36 <a href="https://github.com/codeaprendiz/learn-devops">codeaprendiz/learn-devops</a> |
+| Kotlin | 1 | ▍ | 1.4k | #40 <a href="https://github.com/anastr/SpeedView">anastr/SpeedView</a> |
+| Dart | 1 | ▍ | 1.2k | #45 <a href="https://github.com/hugeicons/hugeicons">hugeicons/hugeicons</a> |
+| Haskell | 1 | ▍ | 1.1k | #50 <a href="https://github.com/graninas/software-design-in-haskell">graninas/software-design-in-haskell</a> |
+| HTML | 1 | ▍ | 1.0k | #55 <a href="https://github.com/techwithtim/Flask-Web-App-Tutorial">techwithtim/Flask-Web-App-Tutorial</a> |
+| Jupyter Notebook | 1 | ▍ | 990 | #57 <a href="https://github.com/ematvey/tensorflow-seq2seq-tutorials">ematvey/tensorflow-seq2seq-tutorials</a> |
+| LiveScript | 1 | ▍ | 701 | #95 <a href="https://github.com/furqanZafar/react-selectize">furqanZafar/react-selectize</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇰🇼 <a href="./kuwait.md">Kuwait</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./ukraine.md">← 🇺🇦 Ukraine</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./united-kingdom.md">🇬🇧 United Kingdom →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

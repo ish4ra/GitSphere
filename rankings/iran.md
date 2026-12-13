@@ -4,39 +4,42 @@
 
 # 🇮🇷 Iran
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/iran.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/iran.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br>Developers<br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br>Contributors<br><sub>🟡 150</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/IR.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 122k | Python | 10 Dec 2026 | <a href="../data/IR.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/amir1376.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amir1376/ab-download-manager"><b>amir1376/ab-download-manager</b></a><br><sub>A Download Manager that speeds up your downloads</sub></td>
 <td align="right"><b>19,850</b></td>
 <td align="right">1,057</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/MatrixTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatrixTM/MHDDoS"><b>MatrixTM/MHDDoS</b></a><br><sub>Best DDoS Attack Script Python3, (Cyber / DDos) Attack With 60 Methods</sub></td>
 <td align="right"><b>17,144</b></td>
 <td align="right">3,663</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/rzashakeri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rzashakeri/beautify-github-profile"><b>rzashakeri/beautify-github-profile</b></a><br><sub>This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to…</sub></td>
 <td align="right"><b>12,646</b></td>
 <td align="right">690</td>
@@ -724,6 +727,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by Python (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 15 | ████████ | 26k | #2 <a href="https://github.com/MatrixTM/MHDDoS">MatrixTM/MHDDoS</a> |
+| C# | 12 | ██████▍ | 9.0k | #8 <a href="https://github.com/bezzad/Downloader">bezzad/Downloader</a> |
+| JavaScript | 10 | █████▍ | 8.6k | #5 <a href="https://github.com/IRNova/NovaWorker">IRNova/NovaWorker</a> |
+| PHP | 9 | ████▊ | 5.0k | #21 <a href="https://github.com/shetabit/payment">shetabit/payment</a> |
+| No language detected | 8 | ████▎ | 19k | #3 <a href="https://github.com/rzashakeri/beautify-github-profile">rzashakeri/beautify-github-profile</a> |
+| TypeScript | 8 | ████▎ | 5.2k | #10 <a href="https://github.com/vfarid/v2ray-worker">vfarid/v2ray-worker</a> |
+| HTML | 6 | ███▎ | 9.4k | #4 <a href="https://github.com/ultrasecurity/Storm-Breaker">ultrasecurity/Storm-Breaker</a> |
+| Go | 6 | ███▎ | 3.5k | #26 <a href="https://github.com/IRNova/Nova-Proxy-App">IRNova/Nova-Proxy-App</a> |
+| Shell | 6 | ███▎ | 3.3k | #16 <a href="https://github.com/HirbodBehnam/MTProtoProxyInstaller">HirbodBehnam/MTProtoProxyInstaller</a> |
+| Kotlin | 5 | ██▋ | 23k | #1 <a href="https://github.com/amir1376/ab-download-manager">amir1376/ab-download-manager</a> |
+| Java | 3 | █▋ | 3.3k | #7 <a href="https://github.com/The404Hacking/AndroRAT">The404Hacking/AndroRAT</a> |
+| Jupyter Notebook | 2 | █▏ | 1.0k | #43 <a href="https://github.com/irbigdata/data-dockerfiles">irbigdata/data-dockerfiles</a> |
+| Dart | 2 | █▏ | 980 | #53 <a href="https://github.com/Ali-Azmoud/flutter_xlider">Ali-Azmoud/flutter&#95;xlider</a> |
+| PowerShell | 2 | █▏ | 960 | #47 <a href="https://github.com/B3hnamR/PsiphonOverMITM">B3hnamR/PsiphonOverMITM</a> |
+| C | 1 | ▌ | 1.3k | #15 <a href="https://github.com/KaisenAmin/c_std">KaisenAmin/c&#95;std</a> |
+| Lua | 1 | ▌ | 904 | #24 <a href="https://github.com/artart222/CodeArt">artart222/CodeArt</a> |
+| Rust | 1 | ▌ | 486 | #60 <a href="https://github.com/hkalbasi/zngur">hkalbasi/zngur</a> |
+| QML | 1 | ▌ | 432 | #74 <a href="https://github.com/saeedmasoudie/pywarp">saeedmasoudie/pywarp</a> |
+| GDScript | 1 | ▌ | 431 | #75 <a href="https://github.com/maktoobgar/scene_manager">maktoobgar/scene&#95;manager</a> |
+| Markdown | 1 | ▌ | 398 | #83 <a href="https://github.com/mthri/dfp-persian">mthri/dfp-persian</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Asia:</b> 🇦🇫 <a href="./afghanistan.md">Afghanistan</a> · 🇧🇩 <a href="./bangladesh.md">Bangladesh</a> · 🇧🇹 <a href="./bhutan.md">Bhutan</a> · 🇮🇳 <a href="./india.md">India</a> · 🇲🇻 <a href="./maldives.md">Maldives</a> · 🇳🇵 <a href="./nepal.md">Nepal</a> · 🇵🇰 <a href="./pakistan.md">Pakistan</a> · 🇱🇰 <a href="./sri-lanka.md">Sri Lanka</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./indonesia.md">← 🇮🇩 Indonesia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./iraq.md">🇮🇶 Iraq →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

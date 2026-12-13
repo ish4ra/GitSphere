@@ -4,39 +4,42 @@
 
 # 🇧🇪 Belgium
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/belgium.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/belgium.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/belgium.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/belgium.md">🔥<br>Contributors<br><sub>🟡 177</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/BE.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 513k | PHP | 10 Dec 2026 | <a href="../data/BE.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/CorentinJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CorentinJ/Real-Time-Voice-Cloning"><b>CorentinJ/Real-Time-Voice-Cloning</b></a><br><sub>Clone a voice in 5 seconds to generate arbitrary speech in real-time</sub></td>
 <td align="right"><b>60,269</b></td>
 <td align="right">9,346</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/odoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/odoo/odoo"><b>odoo/odoo</b></a><br><sub>Odoo. Open Source Apps To Grow Your Business.</sub></td>
 <td align="right"><b>56,464</b></td>
 <td align="right">34,559</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/JanDeDobbeleer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JanDeDobbeleer/oh-my-posh"><b>JanDeDobbeleer/oh-my-posh</b></a><br><sub>The most customisable and low-latency cross platform/shell prompt renderer</sub></td>
 <td align="right"><b>23,865</b></td>
 <td align="right">2,813</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by PHP (28 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| PHP | 28 | ████████ | 101k | #5 <a href="https://github.com/spatie/laravel-permission">spatie/laravel-permission</a> |
+| Python | 11 | ███▏ | 139k | #1 <a href="https://github.com/CorentinJ/Real-Time-Voice-Cloning">CorentinJ/Real-Time-Voice-Cloning</a> |
+| Lua | 11 | ███▏ | 75k | #4 <a href="https://github.com/folke/lazy.nvim">folke/lazy.nvim</a> |
+| JavaScript | 10 | ██▉ | 36k | #13 <a href="https://github.com/RobinHerbots/Inputmask">RobinHerbots/Inputmask</a> |
+| TypeScript | 8 | ██▎ | 22k | #21 <a href="https://github.com/useplunk/plunk">useplunk/plunk</a> |
+| Java | 6 | █▊ | 17k | #37 <a href="https://github.com/Athou/commafeed">Athou/commafeed</a> |
+| Go | 4 | █▏ | 32k | #3 <a href="https://github.com/JanDeDobbeleer/oh-my-posh">JanDeDobbeleer/oh-my-posh</a> |
+| No language detected | 3 | ▉ | 17k | #7 <a href="https://github.com/bendc/frontend-guidelines">bendc/frontend-guidelines</a> |
+| Shell | 3 | ▉ | 12k | #24 <a href="https://github.com/MichielDerhaeg/build-linux">MichielDerhaeg/build-linux</a> |
+| C# | 3 | ▉ | 7.7k | #50 <a href="https://github.com/IgnaceMaes/MaterialSkin">IgnaceMaes/MaterialSkin</a> |
+| C++ | 2 | ▋ | 11k | #11 <a href="https://github.com/mxhm11cr/WSM">mxhm11cr/WSM</a> |
+| Swift | 2 | ▋ | 5.8k | #45 <a href="https://github.com/nicoverbruggen/phpmon">nicoverbruggen/phpmon</a> |
+| Jupyter Notebook | 1 | ▎ | 12k | #6 <a href="https://github.com/NielsRogge/Transformers-Tutorials">NielsRogge/Transformers-Tutorials</a> |
+| PowerShell | 1 | ▎ | 5.2k | #23 <a href="https://github.com/JanDeDobbeleer/oh-my-posh2">JanDeDobbeleer/oh-my-posh2</a> |
+| Kotlin | 1 | ▎ | 4.3k | #28 <a href="https://github.com/jarnedemeulemeester/findroid">jarnedemeulemeester/findroid</a> |
+| Rust | 1 | ▎ | 3.7k | #36 <a href="https://github.com/Martichou/rquickshare">Martichou/rquickshare</a> |
+| Stylus | 1 | ▎ | 3.5k | #41 <a href="https://github.com/probberechts/hexo-theme-cactus">probberechts/hexo-theme-cactus</a> |
+| Ruby | 1 | ▎ | 3.1k | #49 <a href="https://github.com/nathanvda/cocoon">nathanvda/cocoon</a> |
+| CSS | 1 | ▎ | 2.3k | #67 <a href="https://github.com/fniessen/org-html-themes">fniessen/org-html-themes</a> |
+| Vim Script | 1 | ▎ | 2.0k | #82 <a href="https://github.com/AndrewRadev/splitjoin.vim">AndrewRadev/splitjoin.vim</a> |
+| C | 1 | ▎ | 1.9k | #94 <a href="https://github.com/emweb/wt">emweb/wt</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Europe:</b> 🇦🇹 <a href="./austria.md">Austria</a> · 🇫🇷 <a href="./france.md">France</a> · 🇩🇪 <a href="./germany.md">Germany</a> · 🇱🇮 <a href="./liechtenstein.md">Liechtenstein</a> · 🇱🇺 <a href="./luxembourg.md">Luxembourg</a> · 🇲🇨 <a href="./monaco.md">Monaco</a> · 🇳🇱 <a href="./netherlands.md">Netherlands</a> · 🇨🇭 <a href="./switzerland.md">Switzerland</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./belarus.md">← 🇧🇾 Belarus</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./belize.md">🇧🇿 Belize →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

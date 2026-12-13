@@ -4,39 +4,42 @@
 
 # 🇦🇴 Angola
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/angola.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/angola.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/angola.md">👥<br>Developers<br><sub>🟡 856</sub></a> | <a href="./contributors/angola.md">🔥<br>Contributors<br><sub>🟡 126</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/AO.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 7.1k | Dart | 10 Dec 2026 | <a href="../data/AO.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/kurogai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurogai/100-redteam-projects"><b>kurogai/100-redteam-projects</b></a><br><sub>Projects for security students</sub></td>
 <td align="right"><b>2,946</b></td>
 <td align="right">417</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/braulio94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/braulio94/menu_flutter"><b>braulio94/menu&#95;flutter</b></a><br><sub>🍝 restaurant menu app made with flutter inspired by this design https://goo.gl/jChLBV</sub></td>
 <td align="right"><b>620</b></td>
 <td align="right">134</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/MarcioQuimbundo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarcioQuimbundo/uber_clone"><b>MarcioQuimbundo/uber&#95;clone</b></a></td>
 <td align="right"><b>609</b></td>
 <td align="right">306</td>
@@ -724,6 +727,32 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>16 languages</b> — led by No language detected (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 17 | ████████ | 479 | #5 <a href="https://github.com/kurogai/100-mitre-attack-projects">kurogai/100-mitre-attack-projects</a> |
+| Dart | 16 | ███████▌ | 2.7k | #2 <a href="https://github.com/braulio94/menu_flutter">braulio94/menu&#95;flutter</a> |
+| TypeScript | 15 | ███████ | 203 | #18 <a href="https://github.com/AdilsonFuxe/auth-microservice">AdilsonFuxe/auth-microservice</a> |
+| JavaScript | 15 | ███████ | 123 | #38 <a href="https://github.com/kurogai/hinode">kurogai/hinode</a> |
+| CSS | 7 | ███▎ | 59 | #26 <a href="https://github.com/matheus-x91q/site-simples-com-html-e-css-">matheus-x91q/site-simples-com-html-e-cs…</a> |
+| Python | 6 | ██▉ | 3.2k | #1 <a href="https://github.com/kurogai/100-redteam-projects">kurogai/100-redteam-projects</a> |
+| HTML | 5 | ██▍ | 66 | #23 <a href="https://github.com/angolaosc/mentorship">angolaosc/mentorship</a> |
+| C# | 5 | ██▍ | 34 | #46 <a href="https://github.com/Tchial0/myexcel">Tchial0/myexcel</a> |
+| Shell | 3 | █▍ | 58 | #30 <a href="https://github.com/runtechx/oss-stack">runtechx/oss-stack</a> |
+| PHP | 3 | █▍ | 20 | #44 <a href="https://github.com/josecaseiro/angolan-geo">josecaseiro/angolan-geo</a> |
+| C | 2 | █ | 33 | #28 <a href="https://github.com/Creuma-Kuzola/Biblioteca-de-provas-e-materiais">Creuma-Kuzola/Biblioteca-de-provas-e-ma…</a> |
+| Vue | 2 | █ | 14 | #51 <a href="https://github.com/IsaacNdala/wherechat">IsaacNdala/wherechat</a> |
+| Kotlin | 1 | ▌ | 71 | #15 <a href="https://github.com/manuelernesto/meu_kumbu">manuelernesto/meu&#95;kumbu</a> |
+| VBA | 1 | ▌ | 32 | #22 <a href="https://github.com/ricardocamisa/clsTextBox">ricardocamisa/clsTextBox</a> |
+| Java | 1 | ▌ | 7 | #58 <a href="https://github.com/kurogai/100-redteam-projects-aosc">kurogai/100-redteam-projects-aosc</a> |
+| Markdown | 1 | ▌ | 7 | #67 <a href="https://github.com/Nill-pixel/Nill-pixel">Nill-pixel/Nill-pixel</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +765,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇨🇫 <a href="./central-african-republic.md">Central African Republic</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇶 <a href="./equatorial-guinea.md">Equatorial Guinea</a> · 🇬🇦 <a href="./gabon.md">Gabon</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a> · 🇸🇹 <a href="./sao-tome-principe.md">São Tomé &amp; Príncipe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./andorra.md">← 🇦🇩 Andorra</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./anguilla.md">🇦🇮 Anguilla →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

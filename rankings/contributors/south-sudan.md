@@ -4,19 +4,22 @@
 
 # 🇸🇸 South Sudan
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><a href="../south-sudan.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/south-sudan.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../south-sudan.md">⭐<br>Repositories<br><sub>🟡 39</sub></a> | <a href="../developers/south-sudan.md">👥<br>Developers<br><sub>🟡 373</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 93</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **93** | 26 Nov 2026 | <a href="../../data/contributors/SS.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **93** | 23k | 26 Nov 2026 | <a href="../../data/contributors/SS.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/davelee001"><img src="https://avatars.githubusercontent.com/u/209218865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davelee001"><b>David Leek</b></a><br><sub>&#64;davelee001 · 10 followers</sub></td>
 <td align="right"><b>5,823</b></td>
 <td align="right">5,800</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/jameswol-ai"><img src="https://avatars.githubusercontent.com/u/207107002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jameswol-ai"><b>James Wol</b></a><br><sub>&#64;jameswol-ai · 5 followers</sub></td>
 <td align="right"><b>5,206</b></td>
 <td align="right">5,180</td>
@@ -42,7 +45,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/riek27"><img src="https://avatars.githubusercontent.com/u/206612708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riek27"><b>Riek Gatluak Geka Reat</b></a><br><sub>&#64;riek27 · 1 followers</sub></td>
 <td align="right"><b>2,658</b></td>
 <td align="right">2,627</td>
@@ -863,6 +866,56 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Stephen Victor](https://github.com/stephen-morlex) <sub>&#64;stephen-morlex</sub> | **175** | #7 |
+| 🥈 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **143** | #10 |
+| 🥉 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **82** | #4 |
+| 4 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **56** | #6 |
+| 5 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **19** | #30 |
+| 6 | [James Wol](https://github.com/jameswol-ai) <sub>&#64;jameswol-ai</sub> | **15** | #2 |
+| 7 | [Peter Jur](https://github.com/Jur815) <sub>&#64;Jur815</sub> | **7** | #21 |
+| 8 | [XaLabs03](https://github.com/bearded7) <sub>&#64;bearded7</sub> | **6** | #23 |
+| 9 | [David Leek](https://github.com/davelee001) <sub>&#64;davelee001</sub> | **5** | #1 |
+| 10 | [Nhial Cham](https://github.com/nhial-cham) <sub>&#64;nhial-cham</sub> | **4** | #13 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **4** | #6 |
+| 🥈 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **3** | #4 |
+| 🥉 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **1** | #10 |
+| 4 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **1** | #30 |
+| 5 | [Riak Isaac](https://github.com/riakizo) <sub>&#64;riakizo</sub> | **1** | #79 |
+| 6 | [Africano-Mande-Foundation](https://github.com/African-Mande-Foundation) <sub>&#64;African-Mande-Foundation</sub> | **1** | #85 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **79** | #4 |
+| 🥈 | [Nhial Cham](https://github.com/nhial-cham) <sub>&#64;nhial-cham</sub> | **18** | #13 |
+| 🥉 | [cholthipaul](https://github.com/cholthi) <sub>&#64;cholthi</sub> | **2** | #58 |
+| 4 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **1** | #6 |
+| 5 | [Drago Samuel Jared](https://github.com/Drago-cod) <sub>&#64;Drago-cod</sub> | **1** | #18 |
+| 6 | [DAK KUETH DIU](https://github.com/dakdiu) <sub>&#64;dakdiu</sub> | **1** | #54 |
+| 7 | [I.T Solution Aweil - Akol, Akol](https://github.com/aweilitsolution-bit) <sub>&#64;aweilitsolution-bit</sub> | **1** | #71 |
+| 8 | [Wani Charles](https://github.com/WaniCharles) <sub>&#64;WaniCharles</sub> | **1** | #78 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -875,7 +928,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./south-korea.md">← 🇰🇷 South Korea</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./spain.md">🇪🇸 Spain →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

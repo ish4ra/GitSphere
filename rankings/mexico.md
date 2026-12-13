@@ -4,39 +4,42 @@
 
 # 🇲🇽 Mexico
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/mexico.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/mexico.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br>Contributors<br><sub>🟡 148</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/MX.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 131k | JavaScript | 10 Dec 2026 | <a href="../data/MX.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/FavioVazquez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FavioVazquez/ds-cheatsheets"><b>FavioVazquez/ds-cheatsheets</b></a><br><sub>List of Data Science Cheatsheets to rule the world</sub></td>
 <td align="right"><b>16,388</b></td>
 <td align="right">4,015</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/sstephenson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sstephenson/bats"><b>sstephenson/bats</b></a> <sub>archived</sub><br><sub>Bash Automated Testing System</sub></td>
 <td align="right"><b>7,093</b></td>
 <td align="right">504</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/JuanCrg90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuanCrg90/Clean-Code-Notes"><b>JuanCrg90/Clean-Code-Notes</b></a><br><sub>My notes of Clean Code book</sub></td>
 <td align="right"><b>6,132</b></td>
 <td align="right">834</td>
@@ -724,6 +727,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by JavaScript (14 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 14 | ████████ | 16k | #7 <a href="https://github.com/BoxFactura/pulltorefresh.js">BoxFactura/pulltorefresh.js</a> |
+| Python | 13 | ███████▍ | 12k | #13 <a href="https://github.com/AdrMXR/KitHack">AdrMXR/KitHack</a> |
+| No language detected | 10 | █████▊ | 29k | #1 <a href="https://github.com/FavioVazquez/ds-cheatsheets">FavioVazquez/ds-cheatsheets</a> |
+| C# | 7 | ████ | 18k | #4 <a href="https://github.com/Live-Charts/Live-Charts">Live-Charts/Live-Charts</a> |
+| CSS | 6 | ███▍ | 7.1k | #9 <a href="https://github.com/EliverLara/Nordic">EliverLara/Nordic</a> |
+| HTML | 6 | ███▍ | 3.1k | #50 <a href="https://github.com/foobar404/wave.js">foobar404/wave.js</a> |
+| Shell | 5 | ██▉ | 14k | #2 <a href="https://github.com/sstephenson/bats">sstephenson/bats</a> |
+| TypeScript | 5 | ██▉ | 4.7k | #12 <a href="https://github.com/alfonsobries/vue-tailwind">alfonsobries/vue-tailwind</a> |
+| Objective-C | 5 | ██▉ | 3.1k | #41 <a href="https://github.com/christianroman/CRGradientNavigationBar">christianroman/CRGradientNavigationBar</a> |
+| Ruby | 4 | ██▎ | 2.8k | #38 <a href="https://github.com/crowdint/rails3-jquery-autocomplete">crowdint/rails3-jquery-autocomplete</a> |
+| Lua | 4 | ██▎ | 2.5k | #33 <a href="https://github.com/cldrn/nmap-nse-scripts">cldrn/nmap-nse-scripts</a> |
+| C++ | 3 | █▊ | 2.7k | #17 <a href="https://github.com/Nitrux/maui-shell">Nitrux/maui-shell</a> |
+| QML | 3 | █▊ | 2.4k | #22 <a href="https://github.com/luisbocanegra/plasma-panel-colorizer">luisbocanegra/plasma-panel-colorizer</a> |
+| Java | 3 | █▊ | 1.9k | #44 <a href="https://github.com/ByoxCode/DrawView">ByoxCode/DrawView</a> |
+| CoffeeScript | 2 | █▏ | 2.7k | #15 <a href="https://github.com/sstephenson/eco">sstephenson/eco</a> |
+| Assembly | 2 | █▏ | 2.7k | #11 <a href="https://github.com/nanochess/bootOS">nanochess/bootOS</a> |
+| PHP | 2 | █▏ | 1.3k | #52 <a href="https://github.com/marcosrivasr/Curso-PHP-MySQL">marcosrivasr/Curso-PHP-MySQL</a> |
+| SCSS | 1 | ▋ | 1.3k | #21 <a href="https://github.com/eddiesigner/liebling">eddiesigner/liebling</a> |
+| Swift | 1 | ▋ | 1.1k | #28 <a href="https://github.com/ronaldo-avalos/Maya">ronaldo-avalos/Maya</a> |
+| Go | 1 | ▋ | 704 | #51 <a href="https://github.com/gbrayhan/microservices-go">gbrayhan/microservices-go</a> |
+| Dart | 1 | ▋ | 674 | #53 <a href="https://github.com/andresaraujo/timeago.dart">andresaraujo/timeago.dart</a> |
+| C | 1 | ▋ | 574 | #66 <a href="https://github.com/samboy/MaraDNS">samboy/MaraDNS</a> |
+| Makefile | 1 | ▋ | 571 | #68 <a href="https://github.com/gamaral/rpi-buildroot">gamaral/rpi-buildroot</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central America:</b> 🇧🇿 <a href="./belize.md">Belize</a> · 🇨🇷 <a href="./costa-rica.md">Costa Rica</a> · 🇸🇻 <a href="./el-salvador.md">El Salvador</a> · 🇬🇹 <a href="./guatemala.md">Guatemala</a> · 🇭🇳 <a href="./honduras.md">Honduras</a> · 🇳🇮 <a href="./nicaragua.md">Nicaragua</a> · 🇵🇦 <a href="./panama.md">Panama</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./mayotte.md">← 🇾🇹 Mayotte</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./micronesia.md">🇫🇲 Micronesia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

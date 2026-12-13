@@ -4,19 +4,22 @@
 
 # 🇺🇾 Uruguay
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><a href="../uruguay.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/uruguay.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../uruguay.md">⭐<br>Repositories<br><sub>🟢 100</sub></a> | <a href="../developers/uruguay.md">👥<br>Developers<br><sub>🟡 738</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 86</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **86** | 26 Nov 2026 | <a href="../../data/contributors/UY.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **86** | 50k | 26 Nov 2026 | <a href="../../data/contributors/UY.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daedalus"><b>Darío Clavijo</b></a><br><sub>&#64;daedalus · 395 followers</sub></td>
 <td align="right"><b>7,633</b></td>
 <td align="right">6,880</td>
@@ -33,7 +36,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/dcadenas"><img src="https://avatars.githubusercontent.com/u/18184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcadenas"><b>Daniel Cadenas</b></a><br><sub>&#64;dcadenas · 124 followers</sub></td>
 <td align="right"><b>6,115</b></td>
 <td align="right">3,696</td>
@@ -42,7 +45,7 @@
 <td align="right">318</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/davidmonterocrespo24"><img src="https://avatars.githubusercontent.com/u/47928504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidmonterocrespo24"><b>David Montero Crespo</b></a><br><sub>&#64;davidmonterocrespo24 · 190 followers</sub></td>
 <td align="right"><b>4,407</b></td>
 <td align="right">4,045</td>
@@ -800,6 +803,62 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Felipe Zipitría](https://github.com/fzipi) <sub>&#64;fzipi</sub> | **875** | #4 |
+| 🥈 | [Sebastian](https://github.com/sebastianlujan) <sub>&#64;sebastianlujan</sub> | **674** | #6 |
+| 🥉 | [Darío Clavijo](https://github.com/daedalus) <sub>&#64;daedalus</sub> | **647** | #1 |
+| 4 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **564** | #2 |
+| 5 | [Santiago Mattiauda](https://github.com/santimattius) <sub>&#64;santimattius</sub> | **544** | #8 |
+| 6 | [Ionésio Junior](https://github.com/IonesioJunior) <sub>&#64;IonesioJunior</sub> | **511** | #10 |
+| 7 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **457** | #11 |
+| 8 | [David Montero Crespo](https://github.com/davidmonterocrespo24) <sub>&#64;davidmonterocrespo24</sub> | **268** | #3 |
+| 9 | [Daniel Graña](https://github.com/dangra) <sub>&#64;dangra</sub> | **254** | #17 |
+| 10 | [Ignacio Gutierrez](https://github.com/devnacho) <sub>&#64;devnacho</sub> | **185** | #21 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **1,519** | #2 |
+| 🥈 | [Felipe Zipitría](https://github.com/fzipi) <sub>&#64;fzipi</sub> | **905** | #4 |
+| 🥉 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **645** | #11 |
+| 4 | [Marcelo Forets](https://github.com/mforets) <sub>&#64;mforets</sub> | **126** | #32 |
+| 5 | [Diego Muracciole](https://github.com/diegomura) <sub>&#64;diegomura</sub> | **55** | #22 |
+| 6 | [Daniel Graña](https://github.com/dangra) <sub>&#64;dangra</sub> | **51** | #17 |
+| 7 | [Ionésio Junior](https://github.com/IonesioJunior) <sub>&#64;IonesioJunior</sub> | **46** | #10 |
+| 8 | [Agus Zubiaga](https://github.com/agu-z) <sub>&#64;agu-z</sub> | **36** | #26 |
+| 9 | [Franco Correa](https://github.com/francocorreasosa) <sub>&#64;francocorreasosa</sub> | **22** | #30 |
+| 10 | [Alejandro Revilla](https://github.com/ar) <sub>&#64;ar</sub> | **20** | #20 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Sebastian](https://github.com/sebastianlujan) <sub>&#64;sebastianlujan</sub> | **375** | #6 |
+| 🥈 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **318** | #2 |
+| 🥉 | [Felipe Zipitría](https://github.com/fzipi) <sub>&#64;fzipi</sub> | **190** | #4 |
+| 4 | [Leo Giovanetti](https://github.com/leog) <sub>&#64;leog</sub> | **108** | #16 |
+| 5 | [Santiago Mattiauda](https://github.com/santimattius) <sub>&#64;santimattius</sub> | **84** | #8 |
+| 6 | [Kenneth Belitzky](https://github.com/httpdss) <sub>&#64;httpdss</sub> | **61** | #23 |
+| 7 | [David Montero Crespo](https://github.com/davidmonterocrespo24) <sub>&#64;davidmonterocrespo24</sub> | **54** | #3 |
+| 8 | [Pablo Pazos Gutiérrez](https://github.com/ppazos) <sub>&#64;ppazos</sub> | **41** | #24 |
+| 9 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **23** | #11 |
+| 10 | [Alejandro Revilla](https://github.com/ar) <sub>&#64;ar</sub> | **18** | #20 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -812,7 +871,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./united-states.md">← 🇺🇸 United States</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./uzbekistan.md">🇺🇿 Uzbekistan →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

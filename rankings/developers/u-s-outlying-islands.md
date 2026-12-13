@@ -4,39 +4,42 @@
 
 # 🇺🇲 U.S. Outlying Islands
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><a href="../u-s-outlying-islands.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/u-s-outlying-islands.md">Top Contributors</a></sub>
+| <a href="../u-s-outlying-islands.md">⭐<br>Repositories<br><sub>🟡 8</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 16</sub> | <a href="../contributors/u-s-outlying-islands.md">🔥<br>Contributors<br><sub>🟡 3</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 08 Dec 2026 | <a href="../../data/developers/UM.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **16** | 103 | 08 Dec 2026 | <a href="../../data/developers/UM.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/IiDxmon"><img src="https://avatars.githubusercontent.com/u/134930112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IiDxmon"><b>Isolated Island Demon 𓄋</b></a><br><sub>&#64;IiDxmon</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">1</td>
 <td><sub>Wake Island</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/OgJAkFy8"><img src="https://avatars.githubusercontent.com/u/7261888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OgJAkFy8"><b>Erik JA</b></a><br><sub>&#64;OgJAkFy8</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">9</td>
 <td><sub>Navassa Island</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/BakingLiberteZ"><img src="https://avatars.githubusercontent.com/u/107503362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BakingLiberteZ"><b>LibertéZ Baker</b></a><br><sub>&#64;BakingLiberteZ</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -147,7 +150,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇬🇺 <a href="./guam.md">Guam</a> · 🇰🇮 <a href="./kiribati.md">Kiribati</a> · 🇲🇭 <a href="./marshall-islands.md">Marshall Islands</a> · 🇫🇲 <a href="./micronesia.md">Micronesia</a> · 🇳🇷 <a href="./nauru.md">Nauru</a> · 🇲🇵 <a href="./northern-mariana-islands.md">Northern Mariana Islands</a> · 🇵🇼 <a href="./palau.md">Palau</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./tuvalu.md">← 🇹🇻 Tuvalu</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./u-s-virgin-islands.md">🇻🇮 U.S. Virgin Islands →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,42 @@
 
 # 🇳🇫 Norfolk Island
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-<sub><a href="../norfolk-island.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/norfolk-island.md">Top Contributors</a></sub>
+| <a href="../norfolk-island.md">⭐<br>Repositories<br><sub>🟡 5</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 6</sub> | <a href="../contributors/norfolk-island.md">🔥<br>Contributors<br><sub>🟢 2</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **6** | 07 Dec 2026 | <a href="../../data/developers/NF.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **6** | 6 | 07 Dec 2026 | <a href="../../data/developers/NF.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/mark-ssd"><img src="https://avatars.githubusercontent.com/u/26331077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mark-ssd"><b>Mark SSD</b></a><br><sub>&#64;mark-ssd</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">14</td>
 <td><sub>Norfolk Island</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/FoxerMoxer"><img src="https://avatars.githubusercontent.com/u/86633618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FoxerMoxer"><b>FoxerMoxer</b></a><br><sub>&#64;FoxerMoxer</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>Norfolk Island</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Specularpota"><img src="https://avatars.githubusercontent.com/u/154278206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Specularpota"><b>Specularpota</b></a><br><sub>&#64;Specularpota</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
@@ -77,7 +80,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Australia and New Zealand:</b> 🇦🇺 <a href="./australia.md">Australia</a> · 🇨🇽 <a href="./christmas-island.md">Christmas Island</a> · 🇨🇨 <a href="./cocos-keeling-islands.md">Cocos (Keeling) Islands</a> · 🇳🇿 <a href="./new-zealand.md">New Zealand</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./niue.md">← 🇳🇺 Niue</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./north-korea.md">🇰🇵 North Korea →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

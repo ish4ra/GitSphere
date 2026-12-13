@@ -4,19 +4,22 @@
 
 # 🇧🇳 Brunei
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-<sub><a href="../brunei.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/brunei.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../brunei.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/brunei.md">👥<br>Developers<br><sub>🟡 350</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 82</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **82** | 26 Nov 2026 | <a href="../../data/contributors/BN.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **82** | 19k | 26 Nov 2026 | <a href="../../data/contributors/BN.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/chriswalker-afk"><img src="https://avatars.githubusercontent.com/u/260836996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chriswalker-afk"><b>Christopher Stephen Walker</b></a><br><sub>&#64;chriswalker-afk · 0 followers</sub></td>
 <td align="right"><b>6,710</b></td>
 <td align="right">5,682</td>
@@ -33,7 +36,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/aresople"><img src="https://avatars.githubusercontent.com/u/109403209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aresople"><b>Aresa Naif</b></a><br><sub>&#64;aresople · 1 followers</sub></td>
 <td align="right"><b>4,733</b></td>
 <td align="right">4,733</td>
@@ -42,7 +45,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/greymattercoffeewerks"><img src="https://avatars.githubusercontent.com/u/293407588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/greymattercoffeewerks"><b>Grey Matter Coffee Werks</b></a><br><sub>&#64;greymattercoffeewerks · 1 followers</sub></td>
 <td align="right"><b>2,415</b></td>
 <td align="right">1,697</td>
@@ -764,6 +767,58 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Christopher Stephen Walker](https://github.com/chriswalker-afk) <sub>&#64;chriswalker-afk</sub> | **989** | #1 |
+| 🥈 | [Grey Matter Coffee Werks](https://github.com/greymattercoffeewerks) <sub>&#64;greymattercoffeewerks</sub> | **714** | #3 |
+| 🥉 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **213** | #9 |
+| 4 | [Danial Othman](https://github.com/danialothman) <sub>&#64;danialothman</sub> | **96** | #7 |
+| 5 | [Amirul Menjeni](https://github.com/amirulmenjeni) <sub>&#64;amirulmenjeni</sub> | **58** | #5 |
+| 6 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **58** | #8 |
+| 7 | [Timothy Lim](https://github.com/thewheat) <sub>&#64;thewheat</sub> | **42** | #22 |
+| 8 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **37** | #6 |
+| 9 | [Daniel Ridzwan Bin Mohamad](https://github.com/DannyRidz) <sub>&#64;DannyRidz</sub> | **29** | #4 |
+| 10 | [Arjay Bernardo](https://github.com/yajragit06) <sub>&#64;yajragit06</sub> | **22** | #21 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Prince Alip Robin Clinton (Mohamad Alip…](https://github.com/princealip211-sketch) <sub>&#64;princealip211-sketch</sub> | **15** | #19 |
+| 🥈 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **4** | #6 |
+| 🥉 | [Timothy Lim](https://github.com/thewheat) <sub>&#64;thewheat</sub> | **3** | #22 |
+| 4 | [Hafiz Izzuddin](https://github.com/hfzizz) <sub>&#64;hfzizz</sub> | **2** | #31 |
+| 5 | [Grey Matter Coffee Werks](https://github.com/greymattercoffeewerks) <sub>&#64;greymattercoffeewerks</sub> | **1** | #3 |
+| 6 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **1** | #9 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **27** | #6 |
+| 🥈 | [Amirul Menjeni](https://github.com/amirulmenjeni) <sub>&#64;amirulmenjeni</sub> | **23** | #5 |
+| 🥉 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **21** | #8 |
+| 4 | [Prince Alip Robin Clinton (Mohamad Alip…](https://github.com/princealip211-sketch) <sub>&#64;princealip211-sketch</sub> | **12** | #19 |
+| 5 | [Nathaniel](https://github.com/nathanielcwm) <sub>&#64;nathanielcwm</sub> | **4** | #24 |
+| 6 | [Hazwan Mohaimin](https://github.com/HazwanMohaimin) <sub>&#64;HazwanMohaimin</sub> | **4** | #52 |
+| 7 | [Christopher Stephen Walker](https://github.com/chriswalker-afk) <sub>&#64;chriswalker-afk</sub> | **3** | #1 |
+| 8 | [PenguinMiaou](https://github.com/PenguinMiaou) <sub>&#64;PenguinMiaou</sub> | **3** | #18 |
+| 9 | [Zam HS](https://github.com/zam-hs) <sub>&#64;zam-hs</sub> | **3** | #26 |
+| 10 | [Muhammad Amir Sabrin bin Mohamad Ali](https://github.com/Zylioth) <sub>&#64;Zylioth</sub> | **2** | #11 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -776,7 +831,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South-eastern Asia:</b> 🇰🇭 <a href="./cambodia.md">Cambodia</a> · 🇮🇩 <a href="./indonesia.md">Indonesia</a> · 🇱🇦 <a href="./laos.md">Laos</a> · 🇲🇾 <a href="./malaysia.md">Malaysia</a> · 🇲🇲 <a href="./myanmar-burma.md">Myanmar (Burma)</a> · 🇵🇭 <a href="./philippines.md">Philippines</a> · 🇸🇬 <a href="./singapore.md">Singapore</a> · 🇹🇭 <a href="./thailand.md">Thailand</a> · 🇹🇱 <a href="./timor-leste.md">Timor-Leste</a> · 🇻🇳 <a href="./vietnam.md">Vietnam</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./british-virgin-islands.md">← 🇻🇬 British Virgin Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./bulgaria.md">🇧🇬 Bulgaria →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

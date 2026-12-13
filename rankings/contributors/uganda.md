@@ -4,19 +4,22 @@
 
 # 🇺🇬 Uganda
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><a href="../uganda.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/uganda.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../uganda.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/uganda.md">👥<br>Developers<br><sub>🟡 724</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 90</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **90** | 26 Nov 2026 | <a href="../../data/contributors/UG.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **90** | 42k | 26 Nov 2026 | <a href="../../data/contributors/UG.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>12 Dec 2025</b> to <b>12 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/GaspardKirira"><img src="https://avatars.githubusercontent.com/u/172499022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaspardKirira"><b>G-kirira</b></a><br><sub>&#64;GaspardKirira · 63 followers</sub></td>
 <td align="right"><b>7,141</b></td>
 <td align="right">5,731</td>
@@ -33,7 +36,7 @@
 <td align="right">578</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/PerezChris99"><img src="https://avatars.githubusercontent.com/u/48088622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerezChris99"><b>Perez Chris</b></a><br><sub>&#64;PerezChris99 · 200 followers</sub></td>
 <td align="right"><b>5,369</b></td>
 <td align="right">4,670</td>
@@ -42,7 +45,7 @@
 <td align="right">24</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/MUKE-coder"><img src="https://avatars.githubusercontent.com/u/64189841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MUKE-coder"><b>MUKE JOHNBAPTIST</b></a><br><sub>&#64;MUKE-coder · 321 followers</sub></td>
 <td align="right"><b>4,120</b></td>
 <td align="right">3,563</td>
@@ -836,6 +839,62 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [G-kirira](https://github.com/GaspardKirira) <sub>&#64;GaspardKirira</sub> | **732** | #1 |
+| 🥈 | [Jabar Jeremy](https://github.com/jabahum) <sub>&#64;jabahum</sub> | **658** | #5 |
+| 🥉 | [Perez Chris](https://github.com/PerezChris99) <sub>&#64;PerezChris99</sub> | **620** | #2 |
+| 4 | [Hassan Kibirige](https://github.com/has2k1) <sub>&#64;has2k1</sub> | **526** | #4 |
+| 5 | [Maku Mazakpe](https://github.com/ma-za-kpe) <sub>&#64;ma-za-kpe</sub> | **368** | #8 |
+| 6 | [Hassan Bahati](https://github.com/HassanBahati) <sub>&#64;HassanBahati</sub> | **278** | #16 |
+| 7 | [Wesley Kambale](https://github.com/wkambale) <sub>&#64;wkambale</sub> | **236** | #15 |
+| 8 | [KUBANJA ELIJAH ELDRED](https://github.com/KubanjaElijahEldred) <sub>&#64;KubanjaElijahEldred</sub> | **186** | #14 |
+| 9 | [Absolom Orianga](https://github.com/Absolomjr) <sub>&#64;Absolomjr</sub> | **154** | #17 |
+| 10 | [Shawal Mbalire](https://github.com/shawal-mbalire) <sub>&#64;shawal-mbalire</sub> | **83** | #13 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Jabar Jeremy](https://github.com/jabahum) <sub>&#64;jabahum</sub> | **96** | #5 |
+| 🥈 | [Hassan Bahati](https://github.com/HassanBahati) <sub>&#64;HassanBahati</sub> | **70** | #16 |
+| 🥉 | [Absolom Orianga](https://github.com/Absolomjr) <sub>&#64;Absolomjr</sub> | **67** | #17 |
+| 4 | [Jonathan Bakebwa](https://github.com/codebender828) <sub>&#64;codebender828</sub> | **56** | #40 |
+| 5 | [Perez Chris](https://github.com/PerezChris99) <sub>&#64;PerezChris99</sub> | **43** | #2 |
+| 6 | [Maku Mazakpe](https://github.com/ma-za-kpe) <sub>&#64;ma-za-kpe</sub> | **25** | #8 |
+| 7 | [Franklin Byaruhanga](https://github.com/byaruhaf) <sub>&#64;byaruhaf</sub> | **22** | #48 |
+| 8 | [Hassan Kibirige](https://github.com/has2k1) <sub>&#64;has2k1</sub> | **9** | #4 |
+| 9 | [Byonanebye Arison](https://github.com/Arison99) <sub>&#64;Arison99</sub> | **5** | #26 |
+| 10 | [G-kirira](https://github.com/GaspardKirira) <sub>&#64;GaspardKirira</sub> | **2** | #1 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [G-kirira](https://github.com/GaspardKirira) <sub>&#64;GaspardKirira</sub> | **578** | #1 |
+| 🥈 | [MUKE JOHNBAPTIST](https://github.com/MUKE-coder) <sub>&#64;MUKE-coder</sub> | **493** | #3 |
+| 🥉 | [Wesley Kambale](https://github.com/wkambale) <sub>&#64;wkambale</sub> | **166** | #15 |
+| 4 | [Maku Mazakpe](https://github.com/ma-za-kpe) <sub>&#64;ma-za-kpe</sub> | **158** | #8 |
+| 5 | [Shawal Mbalire](https://github.com/shawal-mbalire) <sub>&#64;shawal-mbalire</sub> | **61** | #13 |
+| 6 | [Hassan Bahati](https://github.com/HassanBahati) <sub>&#64;HassanBahati</sub> | **30** | #16 |
+| 7 | [Perez Chris](https://github.com/PerezChris99) <sub>&#64;PerezChris99</sub> | **24** | #2 |
+| 8 | [Hassan Kibirige](https://github.com/has2k1) <sub>&#64;has2k1</sub> | **24** | #4 |
+| 9 | [Hussein Kizz ★](https://github.com/Hussseinkizz) <sub>&#64;Hussseinkizz</sub> | **22** | #12 |
+| 10 | [Iden](https://github.com/kallyas) <sub>&#64;kallyas</sub> | **16** | #7 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -848,7 +907,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./u-s-virgin-islands.md">← 🇻🇮 U.S. Virgin Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./ukraine.md">🇺🇦 Ukraine →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

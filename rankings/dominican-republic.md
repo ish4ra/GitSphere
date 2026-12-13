@@ -4,39 +4,42 @@
 
 # 🇩🇴 Dominican Republic
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/dominican-republic.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/dominican-republic.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/dominican-republic.md">👥<br>Developers<br><sub>🟡 869</sub></a> | <a href="./contributors/dominican-republic.md">🔥<br>Contributors<br><sub>🟡 138</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/DO.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 20k | C# | 10 Dec 2026 | <a href="../data/DO.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/KevRojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevRojo/Dulus"><b>KevRojo/Dulus</b></a><br><sub>Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Rou…</sub></td>
 <td align="right"><b>2,389</b></td>
 <td align="right">20</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/adonismendozaperez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adonismendozaperez/33-js-conceptos"><b>adonismendozaperez/33-js-conceptos</b></a><br><sub>📜 33 Conceptos que todo desarrollador de JavaScript debería saber.</sub></td>
 <td align="right"><b>1,449</b></td>
 <td align="right">347</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/javisperez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javisperez/tailwindcolorshades"><b>javisperez/tailwindcolorshades</b></a><br><sub>Color shades generator for TailwindCSS - https://javisperez.github.io/tailwindcolorshades</sub></td>
 <td align="right"><b>765</b></td>
 <td align="right">59</td>
@@ -724,6 +727,41 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>25 languages</b> — led by C# (29 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| C# | 29 | ████████ | 4.4k | #6 <a href="https://github.com/juliourena/SharpNoPSExec">juliourena/SharpNoPSExec</a> |
+| JavaScript | 16 | ████▍ | 3.7k | #2 <a href="https://github.com/adonismendozaperez/33-js-conceptos">adonismendozaperez/33-js-conceptos</a> |
+| Python | 9 | ██▌ | 4.0k | #1 <a href="https://github.com/KevRojo/Dulus">KevRojo/Dulus</a> |
+| TypeScript | 9 | ██▌ | 2.0k | #4 <a href="https://github.com/crewdevio/Trex">crewdevio/Trex</a> |
+| Vue | 5 | █▍ | 1.0k | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
+| Go | 3 | ▉ | 911 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |
+| PHP | 3 | ▉ | 736 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
+| Shell | 3 | ▉ | 712 | #12 <a href="https://github.com/edwin170/downr1n">edwin170/downr1n</a> |
+| HTML | 3 | ▉ | 455 | #11 <a href="https://github.com/sgermosen/DocumentosUniversitarios">sgermosen/DocumentosUniversitarios</a> |
+| Lua | 2 | ▌ | 302 | #31 <a href="https://github.com/piXelicidio/locas-ants">piXelicidio/locas-ants</a> |
+| C++ | 2 | ▌ | 188 | #52 <a href="https://github.com/lab-cosmo/sphericart">lab-cosmo/sphericart</a> |
+| No language detected | 2 | ▌ | 169 | #37 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
+| Java | 2 | ▌ | 139 | #54 <a href="https://github.com/sgermosen/Spacegame">sgermosen/Spacegame</a> |
+| PowerShell | 1 | ▎ | 183 | #28 <a href="https://github.com/juliourena/plaintext">juliourena/plaintext</a> |
+| Objective-C | 1 | ▎ | 162 | #32 <a href="https://github.com/gbaldera/ShoppingCartExample">gbaldera/ShoppingCartExample</a> |
+| Batchfile | 1 | ▎ | 149 | #33 <a href="https://github.com/juliourena/CursoIntroHacking">juliourena/CursoIntroHacking</a> |
+| Dart | 1 | ▎ | 125 | #41 <a href="https://github.com/Gr3gorywolf/Yamata-launcher">Gr3gorywolf/Yamata-launcher</a> |
+| Dockerfile | 1 | ▎ | 111 | #44 <a href="https://github.com/iterativo-git/dockerdoo">iterativo-git/dockerdoo</a> |
+| Elixir | 1 | ▎ | 95 | #57 <a href="https://github.com/elixirprogrammer/InstagramClonePETAL">elixirprogrammer/InstagramClonePETAL</a> |
+| MQL5 | 1 | ▎ | 86 | #60 <a href="https://github.com/carlosrod723/MQL5-Trading-Bot">carlosrod723/MQL5-Trading-Bot</a> |
+| VBA | 1 | ▎ | 84 | #63 <a href="https://github.com/ws-garcia/VBA-CSV-interface">ws-garcia/VBA-CSV-interface</a> |
+| Kotlin | 1 | ▎ | 74 | #71 <a href="https://github.com/Animetailapp/AniTail">Animetailapp/AniTail</a> |
+| Assembly | 1 | ▎ | 72 | #73 <a href="https://github.com/sgermosen/PocketDex">sgermosen/PocketDex</a> |
+| MAXScript | 1 | ▎ | 65 | #82 <a href="https://github.com/piXelicidio/pxMaxScript">piXelicidio/pxMaxScript</a> |
+| Clojure | 1 | ▎ | 48 | #89 <a href="https://github.com/eduardoejp/clj-orient">eduardoejp/clj-orient</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +774,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./dominica.md">← 🇩🇲 Dominica</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./dr-congo.md">🇨🇩 DR Congo →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

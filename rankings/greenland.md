@@ -4,41 +4,44 @@
 
 # 🇬🇱 Greenland
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/greenland.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/greenland.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/greenland.md">👥<br>Developers<br><sub>🟡 172</sub></a> | <a href="./contributors/greenland.md">🔥<br>Contributors<br><sub>🟡 49</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GL.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 3.4k | C# | 10 Dec 2026 | <a href="../data/GL.json">JSON</a> |
 
 > **Not yet re-verified.** 18 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Jiiks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jiiks/BetterDiscordApp"><b>Jiiks/BetterDiscordApp</b></a> <sub>archived</sub><br><sub>Better Discord App enhances Discord desktop app with new features.</sub></td>
 <td align="right"><b>1,265</b></td>
 <td align="right">697</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Naxela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naxela/The_Lightmapper"><b>Naxela/The&#95;Lightmapper</b></a><br><sub>Fast and easy baked GI Lightmaps for Blender and Cycles</sub></td>
 <td align="right"><b>827</b></td>
 <td align="right">67</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/MicroPythonOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MicroPythonOS/MicroPythonOS"><b>MicroPythonOS/MicroPythonOS</b></a><br><sub>A complete operating system for microcontrollers like the ESP32, inspired by Android and iOS.</sub></td>
 <td align="right"><b>791</b></td>
 <td align="right">102</td>
@@ -726,6 +729,34 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>18 languages</b> — led by No language detected (27 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 27 | ████████ | 32 | #16 <a href="https://github.com/Naxela/Armory_Digest">Naxela/Armory&#95;Digest</a> |
+| JavaScript | 10 | ███ | 1.4k | #1 <a href="https://github.com/Jiiks/BetterDiscordApp">Jiiks/BetterDiscordApp</a> |
+| Python | 10 | ███ | 943 | #2 <a href="https://github.com/Naxela/The_Lightmapper">Naxela/The&#95;Lightmapper</a> |
+| C# | 10 | ███ | 100 | #6 <a href="https://github.com/Jiiks/asar.net">Jiiks/asar.net</a> |
+| HTML | 7 | ██▏ | 14 | #22 <a href="https://github.com/pragmaticpapers/pragmaticpapers.github.io">pragmaticpapers/pragmaticpapers.github.…</a> |
+| C++ | 6 | █▊ | 10 | #25 <a href="https://github.com/WingWR/A-ZeldaGame-Based-On-Awaken">WingWR/A-ZeldaGame-Based-On-Awaken</a> |
+| R | 6 | █▊ | 4 | #29 <a href="https://github.com/johan-ejstrud/buffersam">johan-ejstrud/buffersam</a> |
+| TypeScript | 4 | █▏ | 40 | #7 <a href="https://github.com/aantoooon/TorusWallet">aantoooon/TorusWallet</a> |
+| Java | 4 | █▏ | 4 | #42 <a href="https://github.com/Sniperkaos/SFIllegalActivities">Sniperkaos/SFIllegalActivities</a> |
+| C | 3 | ▉ | 792 | #3 <a href="https://github.com/MicroPythonOS/MicroPythonOS">MicroPythonOS/MicroPythonOS</a> |
+| CSS | 3 | ▉ | 4 | #30 <a href="https://github.com/Jiiks/ExampleRepository">Jiiks/ExampleRepository</a> |
+| PHP | 2 | ▋ | 18 | #15 <a href="https://github.com/pierreminik/lisa-templates">pierreminik/lisa-templates</a> |
+| Vue | 2 | ▋ | 4 | #34 <a href="https://github.com/taylor-dao/taylor-protocol">taylor-dao/taylor-protocol</a> |
+| Shell | 2 | ▋ | 1 | #72 <a href="https://github.com/turtle2206/DNS-Response-Test">turtle2206/DNS-Response-Test</a> |
+| TeX | 1 | ▎ | 64 | #4 <a href="https://github.com/Nelson-Cheung/latex-book-template">Nelson-Cheung/latex-book-template</a> |
+| Solidity | 1 | ▎ | 2 | #40 <a href="https://github.com/piaere/ETHDenver-solidity-bootcamp">piaere/ETHDenver-solidity-bootcamp</a> |
+| Swift | 1 | ▎ | 1 | #63 <a href="https://github.com/masalaempire/OnTimely">masalaempire/OnTimely</a> |
+| Lua | 1 | ▎ | 0 | #98 <a href="https://github.com/dumbestdevalive/Idle-Emotes">dumbestdevalive/Idle-Emotes</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern America:</b> 🇧🇲 <a href="./bermuda.md">Bermuda</a> · 🇨🇦 <a href="./canada.md">Canada</a> · 🇵🇲 <a href="./st-pierre-miquelon.md">St. Pierre &amp; Miquelon</a> · 🇺🇸 <a href="./united-states.md">United States</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./greece.md">← 🇬🇷 Greece</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./grenada.md">🇬🇩 Grenada →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

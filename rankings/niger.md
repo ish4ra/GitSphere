@@ -4,39 +4,42 @@
 
 # 🇳🇪 Niger
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/niger.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/niger.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/niger.md">👥<br>Developers<br><sub>🟡 504</sub></a> | <a href="./contributors/niger.md">🔥<br>Contributors<br><sub>🟡 106</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/NE.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 450 | Python | 13 Dec 2026 | <a href="../data/NE.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/kodjodevf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kodjodevf/d4rt"><b>kodjodevf/d4rt</b></a><br><sub>An interpreter and runtime for the Dart language</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">10</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/dpnspn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dpnspn/aiomax"><b>dpnspn/aiomax</b></a> <sub>archived</sub><br><sub>Asynchronous framework for Max Bot API</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">20</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/ab3masta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ab3masta/oppo_color_os_launcher"><b>ab3masta/oppo&#95;color&#95;os&#95;launcher</b></a><br><sub>📱🎨 A customizable launcher for Oppo devices, featuring advanced search and gesture controls.</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">8</td>
@@ -724,6 +727,33 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>17 languages</b> — led by No language detected (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 17 | ████████ | 22 | #33 <a href="https://github.com/atomic-stealer/discord-token-stealing-ebook">atomic-stealer/discord-token-stealing-e…</a> |
+| Python | 15 | ███████ | 68 | #2 <a href="https://github.com/dpnspn/aiomax">dpnspn/aiomax</a> |
+| HTML | 10 | ████▊ | 33 | #9 <a href="https://github.com/Richouf95/QueryIQ">Richouf95/QueryIQ</a> |
+| TypeScript | 9 | ████▎ | 36 | #10 <a href="https://github.com/mangayomi/mangayomi-sync">mangayomi/mangayomi-sync</a> |
+| Dart | 8 | ███▊ | 143 | #1 <a href="https://github.com/kodjodevf/d4rt">kodjodevf/d4rt</a> |
+| PHP | 8 | ███▊ | 56 | #4 <a href="https://github.com/petrozavodsky/ImageProxy">petrozavodsky/ImageProxy</a> |
+| JavaScript | 8 | ███▊ | 15 | #25 <a href="https://github.com/Yacoubou-seidou/LeaderBoard">Yacoubou-seidou/LeaderBoard</a> |
+| Java | 5 | ██▍ | 10 | #18 <a href="https://github.com/sn115426/nclient">sn115426/nclient</a> |
+| C# | 4 | █▉ | 22 | #7 <a href="https://github.com/Giganiggua23/DiplomMultiplayerServers">Giganiggua23/DiplomMultiplayerServers</a> |
+| Jupyter Notebook | 4 | █▉ | 12 | #15 <a href="https://github.com/FadelMamar/wildetect">FadelMamar/wildetect</a> |
+| C | 4 | █▉ | 11 | #17 <a href="https://github.com/HamaBarhamou/alx-low_level_programming">HamaBarhamou/alx-low&#95;level&#95;programming</a> |
+| C++ | 2 | █ | 3 | #41 <a href="https://github.com/Imrana-Moustapha/stock">Imrana-Moustapha/stock</a> |
+| CSS | 2 | █ | 2 | #56 <a href="https://github.com/abbuss11/TODO">abbuss11/TODO</a> |
+| Makefile | 1 | ▌ | 14 | #6 <a href="https://github.com/feyroozecode/dabara_lang_project">feyroozecode/dabara&#95;lang&#95;project</a> |
+| Go | 1 | ▌ | 1 | #75 <a href="https://github.com/cubenet-me/cubenet-cms-oss">cubenet-me/cubenet-cms-oss</a> |
+| Julia | 1 | ▌ | 1 | #87 <a href="https://github.com/ibradam/Voronoi.jl">ibradam/Voronoi.jl</a> |
+| Kotlin | 1 | ▌ | 1 | #61 <a href="https://github.com/abdoulrazak151/Abinci-tracker-1">abdoulrazak151/Abinci-tracker-1</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +766,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./nicaragua.md">← 🇳🇮 Nicaragua</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./nigeria.md">🇳🇬 Nigeria →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

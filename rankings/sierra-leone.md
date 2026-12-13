@@ -4,39 +4,42 @@
 
 # 🇸🇱 Sierra Leone
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/sierra-leone.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/sierra-leone.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/sierra-leone.md">👥<br>Developers<br><sub>🟡 821</sub></a> | <a href="./contributors/sierra-leone.md">🔥<br>Contributors<br><sub>🟡 124</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/SL.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 422 | HTML | 11 Dec 2026 | <a href="../data/SL.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/gokoururi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokoururi/homepage"><b>gokoururi/homepage</b></a><br><sub>Cute girls doing cute things (on my homepage)</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">45</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/aempirei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aempirei/Soundcard-RFID"><b>aempirei/Soundcard-RFID</b></a><br><sub>Soundcard RFID decoder for 125KHZ HID cards.</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">11</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/samuelmoiwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samuelmoiwa/Awesome-books-ES6"><b>samuelmoiwa/Awesome-books-ES6</b></a><br><sub>This is a book web app that allows users to add and display a list of books using HTML, JavaScript, and CSS. The app va…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
@@ -724,6 +727,34 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>18 languages</b> — led by No language detected (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 17 | ████████ | 26 | #17 <a href="https://github.com/Judah40/Judah40">Judah40/Judah40</a> |
+| HTML | 16 | ███████▌ | 52 | #5 <a href="https://github.com/AmaduKamara/leaderboard-app">AmaduKamara/leaderboard-app</a> |
+| JavaScript | 15 | ███████ | 59 | #3 <a href="https://github.com/samuelmoiwa/Awesome-books-ES6">samuelmoiwa/Awesome-books-ES6</a> |
+| TypeScript | 12 | █████▋ | 24 | #15 <a href="https://github.com/Walon-Foundation/blast">Walon-Foundation/blast</a> |
+| Python | 11 | █████▏ | 25 | #10 <a href="https://github.com/micheal-tucker/PROG-103_FINAL_PROJECT_PRINCIPLE-OF-STRUCTURED-PROGRAMMING">micheal-tucker/PROG-103&#95;FINAL&#95;PROJECT&#95;P…</a> |
+| CSS | 6 | ██▉ | 143 | #1 <a href="https://github.com/gokoururi/homepage">gokoururi/homepage</a> |
+| Jupyter Notebook | 4 | █▉ | 17 | #6 <a href="https://github.com/eponkratova/data_envelopment_analysis">eponkratova/data&#95;envelopment&#95;analysis</a> |
+| C | 3 | █▍ | 30 | #2 <a href="https://github.com/aempirei/Soundcard-RFID">aempirei/Soundcard-RFID</a> |
+| Java | 3 | █▍ | 9 | #14 <a href="https://github.com/Mevizcode/Authentication-Authorization-Workflow-with-Spring-Boot">Mevizcode/Authentication-Authorization-…</a> |
+| Erlang | 2 | █ | 17 | #4 <a href="https://github.com/monimesl/pulserl">monimesl/pulserl</a> |
+| Go | 2 | █ | 8 | #11 <a href="https://github.com/mkk2026/agentreg">mkk2026/agentreg</a> |
+| Dart | 2 | █ | 3 | #38 <a href="https://github.com/bnjox/selah">bnjox/selah</a> |
+| Shell | 2 | █ | 3 | #60 <a href="https://github.com/TheLoneWulf-WA/screenshot-clip">TheLoneWulf-WA/screenshot-clip</a> |
+| Svelte | 1 | ▌ | 2 | #26 <a href="https://github.com/christex-foundation/pipeline">christex-foundation/pipeline</a> |
+| C# | 1 | ▌ | 1 | #94 <a href="https://github.com/coderPseudoCode/TextToWav">coderPseudoCode/TextToWav</a> |
+| C++ | 1 | ▌ | 1 | #74 <a href="https://github.com/abdulkargbo/Telecom-management-system-">abdulkargbo/Telecom-management-system-</a> |
+| Kotlin | 1 | ▌ | 1 | #87 <a href="https://github.com/bbindi/Tsk.R-Procrastinateless">bbindi/Tsk.R-Procrastinateless</a> |
+| TeX | 1 | ▌ | 1 | #100 <a href="https://github.com/EcoTraces/EcoTrace-Intelligent-Electronic-Waste-Recovery-and-Circular-Economy-Management-System">EcoTraces/EcoTrace-Intelligent-Electron…</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +767,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./seychelles.md">← 🇸🇨 Seychelles</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./singapore.md">🇸🇬 Singapore →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

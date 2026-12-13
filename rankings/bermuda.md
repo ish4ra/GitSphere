@@ -4,39 +4,42 @@
 
 # 🇧🇲 Bermuda
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/bermuda.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/bermuda.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/bermuda.md">👥<br>Developers<br><sub>🟢 275</sub></a> | <a href="./contributors/bermuda.md">🔥<br>Contributors<br><sub>🟡 78</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BM.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 7.4k | Python | 10 Dec 2026 | <a href="../data/BM.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/OwshenNetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OwshenNetwork/owshen"><b>OwshenNetwork/owshen</b></a><br><sub>The Deep Sea</sub></td>
 <td align="right"><b>1,996</b></td>
 <td align="right">98</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/Pi-hole-for-Android"><b>DesktopECHO/Pi-hole-for-Android</b></a><br><sub>Pi-hole/Unbound Raspbian APK Installer for Android 5.0+ devices (requires root)</sub></td>
 <td align="right"><b>676</b></td>
 <td align="right">60</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/OwshenNetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OwshenNetwork/genesis"><b>OwshenNetwork/genesis</b></a><br><sub>Owshen rewards and airdrops</sub></td>
 <td align="right"><b>664</b></td>
 <td align="right">308</td>
@@ -724,6 +727,43 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>27 languages</b> — led by Python (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 19 | ████████ | 292 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
+| No language detected | 16 | ██████▊ | 779 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
+| HTML | 8 | ███▍ | 76 | #25 <a href="https://github.com/OwshenNetwork/OwshenNetwork.github.io">OwshenNetwork/OwshenNetwork.github.io</a> |
+| C# | 7 | ███ | 169 | #16 <a href="https://github.com/augustoproiete/EmptyLicensesLicx">augustoproiete/EmptyLicensesLicx</a> |
+| Shell | 6 | ██▌ | 960 | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
+| JavaScript | 5 | ██▏ | 8 | #48 <a href="https://github.com/cj13579/wedding-site">cj13579/wedding-site</a> |
+| Batchfile | 4 | █▋ | 1.1k | #5 <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1">DesktopECHO/Pi-Hole-for-WSL1</a> |
+| Ruby | 3 | █▎ | 525 | #6 <a href="https://github.com/raggi/async_sinatra">raggi/async&#95;sinatra</a> |
+| Java | 3 | █▎ | 339 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |
+| C++ | 3 | █▎ | 249 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |
+| R | 3 | █▎ | 108 | #14 <a href="https://github.com/nvelden/geneviewer">nvelden/geneviewer</a> |
+| Rust | 2 | ▉ | 2.0k | #1 <a href="https://github.com/OwshenNetwork/owshen">OwshenNetwork/owshen</a> |
+| C | 2 | ▉ | 551 | #4 <a href="https://github.com/404name/winter">404name/winter</a> |
+| Svelte | 2 | ▉ | 78 | #21 <a href="https://github.com/colinbate/svelte-ts-tailwind-template">colinbate/svelte-ts-tailwind-template</a> |
+| Go | 2 | ▉ | 13 | #38 <a href="https://github.com/resolutionlife/terraform-provider-looker">resolutionlife/terraform-provider-looker</a> |
+| CSS | 2 | ▉ | 3 | #58 <a href="https://github.com/dbactual/thomaspaine-www">dbactual/thomaspaine-www</a> |
+| TypeScript | 2 | ▉ | 3 | #56 <a href="https://github.com/Coder-God2901/TriVeda">Coder-God2901/TriVeda</a> |
+| PHP | 2 | ▉ | 2 | #70 <a href="https://github.com/dotbm/WooCommerce-FirstAtlantic">dotbm/WooCommerce-FirstAtlantic</a> |
+| Squirrel | 1 | ▍ | 80 | #18 <a href="https://github.com/Tsuey/L4D2-Community-Update">Tsuey/L4D2-Community-Update</a> |
+| Swift | 1 | ▍ | 40 | #24 <a href="https://github.com/gabriel-jones/iOS-Animated-Waveform-in-Swift">gabriel-jones/iOS-Animated-Waveform-in-…</a> |
+| GLSL | 1 | ▍ | 19 | #29 <a href="https://github.com/littleblack111/dotfiles">littleblack111/dotfiles</a> |
+| Solidity | 1 | ▍ | 4 | #44 <a href="https://github.com/T-REX-Network/ONCHAINID">T-REX-Network/ONCHAINID</a> |
+| Dart | 1 | ▍ | 3 | #49 <a href="https://github.com/GO-p-max/Digital-Library-Project-">GO-p-max/Digital-Library-Project-</a> |
+| Smarty | 1 | ▍ | 3 | #51 <a href="https://github.com/kolvin/kubernetes-homelab">kolvin/kubernetes-homelab</a> |
+| Jupyter Notebook | 1 | ▍ | 1 | #82 <a href="https://github.com/cod3-jr/VAERS_COVID-19_Analysis">cod3-jr/VAERS&#95;COVID-19&#95;Analysis</a> |
+| Lua | 1 | ▍ | 1 | #80 <a href="https://github.com/BlizzardBermuda/nvim-workspace-manager">BlizzardBermuda/nvim-workspace-manager</a> |
+| Vue | 1 | ▍ | 1 | #69 <a href="https://github.com/DenisPitcher/verify.gov.bm">DenisPitcher/verify.gov.bm</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +776,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern America:</b> 🇨🇦 <a href="./canada.md">Canada</a> · 🇬🇱 <a href="./greenland.md">Greenland</a> · 🇵🇲 <a href="./st-pierre-miquelon.md">St. Pierre &amp; Miquelon</a> · 🇺🇸 <a href="./united-states.md">United States</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./benin.md">← 🇧🇯 Benin</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./bhutan.md">🇧🇹 Bhutan →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,42 @@
 
 # 🇮🇹 Italy
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/italy.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/italy.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/italy.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/italy.md">🔥<br>Contributors<br><sub>🟡 161</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 12 Dec 2026 | <a href="../data/IT.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 925k | Python | 12 Dec 2026 | <a href="../data/IT.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/FiloSottile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FiloSottile/mkcert"><b>FiloSottile/mkcert</b></a><br><sub>A simple zero-config tool to make locally trusted development certificates with any names you&#39;d like.</sub></td>
 <td align="right"><b>60,109</b></td>
 <td align="right">3,195</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/sickn33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sickn33/agentic-awesome-skills"><b>sickn33/agentic-awesome-skills</b></a><br><sub>3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, a…</sub></td>
 <td align="right"><b>51,409</b></td>
 <td align="right">7,490</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/mudler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mudler/LocalAI"><b>mudler/LocalAI</b></a><br><sub>LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU requi…</sub></td>
 <td align="right"><b>50,840</b></td>
 <td align="right">4,688</td>
@@ -724,6 +727,43 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>27 languages</b> — led by Python (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 16 | ████████ | 167k | #2 <a href="https://github.com/sickn33/agentic-awesome-skills">sickn33/agentic-awesome-skills</a> |
+| Go | 8 | ████ | 174k | #1 <a href="https://github.com/FiloSottile/mkcert">FiloSottile/mkcert</a> |
+| C | 8 | ████ | 73k | #9 <a href="https://github.com/antirez/ds4">antirez/ds4</a> |
+| No language detected | 8 | ████ | 68k | #6 <a href="https://github.com/alexpate/awesome-design-systems">alexpate/awesome-design-systems</a> |
+| JavaScript | 8 | ████ | 56k | #17 <a href="https://github.com/cubiq/iscroll">cubiq/iscroll</a> |
+| Swift | 8 | ████ | 36k | #35 <a href="https://github.com/malcommac/SwiftDate">malcommac/SwiftDate</a> |
+| TypeScript | 7 | ███▌ | 59k | #10 <a href="https://github.com/refactoringhq/tolaria">refactoringhq/tolaria</a> |
+| Java | 6 | ███ | 32k | #23 <a href="https://github.com/niedev/RTranslator">niedev/RTranslator</a> |
+| C++ | 4 | ██ | 34k | #14 <a href="https://github.com/skypjack/entt">skypjack/entt</a> |
+| Jupyter Notebook | 3 | █▌ | 24k | #12 <a href="https://github.com/virgili0/Virgilio">virgili0/Virgilio</a> |
+| Shell | 3 | █▌ | 21k | #19 <a href="https://github.com/edoardottt/awesome-hacker-search-engines">edoardottt/awesome-hacker-search-engines</a> |
+| Rust | 2 | █ | 47k | #4 <a href="https://github.com/GyulyVGC/sniffnet">GyulyVGC/sniffnet</a> |
+| Ruby | 2 | █ | 30k | #7 <a href="https://github.com/matteocrippa/awesome-swift">matteocrippa/awesome-swift</a> |
+| Objective-C | 2 | █ | 11k | #39 <a href="https://github.com/johnno1962/injectionforxcode">johnno1962/injectionforxcode</a> |
+| PHP | 2 | █ | 8.5k | #57 <a href="https://github.com/Ocramius/ProxyManager">Ocramius/ProxyManager</a> |
+| C# | 2 | █ | 7.4k | #80 <a href="https://github.com/ZiggyCreatures/FusionCache">ZiggyCreatures/FusionCache</a> |
+| QML | 1 | ▌ | 27k | #5 <a href="https://github.com/Swordfish90/cool-retro-term">Swordfish90/cool-retro-term</a> |
+| SCSS | 1 | ▌ | 8.6k | #28 <a href="https://github.com/miniMAC/magic">miniMAC/magic</a> |
+| Pascal | 1 | ▌ | 8.3k | #30 <a href="https://github.com/peazip/PeaZip">peazip/PeaZip</a> |
+| Lua | 1 | ▌ | 6.5k | #40 <a href="https://github.com/rebelot/kanagawa.nvim">rebelot/kanagawa.nvim</a> |
+| OCaml | 1 | ▌ | 6.0k | #44 <a href="https://github.com/astrada/google-drive-ocamlfuse">astrada/google-drive-ocamlfuse</a> |
+| Kotlin | 1 | ▌ | 4.6k | #64 <a href="https://github.com/Swordfish90/Lemuroid">Swordfish90/Lemuroid</a> |
+| Dart | 1 | ▌ | 3.8k | #82 <a href="https://github.com/pichillilorenzo/flutter_inappwebview">pichillilorenzo/flutter&#95;inappwebview</a> |
+| CSS | 1 | ▌ | 3.7k | #84 <a href="https://github.com/FrancescoXX/free-Web3-resources">FrancescoXX/free-Web3-resources</a> |
+| Vue | 1 | ▌ | 3.6k | #86 <a href="https://github.com/mauricius/vue-draggable-resizable">mauricius/vue-draggable-resizable</a> |
+| CoffeeScript | 1 | ▌ | 3.5k | #88 <a href="https://github.com/jnordberg/wintersmith">jnordberg/wintersmith</a> |
+| Perl | 1 | ▌ | 3.3k | #95 <a href="https://github.com/GuidoBartoli/sherloq">GuidoBartoli/sherloq</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +776,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./israel.md">← 🇮🇱 Israel</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./jamaica.md">🇯🇲 Jamaica →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

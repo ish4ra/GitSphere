@@ -4,39 +4,42 @@
 
 # 🇲🇼 Malawi
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/malawi.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/malawi.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/malawi.md">👥<br>Developers<br><sub>🟡 585</sub></a> | <a href="./contributors/malawi.md">🔥<br>Contributors<br><sub>🟡 145</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/MW.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 1.1k | Python | 11 Dec 2026 | <a href="../data/MW.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/ngomile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngomile/anigrab"><b>ngomile/anigrab</b></a><br><sub>Anime downloader that is fast and efficient</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">24</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/creditdatamw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creditdatamw/zerocell"><b>creditdatamw/zerocell</b></a><br><sub>Simple, efficient Excel to POJO library for Java</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">26</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/zikani03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zikani03/groupby"><b>zikani03/groupby</b></a><br><sub>Group files into directories by year, month or day created</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">2</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by Python (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 23 | ████████ | 234 | #4 <a href="https://github.com/JimmyXtesla/BILN">JimmyXtesla/BILN</a> |
+| JavaScript | 14 | ████▉ | 217 | #1 <a href="https://github.com/ngomile/anigrab">ngomile/anigrab</a> |
+| TypeScript | 9 | ███▏ | 131 | #6 <a href="https://github.com/jonace-mpelule/the-express-boilerplate">jonace-mpelule/the-express-boilerplate</a> |
+| No language detected | 9 | ███▏ | 88 | #7 <a href="https://github.com/BenedictZuze/FL_Studio_2026_Unlocked">BenedictZuze/FL&#95;Studio&#95;2026&#95;Unlocked</a> |
+| Dart | 8 | ██▊ | 49 | #14 <a href="https://github.com/doreanbyte/katswiri">doreanbyte/katswiri</a> |
+| Go | 6 | ██▏ | 106 | #3 <a href="https://github.com/zikani03/groupby">zikani03/groupby</a> |
+| HTML | 6 | ██▏ | 41 | #18 <a href="https://github.com/Cyber-prince-k/queue-management-system">Cyber-prince-k/queue-management-system</a> |
+| PHP | 4 | █▍ | 24 | #24 <a href="https://github.com/lawreay/fastphunzira">lawreay/fastphunzira</a> |
+| Jupyter Notebook | 4 | █▍ | 13 | #63 <a href="https://github.com/Victor-M16/TransactionAnalysisDemo">Victor-M16/TransactionAnalysisDemo</a> |
+| Java | 3 | █ | 117 | #2 <a href="https://github.com/creditdatamw/zerocell">creditdatamw/zerocell</a> |
+| C# | 2 | ▊ | 15 | #19 <a href="https://github.com/Kakoko/MovieManagementDemoCQRS">Kakoko/MovieManagementDemoCQRS</a> |
+| Vue | 2 | ▊ | 7 | #55 <a href="https://github.com/KellsWorks/vue-doc-exporter">KellsWorks/vue-doc-exporter</a> |
+| Kotlin | 2 | ▊ | 6 | #69 <a href="https://github.com/MCHIHANA/DHIS2-iCHIS-CUSTOMIZED-APPLICATION">MCHIHANA/DHIS2-iCHIS-CUSTOMIZED-APPLICA…</a> |
+| Rust | 1 | ▍ | 57 | #5 <a href="https://github.com/Iankulani/2020_Malawi_Fresh_Presidential_Election">Iankulani/2020&#95;Malawi&#95;Fresh&#95;Presidentia…</a> |
+| C++ | 1 | ▍ | 22 | #13 <a href="https://github.com/StevenKamwaza/weather-staion-iot">StevenKamwaza/weather-staion-iot</a> |
+| CSS | 1 | ▍ | 6 | #41 <a href="https://github.com/saulchelewani/scss-color-palette">saulchelewani/scss-color-palette</a> |
+| SystemVerilog | 1 | ▍ | 4 | #57 <a href="https://github.com/arthurnamz/Image-Accellerator">arthurnamz/Image-Accellerator</a> |
+| C | 1 | ▍ | 3 | #89 <a href="https://github.com/Kimberley-saka/simple_shell">Kimberley-saka/simple&#95;shell</a> |
+| Makefile | 1 | ▍ | 3 | #100 <a href="https://github.com/twareeq/dmi_univeristy">twareeq/dmi&#95;univeristy</a> |
+| R | 1 | ▍ | 3 | #68 <a href="https://github.com/M-Gwaza/OpenMRS-to-OHDSI">M-Gwaza/OpenMRS-to-OHDSI</a> |
+| Ruby | 1 | ▍ | 3 | #90 <a href="https://github.com/kondwa/visitus">kondwa/visitus</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./madagascar.md">← 🇲🇬 Madagascar</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./malaysia.md">🇲🇾 Malaysia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

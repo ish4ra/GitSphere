@@ -4,39 +4,42 @@
 
 # 🇵🇦 Panama
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/panama.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/panama.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br>Developers<br><sub>🟡 523</sub></a> | <a href="./contributors/panama.md">🔥<br>Contributors<br><sub>🟡 110</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/PA.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 11k | JavaScript | 10 Dec 2026 | <a href="../data/PA.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/vAPI-Network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vAPI-Network/vapi-network"><b>vAPI-Network/vapi-network</b></a><br><sub>Buyer-controlled client for x402 API payments in USDC on Base.</sub></td>
 <td align="right"><b>6,470</b></td>
 <td align="right">239</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/migueesc123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/migueesc123/PowerBIRESTAPI"><b>migueesc123/PowerBIRESTAPI</b></a><br><sub>A Microsoft Power BI Data Connector or Power Query Connector for the Power BI REST API</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">85</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/calvinfroedge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calvinfroedge/codeigniter-payments"><b>calvinfroedge/codeigniter-payments</b></a><br><sub>Spark for Uniform Payments in CodeIgniter, based on PHP-Payments. Supports 12+ payment gateways.</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">66</td>
@@ -724,6 +727,43 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>27 languages</b> — led by JavaScript (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 19 | ████████ | 823 | #5 <a href="https://github.com/ahmedrangel/instagram-media-scraper">ahmedrangel/instagram-media-scraper</a> |
+| Python | 15 | ██████▍ | 286 | #17 <a href="https://github.com/muniter/halinuxcompanion">muniter/halinuxcompanion</a> |
+| TypeScript | 14 | █████▉ | 7.0k | #1 <a href="https://github.com/vAPI-Network/vapi-network">vAPI-Network/vapi-network</a> |
+| No language detected | 10 | ████▎ | 596 | #2 <a href="https://github.com/migueesc123/PowerBIRESTAPI">migueesc123/PowerBIRESTAPI</a> |
+| PHP | 6 | ██▌ | 513 | #3 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |
+| C | 4 | █▋ | 225 | #8 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
+| Java | 4 | █▋ | 122 | #27 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
+| HTML | 3 | █▎ | 18 | #75 <a href="https://github.com/jasoncai0/textbook-courseware">jasoncai0/textbook-courseware</a> |
+| Swift | 2 | ▉ | 353 | #4 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
+| Rust | 2 | ▉ | 97 | #23 <a href="https://github.com/juanra/audiobook-forge">juanra/audiobook-forge</a> |
+| GDScript | 2 | ▉ | 53 | #33 <a href="https://github.com/ericdsw/bullet_spawner_test">ericdsw/bullet&#95;spawner&#95;test</a> |
+| Go | 2 | ▉ | 53 | #34 <a href="https://github.com/jjzcru/elk">jjzcru/elk</a> |
+| Shell | 2 | ▉ | 27 | #47 <a href="https://github.com/xiloss/harbor-workshop">xiloss/harbor-workshop</a> |
+| Jupyter Notebook | 2 | ▉ | 16 | #59 <a href="https://github.com/mariajosemv/Predicciones-con-Redes-Neuronales">mariajosemv/Predicciones-con-Redes-Neur…</a> |
+| Ruby | 1 | ▍ | 120 | #12 <a href="https://github.com/Dandush03/pg_rls">Dandush03/pg&#95;rls</a> |
+| Perl | 1 | ▍ | 115 | #13 <a href="https://github.com/Digital-Naturalism-Laboratories/Mothbox">Digital-Naturalism-Laboratories/Mothbox</a> |
+| CMake | 1 | ▍ | 96 | #16 <a href="https://github.com/issaiass/realsense2_description">issaiass/realsense2&#95;description</a> |
+| Vue | 1 | ▍ | 75 | #21 <a href="https://github.com/Yizack/mappedlove">Yizack/mappedlove</a> |
+| Kotlin | 1 | ▍ | 33 | #35 <a href="https://github.com/kingg22/ktorgen">kingg22/ktorgen</a> |
+| Dart | 1 | ▍ | 23 | #41 <a href="https://github.com/globalmpc/rwa-kit-flutter">globalmpc/rwa-kit-flutter</a> |
+| MDX | 1 | ▍ | 11 | #62 <a href="https://github.com/sergiobarria/sergiobarria.com">sergiobarria/sergiobarria.com</a> |
+| C# | 1 | ▍ | 9 | #69 <a href="https://github.com/leonyarov/BloonTowerMaker">leonyarov/BloonTowerMaker</a> |
+| C++ | 1 | ▍ | 8 | #73 <a href="https://github.com/moisnx/flux">moisnx/flux</a> |
+| Elixir | 1 | ▍ | 7 | #76 <a href="https://github.com/ozonechainofficial/ozone_explorer">ozonechainofficial/ozone&#95;explorer</a> |
+| CSS | 1 | ▍ | 4 | #94 <a href="https://github.com/Metsanpeitto/capstone-1">Metsanpeitto/capstone-1</a> |
+| Objective-C | 1 | ▍ | 3 | #96 <a href="https://github.com/frank0971/nds4ios">frank0971/nds4ios</a> |
+| PowerShell | 1 | ▍ | 3 | #99 <a href="https://github.com/4r13lpch3lp/windows-preventive-maintenance">4r13lpch3lp/windows-preventive-maintena…</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +776,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central America:</b> 🇧🇿 <a href="./belize.md">Belize</a> · 🇨🇷 <a href="./costa-rica.md">Costa Rica</a> · 🇸🇻 <a href="./el-salvador.md">El Salvador</a> · 🇬🇹 <a href="./guatemala.md">Guatemala</a> · 🇭🇳 <a href="./honduras.md">Honduras</a> · 🇲🇽 <a href="./mexico.md">Mexico</a> · 🇳🇮 <a href="./nicaragua.md">Nicaragua</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./palestine.md">← 🇵🇸 Palestine</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./papua-new-guinea.md">🇵🇬 Papua New Guinea →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

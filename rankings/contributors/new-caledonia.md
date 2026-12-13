@@ -4,19 +4,22 @@
 
 # 🇳🇨 New Caledonia
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-<sub><a href="../new-caledonia.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/new-caledonia.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../new-caledonia.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/new-caledonia.md">👥<br>Developers<br><sub>🟡 247</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 83</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **83** | 26 Nov 2026 | <a href="../../data/contributors/NC.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **83** | 19k | 26 Nov 2026 | <a href="../../data/contributors/NC.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/MelanieGault"><img src="https://avatars.githubusercontent.com/u/7109856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelanieGault"><b>Mélanie</b></a><br><sub>&#64;MelanieGault · 4 followers</sub></td>
 <td align="right"><b>5,976</b></td>
 <td align="right">3,400</td>
@@ -33,7 +36,7 @@
 <td align="right">392</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/adriens"><img src="https://avatars.githubusercontent.com/u/5235127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriens"><b>SALES</b></a><br><sub>&#64;adriens · 82 followers</sub></td>
 <td align="right"><b>3,442</b></td>
 <td align="right">2,803</td>
@@ -42,7 +45,7 @@
 <td align="right">291</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/kyuhank"><img src="https://avatars.githubusercontent.com/u/51262923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyuhank"><b>Kyuhan Kim</b></a><br><sub>&#64;kyuhank · 3 followers</sub></td>
 <td align="right"><b>2,909</b></td>
 <td align="right">2,886</td>
@@ -773,6 +776,60 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **2,183** | #1 |
+| 🥈 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **330** | #4 |
+| 🥉 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **301** | #2 |
+| 4 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **136** | #6 |
+| 5 | [Guillaume COURTOT](https://github.com/Nem0oo) <sub>&#64;Nem0oo</sub> | **85** | #9 |
+| 6 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **40** | #7 |
+| 7 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **36** | #10 |
+| 8 | [Nevi](https://github.com/nevizsh) <sub>&#64;nevizsh</sub> | **32** | #11 |
+| 9 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **14** | #24 |
+| 10 | [Thomas](https://github.com/thomaswithlinux) <sub>&#64;thomaswithlinux</sub> | **8** | #28 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Nevi](https://github.com/nevizsh) <sub>&#64;nevizsh</sub> | **50** | #11 |
+| 🥈 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **15** | #2 |
+| 🥉 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **11** | #6 |
+| 4 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **8** | #4 |
+| 5 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **3** | #10 |
+| 6 | [Laurent Schaeffer](https://github.com/lschaeffer313) <sub>&#64;lschaeffer313</sub> | **2** | #53 |
+| 7 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **1** | #1 |
+| 8 | [Pascal MIETLICKI](https://github.com/pmietlicki) <sub>&#64;pmietlicki</sub> | **1** | #38 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **392** | #1 |
+| 🥈 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **291** | #2 |
+| 🥉 | [Freddie J. Heather](https://github.com/FreddieJH) <sub>&#64;FreddieJH</sub> | **35** | #10 |
+| 4 | [Maxim](https://github.com/maximcuynat) <sub>&#64;maximcuynat</sub> | **34** | #12 |
+| 5 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **20** | #7 |
+| 6 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **14** | #24 |
+| 7 | [Peter Ellis](https://github.com/ellisp) <sub>&#64;ellisp</sub> | **12** | #13 |
+| 8 | [Julien](https://github.com/Julien-Fruteau) <sub>&#64;Julien-Fruteau</sub> | **11** | #17 |
+| 9 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **6** | #4 |
+| 10 | [TiffanyVidal](https://github.com/TiffanyVidal) <sub>&#64;TiffanyVidal</sub> | **3** | #50 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -785,7 +842,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Melanesia:</b> 🇫🇯 <a href="./fiji.md">Fiji</a> · 🇵🇬 <a href="./papua-new-guinea.md">Papua New Guinea</a> · 🇸🇧 <a href="./solomon-islands.md">Solomon Islands</a> · 🇻🇺 <a href="./vanuatu.md">Vanuatu</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./netherlands.md">← 🇳🇱 Netherlands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./new-zealand.md">🇳🇿 New Zealand →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

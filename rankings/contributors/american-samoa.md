@@ -4,19 +4,22 @@
 
 # 🇦🇸 American Samoa
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><a href="../american-samoa.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/american-samoa.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../american-samoa.md">⭐<br>Repositories<br><sub>🟡 67</sub></a> | <a href="../developers/american-samoa.md">👥<br>Developers<br><sub>🟡 29</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 13</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 06 Dec 2026 | <a href="../../data/contributors/AS.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **13** | 636 | 06 Dec 2026 | <a href="../../data/contributors/AS.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/angelasmilford"><img src="https://avatars.githubusercontent.com/u/145840618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelasmilford"><b>Angela S. Milford</b></a><br><sub>&#64;angelasmilford · 0 followers</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">330</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/ZengQT1125"><img src="https://avatars.githubusercontent.com/u/25810164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZengQT1125"><b>Ushek Salan</b></a><br><sub>&#64;ZengQT1125 · 0 followers</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">95</td>
@@ -42,7 +45,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/lazzydisa"><img src="https://avatars.githubusercontent.com/u/210579037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazzydisa"><b>DiSa</b></a><br><sub>&#64;lazzydisa · 7 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">66</td>
@@ -143,6 +146,28 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Angela S. Milford](https://github.com/angelasmilford) <sub>&#64;angelasmilford</sub> | **8** | #1 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [DiSa](https://github.com/lazzydisa) <sub>&#64;lazzydisa</sub> | **1** | #3 |
+| 🥈 | [stoner](https://github.com/stoner448) <sub>&#64;stoner448</sub> | **1** | #10 |
+| 🥉 | [Uso Blaze](https://github.com/usoblaze) <sub>&#64;usoblaze</sub> | **1** | #11 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -155,7 +180,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./algeria.md">← 🇩🇿 Algeria</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./andorra.md">🇦🇩 Andorra →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

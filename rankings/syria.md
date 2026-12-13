@@ -4,39 +4,42 @@
 
 # 🇸🇾 Syria
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/syria.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/syria.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br>Developers<br><sub>🟡 584</sub></a> | <a href="./contributors/syria.md">🔥<br>Contributors<br><sub>🟡 117</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/SY.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 10.0k | Python | 10 Dec 2026 | <a href="../data/SY.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/evoiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evoiz/Agentic-Design-Patterns"><b>evoiz/Agentic-Design-Patterns</b></a></td>
 <td align="right"><b>4,252</b></td>
 <td align="right">655</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/yaser01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yaser01/mkv-muxing-batch-gui"><b>yaser01/mkv-muxing-batch-gui</b></a><br><sub>App to muxing videos with audios/subtitles with so many options!</sub></td>
 <td align="right"><b>667</b></td>
 <td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/glaucuslinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glaucuslinux/glaucus"><b>glaucuslinux/glaucus</b></a><br><sub>An opinionated Linux® distribution based on musl libc and toybox</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">6</td>
@@ -724,6 +727,34 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>18 languages</b> — led by Python (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 19 | ████████ | 1.6k | #2 <a href="https://github.com/yaser01/mkv-muxing-batch-gui">yaser01/mkv-muxing-batch-gui</a> |
+| Dart | 13 | █████▌ | 440 | #14 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
+| No language detected | 12 | █████ | 1.2k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
+| JavaScript | 12 | █████ | 641 | #10 <a href="https://github.com/nihaocami/berb">nihaocami/berb</a> |
+| TypeScript | 8 | ███▍ | 529 | #15 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
+| C# | 8 | ███▍ | 92 | #62 <a href="https://github.com/samirajaj/autonest">samirajaj/autonest</a> |
+| C++ | 6 | ██▌ | 233 | #26 <a href="https://github.com/YamanQD/AntWare">YamanQD/AntWare</a> |
+| Jupyter Notebook | 4 | █▋ | 4.3k | #1 <a href="https://github.com/evoiz/Agentic-Design-Patterns">evoiz/Agentic-Design-Patterns</a> |
+| Kotlin | 4 | █▋ | 156 | #13 <a href="https://github.com/osamaalek/Kiosk-Launcher">osamaalek/Kiosk-Launcher</a> |
+| Shell | 3 | █▎ | 321 | #9 <a href="https://github.com/firasuke/mussel">firasuke/mussel</a> |
+| Java | 2 | ▉ | 46 | #50 <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo">Blacktoviche/springboot-graphql-sqqr-jw…</a> |
+| Go | 2 | ▉ | 39 | #44 <a href="https://github.com/Red1C3/go-pong">Red1C3/go-pong</a> |
+| PHP | 2 | ▉ | 16 | #85 <a href="https://github.com/Philip-Droubi/Laravel-Sanctum-Socialite-example">Philip-Droubi/Laravel-Sanctum-Socialite…</a> |
+| Swift | 1 | ▍ | 173 | #6 <a href="https://github.com/musamatini/WarpKey">musamatini/WarpKey</a> |
+| HTML | 1 | ▍ | 154 | #7 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
+| Makefile | 1 | ▍ | 25 | #51 <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP">nebrassy/device&#95;xiaomi&#95;vayu-TWRP</a> |
+| CSS | 1 | ▍ | 7 | #95 <a href="https://github.com/Suleiman-Rman/Besnik-Food">Suleiman-Rman/Besnik-Food</a> |
+| Pascal | 1 | ▍ | 6 | #100 <a href="https://github.com/zaher/tafkit">zaher/tafkit</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +767,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇰🇼 <a href="./kuwait.md">Kuwait</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./switzerland.md">← 🇨🇭 Switzerland</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./taiwan.md">🇹🇼 Taiwan →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,19 +4,22 @@
 
 # 🇩🇲 Dominica
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../dominica.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/dominica.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../dominica.md">⭐<br>Repositories<br><sub>🟡 63</sub></a> | <a href="../developers/dominica.md">👥<br>Developers<br><sub>🟢 91</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 38</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **38** | 04 Dec 2026 | <a href="../../data/contributors/DM.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **38** | 2.7k | 04 Dec 2026 | <a href="../../data/contributors/DM.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>11 Dec 2025</b> to <b>11 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/CodeAriCos28"><img src="https://avatars.githubusercontent.com/u/200033447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeAriCos28"><b>ChimaloCode</b></a><br><sub>&#64;CodeAriCos28 · 0 followers</sub></td>
 <td align="right"><b>1,103</b></td>
 <td align="right">1,039</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/Clatasha"><img src="https://avatars.githubusercontent.com/u/155993234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clatasha"><b>Clatasha</b></a><br><sub>&#64;Clatasha · 0 followers</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">359</td>
@@ -42,7 +45,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Seityl"><img src="https://avatars.githubusercontent.com/u/153787001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seityl"><b>Jeriel Francis</b></a><br><sub>&#64;Seityl · 0 followers</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">122</td>
@@ -368,6 +371,49 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Jeriel Francis](https://github.com/Seityl) <sub>&#64;Seityl</sub> | **67** | #3 |
+| 🥈 | [ChimaloCode](https://github.com/CodeAriCos28) <sub>&#64;CodeAriCos28</sub> | **52** | #1 |
+| 🥉 | [DerejSoft](https://github.com/DerejSoftt) <sub>&#64;DerejSoftt</sub> | **28** | #6 |
+| 4 | [Aylon Johnson](https://github.com/xeno3dev) <sub>&#64;xeno3dev</sub> | **17** | #5 |
+| 5 | [Clatasha](https://github.com/Clatasha) <sub>&#64;Clatasha</sub> | **11** | #2 |
+| 6 | [Courtney Warrington](https://github.com/Jumbie-Coder) <sub>&#64;Jumbie-Coder</sub> | **11** | #9 |
+| 7 | [Debo](https://github.com/kingDebo) <sub>&#64;kingDebo</sub> | **4** | #14 |
+| 8 | [Edmund Robinson](https://github.com/robinsonassc) <sub>&#64;robinsonassc</sub> | **1** | #17 |
+| 9 | [Elias Zabala](https://github.com/EZabala1664) <sub>&#64;EZabala1664</sub> | **1** | #20 |
+| 10 | [Esaias&#95;B](https://github.com/EsaiasBurnette) <sub>&#64;EsaiasBurnette</sub> | **1** | #24 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [ChimaloCode](https://github.com/CodeAriCos28) <sub>&#64;CodeAriCos28</sub> | **11** | #1 |
+| 🥈 | [DerejSoft](https://github.com/DerejSoftt) <sub>&#64;DerejSoftt</sub> | **3** | #6 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Jeriel Francis](https://github.com/Seityl) <sub>&#64;Seityl</sub> | **72** | #3 |
+| 🥈 | [Courtney Warrington](https://github.com/Jumbie-Coder) <sub>&#64;Jumbie-Coder</sub> | **11** | #9 |
+| 🥉 | [Edmund Robinson](https://github.com/robinsonassc) <sub>&#64;robinsonassc</sub> | **2** | #17 |
+| 4 | [Claire-Ann Telemaque](https://github.com/Claire-AnnT) <sub>&#64;Claire-AnnT</sub> | **2** | #19 |
+| 5 | [Kenan Lokey](https://github.com/kenan-lokey) <sub>&#64;kenan-lokey</sub> | **1** | #13 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -380,7 +426,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./djibouti.md">← 🇩🇯 Djibouti</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./dominican-republic.md">🇩🇴 Dominican Republic →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

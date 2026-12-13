@@ -4,19 +4,22 @@
 
 # 🇫🇴 Faroe Islands
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><a href="../faroe-islands.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/faroe-islands.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../faroe-islands.md">⭐<br>Repositories<br><sub>🟡 99</sub></a> | <a href="../developers/faroe-islands.md">👥<br>Developers<br><sub>🟡 120</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 55</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **55** | 05 Dec 2026 | <a href="../../data/contributors/FO.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **55** | 9.6k | 05 Dec 2026 | <a href="../../data/contributors/FO.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/hermanwjacobsen"><img src="https://avatars.githubusercontent.com/u/12596152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hermanwjacobsen"><b>Herman W. Jacobsen</b></a><br><sub>&#64;hermanwjacobsen · 1 followers</sub></td>
 <td align="right"><b>2,246</b></td>
 <td align="right">2,238</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/kruseio"><img src="https://avatars.githubusercontent.com/u/46799551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kruseio"><b>Ragnar Kruse</b></a><br><sub>&#64;kruseio · 190 followers</sub></td>
 <td align="right"><b>1,017</b></td>
 <td align="right">956</td>
@@ -42,7 +45,7 @@
 <td align="right">51</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Brian-ED"><img src="https://avatars.githubusercontent.com/u/72316548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brian-ED"><b>Brian E</b></a><br><sub>&#64;Brian-ED · 22 followers</sub></td>
 <td align="right"><b>944</b></td>
 <td align="right">808</td>
@@ -521,6 +524,62 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Julius á Rógvi Biskopstø](https://github.com/jbiskur) <sub>&#64;jbiskur</sub> | **176** | #7 |
+| 🥈 | [Dan Poulsen](https://github.com/dangjogvara) <sub>&#64;dangjogvara</sub> | **147** | #8 |
+| 🥉 | [Jóhann Østerø](https://github.com/suuunly) <sub>&#64;suuunly</sub> | **94** | #9 |
+| 4 | [Olavur Ellefsen](https://github.com/olavurellefsen) <sub>&#64;olavurellefsen</sub> | **64** | #11 |
+| 5 | [Alex Henning Johannessen](https://github.com/ahjohannessen) <sub>&#64;ahjohannessen</sub> | **54** | #10 |
+| 6 | [Brian E](https://github.com/Brian-ED) <sub>&#64;Brian-ED</sub> | **37** | #3 |
+| 7 | [forkh](https://github.com/forkh) <sub>&#64;forkh</sub> | **17** | #16 |
+| 8 | [odinellefsen](https://github.com/odinellefsen) <sub>&#64;odinellefsen</sub> | **10** | #4 |
+| 9 | [Michael Gusti Yanu Putra](https://github.com/michaelgyp) <sub>&#64;michaelgyp</sub> | **10** | #19 |
+| 10 | [krvi](https://github.com/krvi) <sub>&#64;krvi</sub> | **9** | #6 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [tanuko](https://github.com/raccoonio) <sub>&#64;raccoonio</sub> | **35** | #23 |
+| 🥈 | [Jóhann Østerø](https://github.com/suuunly) <sub>&#64;suuunly</sub> | **34** | #9 |
+| 🥉 | [Julius á Rógvi Biskopstø](https://github.com/jbiskur) <sub>&#64;jbiskur</sub> | **32** | #7 |
+| 4 | [Brian Bischoff](https://github.com/argilzar) <sub>&#64;argilzar</sub> | **27** | #20 |
+| 5 | [Brian E](https://github.com/Brian-ED) <sub>&#64;Brian-ED</sub> | **24** | #3 |
+| 6 | [Halla W. Reinert](https://github.com/hallareinert) <sub>&#64;hallareinert</sub> | **10** | #28 |
+| 7 | [odinellefsen](https://github.com/odinellefsen) <sub>&#64;odinellefsen</sub> | **6** | #4 |
+| 8 | [Alex Henning Johannessen](https://github.com/ahjohannessen) <sub>&#64;ahjohannessen</sub> | **6** | #10 |
+| 9 | [Olavur Ellefsen](https://github.com/olavurellefsen) <sub>&#64;olavurellefsen</sub> | **3** | #11 |
+| 10 | [krvi](https://github.com/krvi) <sub>&#64;krvi</sub> | **2** | #6 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Dan Poulsen](https://github.com/dangjogvara) <sub>&#64;dangjogvara</sub> | **174** | #8 |
+| 🥈 | [Ragnar Kruse](https://github.com/kruseio) <sub>&#64;kruseio</sub> | **51** | #2 |
+| 🥉 | [Brian E](https://github.com/Brian-ED) <sub>&#64;Brian-ED</sub> | **45** | #3 |
+| 4 | [Sámal Rasmussen](https://github.com/samal-rasmussen) <sub>&#64;samal-rasmussen</sub> | **13** | #14 |
+| 5 | [Alex Henning Johannessen](https://github.com/ahjohannessen) <sub>&#64;ahjohannessen</sub> | **6** | #10 |
+| 6 | [Oddmar Dam](https://github.com/OddmarDam) <sub>&#64;OddmarDam</sub> | **4** | #18 |
+| 7 | [Hans Jákup Danielsen](https://github.com/hansjd) <sub>&#64;hansjd</sub> | **2** | #26 |
+| 8 | [Timon Peng](https://github.com/TimonPeng) <sub>&#64;TimonPeng</sub> | **2** | #35 |
+| 9 | [Sigmundur Mørkøre](https://github.com/SigmundurMorkore) <sub>&#64;SigmundurMorkore</sub> | **2** | #45 |
+| 10 | [krvi](https://github.com/krvi) <sub>&#64;krvi</sub> | **1** | #6 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -533,7 +592,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./falkland-islands.md">← 🇫🇰 Falkland Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./fiji.md">🇫🇯 Fiji →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

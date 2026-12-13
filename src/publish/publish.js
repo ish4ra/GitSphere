@@ -10,8 +10,10 @@ import { listCodes, readJson, writeJson, writeText } from '../core/store.js';
 import { metricCertification } from '../discovery/metric-scan.js';
 import { buildRankings, RANKING_METHODOLOGY_VERSION, statusCounts } from '../rankings/build.js';
 import { avatarUrl, isoDate, MODE_META, profileUrl, repositoryUrl } from './format.js';
+import { renderGlobalPages, renderRegionIndex, renderRegionPage } from './explore.js';
 import { renderCountryPage, renderDirectory } from './pages.js';
 import { renderRootReadme } from './readme.js';
+import { REGION_INDEX, REGIONS } from './regions.js';
 
 // Slugs used by earlier releases; kept as redirect pages for old links.
 export const LEGACY_SLUGS = new Map([
@@ -50,10 +52,10 @@ export async function publishAll({ root, stateDir, registry, ownerCandidates, no
       const document = toDataDocument(ranking, previous, timestamp);
       if (await writeJson(dataPath, document)) changed.data += 1;
       perCountry.set(country.code, { updatedAt: document.updatedAt, verifiedOn: document.verifiedOn });
-      const page = renderCountryPage(ranking, { verifiedOn: document.verifiedOn });
+      const page = renderCountryPage(ranking, { verifiedOn: document.verifiedOn }, { rankings });
       if (await writeText(path.join(root, MODE_META[mode].page(country.slug)), `${page}\n`)) changed.pages += 1;
     }
-    if (await writeText(path.join(root, MODE_META[mode].directory), `${renderDirectory(mode, rankings[mode], { summary: perCountry })}\n`)) {
+    if (await writeText(path.join(root, MODE_META[mode].directory), `${renderDirectory(mode, rankings[mode])}\n`)) {
       changed.pages += 1;
     }
     summaries[mode] = {
@@ -109,7 +111,16 @@ export async function publishAll({ root, stateDir, registry, ownerCandidates, no
   if (!previousSummary || comparable(previousSummary) !== comparable(summary) || apiRun) {
     await writeJson(summaryPath, summary, { compact: false });
   }
-  if (await writeText(path.join(root, 'README.md'), `${renderRootReadme(summary)}\n`)) changed.pages += 1;
+  if (await writeText(path.join(root, 'README.md'), `${renderRootReadme(summary, { rankings })}\n`)) changed.pages += 1;
+  // Browsing and comparison views: regions and worldwide leaderboards.
+  const views = new Map([
+    [REGION_INDEX, renderRegionIndex(rankings)],
+    ...REGIONS.map((region) => [region.page, renderRegionPage(region, rankings)]),
+    ...renderGlobalPages(rankings),
+  ]);
+  for (const [file, content] of views) {
+    if (await writeText(path.join(root, file), `${content}\n`)) changed.pages += 1;
+  }
   for (const [slug, code] of LEGACY_SLUGS) {
     const country = COUNTRIES.find((item) => item.code === code);
     const stub = [

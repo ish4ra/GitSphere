@@ -4,41 +4,44 @@
 
 # 🇲🇶 Martinique
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/martinique.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/martinique.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/martinique.md">👥<br>Developers<br><sub>🟢 180</sub></a> | <a href="./contributors/martinique.md">🔥<br>Contributors<br><sub>🟡 77</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 12 Dec 2026 | <a href="../data/MQ.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 752 | HTML | 12 Dec 2026 | <a href="../data/MQ.json">JSON</a> |
 
 > **Not yet re-verified.** 61 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/blazux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazux/qwen3.8-Flash-DGX"><b>blazux/qwen3.8-Flash-DGX</b></a><br><sub>recipe for running Qwen3.8-Flash-Next on a single DGX Spark</sub></td>
 <td align="right"><b>565</b></td>
 <td align="right">76</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/diasjorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diasjorge/redmine-cli"><b>diasjorge/redmine-cli</b></a><br><sub>Redmine Command Line Interface</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">15</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/thetispro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thetispro/laravel5-setting"><b>thetispro/laravel5-setting</b></a><br><sub>Persistent configuration settings for Laravel 5.x with json file(s)</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">5</td>
@@ -726,6 +729,35 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>19 languages</b> — led by No language detected (30 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 30 | ████████ | 10 | #11 <a href="https://github.com/Jb-Analytics/snowflake-dbt-tpch-medallion">Jb-Analytics/snowflake-dbt-tpch-medalli…</a> |
+| HTML | 18 | ████▊ | 24 | #4 <a href="https://github.com/b1nj/b1njTimeline">b1nj/b1njTimeline</a> |
+| TypeScript | 12 | ███▎ | 22 | #5 <a href="https://github.com/esrid/colorterm">esrid/colorterm</a> |
+| JavaScript | 8 | ██▏ | 4 | #10 <a href="https://github.com/jsrdescamps/jfractal">jsrdescamps/jfractal</a> |
+| Python | 7 | █▉ | 574 | #1 <a href="https://github.com/blazux/qwen3.8-Flash-DGX">blazux/qwen3.8-Flash-DGX</a> |
+| CSS | 4 | █▏ | 15 | #6 <a href="https://github.com/freepiment/Piment-Css">freepiment/Piment-Css</a> |
+| PHP | 3 | ▊ | 28 | #3 <a href="https://github.com/thetispro/laravel5-setting">thetispro/laravel5-setting</a> |
+| Ruby | 2 | ▌ | 67 | #2 <a href="https://github.com/diasjorge/redmine-cli">diasjorge/redmine-cli</a> |
+| Dockerfile | 2 | ▌ | 1 | #26 <a href="https://github.com/fabwice/docker-duniter-ts">fabwice/docker-duniter-ts</a> |
+| Java | 2 | ▌ | 1 | #30 <a href="https://github.com/mriam123456/android102-java103">mriam123456/android102-java103</a> |
+| Vue | 2 | ▌ | 1 | #37 <a href="https://github.com/TCox972/20220405_Reseau-social-Groupomania">TCox972/20220405&#95;Reseau-social-Groupoma…</a> |
+| C++ | 2 | ▌ | 0 | #81 <a href="https://github.com/Lyviogd/leaf">Lyviogd/leaf</a> |
+| Rust | 2 | ▌ | 0 | #43 <a href="https://github.com/aerisnova/rust-id3">aerisnova/rust-id3</a> |
+| Astro | 1 | ▎ | 2 | #15 <a href="https://github.com/mattari97/space-tourism-astro">mattari97/space-tourism-astro</a> |
+| GDScript | 1 | ▎ | 2 | #13 <a href="https://github.com/kodzukye/Seeds-of-Success-Godot">kodzukye/Seeds-of-Success-Godot</a> |
+| Jinja | 1 | ▎ | 1 | #23 <a href="https://github.com/cimiacybersecurity/CIMIA-OS-Baseline">cimiacybersecurity/CIMIA-OS-Baseline</a> |
+| Cuda | 1 | ▎ | 0 | #47 <a href="https://github.com/awderi/gpu-matrix-multiplication-cuda">awderi/gpu-matrix-multiplication-cuda</a> |
+| Swift | 1 | ▎ | 0 | #54 <a href="https://github.com/ClemsonTropicom/calanques_IOS12">ClemsonTropicom/calanques&#95;IOS12</a> |
+| XSLT | 1 | ▎ | 0 | #65 <a href="https://github.com/JetsCode/anormular">JetsCode/anormular</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./marshall-islands.md">← 🇲🇭 Marshall Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./mauritania.md">🇲🇷 Mauritania →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

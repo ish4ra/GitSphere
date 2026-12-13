@@ -4,39 +4,42 @@
 
 # 🇬🇮 Gibraltar
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/gibraltar.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/gibraltar.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/gibraltar.md">👥<br>Developers<br><sub>🟢 272</sub></a> | <a href="./contributors/gibraltar.md">🔥<br>Contributors<br><sub>🟡 64</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GI.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 10k | JavaScript | 10 Dec 2026 | <a href="../data/GI.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/TokenMarketNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenMarketNet/smart-contracts"><b>TokenMarketNet/smart-contracts</b></a><br><sub>Ethereum smart contracts for security and utility tokens</sub></td>
 <td align="right"><b>1,318</b></td>
 <td align="right">555</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/MultiSigWallet"><b>gnosis/MultiSigWallet</b></a> <sub>archived</sub><br><sub>Allows multiple parties to agree on transactions before execution.</sub></td>
 <td align="right"><b>1,098</b></td>
 <td align="right">748</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/ios-app"><b>ivpn/ios-app</b></a><br><sub>Official IVPN iOS app</sub></td>
 <td align="right"><b>578</b></td>
 <td align="right">115</td>
@@ -724,6 +727,42 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>26 languages</b> — led by JavaScript (32 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 32 | ████████ | 2.8k | #2 <a href="https://github.com/gnosis/MultiSigWallet">gnosis/MultiSigWallet</a> |
+| TypeScript | 11 | ██▊ | 970 | #12 <a href="https://github.com/Holo-Host/web-sdk">Holo-Host/web-sdk</a> |
+| Python | 10 | ██▌ | 1.6k | #1 <a href="https://github.com/TokenMarketNet/smart-contracts">TokenMarketNet/smart-contracts</a> |
+| Rust | 5 | █▎ | 168 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
+| No language detected | 5 | █▎ | 145 | #19 <a href="https://github.com/gnosis/GECO">gnosis/GECO</a> |
+| Solidity | 4 | █ | 600 | #8 <a href="https://github.com/gnosis/conditional-tokens-contracts">gnosis/conditional-tokens-contracts</a> |
+| Java | 4 | █ | 41 | #55 <a href="https://github.com/quedexnet/java-market-maker">quedexnet/java-market-maker</a> |
+| Swift | 3 | ▊ | 678 | #3 <a href="https://github.com/ivpn/ios-app">ivpn/ios-app</a> |
+| Go | 3 | ▊ | 651 | #5 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |
+| HTML | 3 | ▊ | 4 | #85 <a href="https://github.com/racyteam/RacyWebSite">racyteam/RacyWebSite</a> |
+| C | 2 | ▌ | 910 | #6 <a href="https://github.com/ivpn/android-app">ivpn/android-app</a> |
+| Shell | 2 | ▌ | 385 | #9 <a href="https://github.com/miohtama/ztanesh">miohtama/ztanesh</a> |
+| Vue | 2 | ▌ | 146 | #16 <a href="https://github.com/ivpn/ivpn.net">ivpn/ivpn.net</a> |
+| CSS | 2 | ▌ | 135 | #35 <a href="https://github.com/TokenMarketNet/ethereum-smart-contract-transaction-demo">TokenMarketNet/ethereum-smart-contract-…</a> |
+| C# | 1 | ▎ | 567 | #4 <a href="https://github.com/PeterKottas/DotNetCore.WindowsService">PeterKottas/DotNetCore.WindowsService</a> |
+| Jupyter Notebook | 1 | ▎ | 91 | #31 <a href="https://github.com/gnosis/prediction-market-agent">gnosis/prediction-market-agent</a> |
+| TeX | 1 | ▎ | 91 | #32 <a href="https://github.com/gnosis/dex-research">gnosis/dex-research</a> |
+| Dart | 1 | ▎ | 77 | #34 <a href="https://github.com/cdharris/flutter_duration_picker">cdharris/flutter&#95;duration&#95;picker</a> |
+| C++ | 1 | ▎ | 46 | #46 <a href="https://github.com/gnosis/dex-zksnarks">gnosis/dex-zksnarks</a> |
+| GDScript | 1 | ▎ | 5 | #70 <a href="https://github.com/padreputativo/Godot-Lazy-Import">padreputativo/Godot-Lazy-Import</a> |
+| Dockerfile | 1 | ▎ | 4 | #74 <a href="https://github.com/ernestojpg/varnish-docker">ernestojpg/varnish-docker</a> |
+| Objective-C | 1 | ▎ | 2 | #82 <a href="https://github.com/iseri-project/iseri-aes">iseri-project/iseri-aes</a> |
+| R | 1 | ▎ | 2 | #79 <a href="https://github.com/datsimon-design/Masters_Project">datsimon-design/Masters&#95;Project</a> |
+| HCL | 1 | ▎ | 1 | #100 <a href="https://github.com/JoeJacques/terraform-test">JoeJacques/terraform-test</a> |
+| Ruby | 1 | ▎ | 1 | #94 <a href="https://github.com/complex857/netmonitor">complex857/netmonitor</a> |
+| Visual Basic | 1 | ▎ | 1 | #92 <a href="https://github.com/WizGnome/FilmOnDL">WizGnome/FilmOnDL</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +775,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./ghana.md">← 🇬🇭 Ghana</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./greece.md">🇬🇷 Greece →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,41 +4,44 @@
 
 # 🇨🇻 Cape Verde
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/cape-verde.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/cape-verde.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/cape-verde.md">👥<br>Developers<br><sub>🟡 438</sub></a> | <a href="./contributors/cape-verde.md">🔥<br>Contributors<br><sub>🟡 126</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/CV.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 7.2k | JavaScript | 10 Dec 2026 | <a href="../data/CV.json">JSON</a> |
 
 > **Not yet re-verified.** 17 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/blockcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blockcypher/explorer"><b>blockcypher/explorer</b></a><br><sub>Block explorer showcasing the BlockCypher APIs.</sub></td>
 <td align="right"><b>1,197</b></td>
 <td align="right">793</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/arthurhenrique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthurhenrique/cookiecutter-fastapi"><b>arthurhenrique/cookiecutter-fastapi</b></a><br><sub>Cookiecutter template for FastAPI projects using: Machine Learning, uv, Github Actions and Pytests</sub></td>
 <td align="right"><b>713</b></td>
 <td align="right">76</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Gonzih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gonzih/cljs-electron"><b>Gonzih/cljs-electron</b></a><br><sub>ClojureScript + Electron + Figwheel + Reagent = ❤❤❤</sub></td>
 <td align="right"><b>595</b></td>
 <td align="right">51</td>
@@ -726,6 +729,43 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>27 languages</b> — led by JavaScript (24 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 24 | ████████ | 1.6k | #4 <a href="https://github.com/amazingandyyy/mern">amazingandyyy/mern</a> |
+| Python | 14 | ████▋ | 2.6k | #1 <a href="https://github.com/blockcypher/explorer">blockcypher/explorer</a> |
+| No language detected | 14 | ████▋ | 16 | #42 <a href="https://github.com/Jorgegabrielsantos/Jorgegabrielsantos">Jorgegabrielsantos/Jorgegabrielsantos</a> |
+| TypeScript | 8 | ██▋ | 374 | #6 <a href="https://github.com/tinabyte/birthday-cake-from-crush">tinabyte/birthday-cake-from-crush</a> |
+| HTML | 6 | ██ | 11 | #43 <a href="https://github.com/DanildoSilva/music-event-website">DanildoSilva/music-event-website</a> |
+| Go | 3 | █ | 336 | #10 <a href="https://github.com/sclasen/event-shuttle">sclasen/event-shuttle</a> |
+| C++ | 3 | █ | 13 | #37 <a href="https://github.com/kriol-lang/kriol">kriol-lang/kriol</a> |
+| Clojure | 2 | ▋ | 783 | #3 <a href="https://github.com/Gonzih/cljs-electron">Gonzih/cljs-electron</a> |
+| Scala | 2 | ▋ | 304 | #11 <a href="https://github.com/sclasen/akka-kafka">sclasen/akka-kafka</a> |
+| OpenSCAD | 2 | ▋ | 209 | #17 <a href="https://github.com/oskitone/scout">oskitone/scout</a> |
+| Elixir | 2 | ▋ | 208 | #18 <a href="https://github.com/folz/math">folz/math</a> |
+| Rust | 2 | ▋ | 182 | #22 <a href="https://github.com/Gonzih/crabler">Gonzih/crabler</a> |
+| PHP | 2 | ▋ | 13 | #38 <a href="https://github.com/faxi-online/sisp-php">faxi-online/sisp-php</a> |
+| C | 2 | ▋ | 8 | #41 <a href="https://github.com/thisisleobro/markview">thisisleobro/markview</a> |
+| Java | 2 | ▋ | 2 | #76 <a href="https://github.com/Rafael2883Sousa/Java_codes">Rafael2883Sousa/Java&#95;codes</a> |
+| CSS | 1 | ▍ | 140 | #12 <a href="https://github.com/Shipow/searchbox">Shipow/searchbox</a> |
+| Haskell | 1 | ▍ | 136 | #13 <a href="https://github.com/freizl/hoauth2">freizl/hoauth2</a> |
+| Dockerfile | 1 | ▍ | 135 | #14 <a href="https://github.com/Gonzih/docker-cs2-server">Gonzih/docker-cs2-server</a> |
+| Objective-C | 1 | ▍ | 99 | #21 <a href="https://github.com/bdbergeron/BDBOAuth1Manager">bdbergeron/BDBOAuth1Manager</a> |
+| C# | 1 | ▍ | 2 | #53 <a href="https://github.com/belarmino/EFCoreBufferingStreaming">belarmino/EFCoreBufferingStreaming</a> |
+| Dart | 1 | ▍ | 1 | #70 <a href="https://github.com/IBScv/sacredtechflow">IBScv/sacredtechflow</a> |
+| Jupyter Notebook | 1 | ▍ | 1 | #72 <a href="https://github.com/JassiraM/Plotly">JassiraM/Plotly</a> |
+| Lua | 1 | ▍ | 1 | #74 <a href="https://github.com/LxCore-project/lxCore">LxCore-project/lxCore</a> |
+| MDX | 1 | ▍ | 1 | #65 <a href="https://github.com/deznode/skola-content">deznode/skola-content</a> |
+| Solidity | 1 | ▍ | 1 | #69 <a href="https://github.com/hilariaj/smart-contract-name-registry">hilariaj/smart-contract-name-registry</a> |
+| Vue | 1 | ▍ | 1 | #79 <a href="https://github.com/Saturnino1/vue-erp">Saturnino1/vue-erp</a> |
+| Swift | 1 | ▍ | 0 | #97 <a href="https://github.com/cvprogrammer/My-Flappy-Bird">cvprogrammer/My-Flappy-Bird</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +779,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./canada.md">← 🇨🇦 Canada</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./caribbean-netherlands.md">🇧🇶 Caribbean Netherlands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

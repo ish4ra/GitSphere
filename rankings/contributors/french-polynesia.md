@@ -4,19 +4,22 @@
 
 # 🇵🇫 French Polynesia
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><a href="../french-polynesia.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/french-polynesia.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../french-polynesia.md">⭐<br>Repositories<br><sub>🟡 88</sub></a> | <a href="../developers/french-polynesia.md">👥<br>Developers<br><sub>🟡 144</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 51</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **51** | 26 Nov 2026 | <a href="../../data/contributors/PF.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **51** | 9.9k | 26 Nov 2026 | <a href="../../data/contributors/PF.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/ferrucci-franco"><img src="https://avatars.githubusercontent.com/u/49470755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferrucci-franco"><b>Franco N. Ferrucci</b></a><br><sub>&#64;ferrucci-franco · 2 followers</sub></td>
 <td align="right"><b>2,303</b></td>
 <td align="right">1,604</td>
@@ -33,7 +36,7 @@
 <td align="right">82</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/ono7"><img src="https://avatars.githubusercontent.com/u/20385388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ono7"><b>ono7</b></a><br><sub>&#64;ono7 · 1 followers</sub></td>
 <td align="right"><b>1,633</b></td>
 <td align="right">1,629</td>
@@ -42,7 +45,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/smortex"><img src="https://avatars.githubusercontent.com/u/148721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smortex"><b>Romain Tartière</b></a><br><sub>&#64;smortex · 167 followers</sub></td>
 <td align="right"><b>1,077</b></td>
 <td align="right">681</td>
@@ -485,6 +488,59 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **613** | #1 |
+| 🥈 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **223** | #3 |
+| 🥉 | [jburckel](https://github.com/jburckel) <sub>&#64;jburckel</sub> | **210** | #4 |
+| 4 | [Léonard TAVAE](https://github.com/sitle) <sub>&#64;sitle</sub> | **86** | #13 |
+| 5 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **71** | #10 |
+| 6 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **31** | #6 |
+| 7 | [AneoPsy](https://github.com/aneopsy) <sub>&#64;aneopsy</sub> | **22** | #14 |
+| 8 | [N1coc4colA](https://github.com/N1coc4colA) <sub>&#64;N1coc4colA</sub> | **19** | #8 |
+| 9 | [heiariix99](https://github.com/heilea) <sub>&#64;heilea</sub> | **19** | #16 |
+| 10 | [Noah Temeharo](https://github.com/xbrimee) <sub>&#64;xbrimee</sub> | **19** | #17 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **147** | #3 |
+| 🥈 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **15** | #10 |
+| 🥉 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **2** | #6 |
+| 4 | [Jeremy Waters](https://github.com/jaffadog) <sub>&#64;jaffadog</sub> | **1** | #9 |
+| 5 | [AneoPsy](https://github.com/aneopsy) <sub>&#64;aneopsy</sub> | **1** | #14 |
+| 6 | [Olivier Sallenave](https://github.com/desvige) <sub>&#64;desvige</sub> | **1** | #25 |
+| 7 | [Jade MS Delevaux](https://github.com/jade-md) <sub>&#64;jade-md</sub> | **1** | #46 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **82** | #1 |
+| 🥈 | [Didier Corbière](https://github.com/marsender) <sub>&#64;marsender</sub> | **25** | #7 |
+| 🥉 | [AneoPsy](https://github.com/aneopsy) <sub>&#64;aneopsy</sub> | **25** | #14 |
+| 4 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **23** | #6 |
+| 5 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **15** | #3 |
+| 6 | [Jeremy Waters](https://github.com/jaffadog) <sub>&#64;jaffadog</sub> | **13** | #9 |
+| 7 | [Noah Temeharo](https://github.com/xbrimee) <sub>&#64;xbrimee</sub> | **12** | #17 |
+| 8 | [Christophe Raffalli](https://github.com/craff) <sub>&#64;craff</sub> | **8** | #5 |
+| 9 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **4** | #10 |
+| 10 | [Léonard TAVAE](https://github.com/sitle) <sub>&#64;sitle</sub> | **4** | #13 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -497,7 +553,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./french-guiana.md">← 🇬🇫 French Guiana</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./french-southern-territories.md">🇹🇫 French Southern Territories →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

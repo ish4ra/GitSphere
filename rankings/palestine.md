@@ -4,39 +4,42 @@
 
 # 🇵🇸 Palestine
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/palestine.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/palestine.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br>Developers<br><sub>🟡 661</sub></a> | <a href="./contributors/palestine.md">🔥<br>Contributors<br><sub>🟡 107</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/PS.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 6.1k | JavaScript | 10 Dec 2026 | <a href="../data/PS.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/skmail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skmail/responsive-viewer"><b>skmail/responsive-viewer</b></a><br><sub>Responsive Viewer - chrome extension to show multiple screens in one view.</sub></td>
 <td align="right"><b>847</b></td>
 <td align="right">94</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/shadeed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadeed/headers-css"><b>shadeed/headers-css</b></a><br><sub>The blueprint HTML and CSS for 17+ website headers</sub></td>
 <td align="right"><b>518</b></td>
 <td align="right">80</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/AbedAlqaderSwedan1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbedAlqaderSwedan1/ASWCrypter"><b>AbedAlqaderSwedan1/ASWCrypter</b></a><br><sub>An Bash&amp;Python Script For Generating Payloads that Bypasses All Antivirus so far &#91;FUD&#93;</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">83</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by JavaScript (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 19 | ████████ | 439 | #21 <a href="https://github.com/Nazeh-Taha/react-responsive-animate-navbar">Nazeh-Taha/react-responsive-animate-nav…</a> |
+| Python | 13 | █████▌ | 913 | #5 <a href="https://github.com/blshaer/python-by-example">blshaer/python-by-example</a> |
+| TypeScript | 12 | █████ | 1.6k | #1 <a href="https://github.com/skmail/responsive-viewer">skmail/responsive-viewer</a> |
+| No language detected | 7 | ███ | 308 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
+| Dart | 6 | ██▌ | 455 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |
+| CSS | 6 | ██▌ | 216 | #20 <a href="https://github.com/shadeed/underliner">shadeed/underliner</a> |
+| Java | 6 | ██▌ | 73 | #35 <a href="https://github.com/hashimsaffarini/Data_Structures_Course_Round2">hashimsaffarini/Data&#95;Structures&#95;Course&#95;…</a> |
+| Jupyter Notebook | 5 | ██▏ | 252 | #8 <a href="https://github.com/obadakhalili/tinygrad-tensor-puzzles">obadakhalili/tinygrad-tensor-puzzles</a> |
+| C# | 5 | ██▏ | 132 | #23 <a href="https://github.com/Nedal-Esrar/Travel-and-Accommodation-Booking-Platform">Nedal-Esrar/Travel-and-Accommodation-Bo…</a> |
+| PHP | 4 | █▋ | 227 | #11 <a href="https://github.com/msafadi/laravel-eloquent-join-with">msafadi/laravel-eloquent-join-with</a> |
+| Kotlin | 3 | █▎ | 76 | #32 <a href="https://github.com/mohammedalsharif/Valorant-Agents-Show">mohammedalsharif/Valorant-Agents-Show</a> |
+| HTML | 2 | ▉ | 524 | #2 <a href="https://github.com/shadeed/headers-css">shadeed/headers-css</a> |
+| Shell | 2 | ▉ | 300 | #3 <a href="https://github.com/AbedAlqaderSwedan1/ASWCrypter">AbedAlqaderSwedan1/ASWCrypter</a> |
+| Vue | 2 | ▉ | 280 | #10 <a href="https://github.com/skmail/vue-free-transform">skmail/vue-free-transform</a> |
+| C | 2 | ▉ | 24 | #53 <a href="https://github.com/tariqodeh0/Birzeit-University-Courses-Projects">tariqodeh0/Birzeit-University-Courses-P…</a> |
+| Ruby | 1 | ▍ | 160 | #12 <a href="https://github.com/ammar/regexp_parser">ammar/regexp&#95;parser</a> |
+| Swift | 1 | ▍ | 80 | #22 <a href="https://github.com/suzanalamassi/ParallaxEffect">suzanalamassi/ParallaxEffect</a> |
+| Dockerfile | 1 | ▍ | 24 | #38 <a href="https://github.com/mhmdio/iac-taskfile-framework">mhmdio/iac-taskfile-framework</a> |
+| C++ | 1 | ▍ | 10 | #71 <a href="https://github.com/Seraj-Omar/Codeforces-Solution">Seraj-Omar/Codeforces-Solution</a> |
+| Assembly | 1 | ▍ | 8 | #80 <a href="https://github.com/mabushelbaia/PIC16F877A-Calculator">mabushelbaia/PIC16F877A-Calculator</a> |
+| SystemVerilog | 1 | ▍ | 7 | #85 <a href="https://github.com/osaidnur/APB-FIFO-Verification-using-UVM">osaidnur/APB-FIFO-Verification-using-UVM</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇰🇼 <a href="./kuwait.md">Kuwait</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./palau.md">← 🇵🇼 Palau</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./panama.md">🇵🇦 Panama →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

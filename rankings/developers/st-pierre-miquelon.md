@@ -4,39 +4,42 @@
 
 # 🇵🇲 St. Pierre &amp; Miquelon
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-<sub><a href="../st-pierre-miquelon.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/st-pierre-miquelon.md">Top Contributors</a></sub>
+| <a href="../st-pierre-miquelon.md">⭐<br>Repositories<br><sub>🟡 21</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 24</sub> | <a href="../contributors/st-pierre-miquelon.md">🔥<br>Contributors<br><sub>🟢 5</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **24** | 13 Dec 2026 | <a href="../../data/developers/PM.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **24** | 0 | 13 Dec 2026 | <a href="../../data/developers/PM.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Sduruty"><img src="https://avatars.githubusercontent.com/u/66385837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sduruty"><b>Sandie DURUTY</b></a><br><sub>&#64;Sduruty</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Saint-Pierre, Saint-Pierre &amp; Miquelon</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/netviolet"><img src="https://avatars.githubusercontent.com/u/10493326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/netviolet"><b>netviolet</b></a><br><sub>&#64;netviolet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Saint-Pierre-et-Miquelon</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/iamzadrotmrproper"><img src="https://avatars.githubusercontent.com/u/183455840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamzadrotmrproper"><b>iamzadrotmrproper</b></a><br><sub>&#64;iamzadrotmrproper</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
@@ -192,6 +195,20 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 2 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| St Pierre &amp; Miquelon (PM) | 4 | ████████ | #3 <a href="https://github.com/iamzadrotmrproper">&#64;iamzadrotmrproper</a> |
+| Saint-Pierre et Miquelon | 4 | ████████ | #11 <a href="https://github.com/YamaCrible">&#64;YamaCrible</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -203,7 +220,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern America:</b> 🇧🇲 <a href="./bermuda.md">Bermuda</a> · 🇨🇦 <a href="./canada.md">Canada</a> · 🇬🇱 <a href="./greenland.md">Greenland</a> · 🇺🇸 <a href="./united-states.md">United States</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./st-martin.md">← 🇲🇫 St. Martin</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./st-vincent-grenadines.md">🇻🇨 St. Vincent &amp; Grenadines →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

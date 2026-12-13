@@ -4,39 +4,42 @@
 
 # 🇳🇿 New Zealand
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/new-zealand.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/new-zealand.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/new-zealand.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/new-zealand.md">🔥<br>Contributors<br><sub>🟡 145</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/NZ.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 389k | JavaScript | 10 Dec 2026 | <a href="../data/NZ.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/portainer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portainer/portainer"><b>portainer/portainer</b></a><br><sub>Making Docker and Kubernetes management easy.</sub></td>
 <td align="right"><b>38,987</b></td>
 <td align="right">2,962</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml2"><b>ageron/handson-ml2</b></a><br><sub>⛔️ DEPRECATED – See https://github.com/ageron/handson-ml3 or handson-mlp instead.</sub></td>
 <td align="right"><b>29,947</b></td>
 <td align="right">13,100</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml"><b>ageron/handson-ml</b></a><br><sub>⛔️ DEPRECATED – See https://github.com/ageron/handson-ml3 or handson-mlp instead.</sub></td>
 <td align="right"><b>25,596</b></td>
 <td align="right">12,638</td>
@@ -724,6 +727,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by JavaScript (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 15 | ████████ | 35k | #14 <a href="https://github.com/RichardLitt/standard-readme">RichardLitt/standard-readme</a> |
+| Go | 12 | ██████▍ | 36k | #7 <a href="https://github.com/axllent/mailpit">axllent/mailpit</a> |
+| Python | 11 | █████▉ | 24k | #13 <a href="https://github.com/VeNoMouS/cloudscraper">VeNoMouS/cloudscraper</a> |
+| C++ | 9 | ████▊ | 39k | #6 <a href="https://github.com/acaudwell/Gource">acaudwell/Gource</a> |
+| TypeScript | 8 | ████▎ | 55k | #1 <a href="https://github.com/portainer/portainer">portainer/portainer</a> |
+| No language detected | 7 | ███▊ | 22k | #8 <a href="https://github.com/kyrolabs/awesome-langchain">kyrolabs/awesome-langchain</a> |
+| Jupyter Notebook | 5 | ██▋ | 74k | #2 <a href="https://github.com/ageron/handson-ml2">ageron/handson-ml2</a> |
+| Ruby | 4 | ██▏ | 13k | #12 <a href="https://github.com/urbanadventurer/WhatWeb">urbanadventurer/WhatWeb</a> |
+| Shell | 3 | █▋ | 25k | #4 <a href="https://github.com/deviantony/docker-elk">deviantony/docker-elk</a> |
+| Elixir | 3 | █▋ | 5.7k | #40 <a href="https://github.com/edgurgel/httpoison">edgurgel/httpoison</a> |
+| C | 3 | █▋ | 5.7k | #39 <a href="https://github.com/SwiftLaTeX/SwiftLaTeX">SwiftLaTeX/SwiftLaTeX</a> |
+| PHP | 3 | █▋ | 4.6k | #49 <a href="https://github.com/jsdecena/laracom">jsdecena/laracom</a> |
+| Swift | 2 | █▏ | 17k | #9 <a href="https://github.com/ChenYilong/iOSInterviewQuestions">ChenYilong/iOSInterviewQuestions</a> |
+| Objective-C | 2 | █▏ | 7.3k | #18 <a href="https://github.com/ChenYilong/iOS9AdaptationTips">ChenYilong/iOS9AdaptationTips</a> |
+| Rust | 2 | █▏ | 6.0k | #20 <a href="https://github.com/nrc/r4cppp">nrc/r4cppp</a> |
+| C# | 2 | █▏ | 5.7k | #27 <a href="https://github.com/ashmind/SharpLab">ashmind/SharpLab</a> |
+| HTML | 2 | █▏ | 2.8k | #81 <a href="https://github.com/SamJoan/droopescan">SamJoan/droopescan</a> |
+| Kotlin | 1 | ▌ | 1.9k | #54 <a href="https://github.com/meganz/android">meganz/android</a> |
+| PowerShell | 1 | ▌ | 1.7k | #63 <a href="https://github.com/Windos/BurntToast">Windos/BurntToast</a> |
+| Makefile | 1 | ▌ | 1.6k | #70 <a href="https://github.com/thenickdude/wacom-driver-fix">thenickdude/wacom-driver-fix</a> |
+| ArkTS | 1 | ▌ | 1.5k | #74 <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu">ChenYilong/CollectionViewClassifyMenu</a> |
+| Lua | 1 | ▌ | 1.4k | #82 <a href="https://github.com/scottmckendry/cyberdream.nvim">scottmckendry/cyberdream.nvim</a> |
+| Java | 1 | ▌ | 1.2k | #95 <a href="https://github.com/aizhimou/pigeon-pod">aizhimou/pigeon-pod</a> |
+| Solidity | 1 | ▌ | 1.2k | #99 <a href="https://github.com/Arachnid/solidity-stringutils">Arachnid/solidity-stringutils</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +773,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Australia and New Zealand:</b> 🇦🇺 <a href="./australia.md">Australia</a> · 🇨🇽 <a href="./christmas-island.md">Christmas Island</a> · 🇨🇨 <a href="./cocos-keeling-islands.md">Cocos (Keeling) Islands</a> · 🇳🇫 <a href="./norfolk-island.md">Norfolk Island</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./new-caledonia.md">← 🇳🇨 New Caledonia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./nicaragua.md">🇳🇮 Nicaragua →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

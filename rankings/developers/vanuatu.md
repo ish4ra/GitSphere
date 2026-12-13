@@ -4,39 +4,42 @@
 
 # 🇻🇺 Vanuatu
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-<sub><a href="../vanuatu.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/vanuatu.md">Top Contributors</a></sub>
+| <a href="../vanuatu.md">⭐<br>Repositories<br><sub>🟡 56</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 80</sub> | <a href="../contributors/vanuatu.md">🔥<br>Contributors<br><sub>🟡 20</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **80** | 06 Dec 2026 | <a href="../../data/developers/VU.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **80** | 66 | 06 Dec 2026 | <a href="../../data/developers/VU.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/alfnitacoder"><img src="https://avatars.githubusercontent.com/u/10040170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfnitacoder"><b>AlffieGeorge</b></a><br><sub>&#64;alfnitacoder</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">17</td>
 <td><sub>Port Vila</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/Pharm2Phork"><img src="https://avatars.githubusercontent.com/u/53356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pharm2Phork"><b>Pharm2phork Project</b></a><br><sub>&#64;Pharm2Phork</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td><sub>Port Vila, Vanuatu</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/a-blu3"><img src="https://avatars.githubusercontent.com/u/50923853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-blu3"><b>A</b></a><br><sub>&#64;a-blu3</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
@@ -584,6 +587,20 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 2 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Port Vila | 13 | ████████ | #1 <a href="https://github.com/alfnitacoder">&#64;alfnitacoder</a> |
+| Port Vila Vanuatu | 3 | █▉ | #21 <a href="https://github.com/gtauanearu">&#64;gtauanearu</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -595,7 +612,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Melanesia:</b> 🇫🇯 <a href="./fiji.md">Fiji</a> · 🇳🇨 <a href="./new-caledonia.md">New Caledonia</a> · 🇵🇬 <a href="./papua-new-guinea.md">Papua New Guinea</a> · 🇸🇧 <a href="./solomon-islands.md">Solomon Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./uzbekistan.md">← 🇺🇿 Uzbekistan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./vatican-city.md">🇻🇦 Vatican City →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

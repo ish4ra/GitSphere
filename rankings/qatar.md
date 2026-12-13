@@ -4,39 +4,42 @@
 
 # 🇶🇦 Qatar
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/qatar.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/qatar.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br>Developers<br><sub>🟡 528</sub></a> | <a href="./contributors/qatar.md">🔥<br>Contributors<br><sub>🟡 127</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/QA.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 8.6k | Python | 10 Dec 2026 | <a href="../data/QA.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/ShadowDumper"><b>Offensive-Panda/ShadowDumper</b></a><br><sub>Shadow Dumper is a powerful tool used to dump LSASS memory, often needed in penetration testing and red teaming. It use…</sub></td>
 <td align="right"><b>595</b></td>
 <td align="right">90</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/ProcessInjectionTechniques"><b>Offensive-Panda/ProcessInjectionTechniques</b></a><br><sub>This comprehensive process injection series is crafted for cybersecurity enthusiasts, researchers, and professionals wh…</sub></td>
 <td align="right"><b>477</b></td>
 <td align="right">86</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/yusuf-musleh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yusuf-musleh/mmar"><b>yusuf-musleh/mmar</b></a><br><sub>mmar is a zero-dependency, self-hostable, cross-platform HTTP tunnel that exposes your localhost to the world on a publ…</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">12</td>
@@ -724,6 +727,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by Python (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 17 | ████████ | 866 | #12 <a href="https://github.com/qcri/codebadger">qcri/codebadger</a> |
+| TypeScript | 13 | ██████▏ | 1.7k | #8 <a href="https://github.com/Abrar74774/FossFLOW">Abrar74774/FossFLOW</a> |
+| Jupyter Notebook | 12 | █████▋ | 637 | #6 <a href="https://github.com/Samimust/predictive-maintenance">Samimust/predictive-maintenance</a> |
+| JavaScript | 9 | ████▎ | 647 | #18 <a href="https://github.com/alotaiba/FlyJSONP">alotaiba/FlyJSONP</a> |
+| C++ | 7 | ███▎ | 1.8k | #1 <a href="https://github.com/Offensive-Panda/ShadowDumper">Offensive-Panda/ShadowDumper</a> |
+| HTML | 7 | ███▎ | 506 | #17 <a href="https://github.com/andrewheiss/ath-quarto">andrewheiss/ath-quarto</a> |
+| No language detected | 6 | ██▉ | 221 | #27 <a href="https://github.com/andrewheiss/ME-GIS">andrewheiss/ME-GIS</a> |
+| Java | 5 | ██▍ | 313 | #30 <a href="https://github.com/qcri-social/AIDR">qcri-social/AIDR</a> |
+| Kotlin | 3 | █▍ | 602 | #7 <a href="https://github.com/myofficework000/Jetpack-Compose-All-in-one-Guide">myofficework000/Jetpack-Compose-All-in-…</a> |
+| R | 3 | █▍ | 281 | #20 <a href="https://github.com/andrewheiss/quarto-wordcount">andrewheiss/quarto-wordcount</a> |
+| CSS | 3 | █▍ | 97 | #47 <a href="https://github.com/andrewheiss/Global-Pandoc-files">andrewheiss/Global-Pandoc-files</a> |
+| Dart | 3 | █▍ | 90 | #42 <a href="https://github.com/aadilkhalifa/virtual-try-on">aadilkhalifa/virtual-try-on</a> |
+| Go | 2 | █ | 338 | #3 <a href="https://github.com/yusuf-musleh/mmar">yusuf-musleh/mmar</a> |
+| PowerShell | 2 | █ | 125 | #26 <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script">Mohamed-Zeghlache/AD-Assessment-PowerSh…</a> |
+| Typst | 1 | ▌ | 293 | #5 <a href="https://github.com/andrewheiss/hikmah-academic-quarto">andrewheiss/hikmah-academic-quarto</a> |
+| C# | 1 | ▌ | 56 | #49 <a href="https://github.com/nirzaf/merconiq">nirzaf/merconiq</a> |
+| C | 1 | ▌ | 39 | #54 <a href="https://github.com/kattaliraees/flutter_esp32_ble_ota">kattaliraees/flutter&#95;esp32&#95;ble&#95;ota</a> |
+| HCL | 1 | ▌ | 38 | #55 <a href="https://github.com/elorm116/devsecops-pipeline">elorm116/devsecops-pipeline</a> |
+| Elixir | 1 | ▌ | 31 | #60 <a href="https://github.com/tanweerdev/fat_ecto">tanweerdev/fat&#95;ecto</a> |
+| PHP | 1 | ▌ | 9 | #88 <a href="https://github.com/MaktApp/Fatora-laravel">MaktApp/Fatora-laravel</a> |
+| Svelte | 1 | ▌ | 8 | #95 <a href="https://github.com/abdallah-azzouni/DoneJar">abdallah-azzouni/DoneJar</a> |
+| Swift | 1 | ▌ | 8 | #96 <a href="https://github.com/chetan-kmr-0607/SimpleNetTracker">chetan-kmr-0607/SimpleNetTracker</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇰🇼 <a href="./kuwait.md">Kuwait</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./puerto-rico.md">← 🇵🇷 Puerto Rico</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./republic-of-the-congo.md">🇨🇬 Republic of the Congo →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

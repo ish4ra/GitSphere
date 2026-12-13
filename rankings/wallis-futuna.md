@@ -4,41 +4,44 @@
 
 # 🇼🇫 Wallis &amp; Futuna
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/wallis-futuna.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/wallis-futuna.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 8</sub> | <a href="./developers/wallis-futuna.md">👥<br>Developers<br><sub>🟢 9</sub></a> | <a href="./contributors/wallis-futuna.md">🔥<br>Contributors<br><sub>🟢 1</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | — | <a href="../data/WF.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **8** | ★ 0 | — | — | <a href="../data/WF.json">JSON</a> |
 
 > **Not yet re-verified.** 8 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/csaraiba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/csaraiba/csaraiba"><b>csaraiba/csaraiba</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/dboyle95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dboyle95/fluffy-funicular"><b>dboyle95/fluffy-funicular</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/hopsingerplayer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hopsingerplayer/hopsingerplayer"><b>hopsingerplayer/hopsingerplayer</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -95,7 +98,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./vietnam.md">← 🇻🇳 Vietnam</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./western-sahara.md">🇪🇭 Western Sahara →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

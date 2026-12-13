@@ -4,39 +4,42 @@
 
 # 🇺🇦 Ukraine
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/ukraine.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/ukraine.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br>Contributors<br><sub>🟡 133</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/UA.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 599k | JavaScript | 10 Dec 2026 | <a href="../data/UA.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/serhii-londar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serhii-londar/open-source-mac-os-apps"><b>serhii-londar/open-source-mac-os-apps</b></a><br><sub>🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://…</sub></td>
 <td align="right"><b>52,291</b></td>
 <td align="right">3,724</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/vadimdemedes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vadimdemedes/ink"><b>vadimdemedes/ink</b></a><br><sub>🌈 React for interactive command-line apps</sub></td>
 <td align="right"><b>40,388</b></td>
 <td align="right">1,076</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/denysdovhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denysdovhan/wtfjs"><b>denysdovhan/wtfjs</b></a><br><sub>🤪 A list of funny and tricky JavaScript examples</sub></td>
 <td align="right"><b>37,688</b></td>
 <td align="right">2,663</td>
@@ -724,6 +727,32 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>16 languages</b> — led by JavaScript (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 17 | ████████ | 176k | #1 <a href="https://github.com/serhii-londar/open-source-mac-os-apps">serhii-londar/open-source-mac-os-apps</a> |
+| TypeScript | 15 | ███████ | 106k | #2 <a href="https://github.com/vadimdemedes/ink">vadimdemedes/ink</a> |
+| Java | 13 | ██████▏ | 55k | #11 <a href="https://github.com/Yalantis/uCrop">Yalantis/uCrop</a> |
+| Swift | 13 | ██████▏ | 51k | #16 <a href="https://github.com/glushchenko/fsnotes">glushchenko/fsnotes</a> |
+| No language detected | 9 | ████▎ | 45k | #10 <a href="https://github.com/xgrommx/awesome-redux">xgrommx/awesome-redux</a> |
+| Python | 8 | ███▊ | 38k | #13 <a href="https://github.com/platformio/platformio-core">platformio/platformio-core</a> |
+| C# | 6 | ██▉ | 45k | #6 <a href="https://github.com/Tyrrrz/YoutubeDownloader">Tyrrrz/YoutubeDownloader</a> |
+| Shell | 4 | █▉ | 32k | #5 <a href="https://github.com/spaceship-prompt/spaceship-prompt">spaceship-prompt/spaceship-prompt</a> |
+| C++ | 4 | █▉ | 15k | #20 <a href="https://github.com/werman/noise-suppression-for-voice">werman/noise-suppression-for-voice</a> |
+| Kotlin | 3 | █▍ | 10k | #40 <a href="https://github.com/Yalantis/Context-Menu.Android">Yalantis/Context-Menu.Android</a> |
+| Go | 2 | █ | 7.9k | #33 <a href="https://github.com/tucnak/telebot">tucnak/telebot</a> |
+| Objective-C | 2 | █ | 5.8k | #47 <a href="https://github.com/Yalantis/FoldingTabBar.iOS">Yalantis/FoldingTabBar.iOS</a> |
+| C | 1 | ▌ | 5.1k | #28 <a href="https://github.com/foobnix/LibreraReader">foobnix/LibreraReader</a> |
+| Rust | 1 | ▌ | 2.8k | #68 <a href="https://github.com/RazrFalcon/cargo-bloat">RazrFalcon/cargo-bloat</a> |
+| PHP | 1 | ▌ | 2.2k | #89 <a href="https://github.com/dedoc/scramble">dedoc/scramble</a> |
+| Ruby | 1 | ▌ | 2.2k | #91 <a href="https://github.com/galetahub/ckeditor">galetahub/ckeditor</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +765,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Europe:</b> 🇧🇾 <a href="./belarus.md">Belarus</a> · 🇧🇬 <a href="./bulgaria.md">Bulgaria</a> · 🇨🇿 <a href="./czechia.md">Czechia</a> · 🇭🇺 <a href="./hungary.md">Hungary</a> · 🇲🇩 <a href="./moldova.md">Moldova</a> · 🇵🇱 <a href="./poland.md">Poland</a> · 🇷🇴 <a href="./romania.md">Romania</a> · 🇷🇺 <a href="./russia.md">Russia</a> · 🇸🇰 <a href="./slovakia.md">Slovakia</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./uganda.md">← 🇺🇬 Uganda</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./united-arab-emirates.md">🇦🇪 United Arab Emirates →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

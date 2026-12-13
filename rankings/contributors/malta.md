@@ -4,19 +4,22 @@
 
 # 🇲🇹 Malta
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><a href="../malta.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/malta.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../malta.md">⭐<br>Repositories<br><sub>🟢 100</sub></a> | <a href="../developers/malta.md">👥<br>Developers<br><sub>🟡 780</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 114</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **114** | 26 Nov 2026 | <a href="../../data/contributors/MT.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **114** | 37k | 26 Nov 2026 | <a href="../../data/contributors/MT.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/jonathan-vella"><img src="https://avatars.githubusercontent.com/u/25802147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathan-vella"><b>Jonathan Vella</b></a><br><sub>&#64;jonathan-vella · 146 followers</sub></td>
 <td align="right"><b>4,295</b></td>
 <td align="right">2,497</td>
@@ -33,7 +36,7 @@
 <td align="right">445</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar · 4,118 followers</sub></td>
 <td align="right"><b>3,977</b></td>
 <td align="right">2,662</td>
@@ -42,7 +45,7 @@
 <td align="right">215</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/novatechflow"><img src="https://avatars.githubusercontent.com/u/1323575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novatechflow"><b>Alexander Alten</b></a><br><sub>&#64;novatechflow · 72 followers</sub></td>
 <td align="right"><b>3,451</b></td>
 <td align="right">2,274</td>
@@ -923,134 +926,88 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/eportelli"><img src="https://avatars.githubusercontent.com/u/4166519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eportelli"><b>Edward Portelli</b></a><br><sub>&#64;eportelli · 1 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/matteorapa"><img src="https://avatars.githubusercontent.com/u/46799259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteorapa"><b>Matteo Rapa</b></a><br><sub>&#64;matteorapa · 2 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/nibinbabu696"><img src="https://avatars.githubusercontent.com/u/76607405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nibinbabu696"><b>Nibin Babu</b></a><br><sub>&#64;nibinbabu696 · 1 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/ziyahan"><img src="https://avatars.githubusercontent.com/u/965759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ziyahan"><b>Ziyahan Albeniz</b></a><br><sub>&#64;ziyahan · 62 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/killroy42"><img src="https://avatars.githubusercontent.com/u/1201793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/killroy42"><b>Sven Neumann</b></a><br><sub>&#64;killroy42 · 57 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/donniewang"><img src="https://avatars.githubusercontent.com/u/3195854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donniewang"><b>Donnie Wang</b></a><br><sub>&#64;donniewang · 3 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/Abdelrahman-Nabil"><img src="https://avatars.githubusercontent.com/u/24702951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdelrahman-Nabil"><b>Abdelrahman Ali</b></a><br><sub>&#64;Abdelrahman-Nabil · 2 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/raihanrms"><img src="https://avatars.githubusercontent.com/u/21366863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raihanrms"><b>Raihan Munim</b></a><br><sub>&#64;raihanrms · 68 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/mccxiv"><img src="https://avatars.githubusercontent.com/u/1700359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mccxiv"><b>Andrea Stella</b></a><br><sub>&#64;mccxiv · 58 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/firepro20"><img src="https://avatars.githubusercontent.com/u/17837413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/firepro20"><b>firepro20</b></a><br><sub>&#64;firepro20 · 9 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/dipeshchaudhari2908"><img src="https://avatars.githubusercontent.com/u/45564499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dipeshchaudhari2908"><b>Dipesh Chaudhari</b></a><br><sub>&#64;dipeshchaudhari2908 · 3 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/Sean-Powell"><img src="https://avatars.githubusercontent.com/u/12112672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sean-Powell"><b>Sean Powell</b></a><br><sub>&#64;Sean-Powell · 3 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/gotenlica"><img src="https://avatars.githubusercontent.com/u/55212120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gotenlica"><b>Freddy Rivera</b></a><br><sub>&#64;gotenlica · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/rtpoz"><img src="https://avatars.githubusercontent.com/u/30939553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtpoz"><b>rtpoz</b></a><br><sub>&#64;rtpoz · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–114
+
+<details>
+<summary><b>Ranks 101–114</b></summary>
+
+| # | Developer | Contributions | Commits | PRs | Reviews | Issues |
+| --: | :-- | --: | --: | --: | --: | --: |
+| 101 | [Edward Portelli](https://github.com/eportelli) <sub>&#64;eportelli</sub> | **3** | 2 | 0 | 0 | 0 |
+| 102 | [Matteo Rapa](https://github.com/matteorapa) <sub>&#64;matteorapa</sub> | **3** | 1 | 0 | 0 | 0 |
+| 103 | [Nibin Babu](https://github.com/nibinbabu696) <sub>&#64;nibinbabu696</sub> | **3** | 0 | 0 | 0 | 0 |
+| 104 | [Ziyahan Albeniz](https://github.com/ziyahan) <sub>&#64;ziyahan</sub> | **2** | 1 | 0 | 0 | 0 |
+| 105 | [Sven Neumann](https://github.com/killroy42) <sub>&#64;killroy42</sub> | **2** | 1 | 0 | 0 | 0 |
+| 106 | [Donnie Wang](https://github.com/donniewang) <sub>&#64;donniewang</sub> | **2** | 0 | 0 | 0 | 0 |
+| 107 | [Abdelrahman Ali](https://github.com/Abdelrahman-Nabil) <sub>&#64;Abdelrahman-Nabil</sub> | **2** | 0 | 0 | 0 | 0 |
+| 108 | [Raihan Munim](https://github.com/raihanrms) <sub>&#64;raihanrms</sub> | **1** | 1 | 0 | 0 | 0 |
+| 109 | [Andrea Stella](https://github.com/mccxiv) <sub>&#64;mccxiv</sub> | **1** | 0 | 0 | 0 | 0 |
+| 110 | [firepro20](https://github.com/firepro20) <sub>&#64;firepro20</sub> | **1** | 0 | 0 | 0 | 1 |
+| 111 | [Dipesh Chaudhari](https://github.com/dipeshchaudhari2908) <sub>&#64;dipeshchaudhari2908</sub> | **1** | 0 | 0 | 0 | 0 |
+| 112 | [Sean Powell](https://github.com/Sean-Powell) <sub>&#64;Sean-Powell</sub> | **1** | 0 | 0 | 0 | 0 |
+| 113 | [Freddy Rivera](https://github.com/gotenlica) <sub>&#64;gotenlica</sub> | **1** | 0 | 0 | 0 | 0 |
+| 114 | [rtpoz](https://github.com/rtpoz) <sub>&#64;rtpoz</sub> | **1** | 0 | 0 | 0 | 0 |
+
+</details>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Jonathan Vella](https://github.com/jonathan-vella) <sub>&#64;jonathan-vella</sub> | **1,277** | #1 |
+| 🥈 | [Kevin Busuttil](https://github.com/KevinBusuttil) <sub>&#64;KevinBusuttil</sub> | **912** | #4 |
+| 🥉 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **824** | #3 |
+| 4 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **677** | #2 |
+| 5 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **388** | #6 |
+| 6 | [Markus Schirp](https://github.com/mbj) <sub>&#64;mbj</sub> | **271** | #9 |
+| 7 | [Timid Robot Zehta](https://github.com/TimidRobot) <sub>&#64;TimidRobot</sub> | **228** | #8 |
+| 8 | [Mark Cilia Vincenti](https://github.com/MarkCiliaVincenti) <sub>&#64;MarkCiliaVincenti</sub> | **117** | #14 |
+| 9 | [Dan Graetzer](https://github.com/newtonlorenz) <sub>&#64;newtonlorenz</sub> | **100** | #18 |
+| 10 | [Filippo Sallemi](https://github.com/tonyputi) <sub>&#64;tonyputi</sub> | **82** | #11 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **792** | #6 |
+| 🥈 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **419** | #2 |
+| 🥉 | [Kevin Busuttil](https://github.com/KevinBusuttil) <sub>&#64;KevinBusuttil</sub> | **250** | #4 |
+| 4 | [Timid Robot Zehta](https://github.com/TimidRobot) <sub>&#64;TimidRobot</sub> | **138** | #8 |
+| 5 | [Filippo Sallemi](https://github.com/tonyputi) <sub>&#64;tonyputi</sub> | **120** | #11 |
+| 6 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **91** | #3 |
+| 7 | [Markus Schirp](https://github.com/mbj) <sub>&#64;mbj</sub> | **81** | #9 |
+| 8 | [Vincent Johansson](https://github.com/johanssonvincent) <sub>&#64;johanssonvincent</sub> | **64** | #20 |
+| 9 | [Raymond Tukpe](https://github.com/jirevwe) <sub>&#64;jirevwe</sub> | **56** | #15 |
+| 10 | [Jonathan Vella](https://github.com/jonathan-vella) <sub>&#64;jonathan-vella</sub> | **48** | #1 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Jonathan Vella](https://github.com/jonathan-vella) <sub>&#64;jonathan-vella</sub> | **445** | #1 |
+| 🥈 | [Alexander Alten](https://github.com/novatechflow) <sub>&#64;novatechflow</sub> | **251** | #3 |
+| 🥉 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **248** | #6 |
+| 4 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **215** | #2 |
+| 5 | [dalerank](https://github.com/dalerank) <sub>&#64;dalerank</sub> | **85** | #10 |
+| 6 | [Filippo Sallemi](https://github.com/tonyputi) <sub>&#64;tonyputi</sub> | **84** | #11 |
+| 7 | [Kevin Busuttil](https://github.com/KevinBusuttil) <sub>&#64;KevinBusuttil</sub> | **77** | #4 |
+| 8 | [Terran](https://github.com/terranc) <sub>&#64;terranc</sub> | **57** | #5 |
+| 9 | [Timid Robot Zehta](https://github.com/TimidRobot) <sub>&#64;TimidRobot</sub> | **37** | #8 |
+| 10 | [James](https://github.com/Koshux) <sub>&#64;Koshux</sub> | **23** | #33 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -1064,7 +1021,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./mali.md">← 🇲🇱 Mali</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./marshall-islands.md">🇲🇭 Marshall Islands →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

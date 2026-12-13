@@ -4,39 +4,42 @@
 
 # 🇺🇬 Uganda
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/uganda.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/uganda.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br>Developers<br><sub>🟡 724</sub></a> | <a href="./contributors/uganda.md">🔥<br>Contributors<br><sub>🟡 90</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/UG.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 11k | Python | 10 Dec 2026 | <a href="../data/UG.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/plotnine"><b>has2k1/plotnine</b></a><br><sub>A Grammar of Graphics for Python</sub></td>
 <td align="right"><b>4,788</b></td>
 <td align="right">275</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/fastapi-beyond-CRUD"><b>jod35/fastapi-beyond-CRUD</b></a><br><sub>This is source code for my FastAPI Beyond CRUD course. A free course I intend on updating very often.</sub></td>
 <td align="right"><b>484</b></td>
 <td align="right">185</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/nmmapper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nmmapper/dnsdumpster"><b>nmmapper/dnsdumpster</b></a><br><sub>A tool to perform DNS reconnaissance on target networks. Among the DNS information got from include subdomains, mx reco…</sub></td>
 <td align="right"><b>383</b></td>
 <td align="right">56</td>
@@ -724,6 +727,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by Python (21 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 21 | ████████ | 7.6k | #1 <a href="https://github.com/has2k1/plotnine">has2k1/plotnine</a> |
+| JavaScript | 18 | ██████▉ | 665 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
+| PHP | 11 | ████▎ | 902 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
+| TypeScript | 11 | ████▎ | 247 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
+| CSS | 6 | ██▎ | 60 | #58 <a href="https://github.com/ikoote1/Portfolio-Setup">ikoote1/Portfolio-Setup</a> |
+| HTML | 5 | █▉ | 233 | #17 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
+| Jupyter Notebook | 5 | █▉ | 209 | #15 <a href="https://github.com/has2k1/plotnine-examples">has2k1/plotnine-examples</a> |
+| Go | 3 | █▏ | 305 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
+| Dart | 3 | █▏ | 48 | #53 <a href="https://github.com/isaacpitwa/flutter_google_maps">isaacpitwa/flutter&#95;google&#95;maps</a> |
+| No language detected | 3 | █▏ | 33 | #66 <a href="https://github.com/OlukaDenis/Microverse-Projects">OlukaDenis/Microverse-Projects</a> |
+| C# | 2 | ▊ | 210 | #14 <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore">TimothyMeadows/reCAPTCHA.AspNetCore</a> |
+| Kotlin | 2 | ▊ | 30 | #49 <a href="https://github.com/ojaynico/ojaynico-kotlin-react-native">ojaynico/ojaynico-kotlin-react-native</a> |
+| C | 1 | ▍ | 180 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
+| Shell | 1 | ▍ | 129 | #16 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
+| Java | 1 | ▍ | 69 | #33 <a href="https://github.com/egimaben/WhatsappCloneAndroid">egimaben/WhatsappCloneAndroid</a> |
+| Fortran | 1 | ▍ | 50 | #41 <a href="https://github.com/has2k1/scikit-misc">has2k1/scikit-misc</a> |
+| Rust | 1 | ▍ | 29 | #44 <a href="https://github.com/MartinKalema/horizontal-scaling-convex">MartinKalema/horizontal-scaling-convex</a> |
+| SCSS | 1 | ▍ | 16 | #62 <a href="https://github.com/KabohaJeanMark/my-portfolio">KabohaJeanMark/my-portfolio</a> |
+| C++ | 1 | ▍ | 14 | #63 <a href="https://github.com/kakairesteven/CMP2103-OOP-with-C-">kakairesteven/CMP2103-OOP-with-C-</a> |
+| Ruby | 1 | ▍ | 14 | #65 <a href="https://github.com/gango-anan/crypto-scraper">gango-anan/crypto-scraper</a> |
+| Nextflow | 1 | ▍ | 12 | #68 <a href="https://github.com/AlfredUg/QuasiFlow">AlfredUg/QuasiFlow</a> |
+| Vue | 1 | ▍ | 7 | #92 <a href="https://github.com/ekastimo/digital-kyc">ekastimo/digital-kyc</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./u-s-virgin-islands.md">← 🇻🇮 U.S. Virgin Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./ukraine.md">🇺🇦 Ukraine →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

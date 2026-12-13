@@ -4,39 +4,42 @@
 
 # 🇦🇩 Andorra
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/andorra.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/andorra.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/andorra.md">👥<br>Developers<br><sub>🟡 500</sub></a> | <a href="./contributors/andorra.md">🔥<br>Contributors<br><sub>🟡 124</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/AD.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 19k | Python | 10 Dec 2026 | <a href="../data/AD.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/John-Lluch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/John-Lluch/SWRevealViewController"><b>John-Lluch/SWRevealViewController</b></a><br><sub>A UIViewController subclass for presenting side view controllers inspired on the FaceBook and Wunderlist apps, done rig…</sub></td>
 <td align="right"><b>4,464</b></td>
 <td align="right">958</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/orbital"><b>AlexAltea/orbital</b></a><br><sub>Experimental PlayStation 4 emulator</sub></td>
 <td align="right"><b>3,648</b></td>
 <td align="right">273</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/jorge07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorge07/symfony-7-es-cqrs-boilerplate"><b>jorge07/symfony-7-es-cqrs-boilerplate</b></a><br><sub>Symfony 7 DDD ES CQRS backend boilerplate.</sub></td>
 <td align="right"><b>1,083</b></td>
 <td align="right">188</td>
@@ -724,6 +727,42 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>26 languages</b> — led by Python (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 16 | ████████ | 1.5k | #12 <a href="https://github.com/niwinz/django-jinja">niwinz/django-jinja</a> |
+| JavaScript | 13 | ██████▌ | 2.4k | #4 <a href="https://github.com/ericrisco/rsc-harness">ericrisco/rsc-harness</a> |
+| TypeScript | 9 | ████▌ | 548 | #16 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
+| PHP | 7 | ███▌ | 2.2k | #3 <a href="https://github.com/jorge07/symfony-7-es-cqrs-boilerplate">jorge07/symfony-7-es-cqrs-boilerplate</a> |
+| C++ | 7 | ███▌ | 944 | #5 <a href="https://github.com/niwinz/phantompy">niwinz/phantompy</a> |
+| Elixir | 6 | ███ | 430 | #27 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
+| C | 4 | ██ | 3.8k | #2 <a href="https://github.com/AlexAltea/orbital">AlexAltea/orbital</a> |
+| Dockerfile | 4 | ██ | 420 | #19 <a href="https://github.com/roboticswithjulia/ros2_rust_workshop">roboticswithjulia/ros2&#95;rust&#95;workshop</a> |
+| HTML | 4 | ██ | 178 | #32 <a href="https://github.com/AlexAltea/keystone.js">AlexAltea/keystone.js</a> |
+| No language detected | 4 | ██ | 63 | #70 <a href="https://github.com/pedro-seo/skills-seo-claude">pedro-seo/skills-seo-claude</a> |
+| Go | 3 | █▌ | 566 | #8 <a href="https://github.com/jmpsec/osctrl">jmpsec/osctrl</a> |
+| Java | 3 | █▌ | 431 | #15 <a href="https://github.com/facundomedica/fast_qr_reader_view">facundomedica/fast&#95;qr&#95;reader&#95;view</a> |
+| Objective-C | 2 | █ | 4.9k | #1 <a href="https://github.com/John-Lluch/SWRevealViewController">John-Lluch/SWRevealViewController</a> |
+| Ruby | 2 | █ | 106 | #41 <a href="https://github.com/solso/source2swagger">solso/source2swagger</a> |
+| C# | 2 | █ | 53 | #51 <a href="https://github.com/alpine-sec/SPECTR3">alpine-sec/SPECTR3</a> |
+| Shell | 2 | █ | 38 | #60 <a href="https://github.com/trebormc/ddev-ai-workspace">trebormc/ddev-ai-workspace</a> |
+| Swift | 2 | █ | 36 | #61 <a href="https://github.com/2stable/Meow">2stable/Meow</a> |
+| Scala | 2 | █ | 23 | #79 <a href="https://github.com/gneotux/spray-swagger-slick-seed">gneotux/spray-swagger-slick-seed</a> |
+| CSS | 1 | ▌ | 302 | #13 <a href="https://github.com/Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot">Cinderella-Man/hands-on-elixir-and-otp-…</a> |
+| Rust | 1 | ▌ | 140 | #22 <a href="https://github.com/AlexAltea/milli-py">AlexAltea/milli-py</a> |
+| Arduino | 1 | ▌ | 118 | #25 <a href="https://github.com/XaviTorello/mifare-classic-toolkit">XaviTorello/mifare-classic-toolkit</a> |
+| Lua | 1 | ▌ | 92 | #30 <a href="https://github.com/solso/api-aggregator">solso/api-aggregator</a> |
+| Groovy | 1 | ▌ | 65 | #42 <a href="https://github.com/ysb33r/groovy-vfs">ysb33r/groovy-vfs</a> |
+| Pascal | 1 | ▌ | 30 | #58 <a href="https://github.com/cadetill/gmlib_v2">cadetill/gmlib&#95;v2</a> |
+| TeX | 1 | ▌ | 26 | #65 <a href="https://github.com/AdrianMastronardi/bookwright">AdrianMastronardi/bookwright</a> |
+| Solidity | 1 | ▌ | 8 | #93 <a href="https://github.com/sjuanati/flashloan">sjuanati/flashloan</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +775,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./american-samoa.md">← 🇦🇸 American Samoa</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./angola.md">🇦🇴 Angola →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,42 @@
 
 # 🇵🇱 Poland
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/poland.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/poland.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/poland.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/poland.md">🔥<br>Contributors<br><sub>🟡 149</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/PL.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 1.1M | TypeScript | 10 Dec 2026 | <a href="../data/PL.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/trimstray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trimstray/the-book-of-secret-knowledge"><b>trimstray/the-book-of-secret-knowledge</b></a><br><sub>A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.</sub></td>
 <td align="right"><b>265,560</b></td>
 <td align="right">15,091</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/exelban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exelban/stats"><b>exelban/stats</b></a><br><sub>macOS system monitor in your menu bar</sub></td>
 <td align="right"><b>43,980</b></td>
 <td align="right">1,690</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/tabler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tabler/tabler"><b>tabler/tabler</b></a><br><sub>Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL.</sub></td>
 <td align="right"><b>42,249</b></td>
 <td align="right">4,460</td>
@@ -724,6 +727,35 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>19 languages</b> — led by TypeScript (28 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 28 | ████████ | 256k | #3 <a href="https://github.com/tabler/tabler">tabler/tabler</a> |
+| JavaScript | 10 | ██▉ | 78k | #6 <a href="https://github.com/tabler/tabler-icons">tabler/tabler-icons</a> |
+| No language detected | 9 | ██▋ | 322k | #1 <a href="https://github.com/trimstray/the-book-of-secret-knowledge">trimstray/the-book-of-secret-knowledge</a> |
+| Swift | 8 | ██▎ | 89k | #2 <a href="https://github.com/exelban/stats">exelban/stats</a> |
+| C# | 7 | ██ | 68k | #9 <a href="https://github.com/QuestPDF/QuestPDF">QuestPDF/QuestPDF</a> |
+| Python | 7 | ██ | 51k | #12 <a href="https://github.com/mrexodia/ida-pro-mcp">mrexodia/ida-pro-mcp</a> |
+| HTML | 5 | █▍ | 43k | #16 <a href="https://github.com/coreui/coreui-free-bootstrap-admin-template">coreui/coreui-free-bootstrap-admin-temp…</a> |
+| Java | 5 | █▍ | 32k | #29 <a href="https://github.com/koral--/android-gif-drawable">koral--/android-gif-drawable</a> |
+| Shell | 4 | █▏ | 32k | #8 <a href="https://github.com/trimstray/nginx-admins-handbook">trimstray/nginx-admins-handbook</a> |
+| C | 3 | ▉ | 23k | #24 <a href="https://github.com/tporadowski/redis">tporadowski/redis</a> |
+| C++ | 3 | ▉ | 15k | #44 <a href="https://github.com/FlaxEngine/FlaxEngine">FlaxEngine/FlaxEngine</a> |
+| PHP | 2 | ▋ | 21k | #15 <a href="https://github.com/piotrplenik/clean-code-php">piotrplenik/clean-code-php</a> |
+| Go | 2 | ▋ | 13k | #35 <a href="https://github.com/allegro/bigcache">allegro/bigcache</a> |
+| Rust | 2 | ▋ | 13k | #32 <a href="https://github.com/vi/websocat">vi/websocat</a> |
+| Fluent | 1 | ▎ | 36k | #4 <a href="https://github.com/qarmin/czkawka">qarmin/czkawka</a> |
+| Dart | 1 | ▎ | 6.0k | #61 <a href="https://github.com/TheLastGimbus/GooglePhotosTakeoutHelper">TheLastGimbus/GooglePhotosTakeoutHelper</a> |
+| Kotlin | 1 | ▎ | 6.0k | #62 <a href="https://github.com/dbacinski/Design-Patterns-In-Kotlin">dbacinski/Design-Patterns-In-Kotlin</a> |
+| Ruby | 1 | ▎ | 4.0k | #80 <a href="https://github.com/bblimke/webmock">bblimke/webmock</a> |
+| Crystal | 1 | ▎ | 3.6k | #98 <a href="https://github.com/veelenga/awesome-crystal">veelenga/awesome-crystal</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +768,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Europe:</b> 🇧🇾 <a href="./belarus.md">Belarus</a> · 🇧🇬 <a href="./bulgaria.md">Bulgaria</a> · 🇨🇿 <a href="./czechia.md">Czechia</a> · 🇭🇺 <a href="./hungary.md">Hungary</a> · 🇲🇩 <a href="./moldova.md">Moldova</a> · 🇷🇴 <a href="./romania.md">Romania</a> · 🇷🇺 <a href="./russia.md">Russia</a> · 🇸🇰 <a href="./slovakia.md">Slovakia</a> · 🇺🇦 <a href="./ukraine.md">Ukraine</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./pitcairn-islands.md">← 🇵🇳 Pitcairn Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./portugal.md">🇵🇹 Portugal →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

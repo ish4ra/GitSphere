@@ -4,41 +4,44 @@
 
 # 🇻🇬 British Virgin Islands
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/british-virgin-islands.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/british-virgin-islands.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/british-virgin-islands.md">👥<br>Developers<br><sub>🟢 85</sub></a> | <a href="./contributors/british-virgin-islands.md">🔥<br>Contributors<br><sub>🟢 18</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/VG.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 2.0k | TypeScript | 10 Dec 2026 | <a href="../data/VG.json">JSON</a> |
 
 > **Not yet re-verified.** 46 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/node-bignum"><b>justmoon/node-bignum</b></a><br><sub>Big integers for Node.js using OpenSSL</sub></td>
 <td align="right"><b>417</b></td>
 <td align="right">115</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/node-extend"><b>justmoon/node-extend</b></a><br><sub>Simple function to extend objects</sub></td>
 <td align="right"><b>347</b></td>
 <td align="right">75</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/galxe-contracts"><b>Galxe/galxe-contracts</b></a><br><sub>Galxe smart contracts</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">102</td>
@@ -726,6 +729,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by No language detected (32 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 32 | ████████ | 211 | #6 <a href="https://github.com/Galxe/protocol-whitepaper">Galxe/protocol-whitepaper</a> |
+| TypeScript | 13 | ███▎ | 180 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
+| JavaScript | 11 | ██▊ | 940 | #1 <a href="https://github.com/justmoon/node-bignum">justmoon/node-bignum</a> |
+| Solidity | 10 | ██▌ | 243 | #3 <a href="https://github.com/Galxe/galxe-contracts">Galxe/galxe-contracts</a> |
+| HTML | 8 | ██ | 10 | #21 <a href="https://github.com/AltEstate/altestate">AltEstate/altestate</a> |
+| Rust | 5 | █▎ | 174 | #4 <a href="https://github.com/ForetagInc/alchemy">ForetagInc/alchemy</a> |
+| Python | 4 | █ | 13 | #20 <a href="https://github.com/flare-research/flare-ai-consensus">flare-research/flare-ai-consensus</a> |
+| Shell | 2 | ▌ | 69 | #9 <a href="https://github.com/OmniFlix/testnets">OmniFlix/testnets</a> |
+| C | 2 | ▌ | 7 | #27 <a href="https://github.com/libbetanet/libbetanet">libbetanet/libbetanet</a> |
+| C# | 1 | ▎ | 83 | #7 <a href="https://github.com/Dener1111/LowRes">Dener1111/LowRes</a> |
+| Dockerfile | 1 | ▎ | 32 | #14 <a href="https://github.com/overliner/ocash-mining-pool">overliner/ocash-mining-pool</a> |
+| Go | 1 | ▎ | 30 | #16 <a href="https://github.com/xpladev/xpla">xpladev/xpla</a> |
+| Java | 1 | ▎ | 24 | #17 <a href="https://github.com/Shadow-Government/MinestomLauncher">Shadow-Government/MinestomLauncher</a> |
+| Rhai | 1 | ▎ | 7 | #23 <a href="https://github.com/unytco/smart_agreement_library">unytco/smart&#95;agreement&#95;library</a> |
+| Move | 1 | ▎ | 5 | #28 <a href="https://github.com/kgen-protocol/smartcontracts">kgen-protocol/smartcontracts</a> |
+| C++ | 1 | ▎ | 4 | #35 <a href="https://github.com/SCNPay/Swiscoin-Master">SCNPay/Swiscoin-Master</a> |
+| WebAssembly | 1 | ▎ | 3 | #36 <a href="https://github.com/CryptoUnit-blockchain/cryptounit">CryptoUnit-blockchain/cryptounit</a> |
+| Dart | 1 | ▎ | 2 | #38 <a href="https://github.com/JDI-Group/moonchain-wallet-shared">JDI-Group/moonchain-wallet-shared</a> |
+| Jupyter Notebook | 1 | ▎ | 2 | #39 <a href="https://github.com/AI-Isaiah/CodeAcademy-Data_Scientist_Machine_Learning">AI-Isaiah/CodeAcademy-Data&#95;Scientist&#95;Ma…</a> |
+| CMake | 1 | ▎ | 0 | #56 <a href="https://github.com/TexasHoldemPokerChain/TexasHoldemPokerChain">TexasHoldemPokerChain/TexasHoldemPokerC…</a> |
+| CSS | 1 | ▎ | 0 | #67 <a href="https://github.com/dApployxyz/docs">dApployxyz/docs</a> |
+| PHP | 1 | ▎ | 0 | #98 <a href="https://github.com/Rocciavelli/jobfinder.server">Rocciavelli/jobfinder.server</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +774,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./british-indian-ocean-territory.md">← 🇮🇴 British Indian Ocean Territory</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./brunei.md">🇧🇳 Brunei →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

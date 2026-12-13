@@ -4,39 +4,42 @@
 
 # 🇨🇲 Cameroon
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/cameroon.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/cameroon.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br>Developers<br><sub>🟡 759</sub></a> | <a href="./contributors/cameroon.md">🔥<br>Contributors<br><sub>🟡 158</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/CM.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 17k | TypeScript | 10 Dec 2026 | <a href="../data/CM.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/circle"><b>ln-dev7/circle</b></a><br><sub>UI - Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows trackin…</sub></td>
 <td align="right"><b>4,805</b></td>
 <td align="right">508</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Blair2004.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blair2004/NexoPOS"><b>Blair2004/NexoPOS</b></a><br><sub>Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, repor…</sub></td>
 <td align="right"><b>1,314</b></td>
 <td align="right">588</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/tcgdex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcgdex/cards-database"><b>tcgdex/cards-database</b></a><br><sub>Pokémon Trading Card Game Card (TCG) Database for the TCGdex API. ⭐ Leave a star if the project interest you !</sub></td>
 <td align="right"><b>1,229</b></td>
 <td align="right">259</td>
@@ -724,6 +727,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by TypeScript (26 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 26 | ████████ | 8.2k | #1 <a href="https://github.com/ln-dev7/circle">ln-dev7/circle</a> |
+| JavaScript | 12 | ███▊ | 943 | #15 <a href="https://github.com/andrewcoelho/react-text-editor">andrewcoelho/react-text-editor</a> |
+| Python | 10 | ███▏ | 1.3k | #5 <a href="https://github.com/RMPR/atbswp">RMPR/atbswp</a> |
+| Dart | 9 | ██▊ | 581 | #24 <a href="https://github.com/yunweneric/flutter-widgethub">yunweneric/flutter-widgethub</a> |
+| HTML | 7 | ██▏ | 643 | #12 <a href="https://github.com/ln-dev7/logos-apps">ln-dev7/logos-apps</a> |
+| Java | 5 | █▌ | 385 | #29 <a href="https://github.com/CodeBoy722/ViewPager2_Transformers">CodeBoy722/ViewPager2&#95;Transformers</a> |
+| No language detected | 4 | █▎ | 57 | #62 <a href="https://github.com/AnonymousDesley/version-control-starter-guide">AnonymousDesley/version-control-starter…</a> |
+| PHP | 3 | ▉ | 1.7k | #2 <a href="https://github.com/Blair2004/NexoPOS">Blair2004/NexoPOS</a> |
+| Swift | 3 | ▉ | 940 | #4 <a href="https://github.com/elliottminns/blackfire">elliottminns/blackfire</a> |
+| C | 3 | ▉ | 129 | #37 <a href="https://github.com/douggilliland/Retro-Computers">douggilliland/Retro-Computers</a> |
+| Kotlin | 2 | ▋ | 784 | #6 <a href="https://github.com/dekusms/DekuSMS-Android">dekusms/DekuSMS-Android</a> |
+| C# | 2 | ▋ | 78 | #45 <a href="https://github.com/YBTopaz8/Dimmer-MAUI">YBTopaz8/Dimmer-MAUI</a> |
+| Go | 2 | ▋ | 30 | #60 <a href="https://github.com/elhmn/ckp">elhmn/ckp</a> |
+| Jupyter Notebook | 2 | ▋ | 21 | #86 <a href="https://github.com/tem-ctrl/passport_ocr">tem-ctrl/passport&#95;ocr</a> |
+| C++ | 1 | ▎ | 523 | #7 <a href="https://github.com/yunweneric/flutter-open-ui">yunweneric/flutter-open-ui</a> |
+| CSS | 1 | ▎ | 372 | #9 <a href="https://github.com/djantche/site-du-zero-old-pdf">djantche/site-du-zero-old-pdf</a> |
+| Nix | 1 | ▎ | 244 | #14 <a href="https://github.com/elliottminns/dotfiles">elliottminns/dotfiles</a> |
+| HCL | 1 | ▎ | 164 | #19 <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert">donaldte/azure-devops-bootcamp-zero-a-e…</a> |
+| MQL5 | 1 | ▎ | 149 | #23 <a href="https://github.com/nkanven/MT4-MT5-Trading-EA-Collections">nkanven/MT4-MT5-Trading-EA-Collections</a> |
+| VHDL | 1 | ▎ | 78 | #39 <a href="https://github.com/douggilliland/MultiComp">douggilliland/MultiComp</a> |
+| GDScript | 1 | ▎ | 35 | #53 <a href="https://github.com/rich1richard/StoryTeller-Engine">rich1richard/StoryTeller-Engine</a> |
+| Rust | 1 | ▎ | 19 | #63 <a href="https://github.com/AssahBismarkabah/Snif">AssahBismarkabah/Snif</a> |
+| Svelte | 1 | ▎ | 12 | #80 <a href="https://github.com/michaelnji/avecas">michaelnji/avecas</a> |
+| Shell | 1 | ▎ | 10 | #90 <a href="https://github.com/RMPR/fedora-install">RMPR/fedora-install</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +773,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇫 <a href="./central-african-republic.md">Central African Republic</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇶 <a href="./equatorial-guinea.md">Equatorial Guinea</a> · 🇬🇦 <a href="./gabon.md">Gabon</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a> · 🇸🇹 <a href="./sao-tome-principe.md">São Tomé &amp; Príncipe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./cambodia.md">← 🇰🇭 Cambodia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./canada.md">🇨🇦 Canada →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,42 @@
 
 # 🇨🇰 Cook Islands
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><a href="../cook-islands.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/cook-islands.md">Top Contributors</a></sub>
+| <a href="../cook-islands.md">⭐<br>Repositories<br><sub>🟡 33</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 34</sub> | <a href="../contributors/cook-islands.md">🔥<br>Contributors<br><sub>🟡 10</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 06 Dec 2026 | <a href="../../data/developers/CK.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **34** | 45 | 06 Dec 2026 | <a href="../../data/developers/CK.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/cacamelio"><img src="https://avatars.githubusercontent.com/u/175979272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cacamelio"><b>cacamelio</b></a><br><sub>&#64;cacamelio</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">33</td>
 <td><sub>Aitutaki, Cook Islands</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/Jasielprogramador"><img src="https://avatars.githubusercontent.com/u/49266452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jasielprogramador"><b>Asier</b></a><br><sub>&#64;Jasielprogramador</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">108</td>
 <td><sub>Islas cook</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/FriedKhan"><img src="https://avatars.githubusercontent.com/u/19413019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FriedKhan"><b>Fried</b></a><br><sub>&#64;FriedKhan</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
@@ -262,6 +265,20 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 2 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Rarotonga | 5 | ████████ | #9 <a href="https://github.com/tumunu">&#64;tumunu</a> |
+| Cookeilanden (CK) | 3 | ████▊ | #13 <a href="https://github.com/okiefunnyfun">&#64;okiefunnyfun</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -273,7 +290,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./comoros.md">← 🇰🇲 Comoros</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./costa-rica.md">🇨🇷 Costa Rica →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

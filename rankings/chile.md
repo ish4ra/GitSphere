@@ -4,39 +4,42 @@
 
 # 🇨🇱 Chile
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/chile.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/chile.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br>Contributors<br><sub>🟡 167</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/CL.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 68k | Python | 10 Dec 2026 | <a href="../data/CL.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/chaskiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chaskiq/chaskiq"><b>chaskiq/chaskiq</b></a><br><sub>A full featured Live Chat, Support &amp; Marketing platform, alternative to Intercom, Drift, Crisp.</sub></td>
 <td align="right"><b>3,585</b></td>
 <td align="right">511</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/agucova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agucova/awesome-esp"><b>agucova/awesome-esp</b></a><br><sub>📶 A curated list of awesome ESP8266/32 projects and code</sub></td>
 <td align="right"><b>2,855</b></td>
 <td align="right">199</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/michelson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michelson/Dante"><b>michelson/Dante</b></a><br><sub>Just another Medium wysiwyg editor clone</sub></td>
 <td align="right"><b>2,036</b></td>
 <td align="right">190</td>
@@ -724,6 +727,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by Python (14 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 14 | ████████ | 7.4k | #9 <a href="https://github.com/Mjrovai/OpenCV-Face-Recognition">Mjrovai/OpenCV-Face-Recognition</a> |
+| JavaScript | 13 | ███████▍ | 11k | #7 <a href="https://github.com/tomas/needle">tomas/needle</a> |
+| TypeScript | 12 | ██████▉ | 11k | #1 <a href="https://github.com/chaskiq/chaskiq">chaskiq/chaskiq</a> |
+| PHP | 10 | █████▊ | 6.5k | #4 <a href="https://github.com/nicolaslopezj/searchable">nicolaslopezj/searchable</a> |
+| No language detected | 8 | ████▋ | 8.8k | #2 <a href="https://github.com/agucova/awesome-esp">agucova/awesome-esp</a> |
+| C++ | 7 | ████ | 4.1k | #16 <a href="https://github.com/ColdGrub1384/Pyto">ColdGrub1384/Pyto</a> |
+| Go | 4 | ██▎ | 2.5k | #18 <a href="https://github.com/eliukblau/pixterm">eliukblau/pixterm</a> |
+| Jupyter Notebook | 4 | ██▎ | 1.7k | #27 <a href="https://github.com/hollowstrawberry/kohya-colab">hollowstrawberry/kohya-colab</a> |
+| C | 4 | ██▎ | 1.2k | #65 <a href="https://github.com/jakeajames/rootlessJB3">jakeajames/rootlessJB3</a> |
+| Swift | 3 | █▊ | 2.9k | #6 <a href="https://github.com/Lord-Kamina/SwiftDefaultApps">Lord-Kamina/SwiftDefaultApps</a> |
+| Ruby | 3 | █▊ | 2.2k | #14 <a href="https://github.com/michelson/lazy_high_charts">michelson/lazy&#95;high&#95;charts</a> |
+| Objective-C | 3 | █▊ | 2.0k | #21 <a href="https://github.com/matmartinez/MMNumberKeyboard">matmartinez/MMNumberKeyboard</a> |
+| Java | 2 | █▏ | 1.2k | #25 <a href="https://github.com/asystat/Final-Android-Resizer">asystat/Final-Android-Resizer</a> |
+| Pascal | 2 | █▏ | 1.1k | #33 <a href="https://github.com/RRUZ/delphi-ide-theme-editor">RRUZ/delphi-ide-theme-editor</a> |
+| HTML | 2 | █▏ | 622 | #66 <a href="https://github.com/opensaludlab/ciencia_datos">opensaludlab/ciencia&#95;datos</a> |
+| GDScript | 1 | ▋ | 991 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
+| R | 1 | ▋ | 742 | #30 <a href="https://github.com/jbkunst/highcharter">jbkunst/highcharter</a> |
+| PowerShell | 1 | ▋ | 562 | #44 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
+| CoffeeScript | 1 | ▋ | 426 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
+| Lua | 1 | ▋ | 353 | #68 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
+| Vue | 1 | ▋ | 343 | #72 <a href="https://github.com/felipeleivav/yboard">felipeleivav/yboard</a> |
+| Dart | 1 | ▋ | 334 | #76 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
+| Shell | 1 | ▋ | 291 | #85 <a href="https://github.com/diegoulloao/ioquake3-mac-install">diegoulloao/ioquake3-mac-install</a> |
+| TeX | 1 | ▋ | 272 | #94 <a href="https://github.com/dccuchile/CC6205">dccuchile/CC6205</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +773,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./chad.md">← 🇹🇩 Chad</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./china.md">🇨🇳 China →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

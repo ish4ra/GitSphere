@@ -4,39 +4,42 @@
 
 # 🇸🇧 Solomon Islands
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-<sub><a href="../solomon-islands.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/solomon-islands.md">Top Contributors</a></sub>
+| <a href="../solomon-islands.md">⭐<br>Repositories<br><sub>🟡 49</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 78</sub> | <a href="../contributors/solomon-islands.md">🔥<br>Contributors<br><sub>🟡 25</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **78** | 06 Dec 2026 | <a href="../../data/developers/SB.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **78** | 128 | 06 Dec 2026 | <a href="../../data/developers/SB.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/anikwai"><img src="https://avatars.githubusercontent.com/u/15828026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anikwai"><b>Watson Cyrus Anikwai</b></a><br><sub>&#64;anikwai</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">220</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/masachi"><img src="https://avatars.githubusercontent.com/u/16058804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masachi"><b>YukinoshitaKyaru</b></a><br><sub>&#64;masachi</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">82</td>
 <td><sub>Solomon Islands</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/bryanrscott"><img src="https://avatars.githubusercontent.com/u/4473505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryanrscott"><b>Bryan</b></a><br><sub>&#64;bryanrscott</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">5</td>
@@ -570,6 +573,22 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 4 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Honiara | 22 | ████████ | #3 <a href="https://github.com/bryanrscott">&#64;bryanrscott</a> |
+| Salomonseilanden (SB) | 4 | █▌ | #25 <a href="https://github.com/crazyladyleon">&#64;crazyladyleon</a> |
+| Solomon Islands (SB) | 3 | █▏ | #28 <a href="https://github.com/sweetypiesnoxj">&#64;sweetypiesnoxj</a> |
+| Honiara Solomon Islands | 3 | █▏ | #43 <a href="https://github.com/ace-real-property">&#64;ace-real-property</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -581,7 +600,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Melanesia:</b> 🇫🇯 <a href="./fiji.md">Fiji</a> · 🇳🇨 <a href="./new-caledonia.md">New Caledonia</a> · 🇵🇬 <a href="./papua-new-guinea.md">Papua New Guinea</a> · 🇻🇺 <a href="./vanuatu.md">Vanuatu</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./slovenia.md">← 🇸🇮 Slovenia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./somalia.md">🇸🇴 Somalia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

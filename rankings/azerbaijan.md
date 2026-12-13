@@ -4,39 +4,42 @@
 
 # 🇦🇿 Azerbaijan
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/azerbaijan.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/azerbaijan.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/azerbaijan.md">👥<br>Developers<br><sub>🟡 943</sub></a> | <a href="./contributors/azerbaijan.md">🔥<br>Contributors<br><sub>🟡 134</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 21k | Python | 10 Dec 2026 | <a href="../data/AZ.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/al1abb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/al1abb/invoify"><b>al1abb/invoify</b></a><br><sub>An invoice generator app built using Next.js, Typescript, and Shadcn</sub></td>
 <td align="right"><b>6,409</b></td>
 <td align="right">760</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/ScrewFast"><b>mearashadowfax/ScrewFast</b></a><br><sub>Open-source Astro website template with sleek, customizable TailwindCSS components</sub></td>
 <td align="right"><b>1,455</b></td>
 <td align="right">394</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/sabuhish.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sabuhish/fastapi-mail"><b>sabuhish/fastapi-mail</b></a><br><sub>Fastapi mail system sending mails(individual, bulk) attachments(individual, bulk)</sub></td>
 <td align="right"><b>1,018</b></td>
 <td align="right">113</td>
@@ -724,6 +727,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by Python (28 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 28 | ████████ | 5.4k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
+| No language detected | 8 | ██▎ | 783 | #16 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
+| JavaScript | 7 | ██ | 247 | #48 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
+| TypeScript | 6 | █▊ | 6.8k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
+| Dart | 6 | █▊ | 666 | #13 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
+| Swift | 6 | █▊ | 508 | #28 <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater">Nijat-Hamid/Debloatfy-Android&#95;App&#95;Deblo…</a> |
+| Rust | 5 | █▍ | 743 | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
+| C# | 5 | █▍ | 689 | #12 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
+| Java | 5 | █▍ | 344 | #17 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
+| Kotlin | 4 | █▏ | 503 | #15 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
+| PHP | 4 | █▏ | 448 | #10 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
+| Astro | 3 | ▉ | 1.7k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
+| Go | 3 | ▉ | 920 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
+| HTML | 2 | ▋ | 315 | #14 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
+| C | 2 | ▋ | 163 | #36 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
+| CSS | 2 | ▋ | 25 | #89 <a href="https://github.com/theahmadov/NIVOSITE">theahmadov/NIVOSITE</a> |
+| QML | 1 | ▎ | 165 | #24 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
+| EJS | 1 | ▎ | 52 | #60 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |
+| PLSQL | 1 | ▎ | 18 | #79 <a href="https://github.com/raminorujov/hackerrank">raminorujov/hackerrank</a> |
+| C++ | 1 | ▎ | 9 | #100 <a href="https://github.com/orkhan-muradov-dev/qt-text-matcher">orkhan-muradov-dev/qt-text-matcher</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇰🇼 <a href="./kuwait.md">Kuwait</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./austria.md">← 🇦🇹 Austria</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./bahamas.md">🇧🇸 Bahamas →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

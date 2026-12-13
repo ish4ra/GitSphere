@@ -4,39 +4,42 @@
 
 # 🇲🇭 Marshall Islands
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><a href="../marshall-islands.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/marshall-islands.md">Top Contributors</a></sub>
+| <a href="../marshall-islands.md">⭐<br>Repositories<br><sub>🟡 83</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 39</sub> | <a href="../contributors/marshall-islands.md">🔥<br>Contributors<br><sub>🟡 8</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **39** | 08 Dec 2026 | <a href="../../data/developers/MH.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **39** | 2.2k | 08 Dec 2026 | <a href="../../data/developers/MH.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Naville"><img src="https://avatars.githubusercontent.com/u/5205699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naville"><b>Zhang</b></a><br><sub>&#64;Naville</sub></td>
 <td align="right"><b>1,317</b></td>
 <td align="right">23</td>
 <td><sub>lib/Analysis</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/P20-ORG"><img src="https://avatars.githubusercontent.com/u/136674277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/P20-ORG"><b>P20</b></a><br><sub>&#64;P20-ORG</sub></td>
 <td align="right"><b>713</b></td>
 <td align="right">1</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/usrlibzy"><img src="https://avatars.githubusercontent.com/u/24848690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/usrlibzy"><b>libzy.so</b></a><br><sub>&#64;usrlibzy</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">33</td>
@@ -297,6 +300,22 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 4 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Marshall Islands (MH) | 8 | ████████ | #17 <a href="https://github.com/disasterboyximik">&#64;disasterboyximik</a> |
+| Majuro | 5 | █████ | #11 <a href="https://github.com/EKSwitaj">&#64;EKSwitaj</a> |
+| lib | 4 | ████ | #1 <a href="https://github.com/Naville">&#64;Naville</a> |
+| Marshalleilanden (MH) | 3 | ███ | #20 <a href="https://github.com/dreamsmokerubix">&#64;dreamsmokerubix</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -308,7 +327,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇬🇺 <a href="./guam.md">Guam</a> · 🇰🇮 <a href="./kiribati.md">Kiribati</a> · 🇫🇲 <a href="./micronesia.md">Micronesia</a> · 🇳🇷 <a href="./nauru.md">Nauru</a> · 🇲🇵 <a href="./northern-mariana-islands.md">Northern Mariana Islands</a> · 🇵🇼 <a href="./palau.md">Palau</a> · 🇺🇲 <a href="./u-s-outlying-islands.md">U.S. Outlying Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./malta.md">← 🇲🇹 Malta</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./martinique.md">🇲🇶 Martinique →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

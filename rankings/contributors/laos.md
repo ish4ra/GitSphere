@@ -4,19 +4,22 @@
 
 # 🇱🇦 Laos
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-<sub><a href="../laos.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/laos.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../laos.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/laos.md">👥<br>Developers<br><sub>🟡 615</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 118</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **118** | 26 Nov 2026 | <a href="../../data/contributors/LA.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **118** | 13k | 26 Nov 2026 | <a href="../../data/contributors/LA.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/huevangxp"><img src="https://avatars.githubusercontent.com/u/58817289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huevangxp"><b>Hue Vang</b></a><br><sub>&#64;huevangxp · 21 followers</sub></td>
 <td align="right"><b>3,117</b></td>
 <td align="right">3,103</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/jan-jao"><img src="https://avatars.githubusercontent.com/u/18229355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jan-jao"><b>Jan Jao</b></a><br><sub>&#64;jan-jao · 43 followers</sub></td>
 <td align="right"><b>1,400</b></td>
 <td align="right">1,191</td>
@@ -42,7 +45,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/bobby-sills"><img src="https://avatars.githubusercontent.com/u/76852105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobby-sills"><b>Bobby Sills</b></a><br><sub>&#64;bobby-sills · 21 followers</sub></td>
 <td align="right"><b>1,025</b></td>
 <td align="right">987</td>
@@ -923,170 +926,87 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/Kongphet2492"><img src="https://avatars.githubusercontent.com/u/83286072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kongphet2492"><b>Kongphet Soutthivongnorlath</b></a><br><sub>&#64;Kongphet2492 · 1 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/Seng555"><img src="https://avatars.githubusercontent.com/u/91038988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seng555"><b>Seng</b></a><br><sub>&#64;Seng555 · 12 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/SinxaiTHAVISING"><img src="https://avatars.githubusercontent.com/u/98721709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SinxaiTHAVISING"><b>Sinxai THAVISING</b></a><br><sub>&#64;SinxaiTHAVISING · 3 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/mounoydev"><img src="https://avatars.githubusercontent.com/u/5955986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mounoydev"><b>Khampasith Chanthavong</b></a><br><sub>&#64;mounoydev · 3 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/Phoudthavisack"><img src="https://avatars.githubusercontent.com/u/66727427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phoudthavisack"><b>Phoudthavisack</b></a><br><sub>&#64;Phoudthavisack · 8 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/tikgithub"><img src="https://avatars.githubusercontent.com/u/49874045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tikgithub"><b>Mr. Vadsalasack VORLAVONGSOR</b></a><br><sub>&#64;tikgithub · 3 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/SitthiphoneDev"><img src="https://avatars.githubusercontent.com/u/108825240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SitthiphoneDev"><b>Sitthiphone</b></a><br><sub>&#64;SitthiphoneDev · 5 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/Kicks-Me"><img src="https://avatars.githubusercontent.com/u/45519441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kicks-Me"><b>Kicks Me</b></a><br><sub>&#64;Kicks-Me · 3 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/nguyyentantai"><img src="https://avatars.githubusercontent.com/u/48680593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nguyyentantai"><b>Tai Nguyen</b></a><br><sub>&#64;nguyyentantai · 3 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/LethDz"><img src="https://avatars.githubusercontent.com/u/49860142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LethDz"><b>Lê Thanh Dũng</b></a><br><sub>&#64;LethDz · 8 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/F0x45N"><img src="https://avatars.githubusercontent.com/u/43740844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/F0x45N"><b>Yotsawang Sorangkoun</b></a><br><sub>&#64;F0x45N · 4 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/GH3a"><img src="https://avatars.githubusercontent.com/u/64625271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GH3a"><b>GH3a</b></a><br><sub>&#64;GH3a · 4 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/Jackk-Doe"><img src="https://avatars.githubusercontent.com/u/74220155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jackk-Doe"><b>Sengthavong Philavong</b></a><br><sub>&#64;Jackk-Doe · 7 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/phoudthaxaysisomboun"><img src="https://avatars.githubusercontent.com/u/20624274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phoudthaxaysisomboun"><b>Phoudthaxay Sisomboun</b></a><br><sub>&#64;phoudthaxaysisomboun · 2 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/Meng221"><img src="https://avatars.githubusercontent.com/u/115878432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meng221"><b>Meng Moua✅</b></a><br><sub>&#64;Meng221 · 3 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/frankxayachack"><img src="https://avatars.githubusercontent.com/u/5785520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankxayachack"><b>Sengxay Xayachack</b></a><br><sub>&#64;frankxayachack · 16 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/lexsmoke"><img src="https://avatars.githubusercontent.com/u/92567298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lexsmoke"><b>Kritsana</b></a><br><sub>&#64;lexsmoke · 3 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/Taithong"><img src="https://avatars.githubusercontent.com/u/70885058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taithong"><b>Dueo</b></a><br><sub>&#64;Taithong · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–118
+
+<details>
+<summary><b>Ranks 101–118</b></summary>
+
+| # | Developer | Contributions | Commits | PRs | Reviews | Issues |
+| --: | :-- | --: | --: | --: | --: | --: |
+| 101 | [Kongphet Soutthivongnorlath](https://github.com/Kongphet2492) <sub>&#64;Kongphet2492</sub> | **4** | 3 | 0 | 0 | 0 |
+| 102 | [Seng](https://github.com/Seng555) <sub>&#64;Seng555</sub> | **4** | 2 | 0 | 0 | 0 |
+| 103 | [Sinxai THAVISING](https://github.com/SinxaiTHAVISING) <sub>&#64;SinxaiTHAVISING</sub> | **4** | 2 | 0 | 0 | 0 |
+| 104 | [Khampasith Chanthavong](https://github.com/mounoydev) <sub>&#64;mounoydev</sub> | **4** | 0 | 0 | 0 | 1 |
+| 105 | [Phoudthavisack](https://github.com/Phoudthavisack) <sub>&#64;Phoudthavisack</sub> | **3** | 2 | 0 | 0 | 0 |
+| 106 | [Mr. Vadsalasack VORLAVONGSOR](https://github.com/tikgithub) <sub>&#64;tikgithub</sub> | **3** | 1 | 0 | 0 | 0 |
+| 107 | [Sitthiphone](https://github.com/SitthiphoneDev) <sub>&#64;SitthiphoneDev</sub> | **3** | 0 | 0 | 0 | 0 |
+| 108 | [Kicks Me](https://github.com/Kicks-Me) <sub>&#64;Kicks-Me</sub> | **2** | 2 | 0 | 0 | 0 |
+| 109 | [Tai Nguyen](https://github.com/nguyyentantai) <sub>&#64;nguyyentantai</sub> | **2** | 2 | 0 | 0 | 0 |
+| 110 | [Lê Thanh Dũng](https://github.com/LethDz) <sub>&#64;LethDz</sub> | **2** | 1 | 0 | 0 | 0 |
+| 111 | [Yotsawang Sorangkoun](https://github.com/F0x45N) <sub>&#64;F0x45N</sub> | **2** | 1 | 0 | 0 | 0 |
+| 112 | [GH3a](https://github.com/GH3a) <sub>&#64;GH3a</sub> | **2** | 1 | 0 | 0 | 0 |
+| 113 | [Sengthavong Philavong](https://github.com/Jackk-Doe) <sub>&#64;Jackk-Doe</sub> | **2** | 0 | 0 | 0 | 0 |
+| 114 | [Phoudthaxay Sisomboun](https://github.com/phoudthaxaysisomboun) <sub>&#64;phoudthaxaysisomboun</sub> | **2** | 0 | 1 | 0 | 0 |
+| 115 | [Meng Moua✅](https://github.com/Meng221) <sub>&#64;Meng221</sub> | **1** | 1 | 0 | 0 | 0 |
+| 116 | [Sengxay Xayachack](https://github.com/frankxayachack) <sub>&#64;frankxayachack</sub> | **1** | 0 | 0 | 0 | 0 |
+| 117 | [Kritsana](https://github.com/lexsmoke) <sub>&#64;lexsmoke</sub> | **1** | 0 | 0 | 0 | 0 |
+| 118 | [Dueo](https://github.com/Taithong) <sub>&#64;Taithong</sub> | **1** | 0 | 0 | 0 | 0 |
+
+</details>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **204** | #2 |
+| 🥈 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **46** | #5 |
+| 🥉 | [Vongsi](https://github.com/Vongsi) <sub>&#64;Vongsi</sub> | **46** | #15 |
+| 4 | [Lohn Xongmixay](https://github.com/lohnxongmixay) <sub>&#64;lohnxongmixay</sub> | **24** | #35 |
+| 5 | [Thanongsine Chanthakham](https://github.com/Tedev555) <sub>&#64;Tedev555</sub> | **23** | #20 |
+| 6 | [Ketsadaphone BOUTPANYDA](https://github.com/JarnKet) <sub>&#64;JarnKet</sub> | **20** | #14 |
+| 7 | [Bobby Sills](https://github.com/bobby-sills) <sub>&#64;bobby-sills</sub> | **19** | #3 |
+| 8 | [BarlusCuda](https://github.com/barluscuda) <sub>&#64;barluscuda</sub> | **15** | #10 |
+| 9 | [KYE](https://github.com/SouksavathPMS) <sub>&#64;SouksavathPMS</sub> | **14** | #25 |
+| 10 | [Touxy JK](https://github.com/tou8xiong) <sub>&#64;tou8xiong</sub> | **13** | #13 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **8** | #5 |
+| 🥈 | [Touxy JK](https://github.com/tou8xiong) <sub>&#64;tou8xiong</sub> | **1** | #13 |
+| 🥉 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **1** | #51 |
+| 4 | [Tee](https://github.com/theech) <sub>&#64;theech</sub> | **1** | #63 |
+| 5 | [BounkhongDev](https://github.com/BounkhongDev) <sub>&#64;BounkhongDev</sub> | **1** | #65 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [KYE](https://github.com/SouksavathPMS) <sub>&#64;SouksavathPMS</sub> | **47** | #25 |
+| 🥈 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **10** | #51 |
+| 🥉 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **8** | #5 |
+| 4 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **4** | #2 |
+| 5 | [BarlusCuda](https://github.com/barluscuda) <sub>&#64;barluscuda</sub> | **3** | #10 |
+| 6 | [Jalana Vongxay](https://github.com/jvongxay0308) <sub>&#64;jvongxay0308</sub> | **2** | #70 |
+| 7 | [平胖kiki](https://github.com/1x000) <sub>&#64;1x000</sub> | **2** | #75 |
+| 8 | [Tavanh-jr](https://github.com/tavanhvannala677-beep) <sub>&#64;tavanhvannala677-beep</sub> | **1** | #6 |
+| 9 | [Maxon Torres](https://github.com/maxontorres) <sub>&#64;maxontorres</sub> | **1** | #8 |
+| 10 | [Ketsadaphone BOUTPANYDA](https://github.com/JarnKet) <sub>&#64;JarnKet</sub> | **1** | #14 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -1100,7 +1020,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South-eastern Asia:</b> 🇧🇳 <a href="./brunei.md">Brunei</a> · 🇰🇭 <a href="./cambodia.md">Cambodia</a> · 🇮🇩 <a href="./indonesia.md">Indonesia</a> · 🇲🇾 <a href="./malaysia.md">Malaysia</a> · 🇲🇲 <a href="./myanmar-burma.md">Myanmar (Burma)</a> · 🇵🇭 <a href="./philippines.md">Philippines</a> · 🇸🇬 <a href="./singapore.md">Singapore</a> · 🇹🇭 <a href="./thailand.md">Thailand</a> · 🇹🇱 <a href="./timor-leste.md">Timor-Leste</a> · 🇻🇳 <a href="./vietnam.md">Vietnam</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./kyrgyzstan.md">← 🇰🇬 Kyrgyzstan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./latvia.md">🇱🇻 Latvia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

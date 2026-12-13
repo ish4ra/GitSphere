@@ -4,19 +4,22 @@
 
 # 🇹🇻 Tuvalu
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><a href="../tuvalu.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/tuvalu.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../tuvalu.md">⭐<br>Repositories<br><sub>🟡 22</sub></a> | <a href="../developers/tuvalu.md">👥<br>Developers<br><sub>🟢 25</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 7</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **7** | 08 Dec 2026 | <a href="../../data/contributors/TV.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **7** | 113 | 08 Dec 2026 | <a href="../../data/contributors/TV.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/xubeiyan"><img src="https://avatars.githubusercontent.com/u/4469398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xubeiyan"><b>xubeiyan</b></a><br><sub>&#64;xubeiyan · 20 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">73</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/enaros"><img src="https://avatars.githubusercontent.com/u/4212467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enaros"><b>Emiliano</b></a><br><sub>&#64;enaros · 20 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">11</td>
@@ -42,7 +45,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/s11253934-bit"><img src="https://avatars.githubusercontent.com/u/271346449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s11253934-bit"><b>PELOSI</b></a><br><sub>&#64;s11253934-bit · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
@@ -89,6 +92,26 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [xubeiyan](https://github.com/xubeiyan) <sub>&#64;xubeiyan</sub> | **18** | #1 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Доктор Кал](https://github.com/Dan-Creative) <sub>&#64;Dan-Creative</sub> | **1** | #6 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -101,7 +124,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./turks-caicos-islands.md">← 🇹🇨 Turks &amp; Caicos Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./u-s-outlying-islands.md">🇺🇲 U.S. Outlying Islands →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,19 +4,22 @@
 
 # 🇮🇲 Isle of Man
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><a href="../isle-of-man.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/isle-of-man.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../isle-of-man.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/isle-of-man.md">👥<br>Developers<br><sub>🟡 362</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 95</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **95** | 25 Nov 2026 | <a href="../../data/contributors/IM.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **95** | 19k | 25 Nov 2026 | <a href="../../data/contributors/IM.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/bengris32"><img src="https://avatars.githubusercontent.com/u/74118785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bengris32"><b>Ben</b></a><br><sub>&#64;bengris32 · 242 followers</sub></td>
 <td align="right"><b>6,575</b></td>
 <td align="right">6,563</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/PurpleSentinel"><img src="https://avatars.githubusercontent.com/u/199351535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PurpleSentinel"><b>Mark Rodman</b></a><br><sub>&#64;PurpleSentinel · 1 followers</sub></td>
 <td align="right"><b>1,498</b></td>
 <td align="right">831</td>
@@ -42,7 +45,7 @@
 <td align="right">306</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/sico-vibes"><img src="https://avatars.githubusercontent.com/u/226794643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sico-vibes"><b>Bassem Hesham</b></a><br><sub>&#64;sico-vibes · 0 followers</sub></td>
 <td align="right"><b>1,198</b></td>
 <td align="right">1,164</td>
@@ -881,6 +884,61 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Mark Rodman](https://github.com/PurpleSentinel) <sub>&#64;PurpleSentinel</sub> | **346** | #2 |
+| 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **207** | #8 |
+| 🥉 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **97** | #7 |
+| 4 | [MDysangco](https://github.com/MDysangco) <sub>&#64;MDysangco</sub> | **54** | #21 |
+| 5 | [Matt Wilson](https://github.com/mattwilson02) <sub>&#64;mattwilson02</sub> | **48** | #14 |
+| 6 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **43** | #5 |
+| 7 | [Eamon McKiernan](https://github.com/EamonMcKiernan05) <sub>&#64;EamonMcKiernan05</sub> | **32** | #17 |
+| 8 | [James Harrison](https://github.com/jamesharrison2005) <sub>&#64;jamesharrison2005</sub> | **31** | #10 |
+| 9 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **30** | #13 |
+| 10 | [Cam Wheeler](https://github.com/Cam-Wheeler) <sub>&#64;Cam-Wheeler</sub> | **28** | #4 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Jason Callister](https://github.com/manxjason) <sub>&#64;manxjason</sub> | **15** | #63 |
+| 🥈 | [Balla Botond](https://github.com/bllbtnd) <sub>&#64;bllbtnd</sub> | **9** | #6 |
+| 🥉 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **7** | #7 |
+| 4 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **2** | #5 |
+| 5 | [Maycon Douglas](https://github.com/mayconht) <sub>&#64;mayconht</sub> | **2** | #41 |
+| 6 | [Artem Loenko](https://github.com/dive) <sub>&#64;dive</sub> | **1** | #12 |
+| 7 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **1** | #13 |
+| 8 | [Stephen Armstrong](https://github.com/industrian) <sub>&#64;industrian</sub> | **1** | #61 |
+| 9 | [Chris Jamieson](https://github.com/chris-jamieson) <sub>&#64;chris-jamieson</sub> | **1** | #85 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Mark Rodman](https://github.com/PurpleSentinel) <sub>&#64;PurpleSentinel</sub> | **306** | #2 |
+| 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **161** | #8 |
+| 🥉 | [Shane Wilson](https://github.com/shanewilson02) <sub>&#64;shanewilson02</sub> | **24** | #30 |
+| 4 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **23** | #13 |
+| 5 | [Andrew Martin](https://github.com/AndrewIOM) <sub>&#64;AndrewIOM</sub> | **23** | #23 |
+| 6 | [Paul Williamson](https://github.com/wishypw) <sub>&#64;wishypw</sub> | **10** | #31 |
+| 7 | [Francis](https://github.com/francisuk1989) <sub>&#64;francisuk1989</sub> | **8** | #40 |
+| 8 | [Liam Proven](https://github.com/lproven) <sub>&#64;lproven</sub> | **7** | #75 |
+| 9 | [Jonathan M. Hollin](https://github.com/PerpetualBeta) <sub>&#64;PerpetualBeta</sub> | **6** | #5 |
+| 10 | [Kyle Bloom](https://github.com/aquacash5) <sub>&#64;aquacash5</sub> | **6** | #25 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -893,7 +951,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./ireland.md">← 🇮🇪 Ireland</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./israel.md">🇮🇱 Israel →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

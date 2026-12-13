@@ -4,39 +4,42 @@
 
 # 🇾🇹 Mayotte
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><a href="../mayotte.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/mayotte.md">Top Contributors</a></sub>
+| <a href="../mayotte.md">⭐<br>Repositories<br><sub>🟡 50</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 66</sub> | <a href="../contributors/mayotte.md">🔥<br>Contributors<br><sub>🟡 18</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **66** | 06 Dec 2026 | <a href="../../data/developers/YT.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **66** | 98 | 06 Dec 2026 | <a href="../../data/developers/YT.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/beeraw"><img src="https://avatars.githubusercontent.com/u/3447138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beeraw"><b>Jean-Luc Petit</b></a><br><sub>&#64;beeraw</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">13</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/ssrb"><img src="https://avatars.githubusercontent.com/u/1386579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssrb"><b>Sebastian</b></a><br><sub>&#64;ssrb</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">16</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/bacardeveloper"><img src="https://avatars.githubusercontent.com/u/63006659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bacardeveloper"><b>niwradCodera</b></a><br><sub>&#64;bacardeveloper</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">39</td>
@@ -497,7 +500,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./mauritius.md">← 🇲🇺 Mauritius</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./mexico.md">🇲🇽 Mexico →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,41 +4,44 @@
 
 # 🇬🇼 Guinea-Bissau
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/guinea-bissau.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/guinea-bissau.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 16</sub> | <a href="./developers/guinea-bissau.md">👥<br>Developers<br><sub>🟡 57</sub></a> | <a href="./contributors/guinea-bissau.md">🔥<br>Contributors<br><sub>🟡 23</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 13 Dec 2026 | <a href="../data/GW.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **16** | ★ 2 | HTML | 13 Dec 2026 | <a href="../data/GW.json">JSON</a> |
 
 > **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/abduramanedjalo06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abduramanedjalo06/Boutique_Control"><b>abduramanedjalo06/Boutique&#95;Control</b></a><br><sub>AD&#95;Tech&#95;The&#95;Pirate 🏴☠️💀🦅</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/USFCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/USFCodes/USLoja"><b>USFCodes/USLoja</b></a><br><sub>Our Market, Your Market</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/gilgilberto31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gilgilberto31/receitawebDevHoster"><b>gilgilberto31/receitawebDevHoster</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
@@ -138,6 +141,24 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>8 languages</b> — led by No language detected (7 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 7 | ████████ | 0 | #5 <a href="https://github.com/baiojava/baiojava">baiojava/baiojava</a> |
+| HTML | 2 | ██▎ | 0 | #7 <a href="https://github.com/baribucirio-cmyk/site-clone-do-celular">baribucirio-cmyk/site-clone-do-celular</a> |
+| TypeScript | 2 | ██▎ | 0 | #3 <a href="https://github.com/gilgilberto31/receitawebDevHoster">gilgilberto31/receitawebDevHoster</a> |
+| C | 1 | █▏ | 1 | #1 <a href="https://github.com/abduramanedjalo06/Boutique_Control">abduramanedjalo06/Boutique&#95;Control</a> |
+| JavaScript | 1 | █▏ | 1 | #2 <a href="https://github.com/USFCodes/USLoja">USFCodes/USLoja</a> |
+| Astro | 1 | █▏ | 0 | #14 <a href="https://github.com/pettyklaxs/M-sicas-GB">pettyklaxs/M-sicas-GB</a> |
+| C++ | 1 | █▏ | 0 | #10 <a href="https://github.com/ibanora/IdraisCAM">ibanora/IdraisCAM</a> |
+| PHP | 1 | █▏ | 0 | #4 <a href="https://github.com/augoju/BitProYoS">augoju/BitProYoS</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -151,7 +172,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./guinea.md">← 🇬🇳 Guinea</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./guyana.md">🇬🇾 Guyana →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

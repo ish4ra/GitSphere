@@ -4,19 +4,22 @@
 
 # 🇵🇲 St. Pierre &amp; Miquelon
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-<sub><a href="../st-pierre-miquelon.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/st-pierre-miquelon.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../st-pierre-miquelon.md">⭐<br>Repositories<br><sub>🟡 21</sub></a> | <a href="../developers/st-pierre-miquelon.md">👥<br>Developers<br><sub>🟢 24</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 5</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **5** | 10 Dec 2026 | <a href="../../data/contributors/PM.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **5** | 44 | 10 Dec 2026 | <a href="../../data/contributors/PM.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>11 Dec 2025</b> to <b>11 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Biscuiterie975"><img src="https://avatars.githubusercontent.com/u/109601150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Biscuiterie975"><b>André URTIZBEREA</b></a><br><sub>&#64;Biscuiterie975 · 0 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">21</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/yanreitman"><img src="https://avatars.githubusercontent.com/u/130242697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yanreitman"><b>Егорка</b></a><br><sub>&#64;yanreitman · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
@@ -42,7 +45,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/raymond-kimberlee"><img src="https://avatars.githubusercontent.com/u/309589828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raymond-kimberlee"><b>ᚱᚨᚷᛁᚾᛗᚢᚾᛞ</b></a><br><sub>&#64;raymond-kimberlee · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -71,6 +74,18 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [André URTIZBEREA](https://github.com/Biscuiterie975) <sub>&#64;Biscuiterie975</sub> | **10** | #1 |
+| 🥈 | [Егорка](https://github.com/yanreitman) <sub>&#64;yanreitman</sub> | **5** | #2 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -83,7 +98,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern America:</b> 🇧🇲 <a href="./bermuda.md">Bermuda</a> · 🇨🇦 <a href="./canada.md">Canada</a> · 🇬🇱 <a href="./greenland.md">Greenland</a> · 🇺🇸 <a href="./united-states.md">United States</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./st-martin.md">← 🇲🇫 St. Martin</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./st-vincent-grenadines.md">🇻🇨 St. Vincent &amp; Grenadines →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

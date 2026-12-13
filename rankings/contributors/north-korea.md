@@ -4,19 +4,22 @@
 
 # 🇰🇵 North Korea
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-<sub><a href="../north-korea.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/north-korea.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../north-korea.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/north-korea.md">👥<br>Developers<br><sub>🟡 446</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 80</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **80** | 26 Nov 2026 | <a href="../../data/contributors/KP.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **80** | 6.8k | 26 Nov 2026 | <a href="../../data/contributors/KP.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/The-Red-Serpent"><img src="https://avatars.githubusercontent.com/u/189882747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/The-Red-Serpent"><b>The&#95;Red&#95;Serpent</b></a><br><sub>&#64;The-Red-Serpent · 17 followers</sub></td>
 <td align="right"><b>1,486</b></td>
 <td align="right">1,468</td>
@@ -33,7 +36,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/iam-orsu"><img src="https://avatars.githubusercontent.com/u/96541358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iam-orsu"><b>Vamsi Krishna</b></a><br><sub>&#64;iam-orsu · 7 followers</sub></td>
 <td align="right"><b>563</b></td>
 <td align="right">511</td>
@@ -42,7 +45,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Duzopy"><img src="https://avatars.githubusercontent.com/u/110410899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Duzopy"><b>Dupozy</b></a><br><sub>&#64;Duzopy · 8 followers</sub></td>
 <td align="right"><b>559</b></td>
 <td align="right">486</td>
@@ -746,6 +749,55 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **24** | #12 |
+| 🥈 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **15** | #36 |
+| 🥉 | [lavrent](https://github.com/lavrentious) <sub>&#64;lavrentious</sub> | **9** | #13 |
+| 4 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **6** | #28 |
+| 5 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **6** | #45 |
+| 6 | [Namit Kaushik](https://github.com/Foxtrot81) <sub>&#64;Foxtrot81</sub> | **5** | #35 |
+| 7 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **3** | #25 |
+| 8 | [ltecoin](https://github.com/lietcoin) <sub>&#64;lietcoin</sub> | **3** | #41 |
+| 9 | [Z-one Tian](https://github.com/ZuyuanTian) <sub>&#64;ZuyuanTian</sub> | **3** | #42 |
+| 10 | [kaelvanzz](https://github.com/kaelvanzz) <sub>&#64;kaelvanzz</sub> | **2** | #15 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #36 |
+| 🥈 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **2** | #25 |
+| 🥉 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **1** | #28 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #36 |
+| 🥈 | [Ewing](https://github.com/EwingYangs) <sub>&#64;EwingYangs</sub> | **6** | #17 |
+| 🥉 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **5** | #45 |
+| 4 | [Meresye](https://github.com/Meresye) <sub>&#64;Meresye</sub> | **3** | #18 |
+| 5 | [Radless0](https://github.com/Radless0) <sub>&#64;Radless0</sub> | **3** | #23 |
+| 6 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **3** | #25 |
+| 7 | [dl4194](https://github.com/dl4194) <sub>&#64;dl4194</sub> | **2** | #14 |
+| 8 | [Tsung](https://github.com/tsung-sc) <sub>&#64;tsung-sc</sub> | **2** | #34 |
+| 9 | [Koekenpan333](https://github.com/Koekenpan333) <sub>&#64;Koekenpan333</sub> | **2** | #39 |
+| 10 | [JOHNXTOPS](https://github.com/johnxedge) <sub>&#64;johnxedge</sub> | **2** | #57 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -758,7 +810,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Asia:</b> 🇨🇳 <a href="./china.md">China</a> · 🇭🇰 <a href="./hong-kong.md">Hong Kong</a> · 🇯🇵 <a href="./japan.md">Japan</a> · 🇲🇴 <a href="./macao.md">Macao</a> · 🇲🇳 <a href="./mongolia.md">Mongolia</a> · 🇰🇷 <a href="./south-korea.md">South Korea</a> · 🇹🇼 <a href="./taiwan.md">Taiwan</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./norfolk-island.md">← 🇳🇫 Norfolk Island</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./north-macedonia.md">🇲🇰 North Macedonia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

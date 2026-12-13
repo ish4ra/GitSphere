@@ -4,19 +4,22 @@
 
 # 🇬🇱 Greenland
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-<sub><a href="../greenland.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/greenland.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../greenland.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/greenland.md">👥<br>Developers<br><sub>🟡 172</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 49</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **49** | 25 Nov 2026 | <a href="../../data/contributors/GL.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **49** | 6.7k | 25 Nov 2026 | <a href="../../data/contributors/GL.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>10 Dec 2025</b> to <b>10 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/sgoggins"><img src="https://avatars.githubusercontent.com/u/379847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgoggins"><b>Sean P. Goggins</b></a><br><sub>&#64;sgoggins · 201 followers</sub></td>
 <td align="right"><b>2,034</b></td>
 <td align="right">1,694</td>
@@ -33,7 +36,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/filzehoka"><img src="https://avatars.githubusercontent.com/u/85108412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filzehoka"><b>Filze</b></a><br><sub>&#64;filzehoka · 1,240 followers</sub></td>
 <td align="right"><b>899</b></td>
 <td align="right">754</td>
@@ -42,7 +45,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/ibdj"><img src="https://avatars.githubusercontent.com/u/33222877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibdj"><b>ibdj</b></a><br><sub>&#64;ibdj · 0 followers</sub></td>
 <td align="right"><b>650</b></td>
 <td align="right">645</td>
@@ -467,6 +470,56 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **206** | #1 |
+| 🥈 | [Filze](https://github.com/filzehoka) <sub>&#64;filzehoka</sub> | **73** | #2 |
+| 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **71** | #5 |
+| 4 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **26** | #6 |
+| 5 | [SimonLM](https://github.com/masalaempire) <sub>&#64;masalaempire</sub> | **23** | #7 |
+| 6 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **19** | #14 |
+| 7 | [Brede Jørgensen](https://github.com/MiniScoob) <sub>&#64;MiniScoob</sub> | **17** | #22 |
+| 8 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **11** | #8 |
+| 9 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **9** | #9 |
+| 10 | [Mango-pomelo-sago](https://github.com/Mango-pomelo-sago) <sub>&#64;Mango-pomelo-sago</sub> | **9** | #15 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **62** | #1 |
+| 🥈 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **10** | #14 |
+| 🥉 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **6** | #5 |
+| 4 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **1** | #6 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **19** | #6 |
+| 🥈 | [Lars Pedersen](https://github.com/larpSTATGL) <sub>&#64;larpSTATGL</sub> | **14** | #21 |
+| 🥉 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **9** | #1 |
+| 4 | [Daniel Estévez-Barcia](https://github.com/DaniEstevezBarcia) <sub>&#64;DaniEstevezBarcia</sub> | **6** | #32 |
+| 5 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **5** | #9 |
+| 6 | [WingWR](https://github.com/WingWR) <sub>&#64;WingWR</sub> | **4** | #5 |
+| 7 | [Manraj Thandi](https://github.com/Pocket-sys32) <sub>&#64;Pocket-sys32</sub> | **2** | #8 |
+| 8 | [Filze](https://github.com/filzehoka) <sub>&#64;filzehoka</sub> | **1** | #2 |
+| 9 | [ibdj](https://github.com/ibdj) <sub>&#64;ibdj</sub> | **1** | #3 |
+| 10 | [Penny How](https://github.com/PennyHow) <sub>&#64;PennyHow</sub> | **1** | #14 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -479,7 +532,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern America:</b> 🇧🇲 <a href="./bermuda.md">Bermuda</a> · 🇨🇦 <a href="./canada.md">Canada</a> · 🇵🇲 <a href="./st-pierre-miquelon.md">St. Pierre &amp; Miquelon</a> · 🇺🇸 <a href="./united-states.md">United States</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./greece.md">← 🇬🇷 Greece</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./grenada.md">🇬🇩 Grenada →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

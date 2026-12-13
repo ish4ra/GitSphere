@@ -4,19 +4,22 @@
 
 # 🇱🇷 Liberia
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><a href="../liberia.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/liberia.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../liberia.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/liberia.md">👥<br>Developers<br><sub>🟡 830</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 112</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **112** | 26 Nov 2026 | <a href="../../data/contributors/LR.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **112** | 13k | 26 Nov 2026 | <a href="../../data/contributors/LR.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Carlostala04"><img src="https://avatars.githubusercontent.com/u/232259048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carlostala04"><b>Carlos Talavera</b></a><br><sub>&#64;Carlostala04 · 3 followers</sub></td>
 <td align="right"><b>1,175</b></td>
 <td align="right">1,113</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/eNyanforh"><img src="https://avatars.githubusercontent.com/u/111320115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eNyanforh"><b>Emmanuel N. Nyanforh</b></a><br><sub>&#64;eNyanforh · 6 followers</sub></td>
 <td align="right"><b>1,002</b></td>
 <td align="right">809</td>
@@ -42,7 +45,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/jdaltonll02"><img src="https://avatars.githubusercontent.com/u/234013161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdaltonll02"><b>John Dalton Gibson</b></a><br><sub>&#64;jdaltonll02 · 1 followers</sub></td>
 <td align="right"><b>847</b></td>
 <td align="right">697</td>
@@ -923,116 +926,79 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/robertsundaye"><img src="https://avatars.githubusercontent.com/u/111018257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertsundaye"><b>Robert Sundaye</b></a><br><sub>&#64;robertsundaye · 3 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/Prodigy-J"><img src="https://avatars.githubusercontent.com/u/59250149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prodigy-J"><b>Jerome N. Tokpa</b></a><br><sub>&#64;Prodigy-J · 7 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/galakpaigates"><img src="https://avatars.githubusercontent.com/u/118209119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galakpaigates"><b>Jee-do Gbozee Arkoi</b></a><br><sub>&#64;galakpaigates · 14 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/Tej2488-mass"><img src="https://avatars.githubusercontent.com/u/201295941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tej2488-mass"><b>Varney Massaley</b></a><br><sub>&#64;Tej2488-mass · 7 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/kollie"><img src="https://avatars.githubusercontent.com/u/11194580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kollie"><b>kollie</b></a><br><sub>&#64;kollie · 12 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/Abayoh"><img src="https://avatars.githubusercontent.com/u/7985268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abayoh"><b>Alexander Bayoh</b></a><br><sub>&#64;Abayoh · 3 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/bolex88"><img src="https://avatars.githubusercontent.com/u/52503672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bolex88"><b>James Titus Wilson</b></a><br><sub>&#64;bolex88 · 0 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/Marvel-Technologies"><img src="https://avatars.githubusercontent.com/u/72860736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marvel-Technologies"><b>Marvel</b></a><br><sub>&#64;Marvel-Technologies · 1 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/Kengbo"><img src="https://avatars.githubusercontent.com/u/167618579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kengbo"><b>Kenn</b></a><br><sub>&#64;Kengbo · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/ajshea"><img src="https://avatars.githubusercontent.com/u/286883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajshea"><b>Alan Shea</b></a><br><sub>&#64;ajshea · 5 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/Ashantiking"><img src="https://avatars.githubusercontent.com/u/59713084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashantiking"><b>King-Liven Kwaku Acheampong</b></a><br><sub>&#64;Ashantiking · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/MohammedMorrisKamara"><img src="https://avatars.githubusercontent.com/u/36460044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedMorrisKamara"><b>Mohammed Morris Kamara</b></a><br><sub>&#64;MohammedMorrisKamara · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–112
+
+<details>
+<summary><b>Ranks 101–112</b></summary>
+
+| # | Developer | Contributions | Commits | PRs | Reviews | Issues |
+| --: | :-- | --: | --: | --: | --: | --: |
+| 101 | [Robert Sundaye](https://github.com/robertsundaye) <sub>&#64;robertsundaye</sub> | **3** | 2 | 0 | 0 | 0 |
+| 102 | [Jerome N. Tokpa](https://github.com/Prodigy-J) <sub>&#64;Prodigy-J</sub> | **3** | 1 | 0 | 0 | 0 |
+| 103 | [Jee-do Gbozee Arkoi](https://github.com/galakpaigates) <sub>&#64;galakpaigates</sub> | **2** | 2 | 0 | 0 | 0 |
+| 104 | [Varney Massaley](https://github.com/Tej2488-mass) <sub>&#64;Tej2488-mass</sub> | **2** | 2 | 0 | 0 | 0 |
+| 105 | [kollie](https://github.com/kollie) <sub>&#64;kollie</sub> | **2** | 1 | 0 | 0 | 0 |
+| 106 | [Alexander Bayoh](https://github.com/Abayoh) <sub>&#64;Abayoh</sub> | **2** | 1 | 0 | 0 | 0 |
+| 107 | [James Titus Wilson](https://github.com/bolex88) <sub>&#64;bolex88</sub> | **2** | 1 | 0 | 0 | 0 |
+| 108 | [Marvel](https://github.com/Marvel-Technologies) <sub>&#64;Marvel-Technologies</sub> | **2** | 0 | 0 | 0 | 0 |
+| 109 | [Kenn](https://github.com/Kengbo) <sub>&#64;Kengbo</sub> | **1** | 1 | 0 | 0 | 0 |
+| 110 | [Alan Shea](https://github.com/ajshea) <sub>&#64;ajshea</sub> | **1** | 0 | 0 | 0 | 0 |
+| 111 | [King-Liven Kwaku Acheampong](https://github.com/Ashantiking) <sub>&#64;Ashantiking</sub> | **1** | 0 | 0 | 0 | 0 |
+| 112 | [Mohammed Morris Kamara](https://github.com/MohammedMorrisKamara) <sub>&#64;MohammedMorrisKamara</sub> | **1** | 0 | 0 | 0 | 0 |
+
+</details>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Emmanuel N. Nyanforh](https://github.com/eNyanforh) <sub>&#64;eNyanforh</sub> | **186** | #2 |
+| 🥈 | [Emmanuel Y. Zeahn](https://github.com/zeahn-tech) <sub>&#64;zeahn-tech</sub> | **135** | #4 |
+| 🥉 | [John Dalton Gibson](https://github.com/jdaltonll02) <sub>&#64;jdaltonll02</sub> | **107** | #3 |
+| 4 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **99** | #10 |
+| 5 | [Karamba Zelany](https://github.com/Karam-0-Jasper) <sub>&#64;Karam-0-Jasper</sub> | **84** | #17 |
+| 6 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **60** | #5 |
+| 7 | [Carlos Talavera](https://github.com/Carlostala04) <sub>&#64;Carlostala04</sub> | **52** | #1 |
+| 8 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **36** | #33 |
+| 9 | [Martin M Sheriff](https://github.com/1989shack) <sub>&#64;1989shack</sub> | **34** | #9 |
+| 10 | [Zayzay J. Yennego](https://github.com/Yennego) <sub>&#64;Yennego</sub> | **34** | #14 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **7** | #10 |
+| 🥈 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **3** | #5 |
+| 🥉 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **3** | #7 |
+| 4 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **1** | #33 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **34** | #7 |
+| 🥈 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **9** | #5 |
+| 🥉 | [Pastoreekahk S Arthur](https://github.com/pastoreekahk96) <sub>&#64;pastoreekahk96</sub> | **9** | #15 |
+| 4 | [Chris Octavius](https://github.com/ChrisOctavius) <sub>&#64;ChrisOctavius</sub> | **9** | #62 |
+| 5 | [Alton V. Kesselly](https://github.com/kessellyalton) <sub>&#64;kessellyalton</sub> | **5** | #47 |
+| 6 | [Martin M Sheriff](https://github.com/1989shack) <sub>&#64;1989shack</sub> | **4** | #9 |
+| 7 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **2** | #10 |
+| 8 | [Dave Wonnah](https://github.com/davewonnah) <sub>&#64;davewonnah</sub> | **1** | #57 |
+| 9 | [Benjamin A. Ngafua](https://github.com/benjaminangafua) <sub>&#64;benjaminangafua</sub> | **1** | #67 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -1046,7 +1012,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./lesotho.md">← 🇱🇸 Lesotho</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./libya.md">🇱🇾 Libya →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

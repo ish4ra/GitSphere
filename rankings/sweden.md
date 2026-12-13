@@ -4,39 +4,42 @@
 
 # 🇸🇪 Sweden
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/sweden.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/sweden.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/sweden.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/sweden.md">🔥<br>Contributors<br><sub>🟡 151</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/SE.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 1.1M | JavaScript | 10 Dec 2026 | <a href="../data/SE.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/grafana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grafana/grafana"><b>grafana/grafana</b></a><br><sub>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multipl…</sub></td>
 <td align="right"><b>78,513</b></td>
 <td align="right">15,093</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/hakimel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakimel/reveal.js"><b>hakimel/reveal.js</b></a><br><sub>The HTML Presentation Framework</sub></td>
 <td align="right"><b>72,752</b></td>
 <td align="right">17,001</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/veggiemonk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/veggiemonk/awesome-docker"><b>veggiemonk/awesome-docker</b></a><br><sub>:whale: A curated list of Docker resources and projects</sub></td>
 <td align="right"><b>37,376</b></td>
 <td align="right">3,442</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by JavaScript (20 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 20 | ████████ | 218k | #2 <a href="https://github.com/hakimel/reveal.js">hakimel/reveal.js</a> |
+| Python | 13 | █████▎ | 169k | #5 <a href="https://github.com/eriklindernoren/ML-From-Scratch">eriklindernoren/ML-From-Scratch</a> |
+| TypeScript | 11 | ████▍ | 109k | #10 <a href="https://github.com/C4illin/ConvertX">C4illin/ConvertX</a> |
+| Go | 10 | ████ | 195k | #1 <a href="https://github.com/grafana/grafana">grafana/grafana</a> |
+| C++ | 9 | ███▋ | 117k | #4 <a href="https://github.com/aristocratos/btop">aristocratos/btop</a> |
+| Rust | 6 | ██▍ | 75k | #6 <a href="https://github.com/emilk/egui">emilk/egui</a> |
+| No language detected | 4 | █▋ | 65k | #3 <a href="https://github.com/veggiemonk/awesome-docker">veggiemonk/awesome-docker</a> |
+| CSS | 3 | █▎ | 30k | #11 <a href="https://github.com/tobiasahlin/SpinKit">tobiasahlin/SpinKit</a> |
+| C# | 3 | █▎ | 22k | #32 <a href="https://github.com/MudBlazor/MudBlazor">MudBlazor/MudBlazor</a> |
+| C | 3 | █▎ | 18k | #45 <a href="https://github.com/ufrisk/pcileech">ufrisk/pcileech</a> |
+| Erlang | 2 | ▊ | 16k | #25 <a href="https://github.com/erlang/otp">erlang/otp</a> |
+| Shell | 2 | ▊ | 16k | #30 <a href="https://github.com/aristocratos/bashtop">aristocratos/bashtop</a> |
+| Java | 2 | ▊ | 15k | #38 <a href="https://github.com/perwendel/spark">perwendel/spark</a> |
+| Ruby | 2 | ▊ | 13k | #43 <a href="https://github.com/varvet/pundit">varvet/pundit</a> |
+| Swift | 2 | ▊ | 9.7k | #67 <a href="https://github.com/marmelroy/PhoneNumberKit">marmelroy/PhoneNumberKit</a> |
+| HTML | 2 | ▊ | 8.9k | #84 <a href="https://github.com/hakimel/css">hakimel/css</a> |
+| Jupyter Notebook | 2 | ▊ | 8.7k | #86 <a href="https://github.com/JWarmenhoven/ISLR-python">JWarmenhoven/ISLR-python</a> |
+| Scala | 1 | ▍ | 13k | #23 <a href="https://github.com/akka/akka-core">akka/akka-core</a> |
+| Dart | 1 | ▍ | 6.8k | #53 <a href="https://github.com/vandadnp/flutter-tips-and-tricks">vandadnp/flutter-tips-and-tricks</a> |
+| PHP | 1 | ▍ | 5.4k | #66 <a href="https://github.com/vinkla/hashids">vinkla/hashids</a> |
+| XSLT | 1 | ▍ | 4.3k | #92 <a href="https://github.com/emilybache/GildedRose-Refactoring-Kata">emilybache/GildedRose-Refactoring-Kata</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./svalbard-jan-mayen.md">← 🇸🇯 Svalbard &amp; Jan Mayen</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./switzerland.md">🇨🇭 Switzerland →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

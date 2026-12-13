@@ -4,19 +4,22 @@
 
 # 🇧🇿 Belize
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-<sub><a href="../belize.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/belize.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../belize.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/belize.md">👥<br>Developers<br><sub>🟡 374</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 90</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **90** | 26 Nov 2026 | <a href="../../data/contributors/BZ.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **90** | 13k | 26 Nov 2026 | <a href="../../data/contributors/BZ.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>11 Dec 2025</b> to <b>11 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/compot-dev"><img src="https://avatars.githubusercontent.com/u/328990203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/compot-dev"><b>Compot Developer</b></a><br><sub>&#64;compot-dev · 2 followers</sub></td>
 <td align="right"><b>3,089</b></td>
 <td align="right">2,206</td>
@@ -33,7 +36,7 @@
 <td align="right">394</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/andreshungbz"><img src="https://avatars.githubusercontent.com/u/115679125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreshungbz"><b>Andres Hung</b></a><br><sub>&#64;andreshungbz · 16 followers</sub></td>
 <td align="right"><b>1,516</b></td>
 <td align="right">1,464</td>
@@ -42,7 +45,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/DrianeDiojanPerez"><img src="https://avatars.githubusercontent.com/u/103059421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrianeDiojanPerez"><b>Driane Diojan Perez</b></a><br><sub>&#64;DrianeDiojanPerez · 2 followers</sub></td>
 <td align="right"><b>1,310</b></td>
 <td align="right">1,282</td>
@@ -836,6 +839,58 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Compot Developer](https://github.com/compot-dev) <sub>&#64;compot-dev</sub> | **487** | #1 |
+| 🥈 | [Karl Hulse](https://github.com/Kx96xx) <sub>&#64;Kx96xx</sub> | **205** | #6 |
+| 🥉 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **187** | #5 |
+| 4 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **104** | #13 |
+| 5 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **52** | #4 |
+| 6 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **52** | #8 |
+| 7 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **24** | #22 |
+| 8 | [Teryn-Guzman](https://github.com/Teryn-Guzman) <sub>&#64;Teryn-Guzman</sub> | **21** | #9 |
+| 9 | [Ingenious AI](https://github.com/Iceman2050) <sub>&#64;Iceman2050</sub> | **19** | #7 |
+| 10 | [Maurice Rogers](https://github.com/cruzer45) <sub>&#64;cruzer45</sub> | **19** | #31 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **14** | #8 |
+| 🥈 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **6** | #22 |
+| 🥉 | [Andres Hung](https://github.com/andreshungbz) <sub>&#64;andreshungbz</sub> | **3** | #2 |
+| 4 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **1** | #5 |
+| 5 | [Jennessa Sierra](https://github.com/jennxsierra) <sub>&#64;jennxsierra</sub> | **1** | #10 |
+| 6 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **1** | #13 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Compot Developer](https://github.com/compot-dev) <sub>&#64;compot-dev</sub> | **394** | #1 |
+| 🥈 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **66** | #13 |
+| 🥉 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **42** | #4 |
+| 4 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **37** | #5 |
+| 5 | [Ingenious AI](https://github.com/Iceman2050) <sub>&#64;Iceman2050</sub> | **35** | #7 |
+| 6 | [CharliePlett](https://github.com/CharliePlett) <sub>&#64;CharliePlett</sub> | **32** | #30 |
+| 7 | [Jeremiah Hammond](https://github.com/JerryHamm) <sub>&#64;JerryHamm</sub> | **22** | #23 |
+| 8 | [Andres Hung](https://github.com/andreshungbz) <sub>&#64;andreshungbz</sub> | **8** | #2 |
+| 9 | [Reynerio Samos](https://github.com/ReynerioSamos) <sub>&#64;ReynerioSamos</sub> | **7** | #15 |
+| 10 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **6** | #8 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -848,7 +903,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central America:</b> 🇨🇷 <a href="./costa-rica.md">Costa Rica</a> · 🇸🇻 <a href="./el-salvador.md">El Salvador</a> · 🇬🇹 <a href="./guatemala.md">Guatemala</a> · 🇭🇳 <a href="./honduras.md">Honduras</a> · 🇲🇽 <a href="./mexico.md">Mexico</a> · 🇳🇮 <a href="./nicaragua.md">Nicaragua</a> · 🇵🇦 <a href="./panama.md">Panama</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./belgium.md">← 🇧🇪 Belgium</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./benin.md">🇧🇯 Benin →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

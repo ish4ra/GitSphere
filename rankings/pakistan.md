@@ -4,39 +4,42 @@
 
 # 🇵🇰 Pakistan
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/pakistan.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/pakistan.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br>Contributors<br><sub>🟡 144</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/PK.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 387k | Python | 10 Dec 2026 | <a href="../data/PK.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/claude-code-best-practice"><b>shanraisshan/claude-code-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes claude perfect</sub></td>
 <td align="right"><b>69,844</b></td>
 <td align="right">6,915</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/farhanashrafdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farhanashrafdev/90DaysOfCyberSecurity"><b>farhanashrafdev/90DaysOfCyberSecurity</b></a><br><sub>This repository contains a 90-day cybersecurity study plan, along with resources and materials for learning various cyb…</sub></td>
 <td align="right"><b>22,085</b></td>
 <td align="right">2,649</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/streetwriters.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/streetwriters/notesnook"><b>streetwriters/notesnook</b></a><br><sub>A fully open source &amp; end-to-end encrypted note taking alternative to Evernote.</sub></td>
 <td align="right"><b>15,045</b></td>
 <td align="right">1,061</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by Python (26 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 26 | ████████ | 82k | #4 <a href="https://github.com/FareedKhan-dev/train-llm-from-scratch">FareedKhan-dev/train-llm-from-scratch</a> |
+| TypeScript | 12 | ███▊ | 47k | #3 <a href="https://github.com/streetwriters/notesnook">streetwriters/notesnook</a> |
+| No language detected | 10 | ███▏ | 44k | #2 <a href="https://github.com/farhanashrafdev/90DaysOfCyberSecurity">farhanashrafdev/90DaysOfCyberSecurity</a> |
+| JavaScript | 7 | ██▏ | 26k | #12 <a href="https://github.com/AhmadHassan-BTed/SilentSniffer">AhmadHassan-BTed/SilentSniffer</a> |
+| Kotlin | 6 | █▉ | 19k | #17 <a href="https://github.com/AhmadHassan-BTed/AhSilence">AhmadHassan-BTed/AhSilence</a> |
+| HTML | 5 | █▌ | 89k | #1 <a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> |
+| C++ | 5 | █▌ | 14k | #18 <a href="https://github.com/AhmadHassan-BTed/CursedTomorrow">AhmadHassan-BTed/CursedTomorrow</a> |
+| Jupyter Notebook | 5 | █▌ | 12k | #20 <a href="https://github.com/FareedKhan-dev/all-agentic-architectures">FareedKhan-dev/all-agentic-architectures</a> |
+| PHP | 4 | █▎ | 6.9k | #36 <a href="https://github.com/AhmadHassan-BTed/Attendify">AhmadHassan-BTed/Attendify</a> |
+| Swift | 4 | █▎ | 3.6k | #67 <a href="https://github.com/mzeeshanid/MZDownloadManager">mzeeshanid/MZDownloadManager</a> |
+| Java | 3 | ▉ | 2.9k | #61 <a href="https://github.com/wajahatkarim3/EasyFlipView">wajahatkarim3/EasyFlipView</a> |
+| C | 2 | ▋ | 14k | #5 <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c">FareedKhan-dev/kimi-k3-in-c</a> |
+| CSS | 2 | ▋ | 4.8k | #37 <a href="https://github.com/AhmadHassan-BTed/PortfolioWebsite">AhmadHassan-BTed/PortfolioWebsite</a> |
+| C# | 2 | ▋ | 3.7k | #45 <a href="https://github.com/AhmadHassan-BTed/AuraEconomy">AhmadHassan-BTed/AuraEconomy</a> |
+| Rust | 1 | ▎ | 5.9k | #10 <a href="https://github.com/AhmadHassan-BTed/OpenHeart">AhmadHassan-BTed/OpenHeart</a> |
+| QML | 1 | ▎ | 4.6k | #30 <a href="https://github.com/AhmadHassan-BTed/LichArch">AhmadHassan-BTed/LichArch</a> |
+| EJS | 1 | ▎ | 3.0k | #41 <a href="https://github.com/Ovi/DummyJSON">Ovi/DummyJSON</a> |
+| Shell | 1 | ▎ | 2.0k | #50 <a href="https://github.com/evildevill/instahack">evildevill/instahack</a> |
+| Objective-C | 1 | ▎ | 1.4k | #59 <a href="https://github.com/erdwin90/crypto-bar-mac">erdwin90/crypto-bar-mac</a> |
+| Dart | 1 | ▎ | 1.0k | #74 <a href="https://github.com/Rykode/Golem">Rykode/Golem</a> |
+| Vue | 1 | ▎ | 791 | #87 <a href="https://github.com/mubaidr/vite-vue3-browser-extension-v3">mubaidr/vite-vue3-browser-extension-v3</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Asia:</b> 🇦🇫 <a href="./afghanistan.md">Afghanistan</a> · 🇧🇩 <a href="./bangladesh.md">Bangladesh</a> · 🇧🇹 <a href="./bhutan.md">Bhutan</a> · 🇮🇳 <a href="./india.md">India</a> · 🇮🇷 <a href="./iran.md">Iran</a> · 🇲🇻 <a href="./maldives.md">Maldives</a> · 🇳🇵 <a href="./nepal.md">Nepal</a> · 🇱🇰 <a href="./sri-lanka.md">Sri Lanka</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./oman.md">← 🇴🇲 Oman</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./palau.md">🇵🇼 Palau →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

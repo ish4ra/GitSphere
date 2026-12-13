@@ -4,41 +4,44 @@
 
 # 🇹🇨 Turks &amp; Caicos Islands
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/turks-caicos-islands.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/turks-caicos-islands.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 25</sub> | <a href="./developers/turks-caicos-islands.md">👥<br>Developers<br><sub>🟡 35</sub></a> | <a href="./contributors/turks-caicos-islands.md">🔥<br>Contributors<br><sub>🟡 10</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 11 Dec 2026 | <a href="../data/TC.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **25** | ★ 111 | HTML | 11 Dec 2026 | <a href="../data/TC.json">JSON</a> |
 
 > **Not yet re-verified.** 17 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/doobeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doobeh/Flask-S3-Uploader"><b>doobeh/Flask-S3-Uploader</b></a><br><sub>A simple project to show how to use Flask with Amazon S3 to enable user&#39;s uploaded files to be stored directly to an S3…</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/haktanpolatt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haktanpolatt/INF443_21401926_21401933_21401934"><b>haktanpolatt/INF443&#95;21401926&#95;21401933&#95;21401934</b></a><br><sub>INF443 Distributed Systems Project</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/ga5t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ga5t/contrib-pool-3-359"><b>ga5t/contrib-pool-3-359</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
@@ -201,6 +204,26 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>10 languages</b> — led by No language detected (8 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 8 | ████████ | 5 | #3 <a href="https://github.com/ga5t/contrib-pool-3-359">ga5t/contrib-pool-3-359</a> |
+| HTML | 6 | ██████ | 2 | #4 <a href="https://github.com/Tasheka/Bootstrap-Project">Tasheka/Bootstrap-Project</a> |
+| Python | 3 | ███ | 97 | #1 <a href="https://github.com/doobeh/Flask-S3-Uploader">doobeh/Flask-S3-Uploader</a> |
+| PHP | 2 | ██ | 0 | #13 <a href="https://github.com/head-dunce/parcelpirate">head-dunce/parcelpirate</a> |
+| Svelte | 1 | █ | 6 | #2 <a href="https://github.com/haktanpolatt/INF443_21401926_21401933_21401934">haktanpolatt/INF443&#95;21401926&#95;21401933&#95;2…</a> |
+| Java | 1 | █ | 1 | #5 <a href="https://github.com/madusankap/turing">madusankap/turing</a> |
+| C# | 1 | █ | 0 | #24 <a href="https://github.com/TargonYazilim/VSSApi">TargonYazilim/VSSApi</a> |
+| CSS | 1 | █ | 0 | #16 <a href="https://github.com/MJennings97/hairenvy">MJennings97/hairenvy</a> |
+| JavaScript | 1 | █ | 0 | #12 <a href="https://github.com/frn-development/Messager-bot">frn-development/Messager-bot</a> |
+| Ruby | 1 | █ | 0 | #15 <a href="https://github.com/KINGJP500/property-clone">KINGJP500/property-clone</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -214,7 +237,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./turkmenistan.md">← 🇹🇲 Turkmenistan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./tuvalu.md">🇹🇻 Tuvalu →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

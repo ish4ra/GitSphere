@@ -4,39 +4,42 @@
 
 # 🇻🇬 British Virgin Islands
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../british-virgin-islands.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/british-virgin-islands.md">Top Contributors</a></sub>
+| <a href="../british-virgin-islands.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 85</sub> | <a href="../contributors/british-virgin-islands.md">🔥<br>Contributors<br><sub>🟢 18</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **85** | 06 Dec 2026 | <a href="../../data/developers/VG.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **85** | 731 | 06 Dec 2026 | <a href="../../data/developers/VG.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/justmoon"><img src="https://avatars.githubusercontent.com/u/53233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justmoon"><b>Stefan Thomas</b></a><br><sub>&#64;justmoon</sub></td>
 <td align="right"><b>556</b></td>
 <td align="right">156</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/BazaarsBZR"><img src="https://avatars.githubusercontent.com/u/102147094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BazaarsBZR"><b>Bazaars</b></a><br><sub>&#64;BazaarsBZR</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">3</td>
 <td><sub>Bazaars Limited, Intershore Chambers, Road Town…</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/CryptoUnit-blockchain"><img src="https://avatars.githubusercontent.com/u/95914476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CryptoUnit-blockchain"><b>Cryptounit</b></a><br><sub>&#64;CryptoUnit-blockchain</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
@@ -619,6 +622,22 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 4 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| British Virgin Islands (VG) | 5 | ████████ | #31 <a href="https://github.com/monzeroqwelcer">&#64;monzeroqwelcer</a> |
+| Tortola | 4 | ██████▍ | #18 <a href="https://github.com/Fraodd">&#64;Fraodd</a> |
+| Road Town | 3 | ████▊ | #4 <a href="https://github.com/Dener1111">&#64;Dener1111</a> |
+| The British Virgin Islands | 3 | ████▊ | #14 <a href="https://github.com/GPTScam">&#64;GPTScam</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -630,7 +649,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./british-indian-ocean-territory.md">← 🇮🇴 British Indian Ocean Territory</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./brunei.md">🇧🇳 Brunei →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

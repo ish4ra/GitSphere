@@ -4,41 +4,44 @@
 
 # 🇻🇨 St. Vincent &amp; Grenadines
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/st-vincent-grenadines.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/st-vincent-grenadines.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 35</sub> | <a href="./developers/st-vincent-grenadines.md">👥<br>Developers<br><sub>🟡 44</sub></a> | <a href="./contributors/st-vincent-grenadines.md">🔥<br>Contributors<br><sub>🟡 15</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 13 Dec 2026 | <a href="../data/VC.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **35** | ★ 102 | JavaScript | 13 Dec 2026 | <a href="../data/VC.json">JSON</a> |
 
 > **Not yet re-verified.** 23 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/findonflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/findonflow/find"><b>findonflow/find</b></a><br><sub>.find people and NFTs #OnFlow</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">9</td>
 <td>Cadence</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/karimcambridge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimcambridge/samp-foreach"><b>karimcambridge/samp-foreach</b></a><br><sub>foreach standalone include (non y&#95;iterate version)</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">29</td>
 <td>Pawn</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/SEBRP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEBRP/gmod_instances"><b>SEBRP/gmod&#95;instances</b></a><br><sub>System for multiple Instances on one Server</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">3</td>
@@ -271,6 +274,30 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>14 languages</b> — led by No language detected (14 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 14 | ████████ | 6 | #5 <a href="https://github.com/GrapheneLab/PokerChained">GrapheneLab/PokerChained</a> |
+| JavaScript | 5 | ██▉ | 10 | #4 <a href="https://github.com/moinetworkllc/airdrop-web">moinetworkllc/airdrop-web</a> |
+| HTML | 3 | █▊ | 0 | #20 <a href="https://github.com/JaesonBowens/EscuelaDigital">JaesonBowens/EscuelaDigital</a> |
+| Python | 2 | █▏ | 0 | #15 <a href="https://github.com/aku1234567890/Tekstianalyysi">aku1234567890/Tekstianalyysi</a> |
+| Solidity | 2 | █▏ | 0 | #17 <a href="https://github.com/cryptotanks/exchange_token">cryptotanks/exchange&#95;token</a> |
+| Cadence | 1 | ▋ | 33 | #1 <a href="https://github.com/findonflow/find">findonflow/find</a> |
+| Pawn | 1 | ▋ | 31 | #2 <a href="https://github.com/karimcambridge/samp-foreach">karimcambridge/samp-foreach</a> |
+| Lua | 1 | ▋ | 20 | #3 <a href="https://github.com/SEBRP/gmod_instances">SEBRP/gmod&#95;instances</a> |
+| Java | 1 | ▋ | 1 | #9 <a href="https://github.com/azeldaniel/automarker">azeldaniel/automarker</a> |
+| TypeScript | 1 | ▋ | 1 | #12 <a href="https://github.com/tomaaslabs/tomaas-next-app">tomaaslabs/tomaas-next-app</a> |
+| Jupyter Notebook | 1 | ▋ | 0 | #27 <a href="https://github.com/NIS-Nikolai/IBM_Assignment">NIS-Nikolai/IBM&#95;Assignment</a> |
+| PHP | 1 | ▋ | 0 | #33 <a href="https://github.com/seanaeroache/BMI2system_group_project">seanaeroache/BMI2system&#95;group&#95;project</a> |
+| QML | 1 | ▋ | 0 | #19 <a href="https://github.com/devroshancodes/spyderwebWM">devroshancodes/spyderwebWM</a> |
+| R | 1 | ▋ | 0 | #24 <a href="https://github.com/lihadaway/textile_fibers_analysis">lihadaway/textile&#95;fibers&#95;analysis</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -284,7 +311,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./st-pierre-miquelon.md">← 🇵🇲 St. Pierre &amp; Miquelon</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./sudan.md">🇸🇩 Sudan →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

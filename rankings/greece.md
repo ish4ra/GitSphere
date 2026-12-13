@@ -4,39 +4,42 @@
 
 # 🇬🇷 Greece
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/greece.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/greece.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br>Contributors<br><sub>🟡 159</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/GR.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 412k | Python | 10 Dec 2026 | <a href="../data/GR.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-code"><b>Chalarangelo/30-seconds-of-code</b></a><br><sub>Coding articles to level up your development skills</sub></td>
 <td align="right"><b>129,733</b></td>
 <td align="right">12,497</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/kataras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kataras/iris"><b>kataras/iris</b></a><br><sub>The fastest HTTP/2 Go Web Framework. New, modern and easy to learn. Fast development with Code you control. Unbeatable…</sub></td>
 <td align="right"><b>25,546</b></td>
 <td align="right">2,426</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Chalarangelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chalarangelo/30-seconds-of-css"><b>Chalarangelo/30-seconds-of-css</b></a> <sub>archived</sub><br><sub>Short CSS code snippets for all your development needs</sub></td>
 <td align="right"><b>15,955</b></td>
 <td align="right">989</td>
@@ -724,6 +727,42 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>26 languages</b> — led by Python (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 18 | ████████ | 41k | #9 <a href="https://github.com/Chalarangelo/30-seconds-of-python">Chalarangelo/30-seconds-of-python</a> |
+| JavaScript | 13 | █████▊ | 176k | #1 <a href="https://github.com/Chalarangelo/30-seconds-of-code">Chalarangelo/30-seconds-of-code</a> |
+| C++ | 13 | █████▊ | 14k | #42 <a href="https://github.com/Swordpdf/PS5SX2">Swordpdf/PS5SX2</a> |
+| No language detected | 7 | ███▏ | 14k | #12 <a href="https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet">S1ckB0y1337/Active-Directory-Exploitati…</a> |
+| Shell | 6 | ██▋ | 32k | #4 <a href="https://github.com/k4m4/terminals-are-sexy">k4m4/terminals-are-sexy</a> |
+| Go | 5 | ██▎ | 38k | #2 <a href="https://github.com/kataras/iris">kataras/iris</a> |
+| TypeScript | 5 | ██▎ | 4.8k | #46 <a href="https://github.com/bitloops/ddd-hexagonal-cqrs-es-eda">bitloops/ddd-hexagonal-cqrs-es-eda</a> |
+| C | 5 | ██▎ | 4.3k | #52 <a href="https://github.com/anestisb/vdexExtractor">anestisb/vdexExtractor</a> |
+| CSS | 3 | █▍ | 20k | #3 <a href="https://github.com/Chalarangelo/30-seconds-of-css">Chalarangelo/30-seconds-of-css</a> |
+| HTML | 3 | █▍ | 16k | #5 <a href="https://github.com/lipis/flag-icons">lipis/flag-icons</a> |
+| Java | 3 | █▍ | 4.3k | #29 <a href="https://github.com/chrisk44/Hijacker">chrisk44/Hijacker</a> |
+| Rust | 2 | ▉ | 5.5k | #22 <a href="https://github.com/trickster0/OffensiveRust">trickster0/OffensiveRust</a> |
+| Ruby | 2 | ▉ | 3.6k | #40 <a href="https://github.com/charkost/prosopite">charkost/prosopite</a> |
+| PHP | 2 | ▉ | 3.5k | #32 <a href="https://github.com/Chalarangelo/30-seconds-of-php">Chalarangelo/30-seconds-of-php</a> |
+| Emacs Lisp | 2 | ▉ | 2.8k | #41 <a href="https://github.com/daviwil/emacs-from-scratch">daviwil/emacs-from-scratch</a> |
+| GDScript | 1 | ▌ | 11k | #8 <a href="https://github.com/Orama-Interactive/Pixelorama">Orama-Interactive/Pixelorama</a> |
+| Assembly | 1 | ▌ | 7.3k | #11 <a href="https://github.com/dspinellis/unix-history-repo">dspinellis/unix-history-repo</a> |
+| Swift | 1 | ▌ | 3.8k | #19 <a href="https://github.com/kasketis/netfox">kasketis/netfox</a> |
+| MDX | 1 | ▌ | 2.8k | #27 <a href="https://github.com/vorillaz/devicons">vorillaz/devicons</a> |
+| Visual Basic .NET | 1 | ▌ | 2.3k | #35 <a href="https://github.com/AAndyProgram/SCrawler">AAndyProgram/SCrawler</a> |
+| TeX | 1 | ▌ | 1.3k | #48 <a href="https://github.com/dspinellis/latex-advice">dspinellis/latex-advice</a> |
+| Makefile | 1 | ▌ | 836 | #75 <a href="https://github.com/gakonst/solidity-book">gakonst/solidity-book</a> |
+| R | 1 | ▌ | 816 | #77 <a href="https://github.com/Mcompetitions/M4-methods">Mcompetitions/M4-methods</a> |
+| Vala | 1 | ▌ | 766 | #86 <a href="https://github.com/GeopJr/Tuba">GeopJr/Tuba</a> |
+| Vim Script | 1 | ▌ | 764 | #87 <a href="https://github.com/z4p5a9/blamer.nvim">z4p5a9/blamer.nvim</a> |
+| C# | 1 | ▌ | 730 | #93 <a href="https://github.com/abatsakidis/PDFDeSecure">abatsakidis/PDFDeSecure</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +775,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./gibraltar.md">← 🇬🇮 Gibraltar</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./greenland.md">🇬🇱 Greenland →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

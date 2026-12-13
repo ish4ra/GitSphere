@@ -4,19 +4,22 @@
 
 # 🇽🇰 Kosovo
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><a href="../kosovo.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/kosovo.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../kosovo.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/kosovo.md">👥<br>Developers<br><sub>🟡 439</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 127</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **127** | 26 Nov 2026 | <a href="../../data/contributors/XK.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **127** | 17k | 26 Nov 2026 | <a href="../../data/contributors/XK.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/vigan-abd"><img src="https://avatars.githubusercontent.com/u/20401969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vigan-abd"><b>Vigan Abdurrahmani</b></a><br><sub>&#64;vigan-abd · 43 followers</sub></td>
 <td align="right"><b>1,725</b></td>
 <td align="right">818</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/gezibash"><img src="https://avatars.githubusercontent.com/u/14827660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gezibash"><b>Gezim Basha</b></a><br><sub>&#64;gezibash · 24 followers</sub></td>
 <td align="right"><b>1,232</b></td>
 <td align="right">650</td>
@@ -42,7 +45,7 @@
 <td align="right">152</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/VocaDev"><img src="https://avatars.githubusercontent.com/u/185105992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VocaDev"><b>Gentian Voca</b></a><br><sub>&#64;VocaDev · 7 followers</sub></td>
 <td align="right"><b>877</b></td>
 <td align="right">823</td>
@@ -923,251 +926,101 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/edonb99"><img src="https://avatars.githubusercontent.com/u/44554983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edonb99"><b>Edon Budakova</b></a><br><sub>&#64;edonb99 · 20 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">6</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/alb1ngashi"><img src="https://avatars.githubusercontent.com/u/90731481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alb1ngashi"><b>Albin Gashi</b></a><br><sub>&#64;alb1ngashi · 0 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/arditvezaj"><img src="https://avatars.githubusercontent.com/u/111731523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arditvezaj"><b>Ardit Vezaj</b></a><br><sub>&#64;arditvezaj · 3 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">5</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/arnold-plakolli"><img src="https://avatars.githubusercontent.com/u/8707442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnold-plakolli"><b>Arnold Plakolli</b></a><br><sub>&#64;arnold-plakolli · 21 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/ShqipdonDrenica"><img src="https://avatars.githubusercontent.com/u/63073692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShqipdonDrenica"><b>Shqipdon Drenica</b></a><br><sub>&#64;ShqipdonDrenica · 3 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/Fatonxhema"><img src="https://avatars.githubusercontent.com/u/59585767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fatonxhema"><b>Faton Xhema</b></a><br><sub>&#64;Fatonxhema · 9 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/shejza"><img src="https://avatars.githubusercontent.com/u/24370110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shejza"><b>Shejza</b></a><br><sub>&#64;shejza · 27 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/huseink"><img src="https://avatars.githubusercontent.com/u/39205453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseink"><b>Husein Kantarci</b></a><br><sub>&#64;huseink · 14 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/w2-seraph"><img src="https://avatars.githubusercontent.com/u/24370258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/w2-seraph"><b>w2seraph</b></a><br><sub>&#64;w2-seraph · 15 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/godd0t"><img src="https://avatars.githubusercontent.com/u/58993673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/godd0t"><b>Lir Shala</b></a><br><sub>&#64;godd0t · 75 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/elvirmisini"><img src="https://avatars.githubusercontent.com/u/58117020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elvirmisini"><b>Elvir Misini</b></a><br><sub>&#64;elvirmisini · 17 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/aberishabackend"><img src="https://avatars.githubusercontent.com/u/100076006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aberishabackend"><b>Albion Berisha</b></a><br><sub>&#64;aberishabackend · 3 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/gentw"><img src="https://avatars.githubusercontent.com/u/4513831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gentw"><b>Gentian (Gex) Nuka</b></a><br><sub>&#64;gentw · 1 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/tafhyseni"><img src="https://avatars.githubusercontent.com/u/20110604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tafhyseni"><b>Mustafe Hyseni</b></a><br><sub>&#64;tafhyseni · 8 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/albanasllani"><img src="https://avatars.githubusercontent.com/u/5566703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albanasllani"><b>albanasllani</b></a><br><sub>&#64;albanasllani · 5 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/adembacajdev"><img src="https://avatars.githubusercontent.com/u/85193638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adembacajdev"><b>Adem Bacaj</b></a><br><sub>&#64;adembacajdev · 2 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/arbershabani97"><img src="https://avatars.githubusercontent.com/u/20203898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arbershabani97"><b>Arbër Shabani</b></a><br><sub>&#64;arbershabani97 · 7 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/agonxgashi"><img src="https://avatars.githubusercontent.com/u/20556934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agonxgashi"><b>Agon Gashi</b></a><br><sub>&#64;agonxgashi · 6 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/alketii"><img src="https://avatars.githubusercontent.com/u/1737193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alketii"><b>Alket Rexhepi</b></a><br><sub>&#64;alketii · 117 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/altinthaqi"><img src="https://avatars.githubusercontent.com/u/63049327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altinthaqi"><b>Altin Thaci</b></a><br><sub>&#64;altinthaqi · 48 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">121</td>
-<td><a href="https://github.com/viganzeqiri"><img src="https://avatars.githubusercontent.com/u/27159364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viganzeqiri"><b>Vigan</b></a><br><sub>&#64;viganzeqiri · 31 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">122</td>
-<td><a href="https://github.com/DritaSkeraj"><img src="https://avatars.githubusercontent.com/u/37184676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DritaSkeraj"><b>DritaSkeraj</b></a><br><sub>&#64;DritaSkeraj · 19 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/EltonPajaziti"><img src="https://avatars.githubusercontent.com/u/121615151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EltonPajaziti"><b>EltonPajaziti</b></a><br><sub>&#64;EltonPajaziti · 12 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/vjanz"><img src="https://avatars.githubusercontent.com/u/25842655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjanz"><b>Valon Januzaj</b></a><br><sub>&#64;vjanz · 8,980 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/majlindavdylaj"><img src="https://avatars.githubusercontent.com/u/50632559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majlindavdylaj"><b>Majlind Avdylaj</b></a><br><sub>&#64;majlindavdylaj · 9 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/ArlindXh"><img src="https://avatars.githubusercontent.com/u/19508764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArlindXh"><b>Arlind</b></a><br><sub>&#64;ArlindXh · 6 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">127</td>
-<td><a href="https://github.com/albizeka"><img src="https://avatars.githubusercontent.com/u/7847481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albizeka"><b>Albi Zeka</b></a><br><sub>&#64;albizeka · 4 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–127
+
+<details>
+<summary><b>Ranks 101–127</b></summary>
+
+| # | Developer | Contributions | Commits | PRs | Reviews | Issues |
+| --: | :-- | --: | --: | --: | --: | --: |
+| 101 | [Edon Budakova](https://github.com/edonb99) <sub>&#64;edonb99</sub> | **9** | 6 | 2 | 0 | 0 |
+| 102 | [Albin Gashi](https://github.com/alb1ngashi) <sub>&#64;alb1ngashi</sub> | **9** | 5 | 0 | 0 | 0 |
+| 103 | [Ardit Vezaj](https://github.com/arditvezaj) <sub>&#64;arditvezaj</sub> | **8** | 5 | 1 | 0 | 0 |
+| 104 | [Arnold Plakolli](https://github.com/arnold-plakolli) <sub>&#64;arnold-plakolli</sub> | **7** | 5 | 0 | 0 | 0 |
+| 105 | [Shqipdon Drenica](https://github.com/ShqipdonDrenica) <sub>&#64;ShqipdonDrenica</sub> | **7** | 4 | 0 | 0 | 0 |
+| 106 | [Faton Xhema](https://github.com/Fatonxhema) <sub>&#64;Fatonxhema</sub> | **6** | 4 | 0 | 0 | 0 |
+| 107 | [Shejza](https://github.com/shejza) <sub>&#64;shejza</sub> | **5** | 4 | 0 | 0 | 0 |
+| 108 | [Husein Kantarci](https://github.com/huseink) <sub>&#64;huseink</sub> | **4** | 2 | 0 | 0 | 1 |
+| 109 | [w2seraph](https://github.com/w2-seraph) <sub>&#64;w2-seraph</sub> | **4** | 0 | 0 | 0 | 0 |
+| 110 | [Lir Shala](https://github.com/godd0t) <sub>&#64;godd0t</sub> | **3** | 2 | 0 | 0 | 0 |
+| 111 | [Elvir Misini](https://github.com/elvirmisini) <sub>&#64;elvirmisini</sub> | **3** | 2 | 0 | 0 | 0 |
+| 112 | [Albion Berisha](https://github.com/aberishabackend) <sub>&#64;aberishabackend</sub> | **3** | 2 | 0 | 0 | 0 |
+| 113 | [Gentian (Gex) Nuka](https://github.com/gentw) <sub>&#64;gentw</sub> | **3** | 2 | 0 | 0 | 0 |
+| 114 | [Mustafe Hyseni](https://github.com/tafhyseni) <sub>&#64;tafhyseni</sub> | **3** | 1 | 0 | 0 | 1 |
+| 115 | [albanasllani](https://github.com/albanasllani) <sub>&#64;albanasllani</sub> | **3** | 0 | 0 | 0 | 0 |
+| 116 | [Adem Bacaj](https://github.com/adembacajdev) <sub>&#64;adembacajdev</sub> | **3** | 0 | 0 | 1 | 2 |
+| 117 | [Arbër Shabani](https://github.com/arbershabani97) <sub>&#64;arbershabani97</sub> | **2** | 2 | 0 | 0 | 0 |
+| 118 | [Agon Gashi](https://github.com/agonxgashi) <sub>&#64;agonxgashi</sub> | **2** | 2 | 0 | 0 | 0 |
+| 119 | [Alket Rexhepi](https://github.com/alketii) <sub>&#64;alketii</sub> | **2** | 0 | 0 | 0 | 0 |
+| 120 | [Altin Thaci](https://github.com/altinthaqi) <sub>&#64;altinthaqi</sub> | **1** | 1 | 0 | 0 | 0 |
+| 121 | [Vigan](https://github.com/viganzeqiri) <sub>&#64;viganzeqiri</sub> | **1** | 1 | 0 | 0 | 0 |
+| 122 | [DritaSkeraj](https://github.com/DritaSkeraj) <sub>&#64;DritaSkeraj</sub> | **1** | 1 | 0 | 0 | 0 |
+| 123 | [EltonPajaziti](https://github.com/EltonPajaziti) <sub>&#64;EltonPajaziti</sub> | **1** | 1 | 0 | 0 | 0 |
+| 124 | [Valon Januzaj](https://github.com/vjanz) <sub>&#64;vjanz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 125 | [Majlind Avdylaj](https://github.com/majlindavdylaj) <sub>&#64;majlindavdylaj</sub> | **1** | 0 | 0 | 0 | 0 |
+| 126 | [Arlind](https://github.com/ArlindXh) <sub>&#64;ArlindXh</sub> | **1** | 0 | 0 | 0 | 0 |
+| 127 | [Albi Zeka](https://github.com/albizeka) <sub>&#64;albizeka</sub> | **1** | 0 | 0 | 0 | 1 |
+
+</details>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Gezim Basha](https://github.com/gezibash) <sub>&#64;gezibash</sub> | **418** | #2 |
+| 🥈 | [Armend Ukëhaxhaj](https://github.com/armendu) <sub>&#64;armendu</sub> | **82** | #9 |
+| 🥉 | [Kujtim Hoxha](https://github.com/kujtimiihoxha) <sub>&#64;kujtimiihoxha</sub> | **74** | #15 |
+| 4 | [Vigan Abdurrahmani](https://github.com/vigan-abd) <sub>&#64;vigan-abd</sub> | **73** | #1 |
+| 5 | [artshllaku](https://github.com/artshllk) <sub>&#64;artshllk</sub> | **59** | #8 |
+| 6 | [Taulant Haxhiu](https://github.com/T-h07) <sub>&#64;T-h07</sub> | **51** | #7 |
+| 7 | [Gentian Voca](https://github.com/VocaDev) <sub>&#64;VocaDev</sub> | **31** | #3 |
+| 8 | [Gzim Asani](https://github.com/GzimAsani) <sub>&#64;GzimAsani</sub> | **30** | #43 |
+| 9 | [Melos Shabi](https://github.com/melosshabi) <sub>&#64;melosshabi</sub> | **29** | #13 |
+| 10 | [Jeton Korenica](https://github.com/Jettonn) <sub>&#64;Jettonn</sub> | **27** | #44 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Vigan Abdurrahmani](https://github.com/vigan-abd) <sub>&#64;vigan-abd</sub> | **816** | #1 |
+| 🥈 | [Kujtim Hoxha](https://github.com/kujtimiihoxha) <sub>&#64;kujtimiihoxha</sub> | **57** | #15 |
+| 🥉 | [Edison Alushaj](https://github.com/EdisonAlushaj) <sub>&#64;EdisonAlushaj</sub> | **15** | #42 |
+| 4 | [Gegë Dobruna](https://github.com/gegedobruna) <sub>&#64;gegedobruna</sub> | **12** | #16 |
+| 5 | [Gentrit Abazi](https://github.com/gentritabazi) <sub>&#64;gentritabazi</sub> | **5** | #32 |
+| 6 | [Durim Kryeziu](https://github.com/durimkryeziu) <sub>&#64;durimkryeziu</sub> | **4** | #54 |
+| 7 | [Egzon Arifi](https://github.com/EgzonArifi) <sub>&#64;EgzonArifi</sub> | **4** | #55 |
+| 8 | [Gentian Voca](https://github.com/VocaDev) <sub>&#64;VocaDev</sub> | **3** | #3 |
+| 9 | [Naim Sulejmani](https://github.com/naimsulejmani) <sub>&#64;naimsulejmani</sub> | **3** | #30 |
+| 10 | [Gezim Basha](https://github.com/gezibash) <sub>&#64;gezibash</sub> | **2** | #2 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Gezim Basha](https://github.com/gezibash) <sub>&#64;gezibash</sub> | **152** | #2 |
+| 🥈 | [Defrim Hasani](https://github.com/defrimhasani) <sub>&#64;defrimhasani</sub> | **78** | #36 |
+| 🥉 | [Johnson](https://github.com/Johnson-Berisha) <sub>&#64;Johnson-Berisha</sub> | **73** | #6 |
+| 4 | [Gegë Dobruna](https://github.com/gegedobruna) <sub>&#64;gegedobruna</sub> | **64** | #16 |
+| 5 | [Armend Ukëhaxhaj](https://github.com/armendu) <sub>&#64;armendu</sub> | **17** | #9 |
+| 6 | [Adnit Kamberi](https://github.com/adnit) <sub>&#64;adnit</sub> | **14** | #37 |
+| 7 | [Arber](https://github.com/arberiii) <sub>&#64;arberiii</sub> | **12** | #61 |
+| 8 | [Blend Shala](https://github.com/blendshalaa) <sub>&#64;blendshalaa</sub> | **9** | #20 |
+| 9 | [Gentian Voca](https://github.com/VocaDev) <sub>&#64;VocaDev</sub> | **7** | #3 |
+| 10 | [R.paco](https://github.com/hylianfin) <sub>&#64;hylianfin</sub> | **7** | #31 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -1181,7 +1034,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./kiribati.md">← 🇰🇮 Kiribati</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./kuwait.md">🇰🇼 Kuwait →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

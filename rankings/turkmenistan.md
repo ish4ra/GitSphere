@@ -4,39 +4,42 @@
 
 # 🇹🇲 Turkmenistan
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/turkmenistan.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/turkmenistan.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br>Developers<br><sub>🟡 623</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br>Contributors<br><sub>🟡 112</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 12 Dec 2026 | <a href="../data/TM.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 3.9k | JavaScript | 12 Dec 2026 | <a href="../data/TM.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/vbauerster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vbauerster/mpb"><b>vbauerster/mpb</b></a><br><sub>multi progress bar for Go cli applications</sub></td>
 <td align="right"><b>2,512</b></td>
 <td align="right">132</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Shatlyk1011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shatlyk1011/my-best-resources"><b>Shatlyk1011/my-best-resources</b></a><br><sub>A curated set of design resources, component libraries, stock images, and tools to simplify workflows for frontend deve…</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">39</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Shatlyk1011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shatlyk1011/agency-website"><b>Shatlyk1011/agency-website</b></a><br><sub>Agency landing page using react, tailwind, gsap and framer motion</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">17</td>
@@ -724,6 +727,35 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>19 languages</b> — led by TypeScript (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 15 | ████████ | 286 | #3 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
+| JavaScript | 15 | ████████ | 129 | #6 <a href="https://github.com/nyansterowo/MongoDB-bot">nyansterowo/MongoDB-bot</a> |
+| Go | 12 | ██████▍ | 2.8k | #1 <a href="https://github.com/vbauerster/mpb">vbauerster/mpb</a> |
+| Python | 12 | ██████▍ | 48 | #20 <a href="https://github.com/alibeg-begow/singleflight_auth">alibeg-begow/singleflight&#95;auth</a> |
+| No language detected | 10 | █████▍ | 290 | #2 <a href="https://github.com/Shatlyk1011/my-best-resources">Shatlyk1011/my-best-resources</a> |
+| Dart | 9 | ████▊ | 145 | #5 <a href="https://github.com/kakajansh/echo">kakajansh/echo</a> |
+| HTML | 9 | ████▊ | 30 | #46 <a href="https://github.com/shovkethudaykuliev/bu_men_barada">shovkethudaykuliev/bu&#95;men&#95;barada</a> |
+| Rust | 3 | █▋ | 27 | #19 <a href="https://github.com/vbauerster/kamp">vbauerster/kamp</a> |
+| Swift | 3 | █▋ | 21 | #26 <a href="https://github.com/azamattajiyev/weather-swiftui-app">azamattajiyev/weather-swiftui-app</a> |
+| KakouneScript | 3 | █▋ | 13 | #36 <a href="https://github.com/vbauerster/wezterm.kak">vbauerster/wezterm.kak</a> |
+| C# | 1 | ▌ | 19 | #12 <a href="https://github.com/Dragon-0609/Yuki-Theme">Dragon-0609/Yuki-Theme</a> |
+| Vim Script | 1 | ▌ | 19 | #13 <a href="https://github.com/vbauerster/dotfiles">vbauerster/dotfiles</a> |
+| Vue | 1 | ▌ | 17 | #15 <a href="https://github.com/orazchollaev/nuxt-feature-starter">orazchollaev/nuxt-feature-starter</a> |
+| PHP | 1 | ▌ | 16 | #17 <a href="https://github.com/merdiano/gateway-tm">merdiano/gateway-tm</a> |
+| AppleScript | 1 | ▌ | 12 | #24 <a href="https://github.com/apuokenas/allow-unsigned-extensions">apuokenas/allow-unsigned-extensions</a> |
+| MQL5 | 1 | ▌ | 12 | #23 <a href="https://github.com/mad808/Gold-Scalper-mt5-Bot">mad808/Gold-Scalper-mt5-Bot</a> |
+| GDScript | 1 | ▌ | 4 | #53 <a href="https://github.com/Goshko812/PishkaBalatum">Goshko812/PishkaBalatum</a> |
+| Lua | 1 | ▌ | 4 | #56 <a href="https://github.com/rado31/dotfiles">rado31/dotfiles</a> |
+| Java | 1 | ▌ | 2 | #88 <a href="https://github.com/aylar23/AndroidSvg">aylar23/AndroidSvg</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +768,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central Asia:</b> 🇰🇿 <a href="./kazakhstan.md">Kazakhstan</a> · 🇰🇬 <a href="./kyrgyzstan.md">Kyrgyzstan</a> · 🇹🇯 <a href="./tajikistan.md">Tajikistan</a> · 🇺🇿 <a href="./uzbekistan.md">Uzbekistan</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./turkiye.md">← 🇹🇷 Türkiye</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./turks-caicos-islands.md">🇹🇨 Turks &amp; Caicos Islands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

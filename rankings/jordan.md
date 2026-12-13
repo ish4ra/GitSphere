@@ -4,39 +4,42 @@
 
 # 🇯🇴 Jordan
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/jordan.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/jordan.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/jordan.md">👥<br>Developers<br><sub>🟡 871</sub></a> | <a href="./contributors/jordan.md">🔥<br>Contributors<br><sub>🟡 98</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/JO.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 19k | Python | 10 Dec 2026 | <a href="../data/JO.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/AngularJSAuthentication"><b>tjoudeh/AngularJSAuthentication</b></a><br><sub>Tutorial shows Authentication in AngularJS with ASP.NET Web API 2 and Owin Middle-ware using access tokens and refresh…</sub></td>
 <td align="right"><b>1,167</b></td>
 <td align="right">738</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-zod-generator"><b>omar-dulaimi/prisma-zod-generator</b></a><br><sub>Prisma 2+ generator to emit Zod schemas from your Prisma schema</sub></td>
 <td align="right"><b>828</b></td>
 <td align="right">78</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Abdallah-Alwarawreh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdallah-Alwarawreh/Syrup"><b>Abdallah-Alwarawreh/Syrup</b></a> <sub>archived</sub><br><sub>Syrup, a Honey alternative</sub></td>
 <td align="right"><b>762</b></td>
 <td align="right">41</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by TypeScript (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 15 | ████████ | 3.4k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
+| Python | 15 | ████████ | 2.0k | #22 <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k">tamerthamoqa/facenet-pytorch-glint360k</a> |
+| Swift | 14 | ███████▌ | 4.2k | #5 <a href="https://github.com/Ahmadalsofi/SOTabBar">Ahmadalsofi/SOTabBar</a> |
+| C# | 10 | █████▍ | 2.7k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
+| JavaScript | 9 | ████▊ | 1.7k | #8 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
+| No language detected | 8 | ████▎ | 1.0k | #15 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
+| Java | 5 | ██▋ | 1.4k | #13 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
+| Jupyter Notebook | 4 | ██▏ | 276 | #58 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
+| Go | 3 | █▋ | 454 | #30 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
+| C++ | 2 | █▏ | 273 | #45 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
+| Kotlin | 2 | █▏ | 267 | #41 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
+| Ruby | 2 | █▏ | 198 | #50 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
+| C | 2 | █▏ | 167 | #66 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
+| Shell | 2 | █▏ | 136 | #65 <a href="https://github.com/mohatb/kubectl-exec">mohatb/kubectl-exec</a> |
+| AutoHotkey | 1 | ▌ | 290 | #17 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
+| PHP | 1 | ▌ | 254 | #21 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
+| PowerShell | 1 | ▌ | 125 | #48 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |
+| Vue | 1 | ▌ | 100 | #57 <a href="https://github.com/z3by/vuepress-theme-modern-blog">z3by/vuepress-theme-modern-blog</a> |
+| VHDL | 1 | ▌ | 93 | #60 <a href="https://github.com/TheChipMaker/VHDL-100-Projects">TheChipMaker/VHDL-100-Projects</a> |
+| HTML | 1 | ▌ | 68 | #77 <a href="https://github.com/ZAYED-ENG-IT/Genrm-Lab-Nine-Floor-Duel">ZAYED-ENG-IT/Genrm-Lab-Nine-Floor-Duel</a> |
+| Rust | 1 | ▌ | 39 | #99 <a href="https://github.com/Abdallah-Alwarawreh/HexiumOS">Abdallah-Alwarawreh/HexiumOS</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇰🇼 <a href="./kuwait.md">Kuwait</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./jersey.md">← 🇯🇪 Jersey</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./kazakhstan.md">🇰🇿 Kazakhstan →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,19 +4,22 @@
 
 # 🇸🇿 Eswatini
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-<sub><a href="../eswatini.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/eswatini.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../eswatini.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/eswatini.md">👥<br>Developers<br><sub>🟡 363</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 99</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **99** | 25 Nov 2026 | <a href="../../data/contributors/SZ.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **99** | 9.2k | 25 Nov 2026 | <a href="../../data/contributors/SZ.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/ELjayMedia"><img src="https://avatars.githubusercontent.com/u/150596482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ELjayMedia"><b>Lethukuthula Ndwandwe</b></a><br><sub>&#64;ELjayMedia · 0 followers</sub></td>
 <td align="right"><b>3,202</b></td>
 <td align="right">2,265</td>
@@ -33,7 +36,7 @@
 <td align="right">30</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/Maduna2000"><img src="https://avatars.githubusercontent.com/u/189276419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maduna2000"><b>Maduna Siyabonga Siphesihle</b></a><br><sub>&#64;Maduna2000 · 1 followers</sub></td>
 <td align="right"><b>1,047</b></td>
 <td align="right">1,042</td>
@@ -42,7 +45,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/CBahtaria"><img src="https://avatars.githubusercontent.com/u/177159236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CBahtaria"><b>Charles Bartaria</b></a><br><sub>&#64;CBahtaria · 1 followers</sub></td>
 <td align="right"><b>674</b></td>
 <td align="right">658</td>
@@ -917,6 +920,55 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Lethukuthula Ndwandwe](https://github.com/ELjayMedia) <sub>&#64;ELjayMedia</sub> | **905** | #1 |
+| 🥈 | [Mayo](https://github.com/mayo23-06-02) <sub>&#64;mayo23-06-02</sub> | **36** | #5 |
+| 🥉 | [Thubelihle Dlamini](https://github.com/Dwaynemaster007) <sub>&#64;Dwaynemaster007</sub> | **30** | #4 |
+| 4 | [Mpumelelo Mancoba Dlamini](https://github.com/mpumelelo810) <sub>&#64;mpumelelo810</sub> | **21** | #6 |
+| 5 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **12** | #19 |
+| 6 | [Mr NeverUndermine](https://github.com/Thando-M448) <sub>&#64;Thando-M448</sub> | **11** | #26 |
+| 7 | [Sandile Dlamini](https://github.com/sandiledlaminia) <sub>&#64;sandiledlaminia</sub> | **11** | #32 |
+| 8 | [Vuyolwethu dlamini](https://github.com/kings12344) <sub>&#64;kings12344</sub> | **10** | #7 |
+| 9 | [Siyabonga Msibi](https://github.com/msibi-ignitious) <sub>&#64;msibi-ignitious</sub> | **10** | #25 |
+| 10 | [Linda Dube](https://github.com/LindaDubeCodes) <sub>&#64;LindaDubeCodes</sub> | **5** | #72 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Thubelihle Dlamini](https://github.com/Dwaynemaster007) <sub>&#64;Dwaynemaster007</sub> | **28** | #4 |
+| 🥈 | [Charles Bartaria](https://github.com/CBahtaria) <sub>&#64;CBahtaria</sub> | **1** | #3 |
+| 🥉 | [Mpumelelo Mancoba Dlamini](https://github.com/mpumelelo810) <sub>&#64;mpumelelo810</sub> | **1** | #6 |
+| 4 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **1** | #19 |
+| 5 | [Sandile Dlamini](https://github.com/sandiledlaminia) <sub>&#64;sandiledlaminia</sub> | **1** | #32 |
+| 6 | [Phumelela Mdluli](https://github.com/phume03) <sub>&#64;phume03</sub> | **1** | #41 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Lethukuthula Ndwandwe](https://github.com/ELjayMedia) <sub>&#64;ELjayMedia</sub> | **30** | #1 |
+| 🥈 | [Thubelihle Dlamini](https://github.com/Dwaynemaster007) <sub>&#64;Dwaynemaster007</sub> | **19** | #4 |
+| 🥉 | [Sicelo](https://github.com/sicelo) <sub>&#64;sicelo</sub> | **13** | #19 |
+| 4 | [Nigel Johnson](https://github.com/nigeljohnson73) <sub>&#64;nigeljohnson73</sub> | **4** | #15 |
+| 5 | [wnxumalo](https://github.com/wnxumalo) <sub>&#64;wnxumalo</sub> | **3** | #42 |
+| 6 | [Brian Msane](https://github.com/BrianMsane) <sub>&#64;BrianMsane</sub> | **2** | #39 |
+| 7 | [Charles Bartaria](https://github.com/CBahtaria) <sub>&#64;CBahtaria</sub> | **1** | #3 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -929,7 +981,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Africa:</b> 🇧🇼 <a href="./botswana.md">Botswana</a> · 🇱🇸 <a href="./lesotho.md">Lesotho</a> · 🇳🇦 <a href="./namibia.md">Namibia</a> · 🇿🇦 <a href="./south-africa.md">South Africa</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./estonia.md">← 🇪🇪 Estonia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./ethiopia.md">🇪🇹 Ethiopia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,19 +4,22 @@
 
 # 🇿🇼 Zimbabwe
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><a href="../zimbabwe.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/zimbabwe.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../zimbabwe.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/zimbabwe.md">👥<br>Developers<br><sub>🟡 603</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 105</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **105** | 26 Nov 2026 | <a href="../../data/contributors/ZW.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **105** | 36k | 26 Nov 2026 | <a href="../../data/contributors/ZW.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/codewithkin"><img src="https://avatars.githubusercontent.com/u/125105023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codewithkin"><b>Kin Leon Zinzombe</b></a><br><sub>&#64;codewithkin · 63 followers</sub></td>
 <td align="right"><b>9,774</b></td>
 <td align="right">9,635</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/iamngoni"><img src="https://avatars.githubusercontent.com/u/38191932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamngoni"><b>Ngonidzashe Mangudya</b></a><br><sub>&#64;iamngoni · 235 followers</sub></td>
 <td align="right"><b>4,704</b></td>
 <td align="right">3,737</td>
@@ -42,7 +45,7 @@
 <td align="right">212</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/mrfr8nk"><img src="https://avatars.githubusercontent.com/u/206129473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrfr8nk"><b>𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡</b></a><br><sub>&#64;mrfr8nk · 623 followers</sub></td>
 <td align="right"><b>4,378</b></td>
 <td align="right">4,326</td>
@@ -923,53 +926,79 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/GoldenEye37"><img src="https://avatars.githubusercontent.com/u/79993313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GoldenEye37"><b>Leon Dhimba</b></a><br><sub>&#64;GoldenEye37 · 64 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/tongoonamujera"><img src="https://avatars.githubusercontent.com/u/69446259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tongoonamujera"><b>Tongoona Mujera</b></a><br><sub>&#64;tongoonamujera · 64 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/invincyx"><img src="https://avatars.githubusercontent.com/u/40611131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/invincyx"><b>Tatenda</b></a><br><sub>&#64;invincyx · 54 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/dave-budah"><img src="https://avatars.githubusercontent.com/u/45511156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dave-budah"><b>Dave Budah</b></a><br><sub>&#64;dave-budah · 4 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/sirfmoyo"><img src="https://avatars.githubusercontent.com/u/28213144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirfmoyo"><b>Freeman Moyo</b></a><br><sub>&#64;sirfmoyo · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–105
+
+<details>
+<summary><b>Ranks 101–105</b></summary>
+
+| # | Developer | Contributions | Commits | PRs | Reviews | Issues |
+| --: | :-- | --: | --: | --: | --: | --: |
+| 101 | [Leon Dhimba](https://github.com/GoldenEye37) <sub>&#64;GoldenEye37</sub> | **1** | 1 | 0 | 0 | 0 |
+| 102 | [Tongoona Mujera](https://github.com/tongoonamujera) <sub>&#64;tongoonamujera</sub> | **1** | 1 | 0 | 0 | 0 |
+| 103 | [Tatenda](https://github.com/invincyx) <sub>&#64;invincyx</sub> | **1** | 0 | 0 | 0 | 0 |
+| 104 | [Dave Budah](https://github.com/dave-budah) <sub>&#64;dave-budah</sub> | **1** | 0 | 0 | 0 | 0 |
+| 105 | [Freeman Moyo](https://github.com/sirfmoyo) <sub>&#64;sirfmoyo</sub> | **1** | 0 | 0 | 0 | 1 |
+
+</details>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Ngonidzashe Mangudya](https://github.com/iamngoni) <sub>&#64;iamngoni</sub> | **686** | #2 |
+| 🥈 | [Lennex Zinyando](https://github.com/zinyando) <sub>&#64;zinyando</sub> | **247** | #5 |
+| 🥉 | [Michael Ragu](https://github.com/Michael-Craft01) <sub>&#64;Michael-Craft01</sub> | **140** | #10 |
+| 4 | [Donald Chinhuru](https://github.com/DonnC) <sub>&#64;DonnC</sub> | **139** | #9 |
+| 5 | [Yassin Ali](https://github.com/YassinAliYassin) <sub>&#64;YassinAliYassin</sub> | **104** | #7 |
+| 6 | [Kin Leon Zinzombe](https://github.com/codewithkin) <sub>&#64;codewithkin</sub> | **100** | #1 |
+| 7 | [Malvin T. Machingura](https://github.com/sehmaluva) <sub>&#64;sehmaluva</sub> | **71** | #8 |
+| 8 | [Victor Phos](https://github.com/phoscoder) <sub>&#64;phoscoder</sub> | **69** | #6 |
+| 9 | [Munyaradzi Chigangawa](https://github.com/mchigangawa) <sub>&#64;mchigangawa</sub> | **56** | #22 |
+| 10 | [meraki 🐦⬛](https://github.com/prjctimg) <sub>&#64;prjctimg</sub> | **47** | #4 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Malvin T. Machingura](https://github.com/sehmaluva) <sub>&#64;sehmaluva</sub> | **192** | #8 |
+| 🥈 | [Ngonidzashe Mangudya](https://github.com/iamngoni) <sub>&#64;iamngoni</sub> | **7** | #2 |
+| 🥉 | [Madzinga Theophelos Munashe](https://github.com/Muna18madzinga) <sub>&#64;Muna18madzinga</sub> | **2** | #14 |
+| 4 | [Danai Mlambo](https://github.com/Danai-Mlambo) <sub>&#64;Danai-Mlambo</sub> | **2** | #61 |
+| 5 | [meraki 🐦⬛](https://github.com/prjctimg) <sub>&#64;prjctimg</sub> | **1** | #4 |
+| 6 | [Humphrey Butau](https://github.com/hbutau) <sub>&#64;hbutau</sub> | **1** | #12 |
+| 7 | [Lestiwege Mufutumari](https://github.com/mlestiwege-maker) <sub>&#64;mlestiwege-maker</sub> | **1** | #27 |
+| 8 | [Tadiwanashe Zvidza](https://github.com/TadiwanasheZvidzaRodney) <sub>&#64;TadiwanasheZvidzaRodney</sub> | **1** | #28 |
+| 9 | [Mayibongwe Khumalo](https://github.com/mayibongwekhumalo1) <sub>&#64;mayibongwekhumalo1</sub> | **1** | #50 |
+| 10 | [Chitsidzo Varaidzo Nemazuwa](https://github.com/chits-nema) <sub>&#64;chits-nema</sub> | **1** | #60 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Ngonidzashe Mangudya](https://github.com/iamngoni) <sub>&#64;iamngoni</sub> | **212** | #2 |
+| 🥈 | [Humphrey Butau](https://github.com/hbutau) <sub>&#64;hbutau</sub> | **114** | #12 |
+| 🥉 | [Malvin T. Machingura](https://github.com/sehmaluva) <sub>&#64;sehmaluva</sub> | **50** | #8 |
+| 4 | [meraki 🐦⬛](https://github.com/prjctimg) <sub>&#64;prjctimg</sub> | **20** | #4 |
+| 5 | [Donald Chinhuru](https://github.com/DonnC) <sub>&#64;DonnC</sub> | **16** | #9 |
+| 6 | [Andile Jaden Mbele](https://github.com/xeroxzen) <sub>&#64;xeroxzen</sub> | **12** | #15 |
+| 7 | [Victor Phos](https://github.com/phoscoder) <sub>&#64;phoscoder</sub> | **10** | #6 |
+| 8 | [Tanaka Chinengundu](https://github.com/TaqsBlaze) <sub>&#64;TaqsBlaze</sub> | **9** | #13 |
+| 9 | [Ronald Munjoma](https://github.com/ronna) <sub>&#64;ronna</sub> | **8** | #83 |
+| 10 | [Mayibongwe Khumalo](https://github.com/mayibongwekhumalo1) <sub>&#64;mayibongwekhumalo1</sub> | **7** | #50 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -983,7 +1012,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./zambia.md">← 🇿🇲 Zambia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./afghanistan.md">🇦🇫 Afghanistan →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

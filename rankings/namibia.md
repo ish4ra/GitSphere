@@ -4,39 +4,42 @@
 
 # 🇳🇦 Namibia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/namibia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/namibia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/namibia.md">👥<br>Developers<br><sub>🟡 429</sub></a> | <a href="./contributors/namibia.md">🔥<br>Contributors<br><sub>🟡 117</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/NA.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 3.3k | Python | 10 Dec 2026 | <a href="../data/NA.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/dolotech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dolotech/ebook"><b>dolotech/ebook</b></a><br><sub>学习资料</sub></td>
 <td align="right"><b>2,098</b></td>
 <td align="right">743</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/longsizhuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search"><b>longsizhuo/BossZhiPin&#95;Job&#95;Search</b></a><br><sub>BOSS直聘自动打招呼工具——自动过滤非相关岗位</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/dolotech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dolotech/Texas-Hold-em-Poker"><b>dolotech/Texas-Hold-em-Poker</b></a><br><sub>德州扑克服务器Go实现</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">64</td>
@@ -724,6 +727,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by Python (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 18 | ████████ | 526 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
+| JavaScript | 13 | █████▊ | 56 | #13 <a href="https://github.com/Lucas-Erkana/Awesome_Book">Lucas-Erkana/Awesome&#95;Book</a> |
+| No language detected | 10 | ████▌ | 15 | #45 <a href="https://github.com/Patritious/AMR-Genomic-Surveillance">Patritious/AMR-Genomic-Surveillance</a> |
+| HTML | 8 | ███▌ | 95 | #6 <a href="https://github.com/rigred/SIMMBA-16">rigred/SIMMBA-16</a> |
+| PHP | 8 | ███▌ | 87 | #10 <a href="https://github.com/namibia/eHealth-Portal">namibia/eHealth-Portal</a> |
+| Java | 7 | ███▏ | 46 | #11 <a href="https://github.com/Fox520/pushyy">Fox520/pushyy</a> |
+| TypeScript | 6 | ██▋ | 16 | #21 <a href="https://github.com/wiesnerbernard/fragmen">wiesnerbernard/fragmen</a> |
+| CSS | 4 | █▊ | 47 | #9 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |
+| Shell | 4 | █▊ | 43 | #14 <a href="https://github.com/evertvorster/dualfisheye2equirectangular_ffmpeg_remap">evertvorster/dualfisheye2equirectangula…</a> |
+| Ballerina | 3 | █▍ | 10 | #28 <a href="https://github.com/DanKibwikaAkillix/Distributed-System">DanKibwikaAkillix/Distributed-System</a> |
+| C# | 3 | █▍ | 5 | #42 <a href="https://github.com/rayne-rb/Klippy">rayne-rb/Klippy</a> |
+| Go | 2 | ▉ | 180 | #3 <a href="https://github.com/dolotech/Texas-Hold-em-Poker">dolotech/Texas-Hold-em-Poker</a> |
+| GDScript | 2 | ▉ | 4 | #54 <a href="https://github.com/Ayden-Herbst/school-shooter">Ayden-Herbst/school-shooter</a> |
+| Jupyter Notebook | 2 | ▉ | 4 | #41 <a href="https://github.com/jpandeinge/NLP-analysis-of-PDF-documents">jpandeinge/NLP-analysis-of-PDF-documents</a> |
+| Dart | 2 | ▉ | 2 | #76 <a href="https://github.com/EliphasA/ambulance_emegency_app">EliphasA/ambulance&#95;emegency&#95;app</a> |
+| Vim Script | 1 | ▌ | 2.1k | #1 <a href="https://github.com/dolotech/ebook">dolotech/ebook</a> |
+| Vue | 1 | ▌ | 73 | #5 <a href="https://github.com/Eckhardt-D/blanq">Eckhardt-D/blanq</a> |
+| Rust | 1 | ▌ | 3 | #39 <a href="https://github.com/DeclanRiedel/sift">DeclanRiedel/sift</a> |
+| Blade | 1 | ▌ | 2 | #44 <a href="https://github.com/lighthouse-na/trainease">lighthouse-na/trainease</a> |
+| C | 1 | ▌ | 2 | #67 <a href="https://github.com/Schultzlm/alx-low_level_programming">Schultzlm/alx-low&#95;level&#95;programming</a> |
+| Clojure | 1 | ▌ | 2 | #70 <a href="https://github.com/Sylver11/clojure-todo">Sylver11/clojure-todo</a> |
+| OpenSCAD | 1 | ▌ | 2 | #61 <a href="https://github.com/Jeandre-Groenewald/Sloffies-Parametric_slides">Jeandre-Groenewald/Sloffies-Parametric&#95;…</a> |
+| Perl | 1 | ▌ | 1 | #72 <a href="https://github.com/meyabase/elaka">meyabase/elaka</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Africa:</b> 🇧🇼 <a href="./botswana.md">Botswana</a> · 🇸🇿 <a href="./eswatini.md">Eswatini</a> · 🇱🇸 <a href="./lesotho.md">Lesotho</a> · 🇿🇦 <a href="./south-africa.md">South Africa</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./myanmar-burma.md">← 🇲🇲 Myanmar (Burma)</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./nauru.md">🇳🇷 Nauru →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

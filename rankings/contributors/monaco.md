@@ -4,19 +4,22 @@
 
 # 🇲🇨 Monaco
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-<sub><a href="../monaco.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/monaco.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../monaco.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/monaco.md">👥<br>Developers<br><sub>🟡 384</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 85</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **85** | 26 Nov 2026 | <a href="../../data/contributors/MC.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **85** | 8.6k | 26 Nov 2026 | <a href="../../data/contributors/MC.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>04 Dec 2025</b> to <b>04 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/kiminmonaco"><img src="https://avatars.githubusercontent.com/u/106341436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiminmonaco"><b>Kim Dachung</b></a><br><sub>&#64;kiminmonaco · 0 followers</sub></td>
 <td align="right"><b>1,787</b></td>
 <td align="right">1,786</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/KristofM854"><img src="https://avatars.githubusercontent.com/u/144924265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KristofM854"><b>Kristof Moeller</b></a><br><sub>&#64;KristofM854 · 1 followers</sub></td>
 <td align="right"><b>1,786</b></td>
 <td align="right">1,239</td>
@@ -42,7 +45,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/laurentqro"><img src="https://avatars.githubusercontent.com/u/3141541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurentqro"><b>Laurent Curau</b></a><br><sub>&#64;laurentqro · 39 followers</sub></td>
 <td align="right"><b>824</b></td>
 <td align="right">724</td>
@@ -791,6 +794,62 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Kristof Moeller](https://github.com/KristofM854) <sub>&#64;KristofM854</sub> | **541** | #2 |
+| 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **254** | #4 |
+| 🥉 | [𝐀𝐱𝐞𝐥𝐥𝐞 💫](https://github.com/MissAxelle) <sub>&#64;MissAxelle</sub> | **200** | #5 |
+| 4 | [Cocotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **82** | #14 |
+| 5 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **70** | #6 |
+| 6 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **46** | #8 |
+| 7 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **40** | #3 |
+| 8 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **24** | #7 |
+| 9 | [ProbablyRadi](https://github.com/ProbablyRadi) <sub>&#64;ProbablyRadi</sub> | **18** | #10 |
+| 10 | [PierTho](https://github.com/PierreThoumsin) <sub>&#64;PierreThoumsin</sub> | **14** | #32 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **12** | #8 |
+| 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **10** | #4 |
+| 🥉 | [mortii](https://github.com/mortii) <sub>&#64;mortii</sub> | **3** | #29 |
+| 4 | [HedgeQuant𝕏](https://github.com/HedgeQuantX) <sub>&#64;HedgeQuantX</sub> | **2** | #30 |
+| 5 | [Aleksandr Vallejo-Sánchez](https://github.com/alekzandev) <sub>&#64;alekzandev</sub> | **2** | #68 |
+| 6 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **1** | #7 |
+| 7 | [ProbablyRadi](https://github.com/ProbablyRadi) <sub>&#64;ProbablyRadi</sub> | **1** | #10 |
+| 8 | [Must&#95;be&#95;the&#95;Water](https://github.com/brighteyekid) <sub>&#64;brighteyekid</sub> | **1** | #16 |
+| 9 | [stepandinamoo](https://github.com/stepandinamoo) <sub>&#64;stepandinamoo</sub> | **1** | #36 |
+| 10 | [A Literal Pastry](https://github.com/5TXdYWK) <sub>&#64;5TXdYWK</sub> | **1** | #45 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **50** | #3 |
+| 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **50** | #4 |
+| 🥉 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **21** | #8 |
+| 4 | [Constantine](https://github.com/co-stig) <sub>&#64;co-stig</sub> | **15** | #9 |
+| 5 | [Matteo De Venuto](https://github.com/matteodevenuto) <sub>&#64;matteodevenuto</sub> | **9** | #26 |
+| 6 | [Rémi](https://github.com/giraudremi92) <sub>&#64;giraudremi92</sub> | **6** | #17 |
+| 7 | [KARIM CHISU](https://github.com/sat0oshi) <sub>&#64;sat0oshi</sub> | **6** | #61 |
+| 8 | [ProbablyRadi](https://github.com/ProbablyRadi) <sub>&#64;ProbablyRadi</sub> | **4** | #10 |
+| 9 | [Demian Ortega](https://github.com/DemianOrt) <sub>&#64;DemianOrt</sub> | **3** | #39 |
+| 10 | [James](https://github.com/pug-despite) <sub>&#64;pug-despite</sub> | **2** | #53 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -803,7 +862,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Europe:</b> 🇦🇹 <a href="./austria.md">Austria</a> · 🇧🇪 <a href="./belgium.md">Belgium</a> · 🇫🇷 <a href="./france.md">France</a> · 🇩🇪 <a href="./germany.md">Germany</a> · 🇱🇮 <a href="./liechtenstein.md">Liechtenstein</a> · 🇱🇺 <a href="./luxembourg.md">Luxembourg</a> · 🇳🇱 <a href="./netherlands.md">Netherlands</a> · 🇨🇭 <a href="./switzerland.md">Switzerland</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./moldova.md">← 🇲🇩 Moldova</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./mongolia.md">🇲🇳 Mongolia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

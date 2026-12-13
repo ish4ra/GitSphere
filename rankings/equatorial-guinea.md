@@ -4,41 +4,44 @@
 
 # 🇬🇶 Equatorial Guinea
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/equatorial-guinea.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/equatorial-guinea.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 57</sub> | <a href="./developers/equatorial-guinea.md">👥<br>Developers<br><sub>🟡 88</sub></a> | <a href="./contributors/equatorial-guinea.md">🔥<br>Contributors<br><sub>🟡 42</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **57** | 10 Dec 2026 | <a href="../data/GQ.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **57** | ★ 617 | HTML | 10 Dec 2026 | <a href="../data/GQ.json">JSON</a> |
 
 > **Not yet re-verified.** 20 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/ntu-aris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntu-aris/MMAUD"><b>ntu-aris/MMAUD</b></a><br><sub>&#91;ICRA-2024&#93; MMAUD: A comprehensive multi-modal anti-UAV dataset for modern miniature drone threats</sub></td>
 <td align="right"><b>298</b></td>
 <td align="right">30</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/ntu-aris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntu-aris/ntu_viral_dataset"><b>ntu-aris/ntu&#95;viral&#95;dataset</b></a></td>
 <td align="right"><b>240</b></td>
 <td align="right">19</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/MinhHuyNTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MinhHuyNTU/windows-activation"><b>MinhHuyNTU/windows-activation</b></a><br><sub>https://github.com/massgravel/Microsoft-Activation-Scripts.git</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">10</td>
@@ -425,6 +428,27 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>11 languages</b> — led by No language detected (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 23 | ████████ | 0 | #14 <a href="https://github.com/Annw216/semantic-search-middleware">Annw216/semantic-search-middleware</a> |
+| HTML | 15 | █████▎ | 2 | #5 <a href="https://github.com/alterte/Alterte">alterte/Alterte</a> |
+| TypeScript | 6 | ██▏ | 3 | #4 <a href="https://github.com/alexis-ngoyi/linkih-app">alexis-ngoyi/linkih-app</a> |
+| JavaScript | 3 | █ | 1 | #6 <a href="https://github.com/Asumu74/Deeploox">Asumu74/Deeploox</a> |
+| Python | 3 | █ | 1 | #10 <a href="https://github.com/Nico-es/bitaX">Nico-es/bitaX</a> |
+| SCSS | 2 | ▊ | 538 | #1 <a href="https://github.com/ntu-aris/MMAUD">ntu-aris/MMAUD</a> |
+| Batchfile | 1 | ▍ | 70 | #3 <a href="https://github.com/MinhHuyNTU/windows-activation">MinhHuyNTU/windows-activation</a> |
+| Dart | 1 | ▍ | 1 | #11 <a href="https://github.com/Tranquilino1/ECUAMAPS">Tranquilino1/ECUAMAPS</a> |
+| Java | 1 | ▍ | 1 | #9 <a href="https://github.com/melitonio/unge-poo">melitonio/unge-poo</a> |
+| CSS | 1 | ▍ | 0 | #16 <a href="https://github.com/Astuto02/menu_manila">Astuto02/menu&#95;manila</a> |
+| PHP | 1 | ▍ | 0 | #24 <a href="https://github.com/DATA-EG/pagina-web-academia-deportiva">DATA-EG/pagina-web-academia-deportiva</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -438,7 +462,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇨🇫 <a href="./central-african-republic.md">Central African Republic</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇦 <a href="./gabon.md">Gabon</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a> · 🇸🇹 <a href="./sao-tome-principe.md">São Tomé &amp; Príncipe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./el-salvador.md">← 🇸🇻 El Salvador</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./eritrea.md">🇪🇷 Eritrea →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

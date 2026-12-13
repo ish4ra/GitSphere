@@ -4,19 +4,22 @@
 
 # 🇰🇼 Kuwait
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><a href="../kuwait.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/kuwait.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../kuwait.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/kuwait.md">👥<br>Developers<br><sub>🟡 580</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 108</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **108** | 26 Nov 2026 | <a href="../../data/contributors/KW.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **108** | 47k | 26 Nov 2026 | <a href="../../data/contributors/KW.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>07 Dec 2025</b> to <b>07 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Synapsekw"><img src="https://avatars.githubusercontent.com/u/223435046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Synapsekw"><b>Synapse-Solutions</b></a><br><sub>&#64;Synapsekw · 0 followers</sub></td>
 <td align="right"><b>11,891</b></td>
 <td align="right">11,488</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/BAWES"><img src="https://avatars.githubusercontent.com/u/5470101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BAWES"><b>Khalid Al-Mutawa</b></a><br><sub>&#64;BAWES · 25 followers</sub></td>
 <td align="right"><b>10,220</b></td>
 <td align="right">2,703</td>
@@ -42,7 +45,7 @@
 <td align="right">1,277</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/SiteQ8"><img src="https://avatars.githubusercontent.com/u/311682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiteQ8"><b>Ali AlEnezi</b></a><br><sub>&#64;SiteQ8 · 28 followers</sub></td>
 <td align="right"><b>7,306</b></td>
 <td align="right">7,100</td>
@@ -923,80 +926,77 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/wadihhannouch"><img src="https://avatars.githubusercontent.com/u/7266621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wadihhannouch"><b>Wadih Hannouch</b></a><br><sub>&#64;wadihhannouch · 0 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/kuwaitbinary"><img src="https://avatars.githubusercontent.com/u/1690779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuwaitbinary"><b>Abdullah Al Mashmoum</b></a><br><sub>&#64;kuwaitbinary · 92 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/Bashar"><img src="https://avatars.githubusercontent.com/u/142219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bashar"><b>Bashar Al-Abdulhadi</b></a><br><sub>&#64;Bashar · 55 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/Ahmed-Alqasapy"><img src="https://avatars.githubusercontent.com/u/191497045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed-Alqasapy"><b>ahmedAlqasapy</b></a><br><sub>&#64;Ahmed-Alqasapy · 2 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/Adnan-Kanakri"><img src="https://avatars.githubusercontent.com/u/94544746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adnan-Kanakri"><b>Adnan-Kanakri</b></a><br><sub>&#64;Adnan-Kanakri · 0 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/m2kio"><img src="https://avatars.githubusercontent.com/u/41122273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m2kio"><b>Mohammad Alfailakawi</b></a><br><sub>&#64;m2kio · 2 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/sanngeet"><img src="https://avatars.githubusercontent.com/u/53693188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanngeet"><b>sangeet bargotra</b></a><br><sub>&#64;sanngeet · 4 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/qaissdashti"><img src="https://avatars.githubusercontent.com/u/49815118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qaissdashti"><b>Qaiss Dashti</b></a><br><sub>&#64;qaissdashti · 1 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–108
+
+<details>
+<summary><b>Ranks 101–108</b></summary>
+
+| # | Developer | Contributions | Commits | PRs | Reviews | Issues |
+| --: | :-- | --: | --: | --: | --: | --: |
+| 101 | [Wadih Hannouch](https://github.com/wadihhannouch) <sub>&#64;wadihhannouch</sub> | **2** | 1 | 0 | 0 | 0 |
+| 102 | [Abdullah Al Mashmoum](https://github.com/kuwaitbinary) <sub>&#64;kuwaitbinary</sub> | **2** | 0 | 0 | 0 | 1 |
+| 103 | [Bashar Al-Abdulhadi](https://github.com/Bashar) <sub>&#64;Bashar</sub> | **2** | 0 | 1 | 0 | 0 |
+| 104 | [ahmedAlqasapy](https://github.com/Ahmed-Alqasapy) <sub>&#64;Ahmed-Alqasapy</sub> | **2** | 0 | 0 | 0 | 0 |
+| 105 | [Adnan-Kanakri](https://github.com/Adnan-Kanakri) <sub>&#64;Adnan-Kanakri</sub> | **2** | 0 | 0 | 0 | 0 |
+| 106 | [Mohammad Alfailakawi](https://github.com/m2kio) <sub>&#64;m2kio</sub> | **1** | 1 | 0 | 0 | 0 |
+| 107 | [sangeet bargotra](https://github.com/sanngeet) <sub>&#64;sanngeet</sub> | **1** | 0 | 0 | 0 | 0 |
+| 108 | [Qaiss Dashti](https://github.com/qaissdashti) <sub>&#64;qaissdashti</sub> | **1** | 0 | 0 | 0 | 0 |
+
+</details>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **5,664** | #2 |
+| 🥈 | [Synapse-Solutions](https://github.com/Synapsekw) <sub>&#64;Synapsekw</sub> | **391** | #1 |
+| 🥉 | [Abdulkader Safi](https://github.com/Abdulkader-Safi) <sub>&#64;Abdulkader-Safi</sub> | **134** | #4 |
+| 4 | [Ali AlEnezi](https://github.com/SiteQ8) <sub>&#64;SiteQ8</sub> | **105** | #3 |
+| 5 | [jamal xcode](https://github.com/jamalxcode) <sub>&#64;jamalxcode</sub> | **76** | #6 |
+| 6 | [Maz](https://github.com/Mazyod) <sub>&#64;Mazyod</sub> | **76** | #9 |
+| 7 | [Muhammad Usman Al Haq](https://github.com/muhammadusmanalhaq) <sub>&#64;muhammadusmanalhaq</sub> | **58** | #13 |
+| 8 | [Tareq Alansari](https://github.com/tareqayz) <sub>&#64;tareqayz</sub> | **45** | #17 |
+| 9 | [Michele Cedolin, PhD](https://github.com/MicheleCedolin) <sub>&#64;MicheleCedolin</sub> | **44** | #11 |
+| 10 | [Mostafa Elnagar](https://github.com/saskw2010) <sub>&#64;saskw2010</sub> | **40** | #5 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **518** | #2 |
+| 🥈 | [Jasem Mutlaq](https://github.com/knro) <sub>&#64;knro</sub> | **23** | #8 |
+| 🥉 | [Ali AlEnezi](https://github.com/SiteQ8) <sub>&#64;SiteQ8</sub> | **7** | #3 |
+| 4 | [Abdulrazzaq Alhendi](https://github.com/aalhendi) <sub>&#64;aalhendi</sub> | **5** | #7 |
+| 5 | [Moath othman](https://github.com/MoathOthman) <sub>&#64;MoathOthman</sub> | **1** | #44 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **1,277** | #2 |
+| 🥈 | [Mohammad Asad Alahmadi](https://github.com/AlahmadiQ8) <sub>&#64;AlahmadiQ8</sub> | **18** | #16 |
+| 🥉 | [jamal xcode](https://github.com/jamalxcode) <sub>&#64;jamalxcode</sub> | **16** | #6 |
+| 4 | [Maz](https://github.com/Mazyod) <sub>&#64;Mazyod</sub> | **11** | #9 |
+| 5 | [Yusuf Qasem](https://github.com/BenjisCollector) <sub>&#64;BenjisCollector</sub> | **7** | #20 |
+| 6 | [Azalea](https://github.com/Azalea224) <sub>&#64;Azalea224</sub> | **6** | #34 |
+| 7 | [Abdulkader Safi](https://github.com/Abdulkader-Safi) <sub>&#64;Abdulkader-Safi</sub> | **5** | #4 |
+| 8 | [Jasem Mutlaq](https://github.com/knro) <sub>&#64;knro</sub> | **5** | #8 |
+| 9 | [Ali AlEnezi](https://github.com/SiteQ8) <sub>&#64;SiteQ8</sub> | **4** | #3 |
+| 10 | [Mostafa Elnagar](https://github.com/saskw2010) <sub>&#64;saskw2010</sub> | **4** | #5 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -1010,7 +1010,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./kosovo.md">← 🇽🇰 Kosovo</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./kyrgyzstan.md">🇰🇬 Kyrgyzstan →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

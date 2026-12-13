@@ -4,39 +4,42 @@
 
 # 🇪🇭 Western Sahara
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-<sub><a href="../western-sahara.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/western-sahara.md">Top Contributors</a></sub>
+| <a href="../western-sahara.md">⭐<br>Repositories<br><sub>🟡 20</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 22</sub> | <a href="../contributors/western-sahara.md">🔥<br>Contributors<br><sub>🟡 4</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 11 Dec 2026 | <a href="../../data/developers/EH.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **22** | 59 | 11 Dec 2026 | <a href="../../data/developers/EH.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/suzuya1331"><img src="https://avatars.githubusercontent.com/u/60817875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suzuya1331"><b>Hassan mansour</b></a><br><sub>&#64;suzuya1331</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">36</td>
 <td><sub>Laayoune, Western Sahara</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/DariusTheGreate"><img src="https://avatars.githubusercontent.com/u/44870670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DariusTheGreate"><b>Kotovshikov Sergei Vladimirovich</b></a><br><sub>&#64;DariusTheGreate</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">33</td>
 <td><sub>الصحراء الغربية</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/ob-aion"><img src="https://avatars.githubusercontent.com/u/18260163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ob-aion"><b>OB</b></a><br><sub>&#64;ob-aion</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
@@ -189,7 +192,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Africa:</b> 🇩🇿 <a href="./algeria.md">Algeria</a> · 🇪🇬 <a href="./egypt.md">Egypt</a> · 🇱🇾 <a href="./libya.md">Libya</a> · 🇲🇦 <a href="./morocco.md">Morocco</a> · 🇸🇩 <a href="./sudan.md">Sudan</a> · 🇹🇳 <a href="./tunisia.md">Tunisia</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./wallis-futuna.md">← 🇼🇫 Wallis &amp; Futuna</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./yemen.md">🇾🇪 Yemen →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

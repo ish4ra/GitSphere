@@ -4,39 +4,42 @@
 
 # 🇵🇭 Philippines
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/philippines.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/philippines.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br>Contributors<br><sub>🟡 152</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/PH.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 117k | JavaScript | 10 Dec 2026 | <a href="../data/PH.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/audreyfeldroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreyfeldroy/favicon-cheat-sheet"><b>audreyfeldroy/favicon-cheat-sheet</b></a><br><sub>Obsessive cheat sheet to favicon sizes/types.</sub></td>
 <td align="right"><b>9,904</b></td>
 <td align="right">395</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/pageman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pageman/sutskever-30-implementations"><b>pageman/sutskever-30-implementations</b></a><br><sub>Sutskever 30 implementations inspired by https://papercode.vercel.app/ &#124; For Agents, use https://github.com/pageman/Sut…</sub></td>
 <td align="right"><b>5,222</b></td>
 <td align="right">666</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/yajra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yajra/laravel-datatables"><b>yajra/laravel-datatables</b></a><br><sub>jQuery DataTables API for Laravel</sub></td>
 <td align="right"><b>4,861</b></td>
 <td align="right">845</td>
@@ -724,6 +727,43 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>27 languages</b> — led by JavaScript (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 17 | ████████ | 20k | #8 <a href="https://github.com/mikeric/rivets">mikeric/rivets</a> |
+| TypeScript | 14 | ██████▋ | 12k | #14 <a href="https://github.com/lodev09/react-native-true-sheet">lodev09/react-native-true-sheet</a> |
+| PHP | 11 | █████▏ | 12k | #3 <a href="https://github.com/yajra/laravel-datatables">yajra/laravel-datatables</a> |
+| No language detected | 10 | ████▊ | 18k | #1 <a href="https://github.com/audreyfeldroy/favicon-cheat-sheet">audreyfeldroy/favicon-cheat-sheet</a> |
+| Rust | 6 | ██▉ | 12k | #5 <a href="https://github.com/ivanceras/svgbob">ivanceras/svgbob</a> |
+| Python | 5 | ██▍ | 7.2k | #4 <a href="https://github.com/audreyfeldroy/cookiecutter-pypackage">audreyfeldroy/cookiecutter-pypackage</a> |
+| C# | 4 | █▉ | 2.1k | #64 <a href="https://github.com/accntech/shad-ui">accntech/shad-ui</a> |
+| HTML | 3 | █▍ | 3.4k | #17 <a href="https://github.com/AeolusUX/ArkOS-R3XS">AeolusUX/ArkOS-R3XS</a> |
+| CSS | 3 | █▍ | 3.1k | #23 <a href="https://github.com/kleo/evilportals">kleo/evilportals</a> |
+| C | 3 | █▍ | 2.5k | #26 <a href="https://github.com/Lameguy64/PSn00bSDK">Lameguy64/PSn00bSDK</a> |
+| Jupyter Notebook | 2 | █ | 6.4k | #2 <a href="https://github.com/pageman/sutskever-30-implementations">pageman/sutskever-30-implementations</a> |
+| Lua | 2 | █ | 3.1k | #10 <a href="https://github.com/eromatiya/the-glorious-dotfiles">eromatiya/the-glorious-dotfiles</a> |
+| C++ | 2 | █ | 1.7k | #27 <a href="https://github.com/smoochiee/Bluetooth-jammer-esp32">smoochiee/Bluetooth-jammer-esp32</a> |
+| Java | 2 | █ | 1.6k | #29 <a href="https://github.com/adonespitogo/AdoBot">adonespitogo/AdoBot</a> |
+| Vue | 2 | █ | 1.5k | #30 <a href="https://github.com/markterence/discord-quest-completer">markterence/discord-quest-completer</a> |
+| Go | 2 | █ | 1.2k | #39 <a href="https://github.com/angelofallars/htmx-go">angelofallars/htmx-go</a> |
+| Ruby | 2 | █ | 1.1k | #62 <a href="https://github.com/kbparagua/paloma">kbparagua/paloma</a> |
+| Kotlin | 1 | ▌ | 2.3k | #12 <a href="https://github.com/tyron12233/CodeAssist">tyron12233/CodeAssist</a> |
+| Astro | 1 | ▌ | 1.5k | #18 <a href="https://github.com/bryllim/workout-guide">bryllim/workout-guide</a> |
+| Shell | 1 | ▌ | 934 | #31 <a href="https://github.com/janleigh/dotfiles">janleigh/dotfiles</a> |
+| QML | 1 | ▌ | 769 | #42 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
+| Visual Basic .NET | 1 | ▌ | 629 | #58 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
+| Swift | 1 | ▌ | 601 | #61 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
+| Typst | 1 | ▌ | 519 | #69 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
+| Verilog | 1 | ▌ | 498 | #73 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
+| SCSS | 1 | ▌ | 363 | #99 <a href="https://github.com/jayehernandez/letra-extension">jayehernandez/letra-extension</a> |
+| MQL5 | 1 | ▌ | 356 | #100 <a href="https://github.com/yulz008/GOLD_ORB">yulz008/GOLD&#95;ORB</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +776,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South-eastern Asia:</b> 🇧🇳 <a href="./brunei.md">Brunei</a> · 🇰🇭 <a href="./cambodia.md">Cambodia</a> · 🇮🇩 <a href="./indonesia.md">Indonesia</a> · 🇱🇦 <a href="./laos.md">Laos</a> · 🇲🇾 <a href="./malaysia.md">Malaysia</a> · 🇲🇲 <a href="./myanmar-burma.md">Myanmar (Burma)</a> · 🇸🇬 <a href="./singapore.md">Singapore</a> · 🇹🇭 <a href="./thailand.md">Thailand</a> · 🇹🇱 <a href="./timor-leste.md">Timor-Leste</a> · 🇻🇳 <a href="./vietnam.md">Vietnam</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./peru.md">← 🇵🇪 Peru</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./pitcairn-islands.md">🇵🇳 Pitcairn Islands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

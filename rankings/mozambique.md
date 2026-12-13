@@ -4,39 +4,42 @@
 
 # 🇲🇿 Mozambique
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/mozambique.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/mozambique.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br>Developers<br><sub>🟡 458</sub></a> | <a href="./contributors/mozambique.md">🔥<br>Contributors<br><sub>🟡 117</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MZ.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 4.8k | Python | 10 Dec 2026 | <a href="../data/MZ.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/DandelionSprout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DandelionSprout/adfilt"><b>DandelionSprout/adfilt</b></a><br><sub>The place where I, DandelionSprout, store my web filter lists for countless topics, including my Nordic adblock list. A…</sub></td>
 <td align="right"><b>2,331</b></td>
 <td align="right">188</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/KevenGoncalves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevenGoncalves/lig"><b>KevenGoncalves/lig</b></a><br><sub>IDE-style autocomplete for your terminal on macOS, Linux and Windows.</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">25</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/americo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/americo/sqlifinder"><b>americo/sqlifinder</b></a><br><sub>SQL Injection Vulnerability Scanner made with Python</sub></td>
 <td align="right"><b>402</b></td>
 <td align="right">74</td>
@@ -724,6 +727,33 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>17 languages</b> — led by Python (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 15 | ████████ | 686 | #3 <a href="https://github.com/americo/sqlifinder">americo/sqlifinder</a> |
+| JavaScript | 14 | ███████▌ | 144 | #12 <a href="https://github.com/paymentsds/mpesa-js-sdk">paymentsds/mpesa-js-sdk</a> |
+| TypeScript | 13 | ██████▉ | 176 | #7 <a href="https://github.com/Uanela/arkos">Uanela/arkos</a> |
+| Java | 10 | █████▍ | 110 | #21 <a href="https://github.com/MelvinNunes/moz-regional-api">MelvinNunes/moz-regional-api</a> |
+| No language detected | 8 | ████▎ | 110 | #15 <a href="https://github.com/PauloPhagula/awesome-mpesa">PauloPhagula/awesome-mpesa</a> |
+| PHP | 7 | ███▊ | 183 | #6 <a href="https://github.com/henck/rtf-html-php">henck/rtf-html-php</a> |
+| HTML | 7 | ███▊ | 113 | #8 <a href="https://github.com/isneezy/open-weather-icons">isneezy/open-weather-icons</a> |
+| Dart | 5 | ██▋ | 34 | #26 <a href="https://github.com/realrgt/mpesa_sdk_dart">realrgt/mpesa&#95;sdk&#95;dart</a> |
+| CSS | 5 | ██▋ | 22 | #53 <a href="https://github.com/JoneBulande/JogoDosFeriadosDeMocambique">JoneBulande/JogoDosFeriadosDeMocambique</a> |
+| C++ | 4 | ██▏ | 71 | #14 <a href="https://github.com/edilsonmatola/habitual-ecommerce-app-getx">edilsonmatola/habitual-ecommerce-app-ge…</a> |
+| C# | 3 | █▋ | 185 | #5 <a href="https://github.com/kezerocom/Netly">kezerocom/Netly</a> |
+| Rust | 2 | █▏ | 442 | #2 <a href="https://github.com/KevenGoncalves/lig">KevenGoncalves/lig</a> |
+| Go | 2 | █▏ | 77 | #10 <a href="https://github.com/GraHms/govinci">GraHms/govinci</a> |
+| Kotlin | 2 | █▏ | 42 | #18 <a href="https://github.com/doilio/Dowy">doilio/Dowy</a> |
+| Adblock Filter List | 1 | ▌ | 2.3k | #1 <a href="https://github.com/DandelionSprout/adfilt">DandelionSprout/adfilt</a> |
+| Vue | 1 | ▌ | 74 | #9 <a href="https://github.com/isneezy/vue-selectize">isneezy/vue-selectize</a> |
+| Shell | 1 | ▌ | 9 | #37 <a href="https://github.com/joseseie/js-script-ubuntu">joseseie/js-script-ubuntu</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +766,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./morocco.md">← 🇲🇦 Morocco</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./myanmar-burma.md">🇲🇲 Myanmar (Burma) →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

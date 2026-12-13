@@ -4,39 +4,42 @@
 
 # 🇨🇿 Czechia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/czechia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/czechia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/czechia.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/czechia.md">🔥<br>Contributors<br><sub>🟡 181</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/CZ.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 392k | C++ | 10 Dec 2026 | <a href="../data/CZ.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/agent0ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agent0ai/agent-zero"><b>agent0ai/agent-zero</b></a><br><sub>Agent Zero AI framework</sub></td>
 <td align="right"><b>20,103</b></td>
 <td align="right">3,912</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/JosefNemec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JosefNemec/Playnite"><b>JosefNemec/Playnite</b></a><br><sub>Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing one…</sub></td>
 <td align="right"><b>14,726</b></td>
 <td align="right">727</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/phpstan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpstan/phpstan"><b>phpstan/phpstan</b></a><br><sub>PHP Static Analysis Tool - discover bugs in your code without running it!</sub></td>
 <td align="right"><b>14,175</b></td>
 <td align="right">972</td>
@@ -724,6 +727,43 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>27 languages</b> — led by C++ (13 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| C++ | 13 | ████████ | 53k | #6 <a href="https://github.com/prusa3d/PrusaSlicer">prusa3d/PrusaSlicer</a> |
+| JavaScript | 13 | ████████ | 44k | #13 <a href="https://github.com/dbgate/dbgate">dbgate/dbgate</a> |
+| TypeScript | 11 | ██████▊ | 34k | #11 <a href="https://github.com/panva/jose">panva/jose</a> |
+| Python | 10 | ██████▏ | 56k | #1 <a href="https://github.com/agent0ai/agent-zero">agent0ai/agent-zero</a> |
+| PHP | 8 | ████▉ | 41k | #3 <a href="https://github.com/phpstan/phpstan">phpstan/phpstan</a> |
+| Java | 7 | ████▎ | 23k | #19 <a href="https://github.com/jindrapetrik/jpexs-decompiler">jindrapetrik/jpexs-decompiler</a> |
+| No language detected | 6 | ███▊ | 37k | #5 <a href="https://github.com/jnv/lists">jnv/lists</a> |
+| C# | 5 | ███▏ | 25k | #2 <a href="https://github.com/JosefNemec/Playnite">JosefNemec/Playnite</a> |
+| C | 5 | ███▏ | 12k | #27 <a href="https://github.com/dvorka/hstr">dvorka/hstr</a> |
+| Rust | 3 | █▉ | 14k | #7 <a href="https://github.com/jpochyla/psst">jpochyla/psst</a> |
+| Go | 2 | █▎ | 9.2k | #16 <a href="https://github.com/dundee/gdu">dundee/gdu</a> |
+| Swift | 2 | █▎ | 3.2k | #79 <a href="https://github.com/Brightify/Cuckoo">Brightify/Cuckoo</a> |
+| Jupyter Notebook | 1 | ▋ | 7.5k | #12 <a href="https://github.com/coells/100days">coells/100days</a> |
+| Objective-C | 1 | ▋ | 5.5k | #21 <a href="https://github.com/fikovnik/ShiftIt">fikovnik/ShiftIt</a> |
+| PowerShell | 1 | ▋ | 4.6k | #26 <a href="https://github.com/Disassembler0/Win10-Initial-Setup-Script">Disassembler0/Win10-Initial-Setup-Script</a> |
+| Clojure | 1 | ▋ | 3.5k | #37 <a href="https://github.com/swarmpit/swarmpit">swarmpit/swarmpit</a> |
+| G-code | 1 | ▋ | 2.6k | #52 <a href="https://github.com/josefadamcik/SofleKeyboard">josefadamcik/SofleKeyboard</a> |
+| HTML | 1 | ▋ | 2.2k | #57 <a href="https://github.com/elendirx/web2web">elendirx/web2web</a> |
+| Kotlin | 1 | ▋ | 2.2k | #59 <a href="https://github.com/lapism/search">lapism/search</a> |
+| MATLAB | 1 | ▋ | 2.1k | #64 <a href="https://github.com/zk00006/OpenTLD">zk00006/OpenTLD</a> |
+| Ruby | 1 | ▋ | 1.8k | #73 <a href="https://github.com/karmi/retire">karmi/retire</a> |
+| Shell | 1 | ▋ | 1.8k | #74 <a href="https://github.com/kvaps/kubectl-node-shell">kvaps/kubectl-node-shell</a> |
+| OpenSCAD | 1 | ▋ | 1.7k | #81 <a href="https://github.com/prusa3d/Original-Prusa-i3">prusa3d/Original-Prusa-i3</a> |
+| Markdown | 1 | ▋ | 1.7k | #82 <a href="https://github.com/satoshilabs/slips">satoshilabs/slips</a> |
+| CSS | 1 | ▋ | 1.7k | #83 <a href="https://github.com/Martz90/vivify">Martz90/vivify</a> |
+| HolyC | 1 | ▋ | 1.6k | #87 <a href="https://github.com/minexew/Shrine">minexew/Shrine</a> |
+| M4 | 1 | ▋ | 1.5k | #96 <a href="https://github.com/matejak/argbash">matejak/argbash</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +776,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Europe:</b> 🇧🇾 <a href="./belarus.md">Belarus</a> · 🇧🇬 <a href="./bulgaria.md">Bulgaria</a> · 🇭🇺 <a href="./hungary.md">Hungary</a> · 🇲🇩 <a href="./moldova.md">Moldova</a> · 🇵🇱 <a href="./poland.md">Poland</a> · 🇷🇴 <a href="./romania.md">Romania</a> · 🇷🇺 <a href="./russia.md">Russia</a> · 🇸🇰 <a href="./slovakia.md">Slovakia</a> · 🇺🇦 <a href="./ukraine.md">Ukraine</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./cyprus.md">← 🇨🇾 Cyprus</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./denmark.md">🇩🇰 Denmark →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

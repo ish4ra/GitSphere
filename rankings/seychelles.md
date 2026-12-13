@@ -4,41 +4,44 @@
 
 # 🇸🇨 Seychelles
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/seychelles.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/seychelles.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/seychelles.md">👥<br>Developers<br><sub>🟡 195</sub></a> | <a href="./contributors/seychelles.md">🔥<br>Contributors<br><sub>🟡 49</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/SC.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 1.4k | JavaScript | 10 Dec 2026 | <a href="../data/SC.json">JSON</a> |
 
 > **Not yet re-verified.** 52 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/BitMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitMEX/api-connectors"><b>BitMEX/api-connectors</b></a><br><sub>Libraries for connecting to the BitMEX API.</sub></td>
 <td align="right"><b>906</b></td>
 <td align="right">772</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/smichalowski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smichalowski/google_inception_v3_for_caffe"><b>smichalowski/google&#95;inception&#95;v3&#95;for&#95;caffe</b></a><br><sub>Google Inception (deepdream) v3 for Caffe</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">108</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/BitMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitMEX/easy-data-scripts"><b>BitMEX/easy-data-scripts</b></a><br><sub>A few Python scripts to easily get data from the BitMEX API.</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">48</td>
@@ -726,6 +729,35 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>19 languages</b> — led by No language detected (34 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 34 | ████████ | 213 | #2 <a href="https://github.com/smichalowski/google_inception_v3_for_caffe">smichalowski/google&#95;inception&#95;v3&#95;for&#95;ca…</a> |
+| Python | 10 | ██▍ | 143 | #3 <a href="https://github.com/BitMEX/easy-data-scripts">BitMEX/easy-data-scripts</a> |
+| JavaScript | 10 | ██▍ | 29 | #10 <a href="https://github.com/ocornu/webmonkey">ocornu/webmonkey</a> |
+| TypeScript | 8 | █▉ | 19 | #12 <a href="https://github.com/myriadsocial/myriad-web">myriadsocial/myriad-web</a> |
+| HTML | 6 | █▍ | 4 | #20 <a href="https://github.com/SeychellesDev/country-database-redux">SeychellesDev/country-database-redux</a> |
+| C++ | 4 | █ | 908 | #1 <a href="https://github.com/BitMEX/api-connectors">BitMEX/api-connectors</a> |
+| Rust | 4 | █ | 8 | #14 <a href="https://github.com/BitMEX/bitmex-cli">BitMEX/bitmex-cli</a> |
+| PHP | 3 | ▊ | 14 | #9 <a href="https://github.com/messor-network/messor-opencart">messor-network/messor-opencart</a> |
+| Shell | 3 | ▊ | 3 | #27 <a href="https://github.com/eoea/dotfiles">eoea/dotfiles</a> |
+| C# | 3 | ▊ | 2 | #32 <a href="https://github.com/codex4732/minimalapicleanarchitecture">codex4732/minimalapicleanarchitecture</a> |
+| Solidity | 3 | ▊ | 2 | #31 <a href="https://github.com/moneta-digital/mmxn-specs">moneta-digital/mmxn-specs</a> |
+| Go | 2 | ▌ | 5 | #18 <a href="https://github.com/GDCC-COIN/gdcc-chain">GDCC-COIN/gdcc-chain</a> |
+| Ruby | 2 | ▌ | 4 | #16 <a href="https://github.com/ndexvictoria/Qexpeatio">ndexvictoria/Qexpeatio</a> |
+| CSS | 2 | ▌ | 2 | #39 <a href="https://github.com/crazy286/expense">crazy286/expense</a> |
+| R | 2 | ▌ | 1 | #34 <a href="https://github.com/seychelles-islands-foundation/shiny-server">seychelles-islands-foundation/shiny-ser…</a> |
+| Swift | 1 | ▎ | 60 | #4 <a href="https://github.com/proxysh/Safejumper-for-iOS">proxysh/Safejumper-for-iOS</a> |
+| Dart | 1 | ▎ | 31 | #6 <a href="https://github.com/Beldex-Coin/belnet-app">Beldex-Coin/belnet-app</a> |
+| Lua | 1 | ▎ | 0 | #97 <a href="https://github.com/JulienLebranchu/git-training-sfa">JulienLebranchu/git-training-sfa</a> |
+| PowerShell | 1 | ▎ | 0 | #55 <a href="https://github.com/AnonymousGhost-SC/sshtunnel">AnonymousGhost-SC/sshtunnel</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./serbia.md">← 🇷🇸 Serbia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./sierra-leone.md">🇸🇱 Sierra Leone →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

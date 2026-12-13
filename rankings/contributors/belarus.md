@@ -4,19 +4,22 @@
 
 # 🇧🇾 Belarus
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-<sub><a href="../belarus.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/belarus.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../belarus.md">⭐<br>Repositories<br><sub>🟢 100</sub></a> | <a href="../developers/belarus.md">👥<br>Developers<br><sub>🟡 937</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 89</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **89** | 26 Nov 2026 | <a href="../../data/contributors/BY.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **89** | 33k | 26 Nov 2026 | <a href="../../data/contributors/BY.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Bayselonarrend"><img src="https://avatars.githubusercontent.com/u/105596284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bayselonarrend"><b>Anton Titovets</b></a><br><sub>&#64;Bayselonarrend · 151 followers</sub></td>
 <td align="right"><b>3,851</b></td>
 <td align="right">3,833</td>
@@ -33,7 +36,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar · 1,796 followers</sub></td>
 <td align="right"><b>3,645</b></td>
 <td align="right">3,541</td>
@@ -42,7 +45,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/kirich1409"><img src="https://avatars.githubusercontent.com/u/2403657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirich1409"><b>Kirill Rozov</b></a><br><sub>&#64;kirich1409 · 479 followers</sub></td>
 <td align="right"><b>3,400</b></td>
 <td align="right">1,621</td>
@@ -827,6 +830,62 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Ihar Yermalayeu](https://github.com/ermig1979) <sub>&#64;ermig1979</sub> | **969** | #4 |
+| 🥈 | [Kirill Rozov](https://github.com/kirich1409) <sub>&#64;kirich1409</sub> | **894** | #3 |
+| 🥉 | [Roman](https://github.com/Nice3point) <sub>&#64;Nice3point</sub> | **783** | #5 |
+| 4 | [Sergey Zakharevich](https://github.com/wobqqq) <sub>&#64;wobqqq</sub> | **444** | #7 |
+| 5 | [Pavel Pikta](https://github.com/pavelpikta) <sub>&#64;pavelpikta</sub> | **352** | #6 |
+| 6 | [Vladislav Polyakov](https://github.com/polRk) <sub>&#64;polRk</sub> | **255** | #9 |
+| 7 | [Vlad Kovaliov](https://github.com/vladislavkovaliov) <sub>&#64;vladislavkovaliov</sub> | **83** | #14 |
+| 8 | [Nexius](https://github.com/NexiusTailer) <sub>&#64;NexiusTailer</sub> | **81** | #16 |
+| 9 | [boykopovar](https://github.com/boykopovar) <sub>&#64;boykopovar</sub> | **70** | #2 |
+| 10 | [Konstantin Danovsky](https://github.com/KostyaDanovsky) <sub>&#64;KostyaDanovsky</sub> | **60** | #31 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Pavel Pikta](https://github.com/pavelpikta) <sub>&#64;pavelpikta</sub> | **759** | #6 |
+| 🥈 | [Nikita Bulai](https://github.com/nbulaj) <sub>&#64;nbulaj</sub> | **332** | #12 |
+| 🥉 | [fxpw](https://github.com/fxpw) <sub>&#64;fxpw</sub> | **109** | #17 |
+| 4 | [Vladislav Polyakov](https://github.com/polRk) <sub>&#64;polRk</sub> | **44** | #9 |
+| 5 | [Yauhen Kharuzhy](https://github.com/jekhor) <sub>&#64;jekhor</sub> | **37** | #32 |
+| 6 | [Konstantin Danovsky](https://github.com/KostyaDanovsky) <sub>&#64;KostyaDanovsky</sub> | **26** | #31 |
+| 7 | [Dzmitry Neviadomski](https://github.com/nevack) <sub>&#64;nevack</sub> | **14** | #30 |
+| 8 | [Kirill Rozov](https://github.com/kirich1409) <sub>&#64;kirich1409</sub> | **11** | #3 |
+| 9 | [boykopovar](https://github.com/boykopovar) <sub>&#64;boykopovar</sub> | **10** | #2 |
+| 10 | [Nexius](https://github.com/NexiusTailer) <sub>&#64;NexiusTailer</sub> | **9** | #16 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Kirill Rozov](https://github.com/kirich1409) <sub>&#64;kirich1409</sub> | **864** | #3 |
+| 🥈 | [Roman](https://github.com/Nice3point) <sub>&#64;Nice3point</sub> | **56** | #5 |
+| 🥉 | [Yuri Zhloba](https://github.com/yzh44yzh) <sub>&#64;yzh44yzh</sub> | **29** | #28 |
+| 4 | [Vadim Vladymtsev](https://github.com/Vadimohka) <sub>&#64;Vadimohka</sub> | **27** | #15 |
+| 5 | [DmitryScaletta](https://github.com/DmitryScaletta) <sub>&#64;DmitryScaletta</sub> | **22** | #20 |
+| 6 | [Vladislav Polyakov](https://github.com/polRk) <sub>&#64;polRk</sub> | **21** | #9 |
+| 7 | [Dmitry Semigradsky](https://github.com/Semigradsky) <sub>&#64;Semigradsky</sub> | **21** | #59 |
+| 8 | [Andrei Punko](https://github.com/andrei-punko) <sub>&#64;andrei-punko</sub> | **20** | #10 |
+| 9 | [Konstantin Danovsky](https://github.com/KostyaDanovsky) <sub>&#64;KostyaDanovsky</sub> | **18** | #31 |
+| 10 | [Artyom Lipatov](https://github.com/k1ngmang) <sub>&#64;k1ngmang</sub> | **13** | #23 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -839,7 +898,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Europe:</b> 🇧🇬 <a href="./bulgaria.md">Bulgaria</a> · 🇨🇿 <a href="./czechia.md">Czechia</a> · 🇭🇺 <a href="./hungary.md">Hungary</a> · 🇲🇩 <a href="./moldova.md">Moldova</a> · 🇵🇱 <a href="./poland.md">Poland</a> · 🇷🇴 <a href="./romania.md">Romania</a> · 🇷🇺 <a href="./russia.md">Russia</a> · 🇸🇰 <a href="./slovakia.md">Slovakia</a> · 🇺🇦 <a href="./ukraine.md">Ukraine</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./barbados.md">← 🇧🇧 Barbados</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./belgium.md">🇧🇪 Belgium →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

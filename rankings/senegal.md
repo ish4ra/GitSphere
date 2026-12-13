@@ -4,39 +4,42 @@
 
 # 🇸🇳 Senegal
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/senegal.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/senegal.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br>Developers<br><sub>🟡 448</sub></a> | <a href="./contributors/senegal.md">🔥<br>Contributors<br><sub>🟡 134</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/SN.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 15k | Python | 10 Dec 2026 | <a href="../data/SN.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/iib0011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iib0011/omni-tools"><b>iib0011/omni-tools</b></a><br><sub>Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utili…</sub></td>
 <td align="right"><b>10,895</b></td>
 <td align="right">794</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/aimerou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aimerou/awesome-ai-papers"><b>aimerou/awesome-ai-papers</b></a><br><sub>A curated list of the most impressive AI papers</sub></td>
 <td align="right"><b>1,316</b></td>
 <td align="right">118</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/abdoufermat5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoufermat5/unix-and-linux-sysadmin-notes"><b>abdoufermat5/unix-and-linux-sysadmin-notes</b></a><br><sub>Unix and Linux system administration handbook by Evi Nemeth Garth Snyder Trent R. Hein Ben Whaley Dan Mackin</sub></td>
 <td align="right"><b>494</b></td>
 <td align="right">53</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by Python (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 16 | ████████ | 391 | #11 <a href="https://github.com/donsolo-khalifa/FootballKeyPointsExtraction">donsolo-khalifa/FootballKeyPointsExtrac…</a> |
+| TypeScript | 12 | ██████ | 11k | #1 <a href="https://github.com/iib0011/omni-tools">iib0011/omni-tools</a> |
+| JavaScript | 12 | ██████ | 661 | #4 <a href="https://github.com/ibrahima92/pwa-with-vanilla-js">ibrahima92/pwa-with-vanilla-js</a> |
+| PHP | 10 | █████ | 89 | #23 <a href="https://github.com/ngorseckframework/samanemvc">ngorseckframework/samanemvc</a> |
+| Jupyter Notebook | 9 | ████▌ | 91 | #38 <a href="https://github.com/Galsenaicommunity/Wolof-TTS">Galsenaicommunity/Wolof-TTS</a> |
+| No language detected | 7 | ███▌ | 1.6k | #2 <a href="https://github.com/aimerou/awesome-ai-papers">aimerou/awesome-ai-papers</a> |
+| Dart | 5 | ██▌ | 96 | #14 <a href="https://github.com/babstrap/babstrap_settings_screen">babstrap/babstrap&#95;settings&#95;screen</a> |
+| C++ | 4 | ██ | 112 | #10 <a href="https://github.com/Moussa-Ball/BorderlessWindowQt-Modern-Gui">Moussa-Ball/BorderlessWindowQt-Modern-G…</a> |
+| Go | 4 | ██ | 103 | #17 <a href="https://github.com/cheikhshift/cleo">cheikhshift/cleo</a> |
+| Shell | 3 | █▌ | 556 | #3 <a href="https://github.com/abdoufermat5/unix-and-linux-sysadmin-notes">abdoufermat5/unix-and-linux-sysadmin-no…</a> |
+| Java | 3 | █▌ | 118 | #9 <a href="https://github.com/aaschmid/gradle-cpd-plugin">aaschmid/gradle-cpd-plugin</a> |
+| CSS | 3 | █▌ | 35 | #30 <a href="https://github.com/dofbi/astro-cv-theme">dofbi/astro-cv-theme</a> |
+| Rust | 3 | █▌ | 13 | #77 <a href="https://github.com/aloundoye/codingbuddy">aloundoye/codingbuddy</a> |
+| C | 2 | █ | 11 | #62 <a href="https://github.com/aliou27/c-router">aliou27/c-router</a> |
+| Kotlin | 1 | ▌ | 65 | #15 <a href="https://github.com/rygelouv/networkcall-sample">rygelouv/networkcall-sample</a> |
+| Astro | 1 | ▌ | 49 | #20 <a href="https://github.com/takanome-dev/astro.go.blog">takanome-dev/astro.go.blog</a> |
+| PostScript | 1 | ▌ | 27 | #28 <a href="https://github.com/makhtardiouf/d2d">makhtardiouf/d2d</a> |
+| R | 1 | ▌ | 27 | #29 <a href="https://github.com/dickoa/rhdx">dickoa/rhdx</a> |
+| Swift | 1 | ▌ | 22 | #36 <a href="https://github.com/Bionik6/VenusWeather">Bionik6/VenusWeather</a> |
+| Vue | 1 | ▌ | 8 | #58 <a href="https://github.com/NdeneSENE/Blog-with-NuxtJs">NdeneSENE/Blog-with-NuxtJs</a> |
+| Ruby | 1 | ▌ | 5 | #72 <a href="https://github.com/katakeynii/activerepository">katakeynii/activerepository</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./saudi-arabia.md">← 🇸🇦 Saudi Arabia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./serbia.md">🇷🇸 Serbia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

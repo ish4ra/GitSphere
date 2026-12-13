@@ -4,39 +4,42 @@
 
 # 🇲🇾 Malaysia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/malaysia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/malaysia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br>Developers<br><sub>🟡 923</sub></a> | <a href="./contributors/malaysia.md">🔥<br>Contributors<br><sub>🟡 148</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/MY.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 108k | PHP | 10 Dec 2026 | <a href="../data/MY.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/LunaTV"><b>MoonTechLab/LunaTV</b></a><br><sub>本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源</sub></td>
 <td align="right"><b>11,098</b></td>
 <td align="right">9,339</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/huseinzol05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huseinzol05/Stock-Prediction-Models"><b>huseinzol05/Stock-Prediction-Models</b></a> <sub>archived</sub><br><sub>Gathers machine learning and deep learning models for Stock forecasting including trading bots and simulations</sub></td>
 <td align="right"><b>9,527</b></td>
 <td align="right">3,043</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/awarexone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awarexone/Agentic-Bug-Hunter"><b>awarexone/Agentic-Bug-Hunter</b></a><br><sub>AI-powered bug bounty hunting toolkit that works with or without subscription.</sub></td>
 <td align="right"><b>6,270</b></td>
 <td align="right">1,144</td>
@@ -724,6 +727,41 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>25 languages</b> — led by No language detected (10 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 10 | ████████ | 12k | #8 <a href="https://github.com/fathulfahmy/aio-usb-drive">fathulfahmy/aio-usb-drive</a> |
+| PHP | 9 | ███████▎ | 8.2k | #7 <a href="https://github.com/kitloong/laravel-migrations-generator">kitloong/laravel-migrations-generator</a> |
+| TypeScript | 8 | ██████▍ | 20k | #1 <a href="https://github.com/MoonTechLab/LunaTV">MoonTechLab/LunaTV</a> |
+| Jupyter Notebook | 7 | █████▋ | 14k | #2 <a href="https://github.com/huseinzol05/Stock-Prediction-Models">huseinzol05/Stock-Prediction-Models</a> |
+| Java | 7 | █████▋ | 7.0k | #10 <a href="https://github.com/EXALAB/AnLinux-App">EXALAB/AnLinux-App</a> |
+| Python | 6 | ████▊ | 12k | #3 <a href="https://github.com/awarexone/Agentic-Bug-Hunter">awarexone/Agentic-Bug-Hunter</a> |
+| JavaScript | 5 | ████ | 3.7k | #13 <a href="https://github.com/shadany7824/playgta5">shadany7824/playgta5</a> |
+| Shell | 5 | ████ | 2.7k | #20 <a href="https://github.com/EXALAB/Anlinux-Resources">EXALAB/Anlinux-Resources</a> |
+| Kotlin | 5 | ████ | 2.4k | #45 <a href="https://github.com/shiburagi/Drawer-Behavior">shiburagi/Drawer-Behavior</a> |
+| HTML | 4 | ███▎ | 2.1k | #38 <a href="https://github.com/yccheok/jstock">yccheok/jstock</a> |
+| Swift | 4 | ███▎ | 1.8k | #30 <a href="https://github.com/fahidattique55/FAPanels">fahidattique55/FAPanels</a> |
+| C++ | 3 | ██▍ | 3.3k | #17 <a href="https://github.com/rocketscream/Low-Power">rocketscream/Low-Power</a> |
+| CSS | 3 | ██▍ | 2.7k | #14 <a href="https://github.com/efemkay/obsidian-modular-css-layout">efemkay/obsidian-modular-css-layout</a> |
+| Dart | 3 | ██▍ | 2.0k | #18 <a href="https://github.com/lamarios/clipious">lamarios/clipious</a> |
+| Vue | 3 | ██▍ | 2.0k | #29 <a href="https://github.com/zernonia/supabase-schema">zernonia/supabase-schema</a> |
+| C# | 3 | ██▍ | 1.6k | #32 <a href="https://github.com/pearlxcore/PS4PKGTool">pearlxcore/PS4PKGTool</a> |
+| MATLAB | 2 | █▋ | 1.4k | #37 <a href="https://github.com/cs-chan/Total-Text-Dataset">cs-chan/Total-Text-Dataset</a> |
+| Objective-C | 2 | █▋ | 1.4k | #25 <a href="https://github.com/jefferyleo/f.lux">jefferyleo/f.lux</a> |
+| Go | 2 | █▋ | 1.1k | #28 <a href="https://github.com/kha7iq/pingme">kha7iq/pingme</a> |
+| Ruby | 2 | █▋ | 1.1k | #34 <a href="https://github.com/mkhairi/materialize-sass">mkhairi/materialize-sass</a> |
+| C | 2 | █▋ | 836 | #51 <a href="https://github.com/kaiserfarrell/malware">kaiserfarrell/malware</a> |
+| Lua | 2 | █▋ | 713 | #68 <a href="https://github.com/Blacksuan19/init.nvim">Blacksuan19/init.nvim</a> |
+| Odin | 1 | ▊ | 3.1k | #6 <a href="https://github.com/pluk-inc/markdown-preview">pluk-inc/markdown-preview</a> |
+| Rust | 1 | ▊ | 589 | #46 <a href="https://github.com/Amjad50/plastic">Amjad50/plastic</a> |
+| SCSS | 1 | ▊ | 527 | #54 <a href="https://github.com/heiswayi/the-plain">heiswayi/the-plain</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +774,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South-eastern Asia:</b> 🇧🇳 <a href="./brunei.md">Brunei</a> · 🇰🇭 <a href="./cambodia.md">Cambodia</a> · 🇮🇩 <a href="./indonesia.md">Indonesia</a> · 🇱🇦 <a href="./laos.md">Laos</a> · 🇲🇲 <a href="./myanmar-burma.md">Myanmar (Burma)</a> · 🇵🇭 <a href="./philippines.md">Philippines</a> · 🇸🇬 <a href="./singapore.md">Singapore</a> · 🇹🇭 <a href="./thailand.md">Thailand</a> · 🇹🇱 <a href="./timor-leste.md">Timor-Leste</a> · 🇻🇳 <a href="./vietnam.md">Vietnam</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./malawi.md">← 🇲🇼 Malawi</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./maldives.md">🇲🇻 Maldives →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

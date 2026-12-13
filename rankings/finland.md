@@ -4,39 +4,42 @@
 
 # 🇫🇮 Finland
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/finland.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/finland.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/finland.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/finland.md">🔥<br>Contributors<br><sub>🟡 174</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/FI.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 689k | JavaScript | 10 Dec 2026 | <a href="../data/FI.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/iluwatar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iluwatar/java-design-patterns"><b>iluwatar/java-design-patterns</b></a><br><sub>Design patterns implemented in Java</sub></td>
 <td align="right"><b>94,911</b></td>
 <td align="right">27,294</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/30-Days-Of-Python"><b>Asabeneh/30-Days-Of-Python</b></a><br><sub>The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days…</sub></td>
 <td align="right"><b>80,591</b></td>
 <td align="right">14,392</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/30-Days-Of-JavaScript"><b>Asabeneh/30-Days-Of-JavaScript</b></a><br><sub>30 days of JavaScript programming challenge is a step-by-step guide to learn JavaScript programming language in 30 days…</sub></td>
 <td align="right"><b>47,056</b></td>
 <td align="right">10,453</td>
@@ -724,6 +727,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by JavaScript (22 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 22 | ████████ | 196k | #3 <a href="https://github.com/Asabeneh/30-Days-Of-JavaScript">Asabeneh/30-Days-Of-JavaScript</a> |
+| Python | 16 | █████▉ | 142k | #2 <a href="https://github.com/Asabeneh/30-Days-Of-Python">Asabeneh/30-Days-Of-Python</a> |
+| C# | 7 | ██▌ | 48k | #5 <a href="https://github.com/mxgmn/WaveFunctionCollapse">mxgmn/WaveFunctionCollapse</a> |
+| TypeScript | 7 | ██▌ | 37k | #8 <a href="https://github.com/amosblomqvist/learnharness">amosblomqvist/learnharness</a> |
+| C | 7 | ██▌ | 21k | #24 <a href="https://github.com/memononen/nanovg">memononen/nanovg</a> |
+| No language detected | 6 | ██▏ | 22k | #23 <a href="https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers">youssefHosni/Data-Science-Interview-Que…</a> |
+| Rust | 6 | ██▏ | 21k | #30 <a href="https://github.com/szabodanika/microbin">szabodanika/microbin</a> |
+| C++ | 6 | ██▏ | 14k | #60 <a href="https://github.com/dalathegreat/Battery-Emulator">dalathegreat/Battery-Emulator</a> |
+| HTML | 4 | █▌ | 19k | #17 <a href="https://github.com/alvarcarto/url-to-pdf-api">alvarcarto/url-to-pdf-api</a> |
+| Java | 2 | ▊ | 98k | #1 <a href="https://github.com/iluwatar/java-design-patterns">iluwatar/java-design-patterns</a> |
+| Go | 2 | ▊ | 11k | #14 <a href="https://github.com/tulir/whatsmeow">tulir/whatsmeow</a> |
+| Shell | 2 | ▊ | 10k | #21 <a href="https://github.com/marlonrichert/zsh-autocomplete">marlonrichert/zsh-autocomplete</a> |
+| Swift | 2 | ▊ | 8.4k | #26 <a href="https://github.com/amosgyamfi/open-swiftui-animations">amosgyamfi/open-swiftui-animations</a> |
+| Kotlin | 1 | ▍ | 8.1k | #13 <a href="https://github.com/TeamVanced/VancedManager">TeamVanced/VancedManager</a> |
+| Scala | 1 | ▍ | 6.9k | #18 <a href="https://github.com/lhartikk/ArnoldC">lhartikk/ArnoldC</a> |
+| Objective-C | 1 | ▍ | 4.5k | #32 <a href="https://github.com/kasper/phoenix">kasper/phoenix</a> |
+| Crystal | 1 | ▍ | 3.7k | #42 <a href="https://github.com/vitobotta/hetzner-k3s">vitobotta/hetzner-k3s</a> |
+| SCSS | 1 | ▍ | 3.7k | #43 <a href="https://github.com/pixelsign/html5-device-mockups">pixelsign/html5-device-mockups</a> |
+| Svelte | 1 | ▍ | 3.3k | #54 <a href="https://github.com/Figma-Linux/figma-linux">Figma-Linux/figma-linux</a> |
+| Ruby | 1 | ▍ | 2.5k | #72 <a href="https://github.com/sharetribe/sharetribe">sharetribe/sharetribe</a> |
+| TeX | 1 | ▍ | 2.3k | #79 <a href="https://github.com/avehtari/BDA_course_Aalto">avehtari/BDA&#95;course&#95;Aalto</a> |
+| Zig | 1 | ▍ | 1.9k | #91 <a href="https://github.com/Vexu/arocc">Vexu/arocc</a> |
+| Jupyter Notebook | 1 | ▍ | 1.8k | #95 <a href="https://github.com/harskish/ganspace">harskish/ganspace</a> |
+| Clojure | 1 | ▍ | 1.8k | #97 <a href="https://github.com/metosin/malli">metosin/malli</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +773,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./fiji.md">← 🇫🇯 Fiji</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./france.md">🇫🇷 France →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

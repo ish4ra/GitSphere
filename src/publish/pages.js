@@ -1,7 +1,6 @@
 // Country ranking pages and per-mode country directories.
 
 import { COUNTRIES } from '../countries.js';
-import { REPOSITORY_URL } from '../core/identity.js';
 import { STALE_AFTER_DAYS_BY_MODE, STATUSES } from '../rankings/build.js';
 import {
   avatarUrl,
@@ -17,50 +16,82 @@ import {
   statusText,
   truncate,
 } from './format.js';
+import {
+  anchor,
+  backToTop,
+  bar,
+  countryLink,
+  countryScore,
+  dot,
+  GLOBAL,
+  medal,
+  METRICS,
+  modeTabs,
+  pageFooter,
+  pageHeader,
+  SCORE_DEPTH,
+  siteNav,
+} from './layout.js';
+import { REGION_INDEX, REGIONS, regionOf } from './regions.js';
 
-const MODES = ['repositories', 'developers', 'contributors'];
+/** Ranks shown as rich rows (avatars, descriptions); later ranks are compact. */
+export const RICH_ROWS = 100;
+/** Compact rows are grouped into collapsible bands of this many ranks. */
+const BAND = 250;
 
-function header(file, mode, country) {
+const capitalize = (text) => `${text[0].toUpperCase()}${text.slice(1)}`;
+
+// ---------------------------------------------------------------------------
+// Country pages.
+
+function countryHeader(file, ranking, rankings) {
+  const { mode, country } = ranking;
   const meta = MODE_META[mode];
-  const nav = MODES.map((item) => {
-    const label = MODE_META[item].title;
-    if (item === mode) return `<b>${label}</b>`;
-    return `<a href="${relative(file, MODE_META[item].page(country.slug))}">${label}</a>`;
-  }).join(' &nbsp;·&nbsp; ');
-  return [
-    '<div align="center">',
-    '',
-    `<a href="${relative(file, 'README.md')}"><img src="${relative(file, 'assets/brand/gitsphere-mark.svg')}" width="44" height="44" alt="GitSphere"></a>`,
-    '',
-    `# ${country.flag} ${escapeHtml(country.name)}`,
-    '',
-    `<b>${meta.title}</b> — ${escapeHtml(meta.tagline.replace(' by country', ''))}`,
-    '',
-    `<sub>${nav}</sub>`,
-    '',
-    '</div>',
-    '',
-  ];
+  const place = regionOf(country.code);
+  const breadcrumb = [
+    `<a href="${relative(file, 'README.md')}">GitSphere</a>`,
+    `<a href="${relative(file, meta.directory)}">${meta.title}</a>`,
+    ...(place ? [`<a href="${relative(file, place.region.page)}">${place.region.emoji} ${place.region.name}</a>`, escapeHtml(place.subregion.name)] : []),
+  ].join(' › ');
+  return pageHeader(file, {
+    title: `${country.flag} ${escapeHtml(country.name)}`,
+    breadcrumb,
+    below: modeTabs(
+      file,
+      mode,
+      (item) => MODE_META[item].page(country.slug),
+      (item) => {
+        const other = item === mode ? ranking : rankings?.[item]?.get(country.code);
+        return other ? `${dot(other.status)} ${other.entries.length ? formatNumber(other.entries.length) : '—'}` : null;
+      },
+    ),
+  });
 }
 
-function footer(file, mode) {
-  return [
-    '',
-    '---',
-    '',
-    `<p align="center"><sub><a href="${relative(file, MODE_META[mode].directory)}">← All countries</a> &nbsp;·&nbsp; <a href="${relative(file, 'README.md')}">GitSphere home</a> &nbsp;·&nbsp; <a href="${relative(file, 'docs/METHODOLOGY.md')}">Methodology</a> &nbsp;·&nbsp; <a href="${REPOSITORY_URL}">Source</a></sub></p>`,
-    '',
-  ];
+function topLanguage(entries) {
+  const counts = new Map();
+  for (const entry of entries) if (entry.language) counts.set(entry.language, (counts.get(entry.language) || 0) + 1);
+  return [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0]?.[0] || null;
 }
 
-function summaryLine(ranking, published) {
+function summaryTable(ranking, published) {
   const meta = MODE_META[ranking.mode];
+  const metric = METRICS[ranking.mode];
+  const total = ranking.entries.reduce((sum, entry) => sum + metric.of(entry), 0);
+  const columns = [
+    ['Status', statusText(ranking.status)],
+    [capitalize(meta.noun), `**${formatNumber(ranking.entries.length)}**`],
+    [`Total ${metric.label.toLowerCase()}`, ranking.entries.length ? `${ranking.mode === 'repositories' ? '★ ' : ''}${compactNumber(total)}` : '—'],
+    ...(ranking.mode === 'repositories' ? [['Top language', escapeHtml(topLanguage(ranking.entries) || '—')]] : []),
+    ['Oldest verification', published.verifiedOn ? formatDate(published.verifiedOn) : '—'],
+    ['Data', `<a href="${published.dataLink}">JSON</a>`],
+  ];
   return [
     '<div align="center">',
     '',
-    `| Status | ${meta.noun[0].toUpperCase()}${meta.noun.slice(1)} | Oldest verification | Data |`,
-    '| :---: | :---: | :---: | :---: |',
-    `| ${statusText(ranking.status)} | **${formatNumber(ranking.entries.length)}** | ${published.verifiedOn ? formatDate(published.verifiedOn) : '—'} | <a href="${published.dataLink}">JSON</a> |`,
+    `| ${columns.map(([label]) => label).join(' | ')} |`,
+    `| ${columns.map(() => ':---:').join(' | ')} |`,
+    `| ${columns.map(([, value]) => value).join(' | ')} |`,
     '',
     ...(ranking.coverage.legacyEntriesPendingRevalidation
       ? [`> **Not yet re-verified.** ${formatNumber(ranking.coverage.legacyEntriesPendingRevalidation)} of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.`, '']
@@ -70,21 +101,24 @@ function summaryLine(ranking, published) {
   ];
 }
 
-export function renderCountryPage(ranking, published) {
+export function renderCountryPage(ranking, published, { rankings = null } = {}) {
   const mode = ranking.mode;
   const file = MODE_META[mode].page(ranking.country.slug);
-  const lines = [...header(file, mode, ranking.country), ...summaryLine(ranking, { ...published, dataLink: relative(file, MODE_META[mode].data(ranking.country.code)) })];
+  const lines = [
+    ...countryHeader(file, ranking, rankings),
+    ...summaryTable(ranking, { ...published, dataLink: relative(file, MODE_META[mode].data(ranking.country.code)) }),
+  ];
 
   if (!ranking.entries.length) {
     lines.push(...emptyState(ranking));
   } else if (mode === 'repositories') {
-    lines.push(...repositoryTable(ranking));
+    lines.push(`## ${MODE_META[mode].emoji} ${MODE_META[mode].title}`, '', ...repositoryTable(ranking), ...languageView(ranking));
   } else if (mode === 'developers') {
-    lines.push(...developerTable(ranking));
+    lines.push(`## ${MODE_META[mode].emoji} ${MODE_META[mode].title}`, '', ...developerTable(ranking), ...cityView(ranking));
   } else {
-    lines.push(...contributorTable(ranking));
+    lines.push(`## ${MODE_META[mode].emoji} ${MODE_META[mode].title}`, '', ...contributorTable(ranking), ...contributorViews(ranking));
   }
-  lines.push(...coverageSection(ranking), ...footer(file, mode));
+  lines.push(...coverageSection(ranking), ...neighbours(file, ranking), ...countryFooter(file, ranking));
   return lines.join('\n');
 }
 
@@ -108,7 +142,7 @@ function repositoryTable(ranking) {
     const description = truncate(repo.description, 120);
     lines.push(
       '<tr>',
-      `<td align="right">${index + 1}</td>`,
+      `<td align="right">${medal(index + 1)}</td>`,
       `<td><img src="${avatarUrl({ login: owner.login }, 20)}" width="20" height="20" alt=""> <a href="${repositoryUrl(repo.name)}"><b>${escapeHtml(repo.name)}</b></a>${repo.archived ? ' <sub>archived</sub>' : ''}${description ? `<br><sub>${escapeHtml(description)}</sub>` : ''}</td>`,
       `<td align="right"><b>${formatNumber(repo.stars)}</b></td>`,
       `<td align="right">${formatNumber(repo.forks)}</td>`,
@@ -120,52 +154,173 @@ function repositoryTable(ranking) {
   return lines;
 }
 
+/** Rich rows for the top ranks, then compact Markdown rows in collapsible bands. */
+function userTable(ranking, { head, rich, compactHead, compact }) {
+  const lines = ['<table>', `<thead><tr>${head}</tr></thead>`, '<tbody>'];
+  const entries = ranking.entries;
+  for (const [index, user] of entries.slice(0, RICH_ROWS).entries()) lines.push('<tr>', ...rich(user, index + 1), '</tr>');
+  lines.push('</tbody>', '</table>', '');
+  if (entries.length > RICH_ROWS) {
+    lines.push(`### Ranks ${formatNumber(RICH_ROWS + 1)}–${formatNumber(entries.length)}`, '');
+    for (let start = RICH_ROWS; start < entries.length; start = start < BAND ? BAND : start + BAND) {
+      const end = Math.min(entries.length, start < BAND ? BAND : start + BAND);
+      lines.push(
+        '<details>',
+        `<summary><b>Ranks ${formatNumber(start + 1)}–${formatNumber(end)}</b></summary>`,
+        '',
+        `| ${compactHead.join(' | ')} |`,
+        `| ${compactHead.map((label, index) => (index === 1 || label === 'Location' ? ':--' : '--:')).join(' | ')} |`,
+        ...entries.slice(start, end).map((user, index) => `| ${compact(user, start + index + 1).join(' | ')} |`),
+        '',
+        '</details>',
+        '',
+      );
+    }
+  }
+  return lines;
+}
+
+function richUserCell(user, extra = '') {
+  return `<td><a href="${profileUrl(user.login)}"><img src="${avatarUrl(user, 32)}" width="32" height="32" alt="" align="left"></a><a href="${profileUrl(user.login)}"><b>${escapeHtml(user.name || user.login)}</b></a><br><sub>&#64;${escapeHtml(user.login)}${extra}</sub></td>`;
+}
+
+function compactUserCell(user) {
+  return `[${escapeHtml(truncate(user.name || user.login, 40))}](${profileUrl(user.login)}) <sub>&#64;${escapeHtml(user.login)}</sub>`;
+}
+
 function developerTable(ranking) {
-  const lines = [
-    '<table>',
-    '<thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>',
-    '<tbody>',
-  ];
-  for (const [index, user] of ranking.entries.entries()) {
-    lines.push(
-      '<tr>',
-      `<td align="right">${index + 1}</td>`,
-      `<td><a href="${profileUrl(user.login)}"><img src="${avatarUrl(user, 32)}" width="32" height="32" alt="" align="left"></a><a href="${profileUrl(user.login)}"><b>${escapeHtml(user.name || user.login)}</b></a><br><sub>&#64;${escapeHtml(user.login)}</sub></td>`,
+  return userTable(ranking, {
+    head: '<th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th>',
+    rich: (user, rank) => [
+      `<td align="right">${medal(rank)}</td>`,
+      richUserCell(user),
       `<td align="right"><b>${formatNumber(user.followers)}</b></td>`,
       `<td align="right">${formatNumber(user.publicRepos)}</td>`,
       `<td><sub>${escapeHtml(truncate(user.location, 48))}</sub></td>`,
-      '</tr>',
-    );
-  }
-  lines.push('</tbody>', '</table>', '');
-  return lines;
+    ],
+    compactHead: ['#', 'Developer', 'Followers', 'Public repos', 'Location'],
+    compact: (user, rank) => [rank, compactUserCell(user), `**${formatNumber(user.followers)}**`, formatNumber(user.publicRepos), `<sub>${escapeHtml(truncate(user.location, 32))}</sub>`],
+  });
 }
 
 function contributorTable(ranking) {
   const window = ranking.coverage.window;
-  const lines = [
+  return [
     window ? `<p align="center"><sub>Public contributions from <b>${formatDate(window.from)}</b> to <b>${formatDate(window.to)}</b> (rolling 12 months, per account measurement time)</sub></p>` : '',
     '',
-    '<table>',
-    '<thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>',
-    '<tbody>',
+    ...userTable(ranking, {
+      head: '<th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th>',
+      rich: (user, rank) => {
+        const c = user.contributions;
+        return [
+          `<td align="right">${medal(rank)}</td>`,
+          richUserCell(user, ` · ${formatNumber(user.followers)} followers`),
+          `<td align="right"><b>${formatNumber(c.public)}</b></td>`,
+          `<td align="right">${formatNumber(c.commits)}</td>`,
+          `<td align="right">${formatNumber(c.pullRequests)}</td>`,
+          `<td align="right">${formatNumber(c.reviews)}</td>`,
+          `<td align="right">${formatNumber(c.issues)}</td>`,
+        ];
+      },
+      compactHead: ['#', 'Developer', 'Contributions', 'Commits', 'PRs', 'Reviews', 'Issues'],
+      compact: (user, rank) => {
+        const c = user.contributions;
+        return [rank, compactUserCell(user), `**${formatNumber(c.public)}**`, formatNumber(c.commits), formatNumber(c.pullRequests), formatNumber(c.reviews), formatNumber(c.issues)];
+      },
+    }),
   ];
-  for (const [index, user] of ranking.entries.entries()) {
-    const c = user.contributions;
-    lines.push(
-      '<tr>',
-      `<td align="right">${index + 1}</td>`,
-      `<td><a href="${profileUrl(user.login)}"><img src="${avatarUrl(user, 32)}" width="32" height="32" alt="" align="left"></a><a href="${profileUrl(user.login)}"><b>${escapeHtml(user.name || user.login)}</b></a><br><sub>&#64;${escapeHtml(user.login)} · ${formatNumber(user.followers)} followers</sub></td>`,
-      `<td align="right"><b>${formatNumber(c.public)}</b></td>`,
-      `<td align="right">${formatNumber(c.commits)}</td>`,
-      `<td align="right">${formatNumber(c.pullRequests)}</td>`,
-      `<td align="right">${formatNumber(c.reviews)}</td>`,
-      `<td align="right">${formatNumber(c.issues)}</td>`,
-      '</tr>',
+}
+
+// Alternative, pre-sorted views of the same ranking (GitHub Markdown cannot
+// sort tables interactively, so the useful orderings are pre-rendered).
+
+function languageView(ranking) {
+  const groups = new Map();
+  ranking.entries.forEach((repo, index) => {
+    const language = repo.language || 'No language detected';
+    if (!groups.has(language)) groups.set(language, { count: 0, stars: 0, best: repo, rank: index + 1 });
+    const group = groups.get(language);
+    group.count += 1;
+    group.stars += repo.stars || 0;
+  });
+  const rows = [...groups].sort((a, b) => b[1].count - a[1].count || b[1].stars - a[1].stars || a[0].localeCompare(b[0]));
+  if (rows.length < 2) return [];
+  const max = rows[0][1].count;
+  return [
+    '## 🧩 By language',
+    '',
+    '<details>',
+    `<summary><b>${formatNumber(rows.length)} languages</b> — led by ${escapeHtml(rows[0][0])} (${formatNumber(rows[0][1].count)} repositories)</summary>`,
+    '',
+    '| Language | Repositories | | Stars | Best ranked |',
+    '| :-- | --: | :-- | --: | :-- |',
+    ...rows.map(([language, group]) => `| ${escapeHtml(language)} | ${formatNumber(group.count)} | ${bar(group.count, max, 8)} | ${compactNumber(group.stars)} | #${group.rank} <a href="${repositoryUrl(group.best.name)}">${escapeHtml(truncate(group.best.name, 40))}</a> |`),
+    '',
+    '</details>',
+    '',
+  ];
+}
+
+function cityView(ranking) {
+  const names = new Set([ranking.country.name, ...(COUNTRIES.find((country) => country.code === ranking.country.code)?.aliases || [])].map((name) => String(name).toLowerCase()));
+  const groups = new Map();
+  ranking.entries.forEach((user, index) => {
+    const raw = String(user.location || '').split(/[,/|]/)[0].replace(/\s+/g, ' ').trim();
+    const key = raw.toLowerCase();
+    if (!raw || raw.length > 32 || names.has(key)) return;
+    if (!groups.has(key)) groups.set(key, { labels: new Map(), count: 0, best: user, rank: index + 1 });
+    const group = groups.get(key);
+    group.count += 1;
+    group.labels.set(raw, (group.labels.get(raw) || 0) + 1);
+  });
+  const rows = [...groups.values()].filter((group) => group.count >= 3).sort((a, b) => b.count - a.count || a.rank - b.rank).slice(0, 15);
+  if (rows.length < 2) return [];
+  const max = rows[0].count;
+  const label = (group) => [...group.labels].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0];
+  return [
+    '## 📍 By city',
+    '',
+    '<details>',
+    `<summary><b>Top ${rows.length} cities</b> — from the location developers write on their profiles</summary>`,
+    '',
+    '| City | Developers | | Best ranked |',
+    '| :-- | --: | :-- | :-- |',
+    ...rows.map((group) => `| ${escapeHtml(label(group))} | ${formatNumber(group.count)} | ${bar(group.count, max, 8)} | #${group.rank} <a href="${profileUrl(group.best.login)}">&#64;${escapeHtml(group.best.login)}</a> |`),
+    '',
+    '<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>',
+    '',
+    '</details>',
+    '',
+  ];
+}
+
+function contributorViews(ranking) {
+  const views = [
+    ['Most pull requests', 'PRs', (c) => c.pullRequests],
+    ['Most code reviews', 'Reviews', (c) => c.reviews],
+    ['Most issues opened', 'Issues', (c) => c.issues],
+  ];
+  const sections = [];
+  for (const [title, label, of] of views) {
+    const ranked = ranking.entries
+      .map((user, index) => ({ user, rank: index + 1, value: of(user.contributions) || 0 }))
+      .filter((item) => item.value > 0)
+      .sort((a, b) => b.value - a.value || a.rank - b.rank)
+      .slice(0, 10);
+    if (!ranked.length) continue;
+    sections.push(
+      '<details>',
+      `<summary><b>${title}</b></summary>`,
+      '',
+      `| # | Developer | ${label} | Overall rank |`,
+      '| --: | :-- | --: | --: |',
+      ...ranked.map((item, index) => `| ${medal(index + 1)} | ${compactUserCell(item.user)} | **${formatNumber(item.value)}** | #${item.rank} |`),
+      '',
+      '</details>',
+      '',
     );
   }
-  lines.push('</tbody>', '</table>', '');
-  return lines;
+  return sections.length ? ['## 🔀 Other views', '', ...sections] : [];
 }
 
 function coverageSection(ranking) {
@@ -226,51 +381,164 @@ function statusExplanation(ranking) {
   }
 }
 
-export function renderDirectory(mode, rankings, { summary }) {
+/** Other countries of the same subregion, for sideways browsing. */
+function neighbours(file, ranking) {
+  const place = regionOf(ranking.country.code);
+  if (!place) return [];
+  const others = place.subregion.countries.filter((country) => country.code !== ranking.country.code);
+  if (!others.length) return [];
+  return [
+    '',
+    `<p align="center"><sub><b>More in ${escapeHtml(place.subregion.name)}:</b> ${others.map((country) => countryLink(file, ranking.mode, country)).join(' · ')}</sub></p>`,
+  ];
+}
+
+function countryFooter(file, ranking) {
+  const meta = MODE_META[ranking.mode];
+  const index = COUNTRIES.findIndex((country) => country.code === ranking.country.code);
+  const previous = COUNTRIES[(index - 1 + COUNTRIES.length) % COUNTRIES.length];
+  const next = COUNTRIES[(index + 1) % COUNTRIES.length];
+  const place = regionOf(ranking.country.code);
+  return pageFooter(file, [
+    `<a href="${relative(file, meta.page(previous.slug))}">← ${previous.flag} ${escapeHtml(previous.name)}</a>`,
+    `<a href="${relative(file, meta.directory)}">All countries</a>`,
+    ...(place ? [`<a href="${relative(file, place.region.page)}">${place.region.emoji} ${place.region.name}</a>`] : []),
+    `<a href="${relative(file, meta.page(next.slug))}">${next.flag} ${escapeHtml(next.name)} →</a>`,
+  ]);
+}
+
+// ---------------------------------------------------------------------------
+// Per-mode directories.
+
+export function leaderCell(mode, ranking) {
+  const top = ranking.entries[0];
+  if (!top) return '—';
+  if (mode === 'repositories') return `<sub>${escapeHtml(truncate(top.name, 36))} · ★ ${compactNumber(top.stars)}</sub>`;
+  if (mode === 'developers') return `<sub>&#64;${escapeHtml(top.login)} · ${compactNumber(top.followers)}</sub>`;
+  return `<sub>&#64;${escapeHtml(top.login)} · ${compactNumber(top.contributions.public)}</sub>`;
+}
+
+/** Countries ordered by combined top-100 metric; countries without results last, A–Z. */
+export function rankCountries(mode, rankings, countries = COUNTRIES) {
+  return countries
+    .map((country) => ({ country, ranking: rankings.get(country.code), score: countryScore(mode, rankings.get(country.code)) }))
+    .sort((a, b) => b.score - a.score || a.country.name.localeCompare(b.country.name));
+}
+
+function statusSummary(rankings, countries) {
+  const counts = Object.fromEntries(STATUSES.map((status) => [status, 0]));
+  for (const country of countries) counts[rankings.get(country.code).status] += 1;
+  return STATUSES.filter((status) => counts[status]).map((status) => `${STATUS_LABELS[status].dot} ${formatNumber(counts[status])} ${STATUS_LABELS[status].label.toLowerCase()}`).join(' · ');
+}
+
+export function scoreLabel(mode) {
+  return { repositories: 'Combined ★', developers: 'Combined followers', contributors: 'Combined contributions' }[mode];
+}
+
+export function scoreExplanation(mode) {
+  return `combined ${METRICS[mode].unit} of each country’s top ${SCORE_DEPTH} ${MODE_META[mode].noun}`;
+}
+
+export function renderDirectory(mode, rankings) {
   const meta = MODE_META[mode];
   const file = meta.directory;
-  const counts = Object.fromEntries(STATUSES.map((status) => [status, 0]));
-  for (const ranking of rankings.values()) counts[ranking.status] += 1;
+  const total = [...rankings.values()].reduce((sum, ranking) => sum + ranking.entries.length, 0);
+  const headings = {
+    leading: '🏆 Leading countries',
+    regions: '🌐 Browse by region',
+    az: '🔤 A–Z index',
+  };
+  const jump = [
+    `<a href="#${anchor(headings.leading)}">🏆 Leading</a>`,
+    ...REGIONS.map((region) => `<a href="#${anchor(`${region.emoji} ${region.name}`)}">${region.emoji} ${region.name}</a>`),
+    `<a href="#${anchor(headings.az)}">🔤 A–Z</a>`,
+  ].join(' · ');
 
+  const lines = [
+    ...pageHeader(file, {
+      title: `${meta.emoji} ${meta.title}`,
+      subtitle: escapeHtml(meta.tagline),
+      below: [
+        ...modeTabs(file, mode, (item) => MODE_META[item].directory),
+        '',
+        `**${formatNumber(COUNTRIES.length)}** countries and territories · **${formatNumber(total)}** ${meta.noun} ranked`,
+        '',
+        `<sub>${statusSummary(rankings, COUNTRIES)}</sub>`,
+        '',
+        `<sub><b>Jump to:</b> ${jump}</sub>`,
+        '',
+        `<sub>${siteNav(file, mode)}</sub>`,
+      ],
+    }),
+  ];
+
+  // Leading countries.
+  const ordered = rankCountries(mode, rankings);
+  const leaders = ordered.filter((item) => item.score > 0).slice(0, 15);
+  const max = leaders[0]?.score || 0;
+  lines.push(
+    `## ${headings.leading}`,
+    '',
+    `Ranked by the ${scoreExplanation(mode)}. <a href="${relative(file, GLOBAL.countries[mode])}">Full scoreboard →</a> &nbsp;·&nbsp; <a href="${relative(file, GLOBAL[mode])}">Top 100 worldwide →</a>`,
+    '',
+  );
+  if (leaders.length) {
+    lines.push(
+      `| # | Country | ${scoreLabel(mode)} | | Leader |`,
+      '| --: | :-- | --: | :-- | :-- |',
+      ...leaders.map((item, index) => `| ${medal(index + 1)} | ${countryLink(file, mode, item.country)} | **${compactNumber(item.score)}** | ${bar(item.score, max)} | ${leaderCell(mode, item.ranking)} |`),
+      '',
+    );
+  } else {
+    lines.push('> No results yet.', '');
+  }
+
+  // Regions: every country appears here exactly once as a Markdown link.
+  lines.push(
+    `## ${headings.regions}`,
+    '',
+    `Countries are grouped by region and sorted by the ${scoreExplanation(mode)}. The dot before each count is the ranking status.`,
+    '',
+  );
+  for (const region of REGIONS) {
+    const items = rankCountries(mode, rankings, region.countries);
+    const withResults = items.filter((item) => item.ranking.entries.length).length;
+    lines.push(
+      `### ${region.emoji} ${region.name}`,
+      '',
+      `<sub>${formatNumber(region.countries.length)} countries and territories · ${formatNumber(withResults)} with results · ${statusSummary(rankings, region.countries)} · <a href="${relative(file, region.page)}">Region overview →</a> · ${backToTop().replace(/^<sub>|<\/sub>$/g, '')}</sub>`,
+      '',
+      `| # | Country | ${capitalize(meta.noun)} | ${scoreLabel(mode)} | Leader |`,
+      '| --: | :-- | --: | --: | :-- |',
+    );
+    let rank = 0;
+    for (const item of items) {
+      const count = item.ranking.entries.length;
+      if (count) rank += 1;
+      lines.push(`| ${count ? rank : '—'} | ${countryLink(file, mode, item.country, { markdown: true })} | ${dot(item.ranking.status)} ${count ? formatNumber(count) : '—'} | ${item.score ? compactNumber(item.score) : '—'} | ${leaderCell(mode, item.ranking)} |`);
+    }
+    lines.push('');
+  }
+
+  // Optional alphabetical index.
   const groups = new Map();
   for (const country of COUNTRIES) {
     const letter = country.name.normalize('NFKD').replace(/[^A-Za-z]/g, '').charAt(0).toUpperCase() || '#';
     if (!groups.has(letter)) groups.set(letter, []);
     groups.get(letter).push(country);
   }
-  const letters = [...groups.keys()].sort();
-
-  const lines = [
-    '<div align="center">',
-    '',
-    `<a href="${relative(file, 'README.md')}"><img src="${relative(file, 'assets/brand/gitsphere-mark.svg')}" width="44" height="44" alt="GitSphere"></a>`,
-    '',
-    `# ${meta.title}`,
-    '',
-    escapeHtml(meta.tagline),
-    '',
-    `<sub>${MODES.map((item) => (item === mode ? `<b>${MODE_META[item].title}</b>` : `<a href="${relative(file, MODE_META[item].directory)}">${MODE_META[item].title}</a>`)).join(' &nbsp;·&nbsp; ')}</sub>`,
-    '',
-    `**${COUNTRIES.length}** countries and territories · ${STATUSES.filter((status) => counts[status]).map((status) => `${STATUS_LABELS[status].dot} ${formatNumber(counts[status])} ${STATUS_LABELS[status].label.toLowerCase()}`).join(' · ')}`,
-    '',
-    `<sub>${letters.map((letter) => `<a href="#${letter.toLowerCase()}">${letter}</a>`).join(' ')}</sub>`,
-    '',
-    '</div>',
-    '',
-  ];
-
-  for (const letter of letters) {
-    lines.push(`### ${letter}`, '', `| Country | Status | ${meta.noun[0].toUpperCase()}${meta.noun.slice(1)} | Leader | Verified |`, '| :-- | :-- | --: | :-- | :-- |');
-    for (const country of groups.get(letter)) {
-      const ranking = rankings.get(country.code);
-      const published = summary.get(country.code) || {};
-      lines.push(
-        `| ${country.flag} [${escapeHtml(country.name)}](${relative(file, meta.page(country.slug))}) | ${statusText(ranking.status)} | ${ranking.entries.length ? formatNumber(ranking.entries.length) : '—'} | ${leaderCell(mode, ranking)} | ${published.verifiedOn ? formatDate(published.verifiedOn) : '—'} |`,
-      );
-    }
-    lines.push('');
-  }
   lines.push(
+    `## ${headings.az}`,
+    '',
+    '<details>',
+    `<summary><b>Show all ${formatNumber(COUNTRIES.length)} countries and territories alphabetically</b></summary>`,
+    '',
+    '| | Countries |',
+    '| :-: | :-- |',
+    ...[...groups.keys()].sort().map((letter) => `| **${letter}** | ${groups.get(letter).map((country) => countryLink(file, mode, country)).join(' · ')} |`),
+    '',
+    '</details>',
+    '',
     '<details>',
     '<summary><b>Status definitions</b></summary>',
     '',
@@ -282,15 +550,7 @@ export function renderDirectory(mode, rankings, { summary }) {
     `- ${statusText('blocked')} — discovery failing repeatedly.`,
     '',
     '</details>',
-    ...footer(file, mode).slice(1),
+    ...pageFooter(file, [`<a href="${relative(file, REGION_INDEX)}">🌐 Regions</a>`, `<a href="${relative(file, GLOBAL.hub)}">🏆 Leaderboards</a>`]),
   );
   return lines.join('\n');
-}
-
-function leaderCell(mode, ranking) {
-  const top = ranking.entries[0];
-  if (!top) return '—';
-  if (mode === 'repositories') return `<sub>${escapeHtml(truncate(top.name, 36))} · ★ ${compactNumber(top.stars)}</sub>`;
-  if (mode === 'developers') return `<sub>&#64;${escapeHtml(top.login)} · ${compactNumber(top.followers)}</sub>`;
-  return `<sub>&#64;${escapeHtml(top.login)} · ${compactNumber(top.contributions.public)}</sub>`;
 }

@@ -4,39 +4,42 @@
 
 # 🇲🇻 Maldives
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/maldives.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/maldives.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/maldives.md">👥<br>Developers<br><sub>🟡 884</sub></a> | <a href="./contributors/maldives.md">🔥<br>Contributors<br><sub>🟡 129</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MV.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 17k | PHP | 10 Dec 2026 | <a href="../data/MV.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/seerr-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seerr-team/seerr"><b>seerr-team/seerr</b></a><br><sub>Open-source media request and discovery manager for Jellyfin, Plex, and Emby.</sub></td>
 <td align="right"><b>13,511</b></td>
 <td align="right">1,183</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Raais.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raais/ImStudio"><b>Raais/ImStudio</b></a><br><sub>GUI layout designer for Dear ImGui</sub></td>
 <td align="right"><b>933</b></td>
 <td align="right">82</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/seerr-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seerr-team/mobile-app"><b>seerr-team/mobile-app</b></a><br><sub>The mobile app for Seerr - An open-source media request and discovery manager for Jellyfin, Plex, and Emby.</sub></td>
 <td align="right"><b>442</b></td>
 <td align="right">9</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by PHP (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| PHP | 15 | ████████ | 920 | #4 <a href="https://github.com/Z3d0X/filament-logger">Z3d0X/filament-logger</a> |
+| JavaScript | 14 | ███████▌ | 338 | #6 <a href="https://github.com/raftalks/ravel">raftalks/ravel</a> |
+| No language detected | 14 | ███████▌ | 158 | #18 <a href="https://github.com/bankofmaldives/bml-connect">bankofmaldives/bml-connect</a> |
+| TypeScript | 12 | ██████▍ | 14k | #1 <a href="https://github.com/seerr-team/seerr">seerr-team/seerr</a> |
+| Python | 12 | ██████▍ | 538 | #7 <a href="https://github.com/athphane/userbot">athphane/userbot</a> |
+| HTML | 5 | ██▋ | 66 | #20 <a href="https://github.com/hadithmv/hadithmv.github.io">hadithmv/hadithmv.github.io</a> |
+| Go | 4 | ██▏ | 25 | #44 <a href="https://github.com/72sevenzy2/Grouter">72sevenzy2/Grouter</a> |
+| Dart | 3 | █▋ | 36 | #25 <a href="https://github.com/dunkerbunker/Ecom-flutter">dunkerbunker/Ecom-flutter</a> |
+| Rust | 3 | █▋ | 15 | #60 <a href="https://github.com/TheRealFaruhaan/crundi">TheRealFaruhaan/crundi</a> |
+| C++ | 2 | █▏ | 1.0k | #2 <a href="https://github.com/Raais/ImStudio">Raais/ImStudio</a> |
+| Shell | 2 | █▏ | 126 | #9 <a href="https://github.com/ameer1234567890/OnlineNandroid">ameer1234567890/OnlineNandroid</a> |
+| Java | 2 | █▏ | 26 | #22 <a href="https://github.com/muizzu/OpenVPN-Android">muizzu/OpenVPN-Android</a> |
+| C | 2 | █▏ | 24 | #35 <a href="https://github.com/roris/mqueue">roris/mqueue</a> |
+| CSS | 2 | █▏ | 14 | #41 <a href="https://github.com/Ifah/HTML5-tutorials">Ifah/HTML5-tutorials</a> |
+| Swift | 2 | █▏ | 9 | #61 <a href="https://github.com/xahy/ThaanaEditText">xahy/ThaanaEditText</a> |
+| AutoHotkey | 1 | ▌ | 45 | #14 <a href="https://github.com/menixator/hotstring">menixator/hotstring</a> |
+| Jupyter Notebook | 1 | ▌ | 19 | #26 <a href="https://github.com/DhivehiAI/TTS-Demos">DhivehiAI/TTS-Demos</a> |
+| Kotlin | 1 | ▌ | 5 | #67 <a href="https://github.com/agent306/nfc_io">agent306/nfc&#95;io</a> |
+| MATLAB | 1 | ▌ | 5 | #74 <a href="https://github.com/xahiru/NetworkSecRLwithPareto">xahiru/NetworkSecRLwithPareto</a> |
+| Lua | 1 | ▌ | 4 | #87 <a href="https://github.com/pixelatedpic/ESP8266-DS18B20-Thingspeak">pixelatedpic/ESP8266-DS18B20-Thingspeak</a> |
+| PowerShell | 1 | ▌ | 4 | #95 <a href="https://github.com/rocketscientist911/DFIR-Malware-Windows">rocketscientist911/DFIR-Malware-Windows</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Asia:</b> 🇦🇫 <a href="./afghanistan.md">Afghanistan</a> · 🇧🇩 <a href="./bangladesh.md">Bangladesh</a> · 🇧🇹 <a href="./bhutan.md">Bhutan</a> · 🇮🇳 <a href="./india.md">India</a> · 🇮🇷 <a href="./iran.md">Iran</a> · 🇳🇵 <a href="./nepal.md">Nepal</a> · 🇵🇰 <a href="./pakistan.md">Pakistan</a> · 🇱🇰 <a href="./sri-lanka.md">Sri Lanka</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./malaysia.md">← 🇲🇾 Malaysia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./mali.md">🇲🇱 Mali →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,41 +4,44 @@
 
 # 🇳🇷 Nauru
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/nauru.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/nauru.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 14</sub> | <a href="./developers/nauru.md">👥<br>Developers<br><sub>🟢 15</sub></a> | <a href="./contributors/nauru.md">🔥<br>Contributors<br><sub>🟢 4</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **14** | 13 Dec 2026 | <a href="../data/NR.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **14** | ★ 16 | HTML | 13 Dec 2026 | <a href="../data/NR.json">JSON</a> |
 
 > **Not yet re-verified.** 10 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Melonbwead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Melonbwead/lucky-zsh-theme"><b>Melonbwead/lucky-zsh-theme</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/nauru-jp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nauru-jp/nauru"><b>nauru-jp/nauru</b></a><br><sub>Nauru Japan Official Website</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/ensonfun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ensonfun/ensonfun.github.io"><b>ensonfun/ensonfun.github.io</b></a><br><sub>Summarizing top 10 news and top 2 comments of each article from Hacker News every day using GPT-3.5.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -124,6 +127,21 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>5 languages</b> — led by No language detected (8 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 8 | ████████ | 0 | #5 <a href="https://github.com/01LuckyStrike10/overtone">01LuckyStrike10/overtone</a> |
+| HTML | 3 | ███ | 4 | #2 <a href="https://github.com/nauru-jp/nauru">nauru-jp/nauru</a> |
+| Shell | 1 | █ | 11 | #1 <a href="https://github.com/Melonbwead/lucky-zsh-theme">Melonbwead/lucky-zsh-theme</a> |
+| Rust | 1 | █ | 1 | #4 <a href="https://github.com/nutsi/rust-mysql">nutsi/rust-mysql</a> |
+| CSS | 1 | █ | 0 | #9 <a href="https://github.com/ktpnn/re">ktpnn/re</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -137,7 +155,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇬🇺 <a href="./guam.md">Guam</a> · 🇰🇮 <a href="./kiribati.md">Kiribati</a> · 🇲🇭 <a href="./marshall-islands.md">Marshall Islands</a> · 🇫🇲 <a href="./micronesia.md">Micronesia</a> · 🇲🇵 <a href="./northern-mariana-islands.md">Northern Mariana Islands</a> · 🇵🇼 <a href="./palau.md">Palau</a> · 🇺🇲 <a href="./u-s-outlying-islands.md">U.S. Outlying Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./namibia.md">← 🇳🇦 Namibia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./nepal.md">🇳🇵 Nepal →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

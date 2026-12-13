@@ -4,39 +4,42 @@
 
 # 🇳🇬 Nigeria
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/nigeria.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/nigeria.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br>Contributors<br><sub>🟡 150</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/NG.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 134k | TypeScript | 10 Dec 2026 | <a href="../data/NG.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/colima"><b>abiosoft/colima</b></a><br><sub>Container runtimes on macOS (and Linux) with minimal setup</sub></td>
 <td align="right"><b>32,026</b></td>
 <td align="right">658</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/libracoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libracoder/kiri"><b>libracoder/kiri</b></a><br><sub>Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers</sub></td>
 <td align="right"><b>17,514</b></td>
 <td align="right">865</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/tennc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tennc/webshell"><b>tennc/webshell</b></a><br><sub>This is a webshell open source project</sub></td>
 <td align="right"><b>10,819</b></td>
 <td align="right">5,530</td>
@@ -724,6 +727,33 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>17 languages</b> — led by TypeScript (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 18 | ████████ | 13k | #7 <a href="https://github.com/AIEraDev/Clypra">AIEraDev/Clypra</a> |
+| No language detected | 14 | ██████▎ | 19k | #4 <a href="https://github.com/appcypher/awesome-mcp-servers">appcypher/awesome-mcp-servers</a> |
+| JavaScript | 13 | █████▊ | 6.3k | #13 <a href="https://github.com/panshak/accountill">panshak/accountill</a> |
+| PHP | 11 | ████▉ | 15k | #3 <a href="https://github.com/tennc/webshell">tennc/webshell</a> |
+| Python | 9 | ████ | 4.6k | #19 <a href="https://github.com/FeezyHendrix/Insta-mass-account-creator">FeezyHendrix/Insta-mass-account-creator</a> |
+| Go | 8 | ███▌ | 44k | #1 <a href="https://github.com/abiosoft/colima">abiosoft/colima</a> |
+| HTML | 7 | ███▏ | 7.0k | #8 <a href="https://github.com/calistus-igwilo/nitda-blockchain-scholarship">calistus-igwilo/nitda-blockchain-schola…</a> |
+| C# | 5 | ██▎ | 1.9k | #25 <a href="https://github.com/IzyPro/WatchDog">IzyPro/WatchDog</a> |
+| Shell | 3 | █▍ | 1.4k | #26 <a href="https://github.com/abiosoft/caddy-docker">abiosoft/caddy-docker</a> |
+| Rust | 2 | ▉ | 19k | #2 <a href="https://github.com/libracoder/kiri">libracoder/kiri</a> |
+| Dart | 2 | ▉ | 658 | #43 <a href="https://github.com/cscoderr/flutter_advanced">cscoderr/flutter&#95;advanced</a> |
+| C | 2 | ▉ | 519 | #63 <a href="https://github.com/4g3nt47/Striker">4g3nt47/Striker</a> |
+| Kotlin | 2 | ▉ | 385 | #90 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
+| Vue | 1 | ▌ | 346 | #55 <a href="https://github.com/Godofbrowser/vuejs-dialog">Godofbrowser/vuejs-dialog</a> |
+| Assembly | 1 | ▌ | 275 | #67 <a href="https://github.com/Xor-el/HashLib4Pascal">Xor-el/HashLib4Pascal</a> |
+| Pascal | 1 | ▌ | 268 | #69 <a href="https://github.com/Xor-el/CryptoLib4Pascal">Xor-el/CryptoLib4Pascal</a> |
+| Java | 1 | ▌ | 240 | #80 <a href="https://github.com/timigod/android-chat-ui">timigod/android-chat-ui</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +766,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./niger.md">← 🇳🇪 Niger</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./niue.md">🇳🇺 Niue →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

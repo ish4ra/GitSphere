@@ -4,39 +4,42 @@
 
 # 🇦🇹 Austria
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/austria.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/austria.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/austria.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/austria.md">🔥<br>Contributors<br><sub>🟡 187</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/AT.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 681k | TypeScript | 10 Dec 2026 | <a href="../data/AT.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/earendil-works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/earendil-works/pi"><b>earendil-works/pi</b></a><br><sub>AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</sub></td>
 <td align="right"><b>126,918</b></td>
 <td align="right">16,461</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/PhilJay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilJay/MPAndroidChart"><b>PhilJay/MPAndroidChart</b></a><br><sub>A powerful 🚀 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts…</sub></td>
 <td align="right"><b>38,184</b></td>
 <td align="right">8,954</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/m1k1o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1k1o/neko"><b>m1k1o/neko</b></a><br><sub>A self hosted virtual browser that runs in docker and uses WebRTC.</sub></td>
 <td align="right"><b>22,803</b></td>
 <td align="right">1,685</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by TypeScript (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 15 | ████████ | 214k | #1 <a href="https://github.com/earendil-works/pi">earendil-works/pi</a> |
+| Python | 14 | ███████▌ | 63k | #11 <a href="https://github.com/alexjc/neural-enhance">alexjc/neural-enhance</a> |
+| Kotlin | 7 | ███▊ | 69k | #2 <a href="https://github.com/PhilJay/MPAndroidChart">PhilJay/MPAndroidChart</a> |
+| No language detected | 7 | ███▊ | 25k | #28 <a href="https://github.com/chassing/linux-sysadmin-interview-questions">chassing/linux-sysadmin-interview-quest…</a> |
+| C++ | 6 | ███▎ | 54k | #4 <a href="https://github.com/sandboxie-plus/Sandboxie">sandboxie-plus/Sandboxie</a> |
+| Rust | 6 | ███▎ | 28k | #10 <a href="https://github.com/imsnif/bandwhich">imsnif/bandwhich</a> |
+| C | 6 | ███▎ | 24k | #39 <a href="https://github.com/Dav1dde/glad">Dav1dde/glad</a> |
+| Java | 6 | ███▎ | 18k | #23 <a href="https://github.com/gsantner/markor">gsantner/markor</a> |
+| Go | 5 | ██▋ | 48k | #3 <a href="https://github.com/m1k1o/neko">m1k1o/neko</a> |
+| JavaScript | 5 | ██▋ | 31k | #5 <a href="https://github.com/enyo/dropzone">enyo/dropzone</a> |
+| PHP | 5 | ██▋ | 22k | #20 <a href="https://github.com/webmozarts/assert">webmozarts/assert</a> |
+| C# | 4 | ██▏ | 21k | #15 <a href="https://github.com/litedb-org/LiteDB">litedb-org/LiteDB</a> |
+| Swift | 4 | ██▏ | 21k | #16 <a href="https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring">AppHouseKitchen/AlDente-Battery&#95;Care&#95;an…</a> |
+| Lua | 2 | █▏ | 10k | #21 <a href="https://github.com/mfussenegger/nvim-dap">mfussenegger/nvim-dap</a> |
+| Shell | 2 | █▏ | 8.3k | #24 <a href="https://github.com/dehydrated-io/dehydrated">dehydrated-io/dehydrated</a> |
+| PowerShell | 1 | ▌ | 6.1k | #25 <a href="https://github.com/W4RH4WK/Debloat-Windows-10">W4RH4WK/Debloat-Windows-10</a> |
+| Objective-C | 1 | ▌ | 4.8k | #35 <a href="https://github.com/KrauseFx/TSMessages">KrauseFx/TSMessages</a> |
+| HTML | 1 | ▌ | 4.0k | #46 <a href="https://github.com/sehmaschine/django-grappelli">sehmaschine/django-grappelli</a> |
+| ActionScript | 1 | ▌ | 3.1k | #63 <a href="https://github.com/Gamua/Starling-Framework">Gamua/Starling-Framework</a> |
+| Dart | 1 | ▌ | 2.8k | #74 <a href="https://github.com/authpass/authpass">authpass/authpass</a> |
+| Jupyter Notebook | 1 | ▌ | 2.5k | #84 <a href="https://github.com/cksystemsteaching/selfie">cksystemsteaching/selfie</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Europe:</b> 🇧🇪 <a href="./belgium.md">Belgium</a> · 🇫🇷 <a href="./france.md">France</a> · 🇩🇪 <a href="./germany.md">Germany</a> · 🇱🇮 <a href="./liechtenstein.md">Liechtenstein</a> · 🇱🇺 <a href="./luxembourg.md">Luxembourg</a> · 🇲🇨 <a href="./monaco.md">Monaco</a> · 🇳🇱 <a href="./netherlands.md">Netherlands</a> · 🇨🇭 <a href="./switzerland.md">Switzerland</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./australia.md">← 🇦🇺 Australia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./azerbaijan.md">🇦🇿 Azerbaijan →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

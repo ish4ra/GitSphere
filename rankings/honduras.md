@@ -4,39 +4,42 @@
 
 # 🇭🇳 Honduras
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/honduras.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/honduras.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br>Developers<br><sub>🟡 777</sub></a> | <a href="./contributors/honduras.md">🔥<br>Contributors<br><sub>🟡 116</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/HN.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 4.1k | TypeScript | 10 Dec 2026 | <a href="../data/HN.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Siumauricio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Siumauricio/rippleui"><b>Siumauricio/rippleui</b></a><br><sub>Clean, modern and beautiful Tailwind CSS components.</sub></td>
 <td align="right"><b>1,041</b></td>
 <td align="right">44</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Siumauricio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Siumauricio/nextui-dashboard-template"><b>Siumauricio/nextui-dashboard-template</b></a><br><sub>Dashboard starter using NextUI V2 and Nextjs.</sub></td>
 <td align="right"><b>821</b></td>
 <td align="right">161</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Siumauricio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Siumauricio/landing-template-nextui"><b>Siumauricio/landing-template-nextui</b></a><br><sub>Landing page for any SaaS company, using Nextjs and NextUI</sub></td>
 <td align="right"><b>397</b></td>
 <td align="right">98</td>
@@ -724,6 +727,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by TypeScript (21 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 21 | ████████ | 1.5k | #2 <a href="https://github.com/Siumauricio/nextui-dashboard-template">Siumauricio/nextui-dashboard-template</a> |
+| C# | 14 | █████▍ | 947 | #4 <a href="https://github.com/dansiegel/Mobile.BuildTools">dansiegel/Mobile.BuildTools</a> |
+| JavaScript | 13 | █████ | 75 | #29 <a href="https://github.com/schemetastic/typelib-js">schemetastic/typelib-js</a> |
+| Python | 11 | ████▎ | 238 | #9 <a href="https://github.com/notasnek/roblox-autojoiner">notasnek/roblox-autojoiner</a> |
+| Java | 7 | ██▋ | 30 | #37 <a href="https://github.com/jamthebest/Numeric-Methods">jamthebest/Numeric-Methods</a> |
+| C++ | 5 | █▉ | 35 | #30 <a href="https://github.com/ideras/PSFEditor">ideras/PSFEditor</a> |
+| Shell | 5 | █▉ | 26 | #38 <a href="https://github.com/Dziban-dev/dde-appknitter">Dziban-dev/dde-appknitter</a> |
+| CSS | 3 | █▏ | 1.1k | #1 <a href="https://github.com/Siumauricio/rippleui">Siumauricio/rippleui</a> |
+| No language detected | 3 | █▏ | 22 | #28 <a href="https://github.com/YamilG/gamedev">YamilG/gamedev</a> |
+| Kotlin | 2 | ▊ | 32 | #24 <a href="https://github.com/EDUARDJ1001/car-radio-launcher">EDUARDJ1001/car-radio-launcher</a> |
+| HTML | 2 | ▊ | 17 | #32 <a href="https://github.com/yahir91/TheNextWeb">yahir91/TheNextWeb</a> |
+| PHP | 2 | ▊ | 12 | #34 <a href="https://github.com/obetancourthunicah/SimplePHPMvcOPP">obetancourthunicah/SimplePHPMvcOPP</a> |
+| Go | 1 | ▍ | 22 | #18 <a href="https://github.com/disturb16/go_examples">disturb16/go&#95;examples</a> |
+| Solidity | 1 | ▍ | 13 | #27 <a href="https://github.com/Turupawn/EcrecoverInclusionProof">Turupawn/EcrecoverInclusionProof</a> |
+| TeX | 1 | ▍ | 7 | #40 <a href="https://github.com/shuuwi36/resume">shuuwi36/resume</a> |
+| Swift | 1 | ▍ | 5 | #63 <a href="https://github.com/salp2403/cocxy-terminal">salp2403/cocxy-terminal</a> |
+| C | 1 | ▍ | 4 | #65 <a href="https://github.com/dariow56/raylib-guide">dariow56/raylib-guide</a> |
+| Jupyter Notebook | 1 | ▍ | 4 | #67 <a href="https://github.com/Gab0Volt/7DOF">Gab0Volt/7DOF</a> |
+| Ruby | 1 | ▍ | 4 | #73 <a href="https://github.com/JAAR91/twitter">JAAR91/twitter</a> |
+| Scala | 1 | ▍ | 4 | #77 <a href="https://github.com/rauljosepalma/DiCFS">rauljosepalma/DiCFS</a> |
+| SCSS | 1 | ▍ | 4 | #71 <a href="https://github.com/daldev14/JS-Encrypt">daldev14/JS-Encrypt</a> |
+| Julia | 1 | ▍ | 3 | #100 <a href="https://github.com/LF-Flores/Julia-Introductorio-Semana-Carrera-Matematica">LF-Flores/Julia-Introductorio-Semana-Ca…</a> |
+| MATLAB | 1 | ▍ | 3 | #97 <a href="https://github.com/FredyVides/GSBD">FredyVides/GSBD</a> |
+| R | 1 | ▍ | 3 | #90 <a href="https://github.com/OsitoDobbie10/ScriptsGIS">OsitoDobbie10/ScriptsGIS</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +773,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central America:</b> 🇧🇿 <a href="./belize.md">Belize</a> · 🇨🇷 <a href="./costa-rica.md">Costa Rica</a> · 🇸🇻 <a href="./el-salvador.md">El Salvador</a> · 🇬🇹 <a href="./guatemala.md">Guatemala</a> · 🇲🇽 <a href="./mexico.md">Mexico</a> · 🇳🇮 <a href="./nicaragua.md">Nicaragua</a> · 🇵🇦 <a href="./panama.md">Panama</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./heard-mcdonald-islands.md">← 🇭🇲 Heard &amp; McDonald Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./hong-kong.md">🇭🇰 Hong Kong →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

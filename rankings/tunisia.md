@@ -4,39 +4,42 @@
 
 # 🇹🇳 Tunisia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/tunisia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/tunisia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br>Developers<br><sub>🟡 761</sub></a> | <a href="./contributors/tunisia.md">🔥<br>Contributors<br><sub>🟡 124</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/TN.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 51k | Python | 10 Dec 2026 | <a href="../data/TN.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/rayenghanmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rayenghanmi/RyTuneX"><b>rayenghanmi/RyTuneX</b></a><br><sub>RyTuneX is an advanced system tuning engine built with WinUI 3 and .NET, designed to debloat, optimize, and maximize pe…</sub></td>
 <td align="right"><b>5,685</b></td>
 <td align="right">187</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Adembc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adembc/lazyssh"><b>Adembc/lazyssh</b></a><br><sub>A terminal-based SSH manager inspired by lazydocker and k9s - Written in go</sub></td>
 <td align="right"><b>4,041</b></td>
 <td align="right">161</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/carthage-software.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carthage-software/mago"><b>carthage-software/mago</b></a><br><sub>Mago is a toolchain for PHP that aims to provide a set of tools to help developers write better code.</sub></td>
 <td align="right"><b>3,606</b></td>
 <td align="right">235</td>
@@ -724,6 +727,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by Python (13 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 13 | ████████ | 5.7k | #4 <a href="https://github.com/anouarbensaad/vulnx">anouarbensaad/vulnx</a> |
+| TypeScript | 13 | ████████ | 4.4k | #9 <a href="https://github.com/Ademking/MD-This-Page">Ademking/MD-This-Page</a> |
+| Shell | 10 | ██████▏ | 6.7k | #5 <a href="https://github.com/Cyb0r9/SocialBox">Cyb0r9/SocialBox</a> |
+| JavaScript | 10 | ██████▏ | 2.6k | #25 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
+| Dart | 7 | ████▎ | 1.4k | #24 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
+| Kotlin | 6 | ███▊ | 5.7k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
+| Java | 6 | ███▊ | 2.8k | #13 <a href="https://github.com/ahmedmani/pairipfix">ahmedmani/pairipfix</a> |
+| PHP | 6 | ███▊ | 1.6k | #28 <a href="https://github.com/miled/wordpress-social-login">miled/wordpress-social-login</a> |
+| No language detected | 4 | ██▌ | 1.2k | #14 <a href="https://github.com/omarabid/rust-companies">omarabid/rust-companies</a> |
+| C# | 3 | █▉ | 5.9k | #1 <a href="https://github.com/rayenghanmi/RyTuneX">rayenghanmi/RyTuneX</a> |
+| Rust | 3 | █▉ | 4.7k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
+| HTML | 3 | █▉ | 984 | #17 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |
+| Jupyter Notebook | 3 | █▉ | 540 | #42 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
+| Clojure | 3 | █▉ | 429 | #68 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |
+| Visual Basic .NET | 2 | █▎ | 484 | #34 <a href="https://github.com/X-SLAYER/Website-Cloner">X-SLAYER/Website-Cloner</a> |
+| Svelte | 2 | █▎ | 380 | #47 <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte">RiadhAdrani/slick-portfolio-svelte</a> |
+| Go | 1 | ▋ | 4.0k | #2 <a href="https://github.com/Adembc/lazyssh">Adembc/lazyssh</a> |
+| ASL | 1 | ▋ | 1.0k | #11 <a href="https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive">Zephkek/Asus-ROG-Aml-Deep-Dive</a> |
+| CSS | 1 | ▋ | 349 | #37 <a href="https://github.com/Safouene1/support-palestine-banner">Safouene1/support-palestine-banner</a> |
+| C++ | 1 | ▋ | 312 | #39 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
+| Vue | 1 | ▋ | 185 | #59 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
+| Dockerfile | 1 | ▋ | 152 | #72 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Africa:</b> 🇩🇿 <a href="./algeria.md">Algeria</a> · 🇪🇬 <a href="./egypt.md">Egypt</a> · 🇱🇾 <a href="./libya.md">Libya</a> · 🇲🇦 <a href="./morocco.md">Morocco</a> · 🇸🇩 <a href="./sudan.md">Sudan</a> · 🇪🇭 <a href="./western-sahara.md">Western Sahara</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./trinidad-tobago.md">← 🇹🇹 Trinidad &amp; Tobago</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./turkiye.md">🇹🇷 Türkiye →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

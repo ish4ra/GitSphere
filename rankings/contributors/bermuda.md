@@ -4,19 +4,22 @@
 
 # 🇧🇲 Bermuda
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-<sub><a href="../bermuda.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/bermuda.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../bermuda.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/bermuda.md">👥<br>Developers<br><sub>🟢 275</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 78</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **78** | 26 Nov 2026 | <a href="../../data/contributors/BM.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **78** | 10k | 26 Nov 2026 | <a href="../../data/contributors/BM.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Vaibhav-S-Gowda"><img src="https://avatars.githubusercontent.com/u/162559841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vaibhav-S-Gowda"><b>Vaibhav S Gowda</b></a><br><sub>&#64;Vaibhav-S-Gowda · 15 followers</sub></td>
 <td align="right"><b>1,700</b></td>
 <td align="right">1,641</td>
@@ -33,7 +36,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/nvelden"><img src="https://avatars.githubusercontent.com/u/45127542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvelden"><b>nvelden</b></a><br><sub>&#64;nvelden · 50 followers</sub></td>
 <td align="right"><b>1,538</b></td>
 <td align="right">1,411</td>
@@ -42,7 +45,7 @@
 <td align="right">79</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/DesktopECHO"><img src="https://avatars.githubusercontent.com/u/33142753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DesktopECHO"><b>DesktopECHO</b></a><br><sub>&#64;DesktopECHO · 210 followers</sub></td>
 <td align="right"><b>1,414</b></td>
 <td align="right">1,396</td>
@@ -728,6 +731,57 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **250** | #4 |
+| 🥈 | [Dauriel](https://github.com/Dauriel) <sub>&#64;Dauriel</sub> | **120** | #7 |
+| 🥉 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **53** | #11 |
+| 4 | [nvelden](https://github.com/nvelden) <sub>&#64;nvelden</sub> | **40** | #2 |
+| 5 | [Vaibhav S Gowda](https://github.com/Vaibhav-S-Gowda) <sub>&#64;Vaibhav-S-Gowda</sub> | **39** | #1 |
+| 6 | [djrarky](https://github.com/djrarky) <sub>&#64;djrarky</sub> | **39** | #16 |
+| 7 | [Sondai Smith](https://github.com/sondaismith) <sub>&#64;sondaismith</sub> | **37** | #13 |
+| 8 | [Calvin Taylor](https://github.com/kolvin) <sub>&#64;kolvin</sub> | **22** | #22 |
+| 9 | [Nicholas Misawo](https://github.com/nicholasmisawo) <sub>&#64;nicholasmisawo</sub> | **20** | #10 |
+| 10 | [littleblack111](https://github.com/littleblack111) <sub>&#64;littleblack111</sub> | **15** | #8 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **160** | #4 |
+| 🥈 | [Augusto Proiete](https://github.com/augustoproiete) <sub>&#64;augustoproiete</sub> | **17** | #32 |
+| 🥉 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **10** | #11 |
+| 4 | [DesktopECHO](https://github.com/DesktopECHO) <sub>&#64;DesktopECHO</sub> | **1** | #3 |
+| 5 | [404name](https://github.com/404name) <sub>&#64;404name</sub> | **1** | #23 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [nvelden](https://github.com/nvelden) <sub>&#64;nvelden</sub> | **79** | #2 |
+| 🥈 | [Dauriel](https://github.com/Dauriel) <sub>&#64;Dauriel</sub> | **38** | #7 |
+| 🥉 | [James Tucker](https://github.com/raggi) <sub>&#64;raggi</sub> | **37** | #4 |
+| 4 | [Sondai Smith](https://github.com/sondaismith) <sub>&#64;sondaismith</sub> | **32** | #13 |
+| 5 | [James Robinson](https://github.com/etothepii) <sub>&#64;etothepii</sub> | **13** | #18 |
+| 6 | [Ludicolo](https://github.com/ludicoloxbt) <sub>&#64;ludicoloxbt</sub> | **9** | #53 |
+| 7 | [littleblack111](https://github.com/littleblack111) <sub>&#64;littleblack111</sub> | **8** | #8 |
+| 8 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **7** | #11 |
+| 9 | [Tinashe](https://github.com/tinashe404) <sub>&#64;tinashe404</sub> | **7** | #51 |
+| 10 | [Michael Fielding](https://github.com/mfielding92) <sub>&#64;mfielding92</sub> | **6** | #12 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -740,7 +794,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern America:</b> 🇨🇦 <a href="./canada.md">Canada</a> · 🇬🇱 <a href="./greenland.md">Greenland</a> · 🇵🇲 <a href="./st-pierre-miquelon.md">St. Pierre &amp; Miquelon</a> · 🇺🇸 <a href="./united-states.md">United States</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./benin.md">← 🇧🇯 Benin</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./bhutan.md">🇧🇹 Bhutan →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

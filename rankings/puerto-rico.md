@@ -4,39 +4,42 @@
 
 # 🇵🇷 Puerto Rico
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/puerto-rico.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/puerto-rico.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br>Developers<br><sub>🟡 579</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br>Contributors<br><sub>🟡 106</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/PR.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 49k | Java | 10 Dec 2026 | <a href="../data/PR.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/kryo"><b>EsotericSoftware/kryo</b></a><br><sub>Java binary serialization and cloning: fast, efficient, automatic</sub></td>
 <td align="right"><b>6,552</b></td>
 <td align="right">846</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/spine-runtimes"><b>EsotericSoftware/spine-runtimes</b></a><br><sub>2D skeletal animation runtimes for Spine.</sub></td>
 <td align="right"><b>5,400</b></td>
 <td align="right">3,160</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/sodiray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sodiray/radash"><b>sodiray/radash</b></a><br><sub>Functional utility library - modern, simple, typed, powerful</sub></td>
 <td align="right"><b>4,829</b></td>
 <td align="right">201</td>
@@ -724,6 +727,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by Python (14 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 14 | ████████ | 6.5k | #5 <a href="https://github.com/darkoperator/dnsrecon">darkoperator/dnsrecon</a> |
+| Java | 14 | ████████ | 5.7k | #7 <a href="https://github.com/EsotericSoftware/kryonet">EsotericSoftware/kryonet</a> |
+| JavaScript | 13 | ███████▍ | 1.9k | #21 <a href="https://github.com/EsotericSoftware/spine-scripts">EsotericSoftware/spine-scripts</a> |
+| No language detected | 9 | █████▏ | 3.8k | #6 <a href="https://github.com/WalterInSH/risk-management-note">WalterInSH/risk-management-note</a> |
+| Shell | 9 | █████▏ | 3.0k | #10 <a href="https://github.com/jgmdev/ddos-deflate">jgmdev/ddos-deflate</a> |
+| PowerShell | 9 | █████▏ | 2.4k | #9 <a href="https://github.com/darkoperator/Posh-SSH">darkoperator/Posh-SSH</a> |
+| HTML | 4 | ██▎ | 6.9k | #1 <a href="https://github.com/EsotericSoftware/kryo">EsotericSoftware/kryo</a> |
+| Rust | 4 | ██▎ | 478 | #33 <a href="https://github.com/shawntabrizi/substrate-collectables-workshop">shawntabrizi/substrate-collectables-wor…</a> |
+| PHP | 4 | ██▎ | 329 | #41 <a href="https://github.com/gerardojbaez/laraplans">gerardojbaez/laraplans</a> |
+| Ruby | 3 | █▊ | 753 | #20 <a href="https://github.com/darkoperator/Metasploit-Plugins">darkoperator/Metasploit-Plugins</a> |
+| TypeScript | 2 | █▏ | 4.9k | #3 <a href="https://github.com/sodiray/radash">sodiray/radash</a> |
+| Lua | 2 | █▏ | 4.2k | #4 <a href="https://github.com/josean-dev/dev-environment-files">josean-dev/dev-environment-files</a> |
+| CoffeeScript | 2 | █▏ | 782 | #12 <a href="https://github.com/elving/swag">elving/swag</a> |
+| C++ | 1 | ▋ | 5.4k | #2 <a href="https://github.com/EsotericSoftware/spine-runtimes">EsotericSoftware/spine-runtimes</a> |
+| QML | 1 | ▋ | 628 | #13 <a href="https://github.com/Cuperino/QPrompt-Teleprompter">Cuperino/QPrompt-Teleprompter</a> |
+| Objective-C | 1 | ▋ | 533 | #19 <a href="https://github.com/gcollazo/mongodbapp">gcollazo/mongodbapp</a> |
+| Vim Script | 1 | ▋ | 330 | #28 <a href="https://github.com/FrenzyExists/aquarium-vim">FrenzyExists/aquarium-vim</a> |
+| Jupyter Notebook | 1 | ▋ | 156 | #47 <a href="https://github.com/vermouth1992/drl-portfolio-management">vermouth1992/drl-portfolio-management</a> |
+| C | 1 | ▋ | 144 | #51 <a href="https://github.com/EsotericSoftware/clippy">EsotericSoftware/clippy</a> |
+| CSS | 1 | ▋ | 140 | #53 <a href="https://github.com/FrenzyExists/dotfiles">FrenzyExists/dotfiles</a> |
+| Clojure | 1 | ▋ | 82 | #68 <a href="https://github.com/pkpkpk/cljs-node-io">pkpkpk/cljs-node-io</a> |
+| Haxe | 1 | ▋ | 73 | #71 <a href="https://github.com/jegoyalu/jarisplayer">jegoyalu/jarisplayer</a> |
+| Kotlin | 1 | ▋ | 58 | #83 <a href="https://github.com/danysantiago/hilt-install-binding">danysantiago/hilt-install-binding</a> |
+| C# | 1 | ▋ | 35 | #95 <a href="https://github.com/Jaxelr/VueSimpleTemplate">Jaxelr/VueSimpleTemplate</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +773,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./portugal.md">← 🇵🇹 Portugal</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./qatar.md">🇶🇦 Qatar →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

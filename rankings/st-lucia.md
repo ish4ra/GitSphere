@@ -4,41 +4,44 @@
 
 # 🇱🇨 St. Lucia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/st-lucia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/st-lucia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 54</sub> | <a href="./developers/st-lucia.md">👥<br>Developers<br><sub>🟡 206</sub></a> | <a href="./contributors/st-lucia.md">🔥<br>Contributors<br><sub>🟡 66</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **54** | 13 Dec 2026 | <a href="../data/LC.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **54** | ★ 68 | Python | 13 Dec 2026 | <a href="../data/LC.json">JSON</a> |
 
 > **Not yet re-verified.** 37 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/SiyuLiu0329.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SiyuLiu0329/python-3d-image-augmentation"><b>SiyuLiu0329/python-3d-image-augmentation</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/OB-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OB-lab/James_et_al._2021-MBE"><b>OB-lab/James&#95;et&#95;al.&#95;2021-MBE</b></a><br><sub>Code and data for: James ME et al. (2021) Highly replicated evolution of parapatric ecotypes. Molecular Biology and Evo…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/bythos14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bythos14/SceShaccCgExt"><b>bythos14/SceShaccCgExt</b></a><br><sub>Extension library for SceShaccCg</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
@@ -404,6 +407,34 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>18 languages</b> — led by No language detected (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 23 | ████████ | 5 | #7 <a href="https://github.com/uqroboticsclub/Projects2025">uqroboticsclub/Projects2025</a> |
+| Python | 6 | ██▏ | 15 | #4 <a href="https://github.com/uqleiguo/NN-DBIM">uqleiguo/NN-DBIM</a> |
+| JavaScript | 4 | █▍ | 4 | #6 <a href="https://github.com/DavidPacio/PacioDAICO">DavidPacio/PacioDAICO</a> |
+| HTML | 3 | █ | 1 | #13 <a href="https://github.com/jamalss/jamaLinks">jamalss/jamaLinks</a> |
+| Jupyter Notebook | 2 | ▊ | 20 | #1 <a href="https://github.com/SiyuLiu0329/python-3d-image-augmentation">SiyuLiu0329/python-3d-image-augmentation</a> |
+| R | 2 | ▊ | 9 | #2 <a href="https://github.com/OB-lab/James_et_al._2021-MBE">OB-lab/James&#95;et&#95;al.&#95;2021-MBE</a> |
+| CSS | 2 | ▊ | 2 | #8 <a href="https://github.com/Ojasva77/MicoudSec">Ojasva77/MicoudSec</a> |
+| Java | 2 | ▊ | 1 | #10 <a href="https://github.com/Calixte-Williams/set08803_gw">Calixte-Williams/set08803&#95;gw</a> |
+| C | 1 | ▍ | 9 | #3 <a href="https://github.com/bythos14/SceShaccCgExt">bythos14/SceShaccCgExt</a> |
+| Lua | 1 | ▍ | 1 | #16 <a href="https://github.com/Thousandths/Blx-Tooling">Thousandths/Blx-Tooling</a> |
+| PowerShell | 1 | ▍ | 1 | #14 <a href="https://github.com/jeffgorrell/PADT-Template">jeffgorrell/PADT-Template</a> |
+| Blade | 1 | ▍ | 0 | #53 <a href="https://github.com/uqjohart/duplication-bug-filament">uqjohart/duplication-bug-filament</a> |
+| Go | 1 | ▍ | 0 | #18 <a href="https://github.com/bBankert/golang-playground">bBankert/golang-playground</a> |
+| Modelica | 1 | ▍ | 0 | #40 <a href="https://github.com/ravmangar/cosc236-project">ravmangar/cosc236-project</a> |
+| Perl | 1 | ▍ | 0 | #21 <a href="https://github.com/CeSeT/et-voila">CeSeT/et-voila</a> |
+| PHP | 1 | ▍ | 0 | #36 <a href="https://github.com/ParthPatel51/myProject">ParthPatel51/myProject</a> |
+| Swift | 1 | ▍ | 0 | #26 <a href="https://github.com/iamJesusHusbands/Todoey">iamJesusHusbands/Todoey</a> |
+| TSQL | 1 | ▍ | 0 | #52 <a href="https://github.com/uqgaitch/UQHCMS">uqgaitch/UQHCMS</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -417,7 +448,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./st-kitts-nevis.md">← 🇰🇳 St. Kitts &amp; Nevis</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./st-martin.md">🇲🇫 St. Martin →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

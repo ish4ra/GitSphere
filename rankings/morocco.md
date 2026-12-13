@@ -4,39 +4,42 @@
 
 # 🇲🇦 Morocco
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/morocco.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/morocco.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br>Contributors<br><sub>🟡 140</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/MA.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 115k | Python | 10 Dec 2026 | <a href="../data/MA.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/NawfalMotii79.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NawfalMotii79/PLFM_RADAR"><b>NawfalMotii79/PLFM&#95;RADAR</b></a><br><sub>Open-source, low-cost 10.5 GHz PLFM phased array RADAR system</sub></td>
 <td align="right"><b>27,657</b></td>
 <td align="right">6,170</td>
 <td>PLSQL</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/benweet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benweet/stackedit"><b>benweet/stackedit</b></a><br><sub>In-browser Markdown editor</sub></td>
 <td align="right"><b>23,120</b></td>
 <td align="right">2,816</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Abdenasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdenasser/neohtop"><b>Abdenasser/neohtop</b></a><br><sub>💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri &amp; Svelte)</sub></td>
 <td align="right"><b>9,628</b></td>
 <td align="right">324</td>
@@ -724,6 +727,42 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>26 languages</b> — led by Python (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 15 | ████████ | 9.1k | #4 <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template">wassim249/fastapi-langgraph-agent-produ…</a> |
+| JavaScript | 10 | █████▍ | 28k | #2 <a href="https://github.com/benweet/stackedit">benweet/stackedit</a> |
+| C++ | 9 | ████▊ | 3.5k | #16 <a href="https://github.com/SaadAhla/FilelessPELoader">SaadAhla/FilelessPELoader</a> |
+| PHP | 8 | ████▎ | 3.9k | #14 <a href="https://github.com/devaslanphp/project-management">devaslanphp/project-management</a> |
+| Go | 7 | ███▊ | 6.4k | #5 <a href="https://github.com/yassinebenaid/bunster">yassinebenaid/bunster</a> |
+| TypeScript | 7 | ███▊ | 4.6k | #8 <a href="https://github.com/yjose/reactjs-popup">yjose/reactjs-popup</a> |
+| No language detected | 6 | ███▎ | 2.5k | #23 <a href="https://github.com/s-shemmee/SQL-101">s-shemmee/SQL-101</a> |
+| Java | 5 | ██▋ | 5.0k | #7 <a href="https://github.com/medyo/android-about-page">medyo/android-about-page</a> |
+| Shell | 5 | ██▋ | 2.0k | #26 <a href="https://github.com/SilentGhostX/HT-WPS-Breaker">SilentGhostX/HT-WPS-Breaker</a> |
+| Rust | 4 | ██▏ | 2.8k | #10 <a href="https://github.com/chaqchase/lla">chaqchase/lla</a> |
+| Jupyter Notebook | 3 | █▋ | 1.6k | #15 <a href="https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow">Akramz/Hands-on-Machine-Learning-with-S…</a> |
+| C | 3 | █▋ | 903 | #37 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
+| Svelte | 2 | █▏ | 11k | #3 <a href="https://github.com/Abdenasser/neohtop">Abdenasser/neohtop</a> |
+| Vue | 2 | █▏ | 1.4k | #18 <a href="https://github.com/Datlyfe/jira_clone">Datlyfe/jira&#95;clone</a> |
+| Ruby | 2 | █▏ | 1.2k | #28 <a href="https://github.com/seuros/capistrano-puma">seuros/capistrano-puma</a> |
+| Dart | 2 | █▏ | 975 | #27 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
+| PLSQL | 1 | ▌ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
+| Kotlin | 1 | ▌ | 586 | #30 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
+| C# | 1 | ▌ | 511 | #32 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
+| Swift | 1 | ▌ | 378 | #49 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
+| R | 1 | ▌ | 363 | #55 <a href="https://github.com/salimk/Rcrawler">salimk/Rcrawler</a> |
+| OCaml | 1 | ▌ | 322 | #60 <a href="https://github.com/mirleft/ocaml-tls">mirleft/ocaml-tls</a> |
+| Blade | 1 | ▌ | 307 | #67 <a href="https://github.com/sheafui/components">sheafui/components</a> |
+| Astro | 1 | ▌ | 297 | #70 <a href="https://github.com/geeksblabla/geeksblabla.community">geeksblabla/geeksblabla.community</a> |
+| CSS | 1 | ▌ | 244 | #85 <a href="https://github.com/Forstman1/inception-42">Forstman1/inception-42</a> |
+| HTML | 1 | ▌ | 234 | #89 <a href="https://github.com/medbounaga/deftERP">medbounaga/deftERP</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +775,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Africa:</b> 🇩🇿 <a href="./algeria.md">Algeria</a> · 🇪🇬 <a href="./egypt.md">Egypt</a> · 🇱🇾 <a href="./libya.md">Libya</a> · 🇸🇩 <a href="./sudan.md">Sudan</a> · 🇹🇳 <a href="./tunisia.md">Tunisia</a> · 🇪🇭 <a href="./western-sahara.md">Western Sahara</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./montserrat.md">← 🇲🇸 Montserrat</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./mozambique.md">🇲🇿 Mozambique →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

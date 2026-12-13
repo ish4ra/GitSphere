@@ -4,39 +4,42 @@
 
 # 🇿🇦 South Africa
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/south-africa.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/south-africa.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br>Contributors<br><sub>🟡 136</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 124k | Python | 10 Dec 2026 | <a href="../data/ZA.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/cobusgreyling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cobusgreyling/loop-engineering"><b>cobusgreyling/loop-engineering</b></a><br><sub>Practical patterns, starters &amp; CLI tools for loop engineering with AI coding agents. Design systems that prompt and orc…</sub></td>
 <td align="right"><b>11,913</b></td>
 <td align="right">1,591</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/olivernn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olivernn/lunr.js"><b>olivernn/lunr.js</b></a><br><sub>A bit like Solr, but much smaller and not as bright</sub></td>
 <td align="right"><b>9,197</b></td>
 <td align="right">555</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Paolujichang"><b>limbopro/Paolujichang</b></a><br><sub>科学上网🕸️之跑路机场名单收集（2020-2026），欢迎投稿。💡遇到问题&#91;72小时内&#93;建议先查看机场公告，尝试联系机场客服或提交工单排查；客观描述(遇到的问题)，保持友善，冷静，理智；购买任何机场，首选月付，随用随续，用得更安心；A…</sub></td>
 <td align="right"><b>8,312</b></td>
 <td align="right">112</td>
@@ -724,6 +727,41 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>25 languages</b> — led by Python (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 23 | ████████ | 15k | #14 <a href="https://github.com/alexmojaki/heartrate">alexmojaki/heartrate</a> |
+| JavaScript | 9 | ███▏ | 22k | #2 <a href="https://github.com/olivernn/lunr.js">olivernn/lunr.js</a> |
+| No language detected | 9 | ███▏ | 13k | #3 <a href="https://github.com/limbopro/Paolujichang">limbopro/Paolujichang</a> |
+| TypeScript | 7 | ██▍ | 16k | #1 <a href="https://github.com/cobusgreyling/loop-engineering">cobusgreyling/loop-engineering</a> |
+| Rust | 7 | ██▍ | 5.4k | #16 <a href="https://github.com/rossmacarthur/sheldon">rossmacarthur/sheldon</a> |
+| Shell | 5 | █▊ | 9.1k | #5 <a href="https://github.com/mitchellkrogza/nginx-ultimate-bad-bot-blocker">mitchellkrogza/nginx-ultimate-bad-bot-b…</a> |
+| Dart | 5 | █▊ | 7.2k | #6 <a href="https://github.com/FilledStacks/flutter-tutorials">FilledStacks/flutter-tutorials</a> |
+| Java | 5 | █▊ | 5.1k | #10 <a href="https://github.com/sannies/mp4parser">sannies/mp4parser</a> |
+| C | 3 | █ | 8.6k | #4 <a href="https://github.com/rizonesoft/Notepad3">rizonesoft/Notepad3</a> |
+| HTML | 3 | █ | 4.6k | #9 <a href="https://github.com/Trixarian/NetherSX2-patch">Trixarian/NetherSX2-patch</a> |
+| Go | 3 | █ | 4.1k | #12 <a href="https://github.com/TCNOco/TcNo-Acc-Switcher">TCNOco/TcNo-Acc-Switcher</a> |
+| PHP | 3 | █ | 1.5k | #50 <a href="https://github.com/darrenjacoby/intervention">darrenjacoby/intervention</a> |
+| C# | 3 | █ | 1.4k | #52 <a href="https://github.com/FortuneN/FineCodeCoverage">FortuneN/FineCodeCoverage</a> |
+| CSS | 2 | ▊ | 1.6k | #33 <a href="https://github.com/micah5/PSone.css">micah5/PSone.css</a> |
+| Swift | 2 | ▊ | 1.1k | #34 <a href="https://github.com/fluffypony/yojam">fluffypony/yojam</a> |
+| Ruby | 2 | ▊ | 874 | #57 <a href="https://github.com/danini-the-panini/mittsu">danini-the-panini/mittsu</a> |
+| Objective-C | 1 | ▍ | 2.5k | #11 <a href="https://github.com/mrackwitz/MRProgress">mrackwitz/MRProgress</a> |
+| Lua | 1 | ▍ | 1.1k | #20 <a href="https://github.com/AlexvZyl/nordic.nvim">AlexvZyl/nordic.nvim</a> |
+| Scala | 1 | ▍ | 669 | #47 <a href="https://github.com/AbsaOSS/spline">AbsaOSS/spline</a> |
+| Vue | 1 | ▍ | 522 | #60 <a href="https://github.com/ThaumRystra/DiceCloud">ThaumRystra/DiceCloud</a> |
+| Elixir | 1 | ▍ | 513 | #63 <a href="https://github.com/redrabbit/git.limo">redrabbit/git.limo</a> |
+| Kotlin | 1 | ▍ | 433 | #74 <a href="https://github.com/ricknout/android-mdc-theming">ricknout/android-mdc-theming</a> |
+| Pascal | 1 | ▍ | 374 | #84 <a href="https://github.com/Razor12911/xtool">Razor12911/xtool</a> |
+| C++ | 1 | ▍ | 359 | #88 <a href="https://github.com/hfjooste/UltimateStarterKit">hfjooste/UltimateStarterKit</a> |
+| AutoHotkey | 1 | ▍ | 340 | #97 <a href="https://github.com/schalkburger/ExplorerF11Fix">schalkburger/ExplorerF11Fix</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +774,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Africa:</b> 🇧🇼 <a href="./botswana.md">Botswana</a> · 🇸🇿 <a href="./eswatini.md">Eswatini</a> · 🇱🇸 <a href="./lesotho.md">Lesotho</a> · 🇳🇦 <a href="./namibia.md">Namibia</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./somalia.md">← 🇸🇴 Somalia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./south-georgia-south-sandwich-islands.md">🇬🇸 South Georgia &amp; South Sandwich Islands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

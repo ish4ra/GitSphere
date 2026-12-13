@@ -4,39 +4,42 @@
 
 # 🇪🇹 Ethiopia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/ethiopia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/ethiopia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/ethiopia.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br>Contributors<br><sub>🟡 138</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/ET.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 18k | Dart | 10 Dec 2026 | <a href="../data/ET.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/sql-studio"><b>frectonz/sql-studio</b></a><br><sub>SQL Database Explorer &#91;SQLite, libSQL, PostgreSQL, MySQL/MariaDB, ClickHouse, DuckDB, Microsoft SQL Server&#93;</sub></td>
 <td align="right"><b>3,699</b></td>
 <td align="right">134</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Story-App-UI"><b>devefy/Flutter-Story-App-UI</b></a></td>
 <td align="right"><b>953</b></td>
 <td align="right">318</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Esubaalew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Esubaalew/run"><b>Esubaalew/run</b></a><br><sub>Universal multi-language runner and smart REPL written in Rust.</sub></td>
 <td align="right"><b>936</b></td>
 <td align="right">30</td>
@@ -724,6 +727,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by Dart (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Dart | 17 | ████████ | 3.0k | #2 <a href="https://github.com/devefy/Flutter-Story-App-UI">devefy/Flutter-Story-App-UI</a> |
+| Python | 12 | █████▋ | 2.6k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
+| TypeScript | 12 | █████▋ | 1.1k | #11 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
+| C | 12 | █████▋ | 901 | #34 <a href="https://github.com/degnethab/Ubuntu-25.04-Server-OS">degnethab/Ubuntu-25.04-Server-OS</a> |
+| PHP | 9 | ████▎ | 869 | #16 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
+| Rust | 7 | ███▎ | 5.1k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
+| No language detected | 7 | ███▎ | 668 | #14 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
+| JavaScript | 4 | █▉ | 280 | #19 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
+| C++ | 3 | █▍ | 180 | #72 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
+| HTML | 3 | █▍ | 135 | #50 <a href="https://github.com/Ab-Abu-21/OSSP_Project">Ab-Abu-21/OSSP&#95;Project</a> |
+| Kotlin | 2 | █ | 940 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
+| Svelte | 2 | █ | 192 | #32 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
+| Go | 2 | █ | 116 | #39 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |
+| Astro | 2 | █ | 57 | #93 <a href="https://github.com/frectonz/electionwatch.et">frectonz/electionwatch.et</a> |
+| Nix | 1 | ▌ | 836 | #4 <a href="https://github.com/frectonz/pglite-fusion">frectonz/pglite-fusion</a> |
+| Java | 1 | ▌ | 240 | #13 <a href="https://github.com/37214728aaa/android_key_logger">37214728aaa/android&#95;key&#95;logger</a> |
+| Emacs Lisp | 1 | ▌ | 156 | #22 <a href="https://github.com/yilkalargaw/org-auto-tangle">yilkalargaw/org-auto-tangle</a> |
+| Elm | 1 | ▌ | 89 | #41 <a href="https://github.com/frectonz/octopod">frectonz/octopod</a> |
+| Jupyter Notebook | 1 | ▌ | 52 | #77 <a href="https://github.com/0xfke/Malware-Detection-and-Analysis-using-Machine-Learning">0xfke/Malware-Detection-and-Analysis-us…</a> |
+| Shell | 1 | ▌ | 41 | #86 <a href="https://github.com/theShinigami/MaFrida">theShinigami/MaFrida</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./eswatini.md">← 🇸🇿 Eswatini</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./falkland-islands.md">🇫🇰 Falkland Islands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

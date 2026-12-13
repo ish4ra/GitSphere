@@ -4,39 +4,42 @@
 
 # 🇮🇸 Iceland
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/iceland.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/iceland.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br>Developers<br><sub>🟡 964</sub></a> | <a href="./contributors/iceland.md">🔥<br>Contributors<br><sub>🟡 132</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/IS.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 161k | JavaScript | 10 Dec 2026 | <a href="../data/IS.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/asgeirtj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asgeirtj/system_prompts_leaks"><b>asgeirtj/system&#95;prompts&#95;leaks</b></a><br><sub>Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full,…</sub></td>
 <td align="right"><b>74,572</b></td>
 <td align="right">12,208</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/sveinbjornt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sveinbjornt/Sloth"><b>sveinbjornt/Sloth</b></a><br><sub>Mac app that shows all open files, directories, sockets, pipes and devices in use by all running processes. Nice GUI fo…</sub></td>
 <td align="right"><b>9,016</b></td>
 <td align="right">177</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/technomancy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technomancy/leiningen"><b>technomancy/leiningen</b></a><br><sub>Moved to Codeberg; this is a temporary convenience mirror</sub></td>
 <td align="right"><b>7,289</b></td>
 <td align="right">1,551</td>
@@ -724,6 +727,43 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>27 languages</b> — led by JavaScript (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 17 | ████████ | 8.6k | #12 <a href="https://github.com/einaregilsson/Redirector">einaregilsson/Redirector</a> |
+| TypeScript | 15 | ███████ | 11k | #9 <a href="https://github.com/jeremybarbet/react-native-modalize">jeremybarbet/react-native-modalize</a> |
+| Python | 11 | █████▏ | 81k | #1 <a href="https://github.com/asgeirtj/system_prompts_leaks">asgeirtj/system&#95;prompts&#95;leaks</a> |
+| Go | 7 | ███▎ | 9.9k | #4 <a href="https://github.com/unidoc/unioffice">unidoc/unioffice</a> |
+| Objective-C | 5 | ██▍ | 15k | #2 <a href="https://github.com/sveinbjornt/Sloth">sveinbjornt/Sloth</a> |
+| No language detected | 4 | █▉ | 3.7k | #10 <a href="https://github.com/technomancy/emacs-starter-kit">technomancy/emacs-starter-kit</a> |
+| Swift | 4 | █▉ | 2.7k | #15 <a href="https://github.com/mecid/SwiftUICharts">mecid/SwiftUICharts</a> |
+| PHP | 4 | █▉ | 2.6k | #17 <a href="https://github.com/driftingly/rector-laravel">driftingly/rector-laravel</a> |
+| Ruby | 4 | █▉ | 1.6k | #32 <a href="https://github.com/ueno-llc/react-native-starter">ueno-llc/react-native-starter</a> |
+| C++ | 4 | █▉ | 1.5k | #33 <a href="https://github.com/SuprDewd/CompetitiveProgramming">SuprDewd/CompetitiveProgramming</a> |
+| Clojure | 3 | █▍ | 8.2k | #3 <a href="https://github.com/technomancy/leiningen">technomancy/leiningen</a> |
+| HTML | 3 | █▍ | 1.4k | #31 <a href="https://github.com/jh3y/driveway">jh3y/driveway</a> |
+| Kotlin | 2 | █ | 4.3k | #5 <a href="https://github.com/EhViewer-NekoInverter/EhViewer">EhViewer-NekoInverter/EhViewer</a> |
+| C | 2 | █ | 2.8k | #11 <a href="https://github.com/HermannBjorgvin/Clawdmeter">HermannBjorgvin/Clawdmeter</a> |
+| Rust | 2 | █ | 524 | #56 <a href="https://github.com/swlkr/ryde">swlkr/ryde</a> |
+| Java | 2 | █ | 426 | #79 <a href="https://github.com/penguin-statistics/backend">penguin-statistics/backend</a> |
+| SCSS | 1 | ▌ | 1.8k | #13 <a href="https://github.com/jh3y/whirl">jh3y/whirl</a> |
+| TeX | 1 | ▌ | 922 | #21 <a href="https://github.com/SuprDewd/T-414-AFLV">SuprDewd/T-414-AFLV</a> |
+| Vue | 1 | ▌ | 411 | #46 <a href="https://github.com/penguin-statistics/frontend-v2">penguin-statistics/frontend-v2</a> |
+| Mathematica | 1 | ▌ | 403 | #48 <a href="https://github.com/szhorvat/MaTeX">szhorvat/MaTeX</a> |
+| C# | 1 | ▌ | 371 | #50 <a href="https://github.com/ncatlin/rgat">ncatlin/rgat</a> |
+| Shell | 1 | ▌ | 331 | #55 <a href="https://github.com/phunterlau/wangfeng-rnn">phunterlau/wangfeng-rnn</a> |
+| Solidity | 1 | ▌ | 242 | #76 <a href="https://github.com/imbue-bit/no_JIT">imbue-bit/no&#95;JIT</a> |
+| Jupyter Notebook | 1 | ▌ | 223 | #82 <a href="https://github.com/DahnJ/H3-Pandas">DahnJ/H3-Pandas</a> |
+| OCaml | 1 | ▌ | 215 | #88 <a href="https://github.com/technomancy/grenchman">technomancy/grenchman</a> |
+| Perl | 1 | ▌ | 201 | #94 <a href="https://github.com/linenoise/asemica">linenoise/asemica</a> |
+| Haskell | 1 | ▌ | 189 | #100 <a href="https://github.com/DahnJ/EO-jobs">DahnJ/EO-jobs</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +776,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./hungary.md">← 🇭🇺 Hungary</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./india.md">🇮🇳 India →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

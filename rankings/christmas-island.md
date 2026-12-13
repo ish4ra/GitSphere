@@ -4,41 +4,44 @@
 
 # 🇨🇽 Christmas Island
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/christmas-island.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/christmas-island.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 86</sub> | <a href="./developers/christmas-island.md">👥<br>Developers<br><sub>🟢 67</sub></a> | <a href="./contributors/christmas-island.md">🔥<br>Contributors<br><sub>🟢 18</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **86** | 10 Dec 2026 | <a href="../data/CX.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **86** | ★ 2.7k | Kotlin | 10 Dec 2026 | <a href="../data/CX.json">JSON</a> |
 
 > **Not yet re-verified.** 49 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/MateriiApps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MateriiApps/OpenCord"><b>MateriiApps/OpenCord</b></a> <sub>archived</sub><br><sub>An open-source Material You implementation of the Discord Android app</sub></td>
 <td align="right"><b>1,301</b></td>
 <td align="right">104</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/MateriiApps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MateriiApps/Gloom"><b>MateriiApps/Gloom</b></a><br><sub>GitHub reimagined with Material You</sub></td>
 <td align="right"><b>791</b></td>
 <td align="right">37</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/dee-dee-catorce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dee-dee-catorce/desksaw"><b>dee-dee-catorce/desksaw</b></a><br><sub>An interactable desktop pet based on the Expie from Casualties Unknown, a neat little game by Orsoniks/Moffee.</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">34</td>
@@ -628,6 +631,35 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>19 languages</b> — led by No language detected (31 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 31 | ████████ | 18 | #8 <a href="https://github.com/BiteTheDDDDt/Blog-Collection">BiteTheDDDDt/Blog-Collection</a> |
+| Kotlin | 10 | ██▋ | 2.3k | #1 <a href="https://github.com/MateriiApps/OpenCord">MateriiApps/OpenCord</a> |
+| HTML | 8 | ██▏ | 2 | #24 <a href="https://github.com/teamhackme/teamhackme.github.io">teamhackme/teamhackme.github.io</a> |
+| TypeScript | 6 | █▌ | 10 | #11 <a href="https://github.com/packd-core/packs-hackathon">packd-core/packs-hackathon</a> |
+| Python | 6 | █▌ | 5 | #18 <a href="https://github.com/Sonic-Riders-Tournament-Edition/sega-nn-gno-exporter">Sonic-Riders-Tournament-Edition/sega-nn…</a> |
+| Java | 5 | █▎ | 12 | #12 <a href="https://github.com/SleekCC/leaked-builds">SleekCC/leaked-builds</a> |
+| JavaScript | 3 | ▊ | 7 | #15 <a href="https://github.com/MateriiApps/minky-api">MateriiApps/minky-api</a> |
+| CSS | 3 | ▊ | 6 | #13 <a href="https://github.com/noramp/noramp-kit">noramp/noramp-kit</a> |
+| Shell | 2 | ▌ | 111 | #4 <a href="https://github.com/j0nk0/GetRoot-Android-DirtyCow">j0nk0/GetRoot-Android-DirtyCow</a> |
+| C++ | 2 | ▌ | 5 | #16 <a href="https://github.com/Altidias/reforger-internal-hook-example">Altidias/reforger-internal-hook-example</a> |
+| C | 2 | ▌ | 4 | #17 <a href="https://github.com/Tango-Club/Sometime">Tango-Club/Sometime</a> |
+| GDScript | 1 | ▎ | 257 | #3 <a href="https://github.com/dee-dee-catorce/desksaw">dee-dee-catorce/desksaw</a> |
+| Rust | 1 | ▎ | 12 | #9 <a href="https://github.com/ElectronicWave/Elemental">ElectronicWave/Elemental</a> |
+| Astro | 1 | ▎ | 2 | #21 <a href="https://github.com/IFREADLI/Astro-Ownio-blogs">IFREADLI/Astro-Ownio-blogs</a> |
+| C# | 1 | ▎ | 0 | #67 <a href="https://github.com/Kyuri-Oji/WebApplicationAS">Kyuri-Oji/WebApplicationAS</a> |
+| Luau | 1 | ▎ | 0 | #45 <a href="https://github.com/Asiando/Construction-Thingy-Majig">Asiando/Construction-Thingy-Majig</a> |
+| Mustache | 1 | ▎ | 0 | #49 <a href="https://github.com/binipk/ecs-springboot">binipk/ecs-springboot</a> |
+| Svelte | 1 | ▎ | 0 | #36 <a href="https://github.com/BOH-AG/boh-site">BOH-AG/boh-site</a> |
+| Vim Script | 1 | ▎ | 0 | #76 <a href="https://github.com/pi-rho/vim-graphviz">pi-rho/vim-graphviz</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -641,7 +673,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Australia and New Zealand:</b> 🇦🇺 <a href="./australia.md">Australia</a> · 🇨🇨 <a href="./cocos-keeling-islands.md">Cocos (Keeling) Islands</a> · 🇳🇿 <a href="./new-zealand.md">New Zealand</a> · 🇳🇫 <a href="./norfolk-island.md">Norfolk Island</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./china.md">← 🇨🇳 China</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./cocos-keeling-islands.md">🇨🇨 Cocos (Keeling) Islands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

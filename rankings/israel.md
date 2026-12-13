@@ -4,39 +4,42 @@
 
 # 🇮🇱 Israel
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/israel.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/israel.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br>Contributors<br><sub>🟡 157</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/IL.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 821k | Python | 10 Dec 2026 | <a href="../data/IL.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/goldbergyoni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldbergyoni/nodebestpractices"><b>goldbergyoni/nodebestpractices</b></a><br><sub>✅ The Node.js best practices list (July 2026)</sub></td>
 <td align="right"><b>105,809</b></td>
 <td align="right">10,707</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/DovAmir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DovAmir/awesome-design-patterns"><b>DovAmir/awesome-design-patterns</b></a><br><sub>A curated list of software and architecture related design patterns.</sub></td>
 <td align="right"><b>50,094</b></td>
 <td align="right">3,311</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/gitroomhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitroomhq/postiz-app"><b>gitroomhq/postiz-app</b></a><br><sub>📨 The ultimate agentic social media scheduling tool 🤖</sub></td>
 <td align="right"><b>43,659</b></td>
 <td align="right">8,444</td>
@@ -724,6 +727,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by TypeScript (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 18 | ████████ | 158k | #3 <a href="https://github.com/gitroomhq/postiz-app">gitroomhq/postiz-app</a> |
+| Python | 18 | ████████ | 122k | #11 <a href="https://github.com/cool-RR/PySnooper">cool-RR/PySnooper</a> |
+| JavaScript | 15 | ██████▋ | 74k | #8 <a href="https://github.com/goldbergyoni/javascript-testing-best-practices">goldbergyoni/javascript-testing-best-pr…</a> |
+| No language detected | 12 | █████▍ | 183k | #2 <a href="https://github.com/DovAmir/awesome-design-patterns">DovAmir/awesome-design-patterns</a> |
+| Go | 9 | ████ | 25k | #33 <a href="https://github.com/omriharel/deej">omriharel/deej</a> |
+| Rust | 6 | ██▋ | 24k | #25 <a href="https://github.com/FalkorDB/FalkorDB">FalkorDB/FalkorDB</a> |
+| C++ | 3 | █▍ | 65k | #6 <a href="https://github.com/dragonflydb/dragonfly">dragonflydb/dragonfly</a> |
+| C# | 3 | █▍ | 7.4k | #47 <a href="https://github.com/shaked6540/YoutubePlaylistDownloader">shaked6540/YoutubePlaylistDownloader</a> |
+| Kotlin | 2 | ▉ | 13k | #22 <a href="https://github.com/yairm210/Unciv">yairm210/Unciv</a> |
+| TeX | 2 | ▉ | 13k | #21 <a href="https://github.com/hmemcpy/milewski-ctfp-pdf">hmemcpy/milewski-ctfp-pdf</a> |
+| Shell | 2 | ▉ | 9.9k | #29 <a href="https://github.com/filsv/iOSDeviceSupport">filsv/iOSDeviceSupport</a> |
+| Ruby | 2 | ▉ | 4.5k | #67 <a href="https://github.com/NoamB/sorcery">NoamB/sorcery</a> |
+| Dockerfile | 1 | ▌ | 106k | #1 <a href="https://github.com/goldbergyoni/nodebestpractices">goldbergyoni/nodebestpractices</a> |
+| Objective-C++ | 1 | ▌ | 3.1k | #49 <a href="https://github.com/LeoNatan/LNPopupController">LeoNatan/LNPopupController</a> |
+| CSS | 1 | ▌ | 2.8k | #53 <a href="https://github.com/jondot/graphene">jondot/graphene</a> |
+| HTML | 1 | ▌ | 2.5k | #64 <a href="https://github.com/sk3pp3r/cheat-sheet-pdf">sk3pp3r/cheat-sheet-pdf</a> |
+| Swift | 1 | ▌ | 2.4k | #65 <a href="https://github.com/elai950/AlertToast">elai950/AlertToast</a> |
+| C | 1 | ▌ | 2.3k | #70 <a href="https://github.com/LIJI32/SameBoy">LIJI32/SameBoy</a> |
+| Jupyter Notebook | 1 | ▌ | 1.6k | #88 <a href="https://github.com/cyberark/FuzzyAI">cyberark/FuzzyAI</a> |
+| Assembly | 1 | ▌ | 1.4k | #100 <a href="https://github.com/donno2048/snake">donno2048/snake</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇰🇼 <a href="./kuwait.md">Kuwait</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./isle-of-man.md">← 🇮🇲 Isle of Man</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./italy.md">🇮🇹 Italy →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,19 +4,22 @@
 
 # 🇸🇯 Svalbard &amp; Jan Mayen
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><a href="../svalbard-jan-mayen.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/svalbard-jan-mayen.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../svalbard-jan-mayen.md">⭐<br>Repositories<br><sub>🟡 32</sub></a> | <a href="../developers/svalbard-jan-mayen.md">👥<br>Developers<br><sub>🟢 61</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 27</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **27** | 04 Dec 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **27** | 4.2k | 04 Dec 2026 | <a href="../../data/contributors/SJ.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/PrinsFrank"><img src="https://avatars.githubusercontent.com/u/25006490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinsFrank"><b>PrinsFrank</b></a><br><sub>&#64;PrinsFrank · 108 followers</sub></td>
 <td align="right"><b>1,370</b></td>
 <td align="right">824</td>
@@ -33,7 +36,7 @@
 <td align="right">33</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/10d9e"><img src="https://avatars.githubusercontent.com/u/1556714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/10d9e"><b>lodge</b></a><br><sub>&#64;10d9e · 107 followers</sub></td>
 <td align="right"><b>797</b></td>
 <td align="right">469</td>
@@ -42,7 +45,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/dankadr"><img src="https://avatars.githubusercontent.com/u/24355711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dankadr"><b>dankadr</b></a><br><sub>&#64;dankadr · 1 followers</sub></td>
 <td align="right"><b>781</b></td>
 <td align="right">584</td>
@@ -269,6 +272,55 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **446** | #1 |
+| 🥈 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **303** | #2 |
+| 🥉 | [dankadr](https://github.com/dankadr) <sub>&#64;dankadr</sub> | **187** | #3 |
+| 4 | [bear](https://github.com/bearavax) <sub>&#64;bearavax</sub> | **14** | #7 |
+| 5 | [encrize](https://github.com/encrize) <sub>&#64;encrize</sub> | **10** | #4 |
+| 6 | [SimplyHero-dev](https://github.com/SimplyHero-dev) <sub>&#64;SimplyHero-dev</sub> | **2** | #6 |
+| 7 | [Rowan Dayton-Oxland](https://github.com/r-daytonoxland) <sub>&#64;r-daytonoxland</sub> | **2** | #20 |
+| 8 | [Einar Jenssen](https://github.com/einarjenssen) <sub>&#64;einarjenssen</sub> | **1** | #19 |
+| 9 | [Pavel](https://github.com/slipeer) <sub>&#64;slipeer</sub> | **1** | #21 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **47** | #1 |
+| 🥈 | [Jakub Cech](https://github.com/jakubcech) <sub>&#64;jakubcech</sub> | **8** | #15 |
+| 🥉 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **5** | #2 |
+| 4 | [dankadr](https://github.com/dankadr) <sub>&#64;dankadr</sub> | **5** | #3 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **33** | #1 |
+| 🥈 | [bear](https://github.com/bearavax) <sub>&#64;bearavax</sub> | **7** | #7 |
+| 🥉 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **2** | #2 |
+| 4 | [encrize](https://github.com/encrize) <sub>&#64;encrize</sub> | **2** | #4 |
+| 5 | [SimplyHero-dev](https://github.com/SimplyHero-dev) <sub>&#64;SimplyHero-dev</sub> | **2** | #6 |
+| 6 | [Peter](https://github.com/PeterBetlem) <sub>&#64;PeterBetlem</sub> | **1** | #9 |
+| 7 | [Rowan Dayton-Oxland](https://github.com/r-daytonoxland) <sub>&#64;r-daytonoxland</sub> | **1** | #20 |
+| 8 | [Pavel](https://github.com/slipeer) <sub>&#64;slipeer</sub> | **1** | #21 |
+| 9 | [Adam Joseph Zinafrazi](https://github.com/orderlychaos) <sub>&#64;orderlychaos</sub> | **1** | #25 |
+| 10 | [Mute](https://github.com/codename-mute) <sub>&#64;codename-mute</sub> | **1** | #27 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -281,7 +333,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./suriname.md">← 🇸🇷 Suriname</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./sweden.md">🇸🇪 Sweden →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

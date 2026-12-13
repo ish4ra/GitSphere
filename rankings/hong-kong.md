@@ -4,39 +4,42 @@
 
 # 🇭🇰 Hong Kong
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/hong-kong.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/hong-kong.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/hong-kong.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/hong-kong.md">🔥<br>Contributors<br><sub>🟡 158</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/HK.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 1.3M | Python | 10 Dec 2026 | <a href="../data/HK.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Anduin2017.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anduin2017/HowToCook"><b>Anduin2017/HowToCook</b></a><br><sub>Programmer&#39;s guide about how to cook at home.</sub></td>
 <td align="right"><b>104,728</b></td>
 <td align="right">11,243</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/louislam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/louislam/uptime-kuma"><b>louislam/uptime-kuma</b></a><br><sub>A fancy self-hosted monitoring tool</sub></td>
 <td align="right"><b>95,486</b></td>
 <td align="right">8,945</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/CLI-Anything"><b>HKUDS/CLI-Anything</b></a><br><sub>&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/</sub></td>
 <td align="right"><b>73,001</b></td>
 <td align="right">6,743</td>
@@ -724,6 +727,34 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>18 languages</b> — led by Python (39 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 39 | ████████ | 579k | #3 <a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a> |
+| No language detected | 10 | ██ | 162k | #1 <a href="https://github.com/Anduin2017/HowToCook">Anduin2017/HowToCook</a> |
+| JavaScript | 9 | █▉ | 209k | #2 <a href="https://github.com/louislam/uptime-kuma">louislam/uptime-kuma</a> |
+| Go | 7 | █▍ | 63k | #9 <a href="https://github.com/1Panel-dev/1Panel">1Panel-dev/1Panel</a> |
+| C++ | 7 | █▍ | 38k | #30 <a href="https://github.com/tiann/iDroid">tiann/iDroid</a> |
+| Jupyter Notebook | 6 | █▎ | 31k | #29 <a href="https://github.com/roboticcam/machine-learning-notes">roboticcam/machine-learning-notes</a> |
+| TypeScript | 4 | ▉ | 37k | #12 <a href="https://github.com/louislam/dockge">louislam/dockge</a> |
+| Kotlin | 3 | ▋ | 40k | #15 <a href="https://github.com/tiann/KernelSU">tiann/KernelSU</a> |
+| Rust | 3 | ▋ | 21k | #32 <a href="https://github.com/ccfddl/ccf-deadlines">ccfddl/ccf-deadlines</a> |
+| Java | 3 | ▋ | 10k | #57 <a href="https://github.com/tiann/epic">tiann/epic</a> |
+| Swift | 2 | ▍ | 15k | #28 <a href="https://github.com/Sjj1024/PakePlus-iOS">Sjj1024/PakePlus-iOS</a> |
+| HTML | 1 | ▎ | 17k | #19 <a href="https://github.com/Sjj1024/PakePlus">Sjj1024/PakePlus</a> |
+| Lua | 1 | ▎ | 12k | #25 <a href="https://github.com/Sjj1024/PakePlus-Android">Sjj1024/PakePlus-Android</a> |
+| CSS | 1 | ▎ | 8.6k | #34 <a href="https://github.com/simeydotme/pokemon-cards-css">simeydotme/pokemon-cards-css</a> |
+| PHP | 1 | ▎ | 8.3k | #36 <a href="https://github.com/opencart/opencart">opencart/opencart</a> |
+| Vue | 1 | ▎ | 5.0k | #50 <a href="https://github.com/labex-labs/python-cheatsheet">labex-labs/python-cheatsheet</a> |
+| CMake | 1 | ▎ | 3.3k | #81 <a href="https://github.com/Akagi201/learning-cmake">Akagi201/learning-cmake</a> |
+| C# | 1 | ▎ | 2.9k | #91 <a href="https://github.com/ArgoZhang/BootstrapAdmin">ArgoZhang/BootstrapAdmin</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +767,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Asia:</b> 🇨🇳 <a href="./china.md">China</a> · 🇯🇵 <a href="./japan.md">Japan</a> · 🇲🇴 <a href="./macao.md">Macao</a> · 🇲🇳 <a href="./mongolia.md">Mongolia</a> · 🇰🇵 <a href="./north-korea.md">North Korea</a> · 🇰🇷 <a href="./south-korea.md">South Korea</a> · 🇹🇼 <a href="./taiwan.md">Taiwan</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./honduras.md">← 🇭🇳 Honduras</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./hungary.md">🇭🇺 Hungary →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

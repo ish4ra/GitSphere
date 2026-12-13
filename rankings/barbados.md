@@ -4,39 +4,42 @@
 
 # 🇧🇧 Barbados
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/barbados.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/barbados.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/barbados.md">👥<br>Developers<br><sub>🟢 367</sub></a> | <a href="./contributors/barbados.md">🔥<br>Contributors<br><sub>🟡 96</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BB.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 3.0k | Java | 10 Dec 2026 | <a href="../data/BB.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/kaku2015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaku2015/ColorfulNews"><b>kaku2015/ColorfulNews</b></a><br><sub>A news-reading App (MVP+Dagger2+RxJava+Retrofit2+Material Design)</sub></td>
 <td align="right"><b>1,295</b></td>
 <td align="right">411</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/kaku2015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaku2015/WeatherAlarmClock"><b>kaku2015/WeatherAlarmClock</b></a><br><sub>Alarm clock with weather forecast 一款具有天气提醒功能的闹钟</sub></td>
 <td align="right"><b>548</b></td>
 <td align="right">181</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/adevbuildingstuff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adevbuildingstuff/ethereum-solidity-course-updated-code"><b>adevbuildingstuff/ethereum-solidity-course-updated-code</b></a> <sub>archived</sub><br><sub>Up-to-date Solidity / web3.js / Node.js / React / Next.js code for the udemy.com course Ethereum and Solidity: The Comp…</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">80</td>
@@ -724,6 +727,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by Java (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Java | 16 | ████████ | 2.0k | #1 <a href="https://github.com/kaku2015/ColorfulNews">kaku2015/ColorfulNews</a> |
+| No language detected | 16 | ████████ | 190 | #4 <a href="https://github.com/lukehefson/ex-githubber-companies">lukehefson/ex-githubber-companies</a> |
+| JavaScript | 11 | █████▌ | 293 | #3 <a href="https://github.com/adevbuildingstuff/ethereum-solidity-course-updated-code">adevbuildingstuff/ethereum-solidity-cou…</a> |
+| HTML | 11 | █████▌ | 93 | #8 <a href="https://github.com/kaku2015/PrivacySafeDocs">kaku2015/PrivacySafeDocs</a> |
+| Python | 8 | ████ | 43 | #10 <a href="https://github.com/hammertoe/crypto_balancer">hammertoe/crypto&#95;balancer</a> |
+| TypeScript | 6 | ███ | 139 | #5 <a href="https://github.com/iRoachie/react-native-material-tabs">iRoachie/react-native-material-tabs</a> |
+| C# | 6 | ███ | 28 | #15 <a href="https://github.com/kaku2015/OnePassWindows">kaku2015/OnePassWindows</a> |
+| PHP | 4 | ██ | 16 | #19 <a href="https://github.com/jnthnclrk/Affiliate-URLs">jnthnclrk/Affiliate-URLs</a> |
+| Shell | 3 | █▌ | 8 | #24 <a href="https://github.com/paulmiu/dotfiles">paulmiu/dotfiles</a> |
+| CSS | 3 | █▌ | 4 | #47 <a href="https://github.com/Drew246/Portfolio-setup-and-mobile-first">Drew246/Portfolio-setup-and-mobile-first</a> |
+| Jupyter Notebook | 2 | █ | 4 | #34 <a href="https://github.com/chalsall/colab_reverse_ssh">chalsall/colab&#95;reverse&#95;ssh</a> |
+| Stata | 2 | █ | 4 | #38 <a href="https://github.com/kernrocke/Caribbean-Cancer-Mortality">kernrocke/Caribbean-Cancer-Mortality</a> |
+| C++ | 2 | █ | 2 | #67 <a href="https://github.com/alexanderbahlk/andruino_interval_watering_with_waterlevel_check_and_rgb_led">alexanderbahlk/andruino&#95;interval&#95;wateri…</a> |
+| C | 1 | ▌ | 29 | #11 <a href="https://github.com/minexmr2/minexmr2">minexmr2/minexmr2</a> |
+| SCSS | 1 | ▌ | 28 | #12 <a href="https://github.com/daley-mottley/portfolio">daley-mottley/portfolio</a> |
+| Haskell | 1 | ▌ | 6 | #26 <a href="https://github.com/intricate/paseto-haskell">intricate/paseto-haskell</a> |
+| TeX | 1 | ▌ | 4 | #31 <a href="https://github.com/sramharack/ScaledRelativeGraphs.jl">sramharack/ScaledRelativeGraphs.jl</a> |
+| Ruby | 1 | ▌ | 3 | #33 <a href="https://github.com/shaquillehinds/ffmpeg">shaquillehinds/ffmpeg</a> |
+| Visual Basic | 1 | ▌ | 3 | #36 <a href="https://github.com/kaku2015/OnePassPC">kaku2015/OnePassPC</a> |
+| NSIS | 1 | ▌ | 2 | #48 <a href="https://github.com/hpgDesigns/hpg_projects">hpgDesigns/hpg&#95;projects</a> |
+| EJS | 1 | ▌ | 1 | #88 <a href="https://github.com/makebap/RecruitMe">makebap/RecruitMe</a> |
+| HCL | 1 | ▌ | 1 | #73 <a href="https://github.com/BrokenTrident/DevSec">BrokenTrident/DevSec</a> |
+| Makefile | 1 | ▌ | 1 | #79 <a href="https://github.com/dasdevonish/microcontroller-Based-Pulse-and-Glucose-Monitor">dasdevonish/microcontroller-Based-Pulse…</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./bangladesh.md">← 🇧🇩 Bangladesh</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./belarus.md">🇧🇾 Belarus →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

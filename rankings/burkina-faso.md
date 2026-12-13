@@ -4,41 +4,44 @@
 
 # 🇧🇫 Burkina Faso
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/burkina-faso.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/burkina-faso.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 24</sub> | <a href="./developers/burkina-faso.md">👥<br>Developers<br><sub>🟡 713</sub></a> | <a href="./contributors/burkina-faso.md">🔥<br>Contributors<br><sub>🟡 162</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 11 Dec 2026 | <a href="../data/BF.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **24** | ★ 2.5k | Lua | 11 Dec 2026 | <a href="../data/BF.json">JSON</a> |
 
 > **Not yet re-verified.** 14 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Jumper"><b>Yonaba/Jumper</b></a><br><sub>Fast, lightweight and easy-to-use pathfinding library for grid-based games</sub></td>
 <td align="right"><b>654</b></td>
 <td align="right">129</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Moses"><b>Yonaba/Moses</b></a><br><sub>Utility library for functional programming in Lua</sub></td>
 <td align="right"><b>653</b></td>
 <td align="right">103</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/30log"><b>Yonaba/30log</b></a><br><sub>30 lines library for object orientation in Lua</sub></td>
 <td align="right"><b>484</b></td>
 <td align="right">50</td>
@@ -194,6 +197,26 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>10 languages</b> — led by No language detected (8 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 8 | ████████ | 428 | #4 <a href="https://github.com/Yonaba/awesome-one-person-games">Yonaba/awesome-one-person-games</a> |
+| Lua | 4 | ████ | 1.9k | #1 <a href="https://github.com/Yonaba/Jumper">Yonaba/Jumper</a> |
+| Python | 3 | ███ | 82 | #7 <a href="https://github.com/jomvick/design-oracle">jomvick/design-oracle</a> |
+| JavaScript | 2 | ██ | 120 | #5 <a href="https://github.com/Sopur/Discord-user-bots">Sopur/Discord-user-bots</a> |
+| CSS | 2 | ██ | 1 | #9 <a href="https://github.com/65257576/Site-web-Nexus-Maths">65257576/Site-web-Nexus-Maths</a> |
+| Dart | 1 | █ | 0 | #16 <a href="https://github.com/omzakrevo/parkfaso-plaques">omzakrevo/parkfaso-plaques</a> |
+| R | 1 | █ | 0 | #12 <a href="https://github.com/EricDabone/DenBalo-project">EricDabone/DenBalo-project</a> |
+| Ruby | 1 | █ | 0 | #17 <a href="https://github.com/ouattaraamadou406/choosealicense">ouattaraamadou406/choosealicense</a> |
+| Shell | 1 | █ | 0 | #23 <a href="https://github.com/syounoussa/github-final-project">syounoussa/github-final-project</a> |
+| TypeScript | 1 | █ | 0 | #14 <a href="https://github.com/joycetoe/AutoPortfolio-Generator">joycetoe/AutoPortfolio-Generator</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -207,7 +230,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./bulgaria.md">← 🇧🇬 Bulgaria</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./burundi.md">🇧🇮 Burundi →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

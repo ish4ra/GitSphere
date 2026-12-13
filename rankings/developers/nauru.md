@@ -4,39 +4,42 @@
 
 # 🇳🇷 Nauru
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><a href="../nauru.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/nauru.md">Top Contributors</a></sub>
+| <a href="../nauru.md">⭐<br>Repositories<br><sub>🟡 14</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 15</sub> | <a href="../contributors/nauru.md">🔥<br>Contributors<br><sub>🟢 4</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **15** | 06 Dec 2026 | <a href="../../data/developers/NR.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **15** | 135 | 06 Dec 2026 | <a href="../../data/developers/NR.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Melonbwead"><img src="https://avatars.githubusercontent.com/u/1523107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Melonbwead"><b>Melon</b></a><br><sub>&#64;Melonbwead</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">80</td>
 <td><sub>Verse</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/nutsi"><img src="https://avatars.githubusercontent.com/u/3018016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nutsi"><b>nutsi</b></a><br><sub>&#64;nutsi</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">33</td>
 <td><sub>Yaren</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/SatiaLee"><img src="https://avatars.githubusercontent.com/u/86352878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SatiaLee"><b>SatiaLee</b></a><br><sub>&#64;SatiaLee</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
@@ -129,6 +132,20 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 2 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Yaren | 3 | ████████ | #2 <a href="https://github.com/nutsi">&#64;nutsi</a> |
+| Nauru (NR) | 3 | ████████ | #6 <a href="https://github.com/poxmetologdwarf">&#64;poxmetologdwarf</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -140,7 +157,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇬🇺 <a href="./guam.md">Guam</a> · 🇰🇮 <a href="./kiribati.md">Kiribati</a> · 🇲🇭 <a href="./marshall-islands.md">Marshall Islands</a> · 🇫🇲 <a href="./micronesia.md">Micronesia</a> · 🇲🇵 <a href="./northern-mariana-islands.md">Northern Mariana Islands</a> · 🇵🇼 <a href="./palau.md">Palau</a> · 🇺🇲 <a href="./u-s-outlying-islands.md">U.S. Outlying Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./namibia.md">← 🇳🇦 Namibia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./nepal.md">🇳🇵 Nepal →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

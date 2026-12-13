@@ -4,39 +4,42 @@
 
 # 🇪🇨 Ecuador
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/ecuador.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/ecuador.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br>Developers<br><sub>🟡 912</sub></a> | <a href="./contributors/ecuador.md">🔥<br>Contributors<br><sub>🟡 100</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 51k | Python | 10 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/eythaann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eythaann/Seelen-UI"><b>eythaann/Seelen-UI</b></a><br><sub>The Fully Customizable Desktop Environment for Windows 10/11.</sub></td>
 <td align="right"><b>18,947</b></td>
 <td align="right">715</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite"><b>jxlarrea/kiosk-satellite</b></a><br><sub>Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the gro…</sub></td>
 <td align="right"><b>3,387</b></td>
 <td align="right">113</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Carlos487.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Carlos487/awesome-wpf"><b>Carlos487/awesome-wpf</b></a><br><sub>A collection of awesome WPF resources, libraries and UI controls.</sub></td>
 <td align="right"><b>2,177</b></td>
 <td align="right">210</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by Python (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 15 | ████████ | 6.2k | #4 <a href="https://github.com/bayasdev/envycontrol">bayasdev/envycontrol</a> |
+| Shell | 13 | ██████▉ | 5.1k | #5 <a href="https://github.com/AngelJumbo/gruvbox-wallpapers">AngelJumbo/gruvbox-wallpapers</a> |
+| JavaScript | 12 | ██████▍ | 3.0k | #9 <a href="https://github.com/jxlarrea/voice-satellite-card-integration">jxlarrea/voice-satellite-card-integrati…</a> |
+| PHP | 10 | █████▍ | 4.2k | #8 <a href="https://github.com/asantibanez/livewire-calendar">asantibanez/livewire-calendar</a> |
+| TypeScript | 9 | ████▊ | 1.3k | #34 <a href="https://github.com/pedropalau/react-bnb-gallery">pedropalau/react-bnb-gallery</a> |
+| No language detected | 7 | ███▊ | 1.1k | #27 <a href="https://github.com/shoniisrael/Platzi-Tests">shoniisrael/Platzi-Tests</a> |
+| C | 6 | ███▎ | 1.5k | #14 <a href="https://github.com/AngelJumbo/lavat">AngelJumbo/lavat</a> |
+| Dart | 4 | ██▏ | 3.7k | #2 <a href="https://github.com/jxlarrea/kiosk-satellite">jxlarrea/kiosk-satellite</a> |
+| Java | 4 | ██▏ | 781 | #25 <a href="https://github.com/darwin-morocho/OneCalendarView">darwin-morocho/OneCalendarView</a> |
+| C# | 3 | █▋ | 2.4k | #3 <a href="https://github.com/Carlos487/awesome-wpf">Carlos487/awesome-wpf</a> |
+| Go | 3 | █▋ | 730 | #22 <a href="https://github.com/dmgk/faker">dmgk/faker</a> |
+| Rust | 2 | █▏ | 19k | #1 <a href="https://github.com/eythaann/Seelen-UI">eythaann/Seelen-UI</a> |
+| Elixir | 2 | █▏ | 557 | #21 <a href="https://github.com/mrluc/peerage">mrluc/peerage</a> |
+| Ruby | 2 | █▏ | 281 | #38 <a href="https://github.com/olabini/paipr">olabini/paipr</a> |
+| Jupyter Notebook | 2 | █▏ | 192 | #73 <a href="https://github.com/Magody/Umaplay">Magody/Umaplay</a> |
+| Objective-C | 1 | ▌ | 209 | #35 <a href="https://github.com/darwin-morocho/flutter-facebook-auth">darwin-morocho/flutter-facebook-auth</a> |
+| Vim Script | 1 | ▌ | 209 | #36 <a href="https://github.com/stsewd/fzf-checkout.vim">stsewd/fzf-checkout.vim</a> |
+| TeX | 1 | ▌ | 139 | #58 <a href="https://github.com/stsewd/ieee-pandoc-template">stsewd/ieee-pandoc-template</a> |
+| Lua | 1 | ▌ | 87 | #84 <a href="https://github.com/TheLeoP/powershell.nvim">TheLeoP/powershell.nvim</a> |
+| HTML | 1 | ▌ | 80 | #90 <a href="https://github.com/wachin/wps-office-all-mui-win-language">wachin/wps-office-all-mui-win-language</a> |
+| Makefile | 1 | ▌ | 77 | #91 <a href="https://github.com/alx741/vim_cheat_ball">alx741/vim&#95;cheat&#95;ball</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./dr-congo.md">← 🇨🇩 DR Congo</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./egypt.md">🇪🇬 Egypt →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

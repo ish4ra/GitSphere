@@ -4,41 +4,44 @@
 
 # 🇰🇲 Comoros
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/comoros.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/comoros.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 43</sub> | <a href="./developers/comoros.md">👥<br>Developers<br><sub>🟡 53</sub></a> | <a href="./contributors/comoros.md">🔥<br>Contributors<br><sub>🟡 24</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **43** | 13 Dec 2026 | <a href="../data/KM.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **43** | ★ 16 | JavaScript | 13 Dec 2026 | <a href="../data/KM.json">JSON</a> |
 
 > **Not yet re-verified.** 35 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/faustfizz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faustfizz/footup"><b>faustfizz/footup</b></a><br><sub>A Rich Featured Mini PHP MVC Framework</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/AnkidineIbrahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnkidineIbrahim/PlatfIne"><b>AnkidineIbrahim/PlatfIne</b></a><br><sub>Mon framework web open-source écrit en PHP respectant le principe modèle-vue-contrôleur et entièrement développé en pro…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/azad-YM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azad-YM/learn-go-by-tdd"><b>azad-YM/learn-go-by-tdd</b></a><br><sub>Apprendre go par tdd</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -327,6 +330,27 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>11 languages</b> — led by No language detected (22 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 22 | ████████ | 1 | #6 <a href="https://github.com/MoneyXGG/crash_v2">MoneyXGG/crash&#95;v2</a> |
+| JavaScript | 6 | ██▏ | 1 | #5 <a href="https://github.com/linkhousni/twominutes">linkhousni/twominutes</a> |
+| HTML | 5 | █▉ | 1 | #4 <a href="https://github.com/fefe269/git_test">fefe269/git&#95;test</a> |
+| PHP | 2 | ▊ | 10 | #1 <a href="https://github.com/faustfizz/footup">faustfizz/footup</a> |
+| TypeScript | 2 | ▊ | 0 | #36 <a href="https://github.com/Open-Shikomori/Open-Shikomori.github.io">Open-Shikomori/Open-Shikomori.github.io</a> |
+| C++ | 1 | ▍ | 1 | #8 <a href="https://github.com/yvssineyh269/Flutter_bottom_navigation">yvssineyh269/Flutter&#95;bottom&#95;navigation</a> |
+| Go | 1 | ▍ | 1 | #3 <a href="https://github.com/azad-YM/learn-go-by-tdd">azad-YM/learn-go-by-tdd</a> |
+| Java | 1 | ▍ | 1 | #7 <a href="https://github.com/SanyaKRY/automation-training">SanyaKRY/automation-training</a> |
+| Jupyter Notebook | 1 | ▍ | 0 | #38 <a href="https://github.com/sarredrissa-dev/procurement-anomaly-detection">sarredrissa-dev/procurement-anomaly-det…</a> |
+| Python | 1 | ▍ | 0 | #28 <a href="https://github.com/Kymhd/CS50p-projet-Gestion-des-preinscriptions-dans-un-etablissemnt-superieur">Kymhd/CS50p-projet-Gestion-des-preinscr…</a> |
+| Twig | 1 | ▍ | 0 | #27 <a href="https://github.com/Kaissanes/safarloc">Kaissanes/safarloc</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -340,7 +364,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./colombia.md">← 🇨🇴 Colombia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./cook-islands.md">🇨🇰 Cook Islands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,42 @@
 
 # 🇦🇸 American Samoa
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><a href="../american-samoa.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/american-samoa.md">Top Contributors</a></sub>
+| <a href="../american-samoa.md">⭐<br>Repositories<br><sub>🟡 67</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 29</sub> | <a href="../contributors/american-samoa.md">🔥<br>Contributors<br><sub>🟡 13</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 06 Dec 2026 | <a href="../../data/developers/AS.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **29** | 21 | 06 Dec 2026 | <a href="../../data/developers/AS.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Canonball90"><img src="https://avatars.githubusercontent.com/u/46059283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Canonball90"><b>CanonBall90</b></a><br><sub>&#64;Canonball90</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">31</td>
 <td><sub>American Samoa</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/lazzydisa"><img src="https://avatars.githubusercontent.com/u/210579037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazzydisa"><b>DiSa</b></a><br><sub>&#64;lazzydisa</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">13</td>
 <td><sub>American Samoa</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Ban-Brian"><img src="https://avatars.githubusercontent.com/u/201294812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ban-Brian"><b>Brian</b></a><br><sub>&#64;Ban-Brian</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
@@ -238,7 +241,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./algeria.md">← 🇩🇿 Algeria</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./andorra.md">🇦🇩 Andorra →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

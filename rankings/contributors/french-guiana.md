@@ -4,19 +4,22 @@
 
 # 🇬🇫 French Guiana
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><a href="../french-guiana.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/french-guiana.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../french-guiana.md">⭐<br>Repositories<br><sub>🟡 70</sub></a> | <a href="../developers/french-guiana.md">👥<br>Developers<br><sub>🟡 81</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 32</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 04 Dec 2026 | <a href="../../data/contributors/GF.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **32** | 1.8k | 04 Dec 2026 | <a href="../../data/contributors/GF.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/R3n1er"><img src="https://avatars.githubusercontent.com/u/50295577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R3n1er"><b>Alban R3nR</b></a><br><sub>&#64;R3n1er · 0 followers</sub></td>
 <td align="right"><b>551</b></td>
 <td align="right">429</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/highotutorn"><img src="https://avatars.githubusercontent.com/u/7944604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/highotutorn"><b>Dawn Alexander</b></a><br><sub>&#64;highotutorn · 4 followers</sub></td>
 <td align="right"><b>351</b></td>
 <td align="right">349</td>
@@ -42,7 +45,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Shyrka973"><img src="https://avatars.githubusercontent.com/u/5006726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shyrka973"><b>Shyrka973</b></a><br><sub>&#64;Shyrka973 · 4 followers</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">59</td>
@@ -314,6 +317,48 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Alban R3nR](https://github.com/R3n1er) <sub>&#64;R3n1er</sub> | **121** | #1 |
+| 🥈 | [Hanaasagi](https://github.com/Hanaasagi) <sub>&#64;Hanaasagi</sub> | **35** | #5 |
+| 🥉 | [Shyrka973](https://github.com/Shyrka973) <sub>&#64;Shyrka973</sub> | **16** | #3 |
+| 4 | [Enzo ATTICOT](https://github.com/Nzox973) <sub>&#64;Nzox973</sub> | **16** | #8 |
+| 5 | [Atlas-00](https://github.com/Atlas-00) <sub>&#64;Atlas-00</sub> | **8** | #6 |
+| 6 | [Carlteck](https://github.com/carlteck) <sub>&#64;carlteck</sub> | **6** | #7 |
+| 7 | [drainerw](https://github.com/drainerw) <sub>&#64;drainerw</sub> | **3** | #24 |
+| 8 | [Dawn Alexander](https://github.com/highotutorn) <sub>&#64;highotutorn</sub> | **2** | #2 |
+| 9 | [Alix](https://github.com/alixdet) <sub>&#64;alixdet</sub> | **2** | #27 |
+| 10 | [Pierre Lacombe](https://github.com/portonaute) <sub>&#64;portonaute</sub> | **1** | #12 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Hanaasagi](https://github.com/Hanaasagi) <sub>&#64;Hanaasagi</sub> | **3** | #5 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Shyrka973](https://github.com/Shyrka973) <sub>&#64;Shyrka973</sub> | **60** | #3 |
+| 🥈 | [Atlas-00](https://github.com/Atlas-00) <sub>&#64;Atlas-00</sub> | **8** | #6 |
+| 🥉 | [Frédéric Guiose](https://github.com/fredericguiose) <sub>&#64;fredericguiose</sub> | **1** | #4 |
+| 4 | [Hanaasagi](https://github.com/Hanaasagi) <sub>&#64;Hanaasagi</sub> | **1** | #5 |
+| 5 | [ItzCapy](https://github.com/Itz-Capy) <sub>&#64;Itz-Capy</sub> | **1** | #19 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -326,7 +371,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./france.md">← 🇫🇷 France</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./french-polynesia.md">🇵🇫 French Polynesia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

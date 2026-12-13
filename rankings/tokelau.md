@@ -4,41 +4,44 @@
 
 # 🇹🇰 Tokelau
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/tokelau.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/tokelau.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 10</sub> | <a href="./developers/tokelau.md">👥<br>Developers<br><sub>🟢 13</sub></a> | <a href="./contributors/tokelau.md">🔥<br>Contributors<br><sub>🟢 4</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **10** | 12 Dec 2026 | <a href="../data/TK.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **10** | ★ 80 | HTML | 12 Dec 2026 | <a href="../data/TK.json">JSON</a> |
 
 > **Not yet re-verified.** 8 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/duboviy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duboviy/minicache"><b>duboviy/minicache</b></a><br><sub>:package: Python memory caching utilities</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/DaczoDenes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DaczoDenes/uStupid"><b>DaczoDenes/uStupid</b></a><br><sub>Yes. Here We answer yur big big queton: that are you stupid?. so what are you waiting wor? use the cupon cod: sex, and…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/awise-dorensbach.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awise-dorensbach/awise-paulo"><b>awise-dorensbach/awise-paulo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -96,6 +99,20 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>4 languages</b> — led by No language detected (7 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 7 | ████████ | 0 | #3 <a href="https://github.com/awise-dorensbach/awise-paulo">awise-dorensbach/awise-paulo</a> |
+| Python | 1 | █▏ | 79 | #1 <a href="https://github.com/duboviy/minicache">duboviy/minicache</a> |
+| HTML | 1 | █▏ | 1 | #2 <a href="https://github.com/DaczoDenes/uStupid">DaczoDenes/uStupid</a> |
+| JavaScript | 1 | █▏ | 0 | #10 <a href="https://github.com/spot-work/reverse-geocoding-tiles">spot-work/reverse-geocoding-tiles</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -109,7 +126,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./togo.md">← 🇹🇬 Togo</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./tonga.md">🇹🇴 Tonga →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

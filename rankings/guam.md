@@ -4,41 +4,44 @@
 
 # 🇬🇺 Guam
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/guam.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/guam.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/guam.md">👥<br>Developers<br><sub>🟡 183</sub></a> | <a href="./contributors/guam.md">🔥<br>Contributors<br><sub>🟡 35</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/GU.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 62 | HTML | 13 Dec 2026 | <a href="../data/GU.json">JSON</a> |
 
 > **Not yet re-verified.** 75 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/ThaumX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThaumX/Accidental-Woman-Public"><b>ThaumX/Accidental-Woman-Public</b></a><br><sub>A text-based adult game.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Disav0wed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Disav0wed/BuildVariantMapsDemo"><b>Disav0wed/BuildVariantMapsDemo</b></a><br><sub>Implementation of Huawei &amp; Google Maps on single codebase by using build variants.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/jasonsalas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasonsalas/TrendingTimeForAndroidWear"><b>jasonsalas/TrendingTimeForAndroidWear</b></a><br><sub>An Android Wear watch face displaying the latest Twitter trending topics - right on your wrist!</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
@@ -726,6 +729,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by No language detected (47 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 47 | ████████ | 7 | #8 <a href="https://github.com/chichiyacompany/GodsWar-Cheats">chichiyacompany/GodsWar-Cheats</a> |
+| HTML | 10 | █▊ | 2 | #18 <a href="https://github.com/eavguam/eavguam.github.io">eavguam/eavguam.github.io</a> |
+| JavaScript | 7 | █▎ | 1 | #20 <a href="https://github.com/Guam-Hydrologic-Survey/well-nitrates-app">Guam-Hydrologic-Survey/well-nitrates-app</a> |
+| Python | 6 | █ | 6 | #6 <a href="https://github.com/xiaden/nomarr">xiaden/nomarr</a> |
+| Java | 5 | ▉ | 7 | #3 <a href="https://github.com/jasonsalas/TrendingTimeForAndroidWear">jasonsalas/TrendingTimeForAndroidWear</a> |
+| CSS | 5 | ▉ | 2 | #7 <a href="https://github.com/cshellz/brain-party">cshellz/brain-party</a> |
+| TypeScript | 3 | ▌ | 13 | #1 <a href="https://github.com/ThaumX/Accidental-Woman-Public">ThaumX/Accidental-Woman-Public</a> |
+| Jupyter Notebook | 2 | ▍ | 4 | #4 <a href="https://github.com/mandoiwanaga/codewars_unfollow_allies">mandoiwanaga/codewars&#95;unfollow&#95;allies</a> |
+| Ruby | 2 | ▍ | 2 | #12 <a href="https://github.com/guamencja/wakacje">guamencja/wakacje</a> |
+| Svelte | 2 | ▍ | 0 | #57 <a href="https://github.com/jasperdanan/CMSaasStarterTest">jasperdanan/CMSaasStarterTest</a> |
+| Kotlin | 1 | ▏ | 8 | #2 <a href="https://github.com/Disav0wed/BuildVariantMapsDemo">Disav0wed/BuildVariantMapsDemo</a> |
+| Game Maker Language | 1 | ▏ | 4 | #5 <a href="https://github.com/ChairGTables/SuperLedgehop">ChairGTables/SuperLedgehop</a> |
+| GLSL | 1 | ▏ | 2 | #9 <a href="https://github.com/Chovin/VEDA-Notes">Chovin/VEDA-Notes</a> |
+| MATLAB | 1 | ▏ | 2 | #11 <a href="https://github.com/GregoryRHart/Population_Dynamics">GregoryRHart/Population&#95;Dynamics</a> |
+| Assembly | 1 | ▏ | 1 | #21 <a href="https://github.com/laluis1/Bootsector-programs">laluis1/Bootsector-programs</a> |
+| Dockerfile | 1 | ▏ | 1 | #19 <a href="https://github.com/Ghostride-cpu/Kibutsuji-muzan-">Ghostride-cpu/Kibutsuji-muzan-</a> |
+| C# | 1 | ▏ | 0 | #92 <a href="https://github.com/StoneyTi/swp_26_28_aWI">StoneyTi/swp&#95;26&#95;28&#95;aWI</a> |
+| C++ | 1 | ▏ | 0 | #31 <a href="https://github.com/alliahdavid/writing-and-reading-student-records">alliahdavid/writing-and-reading-student…</a> |
+| R | 1 | ▏ | 0 | #55 <a href="https://github.com/IslandEvolutionLab/PoritesMassivesMarianas">IslandEvolutionLab/PoritesMassivesMaria…</a> |
+| Shell | 1 | ▏ | 0 | #64 <a href="https://github.com/jsamalei/scripts">jsamalei/scripts</a> |
+| Swift | 1 | ▏ | 0 | #90 <a href="https://github.com/Shimizu-Technology/hafa-remote">Shimizu-Technology/hafa-remote</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +773,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇰🇮 <a href="./kiribati.md">Kiribati</a> · 🇲🇭 <a href="./marshall-islands.md">Marshall Islands</a> · 🇫🇲 <a href="./micronesia.md">Micronesia</a> · 🇳🇷 <a href="./nauru.md">Nauru</a> · 🇲🇵 <a href="./northern-mariana-islands.md">Northern Mariana Islands</a> · 🇵🇼 <a href="./palau.md">Palau</a> · 🇺🇲 <a href="./u-s-outlying-islands.md">U.S. Outlying Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./guadeloupe.md">← 🇬🇵 Guadeloupe</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./guatemala.md">🇬🇹 Guatemala →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

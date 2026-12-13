@@ -4,39 +4,42 @@
 
 # 🇸🇮 Slovenia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/slovenia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/slovenia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br>Developers<br><sub>🟡 737</sub></a> | <a href="./contributors/slovenia.md">🔥<br>Contributors<br><sub>🟡 119</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/SI.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 209k | Python | 10 Dec 2026 | <a href="../data/SI.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Niko1221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Niko1221/Strata"><b>Niko1221/Strata</b></a><br><sub>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports a…</sub></td>
 <td align="right"><b>61,719</b></td>
 <td align="right">7,035</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/gto76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gto76/python-cheatsheet"><b>gto76/python-cheatsheet</b></a><br><sub>Comprehensive Python Cheatsheet</sub></td>
 <td align="right"><b>39,098</b></td>
 <td align="right">6,691</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/decaporg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decaporg/decap-cms"><b>decaporg/decap-cms</b></a><br><sub>A Git-based CMS for static site generators (formerly Netlify CMS)</sub></td>
 <td align="right"><b>19,514</b></td>
 <td align="right">3,145</td>
@@ -724,6 +727,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by Python (21 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 21 | ████████ | 48k | #2 <a href="https://github.com/gto76/python-cheatsheet">gto76/python-cheatsheet</a> |
+| JavaScript | 15 | █████▊ | 42k | #3 <a href="https://github.com/decaporg/decap-cms">decaporg/decap-cms</a> |
+| C | 8 | ███ | 6.7k | #12 <a href="https://github.com/CANopenNode/CANopenNode">CANopenNode/CANopenNode</a> |
+| TypeScript | 7 | ██▋ | 9.3k | #8 <a href="https://github.com/maticzav/graphql-shield">maticzav/graphql-shield</a> |
+| Go | 6 | ██▎ | 2.2k | #37 <a href="https://github.com/refaktor/rye">refaktor/rye</a> |
+| Objective-C | 5 | █▉ | 7.2k | #7 <a href="https://github.com/tomaz/appledoc">tomaz/appledoc</a> |
+| Shell | 5 | █▉ | 2.4k | #30 <a href="https://github.com/bokysan/docker-postfix">bokysan/docker-postfix</a> |
+| C++ | 4 | █▌ | 63k | #1 <a href="https://github.com/Niko1221/Strata">Niko1221/Strata</a> |
+| No language detected | 4 | █▌ | 5.6k | #6 <a href="https://github.com/AndrewStetsenko/tech-jobs-with-relocation">AndrewStetsenko/tech-jobs-with-relocati…</a> |
+| C# | 4 | █▌ | 2.4k | #24 <a href="https://github.com/rdvojmoc/DinkToPdf">rdvojmoc/DinkToPdf</a> |
+| Swift | 3 | █▏ | 5.6k | #5 <a href="https://github.com/buresdv/Cork">buresdv/Cork</a> |
+| SCSS | 3 | █▏ | 4.8k | #10 <a href="https://github.com/matejlatin/Gutenberg">matejlatin/Gutenberg</a> |
+| Java | 3 | █▏ | 1.6k | #32 <a href="https://github.com/blazsolar/FlowLayout">blazsolar/FlowLayout</a> |
+| OCaml | 2 | ▊ | 1.9k | #18 <a href="https://github.com/andrejbauer/plzoo">andrejbauer/plzoo</a> |
+| Erlang | 1 | ▍ | 1.9k | #16 <a href="https://github.com/biokoda/actordb">biokoda/actordb</a> |
+| Kotlin | 1 | ▍ | 873 | #28 <a href="https://github.com/Blarc/ai-commits-intellij-plugin">Blarc/ai-commits-intellij-plugin</a> |
+| Cuda | 1 | ▍ | 729 | #34 <a href="https://github.com/jzbontar/mc-cnn">jzbontar/mc-cnn</a> |
+| CoffeeScript | 1 | ▍ | 712 | #38 <a href="https://github.com/alekseykulikov/backbone-offline">alekseykulikov/backbone-offline</a> |
+| Pascal | 1 | ▍ | 515 | #49 <a href="https://github.com/gabr42/OmniThreadLibrary">gabr42/OmniThreadLibrary</a> |
+| TeX | 1 | ▍ | 317 | #65 <a href="https://github.com/andrejbauer/homotopy-type-theory-course">andrejbauer/homotopy-type-theory-course</a> |
+| Nix | 1 | ▍ | 295 | #71 <a href="https://github.com/xtruder/kubenix">xtruder/kubenix</a> |
+| Vim Script | 1 | ▍ | 236 | #91 <a href="https://github.com/cufarvid/lazy-idea">cufarvid/lazy-idea</a> |
+| HTML | 1 | ▍ | 232 | #94 <a href="https://github.com/litera/jquery-scrollintoview">litera/jquery-scrollintoview</a> |
+| Dart | 1 | ▍ | 229 | #98 <a href="https://github.com/zbejas/portarius">zbejas/portarius</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +773,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./slovakia.md">← 🇸🇰 Slovakia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./solomon-islands.md">🇸🇧 Solomon Islands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,42 @@
 
 # 🇭🇷 Croatia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/croatia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/croatia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br>Developers<br><sub>🟡 986</sub></a> | <a href="./contributors/croatia.md">🔥<br>Contributors<br><sub>🟡 153</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/HR.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 191k | JavaScript | 10 Dec 2026 | <a href="../data/HR.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/maltrail"><b>stamparm/maltrail</b></a><br><sub>Malicious traffic detection system</sub></td>
 <td align="right"><b>8,689</b></td>
 <td align="right">1,276</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_3D_developer_portfolio"><b>adrianhajdin/project&#95;3D&#95;developer&#95;portfolio</b></a><br><sub>The most impressive websites in the world use 3D graphics and animations to bring their content to life. Learn how to b…</sub></td>
 <td align="right"><b>7,144</b></td>
 <td align="right">1,692</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/ivpusic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpusic/react-native-image-crop-picker"><b>ivpusic/react-native-image-crop-picker</b></a><br><sub>iOS/Android image picker with support for camera, video, configurable compression, multiple images and cropping</sub></td>
 <td align="right"><b>6,344</b></td>
 <td align="right">1,608</td>
@@ -724,6 +727,35 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>19 languages</b> — led by JavaScript (42 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 42 | ████████ | 81k | #2 <a href="https://github.com/adrianhajdin/project_3D_developer_portfolio">adrianhajdin/project&#95;3D&#95;developer&#95;portf…</a> |
+| TypeScript | 17 | ███▎ | 28k | #10 <a href="https://github.com/adrianhajdin/portfolio">adrianhajdin/portfolio</a> |
+| Python | 10 | █▉ | 21k | #1 <a href="https://github.com/stamparm/maltrail">stamparm/maltrail</a> |
+| PHP | 4 | ▊ | 6.3k | #16 <a href="https://github.com/teamtnt/tntsearch">teamtnt/tntsearch</a> |
+| HTML | 3 | ▋ | 13k | #5 <a href="https://github.com/nibzard/awesome-agentic-patterns">nibzard/awesome-agentic-patterns</a> |
+| Java | 3 | ▋ | 4.6k | #25 <a href="https://github.com/dmilicic/Android-Clean-Boilerplate">dmilicic/Android-Clean-Boilerplate</a> |
+| Go | 3 | ▋ | 4.0k | #37 <a href="https://github.com/PentestPad/subzy">PentestPad/subzy</a> |
+| Swift | 3 | ▋ | 3.7k | #50 <a href="https://github.com/nmdias/DefaultsKit">nmdias/DefaultsKit</a> |
+| Elixir | 3 | ▋ | 3.0k | #78 <a href="https://github.com/sasa1977/elixir-in-action">sasa1977/elixir-in-action</a> |
+| No language detected | 2 | ▍ | 3.9k | #21 <a href="https://github.com/stamparm/ipsum">stamparm/ipsum</a> |
+| C++ | 2 | ▍ | 1.9k | #81 <a href="https://github.com/shanteacontrols/OpenDeck">shanteacontrols/OpenDeck</a> |
+| Objective-C | 1 | ▎ | 6.3k | #3 <a href="https://github.com/ivpusic/react-native-image-crop-picker">ivpusic/react-native-image-crop-picker</a> |
+| CSS | 1 | ▎ | 3.8k | #9 <a href="https://github.com/adrianhajdin/project_modern_ui_ux_gpt3">adrianhajdin/project&#95;modern&#95;ui&#95;ux&#95;gpt3</a> |
+| C# | 1 | ▎ | 3.5k | #12 <a href="https://github.com/Megabit/Blazorise">Megabit/Blazorise</a> |
+| Perl | 1 | ▎ | 1.8k | #34 <a href="https://github.com/kost/dvcs-ripper">kost/dvcs-ripper</a> |
+| Rust | 1 | ▎ | 1.6k | #39 <a href="https://github.com/hudikhq/hoodik">hudikhq/hoodik</a> |
+| VBA | 1 | ▎ | 1.4k | #51 <a href="https://github.com/ivankokan/Excel2LaTeX">ivankokan/Excel2LaTeX</a> |
+| C | 1 | ▎ | 876 | #90 <a href="https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo">loboris/MicroPython&#95;ESP32&#95;psRAM&#95;LoBo</a> |
+| Vue | 1 | ▎ | 804 | #96 <a href="https://github.com/ditdot-dev/vue-flow-form">ditdot-dev/vue-flow-form</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +768,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./cote-d-ivoire.md">← 🇨🇮 Côte d&#39;Ivoire</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./cuba.md">🇨🇺 Cuba →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

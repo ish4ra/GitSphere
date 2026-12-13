@@ -4,41 +4,44 @@
 
 # 🇱🇸 Lesotho
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/lesotho.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/lesotho.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/lesotho.md">👥<br>Developers<br><sub>🟡 566</sub></a> | <a href="./contributors/lesotho.md">🔥<br>Contributors<br><sub>🟡 108</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LS.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 554 | Python | 10 Dec 2026 | <a href="../data/LS.json">JSON</a> |
 
 > **Not yet re-verified.** 2 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/tshakalekholoane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tshakalekholoane/bat"><b>tshakalekholoane/bat</b></a><br><sub>Battery management utility for Linux laptops.</sub></td>
 <td align="right"><b>378</b></td>
 <td align="right">29</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/ramoletane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramoletane/real_estate"><b>ramoletane/real&#95;estate</b></a><br><sub>ERPNext Real Estate Property Management System module</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/letele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/letele/playing-cards"><b>letele/playing-cards</b></a><br><sub>SVG playing cards</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
@@ -726,6 +729,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by No language detected (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 23 | ████████ | 26 | #9 <a href="https://github.com/KaaraOpCode/Health-Outpatient-Records">KaaraOpCode/Health-Outpatient-Records</a> |
+| Python | 12 | ████▏ | 45 | #2 <a href="https://github.com/ramoletane/real_estate">ramoletane/real&#95;estate</a> |
+| JavaScript | 11 | ███▉ | 19 | #3 <a href="https://github.com/letele/playing-cards">letele/playing-cards</a> |
+| TypeScript | 7 | ██▍ | 13 | #5 <a href="https://github.com/ntholi/fivedays-prototype">ntholi/fivedays-prototype</a> |
+| PHP | 7 | ██▍ | 10 | #12 <a href="https://github.com/AtomLaw/booking">AtomLaw/booking</a> |
+| HTML | 7 | ██▍ | 7 | #29 <a href="https://github.com/goldenkat213/healthcare-chatbot-using-python">goldenkat213/healthcare-chatbot-using-p…</a> |
+| Java | 6 | ██▏ | 7 | #21 <a href="https://github.com/LehlohonoloMoketa/spring-boot-keycloak-oidc-demo">LehlohonoloMoketa/spring-boot-keycloak-…</a> |
+| CSS | 4 | █▍ | 5 | #17 <a href="https://github.com/amohelangthoabala/LesBackEnd">amohelangthoabala/LesBackEnd</a> |
+| C# | 4 | █▍ | 4 | #39 <a href="https://github.com/ElliotTweba/profile-ui">ElliotTweba/profile-ui</a> |
+| Jupyter Notebook | 3 | █ | 7 | #6 <a href="https://github.com/LomNtetha/fraudDetection">LomNtetha/fraudDetection</a> |
+| Go | 2 | ▊ | 385 | #1 <a href="https://github.com/tshakalekholoane/bat">tshakalekholoane/bat</a> |
+| Dart | 2 | ▊ | 6 | #11 <a href="https://github.com/KNkoe/Tourist-personal-assistant-app">KNkoe/Tourist-personal-assistant-app</a> |
+| C++ | 2 | ▊ | 3 | #20 <a href="https://github.com/Katleho-Ernest-Borotho/cs3520-ai-processor">Katleho-Ernest-Borotho/cs3520-ai-proces…</a> |
+| Shell | 2 | ▊ | 2 | #50 <a href="https://github.com/KuenaMahase/iomete-mac-vmware-single-node-lab">KuenaMahase/iomete-mac-vmware-single-no…</a> |
+| Swift | 1 | ▍ | 4 | #8 <a href="https://github.com/mohaumpoti/swift-blurred-background-modal-view">mohaumpoti/swift-blurred-background-mod…</a> |
+| Assembly | 1 | ▍ | 2 | #14 <a href="https://github.com/khobatha/CS3520">khobatha/CS3520</a> |
+| Makefile | 1 | ▍ | 2 | #25 <a href="https://github.com/wydmav/Common-Rust-Vulnerabilities-Scanner">wydmav/Common-Rust-Vulnerabilities-Scan…</a> |
+| R | 1 | ▍ | 2 | #23 <a href="https://github.com/ocaes/Lesotho-Ornithological-App">ocaes/Lesotho-Ornithological-App</a> |
+| Rust | 1 | ▍ | 2 | #26 <a href="https://github.com/zerocostaiway/Sociochain-blockchain-network">zerocostaiway/Sociochain-blockchain-net…</a> |
+| Batchfile | 1 | ▍ | 1 | #97 <a href="https://github.com/UTIIKMI/BluePriar_Forensics">UTIIKMI/BluePriar&#95;Forensics</a> |
+| Dockerfile | 1 | ▍ | 1 | #27 <a href="https://github.com/eRegister/bahmni_docker_base">eRegister/bahmni&#95;docker&#95;base</a> |
+| Vue | 1 | ▍ | 1 | #75 <a href="https://github.com/napo-marou/practical-exercise">napo-marou/practical-exercise</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +774,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Africa:</b> 🇧🇼 <a href="./botswana.md">Botswana</a> · 🇸🇿 <a href="./eswatini.md">Eswatini</a> · 🇳🇦 <a href="./namibia.md">Namibia</a> · 🇿🇦 <a href="./south-africa.md">South Africa</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./lebanon.md">← 🇱🇧 Lebanon</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./liberia.md">🇱🇷 Liberia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

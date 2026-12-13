@@ -4,39 +4,42 @@
 
 # 🇹🇼 Taiwan
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/taiwan.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/taiwan.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/taiwan.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/taiwan.md">🔥<br>Contributors<br><sub>🟡 145</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/TW.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 863k | Python | 10 Dec 2026 | <a href="../data/TW.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/vinta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinta/awesome-python"><b>vinta/awesome-python</b></a><br><sub>The definitive list that answers &quot;I want to do X in Python, which tool should I use?&quot;</sub></td>
 <td align="right"><b>339,729</b></td>
 <td align="right">29,224</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/topjohnwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/topjohnwu/Magisk"><b>topjohnwu/Magisk</b></a><br><sub>The Magic Mask for Android</sub></td>
 <td align="right"><b>64,743</b></td>
 <td align="right">19,796</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/yorukot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yorukot/superfile"><b>yorukot/superfile</b></a><br><sub>Pretty fancy and modern terminal file manager</sub></td>
 <td align="right"><b>24,235</b></td>
 <td align="right">809</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by Python (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 16 | ████████ | 411k | #1 <a href="https://github.com/vinta/awesome-python">vinta/awesome-python</a> |
+| JavaScript | 15 | ███████▌ | 64k | #10 <a href="https://github.com/jhen0409/react-native-debugger">jhen0409/react-native-debugger</a> |
+| No language detected | 13 | ██████▌ | 70k | #4 <a href="https://github.com/chentsulin/awesome-graphql">chentsulin/awesome-graphql</a> |
+| TypeScript | 11 | █████▌ | 45k | #6 <a href="https://github.com/ikatyang/emoji-cheat-sheet">ikatyang/emoji-cheat-sheet</a> |
+| Go | 9 | ████▌ | 73k | #3 <a href="https://github.com/yorukot/superfile">yorukot/superfile</a> |
+| Kotlin | 5 | ██▌ | 78k | #2 <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
+| C++ | 4 | ██ | 11k | #50 <a href="https://github.com/guillaumechereau/goxel">guillaumechereau/goxel</a> |
+| Java | 3 | █▌ | 21k | #8 <a href="https://github.com/FongMi/TV">FongMi/TV</a> |
+| Shell | 3 | █▌ | 19k | #13 <a href="https://github.com/hoochanlon/fq-book">hoochanlon/fq-book</a> |
+| Jupyter Notebook | 3 | █▌ | 15k | #11 <a href="https://github.com/hoochanlon/hamuleite">hoochanlon/hamuleite</a> |
+| Rust | 3 | █▌ | 9.5k | #37 <a href="https://github.com/fcwu/deskduet">fcwu/deskduet</a> |
+| Ruby | 3 | █▌ | 8.2k | #56 <a href="https://github.com/w181496/Web-CTF-Cheatsheet">w181496/Web-CTF-Cheatsheet</a> |
+| PHP | 2 | █ | 6.9k | #40 <a href="https://github.com/swooletw/laravel-swoole">swooletw/laravel-swoole</a> |
+| HTML | 2 | █ | 6.4k | #32 <a href="https://github.com/doggy8088/Learn-Git-in-30-days">doggy8088/Learn-Git-in-30-days</a> |
+| Swift | 2 | █ | 4.7k | #65 <a href="https://github.com/hoochanlon/Free-NTFS-for-Mac">hoochanlon/Free-NTFS-for-Mac</a> |
+| Objective-C | 1 | ▌ | 4.6k | #31 <a href="https://github.com/chiahsien/CHTCollectionViewWaterfallLayout">chiahsien/CHTCollectionViewWaterfallLay…</a> |
+| Elixir | 1 | ▌ | 4.4k | #33 <a href="https://github.com/christopheradams/elixir_style_guide">christopheradams/elixir&#95;style&#95;guide</a> |
+| CSS | 1 | ▌ | 3.6k | #46 <a href="https://github.com/liangjingkanji/DrakeTyporaTheme">liangjingkanji/DrakeTyporaTheme</a> |
+| C# | 1 | ▌ | 3.4k | #49 <a href="https://github.com/lin-ycv/EverythingPowerToys">lin-ycv/EverythingPowerToys</a> |
+| Smali | 1 | ▌ | 3.2k | #53 <a href="https://github.com/LittleSurvival/copymanga-copy20">LittleSurvival/copymanga-copy20</a> |
+| C | 1 | ▌ | 2.0k | #85 <a href="https://github.com/luc-github/ESP3D">luc-github/ESP3D</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Asia:</b> 🇨🇳 <a href="./china.md">China</a> · 🇭🇰 <a href="./hong-kong.md">Hong Kong</a> · 🇯🇵 <a href="./japan.md">Japan</a> · 🇲🇴 <a href="./macao.md">Macao</a> · 🇲🇳 <a href="./mongolia.md">Mongolia</a> · 🇰🇵 <a href="./north-korea.md">North Korea</a> · 🇰🇷 <a href="./south-korea.md">South Korea</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./syria.md">← 🇸🇾 Syria</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./tajikistan.md">🇹🇯 Tajikistan →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

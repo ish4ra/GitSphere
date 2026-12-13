@@ -4,41 +4,44 @@
 
 # 🇩🇲 Dominica
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/dominica.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/dominica.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 63</sub> | <a href="./developers/dominica.md">👥<br>Developers<br><sub>🟢 91</sub></a> | <a href="./contributors/dominica.md">🔥<br>Contributors<br><sub>🟢 38</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **63** | 13 Dec 2026 | <a href="../data/DM.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **63** | ★ 61 | HTML | 13 Dec 2026 | <a href="../data/DM.json">JSON</a> |
 
 > **Not yet re-verified.** 45 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/bigmountainideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigmountainideas/socializr"><b>bigmountainideas/socializr</b></a><br><sub>Realtime library for streaming data from social network apis.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Clatasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clatasha/Clatasha-HUD"><b>Clatasha/Clatasha-HUD</b></a><br><sub>Clatasha HUD is a OBS Studio Plugin that Creates a Status indication HUD that only you can see while streaming or recor…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/AdrielMinyety.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrielMinyety/Login-PHP-MySQL"><b>AdrielMinyety/Login-PHP-MySQL</b></a><br><sub>Mini sistema de gestión de usuario: iniciar sesión, cerrar sesión y registrar.// user manage system: login, logout and…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
@@ -467,6 +470,33 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>17 languages</b> — led by No language detected (25 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 25 | ████████ | 8 | #6 <a href="https://github.com/lazarusvc/vouchcast_mvc5">lazarusvc/vouchcast&#95;mvc5</a> |
+| JavaScript | 6 | █▉ | 17 | #1 <a href="https://github.com/bigmountainideas/socializr">bigmountainideas/socializr</a> |
+| Python | 6 | █▉ | 8 | #4 <a href="https://github.com/xeno3dev/atlas">xeno3dev/atlas</a> |
+| HTML | 6 | █▉ | 2 | #11 <a href="https://github.com/CodeAriCos28/MCL_FINANZA">CodeAriCos28/MCL&#95;FINANZA</a> |
+| TypeScript | 4 | █▎ | 5 | #5 <a href="https://github.com/jaimonorle/formBuilder-ConditionalLogic">jaimonorle/formBuilder-ConditionalLogic</a> |
+| C# | 3 | █ | 0 | #29 <a href="https://github.com/DeanKayodeVidal/TypesOfVessels">DeanKayodeVidal/TypesOfVessels</a> |
+| PHP | 2 | ▋ | 9 | #3 <a href="https://github.com/AdrielMinyety/Login-PHP-MySQL">AdrielMinyety/Login-PHP-MySQL</a> |
+| C++ | 2 | ▋ | 8 | #2 <a href="https://github.com/Clatasha/Clatasha-HUD">Clatasha/Clatasha-HUD</a> |
+| Java | 1 | ▍ | 3 | #8 <a href="https://github.com/Zormat/Final_diplomado">Zormat/Final&#95;diplomado</a> |
+| Papyrus | 1 | ▍ | 1 | #14 <a href="https://github.com/enegetest/PSeInt-College">enegetest/PSeInt-College</a> |
+| CSS | 1 | ▍ | 0 | #53 <a href="https://github.com/Nexxus-LMT/Yuno-Black-RC-Theme">Nexxus-LMT/Yuno-Black-RC-Theme</a> |
+| Go | 1 | ▍ | 0 | #31 <a href="https://github.com/dpnmw/sysaru-push">dpnmw/sysaru-push</a> |
+| Jupyter Notebook | 1 | ▍ | 0 | #42 <a href="https://github.com/jaheemprevost/ibm-applied-datascience-capstone">jaheemprevost/ibm-applied-datascience-c…</a> |
+| R | 1 | ▍ | 0 | #19 <a href="https://github.com/sh-a-a/GettingAndCleaningDataProject">sh-a-a/GettingAndCleaningDataProject</a> |
+| Ruby | 1 | ▍ | 0 | #36 <a href="https://github.com/esocumarez/alpha_blog">esocumarez/alpha&#95;blog</a> |
+| SCSS | 1 | ▍ | 0 | #56 <a href="https://github.com/Ph03nix-T3ars/lively-fox">Ph03nix-T3ars/lively-fox</a> |
+| Shell | 1 | ▍ | 0 | #34 <a href="https://github.com/Emmanuel767-byte/github-final-project">Emmanuel767-byte/github-final-project</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -480,7 +510,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./djibouti.md">← 🇩🇯 Djibouti</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./dominican-republic.md">🇩🇴 Dominican Republic →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

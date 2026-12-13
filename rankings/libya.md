@@ -4,39 +4,42 @@
 
 # 🇱🇾 Libya
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/libya.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/libya.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/libya.md">👥<br>Developers<br><sub>🟡 510</sub></a> | <a href="./contributors/libya.md">🔥<br>Contributors<br><sub>🟡 129</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LY.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 2.9k | Python | 10 Dec 2026 | <a href="../data/LY.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/mohn93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohn93/AdvancedPageControl"><b>mohn93/AdvancedPageControl</b></a><br><sub>A simple yet powerful animated page control indicator for iOS.</sub></td>
 <td align="right"><b>666</b></td>
 <td align="right">78</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/tahaak67.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tahaak67/Farhan"><b>tahaak67/Farhan</b></a><br><sub>An Android app to help you with phone addiction.</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">9</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/absholi7ly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absholi7ly/POC-CVE-2025-24813"><b>absholi7ly/POC-CVE-2025-24813</b></a><br><sub>his repository contains an automated Proof of Concept (PoC) script for exploiting &#42;&#42;CVE-2025-24813&#42;&#42;, a Remote Code Exe…</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">42</td>
@@ -724,6 +727,42 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>26 languages</b> — led by Python (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 18 | ████████ | 493 | #3 <a href="https://github.com/absholi7ly/POC-CVE-2025-24813">absholi7ly/POC-CVE-2025-24813</a> |
+| PHP | 11 | ████▉ | 131 | #20 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
+| Dart | 10 | ████▌ | 86 | #29 <a href="https://github.com/Flutter-Libya/Full_Functional_Chess_Game">Flutter-Libya/Full&#95;Functional&#95;Chess&#95;Game</a> |
+| No language detected | 9 | ████ | 120 | #18 <a href="https://github.com/3sluz/taraddud">3sluz/taraddud</a> |
+| TypeScript | 7 | ███▏ | 140 | #12 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
+| C# | 6 | ██▋ | 106 | #7 <a href="https://github.com/omsharp/BetterComments">omsharp/BetterComments</a> |
+| Kotlin | 5 | ██▎ | 451 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
+| HTML | 5 | ██▎ | 125 | #8 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
+| C++ | 5 | ██▎ | 44 | #30 <a href="https://github.com/FaisalFaraj/screentasia">FaisalFaraj/screentasia</a> |
+| Shell | 3 | █▍ | 166 | #4 <a href="https://github.com/qw46478/BlackHacker">qw46478/BlackHacker</a> |
+| CSS | 3 | █▍ | 20 | #43 <a href="https://github.com/CODE-NAME-IN-B/FRP_MOBILE">CODE-NAME-IN-B/FRP&#95;MOBILE</a> |
+| Rust | 2 | ▉ | 67 | #11 <a href="https://github.com/almontasser/crust">almontasser/crust</a> |
+| JavaScript | 2 | ▉ | 63 | #13 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |
+| Jupyter Notebook | 2 | ▉ | 17 | #42 <a href="https://github.com/rema17/Python-For-Petroleum-Engineering">rema17/Python-For-Petroleum-Engineering</a> |
+| Swift | 1 | ▌ | 666 | #1 <a href="https://github.com/mohn93/AdvancedPageControl">mohn93/AdvancedPageControl</a> |
+| GLSL | 1 | ▌ | 63 | #10 <a href="https://github.com/IMYdev/OpenFPS">IMYdev/OpenFPS</a> |
+| Go | 1 | ▌ | 46 | #15 <a href="https://github.com/iskaa02/qalam">iskaa02/qalam</a> |
+| Batchfile | 1 | ▌ | 17 | #31 <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker">K4PS3/ps4-dlc-unlocker-maker</a> |
+| MQL4 | 1 | ▌ | 14 | #34 <a href="https://github.com/ehabyahia/MT4-Martingale-Bot-With-Reinforcement-Learning">ehabyahia/MT4-Martingale-Bot-With-Reinf…</a> |
+| Vue | 1 | ▌ | 7 | #67 <a href="https://github.com/Mo7ammedXD/Tigerbeetle-studio">Mo7ammedXD/Tigerbeetle-studio</a> |
+| MQL5 | 1 | ▌ | 6 | #68 <a href="https://github.com/ahmedrhuma/LediaEA_Assistant">ahmedrhuma/LediaEA&#95;Assistant</a> |
+| Objective-C | 1 | ▌ | 6 | #69 <a href="https://github.com/AldeabAhmed/Filza-27">AldeabAhmed/Filza-27</a> |
+| Java | 1 | ▌ | 5 | #82 <a href="https://github.com/salememd/AR-Engine">salememd/AR-Engine</a> |
+| MATLAB | 1 | ▌ | 5 | #80 <a href="https://github.com/gomanajah/Emotion-Estimation-From-Facial-Images">gomanajah/Emotion-Estimation-From-Facia…</a> |
+| C | 1 | ▌ | 4 | #92 <a href="https://github.com/ahmedalkabir/GigaWiFiSolver">ahmedalkabir/GigaWiFiSolver</a> |
+| Visual Basic .NET | 1 | ▌ | 4 | #91 <a href="https://github.com/moneermasoud/Lord_Of_War_Mailer">moneermasoud/Lord&#95;Of&#95;War&#95;Mailer</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +775,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Africa:</b> 🇩🇿 <a href="./algeria.md">Algeria</a> · 🇪🇬 <a href="./egypt.md">Egypt</a> · 🇲🇦 <a href="./morocco.md">Morocco</a> · 🇸🇩 <a href="./sudan.md">Sudan</a> · 🇹🇳 <a href="./tunisia.md">Tunisia</a> · 🇪🇭 <a href="./western-sahara.md">Western Sahara</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./liberia.md">← 🇱🇷 Liberia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./liechtenstein.md">🇱🇮 Liechtenstein →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

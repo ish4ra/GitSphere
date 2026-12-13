@@ -4,41 +4,44 @@
 
 # 🇧🇳 Brunei
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/brunei.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/brunei.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/brunei.md">👥<br>Developers<br><sub>🟡 350</sub></a> | <a href="./contributors/brunei.md">🔥<br>Contributors<br><sub>🟡 82</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/BN.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 366 | JavaScript | 11 Dec 2026 | <a href="../data/BN.json">JSON</a> |
 
 > **Not yet re-verified.** 37 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/ailabspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ailabspace/drl-based-mapless-crowd-navigation-with-perceived-risk"><b>ailabspace/drl-based-mapless-crowd-navigation-with-perceived-risk</b></a><br><sub>Deep Reinforcement Learning Based Crowd Navigation with Perceived Risk of the Moving Crowd for Mobile Robots</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Zylioth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zylioth/Nuqtah-Inventory_Management_System"><b>Zylioth/Nuqtah-Inventory&#95;Management&#95;System</b></a><br><sub>A web-based IT inventory management system for ITQSHHB designed to replace manual paper records with a digital, shoppin…</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/zerosansan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zerosansan/dqn_qlearning_sarsa_mobile_robot_navigation"><b>zerosansan/dqn&#95;qlearning&#95;sarsa&#95;mobile&#95;robot&#95;navigation</b></a><br><sub>A Reinforcement Learning (RL) based navigation implementation for mobile robot navigation. Q-Learning, SARSA and Deep Q…</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">4</td>
@@ -726,6 +729,34 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>18 languages</b> — led by No language detected (30 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 30 | ████████ | 24 | #16 <a href="https://github.com/mfirdaus/html5-match3">mfirdaus/html5-match3</a> |
+| JavaScript | 18 | ████▊ | 36 | #5 <a href="https://github.com/thewheat/intercom-postman-collection">thewheat/intercom-postman-collection</a> |
+| Python | 12 | ███▎ | 165 | #1 <a href="https://github.com/ailabspace/drl-based-mapless-crowd-navigation-with-perceived-risk">ailabspace/drl-based-mapless-crowd-navi…</a> |
+| PHP | 7 | █▉ | 76 | #2 <a href="https://github.com/Zylioth/Nuqtah-Inventory_Management_System">Zylioth/Nuqtah-Inventory&#95;Management&#95;Sys…</a> |
+| HTML | 7 | █▉ | 3 | #53 <a href="https://github.com/ibrahimsatria/portfolio">ibrahimsatria/portfolio</a> |
+| Java | 5 | █▍ | 2 | #32 <a href="https://github.com/MirzaMuqri/Minecraft-Duels-Plugins">MirzaMuqri/Minecraft-Duels-Plugins</a> |
+| C# | 4 | █▏ | 17 | #11 <a href="https://github.com/NPCMS/ElementalExplorers">NPCMS/ElementalExplorers</a> |
+| TypeScript | 4 | █▏ | 14 | #6 <a href="https://github.com/PandaWarrior63/RetailShop">PandaWarrior63/RetailShop</a> |
+| C | 2 | ▌ | 10 | #9 <a href="https://github.com/Wollabebes/ST7789-Display-Pico-RP2040">Wollabebes/ST7789-Display-Pico-RP2040</a> |
+| Shell | 2 | ▌ | 1 | #41 <a href="https://github.com/aresople/scru">aresople/scru</a> |
+| Blade | 2 | ▌ | 0 | #76 <a href="https://github.com/AimanSafwanSarifulrizal/dopas02">AimanSafwanSarifulrizal/dopas02</a> |
+| C++ | 1 | ▎ | 9 | #8 <a href="https://github.com/nz-is/LiDAR-Obstacle-Detection">nz-is/LiDAR-Obstacle-Detection</a> |
+| R | 1 | ▎ | 5 | #14 <a href="https://github.com/Bruneiverse/bruneimap">Bruneiverse/bruneimap</a> |
+| CSS | 1 | ▎ | 1 | #59 <a href="https://github.com/Raffey165/index.html">Raffey165/index.html</a> |
+| Dart | 1 | ▎ | 1 | #63 <a href="https://github.com/ZeeyKhm/btfyp">ZeeyKhm/btfyp</a> |
+| Lua | 1 | ▎ | 1 | #30 <a href="https://github.com/kaeljune91/kj_namechanger">kaeljune91/kj&#95;namechanger</a> |
+| Vue | 1 | ▎ | 1 | #34 <a href="https://github.com/acyein/vue-expense-tracker">acyein/vue-expense-tracker</a> |
+| Solidity | 1 | ▎ | 0 | #77 <a href="https://github.com/akaahl/dao-smart-contract">akaahl/dao-smart-contract</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South-eastern Asia:</b> 🇰🇭 <a href="./cambodia.md">Cambodia</a> · 🇮🇩 <a href="./indonesia.md">Indonesia</a> · 🇱🇦 <a href="./laos.md">Laos</a> · 🇲🇾 <a href="./malaysia.md">Malaysia</a> · 🇲🇲 <a href="./myanmar-burma.md">Myanmar (Burma)</a> · 🇵🇭 <a href="./philippines.md">Philippines</a> · 🇸🇬 <a href="./singapore.md">Singapore</a> · 🇹🇭 <a href="./thailand.md">Thailand</a> · 🇹🇱 <a href="./timor-leste.md">Timor-Leste</a> · 🇻🇳 <a href="./vietnam.md">Vietnam</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./british-virgin-islands.md">← 🇻🇬 British Virgin Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./bulgaria.md">🇧🇬 Bulgaria →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

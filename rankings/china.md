@@ -4,39 +4,42 @@
 
 # 🇨🇳 China
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/china.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/china.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/china.md">👥<br>Developers<br><sub>🟢 1,000</sub></a> | <a href="./contributors/china.md">🔥<br>Contributors<br><sub>🟡 157</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 12 Dec 2026 | <a href="../data/CN.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 5.3M | Python | 12 Dec 2026 | <a href="../data/CN.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/521xueweihan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/521xueweihan/HelloGitHub"><b>521xueweihan/HelloGitHub</b></a><br><sub>:octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.</sub></td>
 <td align="right"><b>194,744</b></td>
 <td align="right">13,513</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/jackfrued.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackfrued/Python-100-Days"><b>jackfrued/Python-100-Days</b></a><br><sub>Python - 100天从新手到大师</sub></td>
 <td align="right"><b>188,194</b></td>
 <td align="right">55,609</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/CyC2018.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyC2018/CS-Notes"><b>CyC2018/CS-Notes</b></a><br><sub>:books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计</sub></td>
 <td align="right"><b>186,697</b></td>
 <td align="right">50,534</td>
@@ -724,6 +727,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by Python (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 19 | ████████ | 1.1M | #1 <a href="https://github.com/521xueweihan/HelloGitHub">521xueweihan/HelloGitHub</a> |
+| Java | 14 | █████▉ | 644k | #12 <a href="https://github.com/macrozheng/mall">macrozheng/mall</a> |
+| JavaScript | 13 | █████▌ | 793k | #3 <a href="https://github.com/CyC2018/CS-Notes">CyC2018/CS-Notes</a> |
+| No language detected | 12 | █████ | 633k | #6 <a href="https://github.com/justjavac/free-programming-books-zh_CN">justjavac/free-programming-books-zh&#95;CN</a> |
+| TypeScript | 10 | ████▎ | 469k | #8 <a href="https://github.com/ant-design/ant-design">ant-design/ant-design</a> |
+| Go | 5 | ██▏ | 223k | #24 <a href="https://github.com/alibaba/open-code-review">alibaba/open-code-review</a> |
+| HTML | 5 | ██▏ | 220k | #16 <a href="https://github.com/PKUFlyingPig/cs-self-learning">PKUFlyingPig/cs-self-learning</a> |
+| Vue | 4 | █▋ | 216k | #10 <a href="https://github.com/PanJiaChen/vue-element-admin">PanJiaChen/vue-element-admin</a> |
+| C | 3 | █▎ | 147k | #14 <a href="https://github.com/ventoy/Ventoy">ventoy/Ventoy</a> |
+| Jupyter Notebook | 2 | ▉ | 250k | #2 <a href="https://github.com/jackfrued/Python-100-Days">jackfrued/Python-100-Days</a> |
+| Kotlin | 2 | ▉ | 77k | #36 <a href="https://github.com/gkd-kit/gkd">gkd-kit/gkd</a> |
+| C++ | 2 | ▉ | 72k | #53 <a href="https://github.com/huihut/interview">huihut/interview</a> |
+| Rust | 2 | ▉ | 64k | #82 <a href="https://github.com/t8y2/dbx">t8y2/dbx</a> |
+| Swift | 1 | ▍ | 121k | #5 <a href="https://github.com/jaywcjlove/awesome-mac">jaywcjlove/awesome-mac</a> |
+| Shell | 1 | ▍ | 63k | #20 <a href="https://github.com/youngyangyang04/leetcode-master">youngyangyang04/leetcode-master</a> |
+| C# | 1 | ▍ | 40k | #48 <a href="https://github.com/huiyadanli/RevokeMsgPatcher">huiyadanli/RevokeMsgPatcher</a> |
+| TeX | 1 | ▍ | 38k | #55 <a href="https://github.com/exacity/deeplearningbook-chinese">exacity/deeplearningbook-chinese</a> |
+| CSS | 1 | ▍ | 38k | #57 <a href="https://github.com/FreeCodeCampChina/freecodecamp.cn">FreeCodeCampChina/freecodecamp.cn</a> |
+| Markdown | 1 | ▍ | 37k | #63 <a href="https://github.com/jaywcjlove/linux-command">jaywcjlove/linux-command</a> |
+| Makefile | 1 | ▍ | 31k | #98 <a href="https://github.com/jobbole/awesome-python-cn">jobbole/awesome-python-cn</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Asia:</b> 🇭🇰 <a href="./hong-kong.md">Hong Kong</a> · 🇯🇵 <a href="./japan.md">Japan</a> · 🇲🇴 <a href="./macao.md">Macao</a> · 🇲🇳 <a href="./mongolia.md">Mongolia</a> · 🇰🇵 <a href="./north-korea.md">North Korea</a> · 🇰🇷 <a href="./south-korea.md">South Korea</a> · 🇹🇼 <a href="./taiwan.md">Taiwan</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./chile.md">← 🇨🇱 Chile</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./christmas-island.md">🇨🇽 Christmas Island →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

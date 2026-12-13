@@ -4,19 +4,22 @@
 
 # 🇮🇴 British Indian Ocean Territory
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><a href="../british-indian-ocean-territory.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/british-indian-ocean-territory.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../british-indian-ocean-territory.md">⭐<br>Repositories<br><sub>🟡 18</sub></a> | <a href="../developers/british-indian-ocean-territory.md">👥<br>Developers<br><sub>🟢 8</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 2</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **2** | 06 Dec 2026 | <a href="../../data/contributors/IO.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **2** | 356 | 06 Dec 2026 | <a href="../../data/contributors/IO.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/LixvYang"><img src="https://avatars.githubusercontent.com/u/66065674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LixvYang"><b>Larson</b></a><br><sub>&#64;LixvYang · 89 followers</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">274</td>
@@ -33,7 +36,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/linuxdistribution"><img src="https://avatars.githubusercontent.com/u/124876844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxdistribution"><b>linuxdistribution</b></a><br><sub>&#64;linuxdistribution · 10 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
@@ -43,6 +46,27 @@
 </tr>
 </tbody>
 </table>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Larson](https://github.com/LixvYang) <sub>&#64;LixvYang</sub> | **28** | #1 |
+| 🥈 | [linuxdistribution](https://github.com/linuxdistribution) <sub>&#64;linuxdistribution</sub> | **3** | #2 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Larson](https://github.com/LixvYang) <sub>&#64;LixvYang</sub> | **9** | #1 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -56,7 +80,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./brazil.md">← 🇧🇷 Brazil</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./british-virgin-islands.md">🇻🇬 British Virgin Islands →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

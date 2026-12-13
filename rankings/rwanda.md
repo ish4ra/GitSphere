@@ -4,39 +4,42 @@
 
 # 🇷🇼 Rwanda
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/rwanda.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/rwanda.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br>Developers<br><sub>🟡 713</sub></a> | <a href="./contributors/rwanda.md">🔥<br>Contributors<br><sub>🟡 118</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/RW.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 5.0k | JavaScript | 10 Dec 2026 | <a href="../data/RW.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/DivinPrince.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DivinPrince/quickinbox"><b>DivinPrince/quickinbox</b></a><br><sub>Quickinbox — self-hosted web mail client on Cloudflare Workers.</sub></td>
 <td align="right"><b>444</b></td>
 <td align="right">76</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/foodybite"><b>david-legend/foodybite</b></a><br><sub>A beautiful restaurant app with great and exquisite UI for foodies.</sub></td>
 <td align="right"><b>324</b></td>
 <td align="right">87</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/vixalien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vixalien/muzika"><b>vixalien/muzika</b></a> <sub>archived</sub><br><sub>Elegant music streaming app</sub></td>
 <td align="right"><b>316</b></td>
 <td align="right">16</td>
@@ -724,6 +727,32 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>16 languages</b> — led by TypeScript (22 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 22 | ████████ | 1.9k | #1 <a href="https://github.com/DivinPrince/quickinbox">DivinPrince/quickinbox</a> |
+| JavaScript | 22 | ████████ | 325 | #25 <a href="https://github.com/Edouard144/StayAwake">Edouard144/StayAwake</a> |
+| Dart | 11 | ████ | 1.7k | #2 <a href="https://github.com/david-legend/foodybite">david-legend/foodybite</a> |
+| CSS | 8 | ██▉ | 87 | #39 <a href="https://github.com/EuniceAtete/Fashion-Page">EuniceAtete/Fashion-Page</a> |
+| No language detected | 6 | ██▏ | 266 | #9 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
+| Python | 5 | █▉ | 230 | #13 <a href="https://github.com/API-Imperfect/django-real-estate">API-Imperfect/django-real-estate</a> |
+| PHP | 5 | █▉ | 87 | #27 <a href="https://github.com/thepiratehub/online-bus-ticket">thepiratehub/online-bus-ticket</a> |
+| HTML | 5 | █▉ | 56 | #60 <a href="https://github.com/Nsoro-Allan/Amazing-Login-and-Registration-Forms">Nsoro-Allan/Amazing-Login-and-Registrat…</a> |
+| Java | 4 | █▌ | 75 | #34 <a href="https://github.com/jazzybruno/Spring-Boot-Template">jazzybruno/Spring-Boot-Template</a> |
+| Go | 3 | █▏ | 110 | #18 <a href="https://github.com/pacifiquem/awesome-go">pacifiquem/awesome-go</a> |
+| C++ | 2 | ▊ | 74 | #21 <a href="https://github.com/pacifiquem/awesome-algorithms">pacifiquem/awesome-algorithms</a> |
+| Jupyter Notebook | 2 | ▊ | 31 | #30 <a href="https://github.com/heyaudace/ml-bias-fairness">heyaudace/ml-bias-fairness</a> |
+| Ruby | 2 | ▊ | 17 | #81 <a href="https://github.com/NtwaliHeritier/lifestyle-app">NtwaliHeritier/lifestyle-app</a> |
+| Kotlin | 1 | ▍ | 95 | #15 <a href="https://github.com/isakaro/kwik-ui-android">isakaro/kwik-ui-android</a> |
+| Swift | 1 | ▍ | 10 | #68 <a href="https://github.com/Nziranziza/home-tv">Nziranziza/home-tv</a> |
+| Shell | 1 | ▍ | 9 | #80 <a href="https://github.com/mamane19/altghost">mamane19/altghost</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +765,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./russia.md">← 🇷🇺 Russia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./samoa.md">🇼🇸 Samoa →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

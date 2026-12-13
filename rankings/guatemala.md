@@ -4,39 +4,42 @@
 
 # 🇬🇹 Guatemala
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/guatemala.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/guatemala.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br>Developers<br><sub>🟡 860</sub></a> | <a href="./contributors/guatemala.md">🔥<br>Contributors<br><sub>🟡 87</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GT.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 14k | Python | 10 Dec 2026 | <a href="../data/GT.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/robertodevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertodevs/flutter_ecommerce_template"><b>robertodevs/flutter&#95;ecommerce&#95;template</b></a><br><sub>This is an eCommerce minimalist template with a clean and beautiful design for Flutter.</sub></td>
 <td align="right"><b>1,590</b></td>
 <td align="right">712</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/docky"><b>josejuanqm/docky</b></a><br><sub>Docky is a Dock replacement for macOS that elegantly replaces the system one. It brings the Dock back into reach: quiet…</sub></td>
 <td align="right"><b>1,452</b></td>
 <td align="right">88</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/JPaulMora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JPaulMora/Pyrit"><b>JPaulMora/Pyrit</b></a><br><sub>The famous WPA precomputed cracker, Migrated from Google.</sub></td>
 <td align="right"><b>1,137</b></td>
 <td align="right">270</td>
@@ -724,6 +727,47 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>31 languages</b> — led by Python (12 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 12 | ████████ | 3.8k | #3 <a href="https://github.com/JPaulMora/Pyrit">JPaulMora/Pyrit</a> |
+| No language detected | 10 | ██████▋ | 700 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
+| Shell | 10 | ██████▋ | 185 | #45 <a href="https://github.com/eylles/vifm-sixel-preview">eylles/vifm-sixel-preview</a> |
+| JavaScript | 9 | ██████ | 834 | #12 <a href="https://github.com/andrescv/jupiter">andrescv/jupiter</a> |
+| Swift | 6 | ████ | 2.4k | #2 <a href="https://github.com/josejuanqm/docky">josejuanqm/docky</a> |
+| Dart | 6 | ████ | 1.7k | #1 <a href="https://github.com/robertodevs/flutter_ecommerce_template">robertodevs/flutter&#95;ecommerce&#95;template</a> |
+| PHP | 4 | ██▋ | 375 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
+| Java | 4 | ██▋ | 179 | #27 <a href="https://github.com/siidney/Java-How-To-Program-9E">siidney/Java-How-To-Program-9E</a> |
+| C# | 3 | ██ | 183 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
+| C++ | 3 | ██ | 124 | #34 <a href="https://github.com/Quetzal-1-CubeSat-Team/quetzal1-flight-software">Quetzal-1-CubeSat-Team/quetzal1-flight-…</a> |
+| Jupyter Notebook | 3 | ██ | 123 | #25 <a href="https://github.com/jinchuika/ai-22">jinchuika/ai-22</a> |
+| Lua | 3 | ██ | 48 | #67 <a href="https://github.com/danihrndzld/kindlemtp.koplugin">danihrndzld/kindlemtp.koplugin</a> |
+| TypeScript | 2 | █▍ | 764 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
+| Vim Script | 2 | █▍ | 570 | #13 <a href="https://github.com/wuelnerdotexe/vim-enfocado">wuelnerdotexe/vim-enfocado</a> |
+| Objective-C | 2 | █▍ | 532 | #9 <a href="https://github.com/deivuh/DODropletManager-OSX">deivuh/DODropletManager-OSX</a> |
+| CSS | 2 | █▍ | 474 | #11 <a href="https://github.com/Guerra24/Firefox-UWP-Style">Guerra24/Firefox-UWP-Style</a> |
+| Astro | 2 | █▍ | 263 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
+| HTML | 2 | █▍ | 133 | #24 <a href="https://github.com/victornjp-oss/mangakatana-ripper-zenith">victornjp-oss/mangakatana-ripper-zenith</a> |
+| Go | 2 | █▍ | 112 | #26 <a href="https://github.com/sergioarmgpl/operating-systems-usac-course">sergioarmgpl/operating-systems-usac-cou…</a> |
+| C | 2 | █▍ | 45 | #56 <a href="https://github.com/josejuanqm/melody">josejuanqm/melody</a> |
+| Rust | 1 | ▋ | 471 | #10 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
+| Kotlin | 1 | ▋ | 53 | #35 <a href="https://github.com/Daniel0110000/DeepCodeStudio">Daniel0110000/DeepCodeStudio</a> |
+| Pascal | 1 | ▋ | 35 | #43 <a href="https://github.com/luisespino/data-structures">luisespino/data-structures</a> |
+| Assembly | 1 | ▋ | 28 | #49 <a href="https://github.com/PoncheDeFrutas/ARQUI1_1S2026">PoncheDeFrutas/ARQUI1&#95;1S2026</a> |
+| Clojure | 1 | ▋ | 16 | #74 <a href="https://github.com/roboli/balloon">roboli/balloon</a> |
+| PLSQL | 1 | ▋ | 14 | #77 <a href="https://github.com/Epivaral/sql-table-to-html">Epivaral/sql-table-to-html</a> |
+| Haxe | 1 | ▋ | 13 | #79 <a href="https://github.com/GamerPablito/HaxeGJClient">GamerPablito/HaxeGJClient</a> |
+| HCL | 1 | ▋ | 13 | #84 <a href="https://github.com/tuxtor/devsecops-oci">tuxtor/devsecops-oci</a> |
+| Ruby | 1 | ▋ | 12 | #87 <a href="https://github.com/euqueme/spacer-api">euqueme/spacer-api</a> |
+| F# | 1 | ▋ | 10 | #97 <a href="https://github.com/MichaelGG/cidb">MichaelGG/cidb</a> |
+| Rich Text Format | 1 | ▋ | 9 | #99 <a href="https://github.com/develgroup/SOC_IOCs">develgroup/SOC&#95;IOCs</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +780,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central America:</b> 🇧🇿 <a href="./belize.md">Belize</a> · 🇨🇷 <a href="./costa-rica.md">Costa Rica</a> · 🇸🇻 <a href="./el-salvador.md">El Salvador</a> · 🇭🇳 <a href="./honduras.md">Honduras</a> · 🇲🇽 <a href="./mexico.md">Mexico</a> · 🇳🇮 <a href="./nicaragua.md">Nicaragua</a> · 🇵🇦 <a href="./panama.md">Panama</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./guam.md">← 🇬🇺 Guam</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./guernsey.md">🇬🇬 Guernsey →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

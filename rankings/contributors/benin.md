@@ -4,19 +4,22 @@
 
 # 🇧🇯 Benin
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><a href="../benin.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/benin.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../benin.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/benin.md">👥<br>Developers<br><sub>🟡 270</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 46</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **46** | 30 Nov 2026 | <a href="../../data/contributors/BJ.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **46** | 12k | 30 Nov 2026 | <a href="../../data/contributors/BJ.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>04 Dec 2025</b> to <b>04 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Tednoob17"><img src="https://avatars.githubusercontent.com/u/93818186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tednoob17"><b>Tedsig42</b></a><br><sub>&#64;Tednoob17 · 136 followers</sub></td>
 <td align="right"><b>2,573</b></td>
 <td align="right">2,461</td>
@@ -33,7 +36,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/octavebahoun"><img src="https://avatars.githubusercontent.com/u/204796358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/octavebahoun"><b>Octave BAHOUN-HOUTOUKPE</b></a><br><sub>&#64;octavebahoun · 17 followers</sub></td>
 <td align="right"><b>2,402</b></td>
 <td align="right">2,079</td>
@@ -42,7 +45,7 @@
 <td align="right">47</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/devalade"><img src="https://avatars.githubusercontent.com/u/74435372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devalade"><b>Alade YESSOUFOU</b></a><br><sub>&#64;devalade · 97 followers</sub></td>
 <td align="right"><b>1,132</b></td>
 <td align="right">1,020</td>
@@ -440,6 +443,62 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Octave BAHOUN-HOUTOUKPE](https://github.com/octavebahoun) <sub>&#64;octavebahoun</sub> | **198** | #2 |
+| 🥈 | [&#64;Ekim&#39;s](https://github.com/MikeCHOKKI) <sub>&#64;MikeCHOKKI</sub> | **136** | #4 |
+| 🥉 | [Mangabo Kolawole](https://github.com/koladev32) <sub>&#64;koladev32</sub> | **111** | #6 |
+| 4 | [Alexandro Cocouvi](https://github.com/COCOUVI) <sub>&#64;COCOUVI</sub> | **87** | #7 |
+| 5 | [Elikem Medehou](https://github.com/NemesisX1) <sub>&#64;NemesisX1</sub> | **62** | #12 |
+| 6 | [Jack-Josias](https://github.com/jackjosias) <sub>&#64;jackjosias</sub> | **61** | #5 |
+| 7 | [Judicaël AHYI](https://github.com/ludndev) <sub>&#64;ludndev</sub> | **51** | #13 |
+| 8 | [Tedsig42](https://github.com/Tednoob17) <sub>&#64;Tednoob17</sub> | **43** | #1 |
+| 9 | [Baroka](https://github.com/Baroka-wp) <sub>&#64;Baroka-wp</sub> | **36** | #11 |
+| 10 | [Jonathan Suru](https://github.com/5uru) <sub>&#64;5uru</sub> | **27** | #15 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [bocovo](https://github.com/BOCOVO) <sub>&#64;BOCOVO</sub> | **17** | #36 |
+| 🥈 | [Elikem Medehou](https://github.com/NemesisX1) <sub>&#64;NemesisX1</sub> | **9** | #12 |
+| 🥉 | [Mangabo Kolawole](https://github.com/koladev32) <sub>&#64;koladev32</sub> | **6** | #6 |
+| 4 | [&#64;Ekim&#39;s](https://github.com/MikeCHOKKI) <sub>&#64;MikeCHOKKI</sub> | **4** | #4 |
+| 5 | [Abraham KOLOBOE](https://github.com/abrahamkoloboe27) <sub>&#64;abrahamkoloboe27</sub> | **4** | #8 |
+| 6 | [Octave BAHOUN-HOUTOUKPE](https://github.com/octavebahoun) <sub>&#64;octavebahoun</sub> | **3** | #2 |
+| 7 | [David Tonon &#124; AI engineering](https://github.com/david15tonon) <sub>&#64;david15tonon</sub> | **3** | #9 |
+| 8 | [Alade YESSOUFOU](https://github.com/devalade) <sub>&#64;devalade</sub> | **2** | #3 |
+| 9 | [Boris KOUMONDJI](https://github.com/brexis) <sub>&#64;brexis</sub> | **2** | #21 |
+| 10 | [Jack-Josias](https://github.com/jackjosias) <sub>&#64;jackjosias</sub> | **1** | #5 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Mangabo Kolawole](https://github.com/koladev32) <sub>&#64;koladev32</sub> | **89** | #6 |
+| 🥈 | [&#64;Ekim&#39;s](https://github.com/MikeCHOKKI) <sub>&#64;MikeCHOKKI</sub> | **58** | #4 |
+| 🥉 | [Octave BAHOUN-HOUTOUKPE](https://github.com/octavebahoun) <sub>&#64;octavebahoun</sub> | **47** | #2 |
+| 4 | [Alade YESSOUFOU](https://github.com/devalade) <sub>&#64;devalade</sub> | **41** | #3 |
+| 5 | [Ekpinse Prince](https://github.com/prince0xdev) <sub>&#64;prince0xdev</sub> | **11** | #18 |
+| 6 | [Tedsig42](https://github.com/Tednoob17) <sub>&#64;Tednoob17</sub> | **4** | #1 |
+| 7 | [David Tonon &#124; AI engineering](https://github.com/david15tonon) <sub>&#64;david15tonon</sub> | **3** | #9 |
+| 8 | [Jack-Josias](https://github.com/jackjosias) <sub>&#64;jackjosias</sub> | **2** | #5 |
+| 9 | [Elikem Medehou](https://github.com/NemesisX1) <sub>&#64;NemesisX1</sub> | **2** | #12 |
+| 10 | [Alexandro Cocouvi](https://github.com/COCOUVI) <sub>&#64;COCOUVI</sub> | **1** | #7 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -452,7 +511,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./belize.md">← 🇧🇿 Belize</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./bermuda.md">🇧🇲 Bermuda →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

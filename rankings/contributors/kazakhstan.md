@@ -4,19 +4,22 @@
 
 # 🇰🇿 Kazakhstan
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-<sub><a href="../kazakhstan.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/kazakhstan.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../kazakhstan.md">⭐<br>Repositories<br><sub>🟢 100</sub></a> | <a href="../developers/kazakhstan.md">👥<br>Developers<br><sub>🟡 548</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 96</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **96** | 26 Nov 2026 | <a href="../../data/contributors/KZ.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **96** | 71k | 26 Nov 2026 | <a href="../../data/contributors/KZ.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>10 Dec 2025</b> to <b>10 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/rldyourmnd"><img src="https://avatars.githubusercontent.com/u/102828838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rldyourmnd"><b>Danil Silantyev</b></a><br><sub>&#64;rldyourmnd · 66 followers</sub></td>
 <td align="right"><b>35,268</b></td>
 <td align="right">30,797</td>
@@ -33,7 +36,7 @@
 <td align="right">1,216</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/kmmbvnr"><img src="https://avatars.githubusercontent.com/u/282529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmmbvnr"><b>Mikhail Podgurskiy</b></a><br><sub>&#64;kmmbvnr · 263 followers</sub></td>
 <td align="right"><b>5,429</b></td>
 <td align="right">4,839</td>
@@ -42,7 +45,7 @@
 <td align="right">424</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhysShell"><b>PhysShell</b></a><br><sub>&#64;PhysShell · 349 followers</sub></td>
 <td align="right"><b>3,525</b></td>
 <td align="right">2,251</td>
@@ -890,6 +893,62 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Danil Silantyev](https://github.com/rldyourmnd) <sub>&#64;rldyourmnd</sub> | **3,206** | #1 |
+| 🥈 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **917** | #3 |
+| 🥉 | [Anuar Ustayev (aka Anu)](https://github.com/anuveyatsu) <sub>&#64;anuveyatsu</sub> | **486** | #8 |
+| 4 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **446** | #7 |
+| 5 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **359** | #9 |
+| 6 | [Konstantin Skobeltsyn](https://github.com/Skobeltsyn) <sub>&#64;Skobeltsyn</sub> | **213** | #12 |
+| 7 | [Mikhail Podgurskiy](https://github.com/kmmbvnr) <sub>&#64;kmmbvnr</sub> | **154** | #2 |
+| 8 | [Alex Kuleshov](https://github.com/0xAX) <sub>&#64;0xAX</sub> | **149** | #13 |
+| 9 | [Nikita Tsukanov](https://github.com/kekekeks) <sub>&#64;kekekeks</sub> | **128** | #15 |
+| 10 | [hamondev](https://github.com/HmnDev-Tech) <sub>&#64;HmnDev-Tech</sub> | **83** | #14 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **116** | #7 |
+| 🥈 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **109** | #9 |
+| 🥉 | [Nikita Tsukanov](https://github.com/kekekeks) <sub>&#64;kekekeks</sub> | **87** | #15 |
+| 4 | [Alisher A. Khassanov](https://github.com/khssnv) <sub>&#64;khssnv</sub> | **46** | #16 |
+| 5 | [Alex Kuleshov](https://github.com/0xAX) <sub>&#64;0xAX</sub> | **31** | #13 |
+| 6 | [Anuar Ustayev (aka Anu)](https://github.com/anuveyatsu) <sub>&#64;anuveyatsu</sub> | **30** | #8 |
+| 7 | [Danil Silantyev](https://github.com/rldyourmnd) <sub>&#64;rldyourmnd</sub> | **28** | #1 |
+| 8 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **18** | #3 |
+| 9 | [Dmitry](https://github.com/zerobias) <sub>&#64;zerobias</sub> | **18** | #44 |
+| 10 | [Aleksey Mikhailov](https://github.com/Alex009) <sub>&#64;Alex009</sub> | **15** | #50 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Danil Silantyev](https://github.com/rldyourmnd) <sub>&#64;rldyourmnd</sub> | **1,216** | #1 |
+| 🥈 | [Mikhail Podgurskiy](https://github.com/kmmbvnr) <sub>&#64;kmmbvnr</sub> | **424** | #2 |
+| 🥉 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **317** | #7 |
+| 4 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **255** | #3 |
+| 5 | [Arman Jussupgaliyev](https://github.com/shinovon) <sub>&#64;shinovon</sub> | **63** | #6 |
+| 6 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **56** | #9 |
+| 7 | [Bogdan Shevchenko](https://github.com/ScriptedSnark) <sub>&#64;ScriptedSnark</sub> | **45** | #35 |
+| 8 | [Alisher A. Khassanov](https://github.com/khssnv) <sub>&#64;khssnv</sub> | **44** | #16 |
+| 9 | [Rodion Mostovoi](https://github.com/rodion-m) <sub>&#64;rodion-m</sub> | **32** | #10 |
+| 10 | [Pavel Bannikov](https://github.com/paulpogoda) <sub>&#64;paulpogoda</sub> | **29** | #30 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -902,7 +961,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central Asia:</b> 🇰🇬 <a href="./kyrgyzstan.md">Kyrgyzstan</a> · 🇹🇯 <a href="./tajikistan.md">Tajikistan</a> · 🇹🇲 <a href="./turkmenistan.md">Turkmenistan</a> · 🇺🇿 <a href="./uzbekistan.md">Uzbekistan</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./jordan.md">← 🇯🇴 Jordan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./kenya.md">🇰🇪 Kenya →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,42 @@
 
 # 🇵🇫 French Polynesia
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><a href="../french-polynesia.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/french-polynesia.md">Top Contributors</a></sub>
+| <a href="../french-polynesia.md">⭐<br>Repositories<br><sub>🟡 88</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 144</sub> | <a href="../contributors/french-polynesia.md">🔥<br>Contributors<br><sub>🟡 51</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **144** | 06 Dec 2026 | <a href="../../data/developers/PF.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **144** | 760 | 06 Dec 2026 | <a href="../../data/developers/PF.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/smortex"><img src="https://avatars.githubusercontent.com/u/148721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smortex"><b>Romain Tartière</b></a><br><sub>&#64;smortex</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">309</td>
 <td><sub>Faa&#39;a, Tahiti, French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/ch4mpy"><img src="https://avatars.githubusercontent.com/u/5754307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ch4mpy"><b>Jérôme Wacongne</b></a><br><sub>&#64;ch4mpy</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">37</td>
 <td><sub>Papeete, French Polynesia</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Chelsea486MHz"><img src="https://avatars.githubusercontent.com/u/12125422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chelsea486MHz"><b>Chelsea Murgia</b></a><br><sub>&#64;Chelsea486MHz</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">24</td>
@@ -721,316 +724,80 @@
 <td align="right">1</td>
 <td><sub>Polynésie française</sub></td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/democraticWalterWhiter"><img src="https://avatars.githubusercontent.com/u/154737547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/democraticWalterWhiter"><b>democraticWalterWhiter</b></a><br><sub>&#64;democraticWalterWhiter</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/gangsterwild"><img src="https://avatars.githubusercontent.com/u/181616418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gangsterwild"><b>gangsterwild</b></a><br><sub>&#64;gangsterwild</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>French Polynesia (PF)</sub></td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/IslandCodeTahiti"><img src="https://avatars.githubusercontent.com/u/64884661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IslandCodeTahiti"><b>IslandCode</b></a><br><sub>&#64;IslandCodeTahiti</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/julien-c75"><img src="https://avatars.githubusercontent.com/u/104554815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julien-c75"><b>CARTIGNY Julien</b></a><br><sub>&#64;julien-c75</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>French Polynesia / Papeete</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/mtahiti987"><img src="https://avatars.githubusercontent.com/u/222127087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtahiti987"><b>Matahi Shigetomi</b></a><br><sub>&#64;mtahiti987</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Moorea, French Polynesia 🇵🇫</sub></td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/SoraPF"><img src="https://avatars.githubusercontent.com/u/78522622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoraPF"><b>SoraPF</b></a><br><sub>&#64;SoraPF</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Polynésie française</sub></td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/WebAffinity"><img src="https://avatars.githubusercontent.com/u/70240218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WebAffinity"><b>Web Affinity Agency</b></a><br><sub>&#64;WebAffinity</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/xbrimee"><img src="https://avatars.githubusercontent.com/u/230787416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xbrimee"><b>Noah Temeharo</b></a><br><sub>&#64;xbrimee</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Tahiti, Polynésie française</sub></td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/zozolito"><img src="https://avatars.githubusercontent.com/u/13212975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zozolito"><b>Teura ORBECK</b></a><br><sub>&#64;zozolito</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/aaureli"><img src="https://avatars.githubusercontent.com/u/95449989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaureli"><b>Alessandro</b></a><br><sub>&#64;aaureli</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/BolardMarc"><img src="https://avatars.githubusercontent.com/u/52953166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BolardMarc"><b>Bolard Marc</b></a><br><sub>&#64;BolardMarc</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Paea, Tahiti, French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/bpaofai"><img src="https://avatars.githubusercontent.com/u/53800416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpaofai"><b>Benjamin Paofai</b></a><br><sub>&#64;bpaofai</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Tahiti, French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/code-si-pro"><img src="https://avatars.githubusercontent.com/u/325176758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/code-si-pro"><b>Fabrice</b></a><br><sub>&#64;code-si-pro</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/danielreidy"><img src="https://avatars.githubusercontent.com/u/47684201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielreidy"><b>Daniel Reidy</b></a><br><sub>&#64;danielreidy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/Degozaruyo"><img src="https://avatars.githubusercontent.com/u/42906584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Degozaruyo"><b>Degozaruyo</b></a><br><sub>&#64;Degozaruyo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/Delirius29"><img src="https://avatars.githubusercontent.com/u/260792065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Delirius29"><b>Delirius29</b></a><br><sub>&#64;Delirius29</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>FRENCH POLYNESIA</sub></td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/EGPoema"><img src="https://avatars.githubusercontent.com/u/17911290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EGPoema"><b>Edouard GEORGE</b></a><br><sub>&#64;EGPoema</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/EricSCHMITT-PF"><img src="https://avatars.githubusercontent.com/u/199961594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EricSCHMITT-PF"><b>SCHMITT Eric-PF</b></a><br><sub>&#64;EricSCHMITT-PF</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/exodius9"><img src="https://avatars.githubusercontent.com/u/42110240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exodius9"><b>Exodius Project</b></a><br><sub>&#64;exodius9</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/FortComMayaIntala"><img src="https://avatars.githubusercontent.com/u/157267124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FortComMayaIntala"><b>ФОРТ</b></a><br><sub>&#64;FortComMayaIntala</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>center of Otemanu mountain, French Polynesia, B…</sub></td>
-</tr>
-<tr>
-<td align="right">121</td>
-<td><a href="https://github.com/GREG2TAHITI"><img src="https://avatars.githubusercontent.com/u/34286276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GREG2TAHITI"><b>FRENCHY</b></a><br><sub>&#64;GREG2TAHITI</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>TAHITI FRENCH POLYNESIA</sub></td>
-</tr>
-<tr>
-<td align="right">122</td>
-<td><a href="https://github.com/HenryD987"><img src="https://avatars.githubusercontent.com/u/73968124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HenryD987"><b>HenryD987</b></a><br><sub>&#64;HenryD987</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/julian-mylo"><img src="https://avatars.githubusercontent.com/u/127792698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julian-mylo"><b>julian-mylo</b></a><br><sub>&#64;julian-mylo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bora Bora, French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/Langebleu"><img src="https://avatars.githubusercontent.com/u/19530054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Langebleu"><b>Herve RASSELET</b></a><br><sub>&#64;Langebleu</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Polynésie française</sub></td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/Laurent-TSANG"><img src="https://avatars.githubusercontent.com/u/163960714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Laurent-TSANG"><b>Laurent TSANG</b></a><br><sub>&#64;Laurent-TSANG</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/logisdigit"><img src="https://avatars.githubusercontent.com/u/99848881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/logisdigit"><b>Logis Digital</b></a><br><sub>&#64;logisdigit</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">127</td>
-<td><a href="https://github.com/Marurai-Eric"><img src="https://avatars.githubusercontent.com/u/77461142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marurai-Eric"><b>Eric MARURAI</b></a><br><sub>&#64;Marurai-Eric</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia (Tahiti)</sub></td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/morganvernex"><img src="https://avatars.githubusercontent.com/u/48739993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morganvernex"><b>Morgan Vernex</b></a><br><sub>&#64;morganvernex</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Tahiti, French polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">129</td>
-<td><a href="https://github.com/Mr-KRed"><img src="https://avatars.githubusercontent.com/u/121903031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-KRed"><b>Taputuarai Kaiva</b></a><br><sub>&#64;Mr-KRed</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Polynésie Française</sub></td>
-</tr>
-<tr>
-<td align="right">130</td>
-<td><a href="https://github.com/Navaii"><img src="https://avatars.githubusercontent.com/u/115336699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Navaii"><b>TIHONI</b></a><br><sub>&#64;Navaii</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>french polynesia in Tahiti, Papeete</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/ndavieshi"><img src="https://avatars.githubusercontent.com/u/22529639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndavieshi"><b>Neil Davies</b></a><br><sub>&#64;ndavieshi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">132</td>
-<td><a href="https://github.com/PolyDier-58"><img src="https://avatars.githubusercontent.com/u/310815719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PolyDier-58"><b>PolyDier</b></a><br><sub>&#64;PolyDier-58</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Polynésie Française</sub></td>
-</tr>
-<tr>
-<td align="right">133</td>
-<td><a href="https://github.com/Project-BitcoinBlink"><img src="https://avatars.githubusercontent.com/u/57604465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Project-BitcoinBlink"><b>BitcoinBlink</b></a><br><sub>&#64;Project-BitcoinBlink</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">134</td>
-<td><a href="https://github.com/Rohianuu"><img src="https://avatars.githubusercontent.com/u/218430376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rohianuu"><b>Rohianuu</b></a><br><sub>&#64;Rohianuu</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>french polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">135</td>
-<td><a href="https://github.com/Roomataaroa-Nathanael"><img src="https://avatars.githubusercontent.com/u/184182501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roomataaroa-Nathanael"><b>ROOMATAAROA Nathanaël</b></a><br><sub>&#64;Roomataaroa-Nathanael</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia, Tahiti</sub></td>
-</tr>
-<tr>
-<td align="right">136</td>
-<td><a href="https://github.com/Saffear"><img src="https://avatars.githubusercontent.com/u/267566312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saffear"><b>Saffear</b></a><br><sub>&#64;Saffear</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Tahit, French Polynesia.</sub></td>
-</tr>
-<tr>
-<td align="right">137</td>
-<td><a href="https://github.com/stephanie-proxi"><img src="https://avatars.githubusercontent.com/u/37557486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephanie-proxi"><b>stephanie-proxi</b></a><br><sub>&#64;stephanie-proxi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Papeete, French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">138</td>
-<td><a href="https://github.com/TahitiFred"><img src="https://avatars.githubusercontent.com/u/132598960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TahitiFred"><b>fred</b></a><br><sub>&#64;TahitiFred</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>french polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">139</td>
-<td><a href="https://github.com/Tchaaro"><img src="https://avatars.githubusercontent.com/u/156735677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tchaaro"><b>Tchaaro</b></a><br><sub>&#64;Tchaaro</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Tahiti, French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">140</td>
-<td><a href="https://github.com/Thoruce"><img src="https://avatars.githubusercontent.com/u/107583748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thoruce"><b>Toriki Faatuarai</b></a><br><sub>&#64;Thoruce</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">141</td>
-<td><a href="https://github.com/TVaitoare"><img src="https://avatars.githubusercontent.com/u/184215394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TVaitoare"><b>Tapu VAITOARE</b></a><br><sub>&#64;TVaitoare</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">142</td>
-<td><a href="https://github.com/Vai31BH"><img src="https://avatars.githubusercontent.com/u/149861542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vai31BH"><b>Vai</b></a><br><sub>&#64;Vai31BH</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">143</td>
-<td><a href="https://github.com/ValDbs987"><img src="https://avatars.githubusercontent.com/u/232186167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ValDbs987"><b>hown987</b></a><br><sub>&#64;ValDbs987</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Tahiti, French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">144</td>
-<td><a href="https://github.com/XxMaui987xX"><img src="https://avatars.githubusercontent.com/u/164086086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XxMaui987xX"><b>Maui Brillant</b></a><br><sub>&#64;XxMaui987xX</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>French Polynesia</sub></td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–144
+
+<details>
+<summary><b>Ranks 101–144</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 101 | [democraticWalterWhiter](https://github.com/democraticWalterWhiter) <sub>&#64;democraticWalterWhiter</sub> | **0** | 1 | <sub>French Polynesia</sub> |
+| 102 | [gangsterwild](https://github.com/gangsterwild) <sub>&#64;gangsterwild</sub> | **0** | 1 | <sub>French Polynesia (PF)</sub> |
+| 103 | [IslandCode](https://github.com/IslandCodeTahiti) <sub>&#64;IslandCodeTahiti</sub> | **0** | 1 | <sub>French Polynesia</sub> |
+| 104 | [CARTIGNY Julien](https://github.com/julien-c75) <sub>&#64;julien-c75</sub> | **0** | 1 | <sub>French Polynesia / Papeete</sub> |
+| 105 | [Matahi Shigetomi](https://github.com/mtahiti987) <sub>&#64;mtahiti987</sub> | **0** | 1 | <sub>Moorea, French Polynesia 🇵🇫</sub> |
+| 106 | [SoraPF](https://github.com/SoraPF) <sub>&#64;SoraPF</sub> | **0** | 1 | <sub>Polynésie française</sub> |
+| 107 | [Web Affinity Agency](https://github.com/WebAffinity) <sub>&#64;WebAffinity</sub> | **0** | 1 | <sub>French Polynesia</sub> |
+| 108 | [Noah Temeharo](https://github.com/xbrimee) <sub>&#64;xbrimee</sub> | **0** | 1 | <sub>Tahiti, Polynésie française</sub> |
+| 109 | [Teura ORBECK](https://github.com/zozolito) <sub>&#64;zozolito</sub> | **0** | 1 | <sub>French Polynesia</sub> |
+| 110 | [Alessandro](https://github.com/aaureli) <sub>&#64;aaureli</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 111 | [Bolard Marc](https://github.com/BolardMarc) <sub>&#64;BolardMarc</sub> | **0** | 0 | <sub>Paea, Tahiti, French Polynesia</sub> |
+| 112 | [Benjamin Paofai](https://github.com/bpaofai) <sub>&#64;bpaofai</sub> | **0** | 0 | <sub>Tahiti, French Polynesia</sub> |
+| 113 | [Fabrice](https://github.com/code-si-pro) <sub>&#64;code-si-pro</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 114 | [Daniel Reidy](https://github.com/danielreidy) <sub>&#64;danielreidy</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 115 | [Degozaruyo](https://github.com/Degozaruyo) <sub>&#64;Degozaruyo</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 116 | [Delirius29](https://github.com/Delirius29) <sub>&#64;Delirius29</sub> | **0** | 0 | <sub>FRENCH POLYNESIA</sub> |
+| 117 | [Edouard GEORGE](https://github.com/EGPoema) <sub>&#64;EGPoema</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 118 | [SCHMITT Eric-PF](https://github.com/EricSCHMITT-PF) <sub>&#64;EricSCHMITT-PF</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 119 | [Exodius Project](https://github.com/exodius9) <sub>&#64;exodius9</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 120 | [ФОРТ](https://github.com/FortComMayaIntala) <sub>&#64;FortComMayaIntala</sub> | **0** | 0 | <sub>center of Otemanu mountain, Fre…</sub> |
+| 121 | [FRENCHY](https://github.com/GREG2TAHITI) <sub>&#64;GREG2TAHITI</sub> | **0** | 0 | <sub>TAHITI FRENCH POLYNESIA</sub> |
+| 122 | [HenryD987](https://github.com/HenryD987) <sub>&#64;HenryD987</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 123 | [julian-mylo](https://github.com/julian-mylo) <sub>&#64;julian-mylo</sub> | **0** | 0 | <sub>Bora Bora, French Polynesia</sub> |
+| 124 | [Herve RASSELET](https://github.com/Langebleu) <sub>&#64;Langebleu</sub> | **0** | 0 | <sub>Polynésie française</sub> |
+| 125 | [Laurent TSANG](https://github.com/Laurent-TSANG) <sub>&#64;Laurent-TSANG</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 126 | [Logis Digital](https://github.com/logisdigit) <sub>&#64;logisdigit</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 127 | [Eric MARURAI](https://github.com/Marurai-Eric) <sub>&#64;Marurai-Eric</sub> | **0** | 0 | <sub>French Polynesia (Tahiti)</sub> |
+| 128 | [Morgan Vernex](https://github.com/morganvernex) <sub>&#64;morganvernex</sub> | **0** | 0 | <sub>Tahiti, French polynesia</sub> |
+| 129 | [Taputuarai Kaiva](https://github.com/Mr-KRed) <sub>&#64;Mr-KRed</sub> | **0** | 0 | <sub>Polynésie Française</sub> |
+| 130 | [TIHONI](https://github.com/Navaii) <sub>&#64;Navaii</sub> | **0** | 0 | <sub>french polynesia in Tahiti, Pap…</sub> |
+| 131 | [Neil Davies](https://github.com/ndavieshi) <sub>&#64;ndavieshi</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 132 | [PolyDier](https://github.com/PolyDier-58) <sub>&#64;PolyDier-58</sub> | **0** | 0 | <sub>Polynésie Française</sub> |
+| 133 | [BitcoinBlink](https://github.com/Project-BitcoinBlink) <sub>&#64;Project-BitcoinBlink</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 134 | [Rohianuu](https://github.com/Rohianuu) <sub>&#64;Rohianuu</sub> | **0** | 0 | <sub>french polynesia</sub> |
+| 135 | [ROOMATAAROA Nathanaël](https://github.com/Roomataaroa-Nathanael) <sub>&#64;Roomataaroa-Nathanael</sub> | **0** | 0 | <sub>French Polynesia, Tahiti</sub> |
+| 136 | [Saffear](https://github.com/Saffear) <sub>&#64;Saffear</sub> | **0** | 0 | <sub>Tahit, French Polynesia.</sub> |
+| 137 | [stephanie-proxi](https://github.com/stephanie-proxi) <sub>&#64;stephanie-proxi</sub> | **0** | 0 | <sub>Papeete, French Polynesia</sub> |
+| 138 | [fred](https://github.com/TahitiFred) <sub>&#64;TahitiFred</sub> | **0** | 0 | <sub>french polynesia</sub> |
+| 139 | [Tchaaro](https://github.com/Tchaaro) <sub>&#64;Tchaaro</sub> | **0** | 0 | <sub>Tahiti, French Polynesia</sub> |
+| 140 | [Toriki Faatuarai](https://github.com/Thoruce) <sub>&#64;Thoruce</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 141 | [Tapu VAITOARE](https://github.com/TVaitoare) <sub>&#64;TVaitoare</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 142 | [Vai](https://github.com/Vai31BH) <sub>&#64;Vai31BH</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+| 143 | [hown987](https://github.com/ValDbs987) <sub>&#64;ValDbs987</sub> | **0** | 0 | <sub>Tahiti, French Polynesia</sub> |
+| 144 | [Maui Brillant](https://github.com/XxMaui987xX) <sub>&#64;XxMaui987xX</sub> | **0** | 0 | <sub>French Polynesia</sub> |
+
+</details>
+
+## 📍 By city
+
+<details>
+<summary><b>Top 6 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Tahiti | 17 | ████████ | #7 <a href="https://github.com/adriencanterot">&#64;adriencanterot</a> |
+| Polynésie Française | 12 | █████▋ | #39 <a href="https://github.com/AJamelot">&#64;AJamelot</a> |
+| Papeete | 5 | ██▍ | #2 <a href="https://github.com/ch4mpy">&#64;ch4mpy</a> |
+| Bora Bora | 5 | ██▍ | #4 <a href="https://github.com/chinmayrelkar">&#64;chinmayrelkar</a> |
+| Moorea | 3 | █▍ | #40 <a href="https://github.com/JeanWenc">&#64;JeanWenc</a> |
+| French Polynesia (PF) | 3 | █▍ | #82 <a href="https://github.com/KendalCantrelrii4">&#64;KendalCantrelrii4</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -1043,7 +810,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./french-guiana.md">← 🇬🇫 French Guiana</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./french-southern-territories.md">🇹🇫 French Southern Territories →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

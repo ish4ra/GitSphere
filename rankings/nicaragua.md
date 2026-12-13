@@ -4,39 +4,42 @@
 
 # 🇳🇮 Nicaragua
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/nicaragua.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/nicaragua.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br>Developers<br><sub>🟡 565</sub></a> | <a href="./contributors/nicaragua.md">🔥<br>Contributors<br><sub>🟡 128</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/NI.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 3.5k | JavaScript | 10 Dec 2026 | <a href="../data/NI.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/miaru3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miaru3d/FacebookBot"><b>miaru3d/FacebookBot</b></a><br><sub>A facebook bot to scrap, post, spam and more without the facebook API</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">122</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/franccesco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franccesco/getaltname"><b>franccesco/getaltname</b></a><br><sub>Extract subdomains from SSL certificates in HTTPS sites.</sub></td>
 <td align="right"><b>391</b></td>
 <td align="right">70</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/JezerM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JezerM/web-greeter"><b>JezerM/web-greeter</b></a><br><sub>A modern, visually appealing greeter for LightDM.</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">19</td>
@@ -724,6 +727,43 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>27 languages</b> — led by Python (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 16 | ████████ | 1.3k | #1 <a href="https://github.com/miaru3d/FacebookBot">miaru3d/FacebookBot</a> |
+| JavaScript | 16 | ████████ | 280 | #11 <a href="https://github.com/paulomcnally/youtube-node">paulomcnally/youtube-node</a> |
+| TypeScript | 8 | ████ | 436 | #6 <a href="https://github.com/JezerM/nody-greeter">JezerM/nody-greeter</a> |
+| HTML | 7 | ███▌ | 457 | #4 <a href="https://github.com/gdgmanagua/jekyll-mdl">gdgmanagua/jekyll-mdl</a> |
+| No language detected | 7 | ███▌ | 48 | #43 <a href="https://github.com/soymichelt/youtube-videos">soymichelt/youtube-videos</a> |
+| C# | 5 | ██▌ | 35 | #35 <a href="https://github.com/alainrc2005/AFIS.WSQ">alainrc2005/AFIS.WSQ</a> |
+| Rust | 4 | ██ | 19 | #66 <a href="https://github.com/neydroid/sphinx-passwords">neydroid/sphinx-passwords</a> |
+| GDScript | 3 | █▌ | 288 | #7 <a href="https://github.com/dannygaray60/toziuha-night-oota">dannygaray60/toziuha-night-oota</a> |
+| Kotlin | 3 | █▌ | 149 | #8 <a href="https://github.com/Crdzbird/floaty_chathead">Crdzbird/floaty&#95;chathead</a> |
+| Dart | 3 | █▌ | 84 | #18 <a href="https://github.com/NoScopeDevs/flutter_jokes">NoScopeDevs/flutter&#95;jokes</a> |
+| Java | 3 | █▌ | 71 | #22 <a href="https://github.com/fcontreras/gindpubs-frameworks">fcontreras/gindpubs-frameworks</a> |
+| Lua | 3 | █▌ | 58 | #23 <a href="https://github.com/DeybisMelendez/game-tools">DeybisMelendez/game-tools</a> |
+| Vue | 3 | █▌ | 38 | #21 <a href="https://github.com/LuisHCK/adm2">LuisHCK/adm2</a> |
+| PHP | 3 | █▌ | 35 | #31 <a href="https://github.com/CrisLottz/workforce-management">CrisLottz/workforce-management</a> |
+| C | 2 | █ | 17 | #45 <a href="https://github.com/marcosjom/lib-nixtla-audio">marcosjom/lib-nixtla-audio</a> |
+| C++ | 2 | █ | 13 | #58 <a href="https://github.com/DavidSantana872/PETG_Filament_Extruder_Using_Plastic_Bottles">DavidSantana872/PETG&#95;Filament&#95;Extruder&#95;…</a> |
+| Ruby | 2 | █ | 13 | #48 <a href="https://github.com/eveevans/simple_credomatic_paycon">eveevans/simple&#95;credomatic&#95;paycon</a> |
+| Jupyter Notebook | 1 | ▌ | 58 | #16 <a href="https://github.com/narencastellon/Serie-de-tiempo-con-Machine-Learning">narencastellon/Serie-de-tiempo-con-Mach…</a> |
+| Solidity | 1 | ▌ | 55 | #17 <a href="https://github.com/Drakenwolf/Nft_Staking_System">Drakenwolf/Nft&#95;Staking&#95;System</a> |
+| Perl | 1 | ▌ | 17 | #30 <a href="https://github.com/altmas5/claro-wifi-pass-solver">altmas5/claro-wifi-pass-solver</a> |
+| Starlark | 1 | ▌ | 8 | #49 <a href="https://github.com/xangcastle/polymeme">xangcastle/polymeme</a> |
+| PowerShell | 1 | ▌ | 6 | #69 <a href="https://github.com/arbh89/DropDownListChosen">arbh89/DropDownListChosen</a> |
+| Go | 1 | ▌ | 5 | #85 <a href="https://github.com/sea2horses/pascc">sea2horses/pascc</a> |
+| TeX | 1 | ▌ | 5 | #73 <a href="https://github.com/jdanieln/unhsjm-plantilla-proyecto-grado">jdanieln/unhsjm-plantilla-proyecto-grado</a> |
+| Astro | 1 | ▌ | 4 | #95 <a href="https://github.com/FranciscoMelen10/Portafolio">FranciscoMelen10/Portafolio</a> |
+| CSS | 1 | ▌ | 4 | #94 <a href="https://github.com/eamador1/portfolio">eamador1/portfolio</a> |
+| Swift | 1 | ▌ | 4 | #100 <a href="https://github.com/RobertiOS/coordinator-pattern-sample-playground">RobertiOS/coordinator-pattern-sample-pl…</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +776,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central America:</b> 🇧🇿 <a href="./belize.md">Belize</a> · 🇨🇷 <a href="./costa-rica.md">Costa Rica</a> · 🇸🇻 <a href="./el-salvador.md">El Salvador</a> · 🇬🇹 <a href="./guatemala.md">Guatemala</a> · 🇭🇳 <a href="./honduras.md">Honduras</a> · 🇲🇽 <a href="./mexico.md">Mexico</a> · 🇵🇦 <a href="./panama.md">Panama</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./new-zealand.md">← 🇳🇿 New Zealand</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./niger.md">🇳🇪 Niger →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

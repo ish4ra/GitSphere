@@ -4,39 +4,42 @@
 
 # 🇲🇩 Moldova
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/moldova.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/moldova.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/moldova.md">👥<br>Developers<br><sub>🟡 427</sub></a> | <a href="./contributors/moldova.md">🔥<br>Contributors<br><sub>🟡 116</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MD.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 40k | JavaScript | 10 Dec 2026 | <a href="../data/MD.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/bun"><b>uptrace/bun</b></a><br><sub>SQL-first Golang ORM</sub></td>
 <td align="right"><b>5,014</b></td>
 <td align="right">323</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/uptrace"><b>uptrace/uptrace</b></a><br><sub>Open source APM: OpenTelemetry traces, metrics, and logs</sub></td>
 <td align="right"><b>4,323</b></td>
 <td align="right">221</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/vmihailenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmihailenco/msgpack"><b>vmihailenco/msgpack</b></a><br><sub>msgpack.org&#91;Go&#93; MessagePack encoding for Golang</sub></td>
 <td align="right"><b>2,675</b></td>
 <td align="right">271</td>
@@ -724,6 +727,44 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>28 languages</b> — led by JavaScript (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 17 | ████████ | 2.2k | #20 <a href="https://github.com/alexeisavca/webtorrentapp">alexeisavca/webtorrentapp</a> |
+| Go | 13 | ██████▏ | 15k | #1 <a href="https://github.com/uptrace/bun">uptrace/bun</a> |
+| Python | 10 | ████▊ | 1.5k | #32 <a href="https://github.com/andrei-zgirvaci/Arbitrage-Bot">andrei-zgirvaci/Arbitrage-Bot</a> |
+| D | 8 | ███▊ | 2.6k | #13 <a href="https://github.com/CyberShadow/btdu">CyberShadow/btdu</a> |
+| TypeScript | 8 | ███▊ | 1.7k | #14 <a href="https://github.com/face-hh/bussin">face-hh/bussin</a> |
+| PHP | 7 | ███▎ | 1.1k | #22 <a href="https://github.com/matiaspub/bxApiDocs">matiaspub/bxApiDocs</a> |
+| C# | 5 | ██▍ | 2.3k | #10 <a href="https://github.com/AddictedCS/soundfingerprinting">AddictedCS/soundfingerprinting</a> |
+| Rust | 4 | █▉ | 2.4k | #6 <a href="https://github.com/face-hh/webx">face-hh/webx</a> |
+| Swift | 3 | █▍ | 448 | #39 <a href="https://github.com/andrei-zgirvaci/expo-stable-diffusion">andrei-zgirvaci/expo-stable-diffusion</a> |
+| Ruby | 2 | █ | 389 | #19 <a href="https://github.com/alisnic/nyny">alisnic/nyny</a> |
+| Pascal | 2 | █ | 294 | #41 <a href="https://github.com/madorin/fibplus">madorin/fibplus</a> |
+| No language detected | 2 | █ | 211 | #55 <a href="https://github.com/gregurco/jobeet-tutorial">gregurco/jobeet-tutorial</a> |
+| C++ | 2 | █ | 163 | #71 <a href="https://github.com/face-hh/galaxy">face-hh/galaxy</a> |
+| Java | 2 | █ | 159 | #68 <a href="https://github.com/blainepwnz/AndroidContacts">blainepwnz/AndroidContacts</a> |
+| Vala | 2 | █ | 158 | #77 <a href="https://github.com/PlugaruT/wingpanel-indicator-sys-monitor">PlugaruT/wingpanel-indicator-sys-monitor</a> |
+| CSS | 1 | ▌ | 2.3k | #4 <a href="https://github.com/Rudolf-Barbu/Ward">Rudolf-Barbu/Ward</a> |
+| Lua | 1 | ▌ | 2.2k | #5 <a href="https://github.com/face-hh/griddycode">face-hh/griddycode</a> |
+| Shell | 1 | ▌ | 1.7k | #7 <a href="https://github.com/CyberShadow/aconfmgr">CyberShadow/aconfmgr</a> |
+| Perl | 1 | ▌ | 1.3k | #9 <a href="https://github.com/sighook/pixload">sighook/pixload</a> |
+| GDScript | 1 | ▌ | 295 | #21 <a href="https://github.com/face-hh/wattesigma">face-hh/wattesigma</a> |
+| Dockerfile | 1 | ▌ | 292 | #23 <a href="https://github.com/dimmg/dockselpy">dimmg/dockselpy</a> |
+| Svelte | 1 | ▌ | 251 | #31 <a href="https://github.com/face-hh/lyntr">face-hh/lyntr</a> |
+| Astro | 1 | ▌ | 168 | #43 <a href="https://github.com/wanoo21/tailwind-astro-starting-blog">wanoo21/tailwind-astro-starting-blog</a> |
+| Emacs Lisp | 1 | ▌ | 153 | #49 <a href="https://github.com/CyberShadow/term-keys">CyberShadow/term-keys</a> |
+| Kotlin | 1 | ▌ | 130 | #54 <a href="https://github.com/vgaidarji/ci-matters">vgaidarji/ci-matters</a> |
+| C | 1 | ▌ | 129 | #56 <a href="https://github.com/CyberShadow/hax11">CyberShadow/hax11</a> |
+| HTML | 1 | ▌ | 128 | #57 <a href="https://github.com/face-hh/fuck">face-hh/fuck</a> |
+| Jupyter Notebook | 1 | ▌ | 76 | #87 <a href="https://github.com/johnsmithm/handwritten-tf-1.0">johnsmithm/handwritten-tf-1.0</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +777,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Europe:</b> 🇧🇾 <a href="./belarus.md">Belarus</a> · 🇧🇬 <a href="./bulgaria.md">Bulgaria</a> · 🇨🇿 <a href="./czechia.md">Czechia</a> · 🇭🇺 <a href="./hungary.md">Hungary</a> · 🇵🇱 <a href="./poland.md">Poland</a> · 🇷🇴 <a href="./romania.md">Romania</a> · 🇷🇺 <a href="./russia.md">Russia</a> · 🇸🇰 <a href="./slovakia.md">Slovakia</a> · 🇺🇦 <a href="./ukraine.md">Ukraine</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./micronesia.md">← 🇫🇲 Micronesia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./monaco.md">🇲🇨 Monaco →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

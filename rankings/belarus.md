@@ -4,39 +4,42 @@
 
 # 🇧🇾 Belarus
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/belarus.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/belarus.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br>Developers<br><sub>🟡 937</sub></a> | <a href="./contributors/belarus.md">🔥<br>Contributors<br><sub>🟡 89</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/BY.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 135k | C++ | 10 Dec 2026 | <a href="../data/BY.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/boykopovar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boykopovar/AnyPS5"><b>boykopovar/AnyPS5</b></a><br><sub>Tool for automatic PS5 executables porting to Linux and Windows</sub></td>
 <td align="right"><b>63,911</b></td>
 <td align="right">6,223</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/asaskevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asaskevich/govalidator"><b>asaskevich/govalidator</b></a><br><sub>&#91;Go&#93; Package of validators and sanitizers for strings, numerics, slices and structs</sub></td>
 <td align="right"><b>6,197</b></td>
 <td align="right">578</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/dillidon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dillidon/alerts-and-pickers"><b>dillidon/alerts-and-pickers</b></a><br><sub>Advanced usage of UIAlertController and pickers based on it: Telegram, Contacts, Location, PhotoLibrary, Country, Phone…</sub></td>
 <td align="right"><b>5,756</b></td>
 <td align="right">695</td>
@@ -724,6 +727,46 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>30 languages</b> — led by C++ (12 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| C++ | 12 | ████████ | 73k | #1 <a href="https://github.com/boykopovar/AnyPS5">boykopovar/AnyPS5</a> |
+| Kotlin | 10 | ██████▋ | 6.0k | #15 <a href="https://github.com/alexzhirkevich/compose-cupertino">alexzhirkevich/compose-cupertino</a> |
+| JavaScript | 9 | ██████ | 6.5k | #4 <a href="https://github.com/YauhenKavalchuk/interview-questions">YauhenKavalchuk/interview-questions</a> |
+| Python | 9 | ██████ | 2.8k | #20 <a href="https://github.com/Duff89/parser_avito">Duff89/parser&#95;avito</a> |
+| No language detected | 7 | ████▋ | 6.1k | #10 <a href="https://github.com/DockStation/dockstation">DockStation/dockstation</a> |
+| C# | 7 | ████▋ | 3.4k | #13 <a href="https://github.com/ermig1979/AntiDupl">ermig1979/AntiDupl</a> |
+| Go | 5 | ███▍ | 9.4k | #2 <a href="https://github.com/asaskevich/govalidator">asaskevich/govalidator</a> |
+| Swift | 4 | ██▋ | 7.0k | #3 <a href="https://github.com/dillidon/alerts-and-pickers">dillidon/alerts-and-pickers</a> |
+| Shell | 4 | ██▋ | 3.9k | #5 <a href="https://github.com/BEPb/BEPb">BEPb/BEPb</a> |
+| TypeScript | 4 | ██▋ | 1.5k | #21 <a href="https://github.com/xbsoftware/enjoyhint">xbsoftware/enjoyhint</a> |
+| HTML | 4 | ██▋ | 751 | #51 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
+| PHP | 3 | ██ | 4.3k | #14 <a href="https://github.com/barbushin/php-imap">barbushin/php-imap</a> |
+| Java | 3 | ██ | 1.0k | #32 <a href="https://github.com/SEVA77/circuitjs1">SEVA77/circuitjs1</a> |
+| Rust | 2 | █▍ | 2.6k | #6 <a href="https://github.com/zhiburt/tabled">zhiburt/tabled</a> |
+| Scala | 2 | █▍ | 878 | #24 <a href="https://github.com/oleg-py/better-monadic-for">oleg-py/better-monadic-for</a> |
+| Vue | 1 | ▋ | 2.3k | #9 <a href="https://github.com/staniel359/muffon">staniel359/muffon</a> |
+| 1C Enterprise | 1 | ▋ | 704 | #25 <a href="https://github.com/Bayselonarrend/OpenIntegrations">Bayselonarrend/OpenIntegrations</a> |
+| Vim Script | 1 | ▋ | 352 | #43 <a href="https://github.com/eugen0329/vim-esearch">eugen0329/vim-esearch</a> |
+| Erlang | 1 | ▋ | 329 | #44 <a href="https://github.com/yzh44yzh/practical_erlang">yzh44yzh/practical&#95;erlang</a> |
+| Assembly | 1 | ▋ | 320 | #46 <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly">cyneprepou4uk/NES-Games-Disassembly</a> |
+| C | 1 | ▋ | 254 | #55 <a href="https://github.com/sybrexsys/VersyPDF">sybrexsys/VersyPDF</a> |
+| Pawn | 1 | ▋ | 248 | #57 <a href="https://github.com/NexiusTailer/Nex-AC">NexiusTailer/Nex-AC</a> |
+| Objective-C | 1 | ▋ | 242 | #60 <a href="https://github.com/BasheerSience/BROptionsButton">BasheerSience/BROptionsButton</a> |
+| Ren&#39;Py | 1 | ▋ | 208 | #69 <a href="https://github.com/SecondThundeR/DokiDoki-RenPy">SecondThundeR/DokiDoki-RenPy</a> |
+| Pascal | 1 | ▋ | 202 | #74 <a href="https://github.com/Cooler2/ApusGameEngine">Cooler2/ApusGameEngine</a> |
+| Lua | 1 | ▋ | 191 | #77 <a href="https://github.com/indiesoftby/defold-scene3d">indiesoftby/defold-scene3d</a> |
+| TeX | 1 | ▋ | 182 | #79 <a href="https://github.com/yzh44yzh/elixir_course">yzh44yzh/elixir&#95;course</a> |
+| Haskell | 1 | ▋ | 181 | #80 <a href="https://github.com/therepanic/openleetcode">therepanic/openleetcode</a> |
+| ASL | 1 | ▋ | 162 | #92 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
+| Elixir | 1 | ▋ | 156 | #98 <a href="https://github.com/yltsrc/geocalc">yltsrc/geocalc</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +779,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Europe:</b> 🇧🇬 <a href="./bulgaria.md">Bulgaria</a> · 🇨🇿 <a href="./czechia.md">Czechia</a> · 🇭🇺 <a href="./hungary.md">Hungary</a> · 🇲🇩 <a href="./moldova.md">Moldova</a> · 🇵🇱 <a href="./poland.md">Poland</a> · 🇷🇴 <a href="./romania.md">Romania</a> · 🇷🇺 <a href="./russia.md">Russia</a> · 🇸🇰 <a href="./slovakia.md">Slovakia</a> · 🇺🇦 <a href="./ukraine.md">Ukraine</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./barbados.md">← 🇧🇧 Barbados</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./belgium.md">🇧🇪 Belgium →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,42 @@
 
 # 🇫🇷 France
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/france.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/france.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/france.md">👥<br>Developers<br><sub>🟢 1,000</sub></a> | <a href="./contributors/france.md">🔥<br>Contributors<br><sub>🟡 170</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 12 Dec 2026 | <a href="../data/FR.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 1.9M | Python | 12 Dec 2026 | <a href="../data/FR.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/rtk-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rtk-ai/rtk"><b>rtk-ai/rtk</b></a><br><sub>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</sub></td>
 <td align="right"><b>89,597</b></td>
 <td align="right">5,797</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/ocornut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocornut/imgui"><b>ocornut/imgui</b></a><br><sub>Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies</sub></td>
 <td align="right"><b>77,459</b></td>
 <td align="right">12,094</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/juliangarnier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juliangarnier/anime"><b>juliangarnier/anime</b></a><br><sub>JavaScript animation engine</sub></td>
 <td align="right"><b>75,660</b></td>
 <td align="right">5,155</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by Python (25 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 25 | ████████ | 407k | #6 <a href="https://github.com/luongnv89/claude-howto">luongnv89/claude-howto</a> |
+| JavaScript | 11 | ███▌ | 297k | #3 <a href="https://github.com/juliangarnier/anime">juliangarnier/anime</a> |
+| Rust | 10 | ███▎ | 217k | #1 <a href="https://github.com/rtk-ai/rtk">rtk-ai/rtk</a> |
+| TypeScript | 10 | ███▎ | 147k | #18 <a href="https://github.com/marmelab/react-admin">marmelab/react-admin</a> |
+| No language detected | 8 | ██▌ | 160k | #5 <a href="https://github.com/elder-plinius/CL4R1T4S">elder-plinius/CL4R1T4S</a> |
+| Go | 8 | ██▌ | 134k | #10 <a href="https://github.com/The-Vibe-Company/quivr">The-Vibe-Company/quivr</a> |
+| C++ | 5 | █▋ | 138k | #2 <a href="https://github.com/ocornut/imgui">ocornut/imgui</a> |
+| PHP | 4 | █▎ | 57k | #19 <a href="https://github.com/fzaninotto/Faker">fzaninotto/Faker</a> |
+| C | 4 | █▎ | 53k | #26 <a href="https://github.com/gentilkiwi/mimikatz">gentilkiwi/mimikatz</a> |
+| Shell | 3 | █ | 53k | #21 <a href="https://github.com/gpakosz/.tmux">gpakosz/.tmux</a> |
+| Kotlin | 2 | ▋ | 24k | #46 <a href="https://github.com/JingMatrix/Vector">JingMatrix/Vector</a> |
+| Dart | 1 | ▍ | 62k | #4 <a href="https://github.com/Solido/awesome-flutter">Solido/awesome-flutter</a> |
+| Vue | 1 | ▍ | 41k | #9 <a href="https://github.com/CorentinTh/it-tools">CorentinTh/it-tools</a> |
+| C# | 1 | ▍ | 16k | #35 <a href="https://github.com/Tichau/FileConverter">Tichau/FileConverter</a> |
+| HTML | 1 | ▍ | 16k | #36 <a href="https://github.com/jeromeetienne/AR.js">jeromeetienne/AR.js</a> |
+| Jupyter Notebook | 1 | ▍ | 11k | #64 <a href="https://github.com/pyannote/pyannote-audio">pyannote/pyannote-audio</a> |
+| Swift | 1 | ▍ | 8.8k | #84 <a href="https://github.com/groue/GRDB.swift">groue/GRDB.swift</a> |
+| Astro | 1 | ▍ | 8.3k | #87 <a href="https://github.com/samber/awesome-prometheus-alerts">samber/awesome-prometheus-alerts</a> |
+| Java | 1 | ▍ | 8.1k | #89 <a href="https://github.com/florent37/MaterialViewPager">florent37/MaterialViewPager</a> |
+| Erlang | 1 | ▍ | 7.5k | #95 <a href="https://github.com/ninenines/cowboy">ninenines/cowboy</a> |
+| Objective-C | 1 | ▍ | 7.4k | #97 <a href="https://github.com/julienXX/terminal-notifier">julienXX/terminal-notifier</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Europe:</b> 🇦🇹 <a href="./austria.md">Austria</a> · 🇧🇪 <a href="./belgium.md">Belgium</a> · 🇩🇪 <a href="./germany.md">Germany</a> · 🇱🇮 <a href="./liechtenstein.md">Liechtenstein</a> · 🇱🇺 <a href="./luxembourg.md">Luxembourg</a> · 🇲🇨 <a href="./monaco.md">Monaco</a> · 🇳🇱 <a href="./netherlands.md">Netherlands</a> · 🇨🇭 <a href="./switzerland.md">Switzerland</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./finland.md">← 🇫🇮 Finland</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./french-guiana.md">🇬🇫 French Guiana →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

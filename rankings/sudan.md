@@ -4,39 +4,42 @@
 
 # 🇸🇩 Sudan
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/sudan.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/sudan.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/sudan.md">👥<br>Developers<br><sub>🟡 574</sub></a> | <a href="./contributors/sudan.md">🔥<br>Contributors<br><sub>🟡 108</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/SD.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 2.4k | PHP | 10 Dec 2026 | <a href="../data/SD.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/wadgamaraldeen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wadgamaraldeen/My-Hunting-Methodology-"><b>wadgamaraldeen/My-Hunting-Methodology-</b></a><br><sub>My Private Bug Hunting Methodology</sub></td>
 <td align="right"><b>457</b></td>
 <td align="right">84</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/daemon-bixia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daemon-bixia/Avian-Template"><b>daemon-bixia/Avian-Template</b></a><br><sub>Chat app template made with Vue 3 &amp; Tailwind css.</sub></td>
 <td align="right"><b>402</b></td>
 <td align="right">104</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/harranali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harranali/authority"><b>harranali/authority</b></a><br><sub>Role Based Access Control (RBAC) with database persistence</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">34</td>
@@ -724,6 +727,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by No language detected (13 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 13 | ████████ | 574 | #1 <a href="https://github.com/wadgamaraldeen/My-Hunting-Methodology-">wadgamaraldeen/My-Hunting-Methodology-</a> |
+| PHP | 13 | ████████ | 196 | #5 <a href="https://github.com/the94air/laravel-ajax-crud">the94air/laravel-ajax-crud</a> |
+| Python | 12 | ███████▍ | 243 | #4 <a href="https://github.com/daemon-bixia/django-api-admin">daemon-bixia/django-api-admin</a> |
+| JavaScript | 10 | ██████▏ | 131 | #10 <a href="https://github.com/HussamAdil/Ayat">HussamAdil/Ayat</a> |
+| Dart | 7 | ████▎ | 25 | #46 <a href="https://github.com/3li-3bdullah/Sudaphone-SD">3li-3bdullah/Sudaphone-SD</a> |
+| TypeScript | 6 | ███▊ | 30 | #34 <a href="https://github.com/sherif414/VFloat">sherif414/VFloat</a> |
+| Go | 5 | ███▏ | 427 | #3 <a href="https://github.com/harranali/authority">harranali/authority</a> |
+| Java | 5 | ███▏ | 108 | #9 <a href="https://github.com/star4droid/Star2D">star4droid/Star2D</a> |
+| Kotlin | 5 | ███▏ | 25 | #31 <a href="https://github.com/kldMohammed/portfolio-kobweb">kldMohammed/portfolio-kobweb</a> |
+| HTML | 5 | ███▏ | 16 | #35 <a href="https://github.com/beko09/foodroad">beko09/foodroad</a> |
+| Shell | 4 | ██▌ | 28 | #23 <a href="https://github.com/semicode-ltd/scripts">semicode-ltd/scripts</a> |
+| Jupyter Notebook | 3 | █▉ | 13 | #37 <a href="https://github.com/adonese/array2latex">adonese/array2latex</a> |
+| Vue | 2 | █▎ | 406 | #2 <a href="https://github.com/daemon-bixia/Avian-Template">daemon-bixia/Avian-Template</a> |
+| Pascal | 2 | █▎ | 72 | #7 <a href="https://github.com/motaz/turbobird">motaz/turbobird</a> |
+| C# | 2 | █▎ | 26 | #22 <a href="https://github.com/BekoSan/ProductivityFunctions">BekoSan/ProductivityFunctions</a> |
+| CSS | 2 | █▎ | 9 | #43 <a href="https://github.com/JohnMarit/Junubood">JohnMarit/Junubood</a> |
+| MATLAB | 1 | ▋ | 18 | #20 <a href="https://github.com/kakao-bits/Cognitive-Radio-Matched-Filter-SS">kakao-bits/Cognitive-Radio-Matched-Filt…</a> |
+| Rust | 1 | ▋ | 8 | #33 <a href="https://github.com/momenkamalx/remember-me">momenkamalx/remember-me</a> |
+| C++ | 1 | ▋ | 3 | #83 <a href="https://github.com/M3D-249/CalcIt">M3D-249/CalcIt</a> |
+| Visual Basic .NET | 1 | ▋ | 3 | #86 <a href="https://github.com/MohamedMaliik/Supermarket-demo">MohamedMaliik/Supermarket-demo</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Africa:</b> 🇩🇿 <a href="./algeria.md">Algeria</a> · 🇪🇬 <a href="./egypt.md">Egypt</a> · 🇱🇾 <a href="./libya.md">Libya</a> · 🇲🇦 <a href="./morocco.md">Morocco</a> · 🇹🇳 <a href="./tunisia.md">Tunisia</a> · 🇪🇭 <a href="./western-sahara.md">Western Sahara</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./st-vincent-grenadines.md">← 🇻🇨 St. Vincent &amp; Grenadines</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./suriname.md">🇸🇷 Suriname →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

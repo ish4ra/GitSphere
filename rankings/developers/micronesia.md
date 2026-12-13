@@ -4,39 +4,42 @@
 
 # 🇫🇲 Micronesia
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><a href="../micronesia.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/micronesia.md">Top Contributors</a></sub>
+| <a href="../micronesia.md">⭐<br>Repositories<br><sub>🟡 20</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 27</sub> | <a href="../contributors/micronesia.md">🔥<br>Contributors<br><sub>🟡 6</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 06 Dec 2026 | <a href="../../data/developers/FM.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **27** | 85 | 06 Dec 2026 | <a href="../../data/developers/FM.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/MotherSphere"><img src="https://avatars.githubusercontent.com/u/235695427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MotherSphere"><b>MotherSphere</b></a><br><sub>&#64;MotherSphere</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">74</td>
 <td><sub>Colony</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/edper"><img src="https://avatars.githubusercontent.com/u/5952771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edper"><b>Edper</b></a><br><sub>&#64;edper</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">92</td>
 <td><sub>Federated States of Micronesia</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/toshioue"><img src="https://avatars.githubusercontent.com/u/58153834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toshioue"><b>Hitoshi Oue</b></a><br><sub>&#64;toshioue</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">16</td>
@@ -224,7 +227,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇬🇺 <a href="./guam.md">Guam</a> · 🇰🇮 <a href="./kiribati.md">Kiribati</a> · 🇲🇭 <a href="./marshall-islands.md">Marshall Islands</a> · 🇳🇷 <a href="./nauru.md">Nauru</a> · 🇲🇵 <a href="./northern-mariana-islands.md">Northern Mariana Islands</a> · 🇵🇼 <a href="./palau.md">Palau</a> · 🇺🇲 <a href="./u-s-outlying-islands.md">U.S. Outlying Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./mexico.md">← 🇲🇽 Mexico</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./moldova.md">🇲🇩 Moldova →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

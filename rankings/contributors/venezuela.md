@@ -4,19 +4,22 @@
 
 # 🇻🇪 Venezuela
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><a href="../venezuela.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/venezuela.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../venezuela.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/venezuela.md">👥<br>Developers<br><sub>🟡 714</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 79</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **79** | 26 Nov 2026 | <a href="../../data/contributors/VE.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **79** | 41k | 26 Nov 2026 | <a href="../../data/contributors/VE.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>12 Dec 2025</b> to <b>12 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Samueru-sama"><img src="https://avatars.githubusercontent.com/u/36420837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samueru-sama"><b>Samuel</b></a><br><sub>&#64;Samueru-sama · 86 followers</sub></td>
 <td align="right"><b>5,603</b></td>
 <td align="right">4,422</td>
@@ -33,7 +36,7 @@
 <td align="right">131</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/hrodrig"><img src="https://avatars.githubusercontent.com/u/105245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hrodrig"><b>Hermes Rodríguez</b></a><br><sub>&#64;hrodrig · 67 followers</sub></td>
 <td align="right"><b>4,442</b></td>
 <td align="right">3,329</td>
@@ -42,7 +45,7 @@
 <td align="right">230</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisAlejandro"><b>Luis Alejandro Martínez</b></a><br><sub>&#64;LuisAlejandro · 140 followers</sub></td>
 <td align="right"><b>4,087</b></td>
 <td align="right">3,316</td>
@@ -737,6 +740,62 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Daniel Esteves](https://github.com/danestves) <sub>&#64;danestves</sub> | **1,323** | #5 |
+| 🥈 | [Samuel](https://github.com/Samueru-sama) <sub>&#64;Samueru-sama</sub> | **852** | #1 |
+| 🥉 | [Hermes Rodríguez](https://github.com/hrodrig) <sub>&#64;hrodrig</sub> | **772** | #2 |
+| 4 | [Jesus Graterol](https://github.com/jesusgraterol) <sub>&#64;jesusgraterol</sub> | **713** | #6 |
+| 5 | [Luis Alejandro Martínez](https://github.com/LuisAlejandro) <sub>&#64;LuisAlejandro</sub> | **261** | #3 |
+| 6 | [Javier Jesus Martínez Fariñas](https://github.com/jlcarrascof) <sub>&#64;jlcarrascof</sub> | **184** | #7 |
+| 7 | [Alejandro Mujica](https://github.com/R3mmurd) <sub>&#64;R3mmurd</sub> | **103** | #13 |
+| 8 | [Alejandro](https://github.com/NTBBloodbath) <sub>&#64;NTBBloodbath</sub> | **79** | #11 |
+| 9 | [Neftalí Yagua](https://github.com/NeftaliYagua) <sub>&#64;NeftaliYagua</sub> | **59** | #18 |
+| 10 | [Max](https://github.com/maxsteeel) <sub>&#64;maxsteeel</sub> | **41** | #9 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Luis Alejandro Martínez](https://github.com/LuisAlejandro) <sub>&#64;LuisAlejandro</sub> | **486** | #3 |
+| 🥈 | [Samuel](https://github.com/Samueru-sama) <sub>&#64;Samueru-sama</sub> | **94** | #1 |
+| 🥉 | [Martin Fasani](https://github.com/martinberlin) <sub>&#64;martinberlin</sub> | **22** | #17 |
+| 4 | [Alejandro](https://github.com/NTBBloodbath) <sub>&#64;NTBBloodbath</sub> | **20** | #11 |
+| 5 | [Edinson Requena](https://github.com/EdinsonRequena) <sub>&#64;EdinsonRequena</sub> | **18** | #36 |
+| 6 | [Christian](https://github.com/mardous) <sub>&#64;mardous</sub> | **13** | #10 |
+| 7 | [Hermes Rodríguez](https://github.com/hrodrig) <sub>&#64;hrodrig</sub> | **3** | #2 |
+| 8 | [DtxdF](https://github.com/DtxdF) <sub>&#64;DtxdF</sub> | **3** | #4 |
+| 9 | [Daniel Esteves](https://github.com/danestves) <sub>&#64;danestves</sub> | **3** | #5 |
+| 10 | [Max](https://github.com/maxsteeel) <sub>&#64;maxsteeel</sub> | **3** | #9 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Hermes Rodríguez](https://github.com/hrodrig) <sub>&#64;hrodrig</sub> | **230** | #2 |
+| 🥈 | [Samuel](https://github.com/Samueru-sama) <sub>&#64;Samueru-sama</sub> | **131** | #1 |
+| 🥉 | [Martin Fasani](https://github.com/martinberlin) <sub>&#64;martinberlin</sub> | **42** | #17 |
+| 4 | [Neftalí Yagua](https://github.com/NeftaliYagua) <sub>&#64;NeftaliYagua</sub> | **33** | #18 |
+| 5 | [Alejandro](https://github.com/NTBBloodbath) <sub>&#64;NTBBloodbath</sub> | **26** | #11 |
+| 6 | [Daniel Esteves](https://github.com/danestves) <sub>&#64;danestves</sub> | **24** | #5 |
+| 7 | [Luis Alejandro Martínez](https://github.com/LuisAlejandro) <sub>&#64;LuisAlejandro</sub> | **14** | #3 |
+| 8 | [Francisco Palm](https://github.com/map0logo) <sub>&#64;map0logo</sub> | **11** | #31 |
+| 9 | [DtxdF](https://github.com/DtxdF) <sub>&#64;DtxdF</sub> | **5** | #4 |
+| 10 | [Christian](https://github.com/mardous) <sub>&#64;mardous</sub> | **5** | #10 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -749,7 +808,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./vatican-city.md">← 🇻🇦 Vatican City</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./vietnam.md">🇻🇳 Vietnam →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

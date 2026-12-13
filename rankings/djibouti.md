@@ -4,41 +4,44 @@
 
 # 🇩🇯 Djibouti
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/djibouti.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/djibouti.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/djibouti.md">👥<br>Developers<br><sub>🟡 203</sub></a> | <a href="./contributors/djibouti.md">🔥<br>Contributors<br><sub>🟡 79</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/DJ.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 58 | HTML | 13 Dec 2026 | <a href="../data/DJ.json">JSON</a> |
 
 > **Not yet re-verified.** 69 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/moustapha-aden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moustapha-aden/sakinah"><b>moustapha-aden/sakinah</b></a><br><sub>Sakīnah est Une application mobile dédiée aux invocations et adkâr islamiques, conçue pour faciliter l&#39;accès aux invoca…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/inamkhosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inamkhosa/csharpdiameterstack"><b>inamkhosa/csharpdiameterstack</b></a><br><sub>Diameter Protocol Stack Implemented in C#. Supports Diameter Base RFC 6733 and RFC 4006). This implementation contains…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/nabolitains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nabolitains/plasma"><b>nabolitains/plasma</b></a><br><sub>🧬 Living computational cells that evolve in your browser. Where bugs become features through natural selection.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
@@ -726,6 +729,31 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>15 languages</b> — led by No language detected (48 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 48 | ████████ | 11 | #4 <a href="https://github.com/YACIN-DEV-100/YACIN-DEV-100">YACIN-DEV-100/YACIN-DEV-100</a> |
+| HTML | 10 | █▋ | 9 | #3 <a href="https://github.com/nabolitains/plasma">nabolitains/plasma</a> |
+| JavaScript | 9 | █▌ | 2 | #13 <a href="https://github.com/abdibogor/-Anonymous-Message-Board">abdibogor/-Anonymous-Message-Board</a> |
+| TypeScript | 7 | █▏ | 15 | #1 <a href="https://github.com/moustapha-aden/sakinah">moustapha-aden/sakinah</a> |
+| Python | 5 | ▉ | 4 | #7 <a href="https://github.com/benkhaireh/tahajjud-calculator">benkhaireh/tahajjud-calculator</a> |
+| PHP | 4 | ▋ | 6 | #6 <a href="https://github.com/waafipay/sdk-php">waafipay/sdk-php</a> |
+| Blade | 3 | ▌ | 2 | #15 <a href="https://github.com/adena977/gestion-depenses-laravel">adena977/gestion-depenses-laravel</a> |
+| Astro | 3 | ▌ | 1 | #18 <a href="https://github.com/djiboutix/id-day">djiboutix/id-day</a> |
+| CSS | 3 | ▌ | 1 | #22 <a href="https://github.com/libane97/symfonyMoniE">libane97/symfonyMoniE</a> |
+| Dart | 2 | ▍ | 2 | #10 <a href="https://github.com/kassimoussa/dtappmobile">kassimoussa/dtappmobile</a> |
+| Java | 2 | ▍ | 0 | #40 <a href="https://github.com/Abdoul-Hakim101/iso20022-pki-lab">Abdoul-Hakim101/iso20022-pki-lab</a> |
+| C# | 1 | ▏ | 5 | #2 <a href="https://github.com/inamkhosa/csharpdiameterstack">inamkhosa/csharpdiameterstack</a> |
+| Jupyter Notebook | 1 | ▏ | 0 | #49 <a href="https://github.com/Adoyta58/prediction-de-la-qualit-l-eau-">Adoyta58/prediction-de-la-qualit-l-eau-</a> |
+| Lua | 1 | ▏ | 0 | #80 <a href="https://github.com/DreibeinigerKanalreiniger/negrorp">DreibeinigerKanalreiniger/negrorp</a> |
+| Ruby | 1 | ▏ | 0 | #38 <a href="https://github.com/abdo-yacin/github-slideshow">abdo-yacin/github-slideshow</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +767,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./denmark.md">← 🇩🇰 Denmark</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./dominica.md">🇩🇲 Dominica →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

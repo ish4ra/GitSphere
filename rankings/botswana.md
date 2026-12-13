@@ -4,39 +4,42 @@
 
 # 🇧🇼 Botswana
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/botswana.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/botswana.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/botswana.md">👥<br>Developers<br><sub>🟡 539</sub></a> | <a href="./contributors/botswana.md">🔥<br>Contributors<br><sub>🟡 130</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BW.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 1.8k | Python | 10 Dec 2026 | <a href="../data/BW.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/darula-hpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darula-hpp/shimmer-from-structure"><b>darula-hpp/shimmer-from-structure</b></a><br><sub>A structure-aware skeleton loader that mirrors your rendered UI at runtime. Zero layout duplication. Built for modern f…</sub></td>
 <td align="right"><b>1,140</b></td>
 <td align="right">20</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/darula-hpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darula-hpp/uigen"><b>darula-hpp/uigen</b></a><br><sub>Runtime-rendered UI for web, IoT, and embedded systems. Zero codegen</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Fuzzworth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fuzzworth/alx_test_suite"><b>Fuzzworth/alx&#95;test&#95;suite</b></a><br><sub>ALX TEST SUITE</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">44</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by No language detected (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 16 | ████████ | 65 | #8 <a href="https://github.com/kalungia/How-to-Install-ERPNext-on-Ubuntu-22.04-LTS">kalungia/How-to-Install-ERPNext-on-Ubun…</a> |
+| Python | 14 | ███████ | 30 | #16 <a href="https://github.com/twice/poodpy">twice/poodpy</a> |
+| TypeScript | 12 | ██████ | 1.3k | #1 <a href="https://github.com/darula-hpp/shimmer-from-structure">darula-hpp/shimmer-from-structure</a> |
+| JavaScript | 12 | ██████ | 140 | #4 <a href="https://github.com/NjabuloJ/Njabulo-Jb">NjabuloJ/Njabulo-Jb</a> |
+| Jupyter Notebook | 8 | ████ | 25 | #13 <a href="https://github.com/BegangN/Phishing-Website-Detection-using-Machine-Learning">BegangN/Phishing-Website-Detection-usin…</a> |
+| Java | 8 | ████ | 19 | #17 <a href="https://github.com/Mr-Ketlhaetse/MobiWirePrinter">Mr-Ketlhaetse/MobiWirePrinter</a> |
+| Dart | 8 | ████ | 18 | #28 <a href="https://github.com/DreuDavids/Fade">DreuDavids/Fade</a> |
+| HTML | 6 | ███ | 16 | #19 <a href="https://github.com/GDSC-BotswanaAccountancyCollege/DSC-BAC-WEBSITE">GDSC-BotswanaAccountancyCollege/DSC-BAC…</a> |
+| Shell | 2 | █ | 94 | #3 <a href="https://github.com/Fuzzworth/alx_test_suite">Fuzzworth/alx&#95;test&#95;suite</a> |
+| Rust | 2 | █ | 75 | #5 <a href="https://github.com/lemonxah/zestbay">lemonxah/zestbay</a> |
+| CSS | 2 | █ | 6 | #23 <a href="https://github.com/GovanDBT/Prep">GovanDBT/Prep</a> |
+| Elixir | 1 | ▌ | 21 | #7 <a href="https://github.com/mwmiller/ed25519_ex">mwmiller/ed25519&#95;ex</a> |
+| ShaderLab | 1 | ▌ | 8 | #15 <a href="https://github.com/DogFingerStudios/saintaveline">DogFingerStudios/saintaveline</a> |
+| Vue | 1 | ▌ | 3 | #31 <a href="https://github.com/Abel-Moremi/covid-info-bw">Abel-Moremi/covid-info-bw</a> |
+| C# | 1 | ▌ | 2 | #66 <a href="https://github.com/Onkgopotse007/Fate-Phantasm-BW-Ghost-touch">Onkgopotse007/Fate-Phantasm-BW-Ghost-to…</a> |
+| EJS | 1 | ▌ | 2 | #68 <a href="https://github.com/PolaroidZone/YTFam">PolaroidZone/YTFam</a> |
+| MATLAB | 1 | ▌ | 2 | #59 <a href="https://github.com/kabelolaw/Linear-Controller-for-Autonomous-Vehicle-Lane-Keeping-Matlab-Demonstration-linear-bicycle-model">kabelolaw/Linear-Controller-for-Autonom…</a> |
+| PHP | 1 | ▌ | 2 | #46 <a href="https://github.com/programmergeek/CSI315Assignment2">programmergeek/CSI315Assignment2</a> |
+| R | 1 | ▌ | 2 | #62 <a href="https://github.com/Kobamo/Credit-Risk-Analysis">Kobamo/Credit-Risk-Analysis</a> |
+| TSQL | 1 | ▌ | 2 | #67 <a href="https://github.com/phakow/Re-mmogo-backend">phakow/Re-mmogo-backend</a> |
+| GDScript | 1 | ▌ | 1 | #86 <a href="https://github.com/moithaopi/Pickables">moithaopi/Pickables</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Africa:</b> 🇸🇿 <a href="./eswatini.md">Eswatini</a> · 🇱🇸 <a href="./lesotho.md">Lesotho</a> · 🇳🇦 <a href="./namibia.md">Namibia</a> · 🇿🇦 <a href="./south-africa.md">South Africa</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./bosnia-herzegovina.md">← 🇧🇦 Bosnia &amp; Herzegovina</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./bouvet-island.md">🇧🇻 Bouvet Island →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

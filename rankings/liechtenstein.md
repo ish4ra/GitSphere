@@ -4,39 +4,42 @@
 
 # 🇱🇮 Liechtenstein
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/liechtenstein.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/liechtenstein.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/liechtenstein.md">👥<br>Developers<br><sub>🟡 288</sub></a> | <a href="./contributors/liechtenstein.md">🔥<br>Contributors<br><sub>🟡 79</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LI.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 7.5k | Python | 10 Dec 2026 | <a href="../data/LI.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/msanft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msanft/CVE-2025-55182"><b>msanft/CVE-2025-55182</b></a><br><sub>Explanation and full RCE PoC for CVE-2025-55182</sub></td>
 <td align="right"><b>1,437</b></td>
 <td align="right">197</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/aeternity"><b>aeternity/aeternity</b></a><br><sub>æternity blockchain - scalable blockchain for the people - smart contracts, state channels, names, tokens</sub></td>
 <td align="right"><b>1,088</b></td>
 <td align="right">240</td>
 <td>Erlang</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/ParetoSecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParetoSecurity/pareto-mac"><b>ParetoSecurity/pareto-mac</b></a><br><sub>Automatically audit your Mac for basic security hygiene.</sub></td>
 <td align="right"><b>469</b></td>
 <td align="right">30</td>
@@ -724,6 +727,44 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>28 languages</b> — led by Python (14 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 14 | ████████ | 2.2k | #1 <a href="https://github.com/msanft/CVE-2025-55182">msanft/CVE-2025-55182</a> |
+| JavaScript | 9 | █████▏ | 880 | #4 <a href="https://github.com/byteball/obyte-gui-wallet">byteball/obyte-gui-wallet</a> |
+| No language detected | 9 | █████▏ | 148 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |
+| Erlang | 8 | ████▋ | 1.4k | #2 <a href="https://github.com/aeternity/aeternity">aeternity/aeternity</a> |
+| Vue | 7 | ████ | 159 | #27 <a href="https://github.com/aeternity/aepp-base">aeternity/aepp-base</a> |
+| C# | 5 | ██▉ | 349 | #5 <a href="https://github.com/danheron/Heron.MudCalendar">danheron/Heron.MudCalendar</a> |
+| Java | 5 | ██▉ | 76 | #30 <a href="https://github.com/pitschr/knx-core">pitschr/knx-core</a> |
+| Go | 5 | ██▉ | 72 | #26 <a href="https://github.com/ixofoundation/ixo-blockchain">ixofoundation/ixo-blockchain</a> |
+| TypeScript | 4 | ██▎ | 474 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
+| C++ | 4 | ██▎ | 256 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
+| Nix | 4 | ██▎ | 72 | #31 <a href="https://github.com/msanft/ida-pro-overlay">msanft/ida-pro-overlay</a> |
+| Shell | 3 | █▊ | 295 | #6 <a href="https://github.com/TOLDOTECHNIK/buildroot-webkit">TOLDOTECHNIK/buildroot-webkit</a> |
+| Elixir | 3 | █▊ | 260 | #9 <a href="https://github.com/aeternity/elixir-node">aeternity/elixir-node</a> |
+| Rust | 3 | █▊ | 13 | #64 <a href="https://github.com/XOXNO/rs-lending">XOXNO/rs-lending</a> |
+| Swift | 2 | █▏ | 541 | #3 <a href="https://github.com/ParetoSecurity/pareto-mac">ParetoSecurity/pareto-mac</a> |
+| Makefile | 2 | █▏ | 120 | #16 <a href="https://github.com/teamniteo/handbook">teamniteo/handbook</a> |
+| C | 2 | █▏ | 38 | #33 <a href="https://github.com/secures92/CADMouse">secures92/CADMouse</a> |
+| Dart | 1 | ▋ | 30 | #36 <a href="https://github.com/PhilippHGerber/textf">PhilippHGerber/textf</a> |
+| F# | 1 | ▋ | 30 | #35 <a href="https://github.com/OwnMarket/OwnBlockchain">OwnMarket/OwnBlockchain</a> |
+| TeX | 1 | ▋ | 27 | #39 <a href="https://github.com/aeternity/whitepaper">aeternity/whitepaper</a> |
+| Solidity | 1 | ▋ | 8 | #62 <a href="https://github.com/swarmfund/swarm-compliant-contract">swarmfund/swarm-compliant-contract</a> |
+| HTML | 1 | ▋ | 4 | #80 <a href="https://github.com/xchainge/xchainge.github.io">xchainge/xchainge.github.io</a> |
+| PHP | 1 | ▋ | 4 | #78 <a href="https://github.com/meretracz/moodle-tool_whoiswho">meretracz/moodle-tool&#95;whoiswho</a> |
+| Dockerfile | 1 | ▋ | 3 | #88 <a href="https://github.com/tagion/alpha-one">tagion/alpha-one</a> |
+| Kotlin | 1 | ▋ | 3 | #84 <a href="https://github.com/MsPerlman/Pixeezer">MsPerlman/Pixeezer</a> |
+| PowerShell | 1 | ▋ | 3 | #89 <a href="https://github.com/xenok69/terminal-setup">xenok69/terminal-setup</a> |
+| MATLAB | 1 | ▋ | 2 | #95 <a href="https://github.com/shakespear95/LDPCBER">shakespear95/LDPCBER</a> |
+| Scheme | 1 | ▋ | 2 | #94 <a href="https://github.com/msanft/nix-zed">msanft/nix-zed</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +777,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Europe:</b> 🇦🇹 <a href="./austria.md">Austria</a> · 🇧🇪 <a href="./belgium.md">Belgium</a> · 🇫🇷 <a href="./france.md">France</a> · 🇩🇪 <a href="./germany.md">Germany</a> · 🇱🇺 <a href="./luxembourg.md">Luxembourg</a> · 🇲🇨 <a href="./monaco.md">Monaco</a> · 🇳🇱 <a href="./netherlands.md">Netherlands</a> · 🇨🇭 <a href="./switzerland.md">Switzerland</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./libya.md">← 🇱🇾 Libya</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./lithuania.md">🇱🇹 Lithuania →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,42 @@
 
 # 🇺🇿 Uzbekistan
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/uzbekistan.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/uzbekistan.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br>Developers<br><sub>🟡 758</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br>Contributors<br><sub>🟡 118</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 31k | Python | 10 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/keylase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keylase/nvidia-patch"><b>keylase/nvidia-patch</b></a><br><sub>This patch removes restriction on maximum number of simultaneous NVENC video encoding sessions imposed by Nvidia to con…</sub></td>
 <td align="right"><b>4,934</b></td>
 <td align="right">397</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/AHEKOT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHEKOT/ComfyUI_VNCCS"><b>AHEKOT/ComfyUI&#95;VNCCS</b></a><br><sub>Visual Novel Character Creation Suite is a comprehensive tool for creating character sprites for visual novels. It allo…</sub></td>
 <td align="right"><b>1,837</b></td>
 <td align="right">122</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/dilshod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilshod/xlsx2csv"><b>dilshod/xlsx2csv</b></a><br><sub>Convert xslx to csv, it is fast, and works for huge xlsx files</sub></td>
 <td align="right"><b>1,784</b></td>
 <td align="right">313</td>
@@ -724,6 +727,42 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>26 languages</b> — led by Python (28 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 28 | ████████ | 12k | #1 <a href="https://github.com/keylase/nvidia-patch">keylase/nvidia-patch</a> |
+| HTML | 9 | ██▋ | 697 | #57 <a href="https://github.com/aislam23/links">aislam23/links</a> |
+| No language detected | 7 | ██ | 2.3k | #7 <a href="https://github.com/smixs/visual-skills">smixs/visual-skills</a> |
+| JavaScript | 6 | █▊ | 4.3k | #2 <a href="https://github.com/AHEKOT/ComfyUI_VNCCS">AHEKOT/ComfyUI&#95;VNCCS</a> |
+| Kotlin | 6 | █▊ | 989 | #25 <a href="https://github.com/getspherelabs/anypass-kmp">getspherelabs/anypass-kmp</a> |
+| TypeScript | 5 | █▍ | 2.5k | #5 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
+| Java | 5 | █▍ | 2.5k | #4 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
+| CSS | 4 | █▏ | 442 | #51 <a href="https://github.com/Andrey0189/arch-dotfiles">Andrey0189/arch-dotfiles</a> |
+| Nix | 3 | ▉ | 797 | #18 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
+| PHP | 3 | ▉ | 402 | #29 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
+| C++ | 2 | ▋ | 955 | #13 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
+| Go | 2 | ▋ | 580 | #14 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
+| Vue | 2 | ▋ | 529 | #15 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
+| FreeBASIC | 2 | ▋ | 317 | #28 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
+| Jupyter Notebook | 2 | ▋ | 244 | #42 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
+| Rust | 2 | ▋ | 235 | #48 <a href="https://github.com/kozalosev/DickGrowerBot">kozalosev/DickGrowerBot</a> |
+| Dart | 2 | ▋ | 212 | #53 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
+| C# | 2 | ▋ | 155 | #86 <a href="https://github.com/AntonovAnton/math.evaluation">AntonovAnton/math.evaluation</a> |
+| Ruby | 1 | ▎ | 287 | #23 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |
+| PLpgSQL | 1 | ▎ | 185 | #36 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
+| Shell | 1 | ▎ | 180 | #38 <a href="https://github.com/smixs/osint-skill">smixs/osint-skill</a> |
+| MDX | 1 | ▎ | 144 | #49 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |
+| Erlang | 1 | ▎ | 130 | #56 <a href="https://github.com/selectel/yawndb">selectel/yawndb</a> |
+| Swift | 1 | ▎ | 119 | #59 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
+| Objective-C | 1 | ▎ | 118 | #60 <a href="https://github.com/Shamsiddin/SHMultipleSelect">Shamsiddin/SHMultipleSelect</a> |
+| C | 1 | ▎ | 86 | #76 <a href="https://github.com/Andrey0189/dwm-gruvbox">Andrey0189/dwm-gruvbox</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +775,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central Asia:</b> 🇰🇿 <a href="./kazakhstan.md">Kazakhstan</a> · 🇰🇬 <a href="./kyrgyzstan.md">Kyrgyzstan</a> · 🇹🇯 <a href="./tajikistan.md">Tajikistan</a> · 🇹🇲 <a href="./turkmenistan.md">Turkmenistan</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./uruguay.md">← 🇺🇾 Uruguay</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./vanuatu.md">🇻🇺 Vanuatu →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

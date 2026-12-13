@@ -4,39 +4,42 @@
 
 # 🇨🇮 Côte d&#39;Ivoire
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/cote-d-ivoire.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/cote-d-ivoire.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br>Developers<br><sub>🟡 471</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br>Contributors<br><sub>🟡 147</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/CI.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 2.9k | TypeScript | 10 Dec 2026 | <a href="../data/CI.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/finlandhl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finlandhl/kali-ios"><b>finlandhl/kali-ios</b></a><br><sub>Kali-ios brings the power and versatility of Kali Linux right at your fingertips. It allows users to access Kali in tex…</sub></td>
 <td align="right"><b>490</b></td>
 <td align="right">90</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/angebagui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angebagui/medium-textview"><b>angebagui/medium-textview</b></a><br><sub>Medium android application displays content with text, image, video etc in post detail. It can be a pain to do it with…</sub></td>
 <td align="right"><b>485</b></td>
 <td align="right">61</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/catchain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catchain/tonscan"><b>catchain/tonscan</b></a><br><sub>The Open Network explorer</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">68</td>
@@ -724,6 +727,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by TypeScript (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 15 | ████████ | 211 | #9 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
+| JavaScript | 13 | ██████▉ | 437 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
+| No language detected | 10 | █████▍ | 594 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
+| Java | 8 | ████▎ | 520 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
+| PHP | 8 | ████▎ | 193 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
+| Python | 8 | ████▎ | 40 | #30 <a href="https://github.com/alzeph/django-forge-log">alzeph/django-forge-log</a> |
+| Dart | 5 | ██▋ | 39 | #19 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
+| Go | 5 | ██▋ | 30 | #28 <a href="https://github.com/Ano2225/go-h2m-cli-convertor">Ano2225/go-h2m-cli-convertor</a> |
+| HTML | 4 | ██▏ | 27 | #34 <a href="https://github.com/lordkkjmix/parse-server-starter-ts">lordkkjmix/parse-server-starter-ts</a> |
+| Shell | 4 | ██▏ | 25 | #21 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
+| CSS | 3 | █▋ | 105 | #8 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
+| Jupyter Notebook | 3 | █▋ | 47 | #15 <a href="https://github.com/Mr-KAM/cartograpy">Mr-KAM/cartograpy</a> |
+| Vue | 2 | █▏ | 280 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
+| Kotlin | 2 | █▏ | 51 | #14 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
+| V | 2 | █▏ | 16 | #20 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
+| C | 1 | ▌ | 185 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
+| MDX | 1 | ▌ | 45 | #13 <a href="https://github.com/lomiafrica/lomi.">lomiafrica/lomi.</a> |
+| C++ | 1 | ▌ | 9 | #33 <a href="https://github.com/sanayasfp/WirelessAudioStream">sanayasfp/WirelessAudioStream</a> |
+| PowerShell | 1 | ▌ | 7 | #44 <a href="https://github.com/AngeTia/CheckUACBypass">AngeTia/CheckUACBypass</a> |
+| Blade | 1 | ▌ | 5 | #64 <a href="https://github.com/Laravel-CI-Dev-Space/laravel-ci-platform">Laravel-CI-Dev-Space/laravel-ci-platform</a> |
+| Svelte | 1 | ▌ | 5 | #62 <a href="https://github.com/juslin03/svelte-mongo-express-app">juslin03/svelte-mongo-express-app</a> |
+| SCSS | 1 | ▌ | 4 | #69 <a href="https://github.com/XpertizeOfficiel/LOGIN_EP1">XpertizeOfficiel/LOGIN&#95;EP1</a> |
+| Dockerfile | 1 | ▌ | 3 | #90 <a href="https://github.com/esacodebj/odoo-16-template">esacodebj/odoo-16-template</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./costa-rica.md">← 🇨🇷 Costa Rica</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./croatia.md">🇭🇷 Croatia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

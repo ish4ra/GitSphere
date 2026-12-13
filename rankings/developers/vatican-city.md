@@ -4,39 +4,42 @@
 
 # 🇻🇦 Vatican City
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><a href="../vatican-city.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/vatican-city.md">Top Contributors</a></sub>
+| <a href="../vatican-city.md">⭐<br>Repositories<br><sub>🟡 58</sub></a> | 👥<br><b>Developers</b><br><sub>🟢 100</sub> | <a href="../contributors/vatican-city.md">🔥<br>Contributors<br><sub>🟢 42</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 06 Dec 2026 | <a href="../../data/developers/VA.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | 330 | 06 Dec 2026 | <a href="../../data/developers/VA.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/luce-amen"><img src="https://avatars.githubusercontent.com/u/248952018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luce-amen"><b>⠀⠀ ⠀⠀ 𓏢 ⠀⠀⠀ ⠀⠀august</b></a><br><sub>&#64;luce-amen</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">1</td>
 <td><sub>⠀⠀ ⠀⠀ ⠀⠀vatican⠀⠀ ⠀⠀ !!</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/halavah"><img src="https://avatars.githubusercontent.com/u/55541070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halavah"><b>halavah</b></a><br><sub>&#64;halavah</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">69</td>
 <td><sub>Vatican</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/DMMCA"><img src="https://avatars.githubusercontent.com/u/3780166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DMMCA"><b>Ninj4Pri3st</b></a><br><sub>&#64;DMMCA</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">75</td>
@@ -724,6 +727,21 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 3 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Vatican City State | 8 | ████████ | #4 <a href="https://github.com/LBreda">&#64;LBreda</a> |
+| Vatican City State (Holy See) | 4 | ████ | #5 <a href="https://github.com/NOPR9D">&#64;NOPR9D</a> |
+| The Vatican | 3 | ███ | #19 <a href="https://github.com/arturoregueira">&#64;arturoregueira</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -735,7 +753,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./vanuatu.md">← 🇻🇺 Vanuatu</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./venezuela.md">🇻🇪 Venezuela →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

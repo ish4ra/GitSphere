@@ -4,41 +4,44 @@
 
 # 🇵🇫 French Polynesia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/french-polynesia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/french-polynesia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 88</sub> | <a href="./developers/french-polynesia.md">👥<br>Developers<br><sub>🟡 144</sub></a> | <a href="./contributors/french-polynesia.md">🔥<br>Contributors<br><sub>🟡 51</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **88** | 10 Dec 2026 | <a href="../data/PF.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **88** | ★ 1.3k | JavaScript | 10 Dec 2026 | <a href="../data/PF.json">JSON</a> |
 
 > **Not yet re-verified.** 53 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/ch4mpy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ch4mpy/spring-addons"><b>ch4mpy/spring-addons</b></a><br><sub>OAuth2 / OIDC for Spring backends of SPAs and mobile apps: the Spring Security beans the official starters leave to you…</sub></td>
 <td align="right"><b>673</b></td>
 <td align="right">98</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/syllebra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syllebra/bilbox-comfyui"><b>syllebra/bilbox-comfyui</b></a><br><sub>Various custom nodes for ComfyUI</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Chelsea486MHz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chelsea486MHz/SENPAI"><b>Chelsea486MHz/SENPAI</b></a><br><sub>Molecular dynamics simulation software</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">17</td>
@@ -642,6 +645,34 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>18 languages</b> — led by No language detected (27 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 27 | ████████ | 3 | #23 <a href="https://github.com/lauramikula/HowTo-Qualtrics">lauramikula/HowTo-Qualtrics</a> |
+| JavaScript | 10 | ███ | 276 | #2 <a href="https://github.com/syllebra/bilbox-comfyui">syllebra/bilbox-comfyui</a> |
+| Python | 9 | ██▋ | 135 | #5 <a href="https://github.com/guybedo/minos">guybedo/minos</a> |
+| PHP | 7 | ██▏ | 4 | #20 <a href="https://github.com/geoffguillain/Inefficient-WordPress-Theme">geoffguillain/Inefficient-WordPress-The…</a> |
+| HTML | 6 | █▊ | 2 | #29 <a href="https://github.com/glaziou/steps2019">glaziou/steps2019</a> |
+| C++ | 5 | █▌ | 35 | #7 <a href="https://github.com/paraita/hft-sim">paraita/hft-sim</a> |
+| TypeScript | 4 | █▏ | 2 | #24 <a href="https://github.com/marsender/payload-plugin-umami-analytics">marsender/payload-plugin-umami-analytics</a> |
+| Shell | 3 | ▉ | 27 | #9 <a href="https://github.com/smortex/portshaker">smortex/portshaker</a> |
+| Jupyter Notebook | 3 | ▉ | 7 | #12 <a href="https://github.com/Rem4rkable/Solving-the-LunarLanderContinuous-v2">Rem4rkable/Solving-the-LunarLanderConti…</a> |
+| CSS | 3 | ▉ | 1 | #34 <a href="https://github.com/tfabrice987/javascript-game-clock">tfabrice987/javascript-game-clock</a> |
+| Java | 2 | ▋ | 676 | #1 <a href="https://github.com/ch4mpy/spring-addons">ch4mpy/spring-addons</a> |
+| C | 2 | ▋ | 139 | #3 <a href="https://github.com/Chelsea486MHz/SENPAI">Chelsea486MHz/SENPAI</a> |
+| R | 2 | ▋ | 2 | #17 <a href="https://github.com/JeanWenc/flares">JeanWenc/flares</a> |
+| Go | 1 | ▎ | 5 | #13 <a href="https://github.com/chinmayrelkar/bawarchi">chinmayrelkar/bawarchi</a> |
+| Swift | 1 | ▎ | 2 | #19 <a href="https://github.com/adriencanterot/masterinfo">adriencanterot/masterinfo</a> |
+| C# | 1 | ▎ | 0 | #70 <a href="https://github.com/Marama78/VanillaCare">Marama78/VanillaCare</a> |
+| Ruby | 1 | ▎ | 0 | #42 <a href="https://github.com/ArnaudPriet/location-skate">ArnaudPriet/location-skate</a> |
+| SCSS | 1 | ▎ | 0 | #73 <a href="https://github.com/Rautea-Bruno-Paofai/hugo-bug-test-minimal">Rautea-Bruno-Paofai/hugo-bug-test-minim…</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -655,7 +686,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./french-guiana.md">← 🇬🇫 French Guiana</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./french-southern-territories.md">🇹🇫 French Southern Territories →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

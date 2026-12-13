@@ -4,19 +4,22 @@
 
 # 🇬🇺 Guam
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><a href="../guam.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/guam.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../guam.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/guam.md">👥<br>Developers<br><sub>🟡 183</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 35</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 25 Nov 2026 | <a href="../../data/contributors/GU.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **35** | 30k | 25 Nov 2026 | <a href="../../data/contributors/GU.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/leonshimizu"><img src="https://avatars.githubusercontent.com/u/89651523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonshimizu"><b>Leon Shimizu</b></a><br><sub>&#64;leonshimizu · 4 followers</sub></td>
 <td align="right"><b>25,998</b></td>
 <td align="right">20,472</td>
@@ -33,7 +36,7 @@
 <td align="right">629</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/xiaden"><img src="https://avatars.githubusercontent.com/u/3605480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaden"><b>Lucian Hardy</b></a><br><sub>&#64;xiaden · 3 followers</sub></td>
 <td align="right"><b>1,396</b></td>
 <td align="right">970</td>
@@ -42,7 +45,7 @@
 <td align="right">374</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/LloydBurris985"><img src="https://avatars.githubusercontent.com/u/222756941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LloydBurris985"><b>Lloyd Burris</b></a><br><sub>&#64;LloydBurris985 · 0 followers</sub></td>
 <td align="right"><b>947</b></td>
 <td align="right">946</td>
@@ -341,6 +344,54 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **4,871** | #1 |
+| 🥈 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **21** | #2 |
+| 🥉 | [Dannika](https://github.com/dannikate) <sub>&#64;dannikate</sub> | **21** | #4 |
+| 4 | [Tim](https://github.com/StoneyTi) <sub>&#64;StoneyTi</sub> | **21** | #6 |
+| 5 | [David Gogue](https://github.com/dagogue671) <sub>&#64;dagogue671</sub> | **4** | #8 |
+| 6 | [Renante B Baniaga](https://github.com/ReyBan82) <sub>&#64;ReyBan82</sub> | **3** | #16 |
+| 7 | [cidne](https://github.com/cidne) <sub>&#64;cidne</sub> | **2** | #20 |
+| 8 | [Chovin](https://github.com/Chovin) <sub>&#64;Chovin</sub> | **1** | #5 |
+| 9 | [josiah](https://github.com/jlongus) <sub>&#64;jlongus</sub> | **1** | #7 |
+| 10 | [Jurichii](https://github.com/ChairGTables) <sub>&#64;ChairGTables</sub> | **1** | #26 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **25** | #1 |
+| 🥈 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **15** | #2 |
+| 🥉 | [Dannika](https://github.com/dannikate) <sub>&#64;dannikate</sub> | **7** | #4 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Leon Shimizu](https://github.com/leonshimizu) <sub>&#64;leonshimizu</sub> | **629** | #1 |
+| 🥈 | [Lucian Hardy](https://github.com/xiaden) <sub>&#64;xiaden</sub> | **374** | #2 |
+| 🥉 | [Chovin](https://github.com/Chovin) <sub>&#64;Chovin</sub> | **44** | #5 |
+| 4 | [Alexander Xavier](https://github.com/lexxiBlue) <sub>&#64;lexxiBlue</sub> | **9** | #19 |
+| 5 | [Oddbrother](https://github.com/Oddbrother) <sub>&#64;Oddbrother</sub> | **3** | #24 |
+| 6 | [Renante B Baniaga](https://github.com/ReyBan82) <sub>&#64;ReyBan82</sub> | **1** | #16 |
+| 7 | [Johnny T](https://github.com/justjohnnyj) <sub>&#64;justjohnnyj</sub> | **1** | #23 |
+| 8 | [Notfooledbyallyou](https://github.com/Duplexx52) <sub>&#64;Duplexx52</sub> | **1** | #28 |
+| 9 | [Natalie Scott](https://github.com/nmscott00) <sub>&#64;nmscott00</sub> | **1** | #30 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -353,7 +404,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇰🇮 <a href="./kiribati.md">Kiribati</a> · 🇲🇭 <a href="./marshall-islands.md">Marshall Islands</a> · 🇫🇲 <a href="./micronesia.md">Micronesia</a> · 🇳🇷 <a href="./nauru.md">Nauru</a> · 🇲🇵 <a href="./northern-mariana-islands.md">Northern Mariana Islands</a> · 🇵🇼 <a href="./palau.md">Palau</a> · 🇺🇲 <a href="./u-s-outlying-islands.md">U.S. Outlying Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./guadeloupe.md">← 🇬🇵 Guadeloupe</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./guatemala.md">🇬🇹 Guatemala →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

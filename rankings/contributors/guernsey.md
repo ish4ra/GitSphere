@@ -4,19 +4,22 @@
 
 # 🇬🇬 Guernsey
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><a href="../guernsey.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/guernsey.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../guernsey.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/guernsey.md">👥<br>Developers<br><sub>🟡 149</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 50</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **50** | 26 Nov 2026 | <a href="../../data/contributors/GG.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **50** | 6.4k | 26 Nov 2026 | <a href="../../data/contributors/GG.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/damieng"><img src="https://avatars.githubusercontent.com/u/118951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damieng"><b>Damien Guard</b></a><br><sub>&#64;damieng · 779 followers</sub></td>
 <td align="right"><b>2,936</b></td>
 <td align="right">2,588</td>
@@ -33,7 +36,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/AndyRKeys"><img src="https://avatars.githubusercontent.com/u/92865010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndyRKeys"><b>Andy Keys</b></a><br><sub>&#64;AndyRKeys · 0 followers</sub></td>
 <td align="right"><b>1,318</b></td>
 <td align="right">736</td>
@@ -42,7 +45,7 @@
 <td align="right">274</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/mh0lt"><img src="https://avatars.githubusercontent.com/u/135143369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mh0lt"><b>Mark Holt</b></a><br><sub>&#64;mh0lt · 7 followers</sub></td>
 <td align="right"><b>685</b></td>
 <td align="right">201</td>
@@ -476,6 +479,57 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **293** | #2 |
+| 🥈 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **251** | #3 |
+| 🥉 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **221** | #1 |
+| 4 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **197** | #4 |
+| 5 | [Aimee Taylor](https://github.com/AimeeJATDev) <sub>&#64;AimeeJATDev</sub> | **73** | #6 |
+| 6 | [Ric Le Poidevin](https://github.com/RicLeP) <sub>&#64;RicLeP</sub> | **33** | #7 |
+| 7 | [Ormer Modular](https://github.com/ormermodular) <sub>&#64;ormermodular</sub> | **21** | #5 |
+| 8 | [Mani](https://github.com/ManiDavis) <sub>&#64;ManiDavis</sub> | **16** | #11 |
+| 9 | [Elania](https://github.com/Elania-Marvers) <sub>&#64;Elania-Marvers</sub> | **10** | #10 |
+| 10 | [Daniel Lake](https://github.com/laked0601) <sub>&#64;laked0601</sub> | **7** | #14 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **136** | #3 |
+| 🥈 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **115** | #1 |
+| 🥉 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **23** | #4 |
+| 4 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **13** | #2 |
+| 5 | [Barry Pitfield](https://github.com/bkp7) <sub>&#64;bkp7</sub> | **3** | #26 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **274** | #2 |
+| 🥈 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **96** | #3 |
+| 🥉 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **47** | #4 |
+| 4 | [Tom Upson](https://github.com/tomupson) <sub>&#64;tomupson</sub> | **7** | #23 |
+| 5 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **6** | #1 |
+| 6 | [Daniel Lake](https://github.com/laked0601) <sub>&#64;laked0601</sub> | **3** | #14 |
+| 7 | [Gromit](https://github.com/GromitDog) <sub>&#64;GromitDog</sub> | **3** | #21 |
+| 8 | [TokenCanvasIO](https://github.com/TokenCanvasIO) <sub>&#64;TokenCanvasIO</sub> | **3** | #22 |
+| 9 | [Digerati](https://github.com/DigeratiDesign) <sub>&#64;DigeratiDesign</sub> | **2** | #8 |
+| 10 | [Elania](https://github.com/Elania-Marvers) <sub>&#64;Elania-Marvers</sub> | **1** | #10 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -488,7 +542,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./guatemala.md">← 🇬🇹 Guatemala</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./guinea.md">🇬🇳 Guinea →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

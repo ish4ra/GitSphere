@@ -4,39 +4,42 @@
 
 # 🇳🇴 Norway
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/norway.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/norway.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/norway.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/norway.md">🔥<br>Contributors<br><sub>🟡 156</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/NO.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 605k | JavaScript | 10 Dec 2026 | <a href="../data/NO.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/sherlock-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sherlock-project/sherlock"><b>sherlock-project/sherlock</b></a><br><sub>Hunt down social media accounts by username across social networks</sub></td>
 <td align="right"><b>122,594</b></td>
 <td align="right">13,906</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/mifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mifi/lossless-cut"><b>mifi/lossless-cut</b></a><br><sub>The swiss army knife of lossless video/audio editing</sub></td>
 <td align="right"><b>47,005</b></td>
 <td align="right">2,432</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/yabai"><b>asmvik/yabai</b></a><br><sub>A tiling window manager for macOS based on binary space partitioning</sub></td>
 <td align="right"><b>29,907</b></td>
 <td align="right">844</td>
@@ -724,6 +727,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by Python (12 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 12 | ████████ | 153k | #1 <a href="https://github.com/sherlock-project/sherlock">sherlock-project/sherlock</a> |
+| JavaScript | 12 | ████████ | 56k | #7 <a href="https://github.com/gnab/remark">gnab/remark</a> |
+| Swift | 12 | ████████ | 35k | #27 <a href="https://github.com/hyperoslo/ImagePicker">hyperoslo/ImagePicker</a> |
+| TypeScript | 11 | ███████▍ | 112k | #2 <a href="https://github.com/mifi/lossless-cut">mifi/lossless-cut</a> |
+| No language detected | 8 | █████▍ | 26k | #23 <a href="https://github.com/onmyway133/awesome-ios-animation">onmyway133/awesome-ios-animation</a> |
+| C | 7 | ████▋ | 54k | #3 <a href="https://github.com/asmvik/yabai">asmvik/yabai</a> |
+| Rust | 6 | ████ | 24k | #11 <a href="https://github.com/bensadeh/tailspin">bensadeh/tailspin</a> |
+| Shell | 5 | ███▍ | 17k | #30 <a href="https://github.com/haugene/docker-transmission-openvpn">haugene/docker-transmission-openvpn</a> |
+| Java | 4 | ██▋ | 21k | #13 <a href="https://github.com/ChrisRM/material-theme-jetbrains">ChrisRM/material-theme-jetbrains</a> |
+| Go | 4 | ██▋ | 18k | #10 <a href="https://github.com/prasmussen/gdrive">prasmussen/gdrive</a> |
+| C++ | 4 | ██▋ | 14k | #26 <a href="https://github.com/rakshasa/rtorrent">rakshasa/rtorrent</a> |
+| C# | 3 | ██ | 11k | #33 <a href="https://github.com/khellang/Scrutor">khellang/Scrutor</a> |
+| TeX | 2 | █▍ | 9.1k | #20 <a href="https://github.com/lervag/vimtex">lervag/vimtex</a> |
+| Emacs Lisp | 2 | █▍ | 4.3k | #66 <a href="https://github.com/magnars/multiple-cursors.el">magnars/multiple-cursors.el</a> |
+| Vue | 1 | ▋ | 20k | #4 <a href="https://github.com/tipsy/profile-summary-for-github">tipsy/profile-summary-for-github</a> |
+| CSS | 1 | ▋ | 9.6k | #9 <a href="https://github.com/kmaasrud/awesome-obsidian">kmaasrud/awesome-obsidian</a> |
+| HTML | 1 | ▋ | 4.8k | #28 <a href="https://github.com/atlemo/SubtlePatterns">atlemo/SubtlePatterns</a> |
+| Kotlin | 1 | ▋ | 3.6k | #42 <a href="https://github.com/edvin/tornadofx">edvin/tornadofx</a> |
+| Vim Script | 1 | ▋ | 2.8k | #54 <a href="https://github.com/Lokaltog/vim-powerline">Lokaltog/vim-powerline</a> |
+| Objective-C | 1 | ▋ | 2.8k | #55 <a href="https://github.com/prasmussen/chrome-cli">prasmussen/chrome-cli</a> |
+| PHP | 1 | ▋ | 2.6k | #61 <a href="https://github.com/olefredrik/FoundationPress">olefredrik/FoundationPress</a> |
+| HCL | 1 | ▋ | 2.6k | #64 <a href="https://github.com/antonbabenko/terraform-best-practices">antonbabenko/terraform-best-practices</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./northern-mariana-islands.md">← 🇲🇵 Northern Mariana Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./oman.md">🇴🇲 Oman →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

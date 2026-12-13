@@ -4,41 +4,44 @@
 
 # 🇬🇦 Gabon
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/gabon.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/gabon.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/gabon.md">👥<br>Developers<br><sub>🟡 361</sub></a> | <a href="./contributors/gabon.md">🔥<br>Contributors<br><sub>🟡 109</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/GA.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 153 | JavaScript | 13 Dec 2026 | <a href="../data/GA.json">JSON</a> |
 
 > **Not yet re-verified.** 17 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Steeven1995.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Steeven1995/my_quick_stater_nodejs"><b>Steeven1995/my&#95;quick&#95;stater&#95;nodejs</b></a><br><sub>Apres plusieurs projets de développement sur NodeJs ! je vous met en open source mon Quick start Node js</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Crazynotdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Crazynotdev/TERRA-XMD"><b>Crazynotdev/TERRA-XMD</b></a><br><sub>MULTI DEVICE WHATSAPP BOT 💫</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/bibangjoseph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bibangjoseph/ng-cli-helper"><b>bibangjoseph/ng-cli-helper</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
@@ -726,6 +729,31 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>15 languages</b> — led by No language detected (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 23 | ████████ | 18 | #5 <a href="https://github.com/aristideman/MobileTransactionAPI">aristideman/MobileTransactionAPI</a> |
+| JavaScript | 19 | ██████▋ | 47 | #1 <a href="https://github.com/Steeven1995/my_quick_stater_nodejs">Steeven1995/my&#95;quick&#95;stater&#95;nodejs</a> |
+| HTML | 18 | ██████▎ | 21 | #11 <a href="https://github.com/Wazestudio/vps-control">Wazestudio/vps-control</a> |
+| Python | 12 | ████▏ | 21 | #7 <a href="https://github.com/Ggboykxz/APEX">Ggboykxz/APEX</a> |
+| Java | 6 | ██▏ | 14 | #6 <a href="https://github.com/bangaromaric/spring-ai">bangaromaric/spring-ai</a> |
+| TypeScript | 6 | ██▏ | 5 | #44 <a href="https://github.com/Dylan245-droid/fiafio-frontend">Dylan245-droid/fiafio-frontend</a> |
+| PHP | 5 | █▊ | 12 | #4 <a href="https://github.com/maestrodimateo/simple-rabbitmq">maestrodimateo/simple-rabbitmq</a> |
+| CSS | 3 | █ | 2 | #43 <a href="https://github.com/DoX-Develop/landingPageEcole241">DoX-Develop/landingPageEcole241</a> |
+| Kotlin | 2 | ▊ | 4 | #26 <a href="https://github.com/OkeBenoitHub/ViewModel-State-Jetpack-Compose">OkeBenoitHub/ViewModel-State-Jetpack-Co…</a> |
+| C# | 1 | ▍ | 3 | #10 <a href="https://github.com/abdoulayedong/Netflix">abdoulayedong/Netflix</a> |
+| Jupyter Notebook | 1 | ▍ | 2 | #12 <a href="https://github.com/KevineNM/Syst-me_Scoring_Credit">KevineNM/Syst-me&#95;Scoring&#95;Credit</a> |
+| Dart | 1 | ▍ | 1 | #65 <a href="https://github.com/laurelYama/todo_list">laurelYama/todo&#95;list</a> |
+| Objective-C | 1 | ▍ | 1 | #69 <a href="https://github.com/masalan/ACUSS">masalan/ACUSS</a> |
+| PowerShell | 1 | ▍ | 1 | #36 <a href="https://github.com/angewavyy/ad-user-provisioning">angewavyy/ad-user-provisioning</a> |
+| Rust | 1 | ▍ | 1 | #47 <a href="https://github.com/El-Georges97/nix-APIs">El-Georges97/nix-APIs</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +767,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇨🇫 <a href="./central-african-republic.md">Central African Republic</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇶 <a href="./equatorial-guinea.md">Equatorial Guinea</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a> · 🇸🇹 <a href="./sao-tome-principe.md">São Tomé &amp; Príncipe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./french-southern-territories.md">← 🇹🇫 French Southern Territories</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./gambia.md">🇬🇲 Gambia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

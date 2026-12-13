@@ -4,41 +4,44 @@
 
 # 🇹🇴 Tonga
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/tonga.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/tonga.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 43</sub> | <a href="./developers/tonga.md">👥<br>Developers<br><sub>🟡 115</sub></a> | <a href="./contributors/tonga.md">🔥<br>Contributors<br><sub>🟡 38</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **43** | 11 Dec 2026 | <a href="../data/TO.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **43** | ★ 1.1k | Python | 11 Dec 2026 | <a href="../data/TO.json">JSON</a> |
 
 > **Not yet re-verified.** 33 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Cartus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cartus/Automated-Fact-Checking-Resources"><b>Cartus/Automated-Fact-Checking-Resources</b></a><br><sub>Links to conference/journal publications in automated fact-checking (resources for the TACL22/EMNLP23 paper).</sub></td>
 <td align="right"><b>578</b></td>
 <td align="right">62</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Cartus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cartus/AGGCN"><b>Cartus/AGGCN</b></a><br><sub>Attention Guided Graph Convolutional Networks for Relation Extraction (authors&#39; PyTorch implementation for the ACL19 pa…</sub></td>
 <td align="right"><b>435</b></td>
 <td align="right">88</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Cartus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cartus/DCGCN"><b>Cartus/DCGCN</b></a><br><sub>Densely Connected Graph Convolutional Networks for Graph-to-Sequence Learning (authors&#39; MXNet implementation for the TA…</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">8</td>
@@ -327,6 +330,24 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>8 languages</b> — led by No language detected (27 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 27 | ████████ | 580 | #1 <a href="https://github.com/Cartus/Automated-Fact-Checking-Resources">Cartus/Automated-Fact-Checking-Resources</a> |
+| Python | 8 | ██▍ | 525 | #2 <a href="https://github.com/Cartus/AGGCN">Cartus/AGGCN</a> |
+| TypeScript | 2 | ▋ | 1 | #10 <a href="https://github.com/The-Kids-Hub/the-kids-hub-fe">The-Kids-Hub/the-kids-hub-fe</a> |
+| HTML | 2 | ▋ | 0 | #14 <a href="https://github.com/byte315/namecheap-">byte315/namecheap-</a> |
+| JavaScript | 1 | ▎ | 7 | #5 <a href="https://github.com/Tonspay/Tonspay-monitor">Tonspay/Tonspay-monitor</a> |
+| CSS | 1 | ▎ | 0 | #22 <a href="https://github.com/fonua/fonua.github.io">fonua/fonua.github.io</a> |
+| Java | 1 | ▎ | 0 | #12 <a href="https://github.com/open-falcun/falcun-client">open-falcun/falcun-client</a> |
+| Jupyter Notebook | 1 | ▎ | 0 | #25 <a href="https://github.com/JonLiki/CS412-Project">JonLiki/CS412-Project</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -340,7 +361,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./tokelau.md">← 🇹🇰 Tokelau</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./trinidad-tobago.md">🇹🇹 Trinidad &amp; Tobago →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

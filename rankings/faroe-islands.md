@@ -4,41 +4,44 @@
 
 # 🇫🇴 Faroe Islands
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/faroe-islands.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/faroe-islands.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 99</sub> | <a href="./developers/faroe-islands.md">👥<br>Developers<br><sub>🟡 120</sub></a> | <a href="./contributors/faroe-islands.md">🔥<br>Contributors<br><sub>🟡 55</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **99** | 10 Dec 2026 | <a href="../data/FO.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **99** | ★ 691 | JavaScript | 10 Dec 2026 | <a href="../data/FO.json">JSON</a> |
 
 > **Not yet re-verified.** 55 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/kruseio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kruseio/hygg"><b>kruseio/hygg</b></a><br><sub>📚 Simplifying the way you read. Minimalistic Vim-like TUI document reader.</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">17</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/QODIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QODIO/selectator"><b>QODIO/selectator</b></a> <sub>archived</sub><br><sub>Selectator is a jQuery-based replacement for select boxes</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Brian-ED.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brian-ED/rayed-bqn"><b>Brian-ED/rayed-bqn</b></a><br><sub>raylib with a bit of bacon spice!</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">10</td>
@@ -719,6 +722,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by No language detected (29 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 29 | ████████ | 8 | #22 <a href="https://github.com/Theoistic/ReynbOS-Website">Theoistic/ReynbOS-Website</a> |
+| JavaScript | 14 | ███▉ | 136 | #2 <a href="https://github.com/QODIO/selectator">QODIO/selectator</a> |
+| Python | 9 | ██▌ | 6 | #27 <a href="https://github.com/wentzlau/ha-mitt-sev">wentzlau/ha-mitt-sev</a> |
+| C# | 8 | ██▎ | 6 | #19 <a href="https://github.com/heiniovason/sslazy">heiniovason/sslazy</a> |
+| TypeScript | 7 | █▉ | 24 | #6 <a href="https://github.com/flowcore-io/luttaka-open">flowcore-io/luttaka-open</a> |
+| HTML | 6 | █▋ | 3 | #17 <a href="https://github.com/cybercrimecat/cybercrimecat.github.io">cybercrimecat/cybercrimecat.github.io</a> |
+| PHP | 3 | ▉ | 2 | #21 <a href="https://github.com/hagstovan/drupal-px-web-graph-highcharts">hagstovan/drupal-px-web-graph-highcharts</a> |
+| Rust | 2 | ▌ | 368 | #1 <a href="https://github.com/kruseio/hygg">kruseio/hygg</a> |
+| Shell | 2 | ▌ | 30 | #5 <a href="https://github.com/argilzar/vagrant-nzb">argilzar/vagrant-nzb</a> |
+| Java | 2 | ▌ | 10 | #8 <a href="https://github.com/Brett2x/Minecraft-Hacked-Client-Tutorials">Brett2x/Minecraft-Hacked-Client-Tutoria…</a> |
+| PowerShell | 2 | ▌ | 7 | #11 <a href="https://github.com/Rogn/copilot-cli-agent-observer">Rogn/copilot-cli-agent-observer</a> |
+| Go | 2 | ▌ | 5 | #14 <a href="https://github.com/BergurDavidsen/GoProjects">BergurDavidsen/GoProjects</a> |
+| C++ | 2 | ▌ | 1 | #31 <a href="https://github.com/HaraldKal/hx_stomp_midi_footswitch">HaraldKal/hx&#95;stomp&#95;midi&#95;footswitch</a> |
+| BQN | 1 | ▎ | 55 | #3 <a href="https://github.com/Brian-ED/rayed-bqn">Brian-ED/rayed-bqn</a> |
+| Scala | 1 | ▎ | 12 | #7 <a href="https://github.com/ahjohannessen/sec">ahjohannessen/sec</a> |
+| Lua | 1 | ▎ | 6 | #12 <a href="https://github.com/Niflheimrx/surfkultur-surf">Niflheimrx/surfkultur-surf</a> |
+| Odin | 1 | ▎ | 6 | #13 <a href="https://github.com/Smilex/umka-lang-odin">Smilex/umka-lang-odin</a> |
+| Ruby | 1 | ▎ | 3 | #18 <a href="https://github.com/foroyskt/umset">foroyskt/umset</a> |
+| Kotlin | 1 | ▎ | 2 | #24 <a href="https://github.com/leveldowngames/app">leveldowngames/app</a> |
+| AL | 1 | ▎ | 1 | #39 <a href="https://github.com/Flakvard/BusinessCentralRandomizeItemNumber">Flakvard/BusinessCentralRandomizeItemNu…</a> |
+| Astro | 1 | ▎ | 0 | #85 <a href="https://github.com/SigmundurMorkore/personal-site-2023">SigmundurMorkore/personal-site-2023</a> |
+| CSS | 1 | ▎ | 0 | #58 <a href="https://github.com/epicmoneystaff/Terminal-Website">epicmoneystaff/Terminal-Website</a> |
+| Jupyter Notebook | 1 | ▎ | 0 | #91 <a href="https://github.com/SMJ-CE/weather_api">SMJ-CE/weather&#95;api</a> |
+| R | 1 | ▎ | 0 | #65 <a href="https://github.com/hannesgislason/wg-project">hannesgislason/wg-project</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -732,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./falkland-islands.md">← 🇫🇰 Falkland Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./fiji.md">🇫🇯 Fiji →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

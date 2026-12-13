@@ -4,41 +4,44 @@
 
 # 🇧🇿 Belize
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/belize.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/belize.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/belize.md">👥<br>Developers<br><sub>🟡 374</sub></a> | <a href="./contributors/belize.md">🔥<br>Contributors<br><sub>🟡 90</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/BZ.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 500 | JavaScript | 11 Dec 2026 | <a href="../data/BZ.json">JSON</a> |
 
 > **Not yet re-verified.** 32 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/astros3x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/astros3x/Astri"><b>astros3x/Astri</b></a><br><sub>Astri is a multitool written in python, it contains tools with different applications and is an excellent resource to f…</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/wagerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wagerr/wagerr"><b>wagerr/wagerr</b></a><br><sub>Wagerr Core</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">72</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Privex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Privex/postfix-parser"><b>Privex/postfix-parser</b></a><br><sub>A fast Python log parser for Postfix SMTP logs, with a simple WebUI for analyzing the logs</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">12</td>
@@ -726,6 +729,43 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>27 languages</b> — led by No language detected (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 23 | ████████ | 148 | #1 <a href="https://github.com/astros3x/Astri">astros3x/Astri</a> |
+| JavaScript | 13 | ████▌ | 30 | #7 <a href="https://github.com/nova-network-inc/nova-swap">nova-network-inc/nova-swap</a> |
+| HTML | 10 | ███▌ | 17 | #9 <a href="https://github.com/Prufio/PRUF">Prufio/PRUF</a> |
+| Python | 8 | ██▊ | 65 | #3 <a href="https://github.com/Privex/postfix-parser">Privex/postfix-parser</a> |
+| TypeScript | 5 | █▊ | 5 | #21 <a href="https://github.com/DavidAMcIntosh/winston-app">DavidAMcIntosh/winston-app</a> |
+| C | 5 | █▊ | 3 | #23 <a href="https://github.com/iamnotamecha/PIN2DMD-v1.37">iamnotamecha/PIN2DMD-v1.37</a> |
+| C# | 5 | █▊ | 3 | #62 <a href="https://github.com/MounsC/CSV-ORM">MounsC/CSV-ORM</a> |
+| Rust | 3 | █ | 56 | #4 <a href="https://github.com/DrianeDiojanPerez/lazyssh">DrianeDiojanPerez/lazyssh</a> |
+| PHP | 3 | █ | 40 | #5 <a href="https://github.com/AlexDev404/4chan-main">AlexDev404/4chan-main</a> |
+| CSS | 3 | █ | 6 | #18 <a href="https://github.com/BenjaminBenitez-cmd/deliverypro">BenjaminBenitez-cmd/deliverypro</a> |
+| C++ | 2 | ▊ | 71 | #2 <a href="https://github.com/wagerr/wagerr">wagerr/wagerr</a> |
+| Go | 2 | ▊ | 10 | #11 <a href="https://github.com/hellcat443/hellcat">hellcat443/hellcat</a> |
+| Dart | 2 | ▊ | 9 | #13 <a href="https://github.com/roock3r/eshop-mobile">roock3r/eshop-mobile</a> |
+| Java | 2 | ▊ | 2 | #47 <a href="https://github.com/Carlosm99/Belize-Ticketing-system-model-xe">Carlosm99/Belize-Ticketing-system-model…</a> |
+| Svelte | 2 | ▊ | 1 | #37 <a href="https://github.com/Faculty-of-Science-Technology/UBSC-Chapter-Website">Faculty-of-Science-Technology/UBSC-Chap…</a> |
+| R | 1 | ▍ | 21 | #6 <a href="https://github.com/donaldtmcknight/microDecon">donaldtmcknight/microDecon</a> |
+| Nix | 1 | ▍ | 4 | #16 <a href="https://github.com/andreshungbz/nixconfig">andreshungbz/nixconfig</a> |
+| Perl | 1 | ▍ | 2 | #29 <a href="https://github.com/franckporcher/perl5-Franckys-Error">franckporcher/perl5-Franckys-Error</a> |
+| templ | 1 | ▍ | 2 | #28 <a href="https://github.com/ezlosswm/bayside-buzz">ezlosswm/bayside-buzz</a> |
+| TSQL | 1 | ▍ | 2 | #34 <a href="https://github.com/jimidle/tsqlparser">jimidle/tsqlparser</a> |
+| Jupyter Notebook | 1 | ▍ | 1 | #52 <a href="https://github.com/FranceCawich/Pest-Detection-using-CNN">FranceCawich/Pest-Detection-using-CNN</a> |
+| Ruby | 1 | ▍ | 1 | #57 <a href="https://github.com/JevonMckenzie/redmine">JevonMckenzie/redmine</a> |
+| Shell | 1 | ▍ | 1 | #67 <a href="https://github.com/ReynerioSamos/bashscripts">ReynerioSamos/bashscripts</a> |
+| QML | 1 | ▍ | 0 | #73 <a href="https://github.com/sierrab1989/omarchy-pingscope">sierrab1989/omarchy-pingscope</a> |
+| Solidity | 1 | ▍ | 0 | #93 <a href="https://github.com/aussiedigitalofficial/AUDB">aussiedigitalofficial/AUDB</a> |
+| Swift | 1 | ▍ | 0 | #71 <a href="https://github.com/AllenGuerra/scrollviewios">AllenGuerra/scrollviewios</a> |
+| Visual Basic .NET | 1 | ▍ | 0 | #89 <a href="https://github.com/AntoCobRamos2003/PE_AADelivery">AntoCobRamos2003/PE&#95;AADelivery</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +779,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central America:</b> 🇨🇷 <a href="./costa-rica.md">Costa Rica</a> · 🇸🇻 <a href="./el-salvador.md">El Salvador</a> · 🇬🇹 <a href="./guatemala.md">Guatemala</a> · 🇭🇳 <a href="./honduras.md">Honduras</a> · 🇲🇽 <a href="./mexico.md">Mexico</a> · 🇳🇮 <a href="./nicaragua.md">Nicaragua</a> · 🇵🇦 <a href="./panama.md">Panama</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./belgium.md">← 🇧🇪 Belgium</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./benin.md">🇧🇯 Benin →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

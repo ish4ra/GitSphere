@@ -4,39 +4,42 @@
 
 # 🇲🇰 North Macedonia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/north-macedonia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/north-macedonia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br>Developers<br><sub>🟡 949</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br>Contributors<br><sub>🟡 121</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MK.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 27k | Python | 10 Dec 2026 | <a href="../data/MK.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/usekaneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usekaneo/kaneo"><b>usekaneo/kaneo</b></a><br><sub>⚡ Project management that doesn&#39;t become the project. Boards, Gantt charts, and GitHub integration. Self-host it or use…</sub></td>
 <td align="right"><b>10,038</b></td>
 <td align="right">1,026</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/MTrajK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MTrajK/coding-problems"><b>MTrajK/coding-problems</b></a><br><sub>Solutions for various coding/algorithmic problems and many useful resources for learning algorithms and data structures</sub></td>
 <td align="right"><b>3,404</b></td>
 <td align="right">629</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/eritislami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eritislami/evobot"><b>eritislami/evobot</b></a><br><sub>🤖 EvoBot is a Discord Music Bot built with TypeScript + Discord.js, includes Docker builds &amp; localization in 20+ langu…</sub></td>
 <td align="right"><b>1,860</b></td>
 <td align="right">1,949</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by Python (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 19 | ████████ | 4.4k | #2 <a href="https://github.com/MTrajK/coding-problems">MTrajK/coding-problems</a> |
+| JavaScript | 12 | █████ | 1.6k | #9 <a href="https://github.com/doxout/recluster">doxout/recluster</a> |
+| No language detected | 12 | █████ | 258 | #39 <a href="https://github.com/bor0/gidti">bor0/gidti</a> |
+| Java | 11 | ████▋ | 2.6k | #6 <a href="https://github.com/sAleksovski/react-native-android-widget">sAleksovski/react-native-android-widget</a> |
+| TypeScript | 8 | ███▍ | 12k | #1 <a href="https://github.com/usekaneo/kaneo">usekaneo/kaneo</a> |
+| C++ | 7 | ███ | 416 | #24 <a href="https://github.com/bor0/evm-esp32">bor0/evm-esp32</a> |
+| PHP | 4 | █▋ | 423 | #22 <a href="https://github.com/gdarko/laravel-vue-starter">gdarko/laravel-vue-starter</a> |
+| C# | 4 | █▋ | 84 | #42 <a href="https://github.com/EmitKnowledge/Signals">EmitKnowledge/Signals</a> |
+| Swift | 3 | █▎ | 1.2k | #5 <a href="https://github.com/sasojadrovski/SJFluidSegmentedControl">sasojadrovski/SJFluidSegmentedControl</a> |
+| CSS | 3 | █▎ | 412 | #12 <a href="https://github.com/ZoranPandovski/awesome-testing-tools">ZoranPandovski/awesome-testing-tools</a> |
+| Kotlin | 3 | █▎ | 91 | #36 <a href="https://github.com/NikolaDespotoski/BottomSheetSample">NikolaDespotoski/BottomSheetSample</a> |
+| Jupyter Notebook | 2 | ▉ | 1.5k | #4 <a href="https://github.com/ZoranPandovski/al-go-rithms">ZoranPandovski/al-go-rithms</a> |
+| HTML | 2 | ▉ | 857 | #8 <a href="https://github.com/AdaptiveScale/lxdui">AdaptiveScale/lxdui</a> |
+| Go | 2 | ▉ | 234 | #16 <a href="https://github.com/losisin/helm-values-schema-json">losisin/helm-values-schema-json</a> |
+| SCSS | 2 | ▉ | 34 | #50 <a href="https://github.com/gocemitevski/bushava-azbuka">gocemitevski/bushava-azbuka</a> |
+| OCaml | 1 | ▍ | 215 | #17 <a href="https://github.com/Risto-Stevcev/bastet">Risto-Stevcev/bastet</a> |
+| Dart | 1 | ▍ | 169 | #19 <a href="https://github.com/webfactorymk/flutter-template">webfactorymk/flutter-template</a> |
+| Erlang | 1 | ▍ | 81 | #35 <a href="https://github.com/gdamjan/erlang-irc-bot">gdamjan/erlang-irc-bot</a> |
+| Rust | 1 | ▍ | 43 | #46 <a href="https://github.com/kondinskis/hyperx-cloud-flight">kondinskis/hyperx-cloud-flight</a> |
+| Starlark | 1 | ▍ | 21 | #55 <a href="https://github.com/flakrimjusufi/grpc-with-rest">flakrimjusufi/grpc-with-rest</a> |
+| C | 1 | ▍ | 11 | #66 <a href="https://github.com/bokic/ezp2019">bokic/ezp2019</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./north-korea.md">← 🇰🇵 North Korea</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./northern-mariana-islands.md">🇲🇵 Northern Mariana Islands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

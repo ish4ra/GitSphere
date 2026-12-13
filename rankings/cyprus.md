@@ -4,39 +4,42 @@
 
 # 🇨🇾 Cyprus
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/cyprus.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/cyprus.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br>Developers<br><sub>🟡 985</sub></a> | <a href="./contributors/cyprus.md">🔥<br>Contributors<br><sub>🟡 144</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/CY.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 196k | Go | 10 Dec 2026 | <a href="../data/CY.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardHome"><b>AdguardTeam/AdGuardHome</b></a><br><sub>Network-wide ads &amp; trackers blocking DNS server</sub></td>
 <td align="right"><b>39,265</b></td>
 <td align="right">2,670</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/zloirock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zloirock/core-js"><b>zloirock/core-js</b></a><br><sub>Standard Library</sub></td>
 <td align="right"><b>25,513</b></td>
 <td align="right">1,668</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/cognitive-load"><b>zakirullin/cognitive-load</b></a><br><sub>🧠 Cognitive load is what matters</sub></td>
 <td align="right"><b>12,566</b></td>
 <td align="right">310</td>
@@ -724,6 +727,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by No language detected (13 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 13 | ████████ | 38k | #3 <a href="https://github.com/zakirullin/cognitive-load">zakirullin/cognitive-load</a> |
+| Go | 11 | ██████▊ | 34k | #4 <a href="https://github.com/centrifugal/centrifugo">centrifugal/centrifugo</a> |
+| JavaScript | 11 | ██████▊ | 31k | #2 <a href="https://github.com/zloirock/core-js">zloirock/core-js</a> |
+| TypeScript | 9 | █████▌ | 49k | #1 <a href="https://github.com/AdguardTeam/AdGuardHome">AdguardTeam/AdGuardHome</a> |
+| Python | 9 | █████▌ | 5.8k | #26 <a href="https://github.com/TezRomacH/python-package-template">TezRomacH/python-package-template</a> |
+| Emacs Lisp | 7 | ████▎ | 4.8k | #25 <a href="https://github.com/dgutov/diff-hl">dgutov/diff-hl</a> |
+| C++ | 6 | ███▊ | 3.1k | #39 <a href="https://github.com/stachenov/quazip">stachenov/quazip</a> |
+| C | 4 | ██▌ | 3.7k | #13 <a href="https://github.com/pikvm/ustreamer">pikvm/ustreamer</a> |
+| C# | 4 | ██▌ | 2.6k | #23 <a href="https://github.com/polterguy/magic">polterguy/magic</a> |
+| Adblock Filter List | 3 | █▉ | 6.5k | #8 <a href="https://github.com/AdguardTeam/AdguardFilters">AdguardTeam/AdguardFilters</a> |
+| PHP | 3 | █▉ | 2.4k | #17 <a href="https://github.com/goaop/framework">goaop/framework</a> |
+| Objective-C | 3 | █▉ | 1.2k | #55 <a href="https://github.com/mavris/MMLanScan">mavris/MMLanScan</a> |
+| Rust | 2 | █▎ | 4.4k | #11 <a href="https://github.com/TrustTunnel/TrustTunnel">TrustTunnel/TrustTunnel</a> |
+| HTML | 2 | █▎ | 1.3k | #33 <a href="https://github.com/paracycle/slackthemes">paracycle/slackthemes</a> |
+| Java | 2 | █▎ | 1.2k | #35 <a href="https://github.com/AdguardTeam/ContentBlocker">AdguardTeam/ContentBlocker</a> |
+| Jupyter Notebook | 2 | █▎ | 920 | #61 <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts">alexanderskulikov/discrete-math-python-…</a> |
+| Shell | 2 | █▎ | 767 | #69 <a href="https://github.com/AdguardTeam/adguardcert">AdguardTeam/adguardcert</a> |
+| Swift | 1 | ▋ | 1.7k | #16 <a href="https://github.com/AdguardTeam/AdguardForiOS">AdguardTeam/AdguardForiOS</a> |
+| Vue | 1 | ▋ | 697 | #40 <a href="https://github.com/arkntools/arknights-toolbox">arkntools/arknights-toolbox</a> |
+| SCSS | 1 | ▋ | 579 | #50 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |
+| Lua | 1 | ▋ | 473 | #59 <a href="https://github.com/vladimir-kotikov/clink-completions">vladimir-kotikov/clink-completions</a> |
+| Groovy | 1 | ▋ | 385 | #80 <a href="https://github.com/jk1/Gradle-License-Report">jk1/Gradle-License-Report</a> |
+| Rich Text Format | 1 | ▋ | 334 | #97 <a href="https://github.com/nival/Blitzkrieg">nival/Blitzkrieg</a> |
+| CSS | 1 | ▋ | 331 | #100 <a href="https://github.com/arturpanteleev/backendinterview">arturpanteleev/backendinterview</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +773,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇰🇼 <a href="./kuwait.md">Kuwait</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./curacao.md">← 🇨🇼 Curaçao</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./czechia.md">🇨🇿 Czechia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

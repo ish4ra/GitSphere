@@ -4,41 +4,44 @@
 
 # 🇻🇺 Vanuatu
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/vanuatu.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/vanuatu.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 56</sub> | <a href="./developers/vanuatu.md">👥<br>Developers<br><sub>🟡 80</sub></a> | <a href="./contributors/vanuatu.md">🔥<br>Contributors<br><sub>🟡 20</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **56** | 13 Dec 2026 | <a href="../data/VU.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **56** | ★ 49 | JavaScript | 13 Dec 2026 | <a href="../data/VU.json">JSON</a> |
 
 > **Not yet re-verified.** 45 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/alfnitacoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alfnitacoder/FB-AutoPasswordGen-Brutforce"><b>alfnitacoder/FB-AutoPasswordGen-Brutforce</b></a><br><sub>FB password generate and bruteforce</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/fayrlight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fayrlight/huawei_bootloader_phone_reversal_bruter"><b>fayrlight/huawei&#95;bootloader&#95;phone&#95;reversal&#95;bruter</b></a><br><sub>!</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Vanuatu-National-Statistics-Office.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vanuatu-National-Statistics-Office/climate-change-natural-disasters"><b>Vanuatu-National-Statistics-Office/climate-change-natural-disasters</b></a><br><sub>Building capacity to integrate Machine Learning (ML) and Satellite Imagery for Climate Change Monitoring and Disaster P…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -418,6 +421,28 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>12 languages</b> — led by No language detected (26 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 26 | ████████ | 4 | #8 <a href="https://github.com/Cameron-TripleC/hello-world">Cameron-TripleC/hello-world</a> |
+| JavaScript | 6 | █▉ | 2 | #6 <a href="https://github.com/APCSadmin/melanesian-women-today">APCSadmin/melanesian-women-today</a> |
+| Python | 5 | █▌ | 35 | #1 <a href="https://github.com/alfnitacoder/FB-AutoPasswordGen-Brutforce">alfnitacoder/FB-AutoPasswordGen-Brutfor…</a> |
+| TypeScript | 4 | █▎ | 3 | #4 <a href="https://github.com/worthlesspixels/smart_swap">worthlesspixels/smart&#95;swap</a> |
+| C# | 3 | ▉ | 0 | #13 <a href="https://github.com/52158278/GOLDRULER">52158278/GOLDRULER</a> |
+| CSS | 3 | ▉ | 0 | #16 <a href="https://github.com/antzjosh/student-registry">antzjosh/student-registry</a> |
+| HTML | 3 | ▉ | 0 | #14 <a href="https://github.com/AleksanderAleksander/frontendmaster.github.io">AleksanderAleksander/frontendmaster.git…</a> |
+| C++ | 2 | ▋ | 2 | #5 <a href="https://github.com/opalcoinnet/opalcoin">opalcoinnet/opalcoin</a> |
+| Jupyter Notebook | 1 | ▎ | 3 | #3 <a href="https://github.com/Vanuatu-National-Statistics-Office/climate-change-natural-disasters">Vanuatu-National-Statistics-Office/clim…</a> |
+| R | 1 | ▎ | 0 | #24 <a href="https://github.com/gbaltor/Handicraft-Industrial-Permits">gbaltor/Handicraft-Industrial-Permits</a> |
+| Ruby | 1 | ▎ | 0 | #46 <a href="https://github.com/smento32/github-slideshow">smento32/github-slideshow</a> |
+| Shell | 1 | ▎ | 0 | #22 <a href="https://github.com/davidtalo2021/open-sdg-simple-starter">davidtalo2021/open-sdg-simple-starter</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -431,7 +456,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Melanesia:</b> 🇫🇯 <a href="./fiji.md">Fiji</a> · 🇳🇨 <a href="./new-caledonia.md">New Caledonia</a> · 🇵🇬 <a href="./papua-new-guinea.md">Papua New Guinea</a> · 🇸🇧 <a href="./solomon-islands.md">Solomon Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./uzbekistan.md">← 🇺🇿 Uzbekistan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./vatican-city.md">🇻🇦 Vatican City →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

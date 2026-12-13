@@ -4,41 +4,44 @@
 
 # 🇲🇭 Marshall Islands
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/marshall-islands.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/marshall-islands.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 83</sub> | <a href="./developers/marshall-islands.md">👥<br>Developers<br><sub>🟡 39</sub></a> | <a href="./contributors/marshall-islands.md">🔥<br>Contributors<br><sub>🟡 8</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **83** | 10 Dec 2026 | <a href="../data/MH.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **83** | ★ 7.7k | TypeScript | 10 Dec 2026 | <a href="../data/MH.json">JSON</a> |
 
 > **Not yet re-verified.** 28 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-codex-plugins"><b>hashgraph-online/awesome-codex-plugins</b></a><br><sub>A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace. See live plu…</sub></td>
 <td align="right"><b>1,671</b></td>
 <td align="right">663</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/standards-sdk"><b>hashgraph-online/standards-sdk</b></a><br><sub>The official HOL Standards SDK, implementing the standards found in https://hol.org/docs/standards</sub></td>
 <td align="right"><b>1,286</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-ai-plugins"><b>hashgraph-online/awesome-ai-plugins</b></a><br><sub>A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini,…</sub></td>
 <td align="right"><b>1,166</b></td>
 <td align="right">1,407</td>
@@ -607,6 +610,32 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>16 languages</b> — led by No language detected (34 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 34 | ████████ | 666 | #6 <a href="https://github.com/P20-ORG/P-20-Blockchain">P20-ORG/P-20-Blockchain</a> |
+| TypeScript | 14 | ███▎ | 1.8k | #2 <a href="https://github.com/hashgraph-online/standards-sdk">hashgraph-online/standards-sdk</a> |
+| Python | 9 | ██▏ | 3.1k | #1 <a href="https://github.com/hashgraph-online/awesome-codex-plugins">hashgraph-online/awesome-codex-plugins</a> |
+| JavaScript | 5 | █▏ | 201 | #10 <a href="https://github.com/hashgraph-online/skill-publish">hashgraph-online/skill-publish</a> |
+| C++ | 4 | █ | 285 | #11 <a href="https://github.com/portable-lce/portable-lce">portable-lce/portable-lce</a> |
+| Rust | 3 | ▊ | 1.2k | #4 <a href="https://github.com/hashgraph-online/hol-guard">hashgraph-online/hol-guard</a> |
+| Solidity | 3 | ▊ | 2 | #41 <a href="https://github.com/deltav-deltaverse/DeltaVerse">deltav-deltaverse/DeltaVerse</a> |
+| HTML | 3 | ▊ | 1 | #46 <a href="https://github.com/djan-goon/Fitness-thing">djan-goon/Fitness-thing</a> |
+| Go | 1 | ▎ | 325 | #7 <a href="https://github.com/hashgraph-online/standards-sdk-go">hashgraph-online/standards-sdk-go</a> |
+| C | 1 | ▎ | 73 | #13 <a href="https://github.com/Naville/MobileGestaltHooking">Naville/MobileGestaltHooking</a> |
+| Blade | 1 | ▎ | 1 | #54 <a href="https://github.com/TheErebusProject/ErebusMarketplaceScript">TheErebusProject/ErebusMarketplaceScript</a> |
+| Verilog | 1 | ▎ | 1 | #55 <a href="https://github.com/usrlibzy/w5100s-verilog">usrlibzy/w5100s-verilog</a> |
+| C# | 1 | ▎ | 0 | #56 <a href="https://github.com/IOTAContentCreatorDAO/discord-ultimate-price-bot">IOTAContentCreatorDAO/discord-ultimate-…</a> |
+| Java | 1 | ▎ | 0 | #80 <a href="https://github.com/ms-spring/Springgame2">ms-spring/Springgame2</a> |
+| Jupyter Notebook | 1 | ▎ | 0 | #57 <a href="https://github.com/pythonkwaj/python_basics_with_jupyter">pythonkwaj/python&#95;basics&#95;with&#95;jupyter</a> |
+| PowerShell | 1 | ▎ | 0 | #79 <a href="https://github.com/mecrmi/MS365CallFlowVisual">mecrmi/MS365CallFlowVisual</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -620,7 +649,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇬🇺 <a href="./guam.md">Guam</a> · 🇰🇮 <a href="./kiribati.md">Kiribati</a> · 🇫🇲 <a href="./micronesia.md">Micronesia</a> · 🇳🇷 <a href="./nauru.md">Nauru</a> · 🇲🇵 <a href="./northern-mariana-islands.md">Northern Mariana Islands</a> · 🇵🇼 <a href="./palau.md">Palau</a> · 🇺🇲 <a href="./u-s-outlying-islands.md">U.S. Outlying Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./malta.md">← 🇲🇹 Malta</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./martinique.md">🇲🇶 Martinique →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

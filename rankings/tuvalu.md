@@ -4,41 +4,44 @@
 
 # 🇹🇻 Tuvalu
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/tuvalu.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/tuvalu.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 22</sub> | <a href="./developers/tuvalu.md">👥<br>Developers<br><sub>🟢 25</sub></a> | <a href="./contributors/tuvalu.md">🔥<br>Contributors<br><sub>🟢 7</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **22** | 13 Dec 2026 | <a href="../data/TV.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **22** | ★ 39 | HTML | 13 Dec 2026 | <a href="../data/TV.json">JSON</a> |
 
 > **Not yet re-verified.** 15 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/maid-zone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maid-zone/soundcloak"><b>maid-zone/soundcloak</b></a><br><sub>mirror of https://git.maid.zone/stuff/soundcloak</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">5</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/xubeiyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xubeiyan/Nscripter2-API"><b>xubeiyan/Nscripter2-API</b></a><br><sub>API manual chinese version for NScripter2</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Bubblingo0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bubblingo0/http2socks5"><b>Bubblingo0/http2socks5</b></a><br><sub>C++ http to socks5 proxy forwarder base on Boost.Asio</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -180,6 +183,24 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>8 languages</b> — led by No language detected (12 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 12 | ████████ | 2 | #4 <a href="https://github.com/CasualModernPGM/ModernMaps">CasualModernPGM/ModernMaps</a> |
+| HTML | 3 | ██ | 7 | #2 <a href="https://github.com/xubeiyan/Nscripter2-API">xubeiyan/Nscripter2-API</a> |
+| JavaScript | 2 | █▍ | 1 | #6 <a href="https://github.com/enaros/cardgame">enaros/cardgame</a> |
+| Go | 1 | ▋ | 27 | #1 <a href="https://github.com/maid-zone/soundcloak">maid-zone/soundcloak</a> |
+| C++ | 1 | ▋ | 1 | #3 <a href="https://github.com/Bubblingo0/http2socks5">Bubblingo0/http2socks5</a> |
+| GDScript | 1 | ▋ | 1 | #5 <a href="https://github.com/Dan-Creative/godot-3D-carousel-menu">Dan-Creative/godot-3D-carousel-menu</a> |
+| CSS | 1 | ▋ | 0 | #12 <a href="https://github.com/cordcutters/brawlpage-wiki">cordcutters/brawlpage-wiki</a> |
+| Java | 1 | ▋ | 0 | #10 <a href="https://github.com/binge-inc/binge">binge-inc/binge</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -193,7 +214,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./turks-caicos-islands.md">← 🇹🇨 Turks &amp; Caicos Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./u-s-outlying-islands.md">🇺🇲 U.S. Outlying Islands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

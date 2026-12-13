@@ -4,19 +4,22 @@
 
 # 🇻🇬 British Virgin Islands
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../british-virgin-islands.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/british-virgin-islands.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../british-virgin-islands.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | <a href="../developers/british-virgin-islands.md">👥<br>Developers<br><sub>🟢 85</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 18</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **18** | 04 Dec 2026 | <a href="../../data/contributors/VG.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **18** | 6.6k | 04 Dec 2026 | <a href="../../data/contributors/VG.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/AI-Isaiah"><img src="https://avatars.githubusercontent.com/u/117355363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AI-Isaiah"><b>AI-Isaiah</b></a><br><sub>&#64;AI-Isaiah · 4 followers</sub></td>
 <td align="right"><b>4,391</b></td>
 <td align="right">3,004</td>
@@ -33,7 +36,7 @@
 <td align="right">43</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/justmoon"><img src="https://avatars.githubusercontent.com/u/53233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justmoon"><b>Stefan Thomas</b></a><br><sub>&#64;justmoon · 556 followers</sub></td>
 <td align="right"><b>1,851</b></td>
 <td align="right">1,851</td>
@@ -42,7 +45,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/BazaarsBZR"><img src="https://avatars.githubusercontent.com/u/102147094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BazaarsBZR"><b>Bazaars</b></a><br><sub>&#64;BazaarsBZR · 86 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">112</td>
@@ -188,6 +191,42 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [AI-Isaiah](https://github.com/AI-Isaiah) <sub>&#64;AI-Isaiah</sub> | **1,339** | #1 |
+| 🥈 | [Melbo](https://github.com/melbo-io) <sub>&#64;melbo-io</sub> | **19** | #6 |
+| 🥉 | [N&#39;Khoy K. R. Stoutt](https://github.com/khaliidrahiim) <sub>&#64;khaliidrahiim</sub> | **5** | #5 |
+| 4 | [Dominick](https://github.com/Domi261) <sub>&#64;Domi261</sub> | **5** | #7 |
+| 5 | [Dietmar Lichota](https://github.com/dlichota) <sub>&#64;dlichota</sub> | **2** | #4 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [N&#39;Khoy K. R. Stoutt](https://github.com/khaliidrahiim) <sub>&#64;khaliidrahiim</sub> | **1** | #5 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [AI-Isaiah](https://github.com/AI-Isaiah) <sub>&#64;AI-Isaiah</sub> | **43** | #1 |
+| 🥈 | [N&#39;Khoy K. R. Stoutt](https://github.com/khaliidrahiim) <sub>&#64;khaliidrahiim</sub> | **5** | #5 |
+| 🥉 | [Michael Bleistein](https://github.com/Bleistein) <sub>&#64;Bleistein</sub> | **4** | #12 |
+| 4 | [Melbo](https://github.com/melbo-io) <sub>&#64;melbo-io</sub> | **1** | #6 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -200,7 +239,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./british-indian-ocean-territory.md">← 🇮🇴 British Indian Ocean Territory</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./brunei.md">🇧🇳 Brunei →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

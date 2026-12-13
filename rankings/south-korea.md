@@ -4,39 +4,42 @@
 
 # 🇰🇷 South Korea
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/south-korea.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/south-korea.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/south-korea.md">👥<br>Developers<br><sub>🟢 1,000</sub></a> | <a href="./contributors/south-korea.md">🔥<br>Contributors<br><sub>🟡 151</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/KR.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 959k | Python | 10 Dec 2026 | <a href="../data/KR.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/code-yeongyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-yeongyu/oh-my-openagent"><b>code-yeongyu/oh-my-openagent</b></a><br><sub>OmO: Just type &quot;mass ulw&quot; keyword with your prompt. Now you are the master of graph engineering.</sub></td>
 <td align="right"><b>71,486</b></td>
 <td align="right">5,871</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/mingrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mingrammer/diagrams"><b>mingrammer/diagrams</b></a><br><sub>:art: Diagram as Code for prototyping cloud system architectures</sub></td>
 <td align="right"><b>42,854</b></td>
 <td align="right">2,737</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/oh-my-claudecode"><b>Yeachan-Heo/oh-my-claudecode</b></a><br><sub>Teams-first Multi-agent orchestration for Claude Code</sub></td>
 <td align="right"><b>41,328</b></td>
 <td align="right">3,676</td>
@@ -724,6 +727,34 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>18 languages</b> — led by Python (29 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 29 | ████████ | 246k | #2 <a href="https://github.com/mingrammer/diagrams">mingrammer/diagrams</a> |
+| TypeScript | 17 | ████▊ | 259k | #1 <a href="https://github.com/code-yeongyu/oh-my-openagent">code-yeongyu/oh-my-openagent</a> |
+| No language detected | 17 | ████▊ | 123k | #14 <a href="https://github.com/public-api-lists/public-api-lists">public-api-lists/public-api-lists</a> |
+| JavaScript | 8 | ██▎ | 68k | #17 <a href="https://github.com/davidshimjs/qrcodejs">davidshimjs/qrcodejs</a> |
+| Rust | 5 | █▍ | 25k | #44 <a href="https://github.com/junhoyeo/tokscale">junhoyeo/tokscale</a> |
+| Go | 4 | █▏ | 19k | #39 <a href="https://github.com/jiwoochris/artex-global">jiwoochris/artex-global</a> |
+| Swift | 3 | ▉ | 11k | #64 <a href="https://github.com/devxoul/Then">devxoul/Then</a> |
+| TeX | 2 | ▌ | 55k | #8 <a href="https://github.com/posquit0/Awesome-CV">posquit0/Awesome-CV</a> |
+| Java | 2 | ▌ | 48k | #7 <a href="https://github.com/opendataloader-project/opendataloader-pdf">opendataloader-project/opendataloader-p…</a> |
+| Jupyter Notebook | 2 | ▌ | 19k | #16 <a href="https://github.com/graykode/nlp-tutorial">graykode/nlp-tutorial</a> |
+| Shell | 2 | ▌ | 11k | #31 <a href="https://github.com/Dhghomon/easy_rust">Dhghomon/easy&#95;rust</a> |
+| C++ | 2 | ▌ | 11k | #34 <a href="https://github.com/ipkn/crow">ipkn/crow</a> |
+| Kotlin | 2 | ▌ | 6.2k | #95 <a href="https://github.com/kyujin-cho/pixel-volte-patch">kyujin-cho/pixel-volte-patch</a> |
+| C# | 1 | ▎ | 36k | #4 <a href="https://github.com/KnifeLemon/Filee">KnifeLemon/Filee</a> |
+| SCSS | 1 | ▎ | 6.0k | #47 <a href="https://github.com/black7375/Firefox-UI-Fix">black7375/Firefox-UI-Fix</a> |
+| Handlebars | 1 | ▎ | 5.6k | #49 <a href="https://github.com/yeun/open-color">yeun/open-color</a> |
+| Ruby | 1 | ▎ | 5.2k | #53 <a href="https://github.com/hahwul/WebHackersWeapons">hahwul/WebHackersWeapons</a> |
+| C | 1 | ▎ | 3.5k | #82 <a href="https://github.com/vozlt/nginx-module-vts">vozlt/nginx-module-vts</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +767,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Asia:</b> 🇨🇳 <a href="./china.md">China</a> · 🇭🇰 <a href="./hong-kong.md">Hong Kong</a> · 🇯🇵 <a href="./japan.md">Japan</a> · 🇲🇴 <a href="./macao.md">Macao</a> · 🇲🇳 <a href="./mongolia.md">Mongolia</a> · 🇰🇵 <a href="./north-korea.md">North Korea</a> · 🇹🇼 <a href="./taiwan.md">Taiwan</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./south-georgia-south-sandwich-islands.md">← 🇬🇸 South Georgia &amp; South Sandwich Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./south-sudan.md">🇸🇸 South Sudan →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

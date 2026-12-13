@@ -4,39 +4,42 @@
 
 # 🇦🇲 Armenia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/armenia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/armenia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br>Developers<br><sub>🟡 937</sub></a> | <a href="./contributors/armenia.md">🔥<br>Contributors<br><sub>🟡 139</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/AM.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 93k | Python | 10 Dec 2026 | <a href="../data/AM.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/nopSolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nopSolutions/nopCommerce"><b>nopSolutions/nopCommerce</b></a><br><sub>ASP.NET Core eCommerce software. nopCommerce is a free and open-source shopping cart.</sub></td>
 <td align="right"><b>10,193</b></td>
 <td align="right">6,053</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/suren-atoyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suren-atoyan/monaco-react"><b>suren-atoyan/monaco-react</b></a><br><sub>Monaco Editor for React - use the monaco-editor in any React application without needing to use webpack (or rollup/parc…</sub></td>
 <td align="right"><b>4,767</b></td>
 <td align="right">323</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/USearch"><b>unum-cloud/USearch</b></a><br><sub>One proximity graph for vector search, sparse products &amp; attention across RAM, VRAM &amp; NVMe, over dense vectors, sequenc…</sub></td>
 <td align="right"><b>4,423</b></td>
 <td align="right">394</td>
@@ -724,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by Python (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 16 | ████████ | 9.9k | #11 <a href="https://github.com/ai-forever/ru-gpts">ai-forever/ru-gpts</a> |
+| JavaScript | 12 | ██████ | 7.8k | #5 <a href="https://github.com/screeps/screeps">screeps/screeps</a> |
+| Kotlin | 11 | █████▌ | 5.7k | #19 <a href="https://github.com/robertlevonyan/material-chip-view">robertlevonyan/material-chip-view</a> |
+| TypeScript | 10 | █████ | 13k | #2 <a href="https://github.com/suren-atoyan/monaco-react">suren-atoyan/monaco-react</a> |
+| Java | 7 | ███▌ | 6.2k | #12 <a href="https://github.com/armcha/Space-Navigation-View">armcha/Space-Navigation-View</a> |
+| C# | 6 | ███ | 12k | #1 <a href="https://github.com/nopSolutions/nopCommerce">nopSolutions/nopCommerce</a> |
+| Jupyter Notebook | 6 | ███ | 5.7k | #9 <a href="https://github.com/ai-forever/Kandinsky-2">ai-forever/Kandinsky-2</a> |
+| C++ | 5 | ██▌ | 7.3k | #3 <a href="https://github.com/unum-cloud/USearch">unum-cloud/USearch</a> |
+| No language detected | 5 | ██▌ | 5.6k | #4 <a href="https://github.com/ivbeg/awesome-status-pages">ivbeg/awesome-status-pages</a> |
+| HTML | 3 | █▌ | 4.1k | #7 <a href="https://github.com/modularcode/modular-admin-html">modularcode/modular-admin-html</a> |
+| C | 3 | █▌ | 3.9k | #10 <a href="https://github.com/vtereshkov/umka-lang">vtereshkov/umka-lang</a> |
+| Swift | 3 | █▌ | 3.7k | #6 <a href="https://github.com/khoren93/SwiftHub">khoren93/SwiftHub</a> |
+| PHP | 3 | █▌ | 2.1k | #16 <a href="https://github.com/khanamiryan/php-qrcode-detector-decoder">khanamiryan/php-qrcode-detector-decoder</a> |
+| Go | 3 | █▌ | 1.9k | #17 <a href="https://github.com/m0n0x41d/haft">m0n0x41d/haft</a> |
+| Cuda | 1 | ▌ | 1.3k | #21 <a href="https://github.com/unum-cloud/UForm">unum-cloud/UForm</a> |
+| Vala | 1 | ▌ | 399 | #55 <a href="https://github.com/bleakgrey/tootle">bleakgrey/tootle</a> |
+| Vim Script | 1 | ▌ | 397 | #57 <a href="https://github.com/bagrat/vim-buffet">bagrat/vim-buffet</a> |
+| Haxe | 1 | ▌ | 338 | #67 <a href="https://github.com/RealyUniqueName/StablexUI">RealyUniqueName/StablexUI</a> |
+| Pascal | 1 | ▌ | 296 | #77 <a href="https://github.com/vtereshkov/xdpw">vtereshkov/xdpw</a> |
+| PLpgSQL | 1 | ▌ | 250 | #89 <a href="https://github.com/EngineerSpock/postgres-course-ru">EngineerSpock/postgres-course-ru</a> |
+| Rust | 1 | ▌ | 236 | #96 <a href="https://github.com/armgabrielyan/deadbranch">armgabrielyan/deadbranch</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇰🇼 <a href="./kuwait.md">Kuwait</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./argentina.md">← 🇦🇷 Argentina</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./aruba.md">🇦🇼 Aruba →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,41 +4,44 @@
 
 # 🇬🇲 Gambia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/gambia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/gambia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/gambia.md">👥<br>Developers<br><sub>🟡 426</sub></a> | <a href="./contributors/gambia.md">🔥<br>Contributors<br><sub>🟡 116</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/GM.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 240 | HTML | 13 Dec 2026 | <a href="../data/GM.json">JSON</a> |
 
 > **Not yet re-verified.** 15 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/jattanjie21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jattanjie21/plan-and-build"><b>jattanjie21/plan-and-build</b></a><br><sub>A Claude Code skill that turns a vague feature idea or bug report into working, tested code.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/PaAmatJow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PaAmatJow/awwwards-landing-page-next-framermotion-gsap"><b>PaAmatJow/awwwards-landing-page-next-framermotion-gsap</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/mathewharb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathewharb/SCHOOL-MANAGEMENT-System"><b>mathewharb/SCHOOL-MANAGEMENT-System</b></a><br><sub>This is an online school management system developed in PHP using the Codeigniter Framework</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">18</td>
@@ -726,6 +729,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by No language detected (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 23 | ████████ | 22 | #10 <a href="https://github.com/touraye/under-doz">touraye/under-doz</a> |
+| HTML | 17 | █████▉ | 44 | #7 <a href="https://github.com/Integify/pr-playground">Integify/pr-playground</a> |
+| JavaScript | 11 | ███▉ | 20 | #14 <a href="https://github.com/thanos14million605/FoodyDrop">thanos14million605/FoodyDrop</a> |
+| Python | 10 | ███▌ | 13 | #15 <a href="https://github.com/2MCorp/openimis-be-graphql-fhir-converter_py">2MCorp/openimis-be-graphql-fhir-convert…</a> |
+| TypeScript | 9 | ███▏ | 31 | #2 <a href="https://github.com/PaAmatJow/awwwards-landing-page-next-framermotion-gsap">PaAmatJow/awwwards-landing-page-next-fr…</a> |
+| Jupyter Notebook | 6 | ██▏ | 5 | #18 <a href="https://github.com/assanlaye/crop-planting-prediction">assanlaye/crop-planting-prediction</a> |
+| CSS | 4 | █▍ | 3 | #37 <a href="https://github.com/Agent957/UTG-Protal">Agent957/UTG-Protal</a> |
+| C | 3 | █ | 20 | #4 <a href="https://github.com/geniuskidkanyi/aic8800">geniuskidkanyi/aic8800</a> |
+| PHP | 2 | ▊ | 17 | #3 <a href="https://github.com/mathewharb/SCHOOL-MANAGEMENT-System">mathewharb/SCHOOL-MANAGEMENT-System</a> |
+| Dart | 2 | ▊ | 3 | #31 <a href="https://github.com/ZaynSaul/todo-flutter-php">ZaynSaul/todo-flutter-php</a> |
+| R | 2 | ▊ | 2 | #19 <a href="https://github.com/MPB-mrcg/Pfalciparum_Mali_geo_temp_popgen">MPB-mrcg/Pfalciparum&#95;Mali&#95;geo&#95;temp&#95;popg…</a> |
+| Shell | 1 | ▍ | 18 | #1 <a href="https://github.com/jattanjie21/plan-and-build">jattanjie21/plan-and-build</a> |
+| GDScript | 1 | ▍ | 16 | #5 <a href="https://github.com/Michael-Jalloh/SyncDeck">Michael-Jalloh/SyncDeck</a> |
+| Kotlin | 1 | ▍ | 13 | #6 <a href="https://github.com/ebrimasamba/react-native-sms-retriever">ebrimasamba/react-native-sms-retriever</a> |
+| GLSL | 1 | ▍ | 6 | #9 <a href="https://github.com/tinkoprofnew/mio-assets">tinkoprofnew/mio-assets</a> |
+| Vue | 1 | ▍ | 2 | #21 <a href="https://github.com/alagiesellu/base_app">alagiesellu/base&#95;app</a> |
+| C# | 1 | ▍ | 1 | #55 <a href="https://github.com/harunaabaldeh/ReStore">harunaabaldeh/ReStore</a> |
+| Game Maker Language | 1 | ▍ | 1 | #68 <a href="https://github.com/laminbarrow/mashup-barrowbros-tab">laminbarrow/mashup-barrowbros-tab</a> |
+| Go | 1 | ▍ | 1 | #60 <a href="https://github.com/Jordanlopez546/jitreloadgo">Jordanlopez546/jitreloadgo</a> |
+| Lua | 1 | ▍ | 1 | #46 <a href="https://github.com/CoolFish456/isaac-lwater-mod">CoolFish456/isaac-lwater-mod</a> |
+| Rust | 1 | ▍ | 1 | #49 <a href="https://github.com/Dawdaborje/advent_of_code">Dawdaborje/advent&#95;of&#95;code</a> |
+| Objective-C | 1 | ▍ | 0 | #98 <a href="https://github.com/abjallow/booom-master">abjallow/booom-master</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +774,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./gabon.md">← 🇬🇦 Gabon</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./georgia.md">🇬🇪 Georgia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

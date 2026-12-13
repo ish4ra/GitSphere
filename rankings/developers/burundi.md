@@ -4,39 +4,42 @@
 
 # 🇧🇮 Burundi
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><a href="../burundi.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/burundi.md">Top Contributors</a></sub>
+| <a href="../burundi.md">⭐<br>Repositories<br><sub>🟡 100</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 592</sub> | <a href="../contributors/burundi.md">🔥<br>Contributors<br><sub>🟡 139</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **592** | 06 Dec 2026 | <a href="../../data/developers/BI.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **592** | 4.0k | 06 Dec 2026 | <a href="../../data/developers/BI.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/JovinMtl"><img src="https://avatars.githubusercontent.com/u/57398530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JovinMtl"><b>Nsanzumukiza Thierry</b></a><br><sub>&#64;JovinMtl</sub></td>
 <td align="right"><b>373</b></td>
 <td align="right">34</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/liberatricebaizer"><img src="https://avatars.githubusercontent.com/u/92096502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liberatricebaizer"><b>liberatrice bayizere</b></a><br><sub>&#64;liberatricebaizer</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">19</td>
 <td><sub>Bujumbura Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/gatarelib"><img src="https://avatars.githubusercontent.com/u/29035759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatarelib"><b>Gatare Libère</b></a><br><sub>&#64;gatarelib</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">554</td>
@@ -721,3452 +724,546 @@
 <td align="right">5</td>
 <td><sub>GITEGA, BURUNDI</sub></td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/bennywiz"><img src="https://avatars.githubusercontent.com/u/74335797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bennywiz"><b>benny ikona</b></a><br><sub>&#64;bennywiz</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura - Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/agahebeye"><img src="https://avatars.githubusercontent.com/u/24321974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agahebeye"><b>Gahebeye aboubakar</b></a><br><sub>&#64;agahebeye</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td><sub>Burundi, bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/jakin6"><img src="https://avatars.githubusercontent.com/u/70150840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakin6"><b>IRISA Jakin</b></a><br><sub>&#64;jakin6</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">92</td>
-<td><sub>Burundi-Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/Evran0"><img src="https://avatars.githubusercontent.com/u/129213161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Evran0"><b>Eddy Poli</b></a><br><sub>&#64;Evran0</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">79</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/DanielCiroy"><img src="https://avatars.githubusercontent.com/u/142291477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielCiroy"><b>Daniel ciroy</b></a><br><sub>&#64;DanielCiroy</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">70</td>
-<td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/ericsson048"><img src="https://avatars.githubusercontent.com/u/123806773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericsson048"><b>Ericsson ISHAKA</b></a><br><sub>&#64;ericsson048</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">67</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/clevercreativeofficial"><img src="https://avatars.githubusercontent.com/u/107514372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clevercreativeofficial"><b>Clever Creative</b></a><br><sub>&#64;clevercreativeofficial</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">54</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/urbain32"><img src="https://avatars.githubusercontent.com/u/92609670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urbain32"><b>Urbain</b></a><br><sub>&#64;urbain32</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">48</td>
-<td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/Leseul0-1"><img src="https://avatars.githubusercontent.com/u/209015416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leseul0-1"><b>Bonheur Chris S. ISHIMWE</b></a><br><sub>&#64;Leseul0-1</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">38</td>
-<td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/Mutimanwa"><img src="https://avatars.githubusercontent.com/u/162204531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mutimanwa"><b>calvinDev</b></a><br><sub>&#64;Mutimanwa</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">24</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/arthurb613"><img src="https://avatars.githubusercontent.com/u/79755980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurb613"><b>ArthurMwingwa</b></a><br><sub>&#64;arthurb613</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">9</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/Hafgun"><img src="https://avatars.githubusercontent.com/u/67040699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hafgun"><b>Alain Fleury</b></a><br><sub>&#64;Hafgun</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">6</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/AndreaG202"><img src="https://avatars.githubusercontent.com/u/159543771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreaG202"><b>AndreaG</b></a><br><sub>&#64;AndreaG202</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">2</td>
-<td><sub>Burundi (Certosa)</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/THEKREWZ"><img src="https://avatars.githubusercontent.com/u/89999485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/THEKREWZ"><b>K SQUAD BDI</b></a><br><sub>&#64;THEKREWZ</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/yvartpro"><img src="https://avatars.githubusercontent.com/u/176985172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvartpro"><b>Nshemezimana Yves</b></a><br><sub>&#64;yvartpro</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">90</td>
-<td><sub>Bujumbura,Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/miguelandy875"><img src="https://avatars.githubusercontent.com/u/102045298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelandy875"><b>Habyarimana Andy Miguel</b></a><br><sub>&#64;miguelandy875</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">33</td>
-<td><sub>Gitega, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/Luckson-dev"><img src="https://avatars.githubusercontent.com/u/164260676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Luckson-dev"><b>Luckson</b></a><br><sub>&#64;Luckson-dev</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">23</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/twizy"><img src="https://avatars.githubusercontent.com/u/54625359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twizy"><b>Twizy</b></a><br><sub>&#64;twizy</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">22</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/abdillah14"><img src="https://avatars.githubusercontent.com/u/71752125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdillah14"><b>Abdillah Ally</b></a><br><sub>&#64;abdillah14</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">19</td>
-<td><sub>Bujumbura,BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/VainqueurGithub"><img src="https://avatars.githubusercontent.com/u/73689205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VainqueurGithub"><b>Vainqueur BULAMBO</b></a><br><sub>&#64;VainqueurGithub</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">18</td>
-<td><sub>BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">121</td>
-<td><a href="https://github.com/EmmaKbl"><img src="https://avatars.githubusercontent.com/u/100047205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmmaKbl"><b>EmmaKbl</b></a><br><sub>&#64;EmmaKbl</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">15</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">122</td>
-<td><a href="https://github.com/jules257"><img src="https://avatars.githubusercontent.com/u/94232210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jules257"><b>Jules NZEJIMANA</b></a><br><sub>&#64;jules257</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">15</td>
-<td><sub>BUJUMBURA,BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/72worthyTh"><img src="https://avatars.githubusercontent.com/u/68504664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/72worthyTh"><b>Ndayiragije Thierry</b></a><br><sub>&#64;72worthyTh</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">14</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/HonorisLeGrand"><img src="https://avatars.githubusercontent.com/u/92311011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HonorisLeGrand"><b>CUBAHIRO Gilles Honoris</b></a><br><sub>&#64;HonorisLeGrand</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">12</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/nishalbruce"><img src="https://avatars.githubusercontent.com/u/84176806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nishalbruce"><b>Alain Bruce Nishimwe</b></a><br><sub>&#64;nishalbruce</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">11</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/joebdi"><img src="https://avatars.githubusercontent.com/u/84553315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joebdi"><b>Alain Joel Kenese</b></a><br><sub>&#64;joebdi</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">9</td>
-<td><sub>bujumbura burundi</sub></td>
-</tr>
-<tr>
-<td align="right">127</td>
-<td><a href="https://github.com/Prince-NKURUNZIZA"><img src="https://avatars.githubusercontent.com/u/85906948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prince-NKURUNZIZA"><b>NKURUNZIZA Prince</b></a><br><sub>&#64;Prince-NKURUNZIZA</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">9</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/VanGoethe"><img src="https://avatars.githubusercontent.com/u/40705818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VanGoethe"><b>7r322</b></a><br><sub>&#64;VanGoethe</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">8</td>
-<td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">129</td>
-<td><a href="https://github.com/dieudonnecostes"><img src="https://avatars.githubusercontent.com/u/77072137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dieudonnecostes"><b>Dieudonne Assumani</b></a><br><sub>&#64;dieudonnecostes</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">7</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">130</td>
-<td><a href="https://github.com/jamesamuli"><img src="https://avatars.githubusercontent.com/u/69802629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesamuli"><b>James Amuli</b></a><br><sub>&#64;jamesamuli</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">7</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/BmsMoise"><img src="https://avatars.githubusercontent.com/u/101435602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BmsMoise"><b>Moise Bernard Sumaili</b></a><br><sub>&#64;BmsMoise</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">6</td>
-<td><sub>Burundi/Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">132</td>
-<td><a href="https://github.com/tnvk222"><img src="https://avatars.githubusercontent.com/u/223322835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tnvk222"><b>Georges Ngakani</b></a><br><sub>&#64;tnvk222</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">5</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">133</td>
-<td><a href="https://github.com/mbachris"><img src="https://avatars.githubusercontent.com/u/44496195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbachris"><b>Christian MBAZUMUTIMA</b></a><br><sub>&#64;mbachris</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">4</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">134</td>
-<td><a href="https://github.com/Ngrano21"><img src="https://avatars.githubusercontent.com/u/69772755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ngrano21"><b>Ngabirano Donald</b></a><br><sub>&#64;Ngrano21</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">135</td>
-<td><a href="https://github.com/MrDeveloperXP"><img src="https://avatars.githubusercontent.com/u/262765078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrDeveloperXP"><b>MrXP</b></a><br><sub>&#64;MrDeveloperXP</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">67</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">136</td>
-<td><a href="https://github.com/DANY-DURAND"><img src="https://avatars.githubusercontent.com/u/63962014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DANY-DURAND"><b>Dany-Duran NZIGAMASABO</b></a><br><sub>&#64;DANY-DURAND</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">40</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">137</td>
-<td><a href="https://github.com/Christardev"><img src="https://avatars.githubusercontent.com/u/100851330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Christardev"><b>NIJIMBERE Jean-Christar</b></a><br><sub>&#64;Christardev</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">35</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">138</td>
-<td><a href="https://github.com/Dahl23"><img src="https://avatars.githubusercontent.com/u/140157630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dahl23"><b>Dahl NDAYISENGA</b></a><br><sub>&#64;Dahl23</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">23</td>
-<td><sub>Gitega, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">139</td>
-<td><a href="https://github.com/amazedarc"><img src="https://avatars.githubusercontent.com/u/20023888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amazedarc"><b>Mazina Davy Arcel</b></a><br><sub>&#64;amazedarc</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">21</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">140</td>
-<td><a href="https://github.com/Leandros98"><img src="https://avatars.githubusercontent.com/u/123656539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leandros98"><b>NIMPAGARITSE Leandre</b></a><br><sub>&#64;Leandros98</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">17</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">141</td>
-<td><a href="https://github.com/GunziThanzo"><img src="https://avatars.githubusercontent.com/u/112557030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GunziThanzo"><b>Gustave Nzitunga</b></a><br><sub>&#64;GunziThanzo</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">16</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">142</td>
-<td><a href="https://github.com/abdoulncuti14-ai"><img src="https://avatars.githubusercontent.com/u/246705597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoulncuti14-ai"><b>Kweli</b></a><br><sub>&#64;abdoulncuti14-ai</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">12</td>
-<td><sub>Burundi,Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">143</td>
-<td><a href="https://github.com/Ira-chryssie"><img src="https://avatars.githubusercontent.com/u/222428165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ira-chryssie"><b>Chryssie Irishura</b></a><br><sub>&#64;Ira-chryssie</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">11</td>
-<td><sub>Bujumbura ,Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">144</td>
-<td><a href="https://github.com/EloM28"><img src="https://avatars.githubusercontent.com/u/111367639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EloM28"><b>ELOGE</b></a><br><sub>&#64;EloM28</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">9</td>
-<td><sub>BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">145</td>
-<td><a href="https://github.com/niyvan"><img src="https://avatars.githubusercontent.com/u/62700698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niyvan"><b>Nihezagire Yvan</b></a><br><sub>&#64;niyvan</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">8</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">146</td>
-<td><a href="https://github.com/salimnjopeka"><img src="https://avatars.githubusercontent.com/u/103432722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salimnjopeka"><b>Salim Ally Njopeka</b></a><br><sub>&#64;salimnjopeka</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">8</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">147</td>
-<td><a href="https://github.com/Junior-M-Richard"><img src="https://avatars.githubusercontent.com/u/165078677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Junior-M-Richard"><b>Junior M Richard</b></a><br><sub>&#64;Junior-M-Richard</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">7</td>
-<td><sub>Bujumbura/ Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">148</td>
-<td><a href="https://github.com/CodedInChrist"><img src="https://avatars.githubusercontent.com/u/207556974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodedInChrist"><b>Edidja-Michelle</b></a><br><sub>&#64;CodedInChrist</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">6</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">149</td>
-<td><a href="https://github.com/dodbkt"><img src="https://avatars.githubusercontent.com/u/206900823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dodbkt"><b>LUSUNZO DOD</b></a><br><sub>&#64;dodbkt</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">6</td>
-<td><sub>BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">150</td>
-<td><a href="https://github.com/mikekwizera"><img src="https://avatars.githubusercontent.com/u/180823802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikekwizera"><b>Mike Kwizera</b></a><br><sub>&#64;mikekwizera</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">151</td>
-<td><a href="https://github.com/ManirambonaAlainVeron"><img src="https://avatars.githubusercontent.com/u/48788098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManirambonaAlainVeron"><b>Alain Veron</b></a><br><sub>&#64;ManirambonaAlainVeron</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">28</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">152</td>
-<td><a href="https://github.com/XPTOOLS"><img src="https://avatars.githubusercontent.com/u/213841893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XPTOOLS"><b>XP TOOLS</b></a><br><sub>&#64;XPTOOLS</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">27</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">153</td>
-<td><a href="https://github.com/Billyjux"><img src="https://avatars.githubusercontent.com/u/107207759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Billyjux"><b>Billy juste</b></a><br><sub>&#64;Billyjux</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">19</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">154</td>
-<td><a href="https://github.com/darksq13"><img src="https://avatars.githubusercontent.com/u/66929413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darksq13"><b>XXIII</b></a><br><sub>&#64;darksq13</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">16</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">155</td>
-<td><a href="https://github.com/MaSanChan"><img src="https://avatars.githubusercontent.com/u/56146987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaSanChan"><b>Ma-San-Chan</b></a><br><sub>&#64;MaSanChan</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">16</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">156</td>
-<td><a href="https://github.com/JOSUEBYAMUNGU"><img src="https://avatars.githubusercontent.com/u/202458530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOSUEBYAMUNGU"><b>JOSUE BYAMUNGU</b></a><br><sub>&#64;JOSUEBYAMUNGU</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">13</td>
-<td><sub>BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">157</td>
-<td><a href="https://github.com/Souverain08"><img src="https://avatars.githubusercontent.com/u/158466435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Souverain08"><b>Souverain joseph</b></a><br><sub>&#64;Souverain08</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">13</td>
-<td><sub>Burundi/ Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">158</td>
-<td><a href="https://github.com/Giscard-Kubuya"><img src="https://avatars.githubusercontent.com/u/57141981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giscard-Kubuya"><b>Giscard-Kubuya</b></a><br><sub>&#64;Giscard-Kubuya</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">12</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">159</td>
-<td><a href="https://github.com/MuhireMax"><img src="https://avatars.githubusercontent.com/u/152541406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhireMax"><b>MuhireMax</b></a><br><sub>&#64;MuhireMax</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">12</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">160</td>
-<td><a href="https://github.com/nduwima"><img src="https://avatars.githubusercontent.com/u/79320665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nduwima"><b>Bruce Stone</b></a><br><sub>&#64;nduwima</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">9</td>
-<td><sub>Burundi bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">161</td>
-<td><a href="https://github.com/Wilfrid-Web-Pro"><img src="https://avatars.githubusercontent.com/u/84922003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilfrid-Web-Pro"><b>Wilfrid CUBAHIRO</b></a><br><sub>&#64;Wilfrid-Web-Pro</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">9</td>
-<td><sub>Gitega Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">162</td>
-<td><a href="https://github.com/jhbertrand"><img src="https://avatars.githubusercontent.com/u/155151219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhbertrand"><b>John Bertrand N.</b></a><br><sub>&#64;jhbertrand</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">8</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">163</td>
-<td><a href="https://github.com/lysbernice"><img src="https://avatars.githubusercontent.com/u/120719252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lysbernice"><b>NIYONKURU LYCE BERNICE</b></a><br><sub>&#64;lysbernice</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">8</td>
-<td><sub>Bujumbura BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">164</td>
-<td><a href="https://github.com/SanzamahoroErickJackson"><img src="https://avatars.githubusercontent.com/u/69072761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SanzamahoroErickJackson"><b>SANZAMAHORO Erick Jackson</b></a><br><sub>&#64;SanzamahoroErickJackson</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">7</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">165</td>
-<td><a href="https://github.com/schammahmuhizi"><img src="https://avatars.githubusercontent.com/u/38748323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schammahmuhizi"><b>schammahmuhizi</b></a><br><sub>&#64;schammahmuhizi</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">6</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">166</td>
-<td><a href="https://github.com/HolyFrancis"><img src="https://avatars.githubusercontent.com/u/132491850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HolyFrancis"><b>dholy</b></a><br><sub>&#64;HolyFrancis</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td><sub>bujumbura-burundi</sub></td>
-</tr>
-<tr>
-<td align="right">167</td>
-<td><a href="https://github.com/LebonMudumba"><img src="https://avatars.githubusercontent.com/u/29878357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LebonMudumba"><b>Lebon Mudumba</b></a><br><sub>&#64;LebonMudumba</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">168</td>
-<td><a href="https://github.com/christakabella"><img src="https://avatars.githubusercontent.com/u/95900157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christakabella"><b>Christa Bella Kaneza</b></a><br><sub>&#64;christakabella</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">169</td>
-<td><a href="https://github.com/didacediddy"><img src="https://avatars.githubusercontent.com/u/95578880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/didacediddy"><b>Msc Ir Didace Dady</b></a><br><sub>&#64;didacediddy</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td><sub>BUJUMBURA</sub></td>
-</tr>
-<tr>
-<td align="right">170</td>
-<td><a href="https://github.com/korineza"><img src="https://avatars.githubusercontent.com/u/50497937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korineza"><b>korineza</b></a><br><sub>&#64;korineza</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura/Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">171</td>
-<td><a href="https://github.com/bitdevsgtga"><img src="https://avatars.githubusercontent.com/u/215017612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bitdevsgtga"><b>BitDevs Gitega</b></a><br><sub>&#64;bitdevsgtga</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td><sub>Gitega-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">172</td>
-<td><a href="https://github.com/niikwandre"><img src="https://avatars.githubusercontent.com/u/67957105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niikwandre"><b>André Phocas NIKWIGIZE</b></a><br><sub>&#64;niikwandre</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">173</td>
-<td><a href="https://github.com/NIMPAYE"><img src="https://avatars.githubusercontent.com/u/106012224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NIMPAYE"><b>christian belly NIMPAYE</b></a><br><sub>&#64;NIMPAYE</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">174</td>
-<td><a href="https://github.com/Cizawells"><img src="https://avatars.githubusercontent.com/u/40054711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cizawells"><b>ciza Wells</b></a><br><sub>&#64;Cizawells</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">69</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">175</td>
-<td><a href="https://github.com/IdrissMulenga"><img src="https://avatars.githubusercontent.com/u/99842820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IdrissMulenga"><b>IdrissM</b></a><br><sub>&#64;IdrissMulenga</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">50</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">176</td>
-<td><a href="https://github.com/Arnauld-dev"><img src="https://avatars.githubusercontent.com/u/217293924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnauld-dev"><b>Aimé Arnauld IRANKUNDA</b></a><br><sub>&#64;Arnauld-dev</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">39</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">177</td>
-<td><a href="https://github.com/ndieric"><img src="https://avatars.githubusercontent.com/u/99005932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndieric"><b>Eric Ndihokubwayo</b></a><br><sub>&#64;ndieric</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">26</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">178</td>
-<td><a href="https://github.com/mercyplaisir"><img src="https://avatars.githubusercontent.com/u/77920264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mercyplaisir"><b>Mercy Plaisir</b></a><br><sub>&#64;mercyplaisir</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">24</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">179</td>
-<td><a href="https://github.com/JacobsNG19"><img src="https://avatars.githubusercontent.com/u/252341659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacobsNG19"><b>Jacob NGANDU Toussaint</b></a><br><sub>&#64;JacobsNG19</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">23</td>
-<td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">180</td>
-<td><a href="https://github.com/mfabricerwath"><img src="https://avatars.githubusercontent.com/u/8184445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfabricerwath"><b>Fabrice Mugisha</b></a><br><sub>&#64;mfabricerwath</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">21</td>
-<td><sub>Bujumbura/Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">181</td>
-<td><a href="https://github.com/DanAtibu"><img src="https://avatars.githubusercontent.com/u/91323358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanAtibu"><b>Dan Atibu</b></a><br><sub>&#64;DanAtibu</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">19</td>
-<td><sub>Burundi-Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">182</td>
-<td><a href="https://github.com/djdan123"><img src="https://avatars.githubusercontent.com/u/187588208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djdan123"><b>Daniel Matondo Lenzo</b></a><br><sub>&#64;djdan123</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">16</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">183</td>
-<td><a href="https://github.com/Yuliyusi"><img src="https://avatars.githubusercontent.com/u/59878853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yuliyusi"><b>NDIHOKUBWAYO Jules</b></a><br><sub>&#64;Yuliyusi</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">15</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">184</td>
-<td><a href="https://github.com/Kubwubuntu-Beracca"><img src="https://avatars.githubusercontent.com/u/95262719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kubwubuntu-Beracca"><b>&#64;Jedija</b></a><br><sub>&#64;Kubwubuntu-Beracca</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">13</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">185</td>
-<td><a href="https://github.com/Ir-vital"><img src="https://avatars.githubusercontent.com/u/180842180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ir-vital"><b>Vital Zagabe Neophite</b></a><br><sub>&#64;Ir-vital</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">12</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">186</td>
-<td><a href="https://github.com/j3andidier"><img src="https://avatars.githubusercontent.com/u/910950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j3andidier"><b>Jean Didier</b></a><br><sub>&#64;j3andidier</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">8</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">187</td>
-<td><a href="https://github.com/butofleury"><img src="https://avatars.githubusercontent.com/u/6383219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/butofleury"><b>Fleury</b></a><br><sub>&#64;butofleury</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">7</td>
-<td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">188</td>
-<td><a href="https://github.com/DEVTECH-KR"><img src="https://avatars.githubusercontent.com/u/189382118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEVTECH-KR"><b>Devtech</b></a><br><sub>&#64;DEVTECH-KR</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">7</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">189</td>
-<td><a href="https://github.com/MulokoPrince"><img src="https://avatars.githubusercontent.com/u/64959981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MulokoPrince"><b>PrimeXE</b></a><br><sub>&#64;MulokoPrince</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">7</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">190</td>
-<td><a href="https://github.com/annyndayiragije1"><img src="https://avatars.githubusercontent.com/u/156691083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annyndayiragije1"><b>annyndayirgije1</b></a><br><sub>&#64;annyndayiragije1</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">6</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">191</td>
-<td><a href="https://github.com/ndayikeza"><img src="https://avatars.githubusercontent.com/u/41265784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndayikeza"><b>innovation ndayikeza</b></a><br><sub>&#64;ndayikeza</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">5</td>
-<td><sub>bujumbura burundi</sub></td>
-</tr>
-<tr>
-<td align="right">192</td>
-<td><a href="https://github.com/sameerkapour1"><img src="https://avatars.githubusercontent.com/u/319557707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerkapour1"><b>Sameer HASHAM</b></a><br><sub>&#64;sameerkapour1</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">5</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">193</td>
-<td><a href="https://github.com/zawadi-selemani"><img src="https://avatars.githubusercontent.com/u/115023252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zawadi-selemani"><b>Zawadi Selemani</b></a><br><sub>&#64;zawadi-selemani</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">4</td>
-<td><sub>Burundi/Bujumbura Mairie</sub></td>
-</tr>
-<tr>
-<td align="right">194</td>
-<td><a href="https://github.com/low-quality-pasta"><img src="https://avatars.githubusercontent.com/u/65831564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/low-quality-pasta"><b>low-quality-pasta</b></a><br><sub>&#64;low-quality-pasta</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">195</td>
-<td><a href="https://github.com/niyobethel"><img src="https://avatars.githubusercontent.com/u/117892849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niyobethel"><b>Niyongabo Bethel</b></a><br><sub>&#64;niyobethel</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td><sub>Bujumbura Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">196</td>
-<td><a href="https://github.com/Alimasi-severin"><img src="https://avatars.githubusercontent.com/u/150431022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alimasi-severin"><b>Alimasi séverin</b></a><br><sub>&#64;Alimasi-severin</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td><sub>Burundi, bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">197</td>
-<td><a href="https://github.com/DerickBdi"><img src="https://avatars.githubusercontent.com/u/191971076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DerickBdi"><b>derickDev</b></a><br><sub>&#64;DerickBdi</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">198</td>
-<td><a href="https://github.com/rukundobertrand"><img src="https://avatars.githubusercontent.com/u/24805281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rukundobertrand"><b>Bertrand RUKUNDO</b></a><br><sub>&#64;rukundobertrand</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">199</td>
-<td><a href="https://github.com/Belleau-miburo"><img src="https://avatars.githubusercontent.com/u/103922899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Belleau-miburo"><b>Belleau-miburo</b></a><br><sub>&#64;Belleau-miburo</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">200</td>
-<td><a href="https://github.com/khablaise"><img src="https://avatars.githubusercontent.com/u/68296378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khablaise"><b>khablaise</b></a><br><sub>&#64;khablaise</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">201</td>
-<td><a href="https://github.com/tifmanisha"><img src="https://avatars.githubusercontent.com/u/113793683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tifmanisha"><b>Manisha Abdullatif</b></a><br><sub>&#64;tifmanisha</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura,Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">202</td>
-<td><a href="https://github.com/gdsc-biu"><img src="https://avatars.githubusercontent.com/u/128454995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdsc-biu"><b>GDSC - Bujumbura International University</b></a><br><sub>&#64;gdsc-biu</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">203</td>
-<td><a href="https://github.com/linkiratanga"><img src="https://avatars.githubusercontent.com/u/140850534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linkiratanga"><b>Link Iratanga</b></a><br><sub>&#64;linkiratanga</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">204</td>
-<td><a href="https://github.com/niyonkue"><img src="https://avatars.githubusercontent.com/u/47213528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niyonkue"><b>Eloge NIYONKURU</b></a><br><sub>&#64;niyonkue</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">205</td>
-<td><a href="https://github.com/semagwa"><img src="https://avatars.githubusercontent.com/u/98757076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/semagwa"><b>semagwa</b></a><br><sub>&#64;semagwa</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">206</td>
-<td><a href="https://github.com/vovota"><img src="https://avatars.githubusercontent.com/u/151386690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vovota"><b>Vovota</b></a><br><sub>&#64;vovota</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">207</td>
-<td><a href="https://github.com/tom-cruiser"><img src="https://avatars.githubusercontent.com/u/189330758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tom-cruiser"><b>Eris Zoe</b></a><br><sub>&#64;tom-cruiser</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">64</td>
-<td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">208</td>
-<td><a href="https://github.com/Ber30M"><img src="https://avatars.githubusercontent.com/u/107386883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ber30M"><b>Ber30M</b></a><br><sub>&#64;Ber30M</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">29</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">209</td>
-<td><a href="https://github.com/naposimba1"><img src="https://avatars.githubusercontent.com/u/108145324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naposimba1"><b>Napoléon SIMBANDUMWE</b></a><br><sub>&#64;naposimba1</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">28</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">210</td>
-<td><a href="https://github.com/Niyomwungere-Richard"><img src="https://avatars.githubusercontent.com/u/222451300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Niyomwungere-Richard"><b>Niyomwungere Richard</b></a><br><sub>&#64;Niyomwungere-Richard</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">26</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">211</td>
-<td><a href="https://github.com/NizerImana"><img src="https://avatars.githubusercontent.com/u/162795638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NizerImana"><b>Théoneste Nizerimana</b></a><br><sub>&#64;NizerImana</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">17</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">212</td>
-<td><a href="https://github.com/saidiniyonkuru"><img src="https://avatars.githubusercontent.com/u/105112639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saidiniyonkuru"><b>ZealBabu</b></a><br><sub>&#64;saidiniyonkuru</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">17</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">213</td>
-<td><a href="https://github.com/Albert68-al"><img src="https://avatars.githubusercontent.com/u/132833511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Albert68-al"><b>MUKAMBA MWAMI Albert</b></a><br><sub>&#64;Albert68-al</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">15</td>
-<td><sub>Burundi/Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">214</td>
-<td><a href="https://github.com/mwambaro"><img src="https://avatars.githubusercontent.com/u/7888587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwambaro"><b>Obed-Edom Nkezabahizi</b></a><br><sub>&#64;mwambaro</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">15</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">215</td>
-<td><a href="https://github.com/dulladollar"><img src="https://avatars.githubusercontent.com/u/163733963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dulladollar"><b>Abdoul-razak Mwassa</b></a><br><sub>&#64;dulladollar</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">14</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">216</td>
-<td><a href="https://github.com/emmadiblo257"><img src="https://avatars.githubusercontent.com/u/240155059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmadiblo257"><b>Emmadiblo Uwizeyimana</b></a><br><sub>&#64;emmadiblo257</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">14</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">217</td>
-<td><a href="https://github.com/CyberShriver"><img src="https://avatars.githubusercontent.com/u/72014378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberShriver"><b>Shriver&#64;cyber</b></a><br><sub>&#64;CyberShriver</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">13</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">218</td>
-<td><a href="https://github.com/Heirbdi"><img src="https://avatars.githubusercontent.com/u/66843429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heirbdi"><b>heir</b></a><br><sub>&#64;Heirbdi</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">13</td>
-<td><sub>BUJUMBURA, BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">219</td>
-<td><a href="https://github.com/Yanhozanam"><img src="https://avatars.githubusercontent.com/u/211491712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yanhozanam"><b>Yan Hozanam Mbonyumugisha</b></a><br><sub>&#64;Yanhozanam</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">12</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">220</td>
-<td><a href="https://github.com/iamNGT"><img src="https://avatars.githubusercontent.com/u/66353311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamNGT"><b>iamNGT</b></a><br><sub>&#64;iamNGT</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">11</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">221</td>
-<td><a href="https://github.com/yohannesclaudealvin"><img src="https://avatars.githubusercontent.com/u/76873435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yohannesclaudealvin"><b>HAKIZIMANA Jean Claude</b></a><br><sub>&#64;yohannesclaudealvin</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">11</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">222</td>
-<td><a href="https://github.com/MerveuBit"><img src="https://avatars.githubusercontent.com/u/155319115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MerveuBit"><b>Merveu Bitangimana</b></a><br><sub>&#64;MerveuBit</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">10</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">223</td>
-<td><a href="https://github.com/samk257"><img src="https://avatars.githubusercontent.com/u/60090152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samk257"><b>Sampras KUBUNTU</b></a><br><sub>&#64;samk257</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">10</td>
-<td><sub>Bujumbura,Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">224</td>
-<td><a href="https://github.com/bennykazima"><img src="https://avatars.githubusercontent.com/u/73058597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bennykazima"><b>Benny KAZIMA</b></a><br><sub>&#64;bennykazima</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">9</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">225</td>
-<td><a href="https://github.com/chretienMarcel"><img src="https://avatars.githubusercontent.com/u/160944125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chretienMarcel"><b>IRANGABIYE Chrétien Marcel</b></a><br><sub>&#64;chretienMarcel</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">9</td>
-<td><sub>BURUNDI BUJUMBURA</sub></td>
-</tr>
-<tr>
-<td align="right">226</td>
-<td><a href="https://github.com/Karyuryujean"><img src="https://avatars.githubusercontent.com/u/66425851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karyuryujean"><b>Karyuryujean</b></a><br><sub>&#64;Karyuryujean</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">9</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">227</td>
-<td><a href="https://github.com/Claytoncreator"><img src="https://avatars.githubusercontent.com/u/115535178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Claytoncreator"><b>Clayton Nouvel an ITERITEKA</b></a><br><sub>&#64;Claytoncreator</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
-<td><sub>Burundi,Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">228</td>
-<td><a href="https://github.com/havyarimanaollyjocks123-cmyk"><img src="https://avatars.githubusercontent.com/u/241431014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/havyarimanaollyjocks123-cmyk"><b>Havyarimana Olly Jocks</b></a><br><sub>&#64;havyarimanaollyjocks123-cmyk</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">229</td>
-<td><a href="https://github.com/HSlutions"><img src="https://avatars.githubusercontent.com/u/26960171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HSlutions"><b>Habimana Y</b></a><br><sub>&#64;HSlutions</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">230</td>
-<td><a href="https://github.com/Methode-ctrl"><img src="https://avatars.githubusercontent.com/u/191986823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Methode-ctrl"><b>methode</b></a><br><sub>&#64;Methode-ctrl</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
-<td><sub>gitega, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">231</td>
-<td><a href="https://github.com/gudramakY"><img src="https://avatars.githubusercontent.com/u/275275502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gudramakY"><b>Gudra MakY</b></a><br><sub>&#64;gudramakY</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">7</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">232</td>
-<td><a href="https://github.com/Carmeldn"><img src="https://avatars.githubusercontent.com/u/122569022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carmeldn"><b>carmeldon</b></a><br><sub>&#64;Carmeldn</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">233</td>
-<td><a href="https://github.com/farajampenda"><img src="https://avatars.githubusercontent.com/u/85098930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farajampenda"><b>farajampenda</b></a><br><sub>&#64;farajampenda</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">234</td>
-<td><a href="https://github.com/habiyakareleonard"><img src="https://avatars.githubusercontent.com/u/78094436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habiyakareleonard"><b>Leohab</b></a><br><sub>&#64;habiyakareleonard</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">235</td>
-<td><a href="https://github.com/hicintuka"><img src="https://avatars.githubusercontent.com/u/91197584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hicintuka"><b>Hicintuka didier</b></a><br><sub>&#64;hicintuka</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">236</td>
-<td><a href="https://github.com/hussein257"><img src="https://avatars.githubusercontent.com/u/154646773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hussein257"><b>Iradukunda Hussein CB</b></a><br><sub>&#64;hussein257</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>Gitega, Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">237</td>
-<td><a href="https://github.com/kamanaurbain"><img src="https://avatars.githubusercontent.com/u/206750870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamanaurbain"><b>kamanaurbain</b></a><br><sub>&#64;kamanaurbain</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">238</td>
-<td><a href="https://github.com/michaelndale"><img src="https://avatars.githubusercontent.com/u/37215795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelndale"><b>MICHAEL NDALE</b></a><br><sub>&#64;michaelndale</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>RDC &amp; BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">239</td>
-<td><a href="https://github.com/placideDev"><img src="https://avatars.githubusercontent.com/u/99491856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/placideDev"><b>PlacideDev</b></a><br><sub>&#64;placideDev</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>Bujumbura Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">240</td>
-<td><a href="https://github.com/nishimwegrace"><img src="https://avatars.githubusercontent.com/u/242467269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nishimwegrace"><b>NISHIMWE Grâce</b></a><br><sub>&#64;nishimwegrace</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">241</td>
-<td><a href="https://github.com/ALUMA-KITAMBALA"><img src="https://avatars.githubusercontent.com/u/126701158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALUMA-KITAMBALA"><b>ALUMA KITAMBALA</b></a><br><sub>&#64;ALUMA-KITAMBALA</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">4</td>
-<td><sub>BUJUMBURA-BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">242</td>
-<td><a href="https://github.com/iammarcellin"><img src="https://avatars.githubusercontent.com/u/55689511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iammarcellin"><b>Bashirahishize Marcellin</b></a><br><sub>&#64;iammarcellin</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">243</td>
-<td><a href="https://github.com/jessedavn1"><img src="https://avatars.githubusercontent.com/u/156295249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jessedavn1"><b>Jesse David NSENGIYUMVA</b></a><br><sub>&#64;jessedavn1</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">244</td>
-<td><a href="https://github.com/ndenzako"><img src="https://avatars.githubusercontent.com/u/35767504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndenzako"><b>NDENZAKO EUGENE</b></a><br><sub>&#64;ndenzako</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">245</td>
-<td><a href="https://github.com/Save4"><img src="https://avatars.githubusercontent.com/u/68084155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Save4"><b>kabiro yves</b></a><br><sub>&#64;Save4</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">4</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">246</td>
-<td><a href="https://github.com/AlFebro211"><img src="https://avatars.githubusercontent.com/u/111630768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlFebro211"><b>NDAYIRAGIJE Alain Fabrice</b></a><br><sub>&#64;AlFebro211</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">247</td>
-<td><a href="https://github.com/diegoBgd"><img src="https://avatars.githubusercontent.com/u/67633148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegoBgd"><b>Dieudonné Nizigiyimana</b></a><br><sub>&#64;diegoBgd</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">3</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">248</td>
-<td><a href="https://github.com/banks45"><img src="https://avatars.githubusercontent.com/u/89229818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banks45"><b>Fleury Banks</b></a><br><sub>&#64;banks45</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Burundi/Bujumbura/Kayanza</sub></td>
-</tr>
-<tr>
-<td align="right">249</td>
-<td><a href="https://github.com/Lionel-Niyondiko"><img src="https://avatars.githubusercontent.com/u/199361799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lionel-Niyondiko"><b>Lionel Arnaud Niyondiko</b></a><br><sub>&#64;Lionel-Niyondiko</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">250</td>
-<td><a href="https://github.com/madosgroup"><img src="https://avatars.githubusercontent.com/u/98569732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madosgroup"><b>Mados Group</b></a><br><sub>&#64;madosgroup</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>7, Avenue Espoir, Mutanga-Sud Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">251</td>
-<td><a href="https://github.com/mworoha"><img src="https://avatars.githubusercontent.com/u/75583306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mworoha"><b>Mworoha Br</b></a><br><sub>&#64;mworoha</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">252</td>
-<td><a href="https://github.com/ndoriaymard"><img src="https://avatars.githubusercontent.com/u/74622798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndoriaymard"><b>Aymard Ruyange Ndoricimpa</b></a><br><sub>&#64;ndoriaymard</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">253</td>
-<td><a href="https://github.com/niydankarl"><img src="https://avatars.githubusercontent.com/u/267742164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niydankarl"><b>Dan Karl</b></a><br><sub>&#64;niydankarl</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">254</td>
-<td><a href="https://github.com/SylvaMARHEGANE"><img src="https://avatars.githubusercontent.com/u/86836183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SylvaMARHEGANE"><b>Sylva</b></a><br><sub>&#64;SylvaMARHEGANE</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Burundi-Bujumbura/Kigobe-Sud</sub></td>
-</tr>
-<tr>
-<td align="right">255</td>
-<td><a href="https://github.com/Afriregister"><img src="https://avatars.githubusercontent.com/u/129051042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Afriregister"><b>Afriregister</b></a><br><sub>&#64;Afriregister</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td><sub>157 Chaussee Prince Louis Rwagasore, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">256</td>
-<td><a href="https://github.com/aouss01"><img src="https://avatars.githubusercontent.com/u/218181720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aouss01"><b>Aouss</b></a><br><sub>&#64;aouss01</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td><sub>Remote · Global Vision &#124; Based in Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">257</td>
-<td><a href="https://github.com/Eddyjuste"><img src="https://avatars.githubusercontent.com/u/43337966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eddyjuste"><b>Eddy-Juste BITAGOYE</b></a><br><sub>&#64;Eddyjuste</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">258</td>
-<td><a href="https://github.com/nadvaxe"><img src="https://avatars.githubusercontent.com/u/140169273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadvaxe"><b>Advaxe Ndayisenga</b></a><br><sub>&#64;nadvaxe</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td><sub>Muyinga-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">259</td>
-<td><a href="https://github.com/shadmamba"><img src="https://avatars.githubusercontent.com/u/152622703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadmamba"><b>Amini Kayembe Victoire</b></a><br><sub>&#64;shadmamba</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura/Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">260</td>
-<td><a href="https://github.com/Freetibdi"><img src="https://avatars.githubusercontent.com/u/201908696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Freetibdi"><b>Free Tech Institute</b></a><br><sub>&#64;Freetibdi</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td><sub>Gitega-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">261</td>
-<td><a href="https://github.com/Jado4JC"><img src="https://avatars.githubusercontent.com/u/72299801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jado4JC"><b>Jean de Dieu Ntakirutimana</b></a><br><sub>&#64;Jado4JC</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">262</td>
-<td><a href="https://github.com/tony-carlin"><img src="https://avatars.githubusercontent.com/u/126686306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tony-carlin"><b>TONY CARLIN HAKIZIMANA</b></a><br><sub>&#64;tony-carlin</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">263</td>
-<td><a href="https://github.com/Aarondiho"><img src="https://avatars.githubusercontent.com/u/83190021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aarondiho"><b>Aaron Ndihokubwayo</b></a><br><sub>&#64;Aarondiho</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">30</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">264</td>
-<td><a href="https://github.com/Expendadeur"><img src="https://avatars.githubusercontent.com/u/184646559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Expendadeur"><b>NZAMBIMANA Janvier</b></a><br><sub>&#64;Expendadeur</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">26</td>
-<td><sub>Burundi-Kanyosha</sub></td>
-</tr>
-<tr>
-<td align="right">265</td>
-<td><a href="https://github.com/jeanluckashindi-pro"><img src="https://avatars.githubusercontent.com/u/231194907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanluckashindi-pro"><b>Jean-Luc Kashindi Nestor</b></a><br><sub>&#64;jeanluckashindi-pro</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">24</td>
-<td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">266</td>
-<td><a href="https://github.com/Heir2050"><img src="https://avatars.githubusercontent.com/u/80574254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heir2050"><b>Heir NDIREZE</b></a><br><sub>&#64;Heir2050</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">23</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">267</td>
-<td><a href="https://github.com/tresormuheto3"><img src="https://avatars.githubusercontent.com/u/131720409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tresormuheto3"><b>muheto tresor</b></a><br><sub>&#64;tresormuheto3</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">23</td>
-<td><sub>burundi-buja</sub></td>
-</tr>
-<tr>
-<td align="right">268</td>
-<td><a href="https://github.com/georgesamoskey"><img src="https://avatars.githubusercontent.com/u/48823134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgesamoskey"><b>Georges Katiera Amos (Aigle)</b></a><br><sub>&#64;georgesamoskey</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">21</td>
-<td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">269</td>
-<td><a href="https://github.com/horimunana"><img src="https://avatars.githubusercontent.com/u/170372058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/horimunana"><b>Hori Munana</b></a><br><sub>&#64;horimunana</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">21</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">270</td>
-<td><a href="https://github.com/132737li"><img src="https://avatars.githubusercontent.com/u/263338034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/132737li"><b>Léon corazón</b></a><br><sub>&#64;132737li</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">18</td>
-<td><sub>Bujumbura Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">271</td>
-<td><a href="https://github.com/NickBa257"><img src="https://avatars.githubusercontent.com/u/132689862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickBa257"><b>Nick Baptiste</b></a><br><sub>&#64;NickBa257</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">13</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">272</td>
-<td><a href="https://github.com/BeniRayson"><img src="https://avatars.githubusercontent.com/u/166125852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeniRayson"><b>ISABWE Béni Rayson</b></a><br><sub>&#64;BeniRayson</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">11</td>
-<td><sub>Nyakabiga - Mukaza - Bujumbura - Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">273</td>
-<td><a href="https://github.com/darcyndagano"><img src="https://avatars.githubusercontent.com/u/35727144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darcyndagano"><b>Ndagano</b></a><br><sub>&#64;darcyndagano</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">11</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">274</td>
-<td><a href="https://github.com/Mugishaelvi"><img src="https://avatars.githubusercontent.com/u/128336317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mugishaelvi"><b>MUGISHA Elvis</b></a><br><sub>&#64;Mugishaelvi</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">10</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">275</td>
-<td><a href="https://github.com/archangeNgabirano"><img src="https://avatars.githubusercontent.com/u/82384715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/archangeNgabirano"><b>archange</b></a><br><sub>&#64;archangeNgabirano</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">9</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">276</td>
-<td><a href="https://github.com/Armedo4453"><img src="https://avatars.githubusercontent.com/u/89630507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Armedo4453"><b>Armedo</b></a><br><sub>&#64;Armedo4453</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">9</td>
-<td><sub>BUJUMBURA</sub></td>
-</tr>
-<tr>
-<td align="right">277</td>
-<td><a href="https://github.com/Bienvenu9622"><img src="https://avatars.githubusercontent.com/u/153899509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bienvenu9622"><b>Bienvenu NKURUNZIZA</b></a><br><sub>&#64;Bienvenu9622</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">9</td>
-<td><sub>Bujumbura Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">278</td>
-<td><a href="https://github.com/mwamimwiza"><img src="https://avatars.githubusercontent.com/u/23127939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwamimwiza"><b>Olivier Mwamimwiza</b></a><br><sub>&#64;mwamimwiza</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">9</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">279</td>
-<td><a href="https://github.com/Baptisten-Niyonku"><img src="https://avatars.githubusercontent.com/u/113186708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baptisten-Niyonku"><b>Baptisten</b></a><br><sub>&#64;Baptisten-Niyonku</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">280</td>
-<td><a href="https://github.com/Dangelot185"><img src="https://avatars.githubusercontent.com/u/63020501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dangelot185"><b>Jean Mataro</b></a><br><sub>&#64;Dangelot185</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>BUJUMBURA-BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">281</td>
-<td><a href="https://github.com/FirDel67"><img src="https://avatars.githubusercontent.com/u/146166375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FirDel67"><b>SHADDAÏ First</b></a><br><sub>&#64;FirDel67</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">282</td>
-<td><a href="https://github.com/richardndayi"><img src="https://avatars.githubusercontent.com/u/68904579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richardndayi"><b>NDAYIZIGAMIYE Richard</b></a><br><sub>&#64;richardndayi</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">283</td>
-<td><a href="https://github.com/Chanciella1234"><img src="https://avatars.githubusercontent.com/u/188661243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chanciella1234"><b>Chanciella-dev</b></a><br><sub>&#64;Chanciella1234</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">7</td>
-<td><sub>Gitega-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">284</td>
-<td><a href="https://github.com/Jospin167"><img src="https://avatars.githubusercontent.com/u/190587912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jospin167"><b>Jospin167</b></a><br><sub>&#64;Jospin167</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">7</td>
-<td><sub>bujumbura burundi</sub></td>
-</tr>
-<tr>
-<td align="right">285</td>
-<td><a href="https://github.com/4thanase"><img src="https://avatars.githubusercontent.com/u/145969833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4thanase"><b>Nshombo Matabaro</b></a><br><sub>&#64;4thanase</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">286</td>
-<td><a href="https://github.com/67788804"><img src="https://avatars.githubusercontent.com/u/110717288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/67788804"><b>Espere ilunga</b></a><br><sub>&#64;67788804</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Burundi/Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">287</td>
-<td><a href="https://github.com/BimpaDanielIr"><img src="https://avatars.githubusercontent.com/u/176273315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BimpaDanielIr"><b>Daniel bimpa Ir</b></a><br><sub>&#64;BimpaDanielIr</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">288</td>
-<td><a href="https://github.com/Dushimepaul"><img src="https://avatars.githubusercontent.com/u/204696672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dushimepaul"><b>Dushime Paul</b></a><br><sub>&#64;Dushimepaul</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">289</td>
-<td><a href="https://github.com/germainutshudi"><img src="https://avatars.githubusercontent.com/u/206367000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/germainutshudi"><b>trueinvestissement.gertchnology.com</b></a><br><sub>&#64;germainutshudi</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">290</td>
-<td><a href="https://github.com/NKellyD"><img src="https://avatars.githubusercontent.com/u/126451244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NKellyD"><b>Niyuhire Kelly Derlin</b></a><br><sub>&#64;NKellyD</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">291</td>
-<td><a href="https://github.com/br788"><img src="https://avatars.githubusercontent.com/u/182744741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/br788"><b>Gael Brian</b></a><br><sub>&#64;br788</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>bujumbura , burundi</sub></td>
-</tr>
-<tr>
-<td align="right">292</td>
-<td><a href="https://github.com/clovdeveloper"><img src="https://avatars.githubusercontent.com/u/145261204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clovdeveloper"><b>Muyizigire</b></a><br><sub>&#64;clovdeveloper</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">293</td>
-<td><a href="https://github.com/Elvir9495"><img src="https://avatars.githubusercontent.com/u/69302639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elvir9495"><b>Elvir Ninteretse</b></a><br><sub>&#64;Elvir9495</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">294</td>
-<td><a href="https://github.com/fleuryleentaco"><img src="https://avatars.githubusercontent.com/u/196321936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fleuryleentaco"><b>Ntacorigira lee fleury</b></a><br><sub>&#64;fleuryleentaco</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">295</td>
-<td><a href="https://github.com/gatorekellyjojo"><img src="https://avatars.githubusercontent.com/u/16137489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatorekellyjojo"><b>Gatore sinigirira kelly joelle</b></a><br><sub>&#64;gatorekellyjojo</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>bujumbura, burundi</sub></td>
-</tr>
-<tr>
-<td align="right">296</td>
-<td><a href="https://github.com/hekimadivin"><img src="https://avatars.githubusercontent.com/u/63818943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hekimadivin"><b>hekimadivin</b></a><br><sub>&#64;hekimadivin</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Bujumbura,Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">297</td>
-<td><a href="https://github.com/uzairsaid"><img src="https://avatars.githubusercontent.com/u/143086930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uzairsaid"><b>Bitangimana Uzair Said</b></a><br><sub>&#64;uzairsaid</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">298</td>
-<td><a href="https://github.com/alanirishura-lgtm"><img src="https://avatars.githubusercontent.com/u/268543383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alanirishura-lgtm"><b>Alan Franck IRISHURA</b></a><br><sub>&#64;alanirishura-lgtm</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">299</td>
-<td><a href="https://github.com/bigpiero"><img src="https://avatars.githubusercontent.com/u/70201522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bigpiero"><b>Pierre Lokombe</b></a><br><sub>&#64;bigpiero</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">300</td>
-<td><a href="https://github.com/bonheurKhmr"><img src="https://avatars.githubusercontent.com/u/161307840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonheurKhmr"><b>bonheur baleke</b></a><br><sub>&#64;bonheurKhmr</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">301</td>
-<td><a href="https://github.com/kidasijunior10"><img src="https://avatars.githubusercontent.com/u/111448171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kidasijunior10"><b>Joachim KIDASI</b></a><br><sub>&#64;kidasijunior10</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">302</td>
-<td><a href="https://github.com/morialouange"><img src="https://avatars.githubusercontent.com/u/207077740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morialouange"><b>morialouange</b></a><br><sub>&#64;morialouange</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Gitega n- Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">303</td>
-<td><a href="https://github.com/ntunzwenimana"><img src="https://avatars.githubusercontent.com/u/64002091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntunzwenimana"><b>Aaron Hard Mabuye</b></a><br><sub>&#64;ntunzwenimana</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">304</td>
-<td><a href="https://github.com/Stefos4"><img src="https://avatars.githubusercontent.com/u/72824299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stefos4"><b>Rukundo Joe Stéphane</b></a><br><sub>&#64;Stefos4</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">305</td>
-<td><a href="https://github.com/willyirakoze"><img src="https://avatars.githubusercontent.com/u/6436596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willyirakoze"><b>IRAKOZE Willy&#95;Cliff</b></a><br><sub>&#64;willyirakoze</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura/Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">306</td>
-<td><a href="https://github.com/19851106"><img src="https://avatars.githubusercontent.com/u/157714074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/19851106"><b>DUNIA BUTOTIMA Didier</b></a><br><sub>&#64;19851106</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>BUJUMBURA</sub></td>
-</tr>
-<tr>
-<td align="right">307</td>
-<td><a href="https://github.com/DarrellMweneb"><img src="https://avatars.githubusercontent.com/u/26329793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarrellMweneb"><b>Darrel</b></a><br><sub>&#64;DarrellMweneb</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">308</td>
-<td><a href="https://github.com/davidpalmer257"><img src="https://avatars.githubusercontent.com/u/332870971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidpalmer257"><b>Manirakiza David</b></a><br><sub>&#64;davidpalmer257</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">309</td>
-<td><a href="https://github.com/deoba"><img src="https://avatars.githubusercontent.com/u/150617570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deoba"><b>papa Aela</b></a><br><sub>&#64;deoba</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">310</td>
-<td><a href="https://github.com/futuristicInovationTech"><img src="https://avatars.githubusercontent.com/u/73127749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/futuristicInovationTech"><b>Futuristic Innovation Technology</b></a><br><sub>&#64;futuristicInovationTech</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">311</td>
-<td><a href="https://github.com/ITPro-Hemedi"><img src="https://avatars.githubusercontent.com/u/80210780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ITPro-Hemedi"><b>Hemedi</b></a><br><sub>&#64;ITPro-Hemedi</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">312</td>
-<td><a href="https://github.com/kakulealphani"><img src="https://avatars.githubusercontent.com/u/89140559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kakulealphani"><b>christophe bitale</b></a><br><sub>&#64;kakulealphani</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Burundi/Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">313</td>
-<td><a href="https://github.com/Matilow257"><img src="https://avatars.githubusercontent.com/u/122674085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matilow257"><b>Matilow</b></a><br><sub>&#64;Matilow257</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">314</td>
-<td><a href="https://github.com/mrchegue2000"><img src="https://avatars.githubusercontent.com/u/280928679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrchegue2000"><b>Chegue</b></a><br><sub>&#64;mrchegue2000</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>BUJUMBURA BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">315</td>
-<td><a href="https://github.com/alipax-dev"><img src="https://avatars.githubusercontent.com/u/356860853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alipax-dev"><b>ALIPAX</b></a><br><sub>&#64;alipax-dev</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">316</td>
-<td><a href="https://github.com/Blai-P-Li"><img src="https://avatars.githubusercontent.com/u/87263032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blai-P-Li"><b>Izodutunga Blaise Pascal</b></a><br><sub>&#64;Blai-P-Li</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">317</td>
-<td><a href="https://github.com/blessinghkz"><img src="https://avatars.githubusercontent.com/u/112259753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blessinghkz"><b>Blessing hkz</b></a><br><sub>&#64;blessinghkz</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">318</td>
-<td><a href="https://github.com/didoduga"><img src="https://avatars.githubusercontent.com/u/250671133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/didoduga"><b>NIYONKURU DIEUDONNE</b></a><br><sub>&#64;didoduga</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Gitega,burundi</sub></td>
-</tr>
-<tr>
-<td align="right">319</td>
-<td><a href="https://github.com/divinrule"><img src="https://avatars.githubusercontent.com/u/98588437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divinrule"><b>Divin Nduwimana</b></a><br><sub>&#64;divinrule</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">320</td>
-<td><a href="https://github.com/Habicigomba"><img src="https://avatars.githubusercontent.com/u/110729174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Habicigomba"><b>Lambert Habicigomba</b></a><br><sub>&#64;Habicigomba</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">321</td>
-<td><a href="https://github.com/Hitmonkey007"><img src="https://avatars.githubusercontent.com/u/97385201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hitmonkey007"><b>Hitmonkey007</b></a><br><sub>&#64;Hitmonkey007</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">322</td>
-<td><a href="https://github.com/JohnKellyCUBAHIRO"><img src="https://avatars.githubusercontent.com/u/111067712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnKellyCUBAHIRO"><b>John Kelly CUBAHIRO</b></a><br><sub>&#64;JohnKellyCUBAHIRO</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">323</td>
-<td><a href="https://github.com/MariusHabonimana"><img src="https://avatars.githubusercontent.com/u/152712146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MariusHabonimana"><b>Marius Habonimana</b></a><br><sub>&#64;MariusHabonimana</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">324</td>
-<td><a href="https://github.com/Welcomeardin"><img src="https://avatars.githubusercontent.com/u/144967663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Welcomeardin"><b>Mr ardin</b></a><br><sub>&#64;Welcomeardin</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Burundi,bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">325</td>
-<td><a href="https://github.com/A-Prudence"><img src="https://avatars.githubusercontent.com/u/90964716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-Prudence"><b>Prudence</b></a><br><sub>&#64;A-Prudence</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">326</td>
-<td><a href="https://github.com/bacny-high-tech"><img src="https://avatars.githubusercontent.com/u/60325151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bacny-high-tech"><b>Fiston BAYUBAHE</b></a><br><sub>&#64;bacny-high-tech</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">327</td>
-<td><a href="https://github.com/bagaza88"><img src="https://avatars.githubusercontent.com/u/282247793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bagaza88"><b>DJIKOLOUM JEAN-BAPTISTE M</b></a><br><sub>&#64;bagaza88</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">328</td>
-<td><a href="https://github.com/D0uble-M"><img src="https://avatars.githubusercontent.com/u/150919565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D0uble-M"><b>MAZINA Modesto</b></a><br><sub>&#64;D0uble-M</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">329</td>
-<td><a href="https://github.com/DarK9it"><img src="https://avatars.githubusercontent.com/u/132555601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarK9it"><b>NISHIMWE Alain Michel</b></a><br><sub>&#64;DarK9it</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">330</td>
-<td><a href="https://github.com/dnikiza12-source"><img src="https://avatars.githubusercontent.com/u/232029273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnikiza12-source"><b>Davies Sifson</b></a><br><sub>&#64;dnikiza12-source</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">331</td>
-<td><a href="https://github.com/donasyst"><img src="https://avatars.githubusercontent.com/u/103432431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donasyst"><b>Don de Dieu</b></a><br><sub>&#64;donasyst</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">332</td>
-<td><a href="https://github.com/EMONGOMARLIN"><img src="https://avatars.githubusercontent.com/u/138011428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EMONGOMARLIN"><b>EMONGOMARLIN</b></a><br><sub>&#64;EMONGOMARLIN</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>BUJUMBURA</sub></td>
-</tr>
-<tr>
-<td align="right">333</td>
-<td><a href="https://github.com/ezechiasengineer"><img src="https://avatars.githubusercontent.com/u/141128286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezechiasengineer"><b>ESA EZECHIAS</b></a><br><sub>&#64;ezechiasengineer</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>BUJUMBURA</sub></td>
-</tr>
-<tr>
-<td align="right">334</td>
-<td><a href="https://github.com/gaellabn18"><img src="https://avatars.githubusercontent.com/u/208464121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaellabn18"><b>BlancheNeige</b></a><br><sub>&#64;gaellabn18</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">335</td>
-<td><a href="https://github.com/inteliconnectafrica"><img src="https://avatars.githubusercontent.com/u/308000151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inteliconnectafrica"><b>Inteliconnect Africa</b></a><br><sub>&#64;inteliconnectafrica</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">336</td>
-<td><a href="https://github.com/jeannoeljano"><img src="https://avatars.githubusercontent.com/u/66284679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeannoeljano"><b>Horimbere Jean noel vacily</b></a><br><sub>&#64;jeannoeljano</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">337</td>
-<td><a href="https://github.com/jospinba44"><img src="https://avatars.githubusercontent.com/u/135479834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jospinba44"><b>MSc. Ir Erhahamoba Baheneka Jospin</b></a><br><sub>&#64;jospinba44</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura/Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">338</td>
-<td><a href="https://github.com/MEDIALINES"><img src="https://avatars.githubusercontent.com/u/112934005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MEDIALINES"><b>ALEXIS NIMUBONA</b></a><br><sub>&#64;MEDIALINES</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">339</td>
-<td><a href="https://github.com/muhizi1011"><img src="https://avatars.githubusercontent.com/u/205805609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhizi1011"><b>Muhizi Jean-Jules</b></a><br><sub>&#64;muhizi1011</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>bujumbura/burundi</sub></td>
-</tr>
-<tr>
-<td align="right">340</td>
-<td><a href="https://github.com/PrimeR3540"><img src="https://avatars.githubusercontent.com/u/109078188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrimeR3540"><b>Prime</b></a><br><sub>&#64;PrimeR3540</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura , Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">341</td>
-<td><a href="https://github.com/abaravelin"><img src="https://avatars.githubusercontent.com/u/45609610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abaravelin"><b>Avélin ABABIBE ARAKAZA</b></a><br><sub>&#64;abaravelin</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura/BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">342</td>
-<td><a href="https://github.com/alain-divin"><img src="https://avatars.githubusercontent.com/u/112072902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alain-divin"><b>Dusabe Alain Divin</b></a><br><sub>&#64;alain-divin</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">343</td>
-<td><a href="https://github.com/Anitta21"><img src="https://avatars.githubusercontent.com/u/183592546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anitta21"><b>Anitta</b></a><br><sub>&#64;Anitta21</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">344</td>
-<td><a href="https://github.com/chris-bitale"><img src="https://avatars.githubusercontent.com/u/143270400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chris-bitale"><b>Bitale Assumani Christophe</b></a><br><sub>&#64;chris-bitale</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Burundi/Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">345</td>
-<td><a href="https://github.com/duetran"><img src="https://avatars.githubusercontent.com/u/47263957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duetran"><b>Due Tran</b></a><br><sub>&#64;duetran</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">346</td>
-<td><a href="https://github.com/Gahuet"><img src="https://avatars.githubusercontent.com/u/162724417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gahuet"><b>Gahutech</b></a><br><sub>&#64;Gahuet</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">347</td>
-<td><a href="https://github.com/jerbass80"><img src="https://avatars.githubusercontent.com/u/152976609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerbass80"><b>Jeremy Bassett</b></a><br><sub>&#64;jerbass80</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Burundi, Africa</sub></td>
-</tr>
-<tr>
-<td align="right">348</td>
-<td><a href="https://github.com/lucienirenge00-stack"><img src="https://avatars.githubusercontent.com/u/249188543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucienirenge00-stack"><b>Lucien Irenge</b></a><br><sub>&#64;lucienirenge00-stack</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">349</td>
-<td><a href="https://github.com/MoiseBms"><img src="https://avatars.githubusercontent.com/u/177651660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoiseBms"><b>Moise Sumaili Bernard</b></a><br><sub>&#64;MoiseBms</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">350</td>
-<td><a href="https://github.com/speedynkezimana"><img src="https://avatars.githubusercontent.com/u/136334776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/speedynkezimana"><b>Speedy</b></a><br><sub>&#64;speedynkezimana</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">351</td>
-<td><a href="https://github.com/yvanafrinai-create"><img src="https://avatars.githubusercontent.com/u/258228005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvanafrinai-create"><b>yvan.afrinai</b></a><br><sub>&#64;yvanafrinai-create</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">352</td>
-<td><a href="https://github.com/Jean-Lionel"><img src="https://avatars.githubusercontent.com/u/43615104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jean-Lionel"><b>Jean Lionel</b></a><br><sub>&#64;Jean-Lionel</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">162</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">353</td>
-<td><a href="https://github.com/Check-karim"><img src="https://avatars.githubusercontent.com/u/71732374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Check-karim"><b>Abdoul Karim</b></a><br><sub>&#64;Check-karim</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">55</td>
-<td><sub>BURUNDI,Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">354</td>
-<td><a href="https://github.com/amosndayikeza-dev"><img src="https://avatars.githubusercontent.com/u/237403306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosndayikeza-dev"><b>Amos NDAYIKEZA</b></a><br><sub>&#64;amosndayikeza-dev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">43</td>
-<td><sub>Bujumbura,Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">355</td>
-<td><a href="https://github.com/Muco-Tresor"><img src="https://avatars.githubusercontent.com/u/20247737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muco-Tresor"><b>Muco Tresor</b></a><br><sub>&#64;Muco-Tresor</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">25</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">356</td>
-<td><a href="https://github.com/VincentDobingar"><img src="https://avatars.githubusercontent.com/u/33218243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentDobingar"><b>Dobingar Vincent</b></a><br><sub>&#64;VincentDobingar</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">24</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">357</td>
-<td><a href="https://github.com/irankunda-Steve"><img src="https://avatars.githubusercontent.com/u/180602675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irankunda-Steve"><b>Irankunda Steve</b></a><br><sub>&#64;irankunda-Steve</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">21</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">358</td>
-<td><a href="https://github.com/CodeLearner2024"><img src="https://avatars.githubusercontent.com/u/179207325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeLearner2024"><b>NDIHOKUBWAYO Eric</b></a><br><sub>&#64;CodeLearner2024</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">19</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">359</td>
-<td><a href="https://github.com/BlazeRUMARIZA"><img src="https://avatars.githubusercontent.com/u/156286605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlazeRUMARIZA"><b>Blaze RUMARIZA</b></a><br><sub>&#64;BlazeRUMARIZA</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">18</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">360</td>
-<td><a href="https://github.com/Willy-Dev239"><img src="https://avatars.githubusercontent.com/u/163860011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Willy-Dev239"><b>Willy Niyuru</b></a><br><sub>&#64;Willy-Dev239</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">17</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">361</td>
-<td><a href="https://github.com/Ndayike"><img src="https://avatars.githubusercontent.com/u/202061712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ndayike"><b>Ndayikeze Apollinaire</b></a><br><sub>&#64;Ndayike</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">15</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">362</td>
-<td><a href="https://github.com/Delly17"><img src="https://avatars.githubusercontent.com/u/227985546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Delly17"><b>dellylehani</b></a><br><sub>&#64;Delly17</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">13</td>
-<td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">363</td>
-<td><a href="https://github.com/Fod-Team"><img src="https://avatars.githubusercontent.com/u/229515884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fod-Team"><b>Mr Simon FodubuCommunity</b></a><br><sub>&#64;Fod-Team</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">13</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">364</td>
-<td><a href="https://github.com/moise156"><img src="https://avatars.githubusercontent.com/u/65081275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moise156"><b>Moise Nsonsa</b></a><br><sub>&#64;moise156</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">12</td>
-<td><sub>congo kinshasa mais actuellement au Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">365</td>
-<td><a href="https://github.com/Audaby"><img src="https://avatars.githubusercontent.com/u/211959748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Audaby"><b>Audace Irivuzimana</b></a><br><sub>&#64;Audaby</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">11</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">366</td>
-<td><a href="https://github.com/DieudonneManir"><img src="https://avatars.githubusercontent.com/u/72622096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DieudonneManir"><b>Manirambona</b></a><br><sub>&#64;DieudonneManir</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">11</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">367</td>
-<td><a href="https://github.com/duduel"><img src="https://avatars.githubusercontent.com/u/39193162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duduel"><b>Eliel Dushime</b></a><br><sub>&#64;duduel</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">11</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">368</td>
-<td><a href="https://github.com/JohnMikeBukuru"><img src="https://avatars.githubusercontent.com/u/174831977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMikeBukuru"><b>mnk</b></a><br><sub>&#64;JohnMikeBukuru</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">11</td>
-<td><sub>BUJUMBURA</sub></td>
-</tr>
-<tr>
-<td align="right">369</td>
-<td><a href="https://github.com/mufasa-cybercode"><img src="https://avatars.githubusercontent.com/u/202074541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mufasa-cybercode"><b>Ntwari Joshua</b></a><br><sub>&#64;mufasa-cybercode</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">11</td>
-<td><sub>BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">370</td>
-<td><a href="https://github.com/Franc324"><img src="https://avatars.githubusercontent.com/u/154766024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Franc324"><b>François</b></a><br><sub>&#64;Franc324</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
-<td><sub>Mutakura/Bujumbura-Mairie/Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">371</td>
-<td><a href="https://github.com/jeanluc-BIZIMANA"><img src="https://avatars.githubusercontent.com/u/144067223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanluc-BIZIMANA"><b>LucasTekno.dev</b></a><br><sub>&#64;jeanluc-BIZIMANA</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">372</td>
-<td><a href="https://github.com/Hypolityhe"><img src="https://avatars.githubusercontent.com/u/218102677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hypolityhe"><b>NAHABAKOMEYE Hypolithe</b></a><br><sub>&#64;Hypolityhe</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">373</td>
-<td><a href="https://github.com/DanielBireke"><img src="https://avatars.githubusercontent.com/u/90920835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielBireke"><b>Daniel Bireke</b></a><br><sub>&#64;DanielBireke</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">374</td>
-<td><a href="https://github.com/dusabe1"><img src="https://avatars.githubusercontent.com/u/40163910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dusabe1"><b>Dusabe JC</b></a><br><sub>&#64;dusabe1</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">375</td>
-<td><a href="https://github.com/gaudev-pro"><img src="https://avatars.githubusercontent.com/u/209756635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaudev-pro"><b>gaudev</b></a><br><sub>&#64;gaudev-pro</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">376</td>
-<td><a href="https://github.com/ndiwi2013"><img src="https://avatars.githubusercontent.com/u/62575418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndiwi2013"><b>NDIKURIYO Willy</b></a><br><sub>&#64;ndiwi2013</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Burundi bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">377</td>
-<td><a href="https://github.com/Anzoiid"><img src="https://avatars.githubusercontent.com/u/196527927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anzoiid"><b>Anzoiid</b></a><br><sub>&#64;Anzoiid</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Bujumbura/Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">378</td>
-<td><a href="https://github.com/cherissaiteriteka32-netizen"><img src="https://avatars.githubusercontent.com/u/240878835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cherissaiteriteka32-netizen"><b>CHERISSA ITERITEKA</b></a><br><sub>&#64;cherissaiteriteka32-netizen</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">379</td>
-<td><a href="https://github.com/elogemuhimpundu"><img src="https://avatars.githubusercontent.com/u/196823372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elogemuhimpundu"><b>Eloge Muhimpundu</b></a><br><sub>&#64;elogemuhimpundu</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">380</td>
-<td><a href="https://github.com/epa5"><img src="https://avatars.githubusercontent.com/u/177754882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/epa5"><b>epaDev</b></a><br><sub>&#64;epa5</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">381</td>
-<td><a href="https://github.com/gadiel-3"><img src="https://avatars.githubusercontent.com/u/213104932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gadiel-3"><b>gadiel francky</b></a><br><sub>&#64;gadiel-3</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">382</td>
-<td><a href="https://github.com/Jacob-zouma"><img src="https://avatars.githubusercontent.com/u/174392499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jacob-zouma"><b>REHEMA MUGISA</b></a><br><sub>&#64;Jacob-zouma</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">383</td>
-<td><a href="https://github.com/mukunde800"><img src="https://avatars.githubusercontent.com/u/153305666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mukunde800"><b>Mukunde Bienvenu</b></a><br><sub>&#64;mukunde800</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">384</td>
-<td><a href="https://github.com/niyo2014"><img src="https://avatars.githubusercontent.com/u/94742666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niyo2014"><b>Gustave Niyonzima</b></a><br><sub>&#64;niyo2014</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">385</td>
-<td><a href="https://github.com/habonimanaaimeparfait"><img src="https://avatars.githubusercontent.com/u/68197012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habonimanaaimeparfait"><b>Aime Parfait HABONIMANA</b></a><br><sub>&#64;habonimanaaimeparfait</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">386</td>
-<td><a href="https://github.com/igelv"><img src="https://avatars.githubusercontent.com/u/25202307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igelv"><b>Elvis Igirimbabazi</b></a><br><sub>&#64;igelv</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">387</td>
-<td><a href="https://github.com/jeanluckashindidev"><img src="https://avatars.githubusercontent.com/u/236868700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanluckashindidev"><b>Jean-luc Kashindi Nestor</b></a><br><sub>&#64;jeanluckashindidev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">388</td>
-<td><a href="https://github.com/jonathann941"><img src="https://avatars.githubusercontent.com/u/124096697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathann941"><b>NIYOKWIZERA JONATHAN</b></a><br><sub>&#64;jonathann941</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>BUJUMBURA</sub></td>
-</tr>
-<tr>
-<td align="right">389</td>
-<td><a href="https://github.com/Ruphin406"><img src="https://avatars.githubusercontent.com/u/253753474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ruphin406"><b>Ruphin Deluna</b></a><br><sub>&#64;Ruphin406</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">390</td>
-<td><a href="https://github.com/aug-mx"><img src="https://avatars.githubusercontent.com/u/67476257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aug-mx"><b>Augustin NDUWIMANA</b></a><br><sub>&#64;aug-mx</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">391</td>
-<td><a href="https://github.com/BorisHkl"><img src="https://avatars.githubusercontent.com/u/50394278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BorisHkl"><b>Hkl</b></a><br><sub>&#64;BorisHkl</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">392</td>
-<td><a href="https://github.com/MigadaroStudio"><img src="https://avatars.githubusercontent.com/u/248950183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MigadaroStudio"><b>Migadaro Studio™</b></a><br><sub>&#64;MigadaroStudio</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">393</td>
-<td><a href="https://github.com/mikamulamba"><img src="https://avatars.githubusercontent.com/u/280525849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikamulamba"><b>mikamulamba</b></a><br><sub>&#64;mikamulamba</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Bujumbura cibitoke</sub></td>
-</tr>
-<tr>
-<td align="right">394</td>
-<td><a href="https://github.com/NdihokubwayoJeanBosco"><img src="https://avatars.githubusercontent.com/u/147035338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NdihokubwayoJeanBosco"><b>Jean Bosco NDIHOKUBWAYO</b></a><br><sub>&#64;NdihokubwayoJeanBosco</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Gitega, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">395</td>
-<td><a href="https://github.com/wilirambona-byte"><img src="https://avatars.githubusercontent.com/u/243224035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilirambona-byte"><b>Wilfried Irambona</b></a><br><sub>&#64;wilirambona-byte</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">396</td>
-<td><a href="https://github.com/65520204"><img src="https://avatars.githubusercontent.com/u/132030861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/65520204"><b>Rashidi Etabo</b></a><br><sub>&#64;65520204</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">397</td>
-<td><a href="https://github.com/Celestin-Developper"><img src="https://avatars.githubusercontent.com/u/179944591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Celestin-Developper"><b>Celestin</b></a><br><sub>&#64;Celestin-Developper</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Burundi/Bujumbura/Ngagara Q3</sub></td>
-</tr>
-<tr>
-<td align="right">398</td>
-<td><a href="https://github.com/cheilla-ahmed"><img src="https://avatars.githubusercontent.com/u/337294863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheilla-ahmed"><b>cheilla-ahmed</b></a><br><sub>&#64;cheilla-ahmed</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">399</td>
-<td><a href="https://github.com/chercify"><img src="https://avatars.githubusercontent.com/u/234191156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chercify"><b>Chercy Itangiteka</b></a><br><sub>&#64;chercify</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura,Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">400</td>
-<td><a href="https://github.com/fmburunge"><img src="https://avatars.githubusercontent.com/u/105221468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmburunge"><b>frederic Mburunge</b></a><br><sub>&#64;fmburunge</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">401</td>
-<td><a href="https://github.com/franckj-hub"><img src="https://avatars.githubusercontent.com/u/233320509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franckj-hub"><b>Franck Junior MURERANTWARI</b></a><br><sub>&#64;franckj-hub</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">402</td>
-<td><a href="https://github.com/francoisrigo9-oss"><img src="https://avatars.githubusercontent.com/u/306826517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francoisrigo9-oss"><b>francoisrigo9-oss</b></a><br><sub>&#64;francoisrigo9-oss</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">403</td>
-<td><a href="https://github.com/gazos-one"><img src="https://avatars.githubusercontent.com/u/74292579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gazos-one"><b>Ntwari Raoul</b></a><br><sub>&#64;gazos-one</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">404</td>
-<td><a href="https://github.com/Jkay21"><img src="https://avatars.githubusercontent.com/u/81597646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jkay21"><b>Jean Arnaud Kira</b></a><br><sub>&#64;Jkay21</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Burundi-Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">405</td>
-<td><a href="https://github.com/joenduwind"><img src="https://avatars.githubusercontent.com/u/56625851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joenduwind"><b>Joelle</b></a><br><sub>&#64;joenduwind</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura, Burund</sub></td>
-</tr>
-<tr>
-<td align="right">406</td>
-<td><a href="https://github.com/juve257"><img src="https://avatars.githubusercontent.com/u/205067797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juve257"><b>Mar Ju Jax</b></a><br><sub>&#64;juve257</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">407</td>
-<td><a href="https://github.com/MAudrry"><img src="https://avatars.githubusercontent.com/u/90390811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MAudrry"><b>MUNEZERO Audry</b></a><br><sub>&#64;MAudrry</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">408</td>
-<td><a href="https://github.com/MoseBlack"><img src="https://avatars.githubusercontent.com/u/47914437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoseBlack"><b>Moses</b></a><br><sub>&#64;MoseBlack</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">409</td>
-<td><a href="https://github.com/ntwari-siempre"><img src="https://avatars.githubusercontent.com/u/80815044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntwari-siempre"><b>NTWARI Siempre</b></a><br><sub>&#64;ntwari-siempre</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">410</td>
-<td><a href="https://github.com/Schamgar45"><img src="https://avatars.githubusercontent.com/u/214745522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Schamgar45"><b>Schamgar Mbiya</b></a><br><sub>&#64;Schamgar45</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura/Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">411</td>
-<td><a href="https://github.com/Staminator11"><img src="https://avatars.githubusercontent.com/u/163018933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Staminator11"><b>Stormzy</b></a><br><sub>&#64;Staminator11</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">412</td>
-<td><a href="https://github.com/Wahshiyu"><img src="https://avatars.githubusercontent.com/u/117695278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wahshiyu"><b>S.A.W TECH</b></a><br><sub>&#64;Wahshiyu</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Gitega burundi</sub></td>
-</tr>
-<tr>
-<td align="right">413</td>
-<td><a href="https://github.com/62389303"><img src="https://avatars.githubusercontent.com/u/219815860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/62389303"><b>Alain NGENZI</b></a><br><sub>&#64;62389303</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">414</td>
-<td><a href="https://github.com/abamushagalusa"><img src="https://avatars.githubusercontent.com/u/107270103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abamushagalusa"><b>AbaÉphraïm</b></a><br><sub>&#64;abamushagalusa</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">415</td>
-<td><a href="https://github.com/adequat-bi"><img src="https://avatars.githubusercontent.com/u/6561657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adequat-bi"><b>Luc</b></a><br><sub>&#64;adequat-bi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">416</td>
-<td><a href="https://github.com/audace1010"><img src="https://avatars.githubusercontent.com/u/191006311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/audace1010"><b>Audace Niyonzima</b></a><br><sub>&#64;audace1010</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">417</td>
-<td><a href="https://github.com/basabegithub"><img src="https://avatars.githubusercontent.com/u/130975370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/basabegithub"><b>Japhet NSENGIYUMVA</b></a><br><sub>&#64;basabegithub</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Bujumbura , Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">418</td>
-<td><a href="https://github.com/bushambalekiroka02-beep"><img src="https://avatars.githubusercontent.com/u/268263134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bushambalekiroka02-beep"><b>Bushambale Kiroka Gloire</b></a><br><sub>&#64;bushambalekiroka02-beep</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">419</td>
-<td><a href="https://github.com/Calvinawa"><img src="https://avatars.githubusercontent.com/u/113279267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Calvinawa"><b>WorkSmart Technology</b></a><br><sub>&#64;Calvinawa</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Bujumbura / Av. de l&#39;université</sub></td>
-</tr>
-<tr>
-<td align="right">420</td>
-<td><a href="https://github.com/cardinalMansa"><img src="https://avatars.githubusercontent.com/u/109595543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cardinalMansa"><b>cardinalMansa</b></a><br><sub>&#64;cardinalMansa</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>BUJUMBURA-BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">421</td>
-<td><a href="https://github.com/Cherrubin"><img src="https://avatars.githubusercontent.com/u/111532148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cherrubin"><b>Cherrubin Key Batumubwira</b></a><br><sub>&#64;Cherrubin</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">422</td>
-<td><a href="https://github.com/Daniel-bin-sadiki"><img src="https://avatars.githubusercontent.com/u/120182930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daniel-bin-sadiki"><b>SADIKI Daniel</b></a><br><sub>&#64;Daniel-bin-sadiki</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">423</td>
-<td><a href="https://github.com/Davidhaston"><img src="https://avatars.githubusercontent.com/u/171453152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Davidhaston"><b>David NISHIMWE</b></a><br><sub>&#64;Davidhaston</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">424</td>
-<td><a href="https://github.com/Domg14"><img src="https://avatars.githubusercontent.com/u/231141586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Domg14"><b>Don de Dieu Iradukunda</b></a><br><sub>&#64;Domg14</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Bujumbura Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">425</td>
-<td><a href="https://github.com/emilesong"><img src="https://avatars.githubusercontent.com/u/194174239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emilesong"><b>Emilesong</b></a><br><sub>&#64;emilesong</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">426</td>
-<td><a href="https://github.com/emmanuel1-dot"><img src="https://avatars.githubusercontent.com/u/242577934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuel1-dot"><b>Kirandage Emmanuel</b></a><br><sub>&#64;emmanuel1-dot</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Bujumbura - Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">427</td>
-<td><a href="https://github.com/mezimorel"><img src="https://avatars.githubusercontent.com/u/222864207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mezimorel"><b>Bebeto</b></a><br><sub>&#64;mezimorel</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>J9FG+HFJ, 4ème Ave, Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">428</td>
-<td><a href="https://github.com/niyonz"><img src="https://avatars.githubusercontent.com/u/80349869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niyonz"><b>Niyonzima King</b></a><br><sub>&#64;niyonz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">429</td>
-<td><a href="https://github.com/Ntdieu02"><img src="https://avatars.githubusercontent.com/u/205486109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ntdieu02"><b>NDASHUKIRA TUMANI Dieudonné</b></a><br><sub>&#64;Ntdieu02</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">430</td>
-<td><a href="https://github.com/peter-ISSA"><img src="https://avatars.githubusercontent.com/u/213504453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peter-ISSA"><b>peter-ISSA</b></a><br><sub>&#64;peter-ISSA</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">431</td>
-<td><a href="https://github.com/ThierryStatPro111"><img src="https://avatars.githubusercontent.com/u/312948055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThierryStatPro111"><b>Thierry NIYOKWIZIGIRWA</b></a><br><sub>&#64;ThierryStatPro111</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>BUJUMBURA-BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">432</td>
-<td><a href="https://github.com/abaravel1"><img src="https://avatars.githubusercontent.com/u/39403603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abaravel1"><b>Ababibe Arakaza</b></a><br><sub>&#64;abaravel1</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">433</td>
-<td><a href="https://github.com/Abra-Niyo"><img src="https://avatars.githubusercontent.com/u/175493842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abra-Niyo"><b>Abraham Niyonyishu</b></a><br><sub>&#64;Abra-Niyo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">434</td>
-<td><a href="https://github.com/alainregis"><img src="https://avatars.githubusercontent.com/u/221606629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alainregis"><b>Alain Regis</b></a><br><sub>&#64;alainregis</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">435</td>
-<td><a href="https://github.com/ameer786"><img src="https://avatars.githubusercontent.com/u/51421951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameer786"><b>Ameer Bizimana</b></a><br><sub>&#64;ameer786</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Burundi Makamba</sub></td>
-</tr>
-<tr>
-<td align="right">436</td>
-<td><a href="https://github.com/blaisenahishakiye8-art"><img src="https://avatars.githubusercontent.com/u/253426605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blaisenahishakiye8-art"><b>Blaise Director</b></a><br><sub>&#64;blaisenahishakiye8-art</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Burundi 🇧🇮 bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">437</td>
-<td><a href="https://github.com/Boi2026"><img src="https://avatars.githubusercontent.com/u/322953291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Boi2026"><b>Burundi Optimization &amp; Intelligence (BOI)</b></a><br><sub>&#64;Boi2026</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">438</td>
-<td><a href="https://github.com/Cemply"><img src="https://avatars.githubusercontent.com/u/12662616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cemply"><b>Slenderman</b></a><br><sub>&#64;Cemply</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">439</td>
-<td><a href="https://github.com/D4-A"><img src="https://avatars.githubusercontent.com/u/79573399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D4-A"><b>DIGITAL 4 AFRICA</b></a><br><sub>&#64;D4-A</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">440</td>
-<td><a href="https://github.com/danichatup-stack"><img src="https://avatars.githubusercontent.com/u/354881222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danichatup-stack"><b>ALi Golden</b></a><br><sub>&#64;danichatup-stack</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">441</td>
-<td><a href="https://github.com/delfirstkanega-alt"><img src="https://avatars.githubusercontent.com/u/246878535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delfirstkanega-alt"><b>Delice</b></a><br><sub>&#64;delfirstkanega-alt</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">442</td>
-<td><a href="https://github.com/DjumaIdd"><img src="https://avatars.githubusercontent.com/u/95075511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DjumaIdd"><b>DJUMA IDDY</b></a><br><sub>&#64;DjumaIdd</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>BUJUMBURA</sub></td>
-</tr>
-<tr>
-<td align="right">443</td>
-<td><a href="https://github.com/eddygael"><img src="https://avatars.githubusercontent.com/u/219582356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddygael"><b>Eddy gael</b></a><br><sub>&#64;eddygael</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">444</td>
-<td><a href="https://github.com/flymugisha"><img src="https://avatars.githubusercontent.com/u/75114368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flymugisha"><b>Mugisha Fleury</b></a><br><sub>&#64;flymugisha</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Burundi Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">445</td>
-<td><a href="https://github.com/hakiza1"><img src="https://avatars.githubusercontent.com/u/203933607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hakiza1"><b>Olivier HAKIZIMANA</b></a><br><sub>&#64;hakiza1</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">446</td>
-<td><a href="https://github.com/Iradukunda-toussaint"><img src="https://avatars.githubusercontent.com/u/92671937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iradukunda-toussaint"><b>2saint&#95;coder</b></a><br><sub>&#64;Iradukunda-toussaint</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura , Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">447</td>
-<td><a href="https://github.com/iteritekajoelle8-rgb"><img src="https://avatars.githubusercontent.com/u/357405110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iteritekajoelle8-rgb"><b>Iteriteka</b></a><br><sub>&#64;iteritekajoelle8-rgb</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura burundi</sub></td>
-</tr>
-<tr>
-<td align="right">448</td>
-<td><a href="https://github.com/kudrashabani"><img src="https://avatars.githubusercontent.com/u/63446386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kudrashabani"><b>KUDRA SHABANI</b></a><br><sub>&#64;kudrashabani</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura, BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">449</td>
-<td><a href="https://github.com/kwakuvovota"><img src="https://avatars.githubusercontent.com/u/212094518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kwakuvovota"><b>vovota devs</b></a><br><sub>&#64;kwakuvovota</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">450</td>
-<td><a href="https://github.com/Kwizeraleo257"><img src="https://avatars.githubusercontent.com/u/203368648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kwizeraleo257"><b>Kwizeraleo257</b></a><br><sub>&#64;Kwizeraleo257</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Gihosha , Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">451</td>
-<td><a href="https://github.com/levygaeln-ux"><img src="https://avatars.githubusercontent.com/u/252752173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/levygaeln-ux"><b>Levy Gael</b></a><br><sub>&#64;levygaeln-ux</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">452</td>
-<td><a href="https://github.com/lysabinja14-saly"><img src="https://avatars.githubusercontent.com/u/247190060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lysabinja14-saly"><b>Binja Lysa</b></a><br><sub>&#64;lysabinja14-saly</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">453</td>
-<td><a href="https://github.com/Malachie03"><img src="https://avatars.githubusercontent.com/u/301030234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Malachie03"><b>Manoti Care Agency</b></a><br><sub>&#64;Malachie03</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">454</td>
-<td><a href="https://github.com/mariella-dev-bi"><img src="https://avatars.githubusercontent.com/u/332163274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariella-dev-bi"><b>Mariella</b></a><br><sub>&#64;mariella-dev-bi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">455</td>
-<td><a href="https://github.com/Masabo19"><img src="https://avatars.githubusercontent.com/u/78733686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Masabo19"><b>Thierry Irambona</b></a><br><sub>&#64;Masabo19</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">456</td>
-<td><a href="https://github.com/mraud2000"><img src="https://avatars.githubusercontent.com/u/282297454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mraud2000"><b>mraud2000</b></a><br><sub>&#64;mraud2000</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">457</td>
-<td><a href="https://github.com/nzeyija"><img src="https://avatars.githubusercontent.com/u/32615077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nzeyija"><b>NZEYIMANA Janvier</b></a><br><sub>&#64;nzeyija</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">458</td>
-<td><a href="https://github.com/PF-SURL"><img src="https://avatars.githubusercontent.com/u/178671149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PF-SURL"><b>PENDO &amp; FAMILLE SURL</b></a><br><sub>&#64;PF-SURL</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">459</td>
-<td><a href="https://github.com/ramydevv"><img src="https://avatars.githubusercontent.com/u/329514959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramydevv"><b>Ramy Dev</b></a><br><sub>&#64;ramydevv</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">460</td>
-<td><a href="https://github.com/reverien"><img src="https://avatars.githubusercontent.com/u/6231600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reverien"><b>NDABOROHEYE</b></a><br><sub>&#64;reverien</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">461</td>
-<td><a href="https://github.com/savin-PDG"><img src="https://avatars.githubusercontent.com/u/112158155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/savin-PDG"><b>Savin CONAYISAVYE</b></a><br><sub>&#64;savin-PDG</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">462</td>
-<td><a href="https://github.com/scottocaf"><img src="https://avatars.githubusercontent.com/u/209071429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scottocaf"><b>Alex Irakoze</b></a><br><sub>&#64;scottocaf</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">463</td>
-<td><a href="https://github.com/tao-business"><img src="https://avatars.githubusercontent.com/u/71751855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tao-business"><b>Tao Business</b></a><br><sub>&#64;tao-business</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Burundi, BUJUMBURA</sub></td>
-</tr>
-<tr>
-<td align="right">464</td>
-<td><a href="https://github.com/79861422"><img src="https://avatars.githubusercontent.com/u/198487551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/79861422"><b>ABAD ENTREPRISE</b></a><br><sub>&#64;79861422</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi, Bujumbura,Q.Asiatique avenue des paysa…</sub></td>
-</tr>
-<tr>
-<td align="right">465</td>
-<td><a href="https://github.com/alainderrick-tech"><img src="https://avatars.githubusercontent.com/u/228895087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alainderrick-tech"><b>IRADUKUNDA Alain derrick</b></a><br><sub>&#64;alainderrick-tech</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">466</td>
-<td><a href="https://github.com/Albatros-ux"><img src="https://avatars.githubusercontent.com/u/220000573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Albatros-ux"><b>Ir Cossam</b></a><br><sub>&#64;Albatros-ux</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">467</td>
-<td><a href="https://github.com/Albertnshimi"><img src="https://avatars.githubusercontent.com/u/99311306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Albertnshimi"><b>albert</b></a><br><sub>&#64;Albertnshimi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi-Ngozi</sub></td>
-</tr>
-<tr>
-<td align="right">468</td>
-<td><a href="https://github.com/andyspaink"><img src="https://avatars.githubusercontent.com/u/191835861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andyspaink"><b>NIHEZAGIRE ANDY</b></a><br><sub>&#64;andyspaink</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">469</td>
-<td><a href="https://github.com/barbenoir203"><img src="https://avatars.githubusercontent.com/u/68942699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barbenoir203"><b>barbe noir</b></a><br><sub>&#64;barbenoir203</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">470</td>
-<td><a href="https://github.com/Bellakaneza"><img src="https://avatars.githubusercontent.com/u/71352462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bellakaneza"><b>Bella&#95;kcb</b></a><br><sub>&#64;Bellakaneza</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">471</td>
-<td><a href="https://github.com/bienvenubig"><img src="https://avatars.githubusercontent.com/u/8734496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bienvenubig"><b>big</b></a><br><sub>&#64;bienvenubig</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">472</td>
-<td><a href="https://github.com/bimemile"><img src="https://avatars.githubusercontent.com/u/267495835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bimemile"><b>Emile Bimenyimana</b></a><br><sub>&#64;bimemile</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">473</td>
-<td><a href="https://github.com/biwepdev"><img src="https://avatars.githubusercontent.com/u/230153902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biwepdev"><b>BI-WEP</b></a><br><sub>&#64;biwepdev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>BUJUMBURA BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">474</td>
-<td><a href="https://github.com/BOKELO-SERGE"><img src="https://avatars.githubusercontent.com/u/213107567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BOKELO-SERGE"><b>Serge</b></a><br><sub>&#64;BOKELO-SERGE</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">475</td>
-<td><a href="https://github.com/BrhunDev"><img src="https://avatars.githubusercontent.com/u/100120101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrhunDev"><b>BrhumDev</b></a><br><sub>&#64;BrhunDev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">476</td>
-<td><a href="https://github.com/BriyacoYouth"><img src="https://avatars.githubusercontent.com/u/227556568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BriyacoYouth"><b>BriyacoYouth</b></a><br><sub>&#64;BriyacoYouth</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>bujumbura burundi</sub></td>
-</tr>
-<tr>
-<td align="right">477</td>
-<td><a href="https://github.com/btcshule"><img src="https://avatars.githubusercontent.com/u/219655778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/btcshule"><b>BTC Shule</b></a><br><sub>&#64;btcshule</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">478</td>
-<td><a href="https://github.com/cadeaunim"><img src="https://avatars.githubusercontent.com/u/227623734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cadeaunim"><b>cadeaunim</b></a><br><sub>&#64;cadeaunim</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">479</td>
-<td><a href="https://github.com/carson-design"><img src="https://avatars.githubusercontent.com/u/116306438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carson-design"><b>Delicia Bigirimana</b></a><br><sub>&#64;carson-design</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Gasenyi,Bujumbura,Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">480</td>
-<td><a href="https://github.com/cedrart"><img src="https://avatars.githubusercontent.com/u/97119660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cedrart"><b>IRADUKUNDA Cedric Delix</b></a><br><sub>&#64;cedrart</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura,Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">481</td>
-<td><a href="https://github.com/Christian-Rukeza"><img src="https://avatars.githubusercontent.com/u/115432549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Christian-Rukeza"><b>Christian Rukeza</b></a><br><sub>&#64;Christian-Rukeza</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>BURUNDI/Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">482</td>
-<td><a href="https://github.com/cniyomwungere-dot"><img src="https://avatars.githubusercontent.com/u/270587180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cniyomwungere-dot"><b>Christian</b></a><br><sub>&#64;cniyomwungere-dot</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">483</td>
-<td><a href="https://github.com/Darken62"><img src="https://avatars.githubusercontent.com/u/266482212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darken62"><b>Danty</b></a><br><sub>&#64;Darken62</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">484</td>
-<td><a href="https://github.com/Desire-dentiboy"><img src="https://avatars.githubusercontent.com/u/260280405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Desire-dentiboy"><b>Desire</b></a><br><sub>&#64;Desire-dentiboy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">485</td>
-<td><a href="https://github.com/Diallo002"><img src="https://avatars.githubusercontent.com/u/80883763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Diallo002"><b>Gloire Diallo</b></a><br><sub>&#64;Diallo002</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi/Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">486</td>
-<td><a href="https://github.com/dieudonnearthur278-maker"><img src="https://avatars.githubusercontent.com/u/297259578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dieudonnearthur278-maker"><b>Dieudonné Bazika Arthur</b></a><br><sub>&#64;dieudonnearthur278-maker</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">487</td>
-<td><a href="https://github.com/Eliedo"><img src="https://avatars.githubusercontent.com/u/119734472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eliedo"><b>IRERA Eliédo</b></a><br><sub>&#64;Eliedo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">488</td>
-<td><a href="https://github.com/Eloi-Rukundo"><img src="https://avatars.githubusercontent.com/u/332107539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eloi-Rukundo"><b>Eloi Rukundo</b></a><br><sub>&#64;Eloi-Rukundo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">489</td>
-<td><a href="https://github.com/elvisprogrammer1-lgtm"><img src="https://avatars.githubusercontent.com/u/266444847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elvisprogrammer1-lgtm"><b>Elvis programmer</b></a><br><sub>&#64;elvisprogrammer1-lgtm</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura,Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">490</td>
-<td><a href="https://github.com/emaburukiwr"><img src="https://avatars.githubusercontent.com/u/86595868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emaburukiwr"><b>Maburuki Ephraim Petit</b></a><br><sub>&#64;emaburukiwr</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">491</td>
-<td><a href="https://github.com/FABROHAB"><img src="https://avatars.githubusercontent.com/u/24990582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FABROHAB"><b>Fabrice Habonimana</b></a><br><sub>&#64;FABROHAB</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">492</td>
-<td><a href="https://github.com/felinkeng"><img src="https://avatars.githubusercontent.com/u/215384279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felinkeng"><b>felinkeng</b></a><br><sub>&#64;felinkeng</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">493</td>
-<td><a href="https://github.com/Flipodos"><img src="https://avatars.githubusercontent.com/u/55300064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Flipodos"><b>Filip</b></a><br><sub>&#64;Flipodos</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">494</td>
-<td><a href="https://github.com/gildanet"><img src="https://avatars.githubusercontent.com/u/226635449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gildanet"><b>Gildas Cimpaye</b></a><br><sub>&#64;gildanet</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">495</td>
-<td><a href="https://github.com/gratias"><img src="https://avatars.githubusercontent.com/u/20646065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gratias"><b>NDIKURIYO DEO</b></a><br><sub>&#64;gratias</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">496</td>
-<td><a href="https://github.com/imujimbereaubin-ui"><img src="https://avatars.githubusercontent.com/u/275166497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imujimbereaubin-ui"><b>Aubin IMUJIMBERE</b></a><br><sub>&#64;imujimbereaubin-ui</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura - Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">497</td>
-<td><a href="https://github.com/IrFlorensberht"><img src="https://avatars.githubusercontent.com/u/267252635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrFlorensberht"><b>Ir Floribert DUHAYIMANA</b></a><br><sub>&#64;IrFlorensberht</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">498</td>
-<td><a href="https://github.com/IrFloribert"><img src="https://avatars.githubusercontent.com/u/208933842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrFloribert"><b>Florensberht</b></a><br><sub>&#64;IrFloribert</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">499</td>
-<td><a href="https://github.com/izereraoul"><img src="https://avatars.githubusercontent.com/u/45284019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izereraoul"><b>Raoul Izere</b></a><br><sub>&#64;izereraoul</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">500</td>
-<td><a href="https://github.com/Jirampaye"><img src="https://avatars.githubusercontent.com/u/180475699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jirampaye"><b>IRAMPAYE Jean Marie</b></a><br><sub>&#64;Jirampaye</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">501</td>
-<td><a href="https://github.com/Jonado257"><img src="https://avatars.githubusercontent.com/u/175952439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jonado257"><b>JEAN DE DIEU IZOBISHITSA</b></a><br><sub>&#64;Jonado257</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">502</td>
-<td><a href="https://github.com/Kairosstudiofrommuyange-stack"><img src="https://avatars.githubusercontent.com/u/289640330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kairosstudiofrommuyange-stack"><b>Jean Claude Ntoranwa</b></a><br><sub>&#64;Kairosstudiofrommuyange-stack</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Muyange-Mutimbuzi, Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">503</td>
-<td><a href="https://github.com/kellybreezy17"><img src="https://avatars.githubusercontent.com/u/178595062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kellybreezy17"><b>Kelly Design</b></a><br><sub>&#64;kellybreezy17</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">504</td>
-<td><a href="https://github.com/Kenny257"><img src="https://avatars.githubusercontent.com/u/108724028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenny257"><b>Kenny Daniel</b></a><br><sub>&#64;Kenny257</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi-Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">505</td>
-<td><a href="https://github.com/KingDes1"><img src="https://avatars.githubusercontent.com/u/175264035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingDes1"><b>KingDes1</b></a><br><sub>&#64;KingDes1</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">506</td>
-<td><a href="https://github.com/Landry1024"><img src="https://avatars.githubusercontent.com/u/202352089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Landry1024"><b>Landry1224</b></a><br><sub>&#64;Landry1024</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">507</td>
-<td><a href="https://github.com/LandryNDAYIZEYE"><img src="https://avatars.githubusercontent.com/u/240418188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LandryNDAYIZEYE"><b>NDAYIZEYE Landry</b></a><br><sub>&#64;LandryNDAYIZEYE</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura , Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">508</td>
-<td><a href="https://github.com/Leothel2002"><img src="https://avatars.githubusercontent.com/u/136320571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leothel2002"><b>Leothel</b></a><br><sub>&#64;Leothel2002</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">509</td>
-<td><a href="https://github.com/me1be2"><img src="https://avatars.githubusercontent.com/u/195881966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/me1be2"><b>Ricky Morel Gaciyubwenge</b></a><br><sub>&#64;me1be2</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>BURUNDI-Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">510</td>
-<td><a href="https://github.com/MUTONI956"><img src="https://avatars.githubusercontent.com/u/193695881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MUTONI956"><b>IRANKUNDA MUTONI</b></a><br><sub>&#64;MUTONI956</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">511</td>
-<td><a href="https://github.com/Naacs32"><img src="https://avatars.githubusercontent.com/u/194077375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naacs32"><b>Naacs Creative</b></a><br><sub>&#64;Naacs32</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">512</td>
-<td><a href="https://github.com/ndayikezeapo"><img src="https://avatars.githubusercontent.com/u/208588675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndayikezeapo"><b>Ndayikeze Apollinaire</b></a><br><sub>&#64;ndayikezeapo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">513</td>
-<td><a href="https://github.com/Nduwi20"><img src="https://avatars.githubusercontent.com/u/184943204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nduwi20"><b>NDUWIMANA Noé Chrétien</b></a><br><sub>&#64;Nduwi20</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">514</td>
-<td><a href="https://github.com/Nobel-pro"><img src="https://avatars.githubusercontent.com/u/119061655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nobel-pro"><b>Othon Nobel ISHIMWE</b></a><br><sub>&#64;Nobel-pro</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">515</td>
-<td><a href="https://github.com/paggy-ai-engineer-allwork"><img src="https://avatars.githubusercontent.com/u/289152613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paggy-ai-engineer-allwork"><b>Hypax</b></a><br><sub>&#64;paggy-ai-engineer-allwork</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">516</td>
-<td><a href="https://github.com/papakiam"><img src="https://avatars.githubusercontent.com/u/16459382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papakiam"><b>franck kavakure</b></a><br><sub>&#64;papakiam</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">517</td>
-<td><a href="https://github.com/Proshavy"><img src="https://avatars.githubusercontent.com/u/47922366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Proshavy"><b>Prosper Havyarimana</b></a><br><sub>&#64;Proshavy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">518</td>
-<td><a href="https://github.com/SaCoDeBurundi"><img src="https://avatars.githubusercontent.com/u/117514271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaCoDeBurundi"><b>SaCoDe Burundi</b></a><br><sub>&#64;SaCoDeBurundi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">519</td>
-<td><a href="https://github.com/sam12767"><img src="https://avatars.githubusercontent.com/u/223266133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sam12767"><b>samuel</b></a><br><sub>&#64;sam12767</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">520</td>
-<td><a href="https://github.com/thaf12"><img src="https://avatars.githubusercontent.com/u/209755492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thaf12"><b>Gscoffee</b></a><br><sub>&#64;thaf12</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">521</td>
-<td><a href="https://github.com/vianney6595man"><img src="https://avatars.githubusercontent.com/u/275308441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vianney6595man"><b>manirakz</b></a><br><sub>&#64;vianney6595man</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">522</td>
-<td><a href="https://github.com/zebedenderagakura"><img src="https://avatars.githubusercontent.com/u/189599183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zebedenderagakura"><b>ZEN ZEBEDEE</b></a><br><sub>&#64;zebedenderagakura</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">523</td>
-<td><a href="https://github.com/AbbuhXP"><img src="https://avatars.githubusercontent.com/u/278256252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbbuhXP"><b>AbbuhXP</b></a><br><sub>&#64;AbbuhXP</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">524</td>
-<td><a href="https://github.com/aboumarook"><img src="https://avatars.githubusercontent.com/u/69498913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aboumarook"><b>Abou Marook</b></a><br><sub>&#64;aboumarook</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">525</td>
-<td><a href="https://github.com/ahmadbenab"><img src="https://avatars.githubusercontent.com/u/346875795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadbenab"><b>Ahmad Benab</b></a><br><sub>&#64;ahmadbenab</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura - Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">526</td>
-<td><a href="https://github.com/Amrani10"><img src="https://avatars.githubusercontent.com/u/73092742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amrani10"><b>CastaMob</b></a><br><sub>&#64;Amrani10</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Kanyosha, Bujumbura - Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">527</td>
-<td><a href="https://github.com/ArshalUnique"><img src="https://avatars.githubusercontent.com/u/96488413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArshalUnique"><b>Sind. Ariel Shalom</b></a><br><sub>&#64;ArshalUnique</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura / Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">528</td>
-<td><a href="https://github.com/Banyankiye82"><img src="https://avatars.githubusercontent.com/u/55651303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Banyankiye82"><b>Banyankiye82</b></a><br><sub>&#64;Banyankiye82</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">529</td>
-<td><a href="https://github.com/baruanijacques5-cyber"><img src="https://avatars.githubusercontent.com/u/255597189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baruanijacques5-cyber"><b>Mulanga Baruani Jcques</b></a><br><sub>&#64;baruanijacques5-cyber</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">530</td>
-<td><a href="https://github.com/Belphegor1er"><img src="https://avatars.githubusercontent.com/u/216733253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Belphegor1er"><b>TCHOUBOU Cylvain</b></a><br><sub>&#64;Belphegor1er</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">531</td>
-<td><a href="https://github.com/bethelEngineer"><img src="https://avatars.githubusercontent.com/u/200731235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bethelEngineer"><b>Niyongabo Bethel</b></a><br><sub>&#64;bethelEngineer</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">532</td>
-<td><a href="https://github.com/burundijobs-group"><img src="https://avatars.githubusercontent.com/u/355920448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burundijobs-group"><b>BurundiJobs Group</b></a><br><sub>&#64;burundijobs-group</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">533</td>
-<td><a href="https://github.com/CedNeb"><img src="https://avatars.githubusercontent.com/u/221491614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CedNeb"><b>Cedric NDAYIKENGURUKIYE</b></a><br><sub>&#64;CedNeb</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">534</td>
-<td><a href="https://github.com/chriskikind"><img src="https://avatars.githubusercontent.com/u/4931499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chriskikind"><b>Christian Ndayisaba</b></a><br><sub>&#64;chriskikind</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">535</td>
-<td><a href="https://github.com/DanyBlue210"><img src="https://avatars.githubusercontent.com/u/209857182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanyBlue210"><b>Dany Hervé NTWARI</b></a><br><sub>&#64;DanyBlue210</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">536</td>
-<td><a href="https://github.com/DavisKati"><img src="https://avatars.githubusercontent.com/u/39843703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavisKati"><b>Davis Katihabwa</b></a><br><sub>&#64;DavisKati</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">537</td>
-<td><a href="https://github.com/degcedev"><img src="https://avatars.githubusercontent.com/u/235157749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/degcedev"><b>DEGCE AI</b></a><br><sub>&#64;degcedev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">538</td>
-<td><a href="https://github.com/DevBakend-Ezechias"><img src="https://avatars.githubusercontent.com/u/93986083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevBakend-Ezechias"><b>King Ezechias</b></a><br><sub>&#64;DevBakend-Ezechias</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">539</td>
-<td><a href="https://github.com/dusabesun2025"><img src="https://avatars.githubusercontent.com/u/231001542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dusabesun2025"><b>Dusabe sun</b></a><br><sub>&#64;dusabesun2025</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura , Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">540</td>
-<td><a href="https://github.com/elieirumva399-hash"><img src="https://avatars.githubusercontent.com/u/234175080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elieirumva399-hash"><b>Elie Irumva</b></a><br><sub>&#64;elieirumva399-hash</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">541</td>
-<td><a href="https://github.com/elvisprogrammer01"><img src="https://avatars.githubusercontent.com/u/200096308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elvisprogrammer01"><b>Elvis Programmer</b></a><br><sub>&#64;elvisprogrammer01</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura,Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">542</td>
-<td><a href="https://github.com/Eraste257"><img src="https://avatars.githubusercontent.com/u/221997429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eraste257"><b>Eraste</b></a><br><sub>&#64;Eraste257</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">543</td>
-<td><a href="https://github.com/Evomaganga"><img src="https://avatars.githubusercontent.com/u/89002058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Evomaganga"><b>Evo maganga</b></a><br><sub>&#64;Evomaganga</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi/Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">544</td>
-<td><a href="https://github.com/fgfgtygf"><img src="https://avatars.githubusercontent.com/u/58368190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fgfgtygf"><b>Kaferic</b></a><br><sub>&#64;fgfgtygf</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">545</td>
-<td><a href="https://github.com/fiston49"><img src="https://avatars.githubusercontent.com/u/52888022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fiston49"><b>Fiston</b></a><br><sub>&#64;fiston49</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">546</td>
-<td><a href="https://github.com/FLORIEN9"><img src="https://avatars.githubusercontent.com/u/213174386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FLORIEN9"><b>NSHIMIRIMANA DIDIER FLORIEN</b></a><br><sub>&#64;FLORIEN9</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi, Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">547</td>
-<td><a href="https://github.com/Fra25-Nim"><img src="https://avatars.githubusercontent.com/u/219982767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fra25-Nim"><b>Franck Nimubona</b></a><br><sub>&#64;Fra25-Nim</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">548</td>
-<td><a href="https://github.com/francescoelyse"><img src="https://avatars.githubusercontent.com/u/16759557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francescoelyse"><b>HAKIZIMANA Franck</b></a><br><sub>&#64;francescoelyse</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">549</td>
-<td><a href="https://github.com/Fredmalkos"><img src="https://avatars.githubusercontent.com/u/188337907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fredmalkos"><b>F471</b></a><br><sub>&#64;Fredmalkos</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">550</td>
-<td><a href="https://github.com/greatpato"><img src="https://avatars.githubusercontent.com/u/202776863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/greatpato"><b>NGABO TULINABO Daniel</b></a><br><sub>&#64;greatpato</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>BUJUMBURA/BURUNDI &amp; BUKAVU/RDC</sub></td>
-</tr>
-<tr>
-<td align="right">551</td>
-<td><a href="https://github.com/honeywellnessstore"><img src="https://avatars.githubusercontent.com/u/228314226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honeywellnessstore"><b>Honey &amp; Wellness Store</b></a><br><sub>&#64;honeywellnessstore</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">552</td>
-<td><a href="https://github.com/hoscinirushigaje"><img src="https://avatars.githubusercontent.com/u/288689097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoscinirushigaje"><b>RUSHIGAJE</b></a><br><sub>&#64;hoscinirushigaje</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Cankuzo</sub></td>
-</tr>
-<tr>
-<td align="right">553</td>
-<td><a href="https://github.com/Inyishu"><img src="https://avatars.githubusercontent.com/u/108145649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Inyishu"><b>Inyishu</b></a><br><sub>&#64;Inyishu</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura, Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">554</td>
-<td><a href="https://github.com/irakoze20yvan"><img src="https://avatars.githubusercontent.com/u/74494341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irakoze20yvan"><b>IRAKOZE Yvan</b></a><br><sub>&#64;irakoze20yvan</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura,Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">555</td>
-<td><a href="https://github.com/IRAKOZEJEANPAUL"><img src="https://avatars.githubusercontent.com/u/190478219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IRAKOZEJEANPAUL"><b>IRAKOZE JeanPaul</b></a><br><sub>&#64;IRAKOZEJEANPAUL</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">556</td>
-<td><a href="https://github.com/jluc147"><img src="https://avatars.githubusercontent.com/u/70293401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jluc147"><b>Jean Luc NKURUNZIZA</b></a><br><sub>&#64;jluc147</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">557</td>
-<td><a href="https://github.com/keyci410"><img src="https://avatars.githubusercontent.com/u/204529932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keyci410"><b>KEYCI KONGOLO ✪</b></a><br><sub>&#64;keyci410</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">558</td>
-<td><a href="https://github.com/king-armando"><img src="https://avatars.githubusercontent.com/u/264217793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/king-armando"><b>King Armando</b></a><br><sub>&#64;king-armando</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">559</td>
-<td><a href="https://github.com/KingEzechias"><img src="https://avatars.githubusercontent.com/u/104070454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingEzechias"><b>King Ezechias</b></a><br><sub>&#64;KingEzechias</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">560</td>
-<td><a href="https://github.com/leobaziro"><img src="https://avatars.githubusercontent.com/u/222042969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leobaziro"><b>Leonidas Niyongabo</b></a><br><sub>&#64;leobaziro</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura - Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">561</td>
-<td><a href="https://github.com/letru"><img src="https://avatars.githubusercontent.com/u/16222070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/letru"><b>Hervé NININAHAZWE</b></a><br><sub>&#64;letru</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">562</td>
-<td><a href="https://github.com/Logicsmith71"><img src="https://avatars.githubusercontent.com/u/85685023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Logicsmith71"><b>Logic smith</b></a><br><sub>&#64;Logicsmith71</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">563</td>
-<td><a href="https://github.com/matuidi28"><img src="https://avatars.githubusercontent.com/u/93355033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matuidi28"><b>Blaise Manirakiza</b></a><br><sub>&#64;matuidi28</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi/Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">564</td>
-<td><a href="https://github.com/mbonankirapatience"><img src="https://avatars.githubusercontent.com/u/198554052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbonankirapatience"><b>Mbonankira Patience</b></a><br><sub>&#64;mbonankirapatience</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura-Mairie</sub></td>
-</tr>
-<tr>
-<td align="right">565</td>
-<td><a href="https://github.com/mbrobert-git"><img src="https://avatars.githubusercontent.com/u/207477505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbrobert-git"><b>Mb Robert</b></a><br><sub>&#64;mbrobert-git</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">566</td>
-<td><a href="https://github.com/medard04"><img src="https://avatars.githubusercontent.com/u/77962818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medard04"><b>medard basabose</b></a><br><sub>&#64;medard04</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">567</td>
-<td><a href="https://github.com/miguel-build"><img src="https://avatars.githubusercontent.com/u/356010330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguel-build"><b>Andy Miguel lrutingabo</b></a><br><sub>&#64;miguel-build</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura/Burundi 🇧🇮</sub></td>
-</tr>
-<tr>
-<td align="right">568</td>
-<td><a href="https://github.com/minifunchik"><img src="https://avatars.githubusercontent.com/u/197106128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minifunchik"><b>Броуки бой кодер на питоне и ++</b></a><br><sub>&#64;minifunchik</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>бурунди</sub></td>
-</tr>
-<tr>
-<td align="right">569</td>
-<td><a href="https://github.com/Mparha"><img src="https://avatars.githubusercontent.com/u/50270914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mparha"><b>Deme Mparha</b></a><br><sub>&#64;Mparha</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">570</td>
-<td><a href="https://github.com/muhecashdev"><img src="https://avatars.githubusercontent.com/u/122263826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhecashdev"><b>Muhecash</b></a><br><sub>&#64;muhecashdev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">571</td>
-<td><a href="https://github.com/munoflixbuz"><img src="https://avatars.githubusercontent.com/u/253557775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munoflixbuz"><b>munoflixbuz</b></a><br><sub>&#64;munoflixbuz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">572</td>
-<td><a href="https://github.com/NdayishimiyeGilbert"><img src="https://avatars.githubusercontent.com/u/191048229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NdayishimiyeGilbert"><b>NdayishimiyeGilbert</b></a><br><sub>&#64;NdayishimiyeGilbert</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">573</td>
-<td><a href="https://github.com/Ndiho"><img src="https://avatars.githubusercontent.com/u/61494657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ndiho"><b>Ndiho</b></a><br><sub>&#64;Ndiho</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">574</td>
-<td><a href="https://github.com/nduwimanahambali71-collab"><img src="https://avatars.githubusercontent.com/u/229313836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nduwimanahambali71-collab"><b>Mr clack</b></a><br><sub>&#64;nduwimanahambali71-collab</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">575</td>
-<td><a href="https://github.com/nitondejustin-byte"><img src="https://avatars.githubusercontent.com/u/286604883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nitondejustin-byte"><b>Justin Nitonde</b></a><br><sub>&#64;nitondejustin-byte</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">576</td>
-<td><a href="https://github.com/Niyongere257"><img src="https://avatars.githubusercontent.com/u/181421525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Niyongere257"><b>Niyongere</b></a><br><sub>&#64;Niyongere257</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">577</td>
-<td><a href="https://github.com/ntakirutimanavianney716-wq"><img src="https://avatars.githubusercontent.com/u/246404900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntakirutimanavianney716-wq"><b>DJKARIM 257</b></a><br><sub>&#64;ntakirutimanavianney716-wq</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">578</td>
-<td><a href="https://github.com/PGstar62"><img src="https://avatars.githubusercontent.com/u/265804864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PGstar62"><b>Jean-Paul Nduwimana</b></a><br><sub>&#64;PGstar62</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">579</td>
-<td><a href="https://github.com/Rukundo2020"><img src="https://avatars.githubusercontent.com/u/63580671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rukundo2020"><b>RUKUNDO Jean-Claude</b></a><br><sub>&#64;Rukundo2020</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">580</td>
-<td><a href="https://github.com/sabanniere"><img src="https://avatars.githubusercontent.com/u/208430795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabanniere"><b>SaBanniere</b></a><br><sub>&#64;sabanniere</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">581</td>
-<td><a href="https://github.com/smmhubidev"><img src="https://avatars.githubusercontent.com/u/253529136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smmhubidev"><b>smmhubidev</b></a><br><sub>&#64;smmhubidev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">582</td>
-<td><a href="https://github.com/Swahiba"><img src="https://avatars.githubusercontent.com/u/95856336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swahiba"><b>Swahiba mwamini</b></a><br><sub>&#64;Swahiba</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">583</td>
-<td><a href="https://github.com/Tonda1980"><img src="https://avatars.githubusercontent.com/u/286889199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tonda1980"><b>&#64;tonda1980</b></a><br><sub>&#64;Tonda1980</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>BUJUMBURA-BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">584</td>
-<td><a href="https://github.com/vayanS9090"><img src="https://avatars.githubusercontent.com/u/60291679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vayanS9090"><b>vayanS9090</b></a><br><sub>&#64;vayanS9090</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">585</td>
-<td><a href="https://github.com/Wakiboy"><img src="https://avatars.githubusercontent.com/u/84229958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wakiboy"><b>Evariste</b></a><br><sub>&#64;Wakiboy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>bujumbura/burundi</sub></td>
-</tr>
-<tr>
-<td align="right">586</td>
-<td><a href="https://github.com/wencekilima4-hue"><img src="https://avatars.githubusercontent.com/u/255836451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wencekilima4-hue"><b>Daddy</b></a><br><sub>&#64;wencekilima4-hue</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>burundi</sub></td>
-</tr>
-<tr>
-<td align="right">587</td>
-<td><a href="https://github.com/Wesleychm"><img src="https://avatars.githubusercontent.com/u/94023839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wesleychm"><b>KATEC GROUP</b></a><br><sub>&#64;Wesleychm</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bujumbura-Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">588</td>
-<td><a href="https://github.com/willokam"><img src="https://avatars.githubusercontent.com/u/237101612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willokam"><b>willokam</b></a><br><sub>&#64;willokam</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">589</td>
-<td><a href="https://github.com/xphiveteam"><img src="https://avatars.githubusercontent.com/u/283256699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xphiveteam"><b>XP Hive</b></a><br><sub>&#64;xphiveteam</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">590</td>
-<td><a href="https://github.com/yves-nd"><img src="https://avatars.githubusercontent.com/u/339211212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yves-nd"><b>Yves Ndayizeye</b></a><br><sub>&#64;yves-nd</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">591</td>
-<td><a href="https://github.com/Zebulonkuzo"><img src="https://avatars.githubusercontent.com/u/86341361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zebulonkuzo"><b>Zebulon KUZORYIMANA</b></a><br><sub>&#64;Zebulonkuzo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">592</td>
-<td><a href="https://github.com/ZEREFsky"><img src="https://avatars.githubusercontent.com/u/103885387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZEREFsky"><b>Mary Sanek</b></a><br><sub>&#64;ZEREFsky</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bubanza</sub></td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–592
+
+<details>
+<summary><b>Ranks 101–250</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 101 | [benny ikona](https://github.com/bennywiz) <sub>&#64;bennywiz</sub> | **8** | 4 | <sub>Bujumbura - Burundi</sub> |
+| 102 | [Gahebeye aboubakar](https://github.com/agahebeye) <sub>&#64;agahebeye</sub> | **8** | 1 | <sub>Burundi, bujumbura</sub> |
+| 103 | [IRISA Jakin](https://github.com/jakin6) <sub>&#64;jakin6</sub> | **7** | 92 | <sub>Burundi-Bujumbura</sub> |
+| 104 | [Eddy Poli](https://github.com/Evran0) <sub>&#64;Evran0</sub> | **7** | 79 | <sub>Bujumbura, Burundi</sub> |
+| 105 | [Daniel ciroy](https://github.com/DanielCiroy) <sub>&#64;DanielCiroy</sub> | **7** | 70 | <sub>bujumbura</sub> |
+| 106 | [Ericsson ISHAKA](https://github.com/ericsson048) <sub>&#64;ericsson048</sub> | **7** | 67 | <sub>Bujumbura</sub> |
+| 107 | [Clever Creative](https://github.com/clevercreativeofficial) <sub>&#64;clevercreativeofficial</sub> | **7** | 54 | <sub>Burundi</sub> |
+| 108 | [Urbain](https://github.com/urbain32) <sub>&#64;urbain32</sub> | **7** | 48 | <sub>Burundi, Bujumbura</sub> |
+| 109 | [Bonheur Chris S. ISHIMWE](https://github.com/Leseul0-1) <sub>&#64;Leseul0-1</sub> | **7** | 38 | <sub>bujumbura</sub> |
+| 110 | [calvinDev](https://github.com/Mutimanwa) <sub>&#64;Mutimanwa</sub> | **7** | 24 | <sub>burundi</sub> |
+| 111 | [ArthurMwingwa](https://github.com/arthurb613) <sub>&#64;arthurb613</sub> | **7** | 9 | <sub>Bujumbura</sub> |
+| 112 | [Alain Fleury](https://github.com/Hafgun) <sub>&#64;Hafgun</sub> | **7** | 6 | <sub>Bujumbura</sub> |
+| 113 | [AndreaG](https://github.com/AndreaG202) <sub>&#64;AndreaG202</sub> | **7** | 2 | <sub>Burundi (Certosa)</sub> |
+| 114 | [K SQUAD BDI](https://github.com/THEKREWZ) <sub>&#64;THEKREWZ</sub> | **7** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 115 | [Nshemezimana Yves](https://github.com/yvartpro) <sub>&#64;yvartpro</sub> | **6** | 90 | <sub>Bujumbura,Burundi</sub> |
+| 116 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **6** | 33 | <sub>Gitega, Burundi</sub> |
+| 117 | [Luckson](https://github.com/Luckson-dev) <sub>&#64;Luckson-dev</sub> | **6** | 23 | <sub>Bujumbura</sub> |
+| 118 | [Twizy](https://github.com/twizy) <sub>&#64;twizy</sub> | **6** | 22 | <sub>Bujumbura, Burundi</sub> |
+| 119 | [Abdillah Ally](https://github.com/abdillah14) <sub>&#64;abdillah14</sub> | **6** | 19 | <sub>Bujumbura,BURUNDI</sub> |
+| 120 | [Vainqueur BULAMBO](https://github.com/VainqueurGithub) <sub>&#64;VainqueurGithub</sub> | **6** | 18 | <sub>BURUNDI</sub> |
+| 121 | [EmmaKbl](https://github.com/EmmaKbl) <sub>&#64;EmmaKbl</sub> | **6** | 15 | <sub>Bujumbura</sub> |
+| 122 | [Jules NZEJIMANA](https://github.com/jules257) <sub>&#64;jules257</sub> | **6** | 15 | <sub>BUJUMBURA,BURUNDI</sub> |
+| 123 | [Ndayiragije Thierry](https://github.com/72worthyTh) <sub>&#64;72worthyTh</sub> | **6** | 14 | <sub>Bujumbura</sub> |
+| 124 | [CUBAHIRO Gilles Honoris](https://github.com/HonorisLeGrand) <sub>&#64;HonorisLeGrand</sub> | **6** | 12 | <sub>Burundi</sub> |
+| 125 | [Alain Bruce Nishimwe](https://github.com/nishalbruce) <sub>&#64;nishalbruce</sub> | **6** | 11 | <sub>Bujumbura, Burundi</sub> |
+| 126 | [Alain Joel Kenese](https://github.com/joebdi) <sub>&#64;joebdi</sub> | **6** | 9 | <sub>bujumbura burundi</sub> |
+| 127 | [NKURUNZIZA Prince](https://github.com/Prince-NKURUNZIZA) <sub>&#64;Prince-NKURUNZIZA</sub> | **6** | 9 | <sub>Burundi</sub> |
+| 128 | [7r322](https://github.com/VanGoethe) <sub>&#64;VanGoethe</sub> | **6** | 8 | <sub>Burundi, Bujumbura</sub> |
+| 129 | [Dieudonne Assumani](https://github.com/dieudonnecostes) <sub>&#64;dieudonnecostes</sub> | **6** | 7 | <sub>Bujumbura-Burundi</sub> |
+| 130 | [James Amuli](https://github.com/jamesamuli) <sub>&#64;jamesamuli</sub> | **6** | 7 | <sub>Bujumbura-Burundi</sub> |
+| 131 | [Moise Bernard Sumaili](https://github.com/BmsMoise) <sub>&#64;BmsMoise</sub> | **6** | 6 | <sub>Burundi/Bujumbura</sub> |
+| 132 | [Georges Ngakani](https://github.com/tnvk222) <sub>&#64;tnvk222</sub> | **6** | 5 | <sub>Bujumbura, Burundi</sub> |
+| 133 | [Christian MBAZUMUTIMA](https://github.com/mbachris) <sub>&#64;mbachris</sub> | **6** | 4 | <sub>Burundi</sub> |
+| 134 | [Ngabirano Donald](https://github.com/Ngrano21) <sub>&#64;Ngrano21</sub> | **6** | 3 | <sub>Burundi</sub> |
+| 135 | [MrXP](https://github.com/MrDeveloperXP) <sub>&#64;MrDeveloperXP</sub> | **5** | 67 | <sub>Burundi</sub> |
+| 136 | [Dany-Duran NZIGAMASABO](https://github.com/DANY-DURAND) <sub>&#64;DANY-DURAND</sub> | **5** | 40 | <sub>Bujumbura, Burundi</sub> |
+| 137 | [NIJIMBERE Jean-Christar](https://github.com/Christardev) <sub>&#64;Christardev</sub> | **5** | 35 | <sub>Burundi</sub> |
+| 138 | [Dahl NDAYISENGA](https://github.com/Dahl23) <sub>&#64;Dahl23</sub> | **5** | 23 | <sub>Gitega, Burundi</sub> |
+| 139 | [Mazina Davy Arcel](https://github.com/amazedarc) <sub>&#64;amazedarc</sub> | **5** | 21 | <sub>Burundi</sub> |
+| 140 | [NIMPAGARITSE Leandre](https://github.com/Leandros98) <sub>&#64;Leandros98</sub> | **5** | 17 | <sub>Bujumbura</sub> |
+| 141 | [Gustave Nzitunga](https://github.com/GunziThanzo) <sub>&#64;GunziThanzo</sub> | **5** | 16 | <sub>Burundi</sub> |
+| 142 | [Kweli](https://github.com/abdoulncuti14-ai) <sub>&#64;abdoulncuti14-ai</sub> | **5** | 12 | <sub>Burundi,Bujumbura</sub> |
+| 143 | [Chryssie Irishura](https://github.com/Ira-chryssie) <sub>&#64;Ira-chryssie</sub> | **5** | 11 | <sub>Bujumbura ,Burundi</sub> |
+| 144 | [ELOGE](https://github.com/EloM28) <sub>&#64;EloM28</sub> | **5** | 9 | <sub>BURUNDI</sub> |
+| 145 | [Nihezagire Yvan](https://github.com/niyvan) <sub>&#64;niyvan</sub> | **5** | 8 | <sub>Burundi</sub> |
+| 146 | [Salim Ally Njopeka](https://github.com/salimnjopeka) <sub>&#64;salimnjopeka</sub> | **5** | 8 | <sub>Bujumbura-Burundi</sub> |
+| 147 | [Junior M Richard](https://github.com/Junior-M-Richard) <sub>&#64;Junior-M-Richard</sub> | **5** | 7 | <sub>Bujumbura/ Burundi</sub> |
+| 148 | [Edidja-Michelle](https://github.com/CodedInChrist) <sub>&#64;CodedInChrist</sub> | **5** | 6 | <sub>Bujumbura-Burundi</sub> |
+| 149 | [LUSUNZO DOD](https://github.com/dodbkt) <sub>&#64;dodbkt</sub> | **5** | 6 | <sub>BURUNDI</sub> |
+| 150 | [Mike Kwizera](https://github.com/mikekwizera) <sub>&#64;mikekwizera</sub> | **5** | 4 | <sub>Bujumbura</sub> |
+| 151 | [Alain Veron](https://github.com/ManirambonaAlainVeron) <sub>&#64;ManirambonaAlainVeron</sub> | **4** | 28 | <sub>Burundi</sub> |
+| 152 | [XP TOOLS](https://github.com/XPTOOLS) <sub>&#64;XPTOOLS</sub> | **4** | 27 | <sub>Burundi</sub> |
+| 153 | [Billy juste](https://github.com/Billyjux) <sub>&#64;Billyjux</sub> | **4** | 19 | <sub>Burundi</sub> |
+| 154 | [XXIII](https://github.com/darksq13) <sub>&#64;darksq13</sub> | **4** | 16 | <sub>Burundi</sub> |
+| 155 | [Ma-San-Chan](https://github.com/MaSanChan) <sub>&#64;MaSanChan</sub> | **4** | 16 | <sub>Burundi</sub> |
+| 156 | [JOSUE BYAMUNGU](https://github.com/JOSUEBYAMUNGU) <sub>&#64;JOSUEBYAMUNGU</sub> | **4** | 13 | <sub>BURUNDI</sub> |
+| 157 | [Souverain joseph](https://github.com/Souverain08) <sub>&#64;Souverain08</sub> | **4** | 13 | <sub>Burundi/ Bujumbura</sub> |
+| 158 | [Giscard-Kubuya](https://github.com/Giscard-Kubuya) <sub>&#64;Giscard-Kubuya</sub> | **4** | 12 | <sub>Burundi</sub> |
+| 159 | [MuhireMax](https://github.com/MuhireMax) <sub>&#64;MuhireMax</sub> | **4** | 12 | <sub>Bujumbura</sub> |
+| 160 | [Bruce Stone](https://github.com/nduwima) <sub>&#64;nduwima</sub> | **4** | 9 | <sub>Burundi bujumbura</sub> |
+| 161 | [Wilfrid CUBAHIRO](https://github.com/Wilfrid-Web-Pro) <sub>&#64;Wilfrid-Web-Pro</sub> | **4** | 9 | <sub>Gitega Burundi</sub> |
+| 162 | [John Bertrand N.](https://github.com/jhbertrand) <sub>&#64;jhbertrand</sub> | **4** | 8 | <sub>Burundi</sub> |
+| 163 | [NIYONKURU LYCE BERNICE](https://github.com/lysbernice) <sub>&#64;lysbernice</sub> | **4** | 8 | <sub>Bujumbura BURUNDI</sub> |
+| 164 | [SANZAMAHORO Erick Jackson](https://github.com/SanzamahoroErickJackson) <sub>&#64;SanzamahoroErickJackson</sub> | **4** | 7 | <sub>Bujumbura, Burundi</sub> |
+| 165 | [schammahmuhizi](https://github.com/schammahmuhizi) <sub>&#64;schammahmuhizi</sub> | **4** | 6 | <sub>Bujumbura, Burundi</sub> |
+| 166 | [dholy](https://github.com/HolyFrancis) <sub>&#64;HolyFrancis</sub> | **4** | 4 | <sub>bujumbura-burundi</sub> |
+| 167 | [Lebon Mudumba](https://github.com/LebonMudumba) <sub>&#64;LebonMudumba</sub> | **4** | 4 | <sub>Burundi</sub> |
+| 168 | [Christa Bella Kaneza](https://github.com/christakabella) <sub>&#64;christakabella</sub> | **4** | 3 | <sub>Burundi</sub> |
+| 169 | [Msc Ir Didace Dady](https://github.com/didacediddy) <sub>&#64;didacediddy</sub> | **4** | 2 | <sub>BUJUMBURA</sub> |
+| 170 | [korineza](https://github.com/korineza) <sub>&#64;korineza</sub> | **4** | 2 | <sub>Bujumbura/Burundi</sub> |
+| 171 | [BitDevs Gitega](https://github.com/bitdevsgtga) <sub>&#64;bitdevsgtga</sub> | **4** | 1 | <sub>Gitega-Burundi</sub> |
+| 172 | [André Phocas NIKWIGIZE](https://github.com/niikwandre) <sub>&#64;niikwandre</sub> | **4** | 1 | <sub>Bujumbura-Burundi</sub> |
+| 173 | [christian belly NIMPAYE](https://github.com/NIMPAYE) <sub>&#64;NIMPAYE</sub> | **4** | 1 | <sub>Burundi</sub> |
+| 174 | [ciza Wells](https://github.com/Cizawells) <sub>&#64;Cizawells</sub> | **3** | 69 | <sub>Burundi</sub> |
+| 175 | [IdrissM](https://github.com/IdrissMulenga) <sub>&#64;IdrissMulenga</sub> | **3** | 50 | <sub>Burundi</sub> |
+| 176 | [Aimé Arnauld IRANKUNDA](https://github.com/Arnauld-dev) <sub>&#64;Arnauld-dev</sub> | **3** | 39 | <sub>Bujumbura</sub> |
+| 177 | [Eric Ndihokubwayo](https://github.com/ndieric) <sub>&#64;ndieric</sub> | **3** | 26 | <sub>Bujumbura, Burundi</sub> |
+| 178 | [Mercy Plaisir](https://github.com/mercyplaisir) <sub>&#64;mercyplaisir</sub> | **3** | 24 | <sub>Burundi</sub> |
+| 179 | [Jacob NGANDU Toussaint](https://github.com/JacobsNG19) <sub>&#64;JacobsNG19</sub> | **3** | 23 | <sub>Burundi, Bujumbura</sub> |
+| 180 | [Fabrice Mugisha](https://github.com/mfabricerwath) <sub>&#64;mfabricerwath</sub> | **3** | 21 | <sub>Bujumbura/Burundi</sub> |
+| 181 | [Dan Atibu](https://github.com/DanAtibu) <sub>&#64;DanAtibu</sub> | **3** | 19 | <sub>Burundi-Bujumbura</sub> |
+| 182 | [Daniel Matondo Lenzo](https://github.com/djdan123) <sub>&#64;djdan123</sub> | **3** | 16 | <sub>Bujumbura</sub> |
+| 183 | [NDIHOKUBWAYO Jules](https://github.com/Yuliyusi) <sub>&#64;Yuliyusi</sub> | **3** | 15 | <sub>Bujumbura</sub> |
+| 184 | [&#64;Jedija](https://github.com/Kubwubuntu-Beracca) <sub>&#64;Kubwubuntu-Beracca</sub> | **3** | 13 | <sub>Burundi</sub> |
+| 185 | [Vital Zagabe Neophite](https://github.com/Ir-vital) <sub>&#64;Ir-vital</sub> | **3** | 12 | <sub>Bujumbura</sub> |
+| 186 | [Jean Didier](https://github.com/j3andidier) <sub>&#64;j3andidier</sub> | **3** | 8 | <sub>Burundi</sub> |
+| 187 | [Fleury](https://github.com/butofleury) <sub>&#64;butofleury</sub> | **3** | 7 | <sub>Burundi, Bujumbura</sub> |
+| 188 | [Devtech](https://github.com/DEVTECH-KR) <sub>&#64;DEVTECH-KR</sub> | **3** | 7 | <sub>Bujumbura, Burundi</sub> |
+| 189 | [PrimeXE](https://github.com/MulokoPrince) <sub>&#64;MulokoPrince</sub> | **3** | 7 | <sub>burundi</sub> |
+| 190 | [annyndayirgije1](https://github.com/annyndayiragije1) <sub>&#64;annyndayiragije1</sub> | **3** | 6 | <sub>Burundi</sub> |
+| 191 | [innovation ndayikeza](https://github.com/ndayikeza) <sub>&#64;ndayikeza</sub> | **3** | 5 | <sub>bujumbura burundi</sub> |
+| 192 | [Sameer HASHAM](https://github.com/sameerkapour1) <sub>&#64;sameerkapour1</sub> | **3** | 5 | <sub>Bujumbura, Burundi</sub> |
+| 193 | [Zawadi Selemani](https://github.com/zawadi-selemani) <sub>&#64;zawadi-selemani</sub> | **3** | 4 | <sub>Burundi/Bujumbura Mairie</sub> |
+| 194 | [low-quality-pasta](https://github.com/low-quality-pasta) <sub>&#64;low-quality-pasta</sub> | **3** | 3 | <sub>Burundi</sub> |
+| 195 | [Niyongabo Bethel](https://github.com/niyobethel) <sub>&#64;niyobethel</sub> | **3** | 3 | <sub>Bujumbura Burundi</sub> |
+| 196 | [Alimasi séverin](https://github.com/Alimasi-severin) <sub>&#64;Alimasi-severin</sub> | **3** | 2 | <sub>Burundi, bujumbura</sub> |
+| 197 | [derickDev](https://github.com/DerickBdi) <sub>&#64;DerickBdi</sub> | **3** | 2 | <sub>Bujumbura-Burundi</sub> |
+| 198 | [Bertrand RUKUNDO](https://github.com/rukundobertrand) <sub>&#64;rukundobertrand</sub> | **3** | 2 | <sub>Burundi</sub> |
+| 199 | [Belleau-miburo](https://github.com/Belleau-miburo) <sub>&#64;Belleau-miburo</sub> | **3** | 1 | <sub>Bujumbura</sub> |
+| 200 | [khablaise](https://github.com/khablaise) <sub>&#64;khablaise</sub> | **3** | 1 | <sub>Bujumbura</sub> |
+| 201 | [Manisha Abdullatif](https://github.com/tifmanisha) <sub>&#64;tifmanisha</sub> | **3** | 1 | <sub>Bujumbura,Burundi</sub> |
+| 202 | [GDSC - Bujumbura International Universi…](https://github.com/gdsc-biu) <sub>&#64;gdsc-biu</sub> | **3** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 203 | [Link Iratanga](https://github.com/linkiratanga) <sub>&#64;linkiratanga</sub> | **3** | 0 | <sub>Burundi</sub> |
+| 204 | [Eloge NIYONKURU](https://github.com/niyonkue) <sub>&#64;niyonkue</sub> | **3** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 205 | [semagwa](https://github.com/semagwa) <sub>&#64;semagwa</sub> | **3** | 0 | <sub>Burundi</sub> |
+| 206 | [Vovota](https://github.com/vovota) <sub>&#64;vovota</sub> | **3** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 207 | [Eris Zoe](https://github.com/tom-cruiser) <sub>&#64;tom-cruiser</sub> | **2** | 64 | <sub>bujumbura</sub> |
+| 208 | [Ber30M](https://github.com/Ber30M) <sub>&#64;Ber30M</sub> | **2** | 29 | <sub>Bujumbura-Burundi</sub> |
+| 209 | [Napoléon SIMBANDUMWE](https://github.com/naposimba1) <sub>&#64;naposimba1</sub> | **2** | 28 | <sub>Bujumbura, Burundi</sub> |
+| 210 | [Niyomwungere Richard](https://github.com/Niyomwungere-Richard) <sub>&#64;Niyomwungere-Richard</sub> | **2** | 26 | <sub>Bujumbura</sub> |
+| 211 | [Théoneste Nizerimana](https://github.com/NizerImana) <sub>&#64;NizerImana</sub> | **2** | 17 | <sub>Bujumbura</sub> |
+| 212 | [ZealBabu](https://github.com/saidiniyonkuru) <sub>&#64;saidiniyonkuru</sub> | **2** | 17 | <sub>Burundi</sub> |
+| 213 | [MUKAMBA MWAMI Albert](https://github.com/Albert68-al) <sub>&#64;Albert68-al</sub> | **2** | 15 | <sub>Burundi/Bujumbura</sub> |
+| 214 | [Obed-Edom Nkezabahizi](https://github.com/mwambaro) <sub>&#64;mwambaro</sub> | **2** | 15 | <sub>Bujumbura-Burundi</sub> |
+| 215 | [Abdoul-razak Mwassa](https://github.com/dulladollar) <sub>&#64;dulladollar</sub> | **2** | 14 | <sub>burundi</sub> |
+| 216 | [Emmadiblo Uwizeyimana](https://github.com/emmadiblo257) <sub>&#64;emmadiblo257</sub> | **2** | 14 | <sub>Burundi</sub> |
+| 217 | [Shriver&#64;cyber](https://github.com/CyberShriver) <sub>&#64;CyberShriver</sub> | **2** | 13 | <sub>Bujumbura</sub> |
+| 218 | [heir](https://github.com/Heirbdi) <sub>&#64;Heirbdi</sub> | **2** | 13 | <sub>BUJUMBURA, BURUNDI</sub> |
+| 219 | [Yan Hozanam Mbonyumugisha](https://github.com/Yanhozanam) <sub>&#64;Yanhozanam</sub> | **2** | 12 | <sub>Burundi</sub> |
+| 220 | [iamNGT](https://github.com/iamNGT) <sub>&#64;iamNGT</sub> | **2** | 11 | <sub>Burundi</sub> |
+| 221 | [HAKIZIMANA Jean Claude](https://github.com/yohannesclaudealvin) <sub>&#64;yohannesclaudealvin</sub> | **2** | 11 | <sub>burundi</sub> |
+| 222 | [Merveu Bitangimana](https://github.com/MerveuBit) <sub>&#64;MerveuBit</sub> | **2** | 10 | <sub>Burundi</sub> |
+| 223 | [Sampras KUBUNTU](https://github.com/samk257) <sub>&#64;samk257</sub> | **2** | 10 | <sub>Bujumbura,Burundi</sub> |
+| 224 | [Benny KAZIMA](https://github.com/bennykazima) <sub>&#64;bennykazima</sub> | **2** | 9 | <sub>Bujumbura, Burundi</sub> |
+| 225 | [IRANGABIYE Chrétien Marcel](https://github.com/chretienMarcel) <sub>&#64;chretienMarcel</sub> | **2** | 9 | <sub>BURUNDI BUJUMBURA</sub> |
+| 226 | [Karyuryujean](https://github.com/Karyuryujean) <sub>&#64;Karyuryujean</sub> | **2** | 9 | <sub>Bujumbura-Burundi</sub> |
+| 227 | [Clayton Nouvel an ITERITEKA](https://github.com/Claytoncreator) <sub>&#64;Claytoncreator</sub> | **2** | 8 | <sub>Burundi,Bujumbura</sub> |
+| 228 | [Havyarimana Olly Jocks](https://github.com/havyarimanaollyjocks123-cmyk) <sub>&#64;havyarimanaollyjocks123-cmyk</sub> | **2** | 8 | <sub>Burundi</sub> |
+| 229 | [Habimana Y](https://github.com/HSlutions) <sub>&#64;HSlutions</sub> | **2** | 8 | <sub>Bujumbura</sub> |
+| 230 | [methode](https://github.com/Methode-ctrl) <sub>&#64;Methode-ctrl</sub> | **2** | 8 | <sub>gitega, Burundi</sub> |
+| 231 | [Gudra MakY](https://github.com/gudramakY) <sub>&#64;gudramakY</sub> | **2** | 7 | <sub>Bujumbura</sub> |
+| 232 | [carmeldon](https://github.com/Carmeldn) <sub>&#64;Carmeldn</sub> | **2** | 6 | <sub>Bujumbura-Burundi</sub> |
+| 233 | [farajampenda](https://github.com/farajampenda) <sub>&#64;farajampenda</sub> | **2** | 6 | <sub>bujumbura</sub> |
+| 234 | [Leohab](https://github.com/habiyakareleonard) <sub>&#64;habiyakareleonard</sub> | **2** | 6 | <sub>Bujumbura</sub> |
+| 235 | [Hicintuka didier](https://github.com/hicintuka) <sub>&#64;hicintuka</sub> | **2** | 6 | <sub>Bujumbura</sub> |
+| 236 | [Iradukunda Hussein CB](https://github.com/hussein257) <sub>&#64;hussein257</sub> | **2** | 6 | <sub>Gitega, Bujumbura, Burundi</sub> |
+| 237 | [kamanaurbain](https://github.com/kamanaurbain) <sub>&#64;kamanaurbain</sub> | **2** | 6 | <sub>Burundi</sub> |
+| 238 | [MICHAEL NDALE](https://github.com/michaelndale) <sub>&#64;michaelndale</sub> | **2** | 6 | <sub>RDC &amp; BURUNDI</sub> |
+| 239 | [PlacideDev](https://github.com/placideDev) <sub>&#64;placideDev</sub> | **2** | 6 | <sub>Bujumbura Burundi</sub> |
+| 240 | [NISHIMWE Grâce](https://github.com/nishimwegrace) <sub>&#64;nishimwegrace</sub> | **2** | 5 | <sub>Burundi</sub> |
+| 241 | [ALUMA KITAMBALA](https://github.com/ALUMA-KITAMBALA) <sub>&#64;ALUMA-KITAMBALA</sub> | **2** | 4 | <sub>BUJUMBURA-BURUNDI</sub> |
+| 242 | [Bashirahishize Marcellin](https://github.com/iammarcellin) <sub>&#64;iammarcellin</sub> | **2** | 4 | <sub>Bujumbura</sub> |
+| 243 | [Jesse David NSENGIYUMVA](https://github.com/jessedavn1) <sub>&#64;jessedavn1</sub> | **2** | 4 | <sub>Bujumbura, Burundi</sub> |
+| 244 | [NDENZAKO EUGENE](https://github.com/ndenzako) <sub>&#64;ndenzako</sub> | **2** | 4 | <sub>Bujumbura, Burundi</sub> |
+| 245 | [kabiro yves](https://github.com/Save4) <sub>&#64;Save4</sub> | **2** | 4 | <sub>Burundi</sub> |
+| 246 | [NDAYIRAGIJE Alain Fabrice](https://github.com/AlFebro211) <sub>&#64;AlFebro211</sub> | **2** | 3 | <sub>Burundi</sub> |
+| 247 | [Dieudonné Nizigiyimana](https://github.com/diegoBgd) <sub>&#64;diegoBgd</sub> | **2** | 3 | <sub>Bujumbura</sub> |
+| 248 | [Fleury Banks](https://github.com/banks45) <sub>&#64;banks45</sub> | **2** | 2 | <sub>Burundi/Bujumbura/Kayanza</sub> |
+| 249 | [Lionel Arnaud Niyondiko](https://github.com/Lionel-Niyondiko) <sub>&#64;Lionel-Niyondiko</sub> | **2** | 2 | <sub>Bujumbura, Burundi</sub> |
+| 250 | [Mados Group](https://github.com/madosgroup) <sub>&#64;madosgroup</sub> | **2** | 2 | <sub>7, Avenue Espoir, Mutanga-Sud B…</sub> |
+
+</details>
+
+<details>
+<summary><b>Ranks 251–500</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 251 | [Mworoha Br](https://github.com/mworoha) <sub>&#64;mworoha</sub> | **2** | 2 | <sub>Bujumbura Burundi</sub> |
+| 252 | [Aymard Ruyange Ndoricimpa](https://github.com/ndoriaymard) <sub>&#64;ndoriaymard</sub> | **2** | 2 | <sub>Burundi</sub> |
+| 253 | [Dan Karl](https://github.com/niydankarl) <sub>&#64;niydankarl</sub> | **2** | 2 | <sub>Burundi, Bujumbura</sub> |
+| 254 | [Sylva](https://github.com/SylvaMARHEGANE) <sub>&#64;SylvaMARHEGANE</sub> | **2** | 2 | <sub>Burundi-Bujumbura/Kigobe-Sud</sub> |
+| 255 | [Afriregister](https://github.com/Afriregister) <sub>&#64;Afriregister</sub> | **2** | 1 | <sub>157 Chaussee Prince Louis Rwaga…</sub> |
+| 256 | [Aouss](https://github.com/aouss01) <sub>&#64;aouss01</sub> | **2** | 1 | <sub>Remote · Global Vision &#124; Based…</sub> |
+| 257 | [Eddy-Juste BITAGOYE](https://github.com/Eddyjuste) <sub>&#64;Eddyjuste</sub> | **2** | 1 | <sub>Bujumbura</sub> |
+| 258 | [Advaxe Ndayisenga](https://github.com/nadvaxe) <sub>&#64;nadvaxe</sub> | **2** | 1 | <sub>Muyinga-Burundi</sub> |
+| 259 | [Amini Kayembe Victoire](https://github.com/shadmamba) <sub>&#64;shadmamba</sub> | **2** | 1 | <sub>Bujumbura/Burundi</sub> |
+| 260 | [Free Tech Institute](https://github.com/Freetibdi) <sub>&#64;Freetibdi</sub> | **2** | 0 | <sub>Gitega-Burundi</sub> |
+| 261 | [Jean de Dieu Ntakirutimana](https://github.com/Jado4JC) <sub>&#64;Jado4JC</sub> | **2** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 262 | [TONY CARLIN HAKIZIMANA](https://github.com/tony-carlin) <sub>&#64;tony-carlin</sub> | **2** | 0 | <sub>Burundi</sub> |
+| 263 | [Aaron Ndihokubwayo](https://github.com/Aarondiho) <sub>&#64;Aarondiho</sub> | **1** | 30 | <sub>Bujumbura</sub> |
+| 264 | [NZAMBIMANA Janvier](https://github.com/Expendadeur) <sub>&#64;Expendadeur</sub> | **1** | 26 | <sub>Burundi-Kanyosha</sub> |
+| 265 | [Jean-Luc Kashindi Nestor](https://github.com/jeanluckashindi-pro) <sub>&#64;jeanluckashindi-pro</sub> | **1** | 24 | <sub>Burundi, Bujumbura</sub> |
+| 266 | [Heir NDIREZE](https://github.com/Heir2050) <sub>&#64;Heir2050</sub> | **1** | 23 | <sub>Burundi</sub> |
+| 267 | [muheto tresor](https://github.com/tresormuheto3) <sub>&#64;tresormuheto3</sub> | **1** | 23 | <sub>burundi-buja</sub> |
+| 268 | [Georges Katiera Amos (Aigle)](https://github.com/georgesamoskey) <sub>&#64;georgesamoskey</sub> | **1** | 21 | <sub>bujumbura</sub> |
+| 269 | [Hori Munana](https://github.com/horimunana) <sub>&#64;horimunana</sub> | **1** | 21 | <sub>Burundi</sub> |
+| 270 | [Léon corazón](https://github.com/132737li) <sub>&#64;132737li</sub> | **1** | 18 | <sub>Bujumbura Burundi</sub> |
+| 271 | [Nick Baptiste](https://github.com/NickBa257) <sub>&#64;NickBa257</sub> | **1** | 13 | <sub>Burundi</sub> |
+| 272 | [ISABWE Béni Rayson](https://github.com/BeniRayson) <sub>&#64;BeniRayson</sub> | **1** | 11 | <sub>Nyakabiga - Mukaza - Bujumbura…</sub> |
+| 273 | [Ndagano](https://github.com/darcyndagano) <sub>&#64;darcyndagano</sub> | **1** | 11 | <sub>Bujumbura</sub> |
+| 274 | [MUGISHA Elvis](https://github.com/Mugishaelvi) <sub>&#64;Mugishaelvi</sub> | **1** | 10 | <sub>Burundi</sub> |
+| 275 | [archange](https://github.com/archangeNgabirano) <sub>&#64;archangeNgabirano</sub> | **1** | 9 | <sub>Burundi</sub> |
+| 276 | [Armedo](https://github.com/Armedo4453) <sub>&#64;Armedo4453</sub> | **1** | 9 | <sub>BUJUMBURA</sub> |
+| 277 | [Bienvenu NKURUNZIZA](https://github.com/Bienvenu9622) <sub>&#64;Bienvenu9622</sub> | **1** | 9 | <sub>Bujumbura Burundi</sub> |
+| 278 | [Olivier Mwamimwiza](https://github.com/mwamimwiza) <sub>&#64;mwamimwiza</sub> | **1** | 9 | <sub>Burundi</sub> |
+| 279 | [Baptisten](https://github.com/Baptisten-Niyonku) <sub>&#64;Baptisten-Niyonku</sub> | **1** | 8 | <sub>Bujumbura-Burundi</sub> |
+| 280 | [Jean Mataro](https://github.com/Dangelot185) <sub>&#64;Dangelot185</sub> | **1** | 8 | <sub>BUJUMBURA-BURUNDI</sub> |
+| 281 | [SHADDAÏ First](https://github.com/FirDel67) <sub>&#64;FirDel67</sub> | **1** | 8 | <sub>Burundi</sub> |
+| 282 | [NDAYIZIGAMIYE Richard](https://github.com/richardndayi) <sub>&#64;richardndayi</sub> | **1** | 8 | <sub>bujumbura</sub> |
+| 283 | [Chanciella-dev](https://github.com/Chanciella1234) <sub>&#64;Chanciella1234</sub> | **1** | 7 | <sub>Gitega-Burundi</sub> |
+| 284 | [Jospin167](https://github.com/Jospin167) <sub>&#64;Jospin167</sub> | **1** | 7 | <sub>bujumbura burundi</sub> |
+| 285 | [Nshombo Matabaro](https://github.com/4thanase) <sub>&#64;4thanase</sub> | **1** | 6 | <sub>Bujumbura, Burundi</sub> |
+| 286 | [Espere ilunga](https://github.com/67788804) <sub>&#64;67788804</sub> | **1** | 6 | <sub>Burundi/Bujumbura</sub> |
+| 287 | [Daniel bimpa Ir](https://github.com/BimpaDanielIr) <sub>&#64;BimpaDanielIr</sub> | **1** | 6 | <sub>Burundi</sub> |
+| 288 | [Dushime Paul](https://github.com/Dushimepaul) <sub>&#64;Dushimepaul</sub> | **1** | 6 | <sub>burundi</sub> |
+| 289 | [trueinvestissement.gertchnology.com](https://github.com/germainutshudi) <sub>&#64;germainutshudi</sub> | **1** | 6 | <sub>Burundi</sub> |
+| 290 | [Niyuhire Kelly Derlin](https://github.com/NKellyD) <sub>&#64;NKellyD</sub> | **1** | 6 | <sub>Burundi</sub> |
+| 291 | [Gael Brian](https://github.com/br788) <sub>&#64;br788</sub> | **1** | 5 | <sub>bujumbura , burundi</sub> |
+| 292 | [Muyizigire](https://github.com/clovdeveloper) <sub>&#64;clovdeveloper</sub> | **1** | 5 | <sub>Bujumbura-Burundi</sub> |
+| 293 | [Elvir Ninteretse](https://github.com/Elvir9495) <sub>&#64;Elvir9495</sub> | **1** | 5 | <sub>Bujumbura, Burundi</sub> |
+| 294 | [Ntacorigira lee fleury](https://github.com/fleuryleentaco) <sub>&#64;fleuryleentaco</sub> | **1** | 5 | <sub>Bujumbura, Burundi</sub> |
+| 295 | [Gatore sinigirira kelly joelle](https://github.com/gatorekellyjojo) <sub>&#64;gatorekellyjojo</sub> | **1** | 5 | <sub>bujumbura, burundi</sub> |
+| 296 | [hekimadivin](https://github.com/hekimadivin) <sub>&#64;hekimadivin</sub> | **1** | 5 | <sub>Bujumbura,Burundi</sub> |
+| 297 | [Bitangimana Uzair Said](https://github.com/uzairsaid) <sub>&#64;uzairsaid</sub> | **1** | 5 | <sub>Bujumbura, Burundi</sub> |
+| 298 | [Alan Franck IRISHURA](https://github.com/alanirishura-lgtm) <sub>&#64;alanirishura-lgtm</sub> | **1** | 4 | <sub>Bujumbura, Burundi</sub> |
+| 299 | [Pierre Lokombe](https://github.com/bigpiero) <sub>&#64;bigpiero</sub> | **1** | 4 | <sub>burundi</sub> |
+| 300 | [bonheur baleke](https://github.com/bonheurKhmr) <sub>&#64;bonheurKhmr</sub> | **1** | 4 | <sub>bujumbura</sub> |
+| 301 | [Joachim KIDASI](https://github.com/kidasijunior10) <sub>&#64;kidasijunior10</sub> | **1** | 4 | <sub>Bujumbura, Burundi</sub> |
+| 302 | [morialouange](https://github.com/morialouange) <sub>&#64;morialouange</sub> | **1** | 4 | <sub>Gitega n- Burundi</sub> |
+| 303 | [Aaron Hard Mabuye](https://github.com/ntunzwenimana) <sub>&#64;ntunzwenimana</sub> | **1** | 4 | <sub>Bujumbura-Burundi</sub> |
+| 304 | [Rukundo Joe Stéphane](https://github.com/Stefos4) <sub>&#64;Stefos4</sub> | **1** | 4 | <sub>Burundi</sub> |
+| 305 | [IRAKOZE Willy&#95;Cliff](https://github.com/willyirakoze) <sub>&#64;willyirakoze</sub> | **1** | 4 | <sub>Bujumbura/Burundi</sub> |
+| 306 | [DUNIA BUTOTIMA Didier](https://github.com/19851106) <sub>&#64;19851106</sub> | **1** | 3 | <sub>BUJUMBURA</sub> |
+| 307 | [Darrel](https://github.com/DarrellMweneb) <sub>&#64;DarrellMweneb</sub> | **1** | 3 | <sub>Burundi</sub> |
+| 308 | [Manirakiza David](https://github.com/davidpalmer257) <sub>&#64;davidpalmer257</sub> | **1** | 3 | <sub>Burundi</sub> |
+| 309 | [papa Aela](https://github.com/deoba) <sub>&#64;deoba</sub> | **1** | 3 | <sub>Burundi</sub> |
+| 310 | [Futuristic Innovation Technology](https://github.com/futuristicInovationTech) <sub>&#64;futuristicInovationTech</sub> | **1** | 3 | <sub>Bujumbura, Burundi</sub> |
+| 311 | [Hemedi](https://github.com/ITPro-Hemedi) <sub>&#64;ITPro-Hemedi</sub> | **1** | 3 | <sub>Bujumbura</sub> |
+| 312 | [christophe bitale](https://github.com/kakulealphani) <sub>&#64;kakulealphani</sub> | **1** | 3 | <sub>Burundi/Bujumbura</sub> |
+| 313 | [Matilow](https://github.com/Matilow257) <sub>&#64;Matilow257</sub> | **1** | 3 | <sub>Bujumbura, Burundi</sub> |
+| 314 | [Chegue](https://github.com/mrchegue2000) <sub>&#64;mrchegue2000</sub> | **1** | 3 | <sub>BUJUMBURA BURUNDI</sub> |
+| 315 | [ALIPAX](https://github.com/alipax-dev) <sub>&#64;alipax-dev</sub> | **1** | 2 | <sub>Bujumbura, Burundi</sub> |
+| 316 | [Izodutunga Blaise Pascal](https://github.com/Blai-P-Li) <sub>&#64;Blai-P-Li</sub> | **1** | 2 | <sub>Burundi</sub> |
+| 317 | [Blessing hkz](https://github.com/blessinghkz) <sub>&#64;blessinghkz</sub> | **1** | 2 | <sub>Burundi</sub> |
+| 318 | [NIYONKURU DIEUDONNE](https://github.com/didoduga) <sub>&#64;didoduga</sub> | **1** | 2 | <sub>Gitega,burundi</sub> |
+| 319 | [Divin Nduwimana](https://github.com/divinrule) <sub>&#64;divinrule</sub> | **1** | 2 | <sub>Burundi</sub> |
+| 320 | [Lambert Habicigomba](https://github.com/Habicigomba) <sub>&#64;Habicigomba</sub> | **1** | 2 | <sub>Burundi</sub> |
+| 321 | [Hitmonkey007](https://github.com/Hitmonkey007) <sub>&#64;Hitmonkey007</sub> | **1** | 2 | <sub>Burundi</sub> |
+| 322 | [John Kelly CUBAHIRO](https://github.com/JohnKellyCUBAHIRO) <sub>&#64;JohnKellyCUBAHIRO</sub> | **1** | 2 | <sub>Bujumbura, Burundi</sub> |
+| 323 | [Marius Habonimana](https://github.com/MariusHabonimana) <sub>&#64;MariusHabonimana</sub> | **1** | 2 | <sub>Bujumbura</sub> |
+| 324 | [Mr ardin](https://github.com/Welcomeardin) <sub>&#64;Welcomeardin</sub> | **1** | 2 | <sub>Burundi,bujumbura</sub> |
+| 325 | [Prudence](https://github.com/A-Prudence) <sub>&#64;A-Prudence</sub> | **1** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 326 | [Fiston BAYUBAHE](https://github.com/bacny-high-tech) <sub>&#64;bacny-high-tech</sub> | **1** | 1 | <sub>bujumbura</sub> |
+| 327 | [DJIKOLOUM JEAN-BAPTISTE M](https://github.com/bagaza88) <sub>&#64;bagaza88</sub> | **1** | 1 | <sub>Bujumbura</sub> |
+| 328 | [MAZINA Modesto](https://github.com/D0uble-M) <sub>&#64;D0uble-M</sub> | **1** | 1 | <sub>Bujumbura</sub> |
+| 329 | [NISHIMWE Alain Michel](https://github.com/DarK9it) <sub>&#64;DarK9it</sub> | **1** | 1 | <sub>Bujumbura Burundi</sub> |
+| 330 | [Davies Sifson](https://github.com/dnikiza12-source) <sub>&#64;dnikiza12-source</sub> | **1** | 1 | <sub>bujumbura-Burundi</sub> |
+| 331 | [Don de Dieu](https://github.com/donasyst) <sub>&#64;donasyst</sub> | **1** | 1 | <sub>Bujumbura</sub> |
+| 332 | [EMONGOMARLIN](https://github.com/EMONGOMARLIN) <sub>&#64;EMONGOMARLIN</sub> | **1** | 1 | <sub>BUJUMBURA</sub> |
+| 333 | [ESA EZECHIAS](https://github.com/ezechiasengineer) <sub>&#64;ezechiasengineer</sub> | **1** | 1 | <sub>BUJUMBURA</sub> |
+| 334 | [BlancheNeige](https://github.com/gaellabn18) <sub>&#64;gaellabn18</sub> | **1** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 335 | [Inteliconnect Africa](https://github.com/inteliconnectafrica) <sub>&#64;inteliconnectafrica</sub> | **1** | 1 | <sub>Bujumbura BURUNDI</sub> |
+| 336 | [Horimbere Jean noel vacily](https://github.com/jeannoeljano) <sub>&#64;jeannoeljano</sub> | **1** | 1 | <sub>burundi</sub> |
+| 337 | [MSc. Ir Erhahamoba Baheneka Jospin](https://github.com/jospinba44) <sub>&#64;jospinba44</sub> | **1** | 1 | <sub>Bujumbura/Burundi</sub> |
+| 338 | [ALEXIS NIMUBONA](https://github.com/MEDIALINES) <sub>&#64;MEDIALINES</sub> | **1** | 1 | <sub>Bujumbura-Burundi</sub> |
+| 339 | [Muhizi Jean-Jules](https://github.com/muhizi1011) <sub>&#64;muhizi1011</sub> | **1** | 1 | <sub>bujumbura/burundi</sub> |
+| 340 | [Prime](https://github.com/PrimeR3540) <sub>&#64;PrimeR3540</sub> | **1** | 1 | <sub>Bujumbura , Burundi</sub> |
+| 341 | [Avélin ABABIBE ARAKAZA](https://github.com/abaravelin) <sub>&#64;abaravelin</sub> | **1** | 0 | <sub>Bujumbura/BURUNDI</sub> |
+| 342 | [Dusabe Alain Divin](https://github.com/alain-divin) <sub>&#64;alain-divin</sub> | **1** | 0 | <sub>burundi</sub> |
+| 343 | [Anitta](https://github.com/Anitta21) <sub>&#64;Anitta21</sub> | **1** | 0 | <sub>Bujumbura Burundi</sub> |
+| 344 | [Bitale Assumani Christophe](https://github.com/chris-bitale) <sub>&#64;chris-bitale</sub> | **1** | 0 | <sub>Burundi/Bujumbura</sub> |
+| 345 | [Due Tran](https://github.com/duetran) <sub>&#64;duetran</sub> | **1** | 0 | <sub>Burundi</sub> |
+| 346 | [Gahutech](https://github.com/Gahuet) <sub>&#64;Gahuet</sub> | **1** | 0 | <sub>Burundi</sub> |
+| 347 | [Jeremy Bassett](https://github.com/jerbass80) <sub>&#64;jerbass80</sub> | **1** | 0 | <sub>Burundi, Africa</sub> |
+| 348 | [Lucien Irenge](https://github.com/lucienirenge00-stack) <sub>&#64;lucienirenge00-stack</sub> | **1** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 349 | [Moise Sumaili Bernard](https://github.com/MoiseBms) <sub>&#64;MoiseBms</sub> | **1** | 0 | <sub>Burundi</sub> |
+| 350 | [Speedy](https://github.com/speedynkezimana) <sub>&#64;speedynkezimana</sub> | **1** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 351 | [yvan.afrinai](https://github.com/yvanafrinai-create) <sub>&#64;yvanafrinai-create</sub> | **1** | 0 | <sub>BURUNDI</sub> |
+| 352 | [Jean Lionel](https://github.com/Jean-Lionel) <sub>&#64;Jean-Lionel</sub> | **0** | 162 | <sub>Bujumbura-Burundi</sub> |
+| 353 | [Abdoul Karim](https://github.com/Check-karim) <sub>&#64;Check-karim</sub> | **0** | 55 | <sub>BURUNDI,Bujumbura</sub> |
+| 354 | [Amos NDAYIKEZA](https://github.com/amosndayikeza-dev) <sub>&#64;amosndayikeza-dev</sub> | **0** | 43 | <sub>Bujumbura,Burundi</sub> |
+| 355 | [Muco Tresor](https://github.com/Muco-Tresor) <sub>&#64;Muco-Tresor</sub> | **0** | 25 | <sub>Bujumbura</sub> |
+| 356 | [Dobingar Vincent](https://github.com/VincentDobingar) <sub>&#64;VincentDobingar</sub> | **0** | 24 | <sub>Burundi</sub> |
+| 357 | [Irankunda Steve](https://github.com/irankunda-Steve) <sub>&#64;irankunda-Steve</sub> | **0** | 21 | <sub>Burundi</sub> |
+| 358 | [NDIHOKUBWAYO Eric](https://github.com/CodeLearner2024) <sub>&#64;CodeLearner2024</sub> | **0** | 19 | <sub>Bujumbura, Burundi</sub> |
+| 359 | [Blaze RUMARIZA](https://github.com/BlazeRUMARIZA) <sub>&#64;BlazeRUMARIZA</sub> | **0** | 18 | <sub>Burundi</sub> |
+| 360 | [Willy Niyuru](https://github.com/Willy-Dev239) <sub>&#64;Willy-Dev239</sub> | **0** | 17 | <sub>Bujumbura, Burundi</sub> |
+| 361 | [Ndayikeze Apollinaire](https://github.com/Ndayike) <sub>&#64;Ndayike</sub> | **0** | 15 | <sub>Burundi</sub> |
+| 362 | [dellylehani](https://github.com/Delly17) <sub>&#64;Delly17</sub> | **0** | 13 | <sub>bujumbura</sub> |
+| 363 | [Mr Simon FodubuCommunity](https://github.com/Fod-Team) <sub>&#64;Fod-Team</sub> | **0** | 13 | <sub>Burundi</sub> |
+| 364 | [Moise Nsonsa](https://github.com/moise156) <sub>&#64;moise156</sub> | **0** | 12 | <sub>congo kinshasa mais actuellemen…</sub> |
+| 365 | [Audace Irivuzimana](https://github.com/Audaby) <sub>&#64;Audaby</sub> | **0** | 11 | <sub>Burundi</sub> |
+| 366 | [Manirambona](https://github.com/DieudonneManir) <sub>&#64;DieudonneManir</sub> | **0** | 11 | <sub>Bujumbura, Burundi</sub> |
+| 367 | [Eliel Dushime](https://github.com/duduel) <sub>&#64;duduel</sub> | **0** | 11 | <sub>Burundi</sub> |
+| 368 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **0** | 11 | <sub>BUJUMBURA</sub> |
+| 369 | [Ntwari Joshua](https://github.com/mufasa-cybercode) <sub>&#64;mufasa-cybercode</sub> | **0** | 11 | <sub>BURUNDI</sub> |
+| 370 | [François](https://github.com/Franc324) <sub>&#64;Franc324</sub> | **0** | 10 | <sub>Mutakura/Bujumbura-Mairie/Burun…</sub> |
+| 371 | [LucasTekno.dev](https://github.com/jeanluc-BIZIMANA) <sub>&#64;jeanluc-BIZIMANA</sub> | **0** | 10 | <sub>Burundi</sub> |
+| 372 | [NAHABAKOMEYE Hypolithe](https://github.com/Hypolityhe) <sub>&#64;Hypolityhe</sub> | **0** | 9 | <sub>Burundi</sub> |
+| 373 | [Daniel Bireke](https://github.com/DanielBireke) <sub>&#64;DanielBireke</sub> | **0** | 8 | <sub>bujumbura</sub> |
+| 374 | [Dusabe JC](https://github.com/dusabe1) <sub>&#64;dusabe1</sub> | **0** | 8 | <sub>Bujumbura</sub> |
+| 375 | [gaudev](https://github.com/gaudev-pro) <sub>&#64;gaudev-pro</sub> | **0** | 8 | <sub>bujumbura</sub> |
+| 376 | [NDIKURIYO Willy](https://github.com/ndiwi2013) <sub>&#64;ndiwi2013</sub> | **0** | 8 | <sub>Burundi bujumbura</sub> |
+| 377 | [Anzoiid](https://github.com/Anzoiid) <sub>&#64;Anzoiid</sub> | **0** | 7 | <sub>Bujumbura/Burundi</sub> |
+| 378 | [CHERISSA ITERITEKA](https://github.com/cherissaiteriteka32-netizen) <sub>&#64;cherissaiteriteka32-netizen</sub> | **0** | 7 | <sub>Burundi</sub> |
+| 379 | [Eloge Muhimpundu](https://github.com/elogemuhimpundu) <sub>&#64;elogemuhimpundu</sub> | **0** | 7 | <sub>Bujumbura</sub> |
+| 380 | [epaDev](https://github.com/epa5) <sub>&#64;epa5</sub> | **0** | 7 | <sub>Bujumbura</sub> |
+| 381 | [gadiel francky](https://github.com/gadiel-3) <sub>&#64;gadiel-3</sub> | **0** | 7 | <sub>bujumbura</sub> |
+| 382 | [REHEMA MUGISA](https://github.com/Jacob-zouma) <sub>&#64;Jacob-zouma</sub> | **0** | 7 | <sub>Bujumbura, Burundi</sub> |
+| 383 | [Mukunde Bienvenu](https://github.com/mukunde800) <sub>&#64;mukunde800</sub> | **0** | 7 | <sub>Burundi</sub> |
+| 384 | [Gustave Niyonzima](https://github.com/niyo2014) <sub>&#64;niyo2014</sub> | **0** | 7 | <sub>Burundi</sub> |
+| 385 | [Aime Parfait HABONIMANA](https://github.com/habonimanaaimeparfait) <sub>&#64;habonimanaaimeparfait</sub> | **0** | 6 | <sub>Bujumbura</sub> |
+| 386 | [Elvis Igirimbabazi](https://github.com/igelv) <sub>&#64;igelv</sub> | **0** | 6 | <sub>Burundi, Bujumbura</sub> |
+| 387 | [Jean-luc Kashindi Nestor](https://github.com/jeanluckashindidev) <sub>&#64;jeanluckashindidev</sub> | **0** | 6 | <sub>Burundi, Bujumbura</sub> |
+| 388 | [NIYOKWIZERA JONATHAN](https://github.com/jonathann941) <sub>&#64;jonathann941</sub> | **0** | 6 | <sub>BUJUMBURA</sub> |
+| 389 | [Ruphin Deluna](https://github.com/Ruphin406) <sub>&#64;Ruphin406</sub> | **0** | 6 | <sub>Burundi</sub> |
+| 390 | [Augustin NDUWIMANA](https://github.com/aug-mx) <sub>&#64;aug-mx</sub> | **0** | 5 | <sub>Burundi</sub> |
+| 391 | [Hkl](https://github.com/BorisHkl) <sub>&#64;BorisHkl</sub> | **0** | 5 | <sub>Bujumbura, Burundi</sub> |
+| 392 | [Migadaro Studio™](https://github.com/MigadaroStudio) <sub>&#64;MigadaroStudio</sub> | **0** | 5 | <sub>Burundi</sub> |
+| 393 | [mikamulamba](https://github.com/mikamulamba) <sub>&#64;mikamulamba</sub> | **0** | 5 | <sub>Bujumbura cibitoke</sub> |
+| 394 | [Jean Bosco NDIHOKUBWAYO](https://github.com/NdihokubwayoJeanBosco) <sub>&#64;NdihokubwayoJeanBosco</sub> | **0** | 5 | <sub>Gitega, Burundi</sub> |
+| 395 | [Wilfried Irambona](https://github.com/wilirambona-byte) <sub>&#64;wilirambona-byte</sub> | **0** | 5 | <sub>Burundi</sub> |
+| 396 | [Rashidi Etabo](https://github.com/65520204) <sub>&#64;65520204</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 397 | [Celestin](https://github.com/Celestin-Developper) <sub>&#64;Celestin-Developper</sub> | **0** | 4 | <sub>Burundi/Bujumbura/Ngagara Q3</sub> |
+| 398 | [cheilla-ahmed](https://github.com/cheilla-ahmed) <sub>&#64;cheilla-ahmed</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 399 | [Chercy Itangiteka](https://github.com/chercify) <sub>&#64;chercify</sub> | **0** | 4 | <sub>Bujumbura,Burundi</sub> |
+| 400 | [frederic Mburunge](https://github.com/fmburunge) <sub>&#64;fmburunge</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 401 | [Franck Junior MURERANTWARI](https://github.com/franckj-hub) <sub>&#64;franckj-hub</sub> | **0** | 4 | <sub>Burundi, Bujumbura</sub> |
+| 402 | [francoisrigo9-oss](https://github.com/francoisrigo9-oss) <sub>&#64;francoisrigo9-oss</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 403 | [Ntwari Raoul](https://github.com/gazos-one) <sub>&#64;gazos-one</sub> | **0** | 4 | <sub>Bujumbura Burundi</sub> |
+| 404 | [Jean Arnaud Kira](https://github.com/Jkay21) <sub>&#64;Jkay21</sub> | **0** | 4 | <sub>Burundi-Bujumbura</sub> |
+| 405 | [Joelle](https://github.com/joenduwind) <sub>&#64;joenduwind</sub> | **0** | 4 | <sub>Bujumbura, Burund</sub> |
+| 406 | [Mar Ju Jax](https://github.com/juve257) <sub>&#64;juve257</sub> | **0** | 4 | <sub>Burundi</sub> |
+| 407 | [MUNEZERO Audry](https://github.com/MAudrry) <sub>&#64;MAudrry</sub> | **0** | 4 | <sub>Bujumbura, Burundi</sub> |
+| 408 | [Moses](https://github.com/MoseBlack) <sub>&#64;MoseBlack</sub> | **0** | 4 | <sub>Burundi</sub> |
+| 409 | [NTWARI Siempre](https://github.com/ntwari-siempre) <sub>&#64;ntwari-siempre</sub> | **0** | 4 | <sub>Bujumbura, Burundi</sub> |
+| 410 | [Schamgar Mbiya](https://github.com/Schamgar45) <sub>&#64;Schamgar45</sub> | **0** | 4 | <sub>Bujumbura/Burundi</sub> |
+| 411 | [Stormzy](https://github.com/Staminator11) <sub>&#64;Staminator11</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 412 | [S.A.W TECH](https://github.com/Wahshiyu) <sub>&#64;Wahshiyu</sub> | **0** | 4 | <sub>Gitega burundi</sub> |
+| 413 | [Alain NGENZI](https://github.com/62389303) <sub>&#64;62389303</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 414 | [AbaÉphraïm](https://github.com/abamushagalusa) <sub>&#64;abamushagalusa</sub> | **0** | 3 | <sub>Bujumbura</sub> |
+| 415 | [Luc](https://github.com/adequat-bi) <sub>&#64;adequat-bi</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 416 | [Audace Niyonzima](https://github.com/audace1010) <sub>&#64;audace1010</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 417 | [Japhet NSENGIYUMVA](https://github.com/basabegithub) <sub>&#64;basabegithub</sub> | **0** | 3 | <sub>Bujumbura , Burundi</sub> |
+| 418 | [Bushambale Kiroka Gloire](https://github.com/bushambalekiroka02-beep) <sub>&#64;bushambalekiroka02-beep</sub> | **0** | 3 | <sub>bujumbura</sub> |
+| 419 | [WorkSmart Technology](https://github.com/Calvinawa) <sub>&#64;Calvinawa</sub> | **0** | 3 | <sub>Bujumbura / Av. de l&#39;université</sub> |
+| 420 | [cardinalMansa](https://github.com/cardinalMansa) <sub>&#64;cardinalMansa</sub> | **0** | 3 | <sub>BUJUMBURA-BURUNDI</sub> |
+| 421 | [Cherrubin Key Batumubwira](https://github.com/Cherrubin) <sub>&#64;Cherrubin</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 422 | [SADIKI Daniel](https://github.com/Daniel-bin-sadiki) <sub>&#64;Daniel-bin-sadiki</sub> | **0** | 3 | <sub>Bujumbura, Burundi</sub> |
+| 423 | [David NISHIMWE](https://github.com/Davidhaston) <sub>&#64;Davidhaston</sub> | **0** | 3 | <sub>BURUNDI</sub> |
+| 424 | [Don de Dieu Iradukunda](https://github.com/Domg14) <sub>&#64;Domg14</sub> | **0** | 3 | <sub>Bujumbura Burundi</sub> |
+| 425 | [Emilesong](https://github.com/emilesong) <sub>&#64;emilesong</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 426 | [Kirandage Emmanuel](https://github.com/emmanuel1-dot) <sub>&#64;emmanuel1-dot</sub> | **0** | 3 | <sub>Bujumbura - Burundi</sub> |
+| 427 | [Bebeto](https://github.com/mezimorel) <sub>&#64;mezimorel</sub> | **0** | 3 | <sub>J9FG+HFJ, 4ème Ave, Bujumbura,…</sub> |
+| 428 | [Niyonzima King](https://github.com/niyonz) <sub>&#64;niyonz</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 429 | [NDASHUKIRA TUMANI Dieudonné](https://github.com/Ntdieu02) <sub>&#64;Ntdieu02</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 430 | [peter-ISSA](https://github.com/peter-ISSA) <sub>&#64;peter-ISSA</sub> | **0** | 3 | <sub>Burundi</sub> |
+| 431 | [Thierry NIYOKWIZIGIRWA](https://github.com/ThierryStatPro111) <sub>&#64;ThierryStatPro111</sub> | **0** | 3 | <sub>BUJUMBURA-BURUNDI</sub> |
+| 432 | [Ababibe Arakaza](https://github.com/abaravel1) <sub>&#64;abaravel1</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 433 | [Abraham Niyonyishu](https://github.com/Abra-Niyo) <sub>&#64;Abra-Niyo</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 434 | [Alain Regis](https://github.com/alainregis) <sub>&#64;alainregis</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 435 | [Ameer Bizimana](https://github.com/ameer786) <sub>&#64;ameer786</sub> | **0** | 2 | <sub>Burundi Makamba</sub> |
+| 436 | [Blaise Director](https://github.com/blaisenahishakiye8-art) <sub>&#64;blaisenahishakiye8-art</sub> | **0** | 2 | <sub>Burundi 🇧🇮 bujumbura</sub> |
+| 437 | [Burundi Optimization &amp; Intelligence (BO…](https://github.com/Boi2026) <sub>&#64;Boi2026</sub> | **0** | 2 | <sub>Burundi</sub> |
+| 438 | [Slenderman](https://github.com/Cemply) <sub>&#64;Cemply</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 439 | [DIGITAL 4 AFRICA](https://github.com/D4-A) <sub>&#64;D4-A</sub> | **0** | 2 | <sub>Burundi</sub> |
+| 440 | [ALi Golden](https://github.com/danichatup-stack) <sub>&#64;danichatup-stack</sub> | **0** | 2 | <sub>Burundi, Bujumbura</sub> |
+| 441 | [Delice](https://github.com/delfirstkanega-alt) <sub>&#64;delfirstkanega-alt</sub> | **0** | 2 | <sub>bujumbura</sub> |
+| 442 | [DJUMA IDDY](https://github.com/DjumaIdd) <sub>&#64;DjumaIdd</sub> | **0** | 2 | <sub>BUJUMBURA</sub> |
+| 443 | [Eddy gael](https://github.com/eddygael) <sub>&#64;eddygael</sub> | **0** | 2 | <sub>Bujumbura</sub> |
+| 444 | [Mugisha Fleury](https://github.com/flymugisha) <sub>&#64;flymugisha</sub> | **0** | 2 | <sub>Burundi Bujumbura</sub> |
+| 445 | [Olivier HAKIZIMANA](https://github.com/hakiza1) <sub>&#64;hakiza1</sub> | **0** | 2 | <sub>BURUNDI</sub> |
+| 446 | [2saint&#95;coder](https://github.com/Iradukunda-toussaint) <sub>&#64;Iradukunda-toussaint</sub> | **0** | 2 | <sub>Bujumbura , Burundi</sub> |
+| 447 | [Iteriteka](https://github.com/iteritekajoelle8-rgb) <sub>&#64;iteritekajoelle8-rgb</sub> | **0** | 2 | <sub>Bujumbura burundi</sub> |
+| 448 | [KUDRA SHABANI](https://github.com/kudrashabani) <sub>&#64;kudrashabani</sub> | **0** | 2 | <sub>Bujumbura, BURUNDI</sub> |
+| 449 | [vovota devs](https://github.com/kwakuvovota) <sub>&#64;kwakuvovota</sub> | **0** | 2 | <sub>burundi</sub> |
+| 450 | [Kwizeraleo257](https://github.com/Kwizeraleo257) <sub>&#64;Kwizeraleo257</sub> | **0** | 2 | <sub>Gihosha , Bujumbura</sub> |
+| 451 | [Levy Gael](https://github.com/levygaeln-ux) <sub>&#64;levygaeln-ux</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
+| 452 | [Binja Lysa](https://github.com/lysabinja14-saly) <sub>&#64;lysabinja14-saly</sub> | **0** | 2 | <sub>Burundi</sub> |
+| 453 | [Manoti Care Agency](https://github.com/Malachie03) <sub>&#64;Malachie03</sub> | **0** | 2 | <sub>Burundi, Bujumbura</sub> |
+| 454 | [Mariella](https://github.com/mariella-dev-bi) <sub>&#64;mariella-dev-bi</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
+| 455 | [Thierry Irambona](https://github.com/Masabo19) <sub>&#64;Masabo19</sub> | **0** | 2 | <sub>Bujumbura Burundi</sub> |
+| 456 | [mraud2000](https://github.com/mraud2000) <sub>&#64;mraud2000</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
+| 457 | [NZEYIMANA Janvier](https://github.com/nzeyija) <sub>&#64;nzeyija</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
+| 458 | [PENDO &amp; FAMILLE SURL](https://github.com/PF-SURL) <sub>&#64;PF-SURL</sub> | **0** | 2 | <sub>Bujumbura, Burundi</sub> |
+| 459 | [Ramy Dev](https://github.com/ramydevv) <sub>&#64;ramydevv</sub> | **0** | 2 | <sub>Burundi</sub> |
+| 460 | [NDABOROHEYE](https://github.com/reverien) <sub>&#64;reverien</sub> | **0** | 2 | <sub>Burundi</sub> |
+| 461 | [Savin CONAYISAVYE](https://github.com/savin-PDG) <sub>&#64;savin-PDG</sub> | **0** | 2 | <sub>Burundi</sub> |
+| 462 | [Alex Irakoze](https://github.com/scottocaf) <sub>&#64;scottocaf</sub> | **0** | 2 | <sub>Burundi</sub> |
+| 463 | [Tao Business](https://github.com/tao-business) <sub>&#64;tao-business</sub> | **0** | 2 | <sub>Burundi, BUJUMBURA</sub> |
+| 464 | [ABAD ENTREPRISE](https://github.com/79861422) <sub>&#64;79861422</sub> | **0** | 1 | <sub>Burundi, Bujumbura,Q.Asiatique…</sub> |
+| 465 | [IRADUKUNDA Alain derrick](https://github.com/alainderrick-tech) <sub>&#64;alainderrick-tech</sub> | **0** | 1 | <sub>bujumbura-Burundi</sub> |
+| 466 | [Ir Cossam](https://github.com/Albatros-ux) <sub>&#64;Albatros-ux</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 467 | [albert](https://github.com/Albertnshimi) <sub>&#64;Albertnshimi</sub> | **0** | 1 | <sub>Burundi-Ngozi</sub> |
+| 468 | [NIHEZAGIRE ANDY](https://github.com/andyspaink) <sub>&#64;andyspaink</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 469 | [barbe noir](https://github.com/barbenoir203) <sub>&#64;barbenoir203</sub> | **0** | 1 | <sub>burundi</sub> |
+| 470 | [Bella&#95;kcb](https://github.com/Bellakaneza) <sub>&#64;Bellakaneza</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 471 | [big](https://github.com/bienvenubig) <sub>&#64;bienvenubig</sub> | **0** | 1 | <sub>burundi</sub> |
+| 472 | [Emile Bimenyimana](https://github.com/bimemile) <sub>&#64;bimemile</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 473 | [BI-WEP](https://github.com/biwepdev) <sub>&#64;biwepdev</sub> | **0** | 1 | <sub>BUJUMBURA BURUNDI</sub> |
+| 474 | [Serge](https://github.com/BOKELO-SERGE) <sub>&#64;BOKELO-SERGE</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 475 | [BrhumDev](https://github.com/BrhunDev) <sub>&#64;BrhunDev</sub> | **0** | 1 | <sub>Bujumbura-Burundi</sub> |
+| 476 | [BriyacoYouth](https://github.com/BriyacoYouth) <sub>&#64;BriyacoYouth</sub> | **0** | 1 | <sub>bujumbura burundi</sub> |
+| 477 | [BTC Shule](https://github.com/btcshule) <sub>&#64;btcshule</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 478 | [cadeaunim](https://github.com/cadeaunim) <sub>&#64;cadeaunim</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 479 | [Delicia Bigirimana](https://github.com/carson-design) <sub>&#64;carson-design</sub> | **0** | 1 | <sub>Gasenyi,Bujumbura,Burundi</sub> |
+| 480 | [IRADUKUNDA Cedric Delix](https://github.com/cedrart) <sub>&#64;cedrart</sub> | **0** | 1 | <sub>Bujumbura,Burundi</sub> |
+| 481 | [Christian Rukeza](https://github.com/Christian-Rukeza) <sub>&#64;Christian-Rukeza</sub> | **0** | 1 | <sub>BURUNDI/Bujumbura</sub> |
+| 482 | [Christian](https://github.com/cniyomwungere-dot) <sub>&#64;cniyomwungere-dot</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 483 | [Danty](https://github.com/Darken62) <sub>&#64;Darken62</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 484 | [Desire](https://github.com/Desire-dentiboy) <sub>&#64;Desire-dentiboy</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 485 | [Gloire Diallo](https://github.com/Diallo002) <sub>&#64;Diallo002</sub> | **0** | 1 | <sub>Burundi/Bujumbura</sub> |
+| 486 | [Dieudonné Bazika Arthur](https://github.com/dieudonnearthur278-maker) <sub>&#64;dieudonnearthur278-maker</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 487 | [IRERA Eliédo](https://github.com/Eliedo) <sub>&#64;Eliedo</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 488 | [Eloi Rukundo](https://github.com/Eloi-Rukundo) <sub>&#64;Eloi-Rukundo</sub> | **0** | 1 | <sub>burundi</sub> |
+| 489 | [Elvis programmer](https://github.com/elvisprogrammer1-lgtm) <sub>&#64;elvisprogrammer1-lgtm</sub> | **0** | 1 | <sub>Bujumbura,Burundi</sub> |
+| 490 | [Maburuki Ephraim Petit](https://github.com/emaburukiwr) <sub>&#64;emaburukiwr</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 491 | [Fabrice Habonimana](https://github.com/FABROHAB) <sub>&#64;FABROHAB</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 492 | [felinkeng](https://github.com/felinkeng) <sub>&#64;felinkeng</sub> | **0** | 1 | <sub>Bujumbura Burundi</sub> |
+| 493 | [Filip](https://github.com/Flipodos) <sub>&#64;Flipodos</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 494 | [Gildas Cimpaye](https://github.com/gildanet) <sub>&#64;gildanet</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 495 | [NDIKURIYO DEO](https://github.com/gratias) <sub>&#64;gratias</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 496 | [Aubin IMUJIMBERE](https://github.com/imujimbereaubin-ui) <sub>&#64;imujimbereaubin-ui</sub> | **0** | 1 | <sub>Bujumbura - Burundi</sub> |
+| 497 | [Ir Floribert DUHAYIMANA](https://github.com/IrFlorensberht) <sub>&#64;IrFlorensberht</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 498 | [Florensberht](https://github.com/IrFloribert) <sub>&#64;IrFloribert</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 499 | [Raoul Izere](https://github.com/izereraoul) <sub>&#64;izereraoul</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 500 | [IRAMPAYE Jean Marie](https://github.com/Jirampaye) <sub>&#64;Jirampaye</sub> | **0** | 1 | <sub>Burundi</sub> |
+
+</details>
+
+<details>
+<summary><b>Ranks 501–592</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 501 | [JEAN DE DIEU IZOBISHITSA](https://github.com/Jonado257) <sub>&#64;Jonado257</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 502 | [Jean Claude Ntoranwa](https://github.com/Kairosstudiofrommuyange-stack) <sub>&#64;Kairosstudiofrommuyange-stack</sub> | **0** | 1 | <sub>Muyange-Mutimbuzi, Bujumbura-Bu…</sub> |
+| 503 | [Kelly Design](https://github.com/kellybreezy17) <sub>&#64;kellybreezy17</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 504 | [Kenny Daniel](https://github.com/Kenny257) <sub>&#64;Kenny257</sub> | **0** | 1 | <sub>Burundi-Bujumbura</sub> |
+| 505 | [KingDes1](https://github.com/KingDes1) <sub>&#64;KingDes1</sub> | **0** | 1 | <sub>Bujumbura</sub> |
+| 506 | [Landry1224](https://github.com/Landry1024) <sub>&#64;Landry1024</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 507 | [NDAYIZEYE Landry](https://github.com/LandryNDAYIZEYE) <sub>&#64;LandryNDAYIZEYE</sub> | **0** | 1 | <sub>Bujumbura , Burundi</sub> |
+| 508 | [Leothel](https://github.com/Leothel2002) <sub>&#64;Leothel2002</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 509 | [Ricky Morel Gaciyubwenge](https://github.com/me1be2) <sub>&#64;me1be2</sub> | **0** | 1 | <sub>BURUNDI-Bujumbura</sub> |
+| 510 | [IRANKUNDA MUTONI](https://github.com/MUTONI956) <sub>&#64;MUTONI956</sub> | **0** | 1 | <sub>burundi</sub> |
+| 511 | [Naacs Creative](https://github.com/Naacs32) <sub>&#64;Naacs32</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 512 | [Ndayikeze Apollinaire](https://github.com/ndayikezeapo) <sub>&#64;ndayikezeapo</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 513 | [NDUWIMANA Noé Chrétien](https://github.com/Nduwi20) <sub>&#64;Nduwi20</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 514 | [Othon Nobel ISHIMWE](https://github.com/Nobel-pro) <sub>&#64;Nobel-pro</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 515 | [Hypax](https://github.com/paggy-ai-engineer-allwork) <sub>&#64;paggy-ai-engineer-allwork</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 516 | [franck kavakure](https://github.com/papakiam) <sub>&#64;papakiam</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 517 | [Prosper Havyarimana](https://github.com/Proshavy) <sub>&#64;Proshavy</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 518 | [SaCoDe Burundi](https://github.com/SaCoDeBurundi) <sub>&#64;SaCoDeBurundi</sub> | **0** | 1 | <sub>Bujumbura, Burundi</sub> |
+| 519 | [samuel](https://github.com/sam12767) <sub>&#64;sam12767</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 520 | [Gscoffee](https://github.com/thaf12) <sub>&#64;thaf12</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 521 | [manirakz](https://github.com/vianney6595man) <sub>&#64;vianney6595man</sub> | **0** | 1 | <sub>burundi</sub> |
+| 522 | [ZEN ZEBEDEE](https://github.com/zebedenderagakura) <sub>&#64;zebedenderagakura</sub> | **0** | 1 | <sub>Burundi</sub> |
+| 523 | [AbbuhXP](https://github.com/AbbuhXP) <sub>&#64;AbbuhXP</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 524 | [Abou Marook](https://github.com/aboumarook) <sub>&#64;aboumarook</sub> | **0** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 525 | [Ahmad Benab](https://github.com/ahmadbenab) <sub>&#64;ahmadbenab</sub> | **0** | 0 | <sub>Bujumbura - Burundi</sub> |
+| 526 | [CastaMob](https://github.com/Amrani10) <sub>&#64;Amrani10</sub> | **0** | 0 | <sub>Kanyosha, Bujumbura - Burundi</sub> |
+| 527 | [Sind. Ariel Shalom](https://github.com/ArshalUnique) <sub>&#64;ArshalUnique</sub> | **0** | 0 | <sub>Bujumbura / Burundi</sub> |
+| 528 | [Banyankiye82](https://github.com/Banyankiye82) <sub>&#64;Banyankiye82</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 529 | [Mulanga Baruani Jcques](https://github.com/baruanijacques5-cyber) <sub>&#64;baruanijacques5-cyber</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 530 | [TCHOUBOU Cylvain](https://github.com/Belphegor1er) <sub>&#64;Belphegor1er</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 531 | [Niyongabo Bethel](https://github.com/bethelEngineer) <sub>&#64;bethelEngineer</sub> | **0** | 0 | <sub>Bujumbura Burundi</sub> |
+| 532 | [BurundiJobs Group](https://github.com/burundijobs-group) <sub>&#64;burundijobs-group</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 533 | [Cedric NDAYIKENGURUKIYE](https://github.com/CedNeb) <sub>&#64;CedNeb</sub> | **0** | 0 | <sub>BURUNDI</sub> |
+| 534 | [Christian Ndayisaba](https://github.com/chriskikind) <sub>&#64;chriskikind</sub> | **0** | 0 | <sub>Bujumbura Burundi</sub> |
+| 535 | [Dany Hervé NTWARI](https://github.com/DanyBlue210) <sub>&#64;DanyBlue210</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 536 | [Davis Katihabwa](https://github.com/DavisKati) <sub>&#64;DavisKati</sub> | **0** | 0 | <sub>Burundi, Bujumbura</sub> |
+| 537 | [DEGCE AI](https://github.com/degcedev) <sub>&#64;degcedev</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 538 | [King Ezechias](https://github.com/DevBakend-Ezechias) <sub>&#64;DevBakend-Ezechias</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 539 | [Dusabe sun](https://github.com/dusabesun2025) <sub>&#64;dusabesun2025</sub> | **0** | 0 | <sub>Bujumbura , Burundi</sub> |
+| 540 | [Elie Irumva](https://github.com/elieirumva399-hash) <sub>&#64;elieirumva399-hash</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 541 | [Elvis Programmer](https://github.com/elvisprogrammer01) <sub>&#64;elvisprogrammer01</sub> | **0** | 0 | <sub>Bujumbura,Burundi</sub> |
+| 542 | [Eraste](https://github.com/Eraste257) <sub>&#64;Eraste257</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 543 | [Evo maganga](https://github.com/Evomaganga) <sub>&#64;Evomaganga</sub> | **0** | 0 | <sub>Burundi/Bujumbura</sub> |
+| 544 | [Kaferic](https://github.com/fgfgtygf) <sub>&#64;fgfgtygf</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 545 | [Fiston](https://github.com/fiston49) <sub>&#64;fiston49</sub> | **0** | 0 | <sub>Burundi, Bujumbura</sub> |
+| 546 | [NSHIMIRIMANA DIDIER FLORIEN](https://github.com/FLORIEN9) <sub>&#64;FLORIEN9</sub> | **0** | 0 | <sub>Burundi, Bujumbura</sub> |
+| 547 | [Franck Nimubona](https://github.com/Fra25-Nim) <sub>&#64;Fra25-Nim</sub> | **0** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 548 | [HAKIZIMANA Franck](https://github.com/francescoelyse) <sub>&#64;francescoelyse</sub> | **0** | 0 | <sub>Bujumbura-Burundi</sub> |
+| 549 | [F471](https://github.com/Fredmalkos) <sub>&#64;Fredmalkos</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 550 | [NGABO TULINABO Daniel](https://github.com/greatpato) <sub>&#64;greatpato</sub> | **0** | 0 | <sub>BUJUMBURA/BURUNDI &amp; BUKAVU/RDC</sub> |
+| 551 | [Honey &amp; Wellness Store](https://github.com/honeywellnessstore) <sub>&#64;honeywellnessstore</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 552 | [RUSHIGAJE](https://github.com/hoscinirushigaje) <sub>&#64;hoscinirushigaje</sub> | **0** | 0 | <sub>Cankuzo</sub> |
+| 553 | [Inyishu](https://github.com/Inyishu) <sub>&#64;Inyishu</sub> | **0** | 0 | <sub>Bujumbura, Burundi</sub> |
+| 554 | [IRAKOZE Yvan](https://github.com/irakoze20yvan) <sub>&#64;irakoze20yvan</sub> | **0** | 0 | <sub>Bujumbura,Burundi</sub> |
+| 555 | [IRAKOZE JeanPaul](https://github.com/IRAKOZEJEANPAUL) <sub>&#64;IRAKOZEJEANPAUL</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 556 | [Jean Luc NKURUNZIZA](https://github.com/jluc147) <sub>&#64;jluc147</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 557 | [KEYCI KONGOLO ✪](https://github.com/keyci410) <sub>&#64;keyci410</sub> | **0** | 0 | <sub>BURUNDI</sub> |
+| 558 | [King Armando](https://github.com/king-armando) <sub>&#64;king-armando</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 559 | [King Ezechias](https://github.com/KingEzechias) <sub>&#64;KingEzechias</sub> | **0** | 0 | <sub>Bujumbura-Burundi</sub> |
+| 560 | [Leonidas Niyongabo](https://github.com/leobaziro) <sub>&#64;leobaziro</sub> | **0** | 0 | <sub>Bujumbura - Burundi</sub> |
+| 561 | [Hervé NININAHAZWE](https://github.com/letru) <sub>&#64;letru</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 562 | [Logic smith](https://github.com/Logicsmith71) <sub>&#64;Logicsmith71</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 563 | [Blaise Manirakiza](https://github.com/matuidi28) <sub>&#64;matuidi28</sub> | **0** | 0 | <sub>Burundi/Bujumbura</sub> |
+| 564 | [Mbonankira Patience](https://github.com/mbonankirapatience) <sub>&#64;mbonankirapatience</sub> | **0** | 0 | <sub>Bujumbura-Mairie</sub> |
+| 565 | [Mb Robert](https://github.com/mbrobert-git) <sub>&#64;mbrobert-git</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 566 | [medard basabose](https://github.com/medard04) <sub>&#64;medard04</sub> | **0** | 0 | <sub>burundi</sub> |
+| 567 | [Andy Miguel lrutingabo](https://github.com/miguel-build) <sub>&#64;miguel-build</sub> | **0** | 0 | <sub>Bujumbura/Burundi 🇧🇮</sub> |
+| 568 | [Броуки бой кодер на питоне и ++](https://github.com/minifunchik) <sub>&#64;minifunchik</sub> | **0** | 0 | <sub>бурунди</sub> |
+| 569 | [Deme Mparha](https://github.com/Mparha) <sub>&#64;Mparha</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 570 | [Muhecash](https://github.com/muhecashdev) <sub>&#64;muhecashdev</sub> | **0** | 0 | <sub>Bujumbura-Burundi</sub> |
+| 571 | [munoflixbuz](https://github.com/munoflixbuz) <sub>&#64;munoflixbuz</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 572 | [NdayishimiyeGilbert](https://github.com/NdayishimiyeGilbert) <sub>&#64;NdayishimiyeGilbert</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 573 | [Ndiho](https://github.com/Ndiho) <sub>&#64;Ndiho</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 574 | [Mr clack](https://github.com/nduwimanahambali71-collab) <sub>&#64;nduwimanahambali71-collab</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 575 | [Justin Nitonde](https://github.com/nitondejustin-byte) <sub>&#64;nitondejustin-byte</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 576 | [Niyongere](https://github.com/Niyongere257) <sub>&#64;Niyongere257</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 577 | [DJKARIM 257](https://github.com/ntakirutimanavianney716-wq) <sub>&#64;ntakirutimanavianney716-wq</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 578 | [Jean-Paul Nduwimana](https://github.com/PGstar62) <sub>&#64;PGstar62</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 579 | [RUKUNDO Jean-Claude](https://github.com/Rukundo2020) <sub>&#64;Rukundo2020</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 580 | [SaBanniere](https://github.com/sabanniere) <sub>&#64;sabanniere</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 581 | [smmhubidev](https://github.com/smmhubidev) <sub>&#64;smmhubidev</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 582 | [Swahiba mwamini](https://github.com/Swahiba) <sub>&#64;Swahiba</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 583 | [&#64;tonda1980](https://github.com/Tonda1980) <sub>&#64;Tonda1980</sub> | **0** | 0 | <sub>BUJUMBURA-BURUNDI</sub> |
+| 584 | [vayanS9090](https://github.com/vayanS9090) <sub>&#64;vayanS9090</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 585 | [Evariste](https://github.com/Wakiboy) <sub>&#64;Wakiboy</sub> | **0** | 0 | <sub>bujumbura/burundi</sub> |
+| 586 | [Daddy](https://github.com/wencekilima4-hue) <sub>&#64;wencekilima4-hue</sub> | **0** | 0 | <sub>burundi</sub> |
+| 587 | [KATEC GROUP](https://github.com/Wesleychm) <sub>&#64;Wesleychm</sub> | **0** | 0 | <sub>Bujumbura-Burundi</sub> |
+| 588 | [willokam](https://github.com/willokam) <sub>&#64;willokam</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 589 | [XP Hive](https://github.com/xphiveteam) <sub>&#64;xphiveteam</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 590 | [Yves Ndayizeye](https://github.com/yves-nd) <sub>&#64;yves-nd</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 591 | [Zebulon KUZORYIMANA](https://github.com/Zebulonkuzo) <sub>&#64;Zebulonkuzo</sub> | **0** | 0 | <sub>Burundi</sub> |
+| 592 | [Mary Sanek](https://github.com/ZEREFsky) <sub>&#64;ZEREFsky</sub> | **0** | 0 | <sub>Bubanza</sub> |
+
+</details>
+
+## 📍 By city
+
+<details>
+<summary><b>Top 8 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Bujumbura | 221 | ████████ | #1 <a href="https://github.com/JovinMtl">&#64;JovinMtl</a> |
+| Bujumbura-Burundi | 32 | █▏ | #13 <a href="https://github.com/Ahmadfils">&#64;Ahmadfils</a> |
+| Bujumbura Burundi | 24 | ▉ | #2 <a href="https://github.com/liberatricebaizer">&#64;liberatricebaizer</a> |
+| Gitega | 9 | ▍ | #59 <a href="https://github.com/cincotech">&#64;cincotech</a> |
+| Burundi-Bujumbura | 7 | ▎ | #54 <a href="https://github.com/irakoze1">&#64;irakoze1</a> |
+| Bujumbura - Burundi | 5 | ▏ | #101 <a href="https://github.com/bennywiz">&#64;bennywiz</a> |
+| Gitega-Burundi | 4 | ▏ | #48 <a href="https://github.com/Advaxe">&#64;Advaxe</a> |
+| Burundi bujumbura | 4 | ▏ | #160 <a href="https://github.com/nduwima">&#64;nduwima</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -4179,7 +1276,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./burkina-faso.md">← 🇧🇫 Burkina Faso</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./cambodia.md">🇰🇭 Cambodia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,42 @@
 
 # 🇨🇴 Colombia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/colombia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/colombia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br>Contributors<br><sub>🟡 163</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/CO.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 78k | Python | 10 Dec 2026 | <a href="../data/CO.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/nodesource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodesource/distributions"><b>nodesource/distributions</b></a><br><sub>NodeSource Node.js Binary Distributions</sub></td>
 <td align="right"><b>13,863</b></td>
 <td align="right">3,086</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/tomasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasr/molokai"><b>tomasr/molokai</b></a><br><sub>Molokai color scheme for Vim</sub></td>
 <td align="right"><b>3,618</b></td>
 <td align="right">1,626</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold"><b>aqlaboratory/openfold</b></a><br><sub>Trainable, memory-efficient, and GPU-friendly PyTorch reproduction of AlphaFold 2</sub></td>
 <td align="right"><b>3,465</b></td>
 <td align="right">707</td>
@@ -724,6 +727,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by Python (14 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 14 | ████████ | 12k | #3 <a href="https://github.com/aqlaboratory/openfold">aqlaboratory/openfold</a> |
+| No language detected | 12 | ██████▉ | 8.3k | #6 <a href="https://github.com/GTRONICK/QSS">GTRONICK/QSS</a> |
+| JavaScript | 11 | ██████▎ | 6.9k | #10 <a href="https://github.com/sdkcarlos/artyom.js">sdkcarlos/artyom.js</a> |
+| TypeScript | 10 | █████▊ | 4.6k | #22 <a href="https://github.com/elpapi42/pi-observational-memory">elpapi42/pi-observational-memory</a> |
+| Java | 9 | █████▏ | 5.1k | #8 <a href="https://github.com/proyecto26/react-native-inappbrowser">proyecto26/react-native-inappbrowser</a> |
+| C# | 7 | ████ | 3.7k | #9 <a href="https://github.com/proyecto26/RestClient">proyecto26/RestClient</a> |
+| Shell | 6 | ███▍ | 16k | #1 <a href="https://github.com/nodesource/distributions">nodesource/distributions</a> |
+| Kotlin | 5 | ██▉ | 2.9k | #15 <a href="https://github.com/jahirfiquitiva/Blueprint">jahirfiquitiva/Blueprint</a> |
+| PHP | 3 | █▊ | 2.9k | #5 <a href="https://github.com/santigarcor/laratrust">santigarcor/laratrust</a> |
+| Lua | 3 | █▊ | 2.3k | #14 <a href="https://github.com/savq/melange-nvim">savq/melange-nvim</a> |
+| C | 3 | █▊ | 1.1k | #52 <a href="https://github.com/sld-columbia/esp">sld-columbia/esp</a> |
+| Go | 3 | █▊ | 1.1k | #63 <a href="https://github.com/shixzie/nlp">shixzie/nlp</a> |
+| Rust | 2 | █▏ | 1.3k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
+| HTML | 2 | █▏ | 1.1k | #34 <a href="https://github.com/DiegoRBaquero/BTorrent">DiegoRBaquero/BTorrent</a> |
+| C++ | 2 | █▏ | 1.1k | #20 <a href="https://github.com/stivenhacker/GhostStrike">stivenhacker/GhostStrike</a> |
+| Vim Script | 1 | ▋ | 3.6k | #2 <a href="https://github.com/tomasr/molokai">tomasr/molokai</a> |
+| Ruby | 1 | ▋ | 1.1k | #12 <a href="https://github.com/amro/gibbon">amro/gibbon</a> |
+| Verilog | 1 | ▋ | 660 | #27 <a href="https://github.com/fguzman82/gateGPT">fguzman82/gateGPT</a> |
+| Squirrel | 1 | ▋ | 399 | #59 <a href="https://github.com/CafeFPS/r5_flowstate">CafeFPS/r5&#95;flowstate</a> |
+| Erlang | 1 | ▋ | 299 | #89 <a href="https://github.com/cabol/shards">cabol/shards</a> |
+| Swift | 1 | ▋ | 294 | #90 <a href="https://github.com/andresilvagomez/Localize">andresilvagomez/Localize</a> |
+| CSS | 1 | ▋ | 281 | #94 <a href="https://github.com/teffcode/sass-workshop">teffcode/sass-workshop</a> |
+| Astro | 1 | ▋ | 277 | #96 <a href="https://github.com/Gothsec/dark-minimal">Gothsec/dark-minimal</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./cocos-keeling-islands.md">← 🇨🇨 Cocos (Keeling) Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./comoros.md">🇰🇲 Comoros →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

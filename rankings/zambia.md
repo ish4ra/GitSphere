@@ -4,39 +4,42 @@
 
 # 🇿🇲 Zambia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/zambia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/zambia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/zambia.md">👥<br>Developers<br><sub>🟡 502</sub></a> | <a href="./contributors/zambia.md">🔥<br>Contributors<br><sub>🟡 126</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/ZM.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 6.8k | JavaScript | 10 Dec 2026 | <a href="../data/ZM.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/malgamves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malgamves/CommunityWriterPrograms"><b>malgamves/CommunityWriterPrograms</b></a><br><sub>A list of Developer Community Writer Programs</sub></td>
 <td align="right"><b>4,213</b></td>
 <td align="right">746</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/kampsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kampsy/ui"><b>kampsy/ui</b></a><br><sub>A Svelte 5 UI component library, inspired by Vercel&#39;s Geist, thoughtfully designed to deliver consistent and cohesive w…</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">8</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/ritchiemwewa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ritchiemwewa/thedevilseye"><b>ritchiemwewa/thedevilseye</b></a><br><sub>An osint tool that uses Ahmia.fi to get hidden services and descriptions that match with the users query.</sub></td>
 <td align="right"><b>270</b></td>
 <td align="right">34</td>
@@ -724,6 +727,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by JavaScript (37 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 37 | ████████ | 585 | #6 <a href="https://github.com/chandachewe10/loan-management-system">chandachewe10/loan-management-system</a> |
+| No language detected | 10 | ██▏ | 4.7k | #1 <a href="https://github.com/malgamves/CommunityWriterPrograms">malgamves/CommunityWriterPrograms</a> |
+| Python | 10 | ██▏ | 667 | #4 <a href="https://github.com/ritchiemwewa/oxdork">ritchiemwewa/oxdork</a> |
+| TypeScript | 7 | █▌ | 109 | #11 <a href="https://github.com/Marktawa/blog-strapi">Marktawa/blog-strapi</a> |
+| HTML | 7 | █▌ | 47 | #35 <a href="https://github.com/chaw-bot/TipCalculator">chaw-bot/TipCalculator</a> |
+| CSS | 6 | █▎ | 34 | #55 <a href="https://github.com/Sonickmumba/My-Portfolio">Sonickmumba/My-Portfolio</a> |
+| Vue | 4 | ▉ | 38 | #30 <a href="https://github.com/malgamves/strapi-dynamic-zones-company-site">malgamves/strapi-dynamic-zones-company-…</a> |
+| Dart | 3 | ▋ | 116 | #9 <a href="https://github.com/dhmgroup/dart-wp">dhmgroup/dart-wp</a> |
+| Kotlin | 2 | ▍ | 78 | #13 <a href="https://github.com/akebu6/Android-Beginner-Projects">akebu6/Android-Beginner-Projects</a> |
+| C | 2 | ▍ | 39 | #22 <a href="https://github.com/Emment-Yamikani/gingerOs">Emment-Yamikani/gingerOs</a> |
+| Svelte | 1 | ▎ | 291 | #2 <a href="https://github.com/kampsy/ui">kampsy/ui</a> |
+| GDScript | 1 | ▎ | 58 | #10 <a href="https://github.com/daz-b-like/ProCam2D_Godot4.x">daz-b-like/ProCam2D&#95;Godot4.x</a> |
+| Nunjucks | 1 | ▎ | 18 | #26 <a href="https://github.com/malgamves/11ty-x-strapi">malgamves/11ty-x-strapi</a> |
+| Shell | 1 | ▎ | 12 | #34 <a href="https://github.com/Aypak/shiny_server_rpi4">Aypak/shiny&#95;server&#95;rpi4</a> |
+| FreeMarker | 1 | ▎ | 7 | #56 <a href="https://github.com/stctheproducer/docker-containers">stctheproducer/docker-containers</a> |
+| C# | 1 | ▎ | 5 | #69 <a href="https://github.com/izzyjere/DocumentManagementSystem">izzyjere/DocumentManagementSystem</a> |
+| C++ | 1 | ▎ | 5 | #75 <a href="https://github.com/Billypeterlennards/mp2026">Billypeterlennards/mp2026</a> |
+| Ruby | 1 | ▎ | 5 | #73 <a href="https://github.com/mwenyoa/tasty-food-recipes">mwenyoa/tasty-food-recipes</a> |
+| Jupyter Notebook | 1 | ▎ | 4 | #93 <a href="https://github.com/Clodcodeking/The-Android-App-Market-on-Google-Play">Clodcodeking/The-Android-App-Market-on-…</a> |
+| PHP | 1 | ▎ | 4 | #82 <a href="https://github.com/mmabingo/WC_CyberSourceSecureAcceptance_SOP">mmabingo/WC&#95;CyberSourceSecureAcceptance…</a> |
+| PLpgSQL | 1 | ▎ | 4 | #83 <a href="https://github.com/malgamves/nuxt-dashboard">malgamves/nuxt-dashboard</a> |
+| Swift | 1 | ▎ | 4 | #96 <a href="https://github.com/emmanuel39hanks/mac-lid">emmanuel39hanks/mac-lid</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./yemen.md">← 🇾🇪 Yemen</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./zimbabwe.md">🇿🇼 Zimbabwe →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

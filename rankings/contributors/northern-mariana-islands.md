@@ -4,19 +4,22 @@
 
 # 🇲🇵 Northern Mariana Islands
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><a href="../northern-mariana-islands.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/northern-mariana-islands.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../northern-mariana-islands.md">⭐<br>Repositories<br><sub>🟡 19</sub></a> | <a href="../developers/northern-mariana-islands.md">👥<br>Developers<br><sub>🟢 18</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 5</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **5** | 06 Dec 2026 | <a href="../../data/contributors/MP.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **5** | 245 | 06 Dec 2026 | <a href="../../data/contributors/MP.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/chris-yng"><img src="https://avatars.githubusercontent.com/u/178133294?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chris-yng"><b>Christopher Young</b></a><br><sub>&#64;chris-yng · 4 followers</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">162</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/stephenalonzo"><img src="https://avatars.githubusercontent.com/u/63971314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephenalonzo"><b>Stephen Alonzo</b></a><br><sub>&#64;stephenalonzo · 13 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">36</td>
@@ -42,7 +45,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/limalexander2-droid"><img src="https://avatars.githubusercontent.com/u/224495088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/limalexander2-droid"><b>Alex</b></a><br><sub>&#64;limalexander2-droid · 0 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">30</td>
@@ -71,6 +74,26 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Stephen Alonzo](https://github.com/stephenalonzo) <sub>&#64;stephenalonzo</sub> | **6** | #2 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Stephen Alonzo](https://github.com/stephenalonzo) <sub>&#64;stephenalonzo</sub> | **1** | #2 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -83,7 +106,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇬🇺 <a href="./guam.md">Guam</a> · 🇰🇮 <a href="./kiribati.md">Kiribati</a> · 🇲🇭 <a href="./marshall-islands.md">Marshall Islands</a> · 🇫🇲 <a href="./micronesia.md">Micronesia</a> · 🇳🇷 <a href="./nauru.md">Nauru</a> · 🇵🇼 <a href="./palau.md">Palau</a> · 🇺🇲 <a href="./u-s-outlying-islands.md">U.S. Outlying Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./north-macedonia.md">← 🇲🇰 North Macedonia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./norway.md">🇳🇴 Norway →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

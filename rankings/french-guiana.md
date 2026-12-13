@@ -4,41 +4,44 @@
 
 # 🇬🇫 French Guiana
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/french-guiana.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/french-guiana.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 70</sub> | <a href="./developers/french-guiana.md">👥<br>Developers<br><sub>🟡 81</sub></a> | <a href="./contributors/french-guiana.md">🔥<br>Contributors<br><sub>🟡 32</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **70** | 10 Dec 2026 | <a href="../data/GF.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **70** | ★ 3.3k | JavaScript | 10 Dec 2026 | <a href="../data/GF.json">JSON</a> |
 
 > **Not yet re-verified.** 40 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Equim-chan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Equim-chan/Mortal"><b>Equim-chan/Mortal</b></a><br><sub>🚀🀄️ A fast and strong AI for riichi mahjong, powered by Rust and deep reinforcement learning.</sub></td>
 <td align="right"><b>1,641</b></td>
 <td align="right">238</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Equim-chan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Equim-chan/mjai-reviewer"><b>Equim-chan/mjai-reviewer</b></a><br><sub>🔍🀄️ Review mahjong game log with mjai-compatible mahjong AI.</sub></td>
 <td align="right"><b>1,276</b></td>
 <td align="right">140</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Equim-chan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Equim-chan/h2s"><b>Equim-chan/h2s</b></a><br><sub>:electric&#95;plug: A simple tool that wraps HTTPS proxies into a SOCKS5 proxy.</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">20</td>
@@ -516,6 +519,34 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>18 languages</b> — led by No language detected (21 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 21 | ████████ | 12 | #9 <a href="https://github.com/baffy-req/contrib-pool-3-347">baffy-req/contrib-pool-3-347</a> |
+| JavaScript | 9 | ███▍ | 6 | #14 <a href="https://github.com/Dunvii/Projet_7_Groupomania_Nuxt3">Dunvii/Projet&#95;7&#95;Groupomania&#95;Nuxt3</a> |
+| TypeScript | 6 | ██▎ | 8 | #7 <a href="https://github.com/Primo-Studio/openclaw-memoria">Primo-Studio/openclaw-memoria</a> |
+| R | 6 | ██▎ | 4 | #13 <a href="https://github.com/ArianeMirabel/Dendrochronology">ArianeMirabel/Dendrochronology</a> |
+| HTML | 5 | █▉ | 4 | #11 <a href="https://github.com/portonaute/teleprompter">portonaute/teleprompter</a> |
+| Rust | 3 | █▏ | 2.9k | #1 <a href="https://github.com/Equim-chan/Mortal">Equim-chan/Mortal</a> |
+| Go | 3 | █▏ | 277 | #3 <a href="https://github.com/Equim-chan/h2s">Equim-chan/h2s</a> |
+| PHP | 3 | █▏ | 3 | #16 <a href="https://github.com/PaulZer/edens-garden">PaulZer/edens-garden</a> |
+| CSS | 3 | █▏ | 2 | #28 <a href="https://github.com/S3F1RO/Alerte-Rouge-au-CSG">S3F1RO/Alerte-Rouge-au-CSG</a> |
+| Python | 2 | ▊ | 2 | #12 <a href="https://github.com/stirera/d-chimer_v1">stirera/d-chimer&#95;v1</a> |
+| C | 2 | ▊ | 1 | #21 <a href="https://github.com/Atlas-00/my_shell">Atlas-00/my&#95;shell</a> |
+| TeX | 1 | ▍ | 5 | #8 <a href="https://github.com/EcoFoG/EcoFoG">EcoFoG/EcoFoG</a> |
+| CoffeeScript | 1 | ▍ | 2 | #15 <a href="https://github.com/mobapi/dugout">mobapi/dugout</a> |
+| Lua | 1 | ▍ | 1 | #24 <a href="https://github.com/Itz-Capy/minesweeper-gui-4-roblox">Itz-Capy/minesweeper-gui-4-roblox</a> |
+| Ruby | 1 | ▍ | 1 | #23 <a href="https://github.com/haylie28575/theine">haylie28575/theine</a> |
+| Jupyter Notebook | 1 | ▍ | 0 | #33 <a href="https://github.com/Anne-Sophie-Andersson/Python-Labs">Anne-Sophie-Andersson/Python-Labs</a> |
+| PowerShell | 1 | ▍ | 0 | #55 <a href="https://github.com/Nathanski973/Nathanski973">Nathanski973/Nathanski973</a> |
+| SCSS | 1 | ▍ | 0 | #68 <a href="https://github.com/tpape/tpape.github.io">tpape/tpape.github.io</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -529,7 +560,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./france.md">← 🇫🇷 France</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./french-polynesia.md">🇵🇫 French Polynesia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

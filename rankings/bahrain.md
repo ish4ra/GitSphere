@@ -4,39 +4,42 @@
 
 # 🇧🇭 Bahrain
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/bahrain.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/bahrain.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/bahrain.md">👥<br>Developers<br><sub>🟡 515</sub></a> | <a href="./contributors/bahrain.md">🔥<br>Contributors<br><sub>🟡 154</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BH.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 12k | JavaScript | 10 Dec 2026 | <a href="../data/BH.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/walidshaari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walidshaari/Kubernetes-Certified-Administrator"><b>walidshaari/Kubernetes-Certified-Administrator</b></a><br><sub>Online resources that will help you prepare for taking the CNCF CKA 2020 &quot;Kubernetes Certified Administrator&quot; Certifica…</sub></td>
 <td align="right"><b>4,456</b></td>
 <td align="right">1,599</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/venomous0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/venomous0x/WhatsAPI"><b>venomous0x/WhatsAPI</b></a><br><sub>Interface to WhatsApp Messenger</sub></td>
 <td align="right"><b>2,617</b></td>
 <td align="right">2,077</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/walidshaari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist"><b>walidshaari/Certified-Kubernetes-Security-Specialist</b></a><br><sub>Curated resources help you prepare for the CNCF/Linux Foundation CKS 2021 &quot;Kubernetes Certified Security Specialist&quot; Ce…</sub></td>
 <td align="right"><b>2,139</b></td>
 <td align="right">559</td>
@@ -724,6 +727,43 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>27 languages</b> — led by No language detected (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 15 | ████████ | 3.1k | #2 <a href="https://github.com/venomous0x/WhatsAPI">venomous0x/WhatsAPI</a> |
+| JavaScript | 14 | ███████▌ | 183 | #16 <a href="https://github.com/FnrDev/slash-commands">FnrDev/slash-commands</a> |
+| Python | 10 | █████▍ | 324 | #11 <a href="https://github.com/kelvindecosta/picharsso">kelvindecosta/picharsso</a> |
+| PHP | 8 | ████▎ | 84 | #22 <a href="https://github.com/iamohd-zz/laravel-settings">iamohd-zz/laravel-settings</a> |
+| C# | 7 | ███▊ | 1.1k | #4 <a href="https://github.com/naweed/MauiTubePlayer">naweed/MauiTubePlayer</a> |
+| Dart | 5 | ██▋ | 65 | #28 <a href="https://github.com/sayed3li97/Flutter-Firestore-CRUD">sayed3li97/Flutter-Firestore-CRUD</a> |
+| HTML | 5 | ██▋ | 41 | #35 <a href="https://github.com/xCuzSkillz/MusicBot-Premium-Website">xCuzSkillz/MusicBot-Premium-Website</a> |
+| C++ | 4 | ██▏ | 239 | #6 <a href="https://github.com/a7md0/WakeOnLan">a7md0/WakeOnLan</a> |
+| C | 4 | ██▏ | 97 | #21 <a href="https://github.com/sfoulad/midad-by-foulad">sfoulad/midad-by-foulad</a> |
+| Java | 4 | ██▏ | 58 | #19 <a href="https://github.com/a7madev/AndroidGlobalUtils">a7madev/AndroidGlobalUtils</a> |
+| Shell | 3 | █▋ | 4.7k | #1 <a href="https://github.com/walidshaari/Kubernetes-Certified-Administrator">walidshaari/Kubernetes-Certified-Admini…</a> |
+| Swift | 3 | █▋ | 29 | #37 <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI">ihamadfuad/AppStoreReviewsAPI</a> |
+| Jupyter Notebook | 3 | █▋ | 12 | #59 <a href="https://github.com/anshulsingh8101/Cotton-Disease-Prediction-web_app-Transfer-learning">anshulsingh8101/Cotton-Disease-Predicti…</a> |
+| Go | 2 | █▏ | 16 | #40 <a href="https://github.com/eslam-allam/spring-initializer-go">eslam-allam/spring-initializer-go</a> |
+| AGS Script | 1 | ▌ | 2.1k | #3 <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist">walidshaari/Certified-Kubernetes-Securi…</a> |
+| Objective-C | 1 | ▌ | 57 | #15 <a href="https://github.com/ExTBH/JodelEmproved">ExTBH/JodelEmproved</a> |
+| Solidity | 1 | ▌ | 22 | #27 <a href="https://github.com/nomanhaq/ReadingMaterial">nomanhaq/ReadingMaterial</a> |
+| Perl | 1 | ▌ | 16 | #33 <a href="https://github.com/sayedather/bootimg_tools">sayedather/bootimg&#95;tools</a> |
+| Dockerfile | 1 | ▌ | 10 | #44 <a href="https://github.com/AliYusuf95/manager.io">AliYusuf95/manager.io</a> |
+| Lua | 1 | ▌ | 4 | #71 <a href="https://github.com/Ali-Ysf/Cinema">Ali-Ysf/Cinema</a> |
+| CSS | 1 | ▌ | 3 | #90 <a href="https://github.com/almoamendev/MDC">almoamendev/MDC</a> |
+| EJS | 1 | ▌ | 3 | #92 <a href="https://github.com/AndomiXD/CareVet-Project">AndomiXD/CareVet-Project</a> |
+| HCL | 1 | ▌ | 3 | #77 <a href="https://github.com/imohd23/Terraws-script">imohd23/Terraws-script</a> |
+| Pug | 1 | ▌ | 3 | #81 <a href="https://github.com/almatri/almatri.github.io">almatri/almatri.github.io</a> |
+| Rust | 1 | ▌ | 3 | #82 <a href="https://github.com/amali01/herdr-pacer">amali01/herdr-pacer</a> |
+| Svelte | 1 | ▌ | 3 | #83 <a href="https://github.com/khalildevo/Svelte-Slider">khalildevo/Svelte-Slider</a> |
+| TypeScript | 1 | ▌ | 3 | #93 <a href="https://github.com/bahrain-uob/nova-hologram">bahrain-uob/nova-hologram</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +776,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇰🇼 <a href="./kuwait.md">Kuwait</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./bahamas.md">← 🇧🇸 Bahamas</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./bangladesh.md">🇧🇩 Bangladesh →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

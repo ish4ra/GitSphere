@@ -4,19 +4,22 @@
 
 # 🇷🇴 Romania
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-<sub><a href="../romania.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/romania.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../romania.md">⭐<br>Repositories<br><sub>🟢 100</sub></a> | <a href="../developers/romania.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟡 150</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **150** | 26 Nov 2026 | <a href="../../data/contributors/RO.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **150** | 168k | 26 Nov 2026 | <a href="../../data/contributors/RO.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/eliandoran"><img src="https://avatars.githubusercontent.com/u/21236836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliandoran"><b>Elian Doran</b></a><br><sub>&#64;eliandoran · 177 followers</sub></td>
 <td align="right"><b>16,468</b></td>
 <td align="right">15,375</td>
@@ -33,7 +36,7 @@
 <td align="right">23</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0-vortex"><b>TED Vortex (Teodor-Eugen Duțulescu)</b></a><br><sub>&#64;0-vortex · 381 followers</sub></td>
 <td align="right"><b>16,181</b></td>
 <td align="right">16,139</td>
@@ -42,7 +45,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/victorrentea"><img src="https://avatars.githubusercontent.com/u/12481094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victorrentea"><b>Victor Rentea</b></a><br><sub>&#64;victorrentea · 1,515 followers</sub></td>
 <td align="right"><b>13,308</b></td>
 <td align="right">13,074</td>
@@ -923,458 +926,124 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/ubogdan"><img src="https://avatars.githubusercontent.com/u/4992696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ubogdan"><b>Bogdan Ungureanu</b></a><br><sub>&#64;ubogdan · 122 followers</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">19</td>
-<td align="right">3</td>
-<td align="right">13</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/CristiFati"><img src="https://avatars.githubusercontent.com/u/29705787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CristiFati"><b>Cristi Fati</b></a><br><sub>&#64;CristiFati · 32 followers</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">48</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/valinet"><img src="https://avatars.githubusercontent.com/u/6503598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valinet"><b>Valentin Radu</b></a><br><sub>&#64;valinet · 1,677 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">41</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/armync"><img src="https://avatars.githubusercontent.com/u/16375271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armync"><b>armync</b></a><br><sub>&#64;armync · 49 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">40</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">11</td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/teodutu"><img src="https://avatars.githubusercontent.com/u/19818392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teodutu"><b>Teodor Dutu</b></a><br><sub>&#64;teodutu · 97 followers</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">3</td>
-<td align="right">3</td>
-<td align="right">30</td>
-<td align="right">12</td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/cubedro"><img src="https://avatars.githubusercontent.com/u/6094026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cubedro"><b>Marian OANCΞA</b></a><br><sub>&#64;cubedro · 515 followers</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">45</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/corsicanu"><img src="https://avatars.githubusercontent.com/u/6254131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corsicanu"><b>Razvan</b></a><br><sub>&#64;corsicanu · 275 followers</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">41</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/adavidoaiei"><img src="https://avatars.githubusercontent.com/u/69617328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adavidoaiei"><b>Adavidoaiei Dumitru-Cornel</b></a><br><sub>&#64;adavidoaiei · 57 followers</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">38</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/adragomir"><img src="https://avatars.githubusercontent.com/u/3326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adragomir"><b>Andrei Dragomir</b></a><br><sub>&#64;adragomir · 115 followers</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">37</td>
-<td align="right">1</td>
-<td align="right">2</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/cristianbote"><img src="https://avatars.githubusercontent.com/u/3405161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristianbote"><b>Cristian Bote</b></a><br><sub>&#64;cristianbote · 413 followers</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">35</td>
-<td align="right">10</td>
-<td align="right">2</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/mariasfiraiala"><img src="https://avatars.githubusercontent.com/u/94474066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariasfiraiala"><b>Maria Sfiraiala</b></a><br><sub>&#64;mariasfiraiala · 117 followers</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">25</td>
-<td align="right">9</td>
-<td align="right">7</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/vladbabii"><img src="https://avatars.githubusercontent.com/u/4667916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladbabii"><b>Vlad Babii</b></a><br><sub>&#64;vladbabii · 25 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">36</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/AringoldX"><img src="https://avatars.githubusercontent.com/u/15697781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AringoldX"><b>Aringold</b></a><br><sub>&#64;AringoldX · 1,474 followers</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">34</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/dmitoiu"><img src="https://avatars.githubusercontent.com/u/40803897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmitoiu"><b>Darie-Dragoș Mitoiu</b></a><br><sub>&#64;dmitoiu · 271 followers</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">34</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/daniatitienei"><img src="https://avatars.githubusercontent.com/u/62098466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daniatitienei"><b>Daniel Atitienei</b></a><br><sub>&#64;daniatitienei · 137 followers</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">34</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/vstamate"><img src="https://avatars.githubusercontent.com/u/43499753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vstamate"><b>vstamate</b></a><br><sub>&#64;vstamate · 111 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">28</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/JustBeYou"><img src="https://avatars.githubusercontent.com/u/10727813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JustBeYou"><b>Mihail Feraru</b></a><br><sub>&#64;JustBeYou · 119 followers</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">32</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/ionuttbara"><img src="https://avatars.githubusercontent.com/u/76656855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ionuttbara"><b>Ionuț Bara</b></a><br><sub>&#64;ionuttbara · 421 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">2</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/alessioalex"><img src="https://avatars.githubusercontent.com/u/332898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alessioalex"><b>Alexandru Vlăduţu</b></a><br><sub>&#64;alessioalex · 252 followers</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">12</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/florinrm"><img src="https://avatars.githubusercontent.com/u/12157537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florinrm"><b>Florin Mihalache</b></a><br><sub>&#64;florinrm · 102 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">23</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">121</td>
-<td><a href="https://github.com/tvlad1234"><img src="https://avatars.githubusercontent.com/u/60291077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tvlad1234"><b>Vlad Tomoiagă</b></a><br><sub>&#64;tvlad1234 · 103 followers</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">18</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">122</td>
-<td><a href="https://github.com/mihai-vlc"><img src="https://avatars.githubusercontent.com/u/3531898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mihai-vlc"><b>Mihai Vilcu</b></a><br><sub>&#64;mihai-vlc · 107 followers</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">20</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/dapetcu21"><img src="https://avatars.githubusercontent.com/u/428060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dapetcu21"><b>Marius Petcu</b></a><br><sub>&#64;dapetcu21 · 117 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">12</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">5</td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/c-Viorel"><img src="https://avatars.githubusercontent.com/u/7532336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c-Viorel"><b>Cornel Viorel</b></a><br><sub>&#64;c-Viorel · 34 followers</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">3</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/Fineas"><img src="https://avatars.githubusercontent.com/u/9286000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fineas"><b>FeDEX</b></a><br><sub>&#64;Fineas · 115 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">2</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/rolisz"><img src="https://avatars.githubusercontent.com/u/426313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rolisz"><b>Roland Szabo</b></a><br><sub>&#64;rolisz · 99 followers</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">5</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">127</td>
-<td><a href="https://github.com/SasLuca"><img src="https://avatars.githubusercontent.com/u/15983269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SasLuca"><b>Luca Sas</b></a><br><sub>&#64;SasLuca · 221 followers</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">6</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/StefanSelfTaught"><img src="https://avatars.githubusercontent.com/u/43994418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StefanSelfTaught"><b>Stefan</b></a><br><sub>&#64;StefanSelfTaught · 156 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">9</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">129</td>
-<td><a href="https://github.com/kTz1"><img src="https://avatars.githubusercontent.com/u/22028930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kTz1"><b>Simon Catalin</b></a><br><sub>&#64;kTz1 · 175 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">7</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">130</td>
-<td><a href="https://github.com/monojack"><img src="https://avatars.githubusercontent.com/u/17082761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monojack"><b>Ionut Achim</b></a><br><sub>&#64;monojack · 26 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">6</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/alinradut"><img src="https://avatars.githubusercontent.com/u/380846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alinradut"><b>alinradut</b></a><br><sub>&#64;alinradut · 97 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">1</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">132</td>
-<td><a href="https://github.com/andreinitescu"><img src="https://avatars.githubusercontent.com/u/743918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreinitescu"><b>Andrei Nitescu</b></a><br><sub>&#64;andreinitescu · 110 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">133</td>
-<td><a href="https://github.com/ihrapsa"><img src="https://avatars.githubusercontent.com/u/40600040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ihrapsa"><b>Iona Hrapșa</b></a><br><sub>&#64;ihrapsa · 34 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">4</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">134</td>
-<td><a href="https://github.com/bytao7mao"><img src="https://avatars.githubusercontent.com/u/28831190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bytao7mao"><b>Marius Nicolae</b></a><br><sub>&#64;bytao7mao · 183 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">135</td>
-<td><a href="https://github.com/dragostis"><img src="https://avatars.githubusercontent.com/u/4136413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dragostis"><b>Dragoș Tiselice</b></a><br><sub>&#64;dragostis · 193 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">3</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">136</td>
-<td><a href="https://github.com/cristijora"><img src="https://avatars.githubusercontent.com/u/15955045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristijora"><b>Cristi Jora</b></a><br><sub>&#64;cristijora · 670 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">137</td>
-<td><a href="https://github.com/nomemory"><img src="https://avatars.githubusercontent.com/u/1010477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nomemory"><b>Andrei Ciobanu</b></a><br><sub>&#64;nomemory · 503 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">138</td>
-<td><a href="https://github.com/avenirer"><img src="https://avatars.githubusercontent.com/u/3034772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avenirer"><b>Adrian Voicu</b></a><br><sub>&#64;avenirer · 179 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">139</td>
-<td><a href="https://github.com/igstan"><img src="https://avatars.githubusercontent.com/u/49002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igstan"><b>Ionuț G. Stan</b></a><br><sub>&#64;igstan · 210 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">2</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">140</td>
-<td><a href="https://github.com/marqbeniamin"><img src="https://avatars.githubusercontent.com/u/4600172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marqbeniamin"><b>Beniamin Marcu</b></a><br><sub>&#64;marqbeniamin · 208 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">141</td>
-<td><a href="https://github.com/stefanneculai"><img src="https://avatars.githubusercontent.com/u/637004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanneculai"><b>Stefan Neculai</b></a><br><sub>&#64;stefanneculai · 106 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">142</td>
-<td><a href="https://github.com/lazarnarcis"><img src="https://avatars.githubusercontent.com/u/82839799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazarnarcis"><b>Narcis Lazăr</b></a><br><sub>&#64;lazarnarcis · 609 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">143</td>
-<td><a href="https://github.com/badu"><img src="https://avatars.githubusercontent.com/u/639370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badu"><b>Bogdan Dinu</b></a><br><sub>&#64;badu · 188 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">144</td>
-<td><a href="https://github.com/hetmann"><img src="https://avatars.githubusercontent.com/u/3584560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hetmann"><b>Hetmann W. Iohan</b></a><br><sub>&#64;hetmann · 196 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">145</td>
-<td><a href="https://github.com/RobertLucian"><img src="https://avatars.githubusercontent.com/u/26958764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobertLucian"><b>Robert Lucian Chiriac</b></a><br><sub>&#64;RobertLucian · 123 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">146</td>
-<td><a href="https://github.com/arturgrigor"><img src="https://avatars.githubusercontent.com/u/579087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arturgrigor"><b>Artur Grigor</b></a><br><sub>&#64;arturgrigor · 103 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">147</td>
-<td><a href="https://github.com/celtare21"><img src="https://avatars.githubusercontent.com/u/29823626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/celtare21"><b>Kuran Kaname</b></a><br><sub>&#64;celtare21 · 107 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">148</td>
-<td><a href="https://github.com/Therzok"><img src="https://avatars.githubusercontent.com/u/109974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Therzok"><b>Marius Ungureanu</b></a><br><sub>&#64;Therzok · 190 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">149</td>
-<td><a href="https://github.com/kscanne"><img src="https://avatars.githubusercontent.com/u/407115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kscanne"><b>Kevin Scannell</b></a><br><sub>&#64;kscanne · 203 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">150</td>
-<td><a href="https://github.com/macostea"><img src="https://avatars.githubusercontent.com/u/3407863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macostea"><b>Mihai Costea</b></a><br><sub>&#64;macostea · 19 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–150
+
+<details>
+<summary><b>Ranks 101–150</b></summary>
+
+| # | Developer | Contributions | Commits | PRs | Reviews | Issues |
+| --: | :-- | --: | --: | --: | --: | --: |
+| 101 | [Bogdan Ungureanu](https://github.com/ubogdan) <sub>&#64;ubogdan</sub> | **63** | 19 | 3 | 13 | 0 |
+| 102 | [Cristi Fati](https://github.com/CristiFati) <sub>&#64;CristiFati</sub> | **58** | 48 | 1 | 0 | 4 |
+| 103 | [Valentin Radu](https://github.com/valinet) <sub>&#64;valinet</sub> | **57** | 41 | 1 | 0 | 6 |
+| 104 | [armync](https://github.com/armync) <sub>&#64;armync</sub> | **57** | 40 | 2 | 0 | 11 |
+| 105 | [Teodor Dutu](https://github.com/teodutu) <sub>&#64;teodutu</sub> | **49** | 3 | 3 | 30 | 12 |
+| 106 | [Marian OANCΞA](https://github.com/cubedro) <sub>&#64;cubedro</sub> | **48** | 45 | 3 | 0 | 0 |
+| 107 | [Razvan](https://github.com/corsicanu) <sub>&#64;corsicanu</sub> | **48** | 41 | 1 | 0 | 0 |
+| 108 | [Adavidoaiei Dumitru-Cornel](https://github.com/adavidoaiei) <sub>&#64;adavidoaiei</sub> | **48** | 38 | 0 | 0 | 1 |
+| 109 | [Andrei Dragomir](https://github.com/adragomir) <sub>&#64;adragomir</sub> | **48** | 37 | 1 | 2 | 4 |
+| 110 | [Cristian Bote](https://github.com/cristianbote) <sub>&#64;cristianbote</sub> | **48** | 35 | 10 | 2 | 1 |
+| 111 | [Maria Sfiraiala](https://github.com/mariasfiraiala) <sub>&#64;mariasfiraiala</sub> | **48** | 25 | 9 | 7 | 1 |
+| 112 | [Vlad Babii](https://github.com/vladbabii) <sub>&#64;vladbabii</sub> | **39** | 36 | 0 | 0 | 0 |
+| 113 | [Aringold](https://github.com/AringoldX) <sub>&#64;AringoldX</sub> | **35** | 34 | 0 | 0 | 0 |
+| 114 | [Darie-Dragoș Mitoiu](https://github.com/dmitoiu) <sub>&#64;dmitoiu</sub> | **35** | 34 | 0 | 0 | 0 |
+| 115 | [Daniel Atitienei](https://github.com/daniatitienei) <sub>&#64;daniatitienei</sub> | **35** | 34 | 0 | 0 | 0 |
+| 116 | [vstamate](https://github.com/vstamate) <sub>&#64;vstamate</sub> | **34** | 28 | 2 | 0 | 1 |
+| 117 | [Mihail Feraru](https://github.com/JustBeYou) <sub>&#64;JustBeYou</sub> | **33** | 32 | 0 | 0 | 0 |
+| 118 | [Ionuț Bara](https://github.com/ionuttbara) <sub>&#64;ionuttbara</sub> | **31** | 5 | 0 | 2 | 6 |
+| 119 | [Alexandru Vlăduţu](https://github.com/alessioalex) <sub>&#64;alessioalex</sub> | **28** | 12 | 3 | 0 | 3 |
+| 120 | [Florin Mihalache](https://github.com/florinrm) <sub>&#64;florinrm</sub> | **27** | 23 | 2 | 0 | 0 |
+| 121 | [Vlad Tomoiagă](https://github.com/tvlad1234) <sub>&#64;tvlad1234</sub> | **26** | 18 | 1 | 0 | 0 |
+| 122 | [Mihai Vilcu](https://github.com/mihai-vlc) <sub>&#64;mihai-vlc</sub> | **23** | 20 | 0 | 0 | 1 |
+| 123 | [Marius Petcu](https://github.com/dapetcu21) <sub>&#64;dapetcu21</sub> | **22** | 12 | 1 | 0 | 5 |
+| 124 | [Cornel Viorel](https://github.com/c-Viorel) <sub>&#64;c-Viorel</sub> | **21** | 3 | 7 | 0 | 0 |
+| 125 | [FeDEX](https://github.com/Fineas) <sub>&#64;Fineas</sub> | **16** | 2 | 2 | 0 | 2 |
+| 126 | [Roland Szabo](https://github.com/rolisz) <sub>&#64;rolisz</sub> | **15** | 5 | 2 | 0 | 2 |
+| 127 | [Luca Sas](https://github.com/SasLuca) <sub>&#64;SasLuca</sub> | **13** | 6 | 2 | 0 | 0 |
+| 128 | [Stefan](https://github.com/StefanSelfTaught) <sub>&#64;StefanSelfTaught</sub> | **12** | 9 | 2 | 0 | 0 |
+| 129 | [Simon Catalin](https://github.com/kTz1) <sub>&#64;kTz1</sub> | **12** | 7 | 3 | 0 | 0 |
+| 130 | [Ionut Achim](https://github.com/monojack) <sub>&#64;monojack</sub> | **11** | 6 | 4 | 0 | 0 |
+| 131 | [alinradut](https://github.com/alinradut) <sub>&#64;alinradut</sub> | **10** | 1 | 2 | 0 | 2 |
+| 132 | [Andrei Nitescu](https://github.com/andreinitescu) <sub>&#64;andreinitescu</sub> | **9** | 3 | 0 | 0 | 0 |
+| 133 | [Iona Hrapșa](https://github.com/ihrapsa) <sub>&#64;ihrapsa</sub> | **8** | 4 | 1 | 0 | 1 |
+| 134 | [Marius Nicolae](https://github.com/bytao7mao) <sub>&#64;bytao7mao</sub> | **8** | 3 | 0 | 0 | 0 |
+| 135 | [Dragoș Tiselice](https://github.com/dragostis) <sub>&#64;dragostis</sub> | **7** | 3 | 3 | 0 | 0 |
+| 136 | [Cristi Jora](https://github.com/cristijora) <sub>&#64;cristijora</sub> | **6** | 3 | 3 | 0 | 0 |
+| 137 | [Andrei Ciobanu](https://github.com/nomemory) <sub>&#64;nomemory</sub> | **6** | 3 | 0 | 1 | 0 |
+| 138 | [Adrian Voicu](https://github.com/avenirer) <sub>&#64;avenirer</sub> | **5** | 3 | 0 | 0 | 0 |
+| 139 | [Ionuț G. Stan](https://github.com/igstan) <sub>&#64;igstan</sub> | **5** | 2 | 1 | 0 | 1 |
+| 140 | [Beniamin Marcu](https://github.com/marqbeniamin) <sub>&#64;marqbeniamin</sub> | **4** | 4 | 0 | 0 | 0 |
+| 141 | [Stefan Neculai](https://github.com/stefanneculai) <sub>&#64;stefanneculai</sub> | **4** | 2 | 0 | 0 | 0 |
+| 142 | [Narcis Lazăr](https://github.com/lazarnarcis) <sub>&#64;lazarnarcis</sub> | **3** | 3 | 0 | 0 | 0 |
+| 143 | [Bogdan Dinu](https://github.com/badu) <sub>&#64;badu</sub> | **3** | 2 | 0 | 0 | 0 |
+| 144 | [Hetmann W. Iohan](https://github.com/hetmann) <sub>&#64;hetmann</sub> | **3** | 0 | 0 | 0 | 0 |
+| 145 | [Robert Lucian Chiriac](https://github.com/RobertLucian) <sub>&#64;RobertLucian</sub> | **3** | 0 | 0 | 0 | 1 |
+| 146 | [Artur Grigor](https://github.com/arturgrigor) <sub>&#64;arturgrigor</sub> | **3** | 0 | 3 | 0 | 0 |
+| 147 | [Kuran Kaname](https://github.com/celtare21) <sub>&#64;celtare21</sub> | **2** | 1 | 0 | 0 | 0 |
+| 148 | [Marius Ungureanu](https://github.com/Therzok) <sub>&#64;Therzok</sub> | **2** | 0 | 0 | 0 | 1 |
+| 149 | [Kevin Scannell](https://github.com/kscanne) <sub>&#64;kscanne</sub> | **1** | 1 | 0 | 0 | 0 |
+| 150 | [Mihai Costea](https://github.com/macostea) <sub>&#64;macostea</sub> | **1** | 0 | 1 | 0 | 0 |
+
+</details>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Horațiu Mlendea](https://github.com/hmlendea) <sub>&#64;hmlendea</sub> | **2,786** | #4 |
+| 🥈 | [Dorin Hongu](https://github.com/dhongu) <sub>&#64;dhongu</sub> | **2,707** | #5 |
+| 🥉 | [Cristian Crețu](https://github.com/cristicretu) <sub>&#64;cristicretu</sub> | **1,051** | #15 |
+| 4 | [Daniel Luca](https://github.com/cleanunicorn) <sub>&#64;cleanunicorn</sub> | **957** | #9 |
+| 5 | [Daniel Gafni](https://github.com/danielgafni) <sub>&#64;danielgafni</sub> | **942** | #19 |
+| 6 | [Popa Marius Adrian](https://github.com/mariuz) <sub>&#64;mariuz</sub> | **661** | #6 |
+| 7 | [Radu Ioan Fericean](https://github.com/rif) <sub>&#64;rif</sub> | **597** | #13 |
+| 8 | [Adrian Marin](https://github.com/adrianthedev) <sub>&#64;adrianthedev</sub> | **588** | #22 |
+| 9 | [Elian Doran](https://github.com/eliandoran) <sub>&#64;eliandoran</sub> | **507** | #1 |
+| 10 | [Paul Nechifor](https://github.com/paul-nechifor) <sub>&#64;paul-nechifor</sub> | **471** | #16 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Radu Ioan Fericean](https://github.com/rif) <sub>&#64;rif</sub> | **1,136** | #13 |
+| 🥈 | [Paul Nechifor](https://github.com/paul-nechifor) <sub>&#64;paul-nechifor</sub> | **816** | #16 |
+| 🥉 | [Elian Doran](https://github.com/eliandoran) <sub>&#64;eliandoran</sub> | **504** | #1 |
+| 4 | [Vlad Frangu](https://github.com/vladfrangu) <sub>&#64;vladfrangu</sub> | **400** | #44 |
+| 5 | [Vlad Stan](https://github.com/motorina0) <sub>&#64;motorina0</sub> | **398** | #20 |
+| 6 | [Rüdiger Klaehn](https://github.com/rklaehn) <sub>&#64;rklaehn</sub> | **180** | #24 |
+| 7 | [Razvan Deaconescu](https://github.com/razvand) <sub>&#64;razvand</sub> | **156** | #58 |
+| 8 | [Alexandru Radovici](https://github.com/alexandruradovici) <sub>&#64;alexandruradovici</sub> | **144** | #55 |
+| 9 | [vycdev](https://github.com/vycdev) <sub>&#64;vycdev</sub> | **138** | #11 |
+| 10 | [Laurențiu Nicola](https://github.com/lnicola) <sub>&#64;lnicola</sub> | **112** | #33 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Boga Sebastian Nicolae](https://github.com/sebiboga) <sub>&#64;sebiboga</sub> | **1,191** | #10 |
+| 🥈 | [Dorin Hongu](https://github.com/dhongu) <sub>&#64;dhongu</sub> | **536** | #5 |
+| 🥉 | [Daniel Luca](https://github.com/cleanunicorn) <sub>&#64;cleanunicorn</sub> | **441** | #9 |
+| 4 | [Radu Marias](https://github.com/radumarias) <sub>&#64;radumarias</sub> | **422** | #31 |
+| 5 | [Radu Ioan Fericean](https://github.com/rif) <sub>&#64;rif</sub> | **356** | #13 |
+| 6 | [Andrei Ignat](https://github.com/ignatandrei) <sub>&#64;ignatandrei</sub> | **179** | #29 |
+| 7 | [Daniel Gafni](https://github.com/danielgafni) <sub>&#64;danielgafni</sub> | **160** | #19 |
+| 8 | [David Saltares](https://github.com/dsaltares) <sub>&#64;dsaltares</sub> | **135** | #37 |
+| 9 | [vycdev](https://github.com/vycdev) <sub>&#64;vycdev</sub> | **116** | #11 |
+| 10 | [Victor Rentea](https://github.com/victorrentea) <sub>&#64;victorrentea</sub> | **104** | #3 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -1388,7 +1057,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Europe:</b> 🇧🇾 <a href="./belarus.md">Belarus</a> · 🇧🇬 <a href="./bulgaria.md">Bulgaria</a> · 🇨🇿 <a href="./czechia.md">Czechia</a> · 🇭🇺 <a href="./hungary.md">Hungary</a> · 🇲🇩 <a href="./moldova.md">Moldova</a> · 🇵🇱 <a href="./poland.md">Poland</a> · 🇷🇺 <a href="./russia.md">Russia</a> · 🇸🇰 <a href="./slovakia.md">Slovakia</a> · 🇺🇦 <a href="./ukraine.md">Ukraine</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./reunion.md">← 🇷🇪 Réunion</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./russia.md">🇷🇺 Russia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

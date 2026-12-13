@@ -4,39 +4,42 @@
 
 # 🇷🇺 Russia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/russia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/russia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/russia.md">👥<br>Developers<br><sub>🟡 1,000</sub></a> | <a href="./contributors/russia.md">🔥<br>Contributors<br><sub>🟡 137</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 12 Dec 2026 | <a href="../data/RU.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 380k | Python | 12 Dec 2026 | <a href="../data/RU.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/ValdikSS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ValdikSS/GoodbyeDPI"><b>ValdikSS/GoodbyeDPI</b></a><br><sub>GoodbyeDPI — Deep Packet Inspection circumvention utility (for Windows)</sub></td>
 <td align="right"><b>28,920</b></td>
 <td align="right">2,277</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/stascorp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stascorp/rdpwrap"><b>stascorp/rdpwrap</b></a><br><sub>RDP Wrapper Library</sub></td>
 <td align="right"><b>17,065</b></td>
 <td align="right">4,072</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/T8RIN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/T8RIN/ImageToolbox"><b>T8RIN/ImageToolbox</b></a><br><sub>🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools lik…</sub></td>
 <td align="right"><b>16,057</b></td>
 <td align="right">713</td>
@@ -724,6 +727,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by Python (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 15 | ████████ | 43k | #5 <a href="https://github.com/yandex/gixy">yandex/gixy</a> |
+| C | 11 | █████▉ | 65k | #1 <a href="https://github.com/ValdikSS/GoodbyeDPI">ValdikSS/GoodbyeDPI</a> |
+| JavaScript | 10 | █████▍ | 38k | #6 <a href="https://github.com/lorien/awesome-web-scraping">lorien/awesome-web-scraping</a> |
+| Go | 10 | █████▍ | 37k | #13 <a href="https://github.com/foxcpp/maddy">foxcpp/maddy</a> |
+| C++ | 10 | █████▍ | 24k | #34 <a href="https://github.com/yandex/perforator">yandex/perforator</a> |
+| No language detected | 7 | ███▊ | 20k | #15 <a href="https://github.com/diimdeep/awesome-split-keyboards">diimdeep/awesome-split-keyboards</a> |
+| Java | 6 | ███▎ | 14k | #48 <a href="https://github.com/yeriomin/YalpStore">yeriomin/YalpStore</a> |
+| Jupyter Notebook | 5 | ██▋ | 26k | #4 <a href="https://github.com/yandexdataschool/nlp_course">yandexdataschool/nlp&#95;course</a> |
+| TypeScript | 4 | ██▏ | 21k | #7 <a href="https://github.com/ilyhalight/voice-over-translation">ilyhalight/voice-over-translation</a> |
+| PHP | 4 | ██▏ | 13k | #19 <a href="https://github.com/antonkomarev/github-profile-views-counter">antonkomarev/github-profile-views-count…</a> |
+| Pascal | 2 | █▏ | 19k | #2 <a href="https://github.com/stascorp/rdpwrap">stascorp/rdpwrap</a> |
+| Kotlin | 2 | █▏ | 18k | #3 <a href="https://github.com/T8RIN/ImageToolbox">T8RIN/ImageToolbox</a> |
+| Objective-C | 2 | █▏ | 4.6k | #40 <a href="https://github.com/kolyvan/kxmovie">kolyvan/kxmovie</a> |
+| HTML | 2 | █▏ | 3.8k | #79 <a href="https://github.com/rekryt/iplist">rekryt/iplist</a> |
+| Swift | 1 | ▌ | 6.4k | #11 <a href="https://github.com/grishka/NearDrop">grishka/NearDrop</a> |
+| Batchfile | 1 | ▌ | 6.2k | #12 <a href="https://github.com/enhorse/java-interview">enhorse/java-interview</a> |
+| Vue | 1 | ▌ | 5.1k | #18 <a href="https://github.com/tlbootcamp/tlroadmap">tlbootcamp/tlroadmap</a> |
+| C# | 1 | ▌ | 3.4k | #36 <a href="https://github.com/AlexanderPro/SmartSystemMenu">AlexanderPro/SmartSystemMenu</a> |
+| Shell | 1 | ▌ | 2.4k | #52 <a href="https://github.com/StressOzz/Zapret-Manager">StressOzz/Zapret-Manager</a> |
+| TSQL | 1 | ▌ | 2.4k | #55 <a href="https://github.com/ktaranov/sqlserver-kit">ktaranov/sqlserver-kit</a> |
+| Lua | 1 | ▌ | 2.1k | #72 <a href="https://github.com/mpeterv/luacheck">mpeterv/luacheck</a> |
+| Verilog | 1 | ▌ | 2.0k | #74 <a href="https://github.com/pConst/basic_verilog">pConst/basic&#95;verilog</a> |
+| Astro | 1 | ▌ | 1.8k | #90 <a href="https://github.com/mishamyrt/Lilex">mishamyrt/Lilex</a> |
+| Ruby | 1 | ▌ | 1.8k | #95 <a href="https://github.com/strongself/Generamba">strongself/Generamba</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +773,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Europe:</b> 🇧🇾 <a href="./belarus.md">Belarus</a> · 🇧🇬 <a href="./bulgaria.md">Bulgaria</a> · 🇨🇿 <a href="./czechia.md">Czechia</a> · 🇭🇺 <a href="./hungary.md">Hungary</a> · 🇲🇩 <a href="./moldova.md">Moldova</a> · 🇵🇱 <a href="./poland.md">Poland</a> · 🇷🇴 <a href="./romania.md">Romania</a> · 🇸🇰 <a href="./slovakia.md">Slovakia</a> · 🇺🇦 <a href="./ukraine.md">Ukraine</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./romania.md">← 🇷🇴 Romania</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./rwanda.md">🇷🇼 Rwanda →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

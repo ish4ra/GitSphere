@@ -4,19 +4,22 @@
 
 # 🇳🇷 Nauru
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><a href="../nauru.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/nauru.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../nauru.md">⭐<br>Repositories<br><sub>🟡 14</sub></a> | <a href="../developers/nauru.md">👥<br>Developers<br><sub>🟢 15</sub></a> | 🔥<br><b>Contributors</b><br><sub>🟢 4</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **4** | 08 Dec 2026 | <a href="../../data/contributors/NR.json">JSON</a> |
+| Status | Contributors | Total contributions | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **4** | 194 | 08 Dec 2026 | <a href="../../data/contributors/NR.json">JSON</a> |
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +27,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/ensonfun"><img src="https://avatars.githubusercontent.com/u/2123100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ensonfun"><b>ensonfun</b></a><br><sub>&#64;ensonfun · 1 followers</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">177</td>
@@ -33,7 +36,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/I3lackExo"><img src="https://avatars.githubusercontent.com/u/93016443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/I3lackExo"><b>I3lackExo.</b></a><br><sub>&#64;I3lackExo · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
@@ -42,7 +45,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Melonbwead"><img src="https://avatars.githubusercontent.com/u/1523107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Melonbwead"><b>Melon</b></a><br><sub>&#64;Melonbwead · 115 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -62,6 +65,26 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [ensonfun](https://github.com/ensonfun) <sub>&#64;ensonfun</sub> | **6** | #1 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Melon](https://github.com/Melonbwead) <sub>&#64;Melonbwead</sub> | **2** | #3 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -74,7 +97,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇬🇺 <a href="./guam.md">Guam</a> · 🇰🇮 <a href="./kiribati.md">Kiribati</a> · 🇲🇭 <a href="./marshall-islands.md">Marshall Islands</a> · 🇫🇲 <a href="./micronesia.md">Micronesia</a> · 🇲🇵 <a href="./northern-mariana-islands.md">Northern Mariana Islands</a> · 🇵🇼 <a href="./palau.md">Palau</a> · 🇺🇲 <a href="./u-s-outlying-islands.md">U.S. Outlying Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./namibia.md">← 🇳🇦 Namibia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./nepal.md">🇳🇵 Nepal →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

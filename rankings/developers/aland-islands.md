@@ -4,39 +4,42 @@
 
 # 🇦🇽 Åland Islands
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><a href="../aland-islands.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/aland-islands.md">Top Contributors</a></sub>
+| <a href="../aland-islands.md">⭐<br>Repositories<br><sub>🟡 64</sub></a> | 👥<br><b>Developers</b><br><sub>🟡 136</sub> | <a href="../contributors/aland-islands.md">🔥<br>Contributors<br><sub>🟡 56</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **136** | 06 Dec 2026 | <a href="../../data/developers/AX.json">JSON</a> |
+| Status | Developers | Total followers | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **136** | 1.3k | 06 Dec 2026 | <a href="../../data/developers/AX.json">JSON</a> |
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/rahulwagh"><img src="https://avatars.githubusercontent.com/u/6808425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahulwagh"><b>Rahul Wagh</b></a><br><sub>&#64;rahulwagh</sub></td>
 <td align="right"><b>632</b></td>
 <td align="right">65</td>
 <td><sub>Mariehamn, Åland</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/sagarishere"><img src="https://avatars.githubusercontent.com/u/5121817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagarishere"><b>sagarishere</b></a><br><sub>&#64;sagarishere</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">93</td>
 <td><sub>Åland</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Ramona-Ekanayake"><img src="https://avatars.githubusercontent.com/u/120604405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ramona-Ekanayake"><b>Ramona Ekanayake</b></a><br><sub>&#64;Ramona-Ekanayake</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">54</td>
@@ -721,260 +724,70 @@
 <td align="right">3</td>
 <td><sub>Åland Islands</sub></td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/arvinkhanian"><img src="https://avatars.githubusercontent.com/u/89183273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arvinkhanian"><b>Arvin Khanian</b></a><br><sub>&#64;arvinkhanian</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Mariehamn, Åland Islands</sub></td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/LittleJewishGirlprocess"><img src="https://avatars.githubusercontent.com/u/154700779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LittleJewishGirlprocess"><b>LittleJewishGirlprocess</b></a><br><sub>&#64;LittleJewishGirlprocess</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Åland Islands</sub></td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/mmahdikheirkhah"><img src="https://avatars.githubusercontent.com/u/298654351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmahdikheirkhah"><b>Mahdi kheirkhah</b></a><br><sub>&#64;mmahdikheirkhah</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Mariehamn, Åland Islands</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/produceSPROKDEUUUUUVA"><img src="https://avatars.githubusercontent.com/u/154737104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/produceSPROKDEUUUUUVA"><b>produceSPROKDEUUUUUVA</b></a><br><sub>&#64;produceSPROKDEUUUUUVA</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Åland Islands</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/antdou"><img src="https://avatars.githubusercontent.com/u/33546248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antdou"><b>Anthony Doutre</b></a><br><sub>&#64;antdou</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/crowxanavsem"><img src="https://avatars.githubusercontent.com/u/184584496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crowxanavsem"><b>crowxanavsem</b></a><br><sub>&#64;crowxanavsem</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Åland (AX)</sub></td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/eramnak"><img src="https://avatars.githubusercontent.com/u/104916061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eramnak"><b>Martin Andersson</b></a><br><sub>&#64;eramnak</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Åland</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/flundberg81"><img src="https://avatars.githubusercontent.com/u/33448061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flundberg81"><b>Fredrik Lundberg</b></a><br><sub>&#64;flundberg81</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Åland</sub></td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/paf-johanwestling"><img src="https://avatars.githubusercontent.com/u/40225527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paf-johanwestling"><b>Johan Westling</b></a><br><sub>&#64;paf-johanwestling</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/Perham-Student"><img src="https://avatars.githubusercontent.com/u/133686954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Perham-Student"><b>Perham</b></a><br><sub>&#64;Perham-Student</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/rajkum-paf"><img src="https://avatars.githubusercontent.com/u/58844880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rajkum-paf"><b>Rajesh Kumar</b></a><br><sub>&#64;rajkum-paf</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/samlinpaf"><img src="https://avatars.githubusercontent.com/u/40226160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samlinpaf"><b>Samuel Lindblom</b></a><br><sub>&#64;samlinpaf</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/silvervinge"><img src="https://avatars.githubusercontent.com/u/132579598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silvervinge"><b>Petra Olausson</b></a><br><sub>&#64;silvervinge</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Mariehamn, Åland</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/simonblundPAF"><img src="https://avatars.githubusercontent.com/u/61407639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonblundPAF"><b>Simon Blomsterlund</b></a><br><sub>&#64;simonblundPAF</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/SimuLeif"><img src="https://avatars.githubusercontent.com/u/288246650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimuLeif"><b>Leif Hammar</b></a><br><sub>&#64;SimuLeif</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/TheKannabisKannibal"><img src="https://avatars.githubusercontent.com/u/318005507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheKannabisKannibal"><b>ra pun</b></a><br><sub>&#64;TheKannabisKannibal</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Åland</sub></td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/agnwac"><img src="https://avatars.githubusercontent.com/u/56622974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agnwac"><b>Agneta Wackström</b></a><br><sub>&#64;agnwac</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/anna406"><img src="https://avatars.githubusercontent.com/u/94167994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anna406"><b>Anna Ekblom</b></a><br><sub>&#64;anna406</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/CiceronData"><img src="https://avatars.githubusercontent.com/u/250131599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CiceronData"><b>Ciceron Data AB</b></a><br><sub>&#64;CiceronData</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Åland</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/cjansson051082"><img src="https://avatars.githubusercontent.com/u/130730912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjansson051082"><b>Christoffer Jansson</b></a><br><sub>&#64;cjansson051082</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">121</td>
-<td><a href="https://github.com/cmray"><img src="https://avatars.githubusercontent.com/u/24323708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmray"><b>Chris Ray</b></a><br><sub>&#64;cmray</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Åland Islands</sub></td>
-</tr>
-<tr>
-<td align="right">122</td>
-<td><a href="https://github.com/daniel-sedell-paf"><img src="https://avatars.githubusercontent.com/u/97944519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daniel-sedell-paf"><b>Daniel Sedell</b></a><br><sub>&#64;daniel-sedell-paf</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/GritYassine"><img src="https://avatars.githubusercontent.com/u/324364566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GritYassine"><b>Yassine Lafkih</b></a><br><sub>&#64;GritYassine</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Åland</sub></td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/jedi-paf"><img src="https://avatars.githubusercontent.com/u/263371022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jedi-paf"><b>Jedi</b></a><br><sub>&#64;jedi-paf</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/JohannesAaltoPAF"><img src="https://avatars.githubusercontent.com/u/65895597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohannesAaltoPAF"><b>Johannes Aalto</b></a><br><sub>&#64;JohannesAaltoPAF</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/Kjell-Faellman"><img src="https://avatars.githubusercontent.com/u/96773053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kjell-Faellman"><b>Kjell Fällman</b></a><br><sub>&#64;Kjell-Faellman</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Åland</sub></td>
-</tr>
-<tr>
-<td align="right">127</td>
-<td><a href="https://github.com/kodeowork"><img src="https://avatars.githubusercontent.com/u/308724665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kodeowork"><b>Kodeo Work</b></a><br><sub>&#64;kodeowork</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/matand82"><img src="https://avatars.githubusercontent.com/u/44568191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matand82"><b>Mattias Andersson (Paf)</b></a><br><sub>&#64;matand82</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">129</td>
-<td><a href="https://github.com/mattsh-cmd"><img src="https://avatars.githubusercontent.com/u/231882269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattsh-cmd"><b>Matts Häggblom</b></a><br><sub>&#64;mattsh-cmd</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Åland</sub></td>
-</tr>
-<tr>
-<td align="right">130</td>
-<td><a href="https://github.com/mikaelsjolund"><img src="https://avatars.githubusercontent.com/u/6229264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikaelsjolund"><b>Mikael Sjölund</b></a><br><sub>&#64;mikaelsjolund</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/nauticaautomarinheaven-max"><img src="https://avatars.githubusercontent.com/u/293417803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nauticaautomarinheaven-max"><b>Kim Herlin</b></a><br><sub>&#64;nauticaautomarinheaven-max</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Åland</sub></td>
-</tr>
-<tr>
-<td align="right">132</td>
-<td><a href="https://github.com/Peter-Blomqvist"><img src="https://avatars.githubusercontent.com/u/143715109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Peter-Blomqvist"><b>Peter Blomqvist</b></a><br><sub>&#64;Peter-Blomqvist</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">133</td>
-<td><a href="https://github.com/seyedmohammadhosseinmostafavi-dotcom"><img src="https://avatars.githubusercontent.com/u/276920037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seyedmohammadhosseinmostafavi-dotcom"><b>Mohammad Mostafavi</b></a><br><sub>&#64;seyedmohammadhosseinmostafavi-dotcom</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">134</td>
-<td><a href="https://github.com/Snisser"><img src="https://avatars.githubusercontent.com/u/112572979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snisser"><b>William Rosenholm</b></a><br><sub>&#64;Snisser</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Jomala</sub></td>
-</tr>
-<tr>
-<td align="right">135</td>
-<td><a href="https://github.com/suvkum"><img src="https://avatars.githubusercontent.com/u/37368327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suvkum"><b>Suvesh Kumar</b></a><br><sub>&#64;suvkum</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Mariehamn</sub></td>
-</tr>
-<tr>
-<td align="right">136</td>
-<td><a href="https://github.com/TerriToniAX"><img src="https://avatars.githubusercontent.com/u/31062064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TerriToniAX"><b>Toni Brandt</b></a><br><sub>&#64;TerriToniAX</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Åland</sub></td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–136
+
+<details>
+<summary><b>Ranks 101–136</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 101 | [Arvin Khanian](https://github.com/arvinkhanian) <sub>&#64;arvinkhanian</sub> | **0** | 2 | <sub>Mariehamn, Åland Islands</sub> |
+| 102 | [LittleJewishGirlprocess](https://github.com/LittleJewishGirlprocess) <sub>&#64;LittleJewishGirlprocess</sub> | **0** | 2 | <sub>Åland Islands</sub> |
+| 103 | [Mahdi kheirkhah](https://github.com/mmahdikheirkhah) <sub>&#64;mmahdikheirkhah</sub> | **0** | 2 | <sub>Mariehamn, Åland Islands</sub> |
+| 104 | [produceSPROKDEUUUUUVA](https://github.com/produceSPROKDEUUUUUVA) <sub>&#64;produceSPROKDEUUUUUVA</sub> | **0** | 2 | <sub>Åland Islands</sub> |
+| 105 | [Anthony Doutre](https://github.com/antdou) <sub>&#64;antdou</sub> | **0** | 1 | <sub>Mariehamn</sub> |
+| 106 | [crowxanavsem](https://github.com/crowxanavsem) <sub>&#64;crowxanavsem</sub> | **0** | 1 | <sub>Åland (AX)</sub> |
+| 107 | [Martin Andersson](https://github.com/eramnak) <sub>&#64;eramnak</sub> | **0** | 1 | <sub>Åland</sub> |
+| 108 | [Fredrik Lundberg](https://github.com/flundberg81) <sub>&#64;flundberg81</sub> | **0** | 1 | <sub>Åland</sub> |
+| 109 | [Johan Westling](https://github.com/paf-johanwestling) <sub>&#64;paf-johanwestling</sub> | **0** | 1 | <sub>Mariehamn</sub> |
+| 110 | [Perham](https://github.com/Perham-Student) <sub>&#64;Perham-Student</sub> | **0** | 1 | <sub>Mariehamn</sub> |
+| 111 | [Rajesh Kumar](https://github.com/rajkum-paf) <sub>&#64;rajkum-paf</sub> | **0** | 1 | <sub>Mariehamn</sub> |
+| 112 | [Samuel Lindblom](https://github.com/samlinpaf) <sub>&#64;samlinpaf</sub> | **0** | 1 | <sub>Mariehamn</sub> |
+| 113 | [Petra Olausson](https://github.com/silvervinge) <sub>&#64;silvervinge</sub> | **0** | 1 | <sub>Mariehamn, Åland</sub> |
+| 114 | [Simon Blomsterlund](https://github.com/simonblundPAF) <sub>&#64;simonblundPAF</sub> | **0** | 1 | <sub>Mariehamn</sub> |
+| 115 | [Leif Hammar](https://github.com/SimuLeif) <sub>&#64;SimuLeif</sub> | **0** | 1 | <sub>Mariehamn</sub> |
+| 116 | [ra pun](https://github.com/TheKannabisKannibal) <sub>&#64;TheKannabisKannibal</sub> | **0** | 1 | <sub>Åland</sub> |
+| 117 | [Agneta Wackström](https://github.com/agnwac) <sub>&#64;agnwac</sub> | **0** | 0 | <sub>Mariehamn</sub> |
+| 118 | [Anna Ekblom](https://github.com/anna406) <sub>&#64;anna406</sub> | **0** | 0 | <sub>Mariehamn</sub> |
+| 119 | [Ciceron Data AB](https://github.com/CiceronData) <sub>&#64;CiceronData</sub> | **0** | 0 | <sub>Åland</sub> |
+| 120 | [Christoffer Jansson](https://github.com/cjansson051082) <sub>&#64;cjansson051082</sub> | **0** | 0 | <sub>Mariehamn</sub> |
+| 121 | [Chris Ray](https://github.com/cmray) <sub>&#64;cmray</sub> | **0** | 0 | <sub>Åland Islands</sub> |
+| 122 | [Daniel Sedell](https://github.com/daniel-sedell-paf) <sub>&#64;daniel-sedell-paf</sub> | **0** | 0 | <sub>Mariehamn</sub> |
+| 123 | [Yassine Lafkih](https://github.com/GritYassine) <sub>&#64;GritYassine</sub> | **0** | 0 | <sub>Åland</sub> |
+| 124 | [Jedi](https://github.com/jedi-paf) <sub>&#64;jedi-paf</sub> | **0** | 0 | <sub>Mariehamn</sub> |
+| 125 | [Johannes Aalto](https://github.com/JohannesAaltoPAF) <sub>&#64;JohannesAaltoPAF</sub> | **0** | 0 | <sub>Mariehamn</sub> |
+| 126 | [Kjell Fällman](https://github.com/Kjell-Faellman) <sub>&#64;Kjell-Faellman</sub> | **0** | 0 | <sub>Åland</sub> |
+| 127 | [Kodeo Work](https://github.com/kodeowork) <sub>&#64;kodeowork</sub> | **0** | 0 | <sub>Mariehamn</sub> |
+| 128 | [Mattias Andersson (Paf)](https://github.com/matand82) <sub>&#64;matand82</sub> | **0** | 0 | <sub>Mariehamn</sub> |
+| 129 | [Matts Häggblom](https://github.com/mattsh-cmd) <sub>&#64;mattsh-cmd</sub> | **0** | 0 | <sub>Åland</sub> |
+| 130 | [Mikael Sjölund](https://github.com/mikaelsjolund) <sub>&#64;mikaelsjolund</sub> | **0** | 0 | <sub>Mariehamn</sub> |
+| 131 | [Kim Herlin](https://github.com/nauticaautomarinheaven-max) <sub>&#64;nauticaautomarinheaven-max</sub> | **0** | 0 | <sub>Åland</sub> |
+| 132 | [Peter Blomqvist](https://github.com/Peter-Blomqvist) <sub>&#64;Peter-Blomqvist</sub> | **0** | 0 | <sub>Mariehamn</sub> |
+| 133 | [Mohammad Mostafavi](https://github.com/seyedmohammadhosseinmostafavi-dotcom) <sub>&#64;seyedmohammadhosseinmostafavi-dotcom</sub> | **0** | 0 | <sub>Mariehamn</sub> |
+| 134 | [William Rosenholm](https://github.com/Snisser) <sub>&#64;Snisser</sub> | **0** | 0 | <sub>Jomala</sub> |
+| 135 | [Suvesh Kumar](https://github.com/suvkum) <sub>&#64;suvkum</sub> | **0** | 0 | <sub>Mariehamn</sub> |
+| 136 | [Toni Brandt](https://github.com/TerriToniAX) <sub>&#64;TerriToniAX</sub> | **0** | 0 | <sub>Åland</sub> |
+
+</details>
+
+## 📍 By city
+
+<details>
+<summary><b>Top 4 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Mariehamn | 53 | ████████ | #1 <a href="https://github.com/rahulwagh">&#64;rahulwagh</a> |
+| Åland | 47 | ███████▏ | #2 <a href="https://github.com/sagarishere">&#64;sagarishere</a> |
+| Åland (AX) | 4 | ▋ | #86 <a href="https://github.com/akulavitoscaletta">&#64;akulavitoscaletta</a> |
+| Åland Islands (AX) | 4 | ▋ | #88 <a href="https://github.com/enderderedmind">&#64;enderderedmind</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -987,7 +800,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./afghanistan.md">← 🇦🇫 Afghanistan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./albania.md">🇦🇱 Albania →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

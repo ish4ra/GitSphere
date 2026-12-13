@@ -4,39 +4,42 @@
 
 # 🇱🇺 Luxembourg
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/luxembourg.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/luxembourg.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br>Developers<br><sub>🟡 869</sub></a> | <a href="./contributors/luxembourg.md">🔥<br>Contributors<br><sub>🟡 120</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/LU.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟢 Published | **100** | ★ 105k | Python | 10 Dec 2026 | <a href="../data/LU.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/RunaCapital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RunaCapital/awesome-oss-alternatives"><b>RunaCapital/awesome-oss-alternatives</b></a><br><sub>Awesome list of open-source startup alternatives to well-known SaaS products 🚀</sub></td>
 <td align="right"><b>19,954</b></td>
 <td align="right">1,136</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/255kb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/255kb/stack-on-a-budget"><b>255kb/stack-on-a-budget</b></a><br><sub>A collection of services with great free tiers for developers on a budget. Sponsored by Mockoon, the best mock API tool…</sub></td>
 <td align="right"><b>12,503</b></td>
 <td align="right">641</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/jesse"><b>jesse-ai/jesse</b></a><br><sub>An advanced trading bot written in Python</sub></td>
 <td align="right"><b>8,901</b></td>
 <td align="right">1,299</td>
@@ -724,6 +727,41 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>25 languages</b> — led by Python (22 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 22 | ████████ | 37k | #1 <a href="https://github.com/RunaCapital/awesome-oss-alternatives">RunaCapital/awesome-oss-alternatives</a> |
+| No language detected | 9 | ███▎ | 16k | #2 <a href="https://github.com/255kb/stack-on-a-budget">255kb/stack-on-a-budget</a> |
+| Go | 8 | ██▉ | 6.3k | #7 <a href="https://github.com/qdm12/ddns-updater">qdm12/ddns-updater</a> |
+| TypeScript | 7 | ██▌ | 11k | #4 <a href="https://github.com/mockoon/mockoon">mockoon/mockoon</a> |
+| PHP | 7 | ██▌ | 2.7k | #20 <a href="https://github.com/alaouy/YouTube">alaouy/YouTube</a> |
+| Java | 6 | ██▏ | 7.7k | #6 <a href="https://github.com/Vedenin/useful-java-links">Vedenin/useful-java-links</a> |
+| C++ | 5 | █▉ | 2.5k | #14 <a href="https://github.com/kimwalisch/primesieve">kimwalisch/primesieve</a> |
+| JavaScript | 4 | █▌ | 2.0k | #13 <a href="https://github.com/koosoli/ESPHomeDesigner">koosoli/ESPHomeDesigner</a> |
+| C# | 4 | █▌ | 1.9k | #19 <a href="https://github.com/paillave/Etl.Net">paillave/Etl.Net</a> |
+| C | 4 | █▌ | 1.2k | #27 <a href="https://github.com/andreafabrizi/prism">andreafabrizi/prism</a> |
+| HTML | 4 | █▌ | 803 | #60 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
+| Swift | 3 | █▏ | 2.8k | #8 <a href="https://github.com/keepassium/KeePassium">keepassium/KeePassium</a> |
+| Shell | 2 | ▊ | 7.6k | #5 <a href="https://github.com/andreafabrizi/Dropbox-Uploader">andreafabrizi/Dropbox-Uploader</a> |
+| CSS | 2 | ▊ | 1.3k | #17 <a href="https://github.com/morteza/bootstrap-rtl">morteza/bootstrap-rtl</a> |
+| Pascal | 2 | ▊ | 634 | #42 <a href="https://github.com/hgourvest/superobject">hgourvest/superobject</a> |
+| Dockerfile | 2 | ▊ | 515 | #52 <a href="https://github.com/qdm12/godevcontainer">qdm12/godevcontainer</a> |
+| Rust | 1 | ▍ | 1.1k | #15 <a href="https://github.com/kunai-project/kunai">kunai-project/kunai</a> |
+| PowerShell | 1 | ▍ | 593 | #24 <a href="https://github.com/kmkz/Pentesting">kmkz/Pentesting</a> |
+| Elixir | 1 | ▍ | 457 | #29 <a href="https://github.com/lalabuy948/PhoenixAnalytics">lalabuy948/PhoenixAnalytics</a> |
+| Solidity | 1 | ▍ | 269 | #57 <a href="https://github.com/TokenySolutions/T-REX">TokenySolutions/T-REX</a> |
+| Visual Basic .NET | 1 | ▍ | 216 | #74 <a href="https://github.com/SvenGDK/XboxMediaUSB">SvenGDK/XboxMediaUSB</a> |
+| Svelte | 1 | ▍ | 213 | #76 <a href="https://github.com/ticruz38/svelte-sheets">ticruz38/svelte-sheets</a> |
+| Prolog | 1 | ▍ | 211 | #79 <a href="https://github.com/dtonhofer/prolog_notes">dtonhofer/prolog&#95;notes</a> |
+| Scala | 1 | ▍ | 176 | #89 <a href="https://github.com/leobenkel/ZparkIO">leobenkel/ZparkIO</a> |
+| Objective-C | 1 | ▍ | 160 | #98 <a href="https://github.com/kissalexandra/Kayoko">kissalexandra/Kayoko</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +774,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Europe:</b> 🇦🇹 <a href="./austria.md">Austria</a> · 🇧🇪 <a href="./belgium.md">Belgium</a> · 🇫🇷 <a href="./france.md">France</a> · 🇩🇪 <a href="./germany.md">Germany</a> · 🇱🇮 <a href="./liechtenstein.md">Liechtenstein</a> · 🇲🇨 <a href="./monaco.md">Monaco</a> · 🇳🇱 <a href="./netherlands.md">Netherlands</a> · 🇨🇭 <a href="./switzerland.md">Switzerland</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./lithuania.md">← 🇱🇹 Lithuania</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./macao.md">🇲🇴 Macao →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

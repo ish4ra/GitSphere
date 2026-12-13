@@ -4,39 +4,42 @@
 
 # 🇲🇳 Mongolia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/mongolia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/mongolia.md">Top Contributors</a></sub>
+| ⭐<br><b>Repositories</b><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br>Developers<br><sub>🟡 710</sub></a> | <a href="./contributors/mongolia.md">🔥<br>Contributors<br><sub>🟡 116</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MN.json">JSON</a> |
+| Status | Repositories | Total stars | Top language | Oldest verification | Data |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 🟡 Provisional | **100** | ★ 9.4k | TypeScript | 10 Dec 2026 | <a href="../data/MN.json">JSON</a> |
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/open-apps"><b>tortuvshin/open-apps</b></a><br><sub>A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn…</sub></td>
 <td align="right"><b>4,522</b></td>
 <td align="right">884</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/flow-mn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flow-mn/flow"><b>flow-mn/flow</b></a><br><sub>A personal finance tracker app built with love, and Flutter</sub></td>
 <td align="right"><b>530</b></td>
 <td align="right">79</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/clearflask.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clearflask/clearflask"><b>clearflask/clearflask</b></a><br><sub>Listen to your users during product development with ClearFlask</sub></td>
 <td align="right"><b>455</b></td>
 <td align="right">46</td>
@@ -724,6 +727,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by TypeScript (24 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 24 | ████████ | 1.7k | #4 <a href="https://github.com/intelligo-dev/intelligo">intelligo-dev/intelligo</a> |
+| JavaScript | 11 | ███▋ | 411 | #10 <a href="https://github.com/tortuvshin/neuro">tortuvshin/neuro</a> |
+| Java | 8 | ██▋ | 662 | #3 <a href="https://github.com/clearflask/clearflask">clearflask/clearflask</a> |
+| No language detected | 8 | ██▋ | 54 | #55 <a href="https://github.com/Flew2k/Flew2k">Flew2k/Flew2k</a> |
+| Python | 7 | ██▍ | 242 | #11 <a href="https://github.com/ByamB4/Common-CTF-Challenges">ByamB4/Common-CTF-Challenges</a> |
+| PHP | 7 | ██▍ | 189 | #13 <a href="https://github.com/tortuvshin/boxshop">tortuvshin/boxshop</a> |
+| Dart | 6 | ██ | 885 | #2 <a href="https://github.com/flow-mn/flow">flow-mn/flow</a> |
+| Kotlin | 4 | █▍ | 71 | #30 <a href="https://github.com/tortuvshin/slight">tortuvshin/slight</a> |
+| C++ | 3 | █ | 90 | #18 <a href="https://github.com/bilguun0203/WSL-ArchLinux">bilguun0203/WSL-ArchLinux</a> |
+| Shell | 3 | █ | 40 | #38 <a href="https://github.com/tortuvshin/installer">tortuvshin/installer</a> |
+| Go | 2 | ▋ | 303 | #8 <a href="https://github.com/shinebayar-g/ufw-docker-automated">shinebayar-g/ufw-docker-automated</a> |
+| HTML | 2 | ▋ | 46 | #28 <a href="https://github.com/Pekly/modern-html5-music-player">Pekly/modern-html5-music-player</a> |
+| CSS | 2 | ▋ | 29 | #45 <a href="https://github.com/tortuvshin/intelligo-game">tortuvshin/intelligo-game</a> |
+| Rust | 2 | ▋ | 20 | #59 <a href="https://github.com/orshih6/webmail">orshih6/webmail</a> |
+| C# | 2 | ▋ | 16 | #60 <a href="https://github.com/ebattulga/LongToMongolString">ebattulga/LongToMongolString</a> |
+| Astro | 1 | ▍ | 4.5k | #1 <a href="https://github.com/tortuvshin/open-apps">tortuvshin/open-apps</a> |
+| ActionScript | 1 | ▍ | 35 | #24 <a href="https://github.com/dolgion1/FlashPunk-JRPG-Engine">dolgion1/FlashPunk-JRPG-Engine</a> |
+| Jupyter Notebook | 1 | ▍ | 32 | #27 <a href="https://github.com/sharavsambuu/mongolian-text-classification">sharavsambuu/mongolian-text-classificat…</a> |
+| Scheme | 1 | ▍ | 22 | #40 <a href="https://github.com/tortuvshin/intelligo-market">tortuvshin/intelligo-market</a> |
+| C | 1 | ▍ | 7 | #67 <a href="https://github.com/je3f0o/42_piscine">je3f0o/42&#95;piscine</a> |
+| Haskell | 1 | ▍ | 7 | #72 <a href="https://github.com/TrueWarg/vorbild">TrueWarg/vorbild</a> |
+| Svelte | 1 | ▍ | 6 | #80 <a href="https://github.com/DogFoxX/tunein-gui">DogFoxX/tunein-gui</a> |
+| Lua | 1 | ▍ | 5 | #89 <a href="https://github.com/altanbgn/dotfiles">altanbgn/dotfiles</a> |
+| Vue | 1 | ▍ | 5 | #91 <a href="https://github.com/Mmeeer/codefluencer">Mmeeer/codefluencer</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +773,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Asia:</b> 🇨🇳 <a href="./china.md">China</a> · 🇭🇰 <a href="./hong-kong.md">Hong Kong</a> · 🇯🇵 <a href="./japan.md">Japan</a> · 🇲🇴 <a href="./macao.md">Macao</a> · 🇰🇵 <a href="./north-korea.md">North Korea</a> · 🇰🇷 <a href="./south-korea.md">South Korea</a> · 🇹🇼 <a href="./taiwan.md">Taiwan</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./monaco.md">← 🇲🇨 Monaco</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./montenegro.md">🇲🇪 Montenegro →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 
