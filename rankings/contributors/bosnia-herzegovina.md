@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **146** | 23 Nov 2026 | <a href="../../data/contributors/BA.json">JSON</a> |
+| 🟡 Provisional | **146** | 24 Nov 2026 | <a href="../../data/contributors/BA.json">JSON</a> |
 
 </div>
 
@@ -602,10 +602,10 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/adnanrahic"><img src="https://avatars.githubusercontent.com/u/15029531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adnanrahic"><b>Adnan Rahić</b></a><br><sub>&#64;adnanrahic · 382 followers</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">47</td>
 <td align="right">19</td>
-<td align="right">6</td>
+<td align="right">8</td>
 <td align="right">4</td>
 </tr>
 <tr>
@@ -638,8 +638,8 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/ribice"><img src="https://avatars.githubusercontent.com/u/5403700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ribice"><b>Emir Ribić</b></a><br><sub>&#64;ribice · 221 followers</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">68</td>
+<td align="right"><b>70</b></td>
+<td align="right">67</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

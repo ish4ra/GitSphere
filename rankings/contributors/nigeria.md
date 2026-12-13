@@ -14,26 +14,35 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **150** | 23 Nov 2026 | <a href="../../data/contributors/NG.json">JSON</a> |
+| 🟡 Provisional | **150** | 24 Nov 2026 | <a href="../../data/contributors/NG.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>24 Nov 2025</b> to <b>24 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/Wealthometer"><img src="https://avatars.githubusercontent.com/u/184154682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wealthometer"><b>Wealth Hajoh</b></a><br><sub>&#64;Wealthometer · 335 followers</sub></td>
-<td align="right"><b>100,961</b></td>
-<td align="right">90,086</td>
-<td align="right">4,022</td>
-<td align="right">2,921</td>
-<td align="right">3,826</td>
+<td><a href="https://github.com/Wealthometer"><img src="https://avatars.githubusercontent.com/u/184154682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wealthometer"><b>Wealth Hajoh</b></a><br><sub>&#64;Wealthometer · 345 followers</sub></td>
+<td align="right"><b>138,014</b></td>
+<td align="right">121,850</td>
+<td align="right">6,724</td>
+<td align="right">3,868</td>
+<td align="right">5,468</td>
 </tr>
 <tr>
 <td align="right">2</td>
+<td><a href="https://github.com/influx6"><img src="https://avatars.githubusercontent.com/u/131629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/influx6"><b>Ewetumo Alexander</b></a><br><sub>&#64;influx6 · 382 followers</sub></td>
+<td align="right"><b>6,591</b></td>
+<td align="right">4,331</td>
+<td align="right">464</td>
+<td align="right">37</td>
+<td align="right">1,719</td>
+</tr>
+<tr>
+<td align="right">3</td>
 <td><a href="https://github.com/xt42io"><img src="https://avatars.githubusercontent.com/u/54487532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xt42io"><b>Akinkunmi</b></a><br><sub>&#64;xt42io · 682 followers</sub></td>
 <td align="right"><b>5,503</b></td>
 <td align="right">5,455</td>
@@ -42,7 +51,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">4</td>
 <td><a href="https://github.com/DominusKelvin"><img src="https://avatars.githubusercontent.com/u/24433274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominusKelvin"><b>Kelvin Oghenerhoro Omereshone</b></a><br><sub>&#64;DominusKelvin · 447 followers</sub></td>
 <td align="right"><b>4,800</b></td>
 <td align="right">2,957</td>
@@ -51,7 +60,7 @@
 <td align="right">892</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/Oluwaseyi89"><img src="https://avatars.githubusercontent.com/u/96322419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oluwaseyi89"><b>Isenewo Oluwaseyi Ephraim</b></a><br><sub>&#64;Oluwaseyi89 · 178 followers</sub></td>
 <td align="right"><b>4,799</b></td>
 <td align="right">3,367</td>
@@ -60,7 +69,7 @@
 <td align="right">891</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/Saber1Y"><img src="https://avatars.githubusercontent.com/u/117592060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saber1Y"><b>Akintobi Ayodeji</b></a><br><sub>&#64;Saber1Y · 107 followers</sub></td>
 <td align="right"><b>4,588</b></td>
 <td align="right">4,455</td>
@@ -69,7 +78,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/Adedoyin-Emmanuel"><img src="https://avatars.githubusercontent.com/u/88517758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adedoyin-Emmanuel"><b>Adedoyin Emmanuel Adeniyi</b></a><br><sub>&#64;Adedoyin-Emmanuel · 222 followers</sub></td>
 <td align="right"><b>4,291</b></td>
 <td align="right">4,261</td>
@@ -78,7 +87,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/kromate"><img src="https://avatars.githubusercontent.com/u/52849936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kromate"><b>Anthony Akpan</b></a><br><sub>&#64;kromate · 421 followers</sub></td>
 <td align="right"><b>2,859</b></td>
 <td align="right">2,738</td>
@@ -87,7 +96,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/opeolluwa"><img src="https://avatars.githubusercontent.com/u/67811147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/opeolluwa"><b>Adefemi Adeoye</b></a><br><sub>&#64;opeolluwa · 195 followers</sub></td>
 <td align="right"><b>2,822</b></td>
 <td align="right">2,176</td>
@@ -96,7 +105,7 @@
 <td align="right">16</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/zeemscript"><img src="https://avatars.githubusercontent.com/u/150973162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeemscript"><b>Sakariyah Abdulhazeem</b></a><br><sub>&#64;zeemscript · 152 followers</sub></td>
 <td align="right"><b>2,740</b></td>
 <td align="right">1,235</td>
@@ -105,7 +114,7 @@
 <td align="right">1,265</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/bahdcoder"><img src="https://avatars.githubusercontent.com/u/19477966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahdcoder"><b>Frantz Kati</b></a><br><sub>&#64;bahdcoder · 869 followers</sub></td>
 <td align="right"><b>2,595</b></td>
 <td align="right">2,233</td>
@@ -114,7 +123,7 @@
 <td align="right">103</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/ALIPHATICHYD"><img src="https://avatars.githubusercontent.com/u/105937740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALIPHATICHYD"><b>ALIPHATIC D. فؤاد</b></a><br><sub>&#64;ALIPHATICHYD · 242 followers</sub></td>
 <td align="right"><b>2,311</b></td>
 <td align="right">1,295</td>
@@ -123,22 +132,13 @@
 <td align="right">604</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/appcypher"><img src="https://avatars.githubusercontent.com/u/20358651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/appcypher"><b>Stephen Akinyemi</b></a><br><sub>&#64;appcypher · 832 followers</sub></td>
 <td align="right"><b>2,265</b></td>
 <td align="right">1,185</td>
 <td align="right">923</td>
 <td align="right">128</td>
 <td align="right">17</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/influx6"><img src="https://avatars.githubusercontent.com/u/131629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/influx6"><b>Ewetumo Alexander</b></a><br><sub>&#64;influx6 · 382 followers</sub></td>
-<td align="right"><b>2,097</b></td>
-<td align="right">1,265</td>
-<td align="right">216</td>
-<td align="right">33</td>
-<td align="right">548</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -979,7 +979,7 @@
 </tr>
 <tr>
 <td align="right">107</td>
-<td><a href="https://github.com/OgbuEsther"><img src="https://avatars.githubusercontent.com/u/114070834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OgbuEsther"><b>Esther Uzoma Ogbu</b></a><br><sub>&#64;OgbuEsther · 109 followers</sub></td>
+<td><a href="https://github.com/OgbuEsther"><img src="https://avatars.githubusercontent.com/u/114070834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OgbuEsther"><b>Esther Uzoma Ogbu</b></a><br><sub>&#64;OgbuEsther · 115 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">66</td>
 <td align="right">10</td>

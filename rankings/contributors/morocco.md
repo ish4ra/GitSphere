@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **140** | 23 Nov 2026 | <a href="../../data/contributors/MA.json">JSON</a> |
+| 🟡 Provisional | **140** | 24 Nov 2026 | <a href="../../data/contributors/MA.json">JSON</a> |
 
 </div>
 
@@ -286,20 +286,20 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/Zizwar"><img src="https://avatars.githubusercontent.com/u/1431864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zizwar"><b>Ibrahim BIDI</b></a><br><sub>&#64;Zizwar · 557 followers</sub></td>
+<td align="right"><b>410</b></td>
+<td align="right">344</td>
+<td align="right">32</td>
+<td align="right">12</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/mdbentaleb"><img src="https://avatars.githubusercontent.com/u/132714803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdbentaleb"><b>Mohamed Bentaleb</b></a><br><sub>&#64;mdbentaleb · 370 followers</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">381</td>
 <td align="right">4</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/Zizwar"><img src="https://avatars.githubusercontent.com/u/1431864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zizwar"><b>Ibrahim BIDI</b></a><br><sub>&#64;Zizwar · 557 followers</sub></td>
-<td align="right"><b>386</b></td>
-<td align="right">325</td>
-<td align="right">32</td>
-<td align="right">7</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1290,7 +1290,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 947 discovered developers (783 awaiting measurement).
+- **Measured:** 164 of 949 discovered developers (785 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 173 in round 1.

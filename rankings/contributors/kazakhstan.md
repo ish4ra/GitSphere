@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **96** | 23 Nov 2026 | <a href="../../data/contributors/KZ.json">JSON</a> |
+| 🟡 Provisional | **96** | 24 Nov 2026 | <a href="../../data/contributors/KZ.json">JSON</a> |
 
 </div>
 
@@ -43,12 +43,12 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhysShell"><b>PhysShell</b></a><br><sub>&#64;PhysShell · 346 followers</sub></td>
-<td align="right"><b>3,487</b></td>
-<td align="right">2,225</td>
-<td align="right">912</td>
+<td><a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhysShell"><b>PhysShell</b></a><br><sub>&#64;PhysShell · 349 followers</sub></td>
+<td align="right"><b>3,525</b></td>
+<td align="right">2,251</td>
+<td align="right">917</td>
 <td align="right">18</td>
-<td align="right">243</td>
+<td align="right">255</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -151,30 +151,30 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/novakand"><img src="https://avatars.githubusercontent.com/u/45287302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novakand"><b>Andrey</b></a><br><sub>&#64;novakand · 153 followers</sub></td>
-<td align="right"><b>555</b></td>
-<td align="right">536</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td><a href="https://github.com/kekekeks"><img src="https://avatars.githubusercontent.com/u/1067584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kekekeks"><b>Nikita Tsukanov</b></a><br><sub>&#64;kekekeks · 530 followers</sub></td>
+<td align="right"><b>574</b></td>
+<td align="right">328</td>
+<td align="right">128</td>
+<td align="right">87</td>
+<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/kekekeks"><img src="https://avatars.githubusercontent.com/u/1067584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kekekeks"><b>Nikita Tsukanov</b></a><br><sub>&#64;kekekeks · 530 followers</sub></td>
-<td align="right"><b>552</b></td>
-<td align="right">315</td>
-<td align="right">123</td>
-<td align="right">84</td>
-<td align="right">13</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/khssnv"><img src="https://avatars.githubusercontent.com/u/833019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khssnv"><b>Alisher A. Khassanov</b></a><br><sub>&#64;khssnv · 76 followers</sub></td>
 <td align="right"><b>529</b></td>
 <td align="right">404</td>
 <td align="right">28</td>
 <td align="right">46</td>
 <td align="right">44</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/novakand"><img src="https://avatars.githubusercontent.com/u/45287302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novakand"><b>Andrey</b></a><br><sub>&#64;novakand · 153 followers</sub></td>
+<td align="right"><b>511</b></td>
+<td align="right">493</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -403,7 +403,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/silvermete0r"><img src="https://avatars.githubusercontent.com/u/108217670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silvermete0r"><b>Arman Zhalgasbayev</b></a><br><sub>&#64;silvermete0r · 114 followers</sub></td>
+<td><a href="https://github.com/silvermete0r"><img src="https://avatars.githubusercontent.com/u/108217670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silvermete0r"><b>Arman Zhalgasbayev</b></a><br><sub>&#64;silvermete0r · 113 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">126</td>
 <td align="right">0</td>
@@ -538,7 +538,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/Kirill8805"><img src="https://avatars.githubusercontent.com/u/126455983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kirill8805"><b>WebStudioPvl</b></a><br><sub>&#64;Kirill8805 · 108 followers</sub></td>
+<td><a href="https://github.com/Kirill8805"><img src="https://avatars.githubusercontent.com/u/126455983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kirill8805"><b>WebStudioPvl</b></a><br><sub>&#64;Kirill8805 · 107 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">37</td>
 <td align="right">0</td>
@@ -894,7 +894,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 543 discovered developers (376 awaiting measurement).
+- **Measured:** 167 of 546 discovered developers (379 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 2.

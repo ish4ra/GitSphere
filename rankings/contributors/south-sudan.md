@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **93** | 23 Nov 2026 | <a href="../../data/contributors/SS.json">JSON</a> |
+| 🟡 Provisional | **93** | 24 Nov 2026 | <a href="../../data/contributors/SS.json">JSON</a> |
 
 </div>
 
@@ -341,7 +341,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/AndreaFabbri4L"><img src="https://avatars.githubusercontent.com/u/245835993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreaFabbri4L"><b>Andrea</b></a><br><sub>&#64;AndreaFabbri4L · 2 followers</sub></td>
-<td align="right"><b>40</b></td>
+<td align="right"><b>39</b></td>
 <td align="right">32</td>
 <td align="right">0</td>
 <td align="right">0</td>

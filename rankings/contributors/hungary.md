@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **156** | 23 Nov 2026 | <a href="../../data/contributors/HU.json">JSON</a> |
+| 🟡 Provisional | **156** | 24 Nov 2026 | <a href="../../data/contributors/HU.json">JSON</a> |
 
 </div>
 
@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/xHeaven"><img src="https://avatars.githubusercontent.com/u/14284867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xHeaven"><b>Márk Magyar</b></a><br><sub>&#64;xHeaven · 114 followers</sub></td>
+<td><a href="https://github.com/xHeaven"><img src="https://avatars.githubusercontent.com/u/14284867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xHeaven"><b>Márk Magyar</b></a><br><sub>&#64;xHeaven · 115 followers</sub></td>
 <td align="right"><b>1,271</b></td>
 <td align="right">777</td>
 <td align="right">420</td>
@@ -286,6 +286,15 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/conan513"><img src="https://avatars.githubusercontent.com/u/459246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conan513"><b>ConanHUN</b></a><br><sub>&#64;conan513 · 282 followers</sub></td>
+<td align="right"><b>783</b></td>
+<td align="right">726</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/KissPeter"><img src="https://avatars.githubusercontent.com/u/19633417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KissPeter"><b>KissPeter</b></a><br><sub>&#64;KissPeter · 15 followers</sub></td>
 <td align="right"><b>760</b></td>
 <td align="right">463</td>
@@ -294,7 +303,7 @@
 <td align="right">128</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Aylur"><img src="https://avatars.githubusercontent.com/u/104676705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aylur"><b>Kristóf Demeter</b></a><br><sub>&#64;Aylur · 578 followers</sub></td>
 <td align="right"><b>733</b></td>
 <td align="right">713</td>
@@ -303,7 +312,7 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/City-busz"><img src="https://avatars.githubusercontent.com/u/530525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/City-busz"><b>Balló György</b></a><br><sub>&#64;City-busz · 50 followers</sub></td>
 <td align="right"><b>712</b></td>
 <td align="right">238</td>
@@ -312,7 +321,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/zsmb13"><img src="https://avatars.githubusercontent.com/u/12054216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zsmb13"><b>Márton Braun</b></a><br><sub>&#64;zsmb13 · 1,031 followers</sub></td>
 <td align="right"><b>680</b></td>
 <td align="right">415</td>
@@ -321,7 +330,7 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/kvch"><img src="https://avatars.githubusercontent.com/u/3876218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kvch"><b>Noémi Ványi</b></a><br><sub>&#64;kvch · 150 followers</sub></td>
 <td align="right"><b>616</b></td>
 <td align="right">250</td>
@@ -330,7 +339,7 @@
 <td align="right">28</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/kissgyorgy"><img src="https://avatars.githubusercontent.com/u/244203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kissgyorgy"><b>György Kiss</b></a><br><sub>&#64;kissgyorgy · 139 followers</sub></td>
 <td align="right"><b>612</b></td>
 <td align="right">590</td>
@@ -339,7 +348,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/renatahodovan"><img src="https://avatars.githubusercontent.com/u/3356404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renatahodovan"><b>Renáta Hodován</b></a><br><sub>&#64;renatahodovan · 139 followers</sub></td>
 <td align="right"><b>598</b></td>
 <td align="right">390</td>
@@ -348,7 +357,7 @@
 <td align="right">62</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/oroszgy"><img src="https://avatars.githubusercontent.com/u/145334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oroszgy"><b>György Orosz</b></a><br><sub>&#64;oroszgy · 183 followers</sub></td>
 <td align="right"><b>587</b></td>
 <td align="right">449</td>
@@ -357,7 +366,7 @@
 <td align="right">116</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/dudasdavid"><img src="https://avatars.githubusercontent.com/u/18377235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dudasdavid"><b>David Dudas</b></a><br><sub>&#64;dudasdavid · 150 followers</sub></td>
 <td align="right"><b>580</b></td>
 <td align="right">513</td>
@@ -366,22 +375,13 @@
 <td align="right">55</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/zseta"><img src="https://avatars.githubusercontent.com/u/10092181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zseta"><b>Attila Tóth</b></a><br><sub>&#64;zseta · 76 followers</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">365</td>
 <td align="right">129</td>
 <td align="right">32</td>
 <td align="right">21</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/conan513"><img src="https://avatars.githubusercontent.com/u/459246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conan513"><b>ConanHUN</b></a><br><sub>&#64;conan513 · 282 followers</sub></td>
-<td align="right"><b>567</b></td>
-<td align="right">512</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -998,8 +998,8 @@
 <tr>
 <td align="right">109</td>
 <td><a href="https://github.com/dnet"><img src="https://avatars.githubusercontent.com/u/163115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnet"><b>András Veres-Szentkirályi</b></a><br><sub>&#64;dnet · 339 followers</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">42</td>
+<td align="right"><b>63</b></td>
+<td align="right">41</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">5</td>
@@ -1124,11 +1124,11 @@
 <tr>
 <td align="right">123</td>
 <td><a href="https://github.com/kripod"><img src="https://avatars.githubusercontent.com/u/14854048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kripod"><b>Kristóf Poduszló</b></a><br><sub>&#64;kripod · 319 followers</sub></td>
-<td align="right"><b>30</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">20</td>
 <td align="right">3</td>
 <td align="right">0</td>
-<td align="right">3</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">124</td>
@@ -1434,7 +1434,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 932 discovered developers (762 awaiting measurement).
+- **Measured:** 170 of 936 discovered developers (766 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

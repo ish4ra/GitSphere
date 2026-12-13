@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **105** | 23 Nov 2026 | <a href="../../data/contributors/ZW.json">JSON</a> |
+| 🟡 Provisional | **105** | 24 Nov 2026 | <a href="../../data/contributors/ZW.json">JSON</a> |
 
 </div>
 
@@ -232,7 +232,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musungare-tanaka"><b>Tanaka Musungare Wonder</b></a><br><sub>&#64;musungare-tanaka · 110 followers</sub></td>
+<td><a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musungare-tanaka"><b>Tanaka Musungare Wonder</b></a><br><sub>&#64;musungare-tanaka · 111 followers</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">213</td>
 <td align="right">4</td>
@@ -898,18 +898,18 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/KnowledgeSeeker101-bit"><img src="https://avatars.githubusercontent.com/u/102947003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KnowledgeSeeker101-bit"><b>Nyashadzaishe Masvongo</b></a><br><sub>&#64;KnowledgeSeeker101-bit · 472 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
+<td><a href="https://github.com/Dalu-Buhle"><img src="https://avatars.githubusercontent.com/u/102153478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dalu-Buhle"><b>Dalubuhle Lunga</b></a><br><sub>&#64;Dalu-Buhle · 69 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/Dalu-Buhle"><img src="https://avatars.githubusercontent.com/u/102153478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dalu-Buhle"><b>Dalubuhle Lunga</b></a><br><sub>&#64;Dalu-Buhle · 69 followers</sub></td>
+<td><a href="https://github.com/KnowledgeSeeker101-bit"><img src="https://avatars.githubusercontent.com/u/102947003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KnowledgeSeeker101-bit"><b>Nyashadzaishe Masvongo</b></a><br><sub>&#64;KnowledgeSeeker101-bit · 472 followers</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">1</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **80** | 23 Nov 2026 | <a href="../../data/contributors/KP.json">JSON</a> |
+| 🟡 Provisional | **80** | 24 Nov 2026 | <a href="../../data/contributors/KP.json">JSON</a> |
 
 </div>
 
@@ -35,9 +35,9 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/iam-orsu"><img src="https://avatars.githubusercontent.com/u/96541358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iam-orsu"><b>Vamsi Krishna</b></a><br><sub>&#64;iam-orsu · 7 followers</sub></td>
-<td align="right"><b>1,333</b></td>
-<td align="right">1,275</td>
-<td align="right">2</td>
+<td align="right"><b>563</b></td>
+<td align="right">511</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -592,7 +592,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/manlycracker65"><img src="https://avatars.githubusercontent.com/u/103338779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manlycracker65"><b>manlycracker65</b></a><br><sub>&#64;manlycracker65 · 12 followers</sub></td>
+<td><a href="https://github.com/manlycracker65"><img src="https://avatars.githubusercontent.com/u/103338779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manlycracker65"><b>manlycracker65</b></a><br><sub>&#64;manlycracker65 · 11 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

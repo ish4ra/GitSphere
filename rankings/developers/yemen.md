@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **616** | 05 Dec 2026 | <a href="../../data/developers/YE.json">JSON</a> |
+| 🟡 Provisional | **616** | 06 Dec 2026 | <a href="../../data/developers/YE.json">JSON</a> |
 
 </div>
 
@@ -67,7 +67,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WatheqAlshowaiter"><b>Watheq Alshowaiter</b></a><br><sub>&#64;WatheqAlshowaiter</sub></td>
 <td align="right"><b>407</b></td>
-<td align="right">502</td>
+<td align="right">503</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
@@ -206,23 +206,23 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/AladdinAlhazmi"><img src="https://avatars.githubusercontent.com/u/53558716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AladdinAlhazmi"><b>Aladdin Alhazmi</b></a><br><sub>&#64;AladdinAlhazmi</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">20</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/MXD-K1"><img src="https://avatars.githubusercontent.com/u/185599708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MXD-K1"><b>Mohammed Al-Shugaa</b></a><br><sub>&#64;MXD-K1</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">11</td>
+<td><sub>Yemen, Sana&#39;a</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/halqupati"><img src="https://avatars.githubusercontent.com/u/48286288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halqupati"><b>Hussien&#95;Alqupati</b></a><br><sub>&#64;halqupati</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">44</td>
 <td><sub>Sana&#39;a-Yemen</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/MXD-K1"><img src="https://avatars.githubusercontent.com/u/185599708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MXD-K1"><b>Mohammed Al-Shugaa</b></a><br><sub>&#64;MXD-K1</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">11</td>
-<td><sub>Yemen, Sana&#39;a</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -3250,192 +3250,192 @@
 </tr>
 <tr>
 <td align="right">462</td>
-<td><a href="https://github.com/mghalaosimi-web"><img src="https://avatars.githubusercontent.com/u/251923787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mghalaosimi-web"><b>Mohammed Ghaleb Alaosimi</b></a><br><sub>&#64;mghalaosimi-web</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">21</td>
-<td><sub>Sana&#39;a, Yemen</sub></td>
-</tr>
-<tr>
-<td align="right">463</td>
 <td><a href="https://github.com/mi0zo"><img src="https://avatars.githubusercontent.com/u/165525727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mi0zo"><b>Mazen Al-Junaid</b></a><br><sub>&#64;mi0zo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">20</td>
 <td><sub>YEMEN</sub></td>
 </tr>
 <tr>
-<td align="right">464</td>
+<td align="right">463</td>
 <td><a href="https://github.com/Aljadeed2"><img src="https://avatars.githubusercontent.com/u/160544807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aljadeed2"><b>Mohammed Naji Ahmed Miftah</b></a><br><sub>&#64;Aljadeed2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">465</td>
+<td align="right">464</td>
 <td><a href="https://github.com/AL-WARD69"><img src="https://avatars.githubusercontent.com/u/189884573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AL-WARD69"><b>Ali AL-Ward</b></a><br><sub>&#64;AL-WARD69</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">18</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">466</td>
+<td align="right">465</td>
 <td><a href="https://github.com/ashwagMohsen"><img src="https://avatars.githubusercontent.com/u/79316100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashwagMohsen"><b>Ashwag Mohsen</b></a><br><sub>&#64;ashwagMohsen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">18</td>
 <td><sub>Yemen/Hadramout/Mukalla</sub></td>
 </tr>
 <tr>
-<td align="right">467</td>
+<td align="right">466</td>
 <td><a href="https://github.com/JaberAttobbai"><img src="https://avatars.githubusercontent.com/u/181648810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaberAttobbai"><b>Jaber Mahyoub</b></a><br><sub>&#64;JaberAttobbai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">18</td>
 <td><sub>Taiz, Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">468</td>
+<td align="right">467</td>
 <td><a href="https://github.com/osamahashed"><img src="https://avatars.githubusercontent.com/u/223126859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osamahashed"><b>osamahashed</b></a><br><sub>&#64;osamahashed</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Ibb, Yemen 🇾🇪</sub></td>
 </tr>
 <tr>
-<td align="right">469</td>
+<td align="right">468</td>
 <td><a href="https://github.com/rashedalabidi7-beep"><img src="https://avatars.githubusercontent.com/u/281609662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rashedalabidi7-beep"><b>Rashed Alqaseer Alabidi</b></a><br><sub>&#64;rashedalabidi7-beep</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Hadhramout, Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">470</td>
+<td align="right">469</td>
 <td><a href="https://github.com/EngHafedIbrahim"><img src="https://avatars.githubusercontent.com/u/197168652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EngHafedIbrahim"><b>HAFED IBRAHIM</b></a><br><sub>&#64;EngHafedIbrahim</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">471</td>
+<td align="right">470</td>
 <td><a href="https://github.com/AhmedOmarAlkitheri"><img src="https://avatars.githubusercontent.com/u/137421786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedOmarAlkitheri"><b>Ahmed Omar Bin Haidra AlKitheri</b></a><br><sub>&#64;AhmedOmarAlkitheri</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Shibam-Hadramout-Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">472</td>
+<td align="right">471</td>
 <td><a href="https://github.com/Tahatahdish"><img src="https://avatars.githubusercontent.com/u/144543488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tahatahdish"><b>Taha otaifah</b></a><br><sub>&#64;Tahatahdish</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">473</td>
+<td align="right">472</td>
 <td><a href="https://github.com/xmohamedtariq"><img src="https://avatars.githubusercontent.com/u/273434399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xmohamedtariq"><b>Mohammed Tariq</b></a><br><sub>&#64;xmohamedtariq</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">474</td>
+<td align="right">473</td>
 <td><a href="https://github.com/alhjwrywdah86-ship-it"><img src="https://avatars.githubusercontent.com/u/292228673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alhjwrywdah86-ship-it"><b>وضّاح أحمد حسن الزُّليل</b></a><br><sub>&#64;alhjwrywdah86-ship-it</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">475</td>
+<td align="right">474</td>
 <td><a href="https://github.com/dan99ger"><img src="https://avatars.githubusercontent.com/u/146479427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dan99ger"><b>Eng.Abdulqudos</b></a><br><sub>&#64;dan99ger</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Sanaa, Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">476</td>
+<td align="right">475</td>
 <td><a href="https://github.com/muradbishr"><img src="https://avatars.githubusercontent.com/u/258096248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muradbishr"><b>Murad Bishr</b></a><br><sub>&#64;muradbishr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Yemen, Sana&#39;a</sub></td>
 </tr>
 <tr>
-<td align="right">477</td>
+<td align="right">476</td>
 <td><a href="https://github.com/sanu6680"><img src="https://avatars.githubusercontent.com/u/6758869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanu6680"><b>fawaz Odaly</b></a><br><sub>&#64;sanu6680</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>yemen</sub></td>
 </tr>
 <tr>
-<td align="right">478</td>
+<td align="right">477</td>
 <td><a href="https://github.com/syafae"><img src="https://avatars.githubusercontent.com/u/24586350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syafae"><b>Mohammed Obad</b></a><br><sub>&#64;syafae</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">479</td>
+<td align="right">478</td>
 <td><a href="https://github.com/alrohani"><img src="https://avatars.githubusercontent.com/u/62616661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alrohani"><b>Taha otaifah</b></a><br><sub>&#64;alrohani</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">480</td>
+<td align="right">479</td>
 <td><a href="https://github.com/nasr-alialzunaim"><img src="https://avatars.githubusercontent.com/u/254152347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nasr-alialzunaim"><b>Nasraldain Ali Al-zunaim</b></a><br><sub>&#64;nasr-alialzunaim</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Sana&#39;a, Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">481</td>
+<td align="right">480</td>
 <td><a href="https://github.com/Abdulazeeiz"><img src="https://avatars.githubusercontent.com/u/112797725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulazeeiz"><b>Abdulaziz qasem hebat allah shaqhan</b></a><br><sub>&#64;Abdulazeeiz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Yemen (Sana&#39;a)</sub></td>
 </tr>
 <tr>
-<td align="right">482</td>
+<td align="right">481</td>
 <td><a href="https://github.com/Ahmedkawba"><img src="https://avatars.githubusercontent.com/u/95575161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmedkawba"><b>Ahmed Kawbal</b></a><br><sub>&#64;Ahmedkawba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>yemen</sub></td>
 </tr>
 <tr>
-<td align="right">483</td>
+<td align="right">482</td>
 <td><a href="https://github.com/HishamAl-Hamdi"><img src="https://avatars.githubusercontent.com/u/205864413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HishamAl-Hamdi"><b>Hisham Al-Hamdi</b></a><br><sub>&#64;HishamAl-Hamdi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">484</td>
+<td align="right">483</td>
 <td><a href="https://github.com/mohammedsailan80"><img src="https://avatars.githubusercontent.com/u/73948527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammedsailan80"><b>Mohammed Sailan</b></a><br><sub>&#64;mohammedsailan80</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Yemen - Hadramout - Al-Mukalla</sub></td>
 </tr>
 <tr>
-<td align="right">485</td>
+<td align="right">484</td>
 <td><a href="https://github.com/RafaAlkhamry2020"><img src="https://avatars.githubusercontent.com/u/67509711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RafaAlkhamry2020"><b>rafaulo&#95;alkhameri</b></a><br><sub>&#64;RafaAlkhamry2020</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Yemen-Sanaa</sub></td>
 </tr>
 <tr>
-<td align="right">486</td>
+<td align="right">485</td>
 <td><a href="https://github.com/raghad2009"><img src="https://avatars.githubusercontent.com/u/57507513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raghad2009"><b>raghad</b></a><br><sub>&#64;raghad2009</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>yemen</sub></td>
 </tr>
 <tr>
-<td align="right">487</td>
+<td align="right">486</td>
 <td><a href="https://github.com/siyafalfageeh"><img src="https://avatars.githubusercontent.com/u/137128316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siyafalfageeh"><b>siyafalfageeh</b></a><br><sub>&#64;siyafalfageeh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">488</td>
+<td align="right">487</td>
 <td><a href="https://github.com/ENG-Malek-Maker"><img src="https://avatars.githubusercontent.com/u/281320161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ENG-Malek-Maker"><b>ENG-Malek-Maker</b></a><br><sub>&#64;ENG-Malek-Maker</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Yemen-taiz</sub></td>
+</tr>
+<tr>
+<td align="right">488</td>
+<td><a href="https://github.com/mghalaosimi-web"><img src="https://avatars.githubusercontent.com/u/251923787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mghalaosimi-web"><b>Mohammed Ghaleb Alaosimi</b></a><br><sub>&#64;mghalaosimi-web</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">10</td>
+<td><sub>Sana&#39;a, Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">489</td>

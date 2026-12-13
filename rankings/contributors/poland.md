@@ -14,23 +14,23 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **149** | 23 Nov 2026 | <a href="../../data/contributors/PL.json">JSON</a> |
+| 🟡 Provisional | **149** | 24 Nov 2026 | <a href="../../data/contributors/PL.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>23 Nov 2025</b> to <b>23 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/mgorny"><img src="https://avatars.githubusercontent.com/u/110765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgorny"><b>Michał Górny</b></a><br><sub>&#64;mgorny · 406 followers</sub></td>
-<td align="right"><b>37,692</b></td>
-<td align="right">36,427</td>
-<td align="right">559</td>
-<td align="right">285</td>
-<td align="right">316</td>
+<td><a href="https://github.com/mgorny"><img src="https://avatars.githubusercontent.com/u/110765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgorny"><b>Michał Górny</b></a><br><sub>&#64;mgorny · 407 followers</sub></td>
+<td align="right"><b>39,168</b></td>
+<td align="right">37,929</td>
+<td align="right">529</td>
+<td align="right">299</td>
+<td align="right">307</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -637,7 +637,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/tranzystorekk"><img src="https://avatars.githubusercontent.com/u/5671049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tranzystorekk"><b>tranzystorekk</b></a><br><sub>&#64;tranzystorekk · 112 followers</sub></td>
+<td><a href="https://github.com/tranzystorekk"><img src="https://avatars.githubusercontent.com/u/5671049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tranzystorekk"><b>tranzystorekk</b></a><br><sub>&#64;tranzystorekk · 113 followers</sub></td>
 <td align="right"><b>684</b></td>
 <td align="right">350</td>
 <td align="right">295</td>
@@ -1042,7 +1042,7 @@
 </tr>
 <tr>
 <td align="right">114</td>
-<td><a href="https://github.com/KonstantinKlepikov"><img src="https://avatars.githubusercontent.com/u/20581667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KonstantinKlepikov"><b>Konstantin Kl.</b></a><br><sub>&#64;KonstantinKlepikov · 111 followers</sub></td>
+<td><a href="https://github.com/KonstantinKlepikov"><img src="https://avatars.githubusercontent.com/u/20581667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KonstantinKlepikov"><b>Konstantin Kl.</b></a><br><sub>&#64;KonstantinKlepikov · 110 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">106</td>
 <td align="right">9</td>
@@ -1371,7 +1371,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 1,347 discovered developers (1,188 awaiting measurement).
+- **Measured:** 159 of 1,346 discovered developers (1,187 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 170 in round 1.

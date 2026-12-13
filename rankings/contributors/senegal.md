@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **134** | 23 Nov 2026 | <a href="../../data/contributors/SN.json">JSON</a> |
+| 🟡 Provisional | **134** | 24 Nov 2026 | <a href="../../data/contributors/SN.json">JSON</a> |
 
 </div>
 
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniasse"><b>Adama Niasse</b></a><br><sub>&#64;aniasse · 89 followers</sub></td>
+<td><a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniasse"><b>Adama Niasse</b></a><br><sub>&#64;aniasse · 87 followers</sub></td>
 <td align="right"><b>386</b></td>
 <td align="right">316</td>
 <td align="right">24</td>
@@ -754,15 +754,6 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/49maodo"><img src="https://avatars.githubusercontent.com/u/185433581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/49maodo"><b>Maodo Ndiaye</b></a><br><sub>&#64;49maodo · 9 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">27</td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/PappaLaity"><img src="https://avatars.githubusercontent.com/u/38842298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PappaLaity"><b>Pappa laity</b></a><br><sub>&#64;PappaLaity · 2 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">27</td>
@@ -771,7 +762,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/MahomedCissokho"><img src="https://avatars.githubusercontent.com/u/78382270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahomedCissokho"><b>Mahomed CISSOKHO</b></a><br><sub>&#64;MahomedCissokho · 56 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">25</td>
@@ -780,7 +771,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/NdeneSENE"><img src="https://avatars.githubusercontent.com/u/25567666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NdeneSENE"><b>Ndéné SENE</b></a><br><sub>&#64;NdeneSENE · 23 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">36</td>
@@ -789,11 +780,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/PapiHack"><img src="https://avatars.githubusercontent.com/u/26209571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PapiHack"><b>Meissa (Papi) Mbaye</b></a><br><sub>&#64;PapiHack · 202 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">27</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/49maodo"><img src="https://avatars.githubusercontent.com/u/185433581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/49maodo"><b>Maodo Ndiaye</b></a><br><sub>&#64;49maodo · 9 followers</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">23</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

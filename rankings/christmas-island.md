@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **77** | 10 Dec 2026 | <a href="../data/CX.json">JSON</a> |
 
-> **Not yet re-verified.** 64 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 58 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -109,38 +109,38 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/louis1204.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/louis1204/MapNavigationDrawerExample"><b>louis1204/MapNavigationDrawerExample</b></a></td>
+<td><img src="https://github.com/Sonic-Riders-Tournament-Edition.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sonic-Riders-Tournament-Edition/sega-nn-gno-exporter"><b>Sonic-Riders-Tournament-Edition/sega-nn-gno-exporter</b></a><br><sub>A Blender plugin that exports a GNO model file designed for Sonic Riders (GameCube).</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/louis1204.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/louis1204/MapNavigationDrawerExample"><b>louis1204/MapNavigationDrawerExample</b></a><br><sub>Simple app showing how to use SupportMapFragment and NavigationDrawer</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">14</td>
-<td><img src="https://github.com/ECE-366-Final-Project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ECE-366-Final-Project/Back-End"><b>ECE-366-Final-Project/Back-End</b></a> <sub>archived</sub></td>
+<td align="right">15</td>
+<td><img src="https://github.com/ECE-366-Final-Project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ECE-366-Final-Project/Back-End"><b>ECE-366-Final-Project/Back-End</b></a> <sub>archived</sub><br><sub>Spring boot Java backend for Cooper Casino</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">15</td>
-<td><img src="https://github.com/IFREADLI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IFREADLI/Astro-Ownio-blogs"><b>IFREADLI/Astro-Ownio-blogs</b></a></td>
+<td align="right">16</td>
+<td><img src="https://github.com/IFREADLI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IFREADLI/Astro-Ownio-blogs"><b>IFREADLI/Astro-Ownio-blogs</b></a><br><sub>基于Astro的高性能前端博客框架</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/ScriptKitKat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ScriptKitKat/personalwebsite"><b>ScriptKitKat/personalwebsite</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/Sonic-Riders-Tournament-Edition.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sonic-Riders-Tournament-Edition/sega-nn-gno-exporter"><b>Sonic-Riders-Tournament-Edition/sega-nn-gno-exporter</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -571,7 +571,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 77 attributed candidates are tracked.
-- 64 entries were carried over from the previous dataset and are pending revalidation.
+- 58 entries were carried over from the previous dataset and are pending revalidation.
 - 77 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 12 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

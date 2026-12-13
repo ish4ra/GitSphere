@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **136** | 23 Nov 2026 | <a href="../../data/contributors/MO.json">JSON</a> |
+| 🟡 Provisional | **136** | 24 Nov 2026 | <a href="../../data/contributors/MO.json">JSON</a> |
 
 </div>
 
@@ -115,21 +115,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/wahengchang"><img src="https://avatars.githubusercontent.com/u/5538753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wahengchang"><b>peterchang</b></a><br><sub>&#64;wahengchang · 97 followers</sub></td>
-<td align="right"><b>1,196</b></td>
-<td align="right">629</td>
-<td align="right">434</td>
-<td align="right">4</td>
-<td align="right">111</td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/Chonwai"><img src="https://avatars.githubusercontent.com/u/13167806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chonwai"><b>Chonwai Un, Edison</b></a><br><sub>&#64;Chonwai · 10 followers</sub></td>
 <td align="right"><b>1,027</b></td>
 <td align="right">1,015</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/wahengchang"><img src="https://avatars.githubusercontent.com/u/5538753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wahengchang"><b>peterchang</b></a><br><sub>&#64;wahengchang · 97 followers</sub></td>
+<td align="right"><b>981</b></td>
+<td align="right">479</td>
+<td align="right">388</td>
+<td align="right">3</td>
+<td align="right">95</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -224,8 +224,8 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/HaroldHuanrongLIU"><img src="https://avatars.githubusercontent.com/u/83053555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaroldHuanrongLIU"><b>HaroldHuanrongLIU</b></a><br><sub>&#64;HaroldHuanrongLIU · 22 followers</sub></td>
-<td align="right"><b>364</b></td>
-<td align="right">305</td>
+<td align="right"><b>411</b></td>
+<td align="right">351</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">27</td>

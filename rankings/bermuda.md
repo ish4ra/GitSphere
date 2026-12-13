@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BM.json">JSON</a> |
 
-> **Not yet re-verified.** 52 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 42 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -361,14 +361,14 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/code441.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code441/may252019"><b>code441/may252019</b></a></td>
+<td><img src="https://github.com/code441.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code441/may252019"><b>code441/may252019</b></a><br><sub>Hackathon</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/blancobercial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blancobercial/BiogeochemicalContributions"><b>blancobercial/BiogeochemicalContributions</b></a></td>
+<td><img src="https://github.com/blancobercial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blancobercial/BiogeochemicalContributions"><b>blancobercial/BiogeochemicalContributions</b></a><br><sub>This is the repository for scripts and example data for the manuscript &quot;Use of Optical Imaging Datasets to Assess Bioge…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>R</td>
@@ -389,7 +389,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/dbactual.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbactual/thomaspaine-www"><b>dbactual/thomaspaine-www</b></a></td>
+<td><img src="https://github.com/dbactual.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbactual/thomaspaine-www"><b>dbactual/thomaspaine-www</b></a><br><sub>Thomas Paine Web Site</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>CSS</td>
@@ -403,28 +403,28 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/Hydroly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hydroly/Music-Organizer"><b>Hydroly/Music-Organizer</b></a></td>
+<td><img src="https://github.com/Hydroly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hydroly/Music-Organizer"><b>Hydroly/Music-Organizer</b></a><br><sub>Automatically rename messy music files using their metadata tags. Transforms random filenames like &#96;track1(128).mp3&#96; in…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/laze-onnelly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laze-onnelly/manychat-python-sms-approval-integration-workflow"><b>laze-onnelly/manychat-python-sms-approval-integration-workflow</b></a></td>
+<td><img src="https://github.com/laze-onnelly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laze-onnelly/manychat-python-sms-approval-integration-workflow"><b>laze-onnelly/manychat-python-sms-approval-integration-workflow</b></a><br><sub>manychat python sms automation workflow</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/rickyno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rickyno/Dapper.Repositories"><b>rickyno/Dapper.Repositories</b></a></td>
+<td><img src="https://github.com/rickyno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rickyno/Dapper.Repositories"><b>rickyno/Dapper.Repositories</b></a><br><sub>Repository and UnitOfWork implementation for Dapper</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/Voluma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voluma/VolumeOS"><b>Voluma/VolumeOS</b></a></td>
+<td><img src="https://github.com/Voluma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voluma/VolumeOS"><b>Voluma/VolumeOS</b></a><br><sub>VolumeOS is the on-chain liquidity motion layer powering post-launch visibility for meme tokens, DAOs, and launchpads.…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,9 +732,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 149 attributed candidates are tracked.
-- 52 entries were carried over from the previous dataset and are pending revalidation.
+- 42 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 21 of 21 in round 1.
+- **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

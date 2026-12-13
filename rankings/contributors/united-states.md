@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kentcdodds"><b>Kent C. Dodds</b></a><br><sub>&#64;kentcdodds · 35,963 followers</sub></td>
+<td><a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kentcdodds"><b>Kent C. Dodds</b></a><br><sub>&#64;kentcdodds · 35,969 followers</sub></td>
 <td align="right"><b>12,658</b></td>
 <td align="right">7,741</td>
 <td align="right">4,688</td>
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonw"><b>Simon Willison</b></a><br><sub>&#64;simonw · 18,319 followers</sub></td>
+<td><a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonw"><b>Simon Willison</b></a><br><sub>&#64;simonw · 18,320 followers</sub></td>
 <td align="right"><b>7,357</b></td>
 <td align="right">5,802</td>
 <td align="right">978</td>
@@ -1060,7 +1060,7 @@
 </tr>
 <tr>
 <td align="right">116</td>
-<td><a href="https://github.com/Uvacoder"><img src="https://avatars.githubusercontent.com/u/88749643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uvacoder"><b>uvacoder</b></a><br><sub>&#64;Uvacoder · 193 followers</sub></td>
+<td><a href="https://github.com/Uvacoder"><img src="https://avatars.githubusercontent.com/u/88749643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uvacoder"><b>uvacoder</b></a><br><sub>&#64;Uvacoder · 195 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td align="right">0</td>

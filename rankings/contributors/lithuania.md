@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **106** | 23 Nov 2026 | <a href="../../data/contributors/LT.json">JSON</a> |
+| 🟡 Provisional | **106** | 24 Nov 2026 | <a href="../../data/contributors/LT.json">JSON</a> |
 
 </div>
 
@@ -62,11 +62,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mjudeikis"><img src="https://avatars.githubusercontent.com/u/3225744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjudeikis"><b>Mangirdas Judeikis</b></a><br><sub>&#64;mjudeikis · 114 followers</sub></td>
-<td align="right"><b>4,336</b></td>
-<td align="right">2,441</td>
-<td align="right">1,033</td>
-<td align="right">688</td>
-<td align="right">156</td>
+<td align="right"><b>4,195</b></td>
+<td align="right">2,216</td>
+<td align="right">1,100</td>
+<td align="right">718</td>
+<td align="right">149</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -232,7 +232,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/TheNeovimmer"><img src="https://avatars.githubusercontent.com/u/163532480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheNeovimmer"><b>TheNeovimmer</b></a><br><sub>&#64;TheNeovimmer · 290 followers</sub></td>
+<td><a href="https://github.com/TheNeovimmer"><img src="https://avatars.githubusercontent.com/u/163532480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheNeovimmer"><b>TheNeovimmer</b></a><br><sub>&#64;TheNeovimmer · 289 followers</sub></td>
 <td align="right"><b>676</b></td>
 <td align="right">570</td>
 <td align="right">13</td>
@@ -242,11 +242,11 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/2m"><img src="https://avatars.githubusercontent.com/u/422086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2m"><b>Martynas Mickevičius</b></a><br><sub>&#64;2m · 182 followers</sub></td>
-<td align="right"><b>633</b></td>
-<td align="right">607</td>
-<td align="right">14</td>
+<td align="right"><b>663</b></td>
+<td align="right">640</td>
+<td align="right">12</td>
 <td align="right">2</td>
-<td align="right">2</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -984,7 +984,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 770 discovered developers (605 awaiting measurement).
+- **Measured:** 165 of 772 discovered developers (607 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 135 in round 1.

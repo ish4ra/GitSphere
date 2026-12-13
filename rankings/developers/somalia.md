@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **486** | 05 Dec 2026 | <a href="../../data/developers/SO.json">JSON</a> |
+| 🟡 Provisional | **486** | 06 Dec 2026 | <a href="../../data/developers/SO.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/rihhanna"><img src="https://avatars.githubusercontent.com/u/135016746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rihhanna"><b>Rehana Hassan Muhumed</b></a><br><sub>&#64;rihhanna</sub></td>
-<td align="right"><b>662</b></td>
+<td align="right"><b>667</b></td>
 <td align="right">58</td>
 <td><sub>Hargeisa/Somaliland</sub></td>
 </tr>
@@ -163,17 +163,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/saiid20k"><img src="https://avatars.githubusercontent.com/u/77093838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saiid20k"><b>سعيد عبدالله</b></a><br><sub>&#64;saiid20k</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">48</td>
+<td><sub>somalia</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/ENG-CJ"><img src="https://avatars.githubusercontent.com/u/77126546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ENG-CJ"><b>Abdulrahman</b></a><br><sub>&#64;ENG-CJ</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">157</td>
 <td><sub>Mogdisho,banadir,somalia</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/saiid20k"><img src="https://avatars.githubusercontent.com/u/77093838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saiid20k"><b>سعيد عبدالله</b></a><br><sub>&#64;saiid20k</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">48</td>
-<td><sub>somalia</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>

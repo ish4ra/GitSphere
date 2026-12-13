@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **149** | 23 Nov 2026 | <a href="../../data/contributors/EE.json">JSON</a> |
+| 🟡 Provisional | **149** | 24 Nov 2026 | <a href="../../data/contributors/EE.json">JSON</a> |
 
 </div>
 
@@ -44,14 +44,23 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/andris9"><img src="https://avatars.githubusercontent.com/u/132242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andris9"><b>Andris Reinman</b></a><br><sub>&#64;andris9 · 1,485 followers</sub></td>
-<td align="right"><b>7,741</b></td>
-<td align="right">7,131</td>
-<td align="right">389</td>
-<td align="right">122</td>
-<td align="right">95</td>
+<td align="right"><b>8,894</b></td>
+<td align="right">8,144</td>
+<td align="right">542</td>
+<td align="right">108</td>
+<td align="right">96</td>
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/thomasklemm"><img src="https://avatars.githubusercontent.com/u/1100176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasklemm"><b>Thomas Klemm</b></a><br><sub>&#64;thomasklemm · 220 followers</sub></td>
+<td align="right"><b>5,995</b></td>
+<td align="right">5,050</td>
+<td align="right">793</td>
+<td align="right">32</td>
+<td align="right">67</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/bxcodec"><img src="https://avatars.githubusercontent.com/u/11002383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bxcodec"><b>Iman Tumorang</b></a><br><sub>&#64;bxcodec · 999 followers</sub></td>
 <td align="right"><b>5,734</b></td>
 <td align="right">4,946</td>
@@ -60,22 +69,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/zbalkan"><img src="https://avatars.githubusercontent.com/u/39981909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zbalkan"><b>Zafer Balkan</b></a><br><sub>&#64;zbalkan · 101 followers</sub></td>
 <td align="right"><b>5,562</b></td>
 <td align="right">4,989</td>
 <td align="right">494</td>
 <td align="right">6</td>
 <td align="right">33</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/thomasklemm"><img src="https://avatars.githubusercontent.com/u/1100176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasklemm"><b>Thomas Klemm</b></a><br><sub>&#64;thomasklemm · 220 followers</sub></td>
-<td align="right"><b>4,750</b></td>
-<td align="right">3,934</td>
-<td align="right">678</td>
-<td align="right">31</td>
-<td align="right">65</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -367,12 +367,12 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/shelajev"><img src="https://avatars.githubusercontent.com/u/426039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shelajev"><b>Oleg Šelajev</b></a><br><sub>&#64;shelajev · 410 followers</sub></td>
-<td align="right"><b>631</b></td>
-<td align="right">523</td>
-<td align="right">31</td>
-<td align="right">1</td>
-<td align="right">14</td>
+<td><a href="https://github.com/shelajev"><img src="https://avatars.githubusercontent.com/u/426039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shelajev"><b>Oleg Šelajev</b></a><br><sub>&#64;shelajev · 411 followers</sub></td>
+<td align="right"><b>653</b></td>
+<td align="right">539</td>
+<td align="right">38</td>
+<td align="right">4</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/cool-japan"><img src="https://avatars.githubusercontent.com/u/75523087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cool-japan"><b>KitaSan</b></a><br><sub>&#64;cool-japan · 333 followers</sub></td>
+<td><a href="https://github.com/cool-japan"><img src="https://avatars.githubusercontent.com/u/75523087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cool-japan"><b>KitaSan</b></a><br><sub>&#64;cool-japan · 335 followers</sub></td>
 <td align="right"><b>616</b></td>
 <td align="right">515</td>
 <td align="right">0</td>
@@ -970,7 +970,7 @@
 </tr>
 <tr>
 <td align="right">106</td>
-<td><a href="https://github.com/eyeinsky"><img src="https://avatars.githubusercontent.com/u/9335924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eyeinsky"><b>Markus Läll</b></a><br><sub>&#64;eyeinsky · 21 followers</sub></td>
+<td><a href="https://github.com/eyeinsky"><img src="https://avatars.githubusercontent.com/u/9335924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eyeinsky"><b>Markus Läll</b></a><br><sub>&#64;eyeinsky · 22 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">30</td>
 <td align="right">5</td>
@@ -1371,7 +1371,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 179 of 770 discovered developers (591 awaiting measurement).
+- **Measured:** 179 of 957 discovered developers (778 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

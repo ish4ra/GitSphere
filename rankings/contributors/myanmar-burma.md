@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **103** | 23 Nov 2026 | <a href="../../data/contributors/MM.json">JSON</a> |
+| 🟡 Provisional | **103** | 24 Nov 2026 | <a href="../../data/contributors/MM.json">JSON</a> |
 
 </div>
 
@@ -124,19 +124,19 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/arkarmin-gg"><img src="https://avatars.githubusercontent.com/u/134714087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arkarmin-gg"><b>Arkar Min</b></a><br><sub>&#64;arkarmin-gg · 299 followers</sub></td>
-<td align="right"><b>292</b></td>
-<td align="right">256</td>
-<td align="right">20</td>
+<td><a href="https://github.com/wintun-devop"><img src="https://avatars.githubusercontent.com/u/71956577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wintun-devop"><b>Win Tun Hlaing</b></a><br><sub>&#64;wintun-devop · 110 followers</sub></td>
+<td align="right"><b>276</b></td>
+<td align="right">242</td>
+<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/wintun-devop"><img src="https://avatars.githubusercontent.com/u/71956577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wintun-devop"><b>Win Tun Hlaing</b></a><br><sub>&#64;wintun-devop · 109 followers</sub></td>
-<td align="right"><b>276</b></td>
-<td align="right">242</td>
-<td align="right">24</td>
+<td><a href="https://github.com/arkarmin-gg"><img src="https://avatars.githubusercontent.com/u/134714087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arkarmin-gg"><b>Arkar Min</b></a><br><sub>&#64;arkarmin-gg · 300 followers</sub></td>
+<td align="right"><b>275</b></td>
+<td align="right">241</td>
+<td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -322,7 +322,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/IndieCoderMM"><img src="https://avatars.githubusercontent.com/u/72640048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IndieCoderMM"><b>Hein Thant</b></a><br><sub>&#64;IndieCoderMM · 111 followers</sub></td>
+<td><a href="https://github.com/IndieCoderMM"><img src="https://avatars.githubusercontent.com/u/72640048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IndieCoderMM"><b>Hein Thant</b></a><br><sub>&#64;IndieCoderMM · 113 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">68</td>
 <td align="right">1</td>

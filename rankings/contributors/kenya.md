@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **149** | 23 Nov 2026 | <a href="../../data/contributors/KE.json">JSON</a> |
+| 🟡 Provisional | **149** | 24 Nov 2026 | <a href="../../data/contributors/KE.json">JSON</a> |
 
 </div>
 
@@ -142,15 +142,6 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/nejidevelops"><img src="https://avatars.githubusercontent.com/u/79839603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nejidevelops"><b>Neji Develops</b></a><br><sub>&#64;nejidevelops · 406 followers</sub></td>
-<td align="right"><b>1,146</b></td>
-<td align="right">235</td>
-<td align="right">892</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/paullaster"><img src="https://avatars.githubusercontent.com/u/43445963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paullaster"><b>Paullaster Okoth</b></a><br><sub>&#64;paullaster · 108 followers</sub></td>
 <td align="right"><b>1,114</b></td>
 <td align="right">824</td>
@@ -159,13 +150,22 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/valentineRutto"><img src="https://avatars.githubusercontent.com/u/10762793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valentineRutto"><b>ValentineRutto</b></a><br><sub>&#64;valentineRutto · 255 followers</sub></td>
 <td align="right"><b>1,027</b></td>
 <td align="right">931</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">63</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/nejidevelops"><img src="https://avatars.githubusercontent.com/u/79839603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nejidevelops"><b>Neji Develops</b></a><br><sub>&#64;nejidevelops · 407 followers</sub></td>
+<td align="right"><b>1,025</b></td>
+<td align="right">291</td>
+<td align="right">714</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -863,7 +863,7 @@
 <tr>
 <td align="right">94</td>
 <td><a href="https://github.com/xtiankisutsa"><img src="https://avatars.githubusercontent.com/u/7021125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xtiankisutsa"><b>Christian Kisutsa</b></a><br><sub>&#64;xtiankisutsa · 302 followers</sub></td>
-<td align="right"><b>61</b></td>
+<td align="right"><b>59</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -925,7 +925,7 @@
 </tr>
 <tr>
 <td align="right">101</td>
-<td><a href="https://github.com/CaseyOchieng"><img src="https://avatars.githubusercontent.com/u/111008198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CaseyOchieng"><b>Casey Ochieng</b></a><br><sub>&#64;CaseyOchieng · 112 followers</sub></td>
+<td><a href="https://github.com/CaseyOchieng"><img src="https://avatars.githubusercontent.com/u/111008198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CaseyOchieng"><b>Casey Ochieng</b></a><br><sub>&#64;CaseyOchieng · 115 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -1159,7 +1159,7 @@
 </tr>
 <tr>
 <td align="right">127</td>
-<td><a href="https://github.com/chalticaX"><img src="https://avatars.githubusercontent.com/u/100016384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chalticaX"><b>Chaltica</b></a><br><sub>&#64;chalticaX · 100 followers</sub></td>
+<td><a href="https://github.com/chalticaX"><img src="https://avatars.githubusercontent.com/u/100016384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chalticaX"><b>Chaltica</b></a><br><sub>&#64;chalticaX · 110 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
@@ -1231,7 +1231,7 @@
 </tr>
 <tr>
 <td align="right">135</td>
-<td><a href="https://github.com/sharbel93"><img src="https://avatars.githubusercontent.com/u/26107040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharbel93"><b>Sharbel Chris</b></a><br><sub>&#64;sharbel93 · 113 followers</sub></td>
+<td><a href="https://github.com/sharbel93"><img src="https://avatars.githubusercontent.com/u/26107040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharbel93"><b>Sharbel Chris</b></a><br><sub>&#64;sharbel93 · 112 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td align="right">1</td>
@@ -1240,7 +1240,7 @@
 </tr>
 <tr>
 <td align="right">136</td>
-<td><a href="https://github.com/NgunyiGachie"><img src="https://avatars.githubusercontent.com/u/46379422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NgunyiGachie"><b>NgunyiGachie</b></a><br><sub>&#64;NgunyiGachie · 112 followers</sub></td>
+<td><a href="https://github.com/NgunyiGachie"><img src="https://avatars.githubusercontent.com/u/46379422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NgunyiGachie"><b>NgunyiGachie</b></a><br><sub>&#64;NgunyiGachie · 111 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -1371,7 +1371,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 1,175 discovered developers (1,008 awaiting measurement).
+- **Measured:** 167 of 1,176 discovered developers (1,009 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

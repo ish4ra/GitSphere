@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **79** | 23 Nov 2026 | <a href="../../data/contributors/VE.json">JSON</a> |
+| 🟡 Provisional | **79** | 24 Nov 2026 | <a href="../../data/contributors/VE.json">JSON</a> |
 
 </div>
 
@@ -160,7 +160,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/akrista"><img src="https://avatars.githubusercontent.com/u/23145794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akrista"><b>Jorge Thomas - Akrista</b></a><br><sub>&#64;akrista · 109 followers</sub></td>
+<td><a href="https://github.com/akrista"><img src="https://avatars.githubusercontent.com/u/23145794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akrista"><b>Jorge Thomas - Akrista</b></a><br><sub>&#64;akrista · 110 followers</sub></td>
 <td align="right"><b>383</b></td>
 <td align="right">339</td>
 <td align="right">5</td>
@@ -741,7 +741,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 713 discovered developers (568 awaiting measurement).
+- **Measured:** 145 of 714 discovered developers (569 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 127 in round 1.

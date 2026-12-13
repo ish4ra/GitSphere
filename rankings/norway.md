@@ -410,7 +410,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/Codehagen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Codehagen/Badget"><b>Codehagen/Badget</b></a><br><sub>Badget aims to simplify financial management with a user-friendly interface and robust backend</sub></td>
 <td align="right"><b>2,767</b></td>
-<td align="right">298</td>
+<td align="right">299</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,743 stars; 150 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

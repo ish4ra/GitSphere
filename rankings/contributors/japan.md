@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **167** | 23 Nov 2026 | <a href="../../data/contributors/JP.json">JSON</a> |
+| 🟡 Provisional | **167** | 24 Nov 2026 | <a href="../../data/contributors/JP.json">JSON</a> |
 
 </div>
 
@@ -197,11 +197,11 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/xuwei-k"><img src="https://avatars.githubusercontent.com/u/389787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xuwei-k"><b>kenji yoshida</b></a><br><sub>&#64;xuwei-k · 866 followers</sub></td>
-<td align="right"><b>9,179</b></td>
-<td align="right">5,195</td>
-<td align="right">3,298</td>
-<td align="right">466</td>
-<td align="right">138</td>
+<td align="right"><b>9,317</b></td>
+<td align="right">5,305</td>
+<td align="right">3,347</td>
+<td align="right">453</td>
+<td align="right">131</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -412,6 +412,15 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/mashharuki"><img src="https://avatars.githubusercontent.com/u/44923695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mashharuki"><b>Haruki Kondo</b></a><br><sub>&#64;mashharuki · 821 followers</sub></td>
+<td align="right"><b>4,980</b></td>
+<td align="right">4,460</td>
+<td align="right">291</td>
+<td align="right">14</td>
+<td align="right">115</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/AkihiroSuda"><img src="https://avatars.githubusercontent.com/u/9248427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkihiroSuda"><b>Akihiro Suda</b></a><br><sub>&#64;AkihiroSuda · 1,801 followers</sub></td>
 <td align="right"><b>4,949</b></td>
 <td align="right">2,157</td>
@@ -420,22 +429,13 @@
 <td align="right">287</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/katahiromz"><img src="https://avatars.githubusercontent.com/u/2107452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katahiromz"><b>Katayama Hirofumi MZ</b></a><br><sub>&#64;katahiromz · 196 followers</sub></td>
 <td align="right"><b>4,531</b></td>
 <td align="right">4,041</td>
 <td align="right">237</td>
 <td align="right">123</td>
 <td align="right">61</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/mashharuki"><img src="https://avatars.githubusercontent.com/u/44923695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mashharuki"><b>Haruki Kondo</b></a><br><sub>&#64;mashharuki · 820 followers</sub></td>
-<td align="right"><b>4,372</b></td>
-<td align="right">3,910</td>
-<td align="right">231</td>
-<td align="right">15</td>
-<td align="right">116</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1294,7 +1294,7 @@
 </tr>
 <tr>
 <td align="right">142</td>
-<td><a href="https://github.com/2019005005-Abu"><img src="https://avatars.githubusercontent.com/u/79824559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2019005005-Abu"><b>Abu Al Shahriar Rifat</b></a><br><sub>&#64;2019005005-Abu · 100 followers</sub></td>
+<td><a href="https://github.com/2019005005-Abu"><img src="https://avatars.githubusercontent.com/u/79824559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2019005005-Abu"><b>Abu Al Shahriar Rifat</b></a><br><sub>&#64;2019005005-Abu · 112 followers</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">118</td>
 <td align="right">0</td>
@@ -1384,7 +1384,7 @@
 </tr>
 <tr>
 <td align="right">152</td>
-<td><a href="https://github.com/xinqiyang"><img src="https://avatars.githubusercontent.com/u/318572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xinqiyang"><b>xinqiyang</b></a><br><sub>&#64;xinqiyang · 115 followers</sub></td>
+<td><a href="https://github.com/xinqiyang"><img src="https://avatars.githubusercontent.com/u/318572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xinqiyang"><b>xinqiyang</b></a><br><sub>&#64;xinqiyang · 114 followers</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1438,7 +1438,7 @@
 </tr>
 <tr>
 <td align="right">158</td>
-<td><a href="https://github.com/GeonwooVincentKim"><img src="https://avatars.githubusercontent.com/u/48337874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeonwooVincentKim"><b>Geonwoo Kim</b></a><br><sub>&#64;GeonwooVincentKim · 109 followers</sub></td>
+<td><a href="https://github.com/GeonwooVincentKim"><img src="https://avatars.githubusercontent.com/u/48337874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeonwooVincentKim"><b>Geonwoo Kim</b></a><br><sub>&#64;GeonwooVincentKim · 110 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">49</td>
 <td align="right">1</td>

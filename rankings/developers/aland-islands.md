@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **136** | 05 Dec 2026 | <a href="../../data/developers/AX.json">JSON</a> |
+| 🟡 Provisional | **136** | 06 Dec 2026 | <a href="../../data/developers/AX.json">JSON</a> |
 
 </div>
 

@@ -5,7 +5,7 @@
 "country": {"code":"PY","name":"Paraguay","slug":"paraguay"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":6,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":113,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":6,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":147,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":113,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMDExMDkxMzc=","name":"WebGL-Fluid-Simulation","nameWithOwner":"PavelDoGreat/WebGL-Fluid-Simulation","url":"https://github.com/PavelDoGreat/WebGL-Fluid-Simulation","description":"Play with fluids in your browser (works even on mobile)","stars":17014,"forks":1944,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2017-08-22T21:30:33Z","pushedAt":"2024-11-12T13:29:23Z","archived":false,"owner":{"login":"PavelDoGreat","name":"Pavel Dobryakov","type":"User","url":"https://github.com/PavelDoGreat","location":"Cosmos","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMzY0NjU1NDI=","name":"Flatseal","nameWithOwner":"tchx84/Flatseal","url":"https://github.com/tchx84/Flatseal","description":"Manage Flatpak permissions","stars":1843,"forks":120,"primaryLanguage":"JavaScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-01-27T10:25:24Z","pushedAt":"2026-12-12T16:28:08Z","archived":false,"owner":{"login":"tchx84","name":"Martin Abente Lahaye","type":"User","url":"https://github.com/tchx84","location":"Paraguay","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzMTU5ODg3NzM=","name":"Poliplanner-iOS","nameWithOwner":"mfidabel/Poliplanner-iOS","url":"https://github.com/mfidabel/Poliplanner-iOS","description":"PoliPlanner para iOS y iPadOS","stars":6,"forks":0,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2020-11-25T16:02:57Z","pushedAt":"2021-07-18T21:37:39Z","archived":false,"owner":{"login":"mfidabel","name":"Mateo Fidabel","type":"User","url":"https://github.com/mfidabel","location":"Asunción, Paraguay","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzMzAzODQ0NTc=","name":"vk_schema_codegen","nameWithOwner":"ScriptHound/vk_schema_codegen","url":"https://github.com/ScriptHound/vk_schema_codegen","description":"A codegeneration for vkcom json schema into python models","stars":6,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2021-01-17T12:20:15Z","pushedAt":"2021-10-09T21:32:50Z","archived":true,"owner":{"login":"ScriptHound","name":"mahjong_cat","type":"User","url":"https://github.com/ScriptHound","location":"Paraguay","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "f293930a9cd8a05a",
-"updatedAt": "2026-12-13T05:55:23.527Z",
+"contentHash": "f9ece5945febf5c9",
+"updatedAt": "2026-12-13T06:38:55.169Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T05:55:23.527Z"
+"generatedAt": "2026-12-13T06:38:55.169Z"
 }

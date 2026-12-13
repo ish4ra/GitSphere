@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **126** | 23 Nov 2026 | <a href="../../data/contributors/ML.json">JSON</a> |
+| 🟡 Provisional | **126** | 24 Nov 2026 | <a href="../../data/contributors/ML.json">JSON</a> |
 
 </div>
 
@@ -700,6 +700,15 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/ibrahimkelly"><img src="https://avatars.githubusercontent.com/u/94073143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimkelly"><b>I-K(&#42;&#42;&#42;)Y</b></a><br><sub>&#64;ibrahimkelly · 204 followers</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">5</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/Pelpav"><img src="https://avatars.githubusercontent.com/u/112887005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pelpav"><b>Christian Pavlov Elom Nouboukpo</b></a><br><sub>&#64;Pelpav · 11 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">11</td>
@@ -708,22 +717,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/bahamasangare"><img src="https://avatars.githubusercontent.com/u/126417285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahamasangare"><b>Bahama Sangaré</b></a><br><sub>&#64;bahamasangare · 6 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/ibrahimkelly"><img src="https://avatars.githubusercontent.com/u/94073143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimkelly"><b>I-K(&#42;&#42;&#42;)Y</b></a><br><sub>&#64;ibrahimkelly · 194 followers</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">5</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">79</td>

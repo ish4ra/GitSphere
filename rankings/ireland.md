@@ -305,7 +305,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/sentriz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sentriz/gonic"><b>sentriz/gonic</b></a><br><sub>music streaming server / free-software subsonic server API implementation</sub></td>
 <td align="right"><b>2,681</b></td>
-<td align="right">186</td>
+<td align="right">187</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/sentriz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sentriz/cliphist"><b>sentriz/cliphist</b></a><br><sub>Wayland clipboard manager with support for multimedia</sub></td>
-<td align="right"><b>1,589</b></td>
+<td align="right"><b>1,590</b></td>
 <td align="right">47</td>
 <td>Go</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,346 stars; 150 attributed candidates are tracked.
-- 135 multi-repository owners are queued for expansion.
+- 121 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

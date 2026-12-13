@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **145** | 23 Nov 2026 | <a href="../../data/contributors/MW.json">JSON</a> |
+| 🟡 Provisional | **145** | 24 Nov 2026 | <a href="../../data/contributors/MW.json">JSON</a> |
 
 </div>
 
@@ -691,20 +691,20 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/ACT91"><img src="https://avatars.githubusercontent.com/u/123127143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACT91"><b>Stanley Gersom</b></a><br><sub>&#64;ACT91 · 756 followers</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">57</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/Itecrom"><img src="https://avatars.githubusercontent.com/u/59688669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Itecrom"><b>Itec ICT Hub</b></a><br><sub>&#64;Itecrom · 24 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">55</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/ACT91"><img src="https://avatars.githubusercontent.com/u/123127143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACT91"><b>Stanley Gersom</b></a><br><sub>&#64;ACT91 · 756 followers</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">54</td>
-<td align="right">1</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1141,15 +1141,6 @@
 </tr>
 <tr>
 <td align="right">125</td>
-<td><a href="https://github.com/arthurnamz"><img src="https://avatars.githubusercontent.com/u/44365037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurnamz"><b>Arthur Mwang&#39;onda</b></a><br><sub>&#64;arthurnamz · 12 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">126</td>
 <td><a href="https://github.com/kennedylinzie"><img src="https://avatars.githubusercontent.com/u/17104217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennedylinzie"><b>kennedy</b></a><br><sub>&#64;kennedylinzie · 12 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
@@ -1158,7 +1149,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">126</td>
 <td><a href="https://github.com/can7wysiwyg"><img src="https://avatars.githubusercontent.com/u/65332516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/can7wysiwyg"><b>Paul Kasusa</b></a><br><sub>&#64;can7wysiwyg · 10 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -1167,8 +1158,17 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">127</td>
 <td><a href="https://github.com/jmwantisi"><img src="https://avatars.githubusercontent.com/u/37237803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmwantisi"><b>James Mwantisi</b></a><br><sub>&#64;jmwantisi · 67 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">128</td>
+<td><a href="https://github.com/arthurnamz"><img src="https://avatars.githubusercontent.com/u/44365037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurnamz"><b>Arthur Mwang&#39;onda</b></a><br><sub>&#64;arthurnamz · 12 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td align="right">0</td>

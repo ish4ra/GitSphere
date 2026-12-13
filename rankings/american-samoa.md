@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **44** | 10 Dec 2026 | <a href="../data/AS.json">JSON</a> |
+| 🟡 Provisional | **48** | 10 Dec 2026 | <a href="../data/AS.json">JSON</a> |
 
 > **Not yet re-verified.** 3 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
@@ -319,13 +319,41 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/https-example.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/https-example/sturdy-octo-tribble"><b>https-example/sturdy-octo-tribble</b></a></td>
+<td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fulling-runtimes"><b>FullAgent/fulling-runtimes</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fulling-skills"><b>FullAgent/fulling-skills</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fullstack-runtime-builder"><b>FullAgent/fullstack-runtime-builder</b></a><br><sub>To build the fullstack Docker runtime</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/homepage"><b>FullAgent/homepage</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/https-example.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/https-example/sturdy-octo-tribble"><b>https-example/sturdy-octo-tribble</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/sweetypieredhulk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sweetypieredhulk/sweetypieredhulk"><b>sweetypieredhulk/sweetypieredhulk</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -339,9 +367,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 44 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 48 attributed candidates are tracked.
 - 3 entries were carried over from the previous dataset and are pending revalidation.
-- 61 multi-repository owners are queued for expansion.
+- 60 multi-repository owners are queued for expansion.
 - **Location discovery:** term 25 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

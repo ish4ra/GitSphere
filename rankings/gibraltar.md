@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GI.json">JSON</a> |
 
-> **Not yet re-verified.** 43 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 34 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -424,21 +424,21 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/current-intl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/current-intl/crnc"><b>current-intl/crnc</b></a></td>
+<td><img src="https://github.com/current-intl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/current-intl/crnc"><b>current-intl/crnc</b></a><br><sub>Current is a blockchain-enabled streaming ecosystem that lets you choose how to stream and pay for your media.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/BeyondZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BeyondZ/OpenCloud"><b>BeyondZ/OpenCloud</b></a></td>
+<td><img src="https://github.com/BeyondZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BeyondZ/OpenCloud"><b>BeyondZ/OpenCloud</b></a><br><sub>A guide to self-hosted cloud computing with OSS</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/datsimon-design.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/datsimon-design/Masters_Project"><b>datsimon-design/Masters&#95;Project</b></a></td>
+<td><img src="https://github.com/datsimon-design.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/datsimon-design/Masters_Project"><b>datsimon-design/Masters&#95;Project</b></a><br><sub>This repo is part of my Masters Project in the course Marine Science and Climate Change at the University of Gibraltar</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>R</td>
@@ -452,21 +452,21 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/gexiro-global.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gexiro-global/ghostbill"><b>gexiro-global/ghostbill</b></a></td>
+<td><img src="https://github.com/gexiro-global.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gexiro-global/ghostbill"><b>gexiro-global/ghostbill</b></a><br><sub>Self-hostable Monero payment processor with recurring billing. Non-custodial. Privacy-first. AGPL-3.0.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/iseri-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iseri-project/iseri-aes"><b>iseri-project/iseri-aes</b></a></td>
+<td><img src="https://github.com/iseri-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iseri-project/iseri-aes"><b>iseri-project/iseri-aes</b></a><br><sub>Cross Platform AES Encryption</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/jessemc98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jessemc98/react-motion-menu"><b>jessemc98/react-motion-menu</b></a></td>
+<td><img src="https://github.com/jessemc98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jessemc98/react-motion-menu"><b>jessemc98/react-motion-menu</b></a><br><sub>circle menu ui component using react and react-motion</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 43 entries were carried over from the previous dataset and are pending revalidation.
+- 34 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

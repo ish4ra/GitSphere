@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **173** | 23 Nov 2026 | <a href="../../data/contributors/AR.json">JSON</a> |
+| 🟡 Provisional | **173** | 24 Nov 2026 | <a href="../../data/contributors/AR.json">JSON</a> |
 
 </div>
 
@@ -88,21 +88,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/kzu"><img src="https://avatars.githubusercontent.com/u/169707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kzu"><b>Daniel Cazzulino</b></a><br><sub>&#64;kzu · 460 followers</sub></td>
-<td align="right"><b>3,566</b></td>
-<td align="right">2,080</td>
-<td align="right">998</td>
+<td><a href="https://github.com/kzu"><img src="https://avatars.githubusercontent.com/u/169707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kzu"><b>Daniel Cazzulino</b></a><br><sub>&#64;kzu · 461 followers</sub></td>
+<td align="right"><b>4,018</b></td>
+<td align="right">2,463</td>
+<td align="right">1,048</td>
 <td align="right">34</td>
-<td align="right">171</td>
+<td align="right">176</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/mgaitan"><img src="https://avatars.githubusercontent.com/u/2355719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgaitan"><b>Martín Gaitán</b></a><br><sub>&#64;mgaitan · 315 followers</sub></td>
-<td align="right"><b>3,265</b></td>
-<td align="right">1,895</td>
-<td align="right">492</td>
+<td align="right"><b>3,178</b></td>
+<td align="right">1,795</td>
+<td align="right">500</td>
 <td align="right">133</td>
-<td align="right">700</td>
+<td align="right">709</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -466,8 +466,8 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/jpromanonet"><img src="https://avatars.githubusercontent.com/u/35672464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpromanonet"><b>Juan P. Romano</b></a><br><sub>&#64;jpromanonet · 379 followers</sub></td>
-<td align="right"><b>492</b></td>
+<td><a href="https://github.com/jpromanonet"><img src="https://avatars.githubusercontent.com/u/35672464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpromanonet"><b>Juan P. Romano</b></a><br><sub>&#64;jpromanonet · 381 followers</sub></td>
+<td align="right"><b>491</b></td>
 <td align="right">464</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -475,7 +475,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/FabioDrizZt"><img src="https://avatars.githubusercontent.com/u/12085182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FabioDrizZt"><b>Fabio D. Argañaraz A.</b></a><br><sub>&#64;FabioDrizZt · 114 followers</sub></td>
+<td><a href="https://github.com/FabioDrizZt"><img src="https://avatars.githubusercontent.com/u/12085182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FabioDrizZt"><b>Fabio D. Argañaraz A.</b></a><br><sub>&#64;FabioDrizZt · 115 followers</sub></td>
 <td align="right"><b>487</b></td>
 <td align="right">423</td>
 <td align="right">3</td>
@@ -835,7 +835,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/juancarlospaco"><img src="https://avatars.githubusercontent.com/u/1189414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juancarlospaco"><b>Juan Carlos</b></a><br><sub>&#64;juancarlospaco · 379 followers</sub></td>
+<td><a href="https://github.com/juancarlospaco"><img src="https://avatars.githubusercontent.com/u/1189414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juancarlospaco"><b>Juan Carlos</b></a><br><sub>&#64;juancarlospaco · 378 followers</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">170</td>
 <td align="right">0</td>
@@ -1420,7 +1420,7 @@
 </tr>
 <tr>
 <td align="right">156</td>
-<td><a href="https://github.com/javierhuebra"><img src="https://avatars.githubusercontent.com/u/104619744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javierhuebra"><b>Javier Emanuel Huebra</b></a><br><sub>&#64;javierhuebra · 109 followers</sub></td>
+<td><a href="https://github.com/javierhuebra"><img src="https://avatars.githubusercontent.com/u/104619744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javierhuebra"><b>Javier Emanuel Huebra</b></a><br><sub>&#64;javierhuebra · 110 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">11</td>
 <td align="right">0</td>

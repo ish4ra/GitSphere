@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **291** | 05 Dec 2026 | <a href="../../data/developers/MM.json">JSON</a> |
+| 🟡 Provisional | **291** | 06 Dec 2026 | <a href="../../data/developers/MM.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/arkarmin-gg"><img src="https://avatars.githubusercontent.com/u/134714087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arkarmin-gg"><b>Arkar Min</b></a><br><sub>&#64;arkarmin-gg</sub></td>
-<td align="right"><b>299</b></td>
+<td align="right"><b>300</b></td>
 <td align="right">261</td>
 <td><sub>Yangon</sub></td>
 </tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/IndieCoderMM"><img src="https://avatars.githubusercontent.com/u/72640048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IndieCoderMM"><b>Hein Thant</b></a><br><sub>&#64;IndieCoderMM</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">111</td>
 <td><sub>Myanmar</sub></td>
 </tr>
@@ -366,22 +366,22 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/wintun-devop"><img src="https://avatars.githubusercontent.com/u/71956577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wintun-devop"><b>Win Tun Hlaing</b></a><br><sub>&#64;wintun-devop</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">81</td>
+<td><sub>Myanmar(Burma)</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/kirankarki"><img src="https://avatars.githubusercontent.com/u/5351916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirankarki"><b>Aung Kyaw Phyo</b></a><br><sub>&#64;kirankarki</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">172</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
-<td><a href="https://github.com/wintun-devop"><img src="https://avatars.githubusercontent.com/u/71956577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wintun-devop"><b>Win Tun Hlaing</b></a><br><sub>&#64;wintun-devop</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">81</td>
-<td><sub>Myanmar(Burma)</sub></td>
-</tr>
-<tr>
 <td align="right">52</td>
 <td><a href="https://github.com/jin-kaung-1919"><img src="https://avatars.githubusercontent.com/u/63915059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jin-kaung-1919"><b>GK</b></a><br><sub>&#64;jin-kaung-1919</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">24</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>

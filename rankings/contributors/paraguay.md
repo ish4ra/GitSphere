@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **117** | 23 Nov 2026 | <a href="../../data/contributors/PY.json">JSON</a> |
+| 🟡 Provisional | **117** | 24 Nov 2026 | <a href="../../data/contributors/PY.json">JSON</a> |
 
 </div>
 
@@ -61,15 +61,6 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/melizeche"><img src="https://avatars.githubusercontent.com/u/484773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melizeche"><b>Marcelo Elizeche Landó</b></a><br><sub>&#64;melizeche · 391 followers</sub></td>
-<td align="right"><b>932</b></td>
-<td align="right">410</td>
-<td align="right">391</td>
-<td align="right">113</td>
-<td align="right">14</td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/mathiasgrimm"><img src="https://avatars.githubusercontent.com/u/450069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathiasgrimm"><b>Mathias Grimm</b></a><br><sub>&#64;mathiasgrimm · 94 followers</sub></td>
 <td align="right"><b>929</b></td>
 <td align="right">705</td>
@@ -78,13 +69,22 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/oscar0pavon"><img src="https://avatars.githubusercontent.com/u/13213686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar0pavon"><b>Oscar Pavon</b></a><br><sub>&#64;oscar0pavon · 56 followers</sub></td>
 <td align="right"><b>912</b></td>
 <td align="right">900</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/melizeche"><img src="https://avatars.githubusercontent.com/u/484773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melizeche"><b>Marcelo Elizeche Landó</b></a><br><sub>&#64;melizeche · 391 followers</sub></td>
+<td align="right"><b>906</b></td>
+<td align="right">401</td>
+<td align="right">379</td>
+<td align="right">108</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -664,7 +664,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/rparrapy"><img src="https://avatars.githubusercontent.com/u/742097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rparrapy"><b>Rodrigo Parra</b></a><br><sub>&#64;rparrapy · 70 followers</sub></td>
+<td><a href="https://github.com/rparrapy"><img src="https://avatars.githubusercontent.com/u/742097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rparrapy"><b>Rodrigo Parra</b></a><br><sub>&#64;rparrapy · 69 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">23</td>
 <td align="right">2</td>
@@ -790,7 +790,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/blaszorrilla"><img src="https://avatars.githubusercontent.com/u/37028794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blaszorrilla"><b>Blas Zorrilla</b></a><br><sub>&#64;blaszorrilla · 400 followers</sub></td>
+<td><a href="https://github.com/blaszorrilla"><img src="https://avatars.githubusercontent.com/u/37028794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blaszorrilla"><b>Blas Zorrilla</b></a><br><sub>&#64;blaszorrilla · 410 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">19</td>
 <td align="right">0</td>

@@ -493,7 +493,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/RazrFalcon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RazrFalcon/cargo-bloat"><b>RazrFalcon/cargo-bloat</b></a><br><sub>Find out what takes most of the space in your executable.</sub></td>
-<td align="right"><b>2,783</b></td>
+<td align="right"><b>2,782</b></td>
 <td align="right">60</td>
 <td>Rust</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2,144 stars; 150 attributed candidates are tracked.
-- 136 multi-repository owners are queued for expansion.
+- 126 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

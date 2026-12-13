@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **48** | 05 Dec 2026 | <a href="../../data/developers/BQ.json">JSON</a> |
+| 🟢 Published | **48** | 07 Dec 2026 | <a href="../../data/developers/BQ.json">JSON</a> |
 
 </div>
 

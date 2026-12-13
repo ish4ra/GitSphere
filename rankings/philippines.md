@@ -101,8 +101,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/tyron12233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyron12233/CodeAssist"><b>tyron12233/CodeAssist</b></a><br><sub>An IDE for building Android applicatons on Android.</sub></td>
-<td align="right"><b>2,302</b></td>
-<td align="right">464</td>
+<td align="right"><b>2,303</b></td>
+<td align="right">463</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 356 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 141 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **150** | 23 Nov 2026 | <a href="../../data/contributors/DZ.json">JSON</a> |
+| 🟡 Provisional | **150** | 24 Nov 2026 | <a href="../../data/contributors/DZ.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/YasserNull"><img src="https://avatars.githubusercontent.com/u/162287858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YasserNull"><b>Yasser Null</b></a><br><sub>&#64;YasserNull · 111 followers</sub></td>
+<td><a href="https://github.com/YasserNull"><img src="https://avatars.githubusercontent.com/u/162287858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YasserNull"><b>Yasser Null</b></a><br><sub>&#64;YasserNull · 112 followers</sub></td>
 <td align="right"><b>684</b></td>
 <td align="right">673</td>
 <td align="right">0</td>
@@ -187,6 +187,15 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/aimen08"><img src="https://avatars.githubusercontent.com/u/32209952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimen08"><b>Aymen Hamza</b></a><br><sub>&#64;aimen08 · 392 followers</sub></td>
+<td align="right"><b>461</b></td>
+<td align="right">421</td>
+<td align="right">14</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/yamanidev"><img src="https://avatars.githubusercontent.com/u/65856786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yamanidev"><b>Mohamed Yamani</b></a><br><sub>&#64;yamanidev · 101 followers</sub></td>
 <td align="right"><b>431</b></td>
 <td align="right">396</td>
@@ -195,7 +204,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/mhdcodes"><img src="https://avatars.githubusercontent.com/u/9967336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhdcodes"><b>MHD</b></a><br><sub>&#64;mhdcodes · 150 followers</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">161</td>
@@ -204,22 +213,13 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/haithamaouati"><img src="https://avatars.githubusercontent.com/u/55059470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haithamaouati"><b>Haitham Aouati</b></a><br><sub>&#64;haithamaouati · 134 followers</sub></td>
 <td align="right"><b>397</b></td>
 <td align="right">365</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/aimen08"><img src="https://avatars.githubusercontent.com/u/32209952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimen08"><b>Aymen Hamza</b></a><br><sub>&#64;aimen08 · 392 followers</sub></td>
-<td align="right"><b>385</b></td>
-<td align="right">357</td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -259,19 +259,19 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Meriem1551"><img src="https://avatars.githubusercontent.com/u/127052650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meriem1551"><b>BOUSSAID MERIEM</b></a><br><sub>&#64;Meriem1551 · 310 followers</sub></td>
-<td align="right"><b>312</b></td>
-<td align="right">308</td>
-<td align="right">0</td>
+<td><a href="https://github.com/youcefbt-dz"><img src="https://avatars.githubusercontent.com/u/208335054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youcefbt-dz"><b>YOUCEF BOUTEMEDJET</b></a><br><sub>&#64;youcefbt-dz · 201 followers</sub></td>
+<td align="right"><b>307</b></td>
+<td align="right">292</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/youcefbt-dz"><img src="https://avatars.githubusercontent.com/u/208335054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youcefbt-dz"><b>YOUCEF BOUTEMEDJET</b></a><br><sub>&#64;youcefbt-dz · 201 followers</sub></td>
-<td align="right"><b>307</b></td>
-<td align="right">292</td>
-<td align="right">2</td>
+<td><a href="https://github.com/Meriem1551"><img src="https://avatars.githubusercontent.com/u/127052650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meriem1551"><b>BOUSSAID MERIEM</b></a><br><sub>&#64;Meriem1551 · 310 followers</sub></td>
+<td align="right"><b>305</b></td>
+<td align="right">302</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -853,7 +853,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/Ayoubbenderdouch"><img src="https://avatars.githubusercontent.com/u/152822152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoubbenderdouch"><b>Ayoub Benderdouch</b></a><br><sub>&#64;Ayoubbenderdouch · 109 followers</sub></td>
+<td><a href="https://github.com/Ayoubbenderdouch"><img src="https://avatars.githubusercontent.com/u/152822152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoubbenderdouch"><b>Ayoub Benderdouch</b></a><br><sub>&#64;Ayoubbenderdouch · 110 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
@@ -1132,7 +1132,7 @@
 </tr>
 <tr>
 <td align="right">124</td>
-<td><a href="https://github.com/mouayed-keziz"><img src="https://avatars.githubusercontent.com/u/91923112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouayed-keziz"><b>Mouayed Keziz</b></a><br><sub>&#64;mouayed-keziz · 109 followers</sub></td>
+<td><a href="https://github.com/mouayed-keziz"><img src="https://avatars.githubusercontent.com/u/91923112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouayed-keziz"><b>Mouayed Keziz</b></a><br><sub>&#64;mouayed-keziz · 110 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
@@ -1380,7 +1380,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 189 of 775 discovered developers (586 awaiting measurement).
+- **Measured:** 189 of 1,065 discovered developers (876 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

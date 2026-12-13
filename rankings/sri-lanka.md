@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Droidspaces-OSS"><b>ravindu644/Droidspaces-OSS</b></a><br><sub>A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perfor…</sub></td>
-<td align="right"><b>3,675</b></td>
+<td align="right"><b>3,677</b></td>
 <td align="right">399</td>
 <td>Kotlin</td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Android-Kernel-Tutorials"><b>ravindu644/Android-Kernel-Tutorials</b></a><br><sub>Kernel building tutorials for Any device for newbies..! 🎉</sub></td>
-<td align="right"><b>769</b></td>
+<td align="right"><b>772</b></td>
 <td align="right">143</td>
 <td>Shell</td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/arunoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arunoda/react-komposer"><b>arunoda/react-komposer</b></a><br><sub>Feed data into React components by composing containers.</sub></td>
-<td align="right"><b>723</b></td>
+<td align="right"><b>722</b></td>
 <td align="right">69</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 222 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 141 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

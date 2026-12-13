@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **428** | 05 Dec 2026 | <a href="../../data/developers/KW.json">JSON</a> |
+| 🟡 Provisional | **427** | 06 Dec 2026 | <a href="../../data/developers/KW.json">JSON</a> |
 
 </div>
 
@@ -1787,1231 +1787,1224 @@
 </tr>
 <tr>
 <td align="right">253</td>
-<td><a href="https://github.com/mrjorticio-hash"><img src="https://avatars.githubusercontent.com/u/234380555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrjorticio-hash"><b>MARJORIE LARA ORTICIO</b></a><br><sub>&#64;mrjorticio-hash</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">94</td>
-<td><sub>AL zuba Street Kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">254</td>
 <td><a href="https://github.com/Abdulrahman-G-Alfahad"><img src="https://avatars.githubusercontent.com/u/183699351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulrahman-G-Alfahad"><b>Abdulrahman Alfahad</b></a><br><sub>&#64;Abdulrahman-G-Alfahad</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">81</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">255</td>
+<td align="right">254</td>
 <td><a href="https://github.com/shbadawy"><img src="https://avatars.githubusercontent.com/u/22125302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shbadawy"><b>Shimaa Badawy</b></a><br><sub>&#64;shbadawy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">59</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">256</td>
+<td align="right">255</td>
 <td><a href="https://github.com/farha-767"><img src="https://avatars.githubusercontent.com/u/115627411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farha-767"><b>Fathima Farha</b></a><br><sub>&#64;farha-767</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">48</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">257</td>
+<td align="right">256</td>
 <td><a href="https://github.com/talhaansari77"><img src="https://avatars.githubusercontent.com/u/57532114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/talhaansari77"><b>Mohammad&#95;Talha</b></a><br><sub>&#64;talhaansari77</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">44</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">258</td>
+<td align="right">257</td>
 <td><a href="https://github.com/ruhul4159"><img src="https://avatars.githubusercontent.com/u/43011438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruhul4159"><b>ruhul4159</b></a><br><sub>&#64;ruhul4159</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">42</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">259</td>
+<td align="right">258</td>
 <td><a href="https://github.com/mastercodekw"><img src="https://avatars.githubusercontent.com/u/3425140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mastercodekw"><b>Mohammed</b></a><br><sub>&#64;mastercodekw</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">41</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">260</td>
+<td align="right">259</td>
 <td><a href="https://github.com/niyasraphy"><img src="https://avatars.githubusercontent.com/u/27989791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niyasraphy"><b>Niyas Raphy</b></a><br><sub>&#64;niyasraphy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">39</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">261</td>
+<td align="right">260</td>
 <td><a href="https://github.com/Azalea224"><img src="https://avatars.githubusercontent.com/u/44225564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azalea224"><b>Azalea</b></a><br><sub>&#64;Azalea224</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">36</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">262</td>
+<td align="right">261</td>
 <td><a href="https://github.com/AAbdelqodous"><img src="https://avatars.githubusercontent.com/u/146747104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AAbdelqodous"><b>Ahmed M. Abdelqodous</b></a><br><sub>&#64;AAbdelqodous</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">33</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">263</td>
+<td align="right">262</td>
 <td><a href="https://github.com/HashemSrojy"><img src="https://avatars.githubusercontent.com/u/46449980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HashemSrojy"><b>Hashem Srojy</b></a><br><sub>&#64;HashemSrojy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">33</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">264</td>
+<td align="right">263</td>
 <td><a href="https://github.com/agenthinkai"><img src="https://avatars.githubusercontent.com/u/264078689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agenthinkai"><b>agenthinkai</b></a><br><sub>&#64;agenthinkai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">32</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">265</td>
+<td align="right">264</td>
 <td><a href="https://github.com/AbdulKhaderS"><img src="https://avatars.githubusercontent.com/u/70846432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulKhaderS"><b>Abdul Khader</b></a><br><sub>&#64;AbdulKhaderS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">266</td>
+<td align="right">265</td>
 <td><a href="https://github.com/wadihhannouch"><img src="https://avatars.githubusercontent.com/u/7266621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wadihhannouch"><b>Wadih Hannouch</b></a><br><sub>&#64;wadihhannouch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">267</td>
+<td align="right">266</td>
 <td><a href="https://github.com/Ahmed-Bader"><img src="https://avatars.githubusercontent.com/u/67065998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed-Bader"><b>Ahmed the Green</b></a><br><sub>&#64;Ahmed-Bader</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">20</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">268</td>
+<td align="right">267</td>
 <td><a href="https://github.com/dev-indrajeet"><img src="https://avatars.githubusercontent.com/u/246473694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-indrajeet"><b>Indrajeet Kumar</b></a><br><sub>&#64;dev-indrajeet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">269</td>
+<td align="right">268</td>
 <td><a href="https://github.com/mhdFoaad"><img src="https://avatars.githubusercontent.com/u/294302202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhdFoaad"><b>MhdFoaad</b></a><br><sub>&#64;mhdFoaad</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">270</td>
+<td align="right">269</td>
 <td><a href="https://github.com/almunys"><img src="https://avatars.githubusercontent.com/u/64110882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almunys"><b>khaled almunys</b></a><br><sub>&#64;almunys</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">18</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">271</td>
+<td align="right">270</td>
 <td><a href="https://github.com/abin63"><img src="https://avatars.githubusercontent.com/u/120137545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abin63"><b>Abin Sasi</b></a><br><sub>&#64;abin63</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">272</td>
+<td align="right">271</td>
 <td><a href="https://github.com/ZamanMehmood"><img src="https://avatars.githubusercontent.com/u/96886906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZamanMehmood"><b>Muhammad Zaman Mehmood</b></a><br><sub>&#64;ZamanMehmood</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">273</td>
+<td align="right">272</td>
 <td><a href="https://github.com/MhmedMii"><img src="https://avatars.githubusercontent.com/u/118390459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MhmedMii"><b>Mohamed Mahmoud</b></a><br><sub>&#64;MhmedMii</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">274</td>
+<td align="right">273</td>
 <td><a href="https://github.com/A-lehlouh"><img src="https://avatars.githubusercontent.com/u/222620310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-lehlouh"><b>Abdurahman</b></a><br><sub>&#64;A-lehlouh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">275</td>
+<td align="right">274</td>
 <td><a href="https://github.com/abdullahcodee"><img src="https://avatars.githubusercontent.com/u/63024842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullahcodee"><b>Abduallah El-Khodary</b></a><br><sub>&#64;abdullahcodee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">276</td>
+<td align="right">275</td>
 <td><a href="https://github.com/Adeleid"><img src="https://avatars.githubusercontent.com/u/30592225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adeleid"><b>Adelead</b></a><br><sub>&#64;Adeleid</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">277</td>
+<td align="right">276</td>
 <td><a href="https://github.com/alsanad2"><img src="https://avatars.githubusercontent.com/u/66679711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alsanad2"><b>عبدالرحمن السند -348</b></a><br><sub>&#64;alsanad2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">278</td>
+<td align="right">277</td>
 <td><a href="https://github.com/FewwithFee"><img src="https://avatars.githubusercontent.com/u/158088267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FewwithFee"><b>Fee</b></a><br><sub>&#64;FewwithFee</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">279</td>
+<td align="right">278</td>
 <td><a href="https://github.com/MicheleCedolin"><img src="https://avatars.githubusercontent.com/u/81178904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MicheleCedolin"><b>Michele Cedolin, PhD</b></a><br><sub>&#64;MicheleCedolin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">280</td>
+<td align="right">279</td>
 <td><a href="https://github.com/sakura-source"><img src="https://avatars.githubusercontent.com/u/187053127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sakura-source"><b>Sakura</b></a><br><sub>&#64;sakura-source</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">281</td>
+<td align="right">280</td>
 <td><a href="https://github.com/NerminHabil"><img src="https://avatars.githubusercontent.com/u/77172107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NerminHabil"><b>Nermin Habil</b></a><br><sub>&#64;NerminHabil</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Kuwait , Salmiya</sub></td>
 </tr>
 <tr>
-<td align="right">282</td>
+<td align="right">281</td>
 <td><a href="https://github.com/AhmedRaashwan"><img src="https://avatars.githubusercontent.com/u/36877407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedRaashwan"><b>Ahmed Rashwan</b></a><br><sub>&#64;AhmedRaashwan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">283</td>
+<td align="right">282</td>
 <td><a href="https://github.com/engahnasr22"><img src="https://avatars.githubusercontent.com/u/55181203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engahnasr22"><b>Ahmed Nasr</b></a><br><sub>&#64;engahnasr22</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">284</td>
+<td align="right">283</td>
 <td><a href="https://github.com/Synapsekw"><img src="https://avatars.githubusercontent.com/u/223435046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Synapsekw"><b>Synapse-Solutions</b></a><br><sub>&#64;Synapsekw</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">285</td>
+<td align="right">284</td>
 <td><a href="https://github.com/Adnan-Kanakri"><img src="https://avatars.githubusercontent.com/u/94544746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adnan-Kanakri"><b>Adnan-Kanakri</b></a><br><sub>&#64;Adnan-Kanakri</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">286</td>
+<td align="right">285</td>
 <td><a href="https://github.com/AlmousaM"><img src="https://avatars.githubusercontent.com/u/58348642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlmousaM"><b>Mohsen Almousa</b></a><br><sub>&#64;AlmousaM</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">287</td>
+<td align="right">286</td>
 <td><a href="https://github.com/EngAbdullah743"><img src="https://avatars.githubusercontent.com/u/175512134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EngAbdullah743"><b>abdullah ahmad</b></a><br><sub>&#64;EngAbdullah743</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">288</td>
+<td align="right">287</td>
 <td><a href="https://github.com/shaine-bjp"><img src="https://avatars.githubusercontent.com/u/39570920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaine-bjp"><b>Shaine</b></a><br><sub>&#64;shaine-bjp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">289</td>
+<td align="right">288</td>
 <td><a href="https://github.com/AbdullahSoubeih"><img src="https://avatars.githubusercontent.com/u/38859067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahSoubeih"><b>Abdullah Soubeih</b></a><br><sub>&#64;AbdullahSoubeih</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">290</td>
+<td align="right">289</td>
 <td><a href="https://github.com/omarkhlifi"><img src="https://avatars.githubusercontent.com/u/143967661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarkhlifi"><b>OMAR KHLIFI</b></a><br><sub>&#64;omarkhlifi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">291</td>
+<td align="right">290</td>
 <td><a href="https://github.com/privans"><img src="https://avatars.githubusercontent.com/u/116141079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/privans"><b>Ahmed Al-Mohammed</b></a><br><sub>&#64;privans</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Kuwait City, Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">292</td>
+<td align="right">291</td>
 <td><a href="https://github.com/syrus1986"><img src="https://avatars.githubusercontent.com/u/236451670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syrus1986"><b>SYRUS DSOUZA</b></a><br><sub>&#64;syrus1986</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>KUWAIT</sub></td>
 </tr>
 <tr>
-<td align="right">293</td>
+<td align="right">292</td>
 <td><a href="https://github.com/ahmedmandy"><img src="https://avatars.githubusercontent.com/u/26995387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedmandy"><b>Ahmed Mandy</b></a><br><sub>&#64;ahmedmandy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">294</td>
+<td align="right">293</td>
 <td><a href="https://github.com/rahulpatel-mst"><img src="https://avatars.githubusercontent.com/u/18509205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahulpatel-mst"><b>Rahul Patel</b></a><br><sub>&#64;rahulpatel-mst</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">295</td>
+<td align="right">294</td>
 <td><a href="https://github.com/101269"><img src="https://avatars.githubusercontent.com/u/145538027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/101269"><b>Mohit Sharma</b></a><br><sub>&#64;101269</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">296</td>
+<td align="right">295</td>
 <td><a href="https://github.com/abdulkarim47007"><img src="https://avatars.githubusercontent.com/u/180055047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulkarim47007"><b>Abdulkarim Sanghar</b></a><br><sub>&#64;abdulkarim47007</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">297</td>
+<td align="right">296</td>
 <td><a href="https://github.com/AhlaamKK"><img src="https://avatars.githubusercontent.com/u/54511268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhlaamKK"><b>Ahlaam</b></a><br><sub>&#64;AhlaamKK</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">298</td>
+<td align="right">297</td>
 <td><a href="https://github.com/AhmedRichwan"><img src="https://avatars.githubusercontent.com/u/69339062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedRichwan"><b>Ahmed Richwan</b></a><br><sub>&#64;AhmedRichwan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">299</td>
+<td align="right">298</td>
 <td><a href="https://github.com/arun100"><img src="https://avatars.githubusercontent.com/u/8446115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arun100"><b>Arun Divakar</b></a><br><sub>&#64;arun100</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">300</td>
+<td align="right">299</td>
 <td><a href="https://github.com/khaldounkahaleh"><img src="https://avatars.githubusercontent.com/u/122428867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaldounkahaleh"><b>System7</b></a><br><sub>&#64;khaldounkahaleh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Kuwait City</sub></td>
 </tr>
 <tr>
-<td align="right">301</td>
+<td align="right">300</td>
 <td><a href="https://github.com/RapidAce"><img src="https://avatars.githubusercontent.com/u/206817744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RapidAce"><b>Abdullah Ali Selim</b></a><br><sub>&#64;RapidAce</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">302</td>
+<td align="right">301</td>
 <td><a href="https://github.com/3thanlee070819"><img src="https://avatars.githubusercontent.com/u/96149236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3thanlee070819"><b>3thanlee</b></a><br><sub>&#64;3thanlee070819</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">303</td>
+<td align="right">302</td>
 <td><a href="https://github.com/abdolaziz-avarian"><img src="https://avatars.githubusercontent.com/u/225300987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdolaziz-avarian"><b>Abdolaziz Avarian</b></a><br><sub>&#64;abdolaziz-avarian</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Ahmedi, Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">304</td>
+<td align="right">303</td>
 <td><a href="https://github.com/abdullah312697"><img src="https://avatars.githubusercontent.com/u/37879659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullah312697"><b>Abdullah kamil</b></a><br><sub>&#64;abdullah312697</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">305</td>
+<td align="right">304</td>
 <td><a href="https://github.com/abdultharayil"><img src="https://avatars.githubusercontent.com/u/39048089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdultharayil"><b>Abdul Tharayil</b></a><br><sub>&#64;abdultharayil</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">306</td>
+<td align="right">305</td>
 <td><a href="https://github.com/Ali-Tarek-Mohd"><img src="https://avatars.githubusercontent.com/u/242669416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-Tarek-Mohd"><b>Ali Tarek Mohamed</b></a><br><sub>&#64;Ali-Tarek-Mohd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">307</td>
+<td align="right">306</td>
 <td><a href="https://github.com/K-spce"><img src="https://avatars.githubusercontent.com/u/172366644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K-spce"><b>mohamedkamara</b></a><br><sub>&#64;K-spce</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">308</td>
+<td align="right">307</td>
 <td><a href="https://github.com/Kiztru"><img src="https://avatars.githubusercontent.com/u/63719296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kiztru"><b>Kiztru</b></a><br><sub>&#64;Kiztru</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">309</td>
+<td align="right">308</td>
 <td><a href="https://github.com/moheldesoqy"><img src="https://avatars.githubusercontent.com/u/24883965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moheldesoqy"><b>mohamed</b></a><br><sub>&#64;moheldesoqy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Kuwait City</sub></td>
 </tr>
 <tr>
-<td align="right">310</td>
+<td align="right">309</td>
 <td><a href="https://github.com/muhssen223"><img src="https://avatars.githubusercontent.com/u/79640478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhssen223"><b>Abdul Muhssen Almousawi</b></a><br><sub>&#64;muhssen223</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">311</td>
+<td align="right">310</td>
 <td><a href="https://github.com/salemal3weed"><img src="https://avatars.githubusercontent.com/u/117590196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salemal3weed"><b>Salem Al3weed</b></a><br><sub>&#64;salemal3weed</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">312</td>
+<td align="right">311</td>
 <td><a href="https://github.com/zAhmedKotb"><img src="https://avatars.githubusercontent.com/u/103382346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zAhmedKotb"><b>ahmed&#95;kotb</b></a><br><sub>&#64;zAhmedKotb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">313</td>
+<td align="right">312</td>
 <td><a href="https://github.com/20asm02"><img src="https://avatars.githubusercontent.com/u/81957277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/20asm02"><b>Abdullah Sherif</b></a><br><sub>&#64;20asm02</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">314</td>
+<td align="right">313</td>
 <td><a href="https://github.com/404ab"><img src="https://avatars.githubusercontent.com/u/241354732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/404ab"><b>404AB</b></a><br><sub>&#64;404ab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>KUWAIT</sub></td>
 </tr>
 <tr>
-<td align="right">315</td>
+<td align="right">314</td>
 <td><a href="https://github.com/abdullaamori"><img src="https://avatars.githubusercontent.com/u/1162758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullaamori"><b>abdulla</b></a><br><sub>&#64;abdullaamori</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">316</td>
+<td align="right">315</td>
 <td><a href="https://github.com/ahmad-almazeedi"><img src="https://avatars.githubusercontent.com/u/210642117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmad-almazeedi"><b>Ahmad Almazeedi</b></a><br><sub>&#64;ahmad-almazeedi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">317</td>
+<td align="right">316</td>
 <td><a href="https://github.com/ammar-miyaji"><img src="https://avatars.githubusercontent.com/u/25371688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ammar-miyaji"><b>Ammar Miyaji</b></a><br><sub>&#64;ammar-miyaji</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">318</td>
+<td align="right">317</td>
 <td><a href="https://github.com/DBONLINEPASAL"><img src="https://avatars.githubusercontent.com/u/226215525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DBONLINEPASAL"><b>D&amp;B Online Pasal</b></a><br><sub>&#64;DBONLINEPASAL</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">319</td>
+<td align="right">318</td>
 <td><a href="https://github.com/haddadayman"><img src="https://avatars.githubusercontent.com/u/250816203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haddadayman"><b>Ayman E Haddad</b></a><br><sub>&#64;haddadayman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">320</td>
+<td align="right">319</td>
 <td><a href="https://github.com/kamuuran"><img src="https://avatars.githubusercontent.com/u/55831380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamuuran"><b>kamuuran</b></a><br><sub>&#64;kamuuran</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">321</td>
+<td align="right">320</td>
 <td><a href="https://github.com/ramyks"><img src="https://avatars.githubusercontent.com/u/80927715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramyks"><b>ramyks</b></a><br><sub>&#64;ramyks</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">322</td>
+<td align="right">321</td>
 <td><a href="https://github.com/a7mad33"><img src="https://avatars.githubusercontent.com/u/75056393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a7mad33"><b>Agh.q8</b></a><br><sub>&#64;a7mad33</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">323</td>
+<td align="right">322</td>
 <td><a href="https://github.com/aanthony-sec"><img src="https://avatars.githubusercontent.com/u/286288092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aanthony-sec"><b>Atogbo Anthony</b></a><br><sub>&#64;aanthony-sec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">324</td>
+<td align="right">323</td>
 <td><a href="https://github.com/abdallahatyeh"><img src="https://avatars.githubusercontent.com/u/65418548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallahatyeh"><b>Abdallah Atyeh</b></a><br><sub>&#64;abdallahatyeh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">325</td>
+<td align="right">324</td>
 <td><a href="https://github.com/abdulgaffar23122002"><img src="https://avatars.githubusercontent.com/u/162742601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulgaffar23122002"><b>Abdul Gaffar</b></a><br><sub>&#64;abdulgaffar23122002</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">326</td>
+<td align="right">325</td>
 <td><a href="https://github.com/Abdulrahman-Alkanderi"><img src="https://avatars.githubusercontent.com/u/251032381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulrahman-Alkanderi"><b>Abdulrahman-Alkanderi</b></a><br><sub>&#64;Abdulrahman-Alkanderi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">327</td>
+<td align="right">326</td>
 <td><a href="https://github.com/Abdulwahabb97"><img src="https://avatars.githubusercontent.com/u/81950653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulwahabb97"><b>Abdulwahab Mohammad</b></a><br><sub>&#64;Abdulwahabb97</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">328</td>
+<td align="right">327</td>
 <td><a href="https://github.com/AbeerMohFarooq"><img src="https://avatars.githubusercontent.com/u/97390451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbeerMohFarooq"><b>Abeer Mohammad Farooq</b></a><br><sub>&#64;AbeerMohFarooq</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">329</td>
+<td align="right">328</td>
 <td><a href="https://github.com/Abhaybro"><img src="https://avatars.githubusercontent.com/u/67277339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abhaybro"><b>Abhaybro</b></a><br><sub>&#64;Abhaybro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Mahboula,Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">330</td>
+<td align="right">329</td>
 <td><a href="https://github.com/abthaheer303-eng"><img src="https://avatars.githubusercontent.com/u/320299456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abthaheer303-eng"><b>Abthaheer</b></a><br><sub>&#64;abthaheer303-eng</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">331</td>
+<td align="right">330</td>
 <td><a href="https://github.com/acaskurlu"><img src="https://avatars.githubusercontent.com/u/23365955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acaskurlu"><b>Azam Alp CASKURLU</b></a><br><sub>&#64;acaskurlu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">332</td>
+<td align="right">331</td>
 <td><a href="https://github.com/ahammedanvar"><img src="https://avatars.githubusercontent.com/u/140808522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahammedanvar"><b>Ahammed Anvar</b></a><br><sub>&#64;ahammedanvar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">333</td>
+<td align="right">332</td>
 <td><a href="https://github.com/almosawi07"><img src="https://avatars.githubusercontent.com/u/88848951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almosawi07"><b>Sayed Hassan Almosawi</b></a><br><sub>&#64;almosawi07</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">334</td>
+<td align="right">333</td>
 <td><a href="https://github.com/Captin9090"><img src="https://avatars.githubusercontent.com/u/100249685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Captin9090"><b>Captin90</b></a><br><sub>&#64;Captin9090</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">335</td>
+<td align="right">334</td>
 <td><a href="https://github.com/JoeyHawke-CPU"><img src="https://avatars.githubusercontent.com/u/246070871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoeyHawke-CPU"><b>Josseph John</b></a><br><sub>&#64;JoeyHawke-CPU</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">336</td>
+<td align="right">335</td>
 <td><a href="https://github.com/m-salahi"><img src="https://avatars.githubusercontent.com/u/325978665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-salahi"><b>Mohammad Salahi</b></a><br><sub>&#64;m-salahi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">337</td>
+<td align="right">336</td>
 <td><a href="https://github.com/osamaguc"><img src="https://avatars.githubusercontent.com/u/1519831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osamaguc"><b>osama</b></a><br><sub>&#64;osamaguc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">338</td>
+<td align="right">337</td>
 <td><a href="https://github.com/PlesseyMathews"><img src="https://avatars.githubusercontent.com/u/3136349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PlesseyMathews"><b>Plessey Mathews</b></a><br><sub>&#64;PlesseyMathews</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">339</td>
+<td align="right">338</td>
 <td><a href="https://github.com/Samurai-Zoro"><img src="https://avatars.githubusercontent.com/u/88025398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samurai-Zoro"><b>AbdulRahman Ludeen</b></a><br><sub>&#64;Samurai-Zoro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">340</td>
+<td align="right">339</td>
 <td><a href="https://github.com/shaiksameer0703-design"><img src="https://avatars.githubusercontent.com/u/267956230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaiksameer0703-design"><b>Shaik Sameer Salahuddin</b></a><br><sub>&#64;shaiksameer0703-design</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">341</td>
+<td align="right">340</td>
 <td><a href="https://github.com/tersnetwork"><img src="https://avatars.githubusercontent.com/u/5442116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tersnetwork"><b>Tersnetwork</b></a><br><sub>&#64;tersnetwork</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">342</td>
+<td align="right">341</td>
 <td><a href="https://github.com/0xarajaa"><img src="https://avatars.githubusercontent.com/u/283485785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xarajaa"><b>0xARAJAA</b></a><br><sub>&#64;0xarajaa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait City, Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">343</td>
+<td align="right">342</td>
 <td><a href="https://github.com/A7ssas"><img src="https://avatars.githubusercontent.com/u/6842752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A7ssas"><b>S3D</b></a><br><sub>&#64;A7ssas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">344</td>
+<td align="right">343</td>
 <td><a href="https://github.com/abdallah7717"><img src="https://avatars.githubusercontent.com/u/300220808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallah7717"><b>Abdallah Elsayed</b></a><br><sub>&#64;abdallah7717</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">345</td>
+<td align="right">344</td>
 <td><a href="https://github.com/abdallahmedhat23"><img src="https://avatars.githubusercontent.com/u/47894016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallahmedhat23"><b>Abdallah Medhat</b></a><br><sub>&#64;abdallahmedhat23</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">346</td>
+<td align="right">345</td>
 <td><a href="https://github.com/Abdulazizalfailkawi"><img src="https://avatars.githubusercontent.com/u/244079349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulazizalfailkawi"><b>Abdulaziz</b></a><br><sub>&#64;Abdulazizalfailkawi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">347</td>
+<td align="right">346</td>
 <td><a href="https://github.com/abdulrahmanfaraj97-glitch"><img src="https://avatars.githubusercontent.com/u/276407112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulrahmanfaraj97-glitch"><b>Abdulrahman Faraj</b></a><br><sub>&#64;abdulrahmanfaraj97-glitch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">348</td>
+<td align="right">347</td>
 <td><a href="https://github.com/abhshekydv"><img src="https://avatars.githubusercontent.com/u/39748177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abhshekydv"><b>Abhishek</b></a><br><sub>&#64;abhshekydv</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">349</td>
+<td align="right">348</td>
 <td><a href="https://github.com/Ahmad-Alkhalaf"><img src="https://avatars.githubusercontent.com/u/76259161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmad-Alkhalaf"><b>Ahmad Alkhalaf</b></a><br><sub>&#64;Ahmad-Alkhalaf</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">350</td>
+<td align="right">349</td>
 <td><a href="https://github.com/AHMED7GHONEIM"><img src="https://avatars.githubusercontent.com/u/41997872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AHMED7GHONEIM"><b>AHMED GHONEIM</b></a><br><sub>&#64;AHMED7GHONEIM</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">351</td>
+<td align="right">350</td>
 <td><a href="https://github.com/Ahmedab0"><img src="https://avatars.githubusercontent.com/u/38362624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmedab0"><b>Ahmed Mohamed</b></a><br><sub>&#64;Ahmedab0</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait city</sub></td>
 </tr>
 <tr>
-<td align="right">352</td>
+<td align="right">351</td>
 <td><a href="https://github.com/arinborg"><img src="https://avatars.githubusercontent.com/u/73216004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arinborg"><b>Arinborg</b></a><br><sub>&#64;arinborg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">353</td>
+<td align="right">352</td>
 <td><a href="https://github.com/Emad-khalid"><img src="https://avatars.githubusercontent.com/u/229481759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emad-khalid"><b>Emad khalid</b></a><br><sub>&#64;Emad-khalid</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">354</td>
+<td align="right">353</td>
 <td><a href="https://github.com/mafalkhaldi"><img src="https://avatars.githubusercontent.com/u/68554570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mafalkhaldi"><b>Mohammad Alkhaldi</b></a><br><sub>&#64;mafalkhaldi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">355</td>
+<td align="right">354</td>
 <td><a href="https://github.com/Mak241288"><img src="https://avatars.githubusercontent.com/u/289285182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mak241288"><b>Mohammad Suleiman</b></a><br><sub>&#64;Mak241288</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">356</td>
+<td align="right">355</td>
 <td><a href="https://github.com/Mobarakhossainofficial"><img src="https://avatars.githubusercontent.com/u/185987832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mobarakhossainofficial"><b>Mobarak Hossain Mobo</b></a><br><sub>&#64;Mobarakhossainofficial</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">357</td>
+<td align="right">356</td>
 <td><a href="https://github.com/MohammedJouhar"><img src="https://avatars.githubusercontent.com/u/54748263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedJouhar"><b>Mohammed Jouhar</b></a><br><sub>&#64;MohammedJouhar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">358</td>
+<td align="right">357</td>
 <td><a href="https://github.com/Naimah"><img src="https://avatars.githubusercontent.com/u/11379987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naimah"><b>naimah</b></a><br><sub>&#64;Naimah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">359</td>
+<td align="right">358</td>
 <td><a href="https://github.com/Salman-IT"><img src="https://avatars.githubusercontent.com/u/124792160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Salman-IT"><b>Salman Khan</b></a><br><sub>&#64;Salman-IT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">360</td>
+<td align="right">359</td>
 <td><a href="https://github.com/Talal-Diwaniya-devart"><img src="https://avatars.githubusercontent.com/u/225539500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Talal-Diwaniya-devart"><b>Talal Diwaniya Devart</b></a><br><sub>&#64;Talal-Diwaniya-devart</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">361</td>
+<td align="right">360</td>
 <td><a href="https://github.com/Yusufranapur"><img src="https://avatars.githubusercontent.com/u/99748918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yusufranapur"><b>Yusuf Ranapurwala</b></a><br><sub>&#64;Yusufranapur</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">362</td>
+<td align="right">361</td>
 <td><a href="https://github.com/zainab047"><img src="https://avatars.githubusercontent.com/u/121396219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zainab047"><b>Zainab</b></a><br><sub>&#64;zainab047</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">363</td>
+<td align="right">362</td>
 <td><a href="https://github.com/1889m"><img src="https://avatars.githubusercontent.com/u/112215011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1889m"><b>Mohamed</b></a><br><sub>&#64;1889m</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">364</td>
+<td align="right">363</td>
 <td><a href="https://github.com/a9224"><img src="https://avatars.githubusercontent.com/u/76631646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a9224"><b>Aisha</b></a><br><sub>&#64;a9224</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">365</td>
+<td align="right">364</td>
 <td><a href="https://github.com/AbbasTechInvest"><img src="https://avatars.githubusercontent.com/u/124574276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbbasTechInvest"><b>Abbas</b></a><br><sub>&#64;AbbasTechInvest</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">366</td>
+<td align="right">365</td>
 <td><a href="https://github.com/abdalwhabq7-create"><img src="https://avatars.githubusercontent.com/u/289076167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdalwhabq7-create"><b>abdulwhab nasser</b></a><br><sub>&#64;abdalwhabq7-create</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">367</td>
+<td align="right">366</td>
 <td><a href="https://github.com/Abdelrahmanelnatat"><img src="https://avatars.githubusercontent.com/u/142300499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdelrahmanelnatat"><b>Abdelrahman elnatat</b></a><br><sub>&#64;Abdelrahmanelnatat</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">368</td>
+<td align="right">367</td>
 <td><a href="https://github.com/abdhdYT"><img src="https://avatars.githubusercontent.com/u/187101854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdhdYT"><b>ABDHD</b></a><br><sub>&#64;abdhdYT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">369</td>
+<td align="right">368</td>
 <td><a href="https://github.com/AbdullahAlEid"><img src="https://avatars.githubusercontent.com/u/61859073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahAlEid"><b>AbdullahAlEid</b></a><br><sub>&#64;AbdullahAlEid</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">370</td>
+<td align="right">369</td>
 <td><a href="https://github.com/aboomr"><img src="https://avatars.githubusercontent.com/u/8000622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aboomr"><b>ABOOMR</b></a><br><sub>&#64;aboomr</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">371</td>
+<td align="right">370</td>
 <td><a href="https://github.com/Adel-Alsanad"><img src="https://avatars.githubusercontent.com/u/98621635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adel-Alsanad"><b>Adel Alsanad</b></a><br><sub>&#64;Adel-Alsanad</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">372</td>
+<td align="right">371</td>
 <td><a href="https://github.com/adibrahimi"><img src="https://avatars.githubusercontent.com/u/45166731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adibrahimi"><b>Adib Rahimi</b></a><br><sub>&#64;adibrahimi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">373</td>
+<td align="right">372</td>
 <td><a href="https://github.com/afreenadhil"><img src="https://avatars.githubusercontent.com/u/105785474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afreenadhil"><b>afreen</b></a><br><sub>&#64;afreenadhil</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">374</td>
+<td align="right">373</td>
 <td><a href="https://github.com/ahmdalbrak"><img src="https://avatars.githubusercontent.com/u/67614526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmdalbrak"><b>ahmdalbrak</b></a><br><sub>&#64;ahmdalbrak</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>KUWAIT</sub></td>
 </tr>
 <tr>
-<td align="right">375</td>
+<td align="right">374</td>
 <td><a href="https://github.com/ahmedFathy-22"><img src="https://avatars.githubusercontent.com/u/287963438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedFathy-22"><b>Ahmed Fathy</b></a><br><sub>&#64;ahmedFathy-22</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">376</td>
+<td align="right">375</td>
 <td><a href="https://github.com/Aliwiiz"><img src="https://avatars.githubusercontent.com/u/117067326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aliwiiz"><b>Ali Abakar</b></a><br><sub>&#64;Aliwiiz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">377</td>
+<td align="right">376</td>
 <td><a href="https://github.com/Almesbah"><img src="https://avatars.githubusercontent.com/u/42172673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Almesbah"><b>Ibn Mesbah</b></a><br><sub>&#64;Almesbah</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">378</td>
+<td align="right">377</td>
 <td><a href="https://github.com/beebeh-dev"><img src="https://avatars.githubusercontent.com/u/185677730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beebeh-dev"><b>Falujah-Infosec</b></a><br><sub>&#64;beebeh-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">379</td>
+<td align="right">378</td>
 <td><a href="https://github.com/elzaiem"><img src="https://avatars.githubusercontent.com/u/38461257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elzaiem"><b>Hussein</b></a><br><sub>&#64;elzaiem</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">380</td>
+<td align="right">379</td>
 <td><a href="https://github.com/gedamarket"><img src="https://avatars.githubusercontent.com/u/296359138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gedamarket"><b>gedamarket</b></a><br><sub>&#64;gedamarket</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">381</td>
+<td align="right">380</td>
 <td><a href="https://github.com/ibr4him-kw"><img src="https://avatars.githubusercontent.com/u/240370955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibr4him-kw"><b>IBRAHIM</b></a><br><sub>&#64;ibr4him-kw</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Al Mangaf Block 4 Street 14 Aziziya Near Sultan…</sub></td>
 </tr>
 <tr>
-<td align="right">382</td>
+<td align="right">381</td>
 <td><a href="https://github.com/iNulli"><img src="https://avatars.githubusercontent.com/u/222590604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iNulli"><b>Null</b></a><br><sub>&#64;iNulli</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait City</sub></td>
 </tr>
 <tr>
-<td align="right">383</td>
+<td align="right">382</td>
 <td><a href="https://github.com/MahHusni"><img src="https://avatars.githubusercontent.com/u/147593170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahHusni"><b>Mohammad Hosni Alhasan</b></a><br><sub>&#64;MahHusni</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">384</td>
+<td align="right">383</td>
 <td><a href="https://github.com/mAlqenai"><img src="https://avatars.githubusercontent.com/u/1064943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mAlqenai"><b>mAlqenai</b></a><br><sub>&#64;mAlqenai</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">385</td>
+<td align="right">384</td>
 <td><a href="https://github.com/masthan8"><img src="https://avatars.githubusercontent.com/u/43437325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masthan8"><b>Mohamed Masthan</b></a><br><sub>&#64;masthan8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">386</td>
+<td align="right">385</td>
 <td><a href="https://github.com/nasarbashag"><img src="https://avatars.githubusercontent.com/u/71584476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nasarbashag"><b>Nasar Basha</b></a><br><sub>&#64;nasarbashag</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">387</td>
+<td align="right">386</td>
 <td><a href="https://github.com/OgCheckout"><img src="https://avatars.githubusercontent.com/u/70129890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OgCheckout"><b>Team Og</b></a><br><sub>&#64;OgCheckout</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">388</td>
+<td align="right">387</td>
 <td><a href="https://github.com/RentalKW31"><img src="https://avatars.githubusercontent.com/u/29915214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RentalKW31"><b>fares.rental مساعدك الشخصي في الكويت لتأجير السيارات</b></a><br><sub>&#64;RentalKW31</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">389</td>
+<td align="right">388</td>
 <td><a href="https://github.com/xtcworld"><img src="https://avatars.githubusercontent.com/u/35536378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xtcworld"><b>Jonathon Adamosky</b></a><br><sub>&#64;xtcworld</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Worldwide from Miami - Kuwait - Canberra-Tokyo</sub></td>
 </tr>
 <tr>
-<td align="right">390</td>
+<td align="right">389</td>
 <td><a href="https://github.com/yousef-melhem"><img src="https://avatars.githubusercontent.com/u/41132827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousef-melhem"><b>Mr Melhem</b></a><br><sub>&#64;yousef-melhem</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">391</td>
+<td align="right">390</td>
 <td><a href="https://github.com/002050"><img src="https://avatars.githubusercontent.com/u/122517080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/002050"><b>Kiran poudyal</b></a><br><sub>&#64;002050</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">392</td>
+<td align="right">391</td>
 <td><a href="https://github.com/1kwjobs"><img src="https://avatars.githubusercontent.com/u/211889669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1kwjobs"><b>1KWJOBS</b></a><br><sub>&#64;1kwjobs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">393</td>
+<td align="right">392</td>
 <td><a href="https://github.com/90078423fawaz"><img src="https://avatars.githubusercontent.com/u/104701789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/90078423fawaz"><b>Booss</b></a><br><sub>&#64;90078423fawaz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">394</td>
+<td align="right">393</td>
 <td><a href="https://github.com/A-R-Soltani"><img src="https://avatars.githubusercontent.com/u/301664628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-R-Soltani"><b>Ahmad Reza Soltani</b></a><br><sub>&#64;A-R-Soltani</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">395</td>
+<td align="right">394</td>
 <td><a href="https://github.com/a2amin02"><img src="https://avatars.githubusercontent.com/u/290432268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a2amin02"><b>Alaa</b></a><br><sub>&#64;a2amin02</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">396</td>
+<td align="right">395</td>
 <td><a href="https://github.com/A7xq8"><img src="https://avatars.githubusercontent.com/u/124229188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A7xq8"><b>Ahmed Sharaf Montaser</b></a><br><sub>&#64;A7xq8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">397</td>
+<td align="right">396</td>
 <td><a href="https://github.com/aasimsy"><img src="https://avatars.githubusercontent.com/u/67192090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aasimsy"><b>Aasim</b></a><br><sub>&#64;aasimsy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">398</td>
+<td align="right">397</td>
 <td><a href="https://github.com/AbbasTawa"><img src="https://avatars.githubusercontent.com/u/95961752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbbasTawa"><b>Abbas Tawa BA Hons, FMP</b></a><br><sub>&#64;AbbasTawa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">399</td>
+<td align="right">398</td>
 <td><a href="https://github.com/Abdullah-ai-btc"><img src="https://avatars.githubusercontent.com/u/251808421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdullah-ai-btc"><b>Abdullah</b></a><br><sub>&#64;Abdullah-ai-btc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">400</td>
+<td align="right">399</td>
 <td><a href="https://github.com/abdullahalmutairi1999"><img src="https://avatars.githubusercontent.com/u/144823566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullahalmutairi1999"><b>abdullah almutairi</b></a><br><sub>&#64;abdullahalmutairi1999</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">401</td>
+<td align="right">400</td>
 <td><a href="https://github.com/Abdullrehmanaldin"><img src="https://avatars.githubusercontent.com/u/96695000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdullrehmanaldin"><b>Abdullrehman Al din</b></a><br><sub>&#64;Abdullrehmanaldin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">402</td>
+<td align="right">401</td>
 <td><a href="https://github.com/abdussalam811734-del"><img src="https://avatars.githubusercontent.com/u/266411591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdussalam811734-del"><b>Luqman king 👑</b></a><br><sub>&#64;abdussalam811734-del</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">403</td>
+<td align="right">402</td>
 <td><a href="https://github.com/AbhinavAnish"><img src="https://avatars.githubusercontent.com/u/68197971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbhinavAnish"><b>Abhinav Anish</b></a><br><sub>&#64;AbhinavAnish</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">404</td>
+<td align="right">403</td>
 <td><a href="https://github.com/abhishekdev108"><img src="https://avatars.githubusercontent.com/u/81605394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abhishekdev108"><b>Abhishek kumar</b></a><br><sub>&#64;abhishekdev108</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">405</td>
+<td align="right">404</td>
 <td><a href="https://github.com/abshertam"><img src="https://avatars.githubusercontent.com/u/160441861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abshertam"><b>Absher tam</b></a><br><sub>&#64;abshertam</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">406</td>
+<td align="right">405</td>
 <td><a href="https://github.com/abuayman123"><img src="https://avatars.githubusercontent.com/u/97674567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abuayman123"><b>abuayman123</b></a><br><sub>&#64;abuayman123</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">407</td>
+<td align="right">406</td>
 <td><a href="https://github.com/abusaleh2344"><img src="https://avatars.githubusercontent.com/u/148184759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abusaleh2344"><b>Abu Saleh</b></a><br><sub>&#64;abusaleh2344</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">408</td>
+<td align="right">407</td>
 <td><a href="https://github.com/AceAlloushX"><img src="https://avatars.githubusercontent.com/u/112320059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AceAlloushX"><b>Mohammad Alloush</b></a><br><sub>&#64;AceAlloushX</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">409</td>
+<td align="right">408</td>
 <td><a href="https://github.com/AEASodium"><img src="https://avatars.githubusercontent.com/u/189890890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AEASodium"><b>Ahmad Emad El Dien Abdelkader</b></a><br><sub>&#64;AEASodium</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">410</td>
+<td align="right">409</td>
 <td><a href="https://github.com/aeb2410"><img src="https://avatars.githubusercontent.com/u/22787878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aeb2410"><b>Aamir Bondre</b></a><br><sub>&#64;aeb2410</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">411</td>
+<td align="right">410</td>
 <td><a href="https://github.com/agk90"><img src="https://avatars.githubusercontent.com/u/57655444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agk90"><b>Abdulrahman Aladwani</b></a><br><sub>&#64;agk90</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">412</td>
+<td align="right">411</td>
 <td><a href="https://github.com/AhmadAleneziQ8"><img src="https://avatars.githubusercontent.com/u/145878304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadAleneziQ8"><b>Ahmad Alenezi</b></a><br><sub>&#64;AhmadAleneziQ8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">413</td>
+<td align="right">412</td>
 <td><a href="https://github.com/ahmed-jiranna"><img src="https://avatars.githubusercontent.com/u/288648803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-jiranna"><b>Ahmed Samir</b></a><br><sub>&#64;ahmed-jiranna</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait City, Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">414</td>
+<td align="right">413</td>
 <td><a href="https://github.com/AhmedyYahya"><img src="https://avatars.githubusercontent.com/u/207208182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedyYahya"><b>Ahmed Yahya</b></a><br><sub>&#64;AhmedyYahya</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">415</td>
+<td align="right">414</td>
 <td><a href="https://github.com/Ala2Dashti"><img src="https://avatars.githubusercontent.com/u/1079567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ala2Dashti"><b>Ala2Dashti</b></a><br><sub>&#64;Ala2Dashti</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait city</sub></td>
 </tr>
 <tr>
-<td align="right">416</td>
+<td align="right">415</td>
 <td><a href="https://github.com/ALGHALYA"><img src="https://avatars.githubusercontent.com/u/29627108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALGHALYA"><b>ALGHALYA</b></a><br><sub>&#64;ALGHALYA</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>KUWAIT</sub></td>
 </tr>
 <tr>
-<td align="right">417</td>
+<td align="right">416</td>
 <td><a href="https://github.com/AlhasanDeveloper"><img src="https://avatars.githubusercontent.com/u/38138598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlhasanDeveloper"><b>ABA</b></a><br><sub>&#64;AlhasanDeveloper</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">418</td>
+<td align="right">417</td>
 <td><a href="https://github.com/ali-2465"><img src="https://avatars.githubusercontent.com/u/63744593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali-2465"><b>Ali</b></a><br><sub>&#64;ali-2465</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">419</td>
+<td align="right">418</td>
 <td><a href="https://github.com/BoDalal-ar"><img src="https://avatars.githubusercontent.com/u/154657520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BoDalal-ar"><b>mohamed dalal</b></a><br><sub>&#64;BoDalal-ar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">420</td>
+<td align="right">419</td>
 <td><a href="https://github.com/Epic-token"><img src="https://avatars.githubusercontent.com/u/71323031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Epic-token"><b>Epic</b></a><br><sub>&#64;Epic-token</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">421</td>
+<td align="right">420</td>
 <td><a href="https://github.com/Fendrithxfe42W"><img src="https://avatars.githubusercontent.com/u/219834262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fendrithxfe42W"><b>Fendrithxfe42W</b></a><br><sub>&#64;Fendrithxfe42W</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sage, Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">422</td>
+<td align="right">421</td>
 <td><a href="https://github.com/fyn1986"><img src="https://avatars.githubusercontent.com/u/86539346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fyn1986"><b>Faisal Al-N</b></a><br><sub>&#64;fyn1986</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">423</td>
+<td align="right">422</td>
 <td><a href="https://github.com/hmalhindal"><img src="https://avatars.githubusercontent.com/u/215922171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmalhindal"><b>Haytham AlHindal</b></a><br><sub>&#64;hmalhindal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">424</td>
+<td align="right">423</td>
 <td><a href="https://github.com/KaDhafiri"><img src="https://avatars.githubusercontent.com/u/99982901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KaDhafiri"><b>KA Dhafiri</b></a><br><sub>&#64;KaDhafiri</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">425</td>
+<td align="right">424</td>
 <td><a href="https://github.com/lordlaundry"><img src="https://avatars.githubusercontent.com/u/23296986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordlaundry"><b>The Lord Laundry</b></a><br><sub>&#64;lordlaundry</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Mahboula, Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">426</td>
+<td align="right">425</td>
 <td><a href="https://github.com/otter-leap833791"><img src="https://avatars.githubusercontent.com/u/341425721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/otter-leap833791"><b>otter-leap833791</b></a><br><sub>&#64;otter-leap833791</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Sage, Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">427</td>
+<td align="right">426</td>
 <td><a href="https://github.com/siroq8"><img src="https://avatars.githubusercontent.com/u/86875035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siroq8"><b>siroq8</b></a><br><sub>&#64;siroq8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">428</td>
+<td align="right">427</td>
 <td><a href="https://github.com/Sulaimanadhikarath"><img src="https://avatars.githubusercontent.com/u/79643298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sulaimanadhikarath"><b>Sulaiman Adhikarath</b></a><br><sub>&#64;Sulaimanadhikarath</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
@@ -3025,7 +3018,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 428 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 427 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

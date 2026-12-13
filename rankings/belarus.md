@@ -289,17 +289,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/Python-100-days"><b>BEPb/Python-100-days</b></a><br><sub>Изучи питон / python за 100 дней</sub></td>
+<td align="right"><b>393</b></td>
+<td align="right">60</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/basiliscos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/basiliscos/cpp-rotor"><b>basiliscos/cpp-rotor</b></a><br><sub>Event loop friendly C++ actor micro-framework, supervisable</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">37</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/Python-100-days"><b>BEPb/Python-100-days</b></a><br><sub>Изучи питон / python за 100 дней</sub></td>
-<td align="right"><b>392</b></td>
-<td align="right">60</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -464,262 +464,262 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/image_to_ascii"><b>BEPb/image&#95;to&#95;ascii</b></a><br><sub>Everything is very simple: you either download a picture file or specify its link when running a python script, and out…</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">18</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/nezaboodka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nezaboodka/nevod"><b>nezaboodka/nevod</b></a><br><sub>Nevod is a language and technology for pattern-based text search.</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">5</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Sinomor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sinomor/delta-shell"><b>Sinomor/delta-shell</b></a><br><sub>A shell for for niri and hyprland</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/zhiburt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiburt/expectrl"><b>zhiburt/expectrl</b></a><br><sub>A rust library for controlling interactive programs in a pseudo-terminal</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">18</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/xsltdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsltdev/reactdev.ru"><b>xsltdev/reactdev.ru</b></a><br><sub>Справочник React и экосистемы</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/SecondThundeR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SecondThundeR/DokiDoki-RenPy"><b>SecondThundeR/DokiDoki-RenPy</b></a><br><sub>Decompiled and formatted code of old DDLC for RenPy Launcher (Only for modding and internal use)</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">44</td>
 <td>Ren&#39;Py</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/ableton-patcher"><b>unspok3n/ableton-patcher</b></a><br><sub>Customizable license key patcher &amp; keygen for Ableton Live with an auto installation search</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">25</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/barbushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbushin/javascript-errors-notifier"><b>barbushin/javascript-errors-notifier</b></a><br><sub>Google Chrome and Firefox extension that notifies about JavaScritp errors by icon in address bar &amp; popups</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">56</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/svishnevsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svishnevsky/PDFtoPrinter"><b>svishnevsky/PDFtoPrinter</b></a><br><sub>.Net Wrapper over PDFtoPrinter util allows to print PDF files.</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">43</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/gojuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gojuno/swarmer"><b>gojuno/swarmer</b></a> <sub>archived</sub><br><sub>Reactive tool to create and start multiple Android Emulators in parallel.</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">17</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Cooler2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cooler2/ApusGameEngine"><b>Cooler2/ApusGameEngine</b></a><br><sub>An open source Delphi/Pascal game engine</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">33</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/cyberspace-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyberspace-dev/cyberspace-sdk"><b>cyberspace-dev/cyberspace-sdk</b></a><br><sub>Cyberspace.dev - Online Competition For Coders.</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/EldarMuradau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EldarMuradau/EraEngine"><b>EldarMuradau/EraEngine</b></a><br><sub>Open source C++ 3D game engine</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">17</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/indiesoftby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/indiesoftby/defold-scene3d"><b>indiesoftby/defold-scene3d</b></a><br><sub>Scene3D is a collection of scripts, materials and tools to help you develop 3D games with the Defold game engine.</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">12</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Nice3point.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nice3point/RevitToolkit"><b>Nice3point/RevitToolkit</b></a><br><sub>Toolkit for Revit plugin development</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">30</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/yzh44yzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yzh44yzh/elixir_course"><b>yzh44yzh/elixir&#95;course</b></a><br><sub>Elixir language training course, part 1</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">41</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/therepanic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therepanic/openleetcode"><b>therepanic/openleetcode</b></a><br><sub>we have democratized the LeetCode tests</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">6</td>
 <td>Haskell</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/DmitryScaletta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DmitryScaletta/twitch-dlp"><b>DmitryScaletta/twitch-dlp</b></a><br><sub>Download any Twitch VODs from the start during a live broadcast</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/YauhenKavalchuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YauhenKavalchuk/design-patterns"><b>YauhenKavalchuk/design-patterns</b></a><br><sub>Код учебного курса “JavaScript Паттерны” на YouTube-канале webDev (https://tinyurl.com/m2yabk7z)</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">81</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Nice3point.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nice3point/RevitExtensions"><b>Nice3point/RevitExtensions</b></a><br><sub>Extensions for Revit plugin development</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">46</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/ekokotov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ekokotov/object-table"><b>ekokotov/object-table</b></a><br><sub>Angular directive to easy create dynamic tables from source or URL with sorting, filtering and pagination. Smart templa…</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">52</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/sbeliakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sbeliakou/playpit-labs"><b>sbeliakou/playpit-labs</b></a></td>
 <td align="right"><b>169</b></td>
 <td align="right">55</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/awwit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awwit/httpserver"><b>awwit/httpserver</b></a><br><sub>Http server is written on C++14 language. Dynamic libraries act as applications for the server (&#42;.so - linux, &#42;.dll - w…</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">68</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/oleg-py.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oleg-py/meow-mtl"><b>oleg-py/meow-mtl</b></a><br><sub>Next Level MTL for Scala</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">20</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/k1ngmang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k1ngmang/lazurite"><b>k1ngmang/lazurite</b></a><br><sub>simple functional programming language</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">14</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/WiNE-iNEFF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WiNE-iNEFF/Simple_Prompt_Generator"><b>WiNE-iNEFF/Simple&#95;Prompt&#95;Generator</b></a><br><sub>A user-friendly tool for generating high-quality text prompts for AI image generation models like Midjourney, DALL-E, S…</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Stiffstream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stiffstream/json_dto"><b>Stiffstream/json&#95;dto</b></a><br><sub>A small header-only library for converting data between json representation and c++ structs</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">19</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/AndreiDrang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndreiDrang/python3-anticaptcha"><b>AndreiDrang/python3-anticaptcha</b></a><br><sub>Python library for AntiCaptcha.</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/jekhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekhor/yogabook-linux"><b>jekhor/yogabook-linux</b></a><br><sub>Yoga Book Linux porting efforts, umbrella repository for link all pieces together</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">16</td>
 <td>ASL</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/xsltdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsltdev/nodejsdev.ru"><b>xsltdev/nodejsdev.ru</b></a><br><sub>Справочник Node.js</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">33</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/xsltdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsltdev/xsltdev.ru"><b>xsltdev/xsltdev.ru</b></a><br><sub>Справочник XSLT и XPath</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">33</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
+<td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/tryhackme"><b>BEPb/tryhackme</b></a></td>
+<td align="right"><b>160</b></td>
+<td align="right">16</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/androidbroadcast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/androidbroadcast/Android-Notification-DSL"><b>androidbroadcast/Android-Notification-DSL</b></a> <sub>archived</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/tryhackme"><b>BEPb/tryhackme</b></a></td>
-<td align="right"><b>159</b></td>
-<td align="right">16</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Semigradsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Semigradsky/fe-events-talks-meetups"><b>Semigradsky/fe-events-talks-meetups</b></a><br><sub>&#91;RU&#93; Frontend events, talks, meetups</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/yltsrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yltsrc/geocalc"><b>yltsrc/geocalc</b></a><br><sub>Geographic calculations for Elixir</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">23</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ByMedion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByMedion/macos-wine-steam"><b>ByMedion/macos-wine-steam</b></a><br><sub>One-click solution to run Windows Steam games on Apple Silicon Mac (Wine + DXMT)</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">13</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/chayka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chayka/jQuery.Scroolly"><b>chayka/jQuery.Scroolly</b></a><br><sub>jQuery Scroolly plugin that gives you full control on scrolling effects</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">33</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/sergey-brutsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergey-brutsky/mi-home"><b>sergey-brutsky/mi-home</b></a><br><sub>С# API for Xiaomi Mi Home devices</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">35</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 155 stars; 150 attributed candidates are tracked.
+- 141 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

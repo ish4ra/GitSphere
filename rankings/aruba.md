@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 12 Dec 2026 | <a href="../data/AW.json">JSON</a> |
 
-> **Not yet re-verified.** 86 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 84 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -123,17 +123,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/brenchies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brenchies/surfsideGEE"><b>brenchies/surfsideGEE</b></a></td>
-<td align="right"><b>2</b></td>
+<td><img src="https://github.com/University-of-Aruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/University-of-Aruba/papiamento-keyword-spotting"><b>University-of-Aruba/papiamento-keyword-spotting</b></a><br><sub>This repository accompanies the thesis &quot;Speech-to-text model for keyword spotting applications in the Papiamento langua…</sub></td>
+<td align="right"><b>3</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/University-of-Aruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/University-of-Aruba/papiamento-keyword-spotting"><b>University-of-Aruba/papiamento-keyword-spotting</b></a></td>
+<td><img src="https://github.com/brenchies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brenchies/surfsideGEE"><b>brenchies/surfsideGEE</b></a><br><sub>Google Earth Engine scripts for mapping coastal environment</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
-<td>Jupyter Notebook</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 100 attributed candidates are tracked.
-- 86 entries were carried over from the previous dataset and are pending revalidation.
+- 84 entries were carried over from the previous dataset and are pending revalidation.
 - 103 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 11 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

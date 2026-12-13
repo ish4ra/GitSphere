@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **148** | 23 Nov 2026 | <a href="../../data/contributors/SG.json">JSON</a> |
+| 🟡 Provisional | **148** | 24 Nov 2026 | <a href="../../data/contributors/SG.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/justrach"><img src="https://avatars.githubusercontent.com/u/54503978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justrach"><b>Rach</b></a><br><sub>&#64;justrach · 507 followers</sub></td>
+<td><a href="https://github.com/justrach"><img src="https://avatars.githubusercontent.com/u/54503978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justrach"><b>Rach</b></a><br><sub>&#64;justrach · 516 followers</sub></td>
 <td align="right"><b>16,754</b></td>
 <td align="right">11,921</td>
 <td align="right">2,889</td>
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/lupyuen"><img src="https://avatars.githubusercontent.com/u/9960133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lupyuen"><b>Lup Yuen Lee</b></a><br><sub>&#64;lupyuen · 888 followers</sub></td>
+<td><a href="https://github.com/lupyuen"><img src="https://avatars.githubusercontent.com/u/9960133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lupyuen"><b>Lup Yuen Lee</b></a><br><sub>&#64;lupyuen · 889 followers</sub></td>
 <td align="right"><b>4,872</b></td>
 <td align="right">4,613</td>
 <td align="right">18</td>
@@ -188,11 +188,11 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/kenken64"><img src="https://avatars.githubusercontent.com/u/631205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenken64"><b>Kenken64 (Kenneth)</b></a><br><sub>&#64;kenken64 · 348 followers</sub></td>
-<td align="right"><b>2,819</b></td>
-<td align="right">2,605</td>
-<td align="right">116</td>
+<td align="right"><b>2,618</b></td>
+<td align="right">2,449</td>
+<td align="right">79</td>
 <td align="right">0</td>
-<td align="right">26</td>
+<td align="right">23</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -1177,7 +1177,7 @@
 </tr>
 <tr>
 <td align="right">129</td>
-<td><a href="https://github.com/honghuac"><img src="https://avatars.githubusercontent.com/u/8625482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honghuac"><b>Hong</b></a><br><sub>&#64;honghuac · 112 followers</sub></td>
+<td><a href="https://github.com/honghuac"><img src="https://avatars.githubusercontent.com/u/8625482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honghuac"><b>Hong</b></a><br><sub>&#64;honghuac · 125 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">10</td>
 <td align="right">0</td>
@@ -1231,15 +1231,6 @@
 </tr>
 <tr>
 <td align="right">135</td>
-<td><a href="https://github.com/QC-L"><img src="https://avatars.githubusercontent.com/u/13861040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QC-L"><b>QiChang Li</b></a><br><sub>&#64;QC-L · 562 followers</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">136</td>
 <td><a href="https://github.com/shantanu561993"><img src="https://avatars.githubusercontent.com/u/8576432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shantanu561993"><b>Shantanu Khandelwal</b></a><br><sub>&#64;shantanu561993 · 178 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
@@ -1248,7 +1239,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">137</td>
+<td align="right">136</td>
 <td><a href="https://github.com/supercomputra"><img src="https://avatars.githubusercontent.com/u/17508929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/supercomputra"><b>Putra Z</b></a><br><sub>&#64;supercomputra · 103 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
@@ -1257,7 +1248,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">138</td>
+<td align="right">137</td>
 <td><a href="https://github.com/microfisher"><img src="https://avatars.githubusercontent.com/u/6093582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/microfisher"><b>Wesley</b></a><br><sub>&#64;microfisher · 169 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
@@ -1266,9 +1257,18 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">139</td>
+<td align="right">138</td>
 <td><a href="https://github.com/P3t3rp4rk3r"><img src="https://avatars.githubusercontent.com/u/7028794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/P3t3rp4rk3r"><b>Santhosh Baswa</b></a><br><sub>&#64;P3t3rp4rk3r · 213 followers</sub></td>
 <td align="right"><b>10</b></td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">139</td>
+<td><a href="https://github.com/QC-L"><img src="https://avatars.githubusercontent.com/u/13861040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QC-L"><b>QiChang Li</b></a><br><sub>&#64;QC-L · 562 followers</sub></td>
+<td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1362,7 +1362,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 1,358 discovered developers (1,201 awaiting measurement).
+- **Measured:** 157 of 1,355 discovered developers (1,198 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 109 in round 1.

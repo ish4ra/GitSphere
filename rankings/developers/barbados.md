@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **367** | 05 Dec 2026 | <a href="../../data/developers/BB.json">JSON</a> |
+| 🟢 Published | **367** | 06 Dec 2026 | <a href="../../data/developers/BB.json">JSON</a> |
 
 </div>
 
@@ -172,7 +172,7 @@
 <td align="right">22</td>
 <td><a href="https://github.com/cgoodridge"><img src="https://avatars.githubusercontent.com/u/15166856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cgoodridge"><b>cgoodridge</b></a><br><sub>&#64;cgoodridge</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>

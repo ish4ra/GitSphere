@@ -5,7 +5,7 @@
 "country": {"code":"IT","name":"Italy","slug":"italy"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":3211,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":171,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":3211,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":171,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMzg1NDc3OTc=","name":"mkcert","nameWithOwner":"FiloSottile/mkcert","url":"https://github.com/FiloSottile/mkcert","description":"A simple zero-config tool to make locally trusted development certificates with any names you'd like.","stars":60109,"forks":3195,"primaryLanguage":"Go","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2018-06-25T05:33:03Z","pushedAt":"2024-08-13T13:37:46Z","archived":false,"owner":{"login":"FiloSottile","name":"Filippo Valsorda","type":"User","url":"https://github.com/FiloSottile","location":"Rome, Italy","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOQ536sA","name":"agentic-awesome-skills","nameWithOwner":"sickn33/agentic-awesome-skills","url":"https://github.com/sickn33/agentic-awesome-skills","description":"3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. C…","stars":51409,"forks":7490,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2026-01-14T17:48:09Z","pushedAt":"2026-12-13T00:07:16Z","archived":false,"owner":{"login":"sickn33","name":"Nick","type":"User","url":"https://github.com/sickn33","location":"Italy","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk0OTIxOTIzMg==","name":"LeafPic","nameWithOwner":"UnevenSoftware/LeafPic","url":"https://github.com/UnevenSoftware/LeafPic","description":"LeafPic is a fluid, material-designed alternative gallery, it also is ad-free and open source under GPLv3 license. It doesn't miss any of the main features of…","stars":3258,"forks":1323,"primaryLanguage":"Java","license":{"spdxId":"GPL-3.0"},"createdAt":"2016-01-07T17:24:12Z","pushedAt":"2024-02-14T23:27:23Z","archived":false,"owner":{"login":"UnevenSoftware","name":"Uneven Software","type":"Organization","url":"https://github.com/UnevenSoftware","location":"Italy","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNjM1MDU2OTE=","name":"kitty-themes","nameWithOwner":"dexpota/kitty-themes","url":"https://github.com/dexpota/kitty-themes","description":"A collection of themes for kitty terminal 😻","stars":3211,"forks":214,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2018-12-29T11:28:24Z","pushedAt":"2026-09-16T15:37:14Z","archived":false,"owner":{"login":"dexpota","name":"Fabrizio Destro","type":"User","url":"https://github.com/dexpota","location":"Italy","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "be0c8e7c87a5d8f7",
-"updatedAt": "2026-12-13T05:55:23.527Z",
+"contentHash": "49d00d353610675c",
+"updatedAt": "2026-12-13T06:38:55.169Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-13T05:55:23.527Z"
+"generatedAt": "2026-12-13T06:38:55.169Z"
 }

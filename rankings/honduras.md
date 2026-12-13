@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/HN.json">JSON</a> |
 
-> **Not yet re-verified.** 33 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -424,217 +422,217 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/Javitonito-Javier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Javitonito-Javier/skillsarhn"><b>Javitonito-Javier/skillsarhn</b></a><br><sub>Skill de Codex para integraciones de facturación SAR Honduras creado por Ingeniero Javier Omar Oliva Meza</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/jesusfl93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesusfl93/mcp-ollama-streamlit-agent"><b>jesusfl93/mcp-ollama-streamlit-agent</b></a><br><sub>This repository contains a fully functional multi-agent chatbot powered by the Model Context Protocol (MCP), Ollama wit…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/josemperdomoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josemperdomoz/JAVAMessenger"><b>josemperdomoz/JAVAMessenger</b></a><br><sub>Java Instant Messaging Application for Java Course in Lappeenranta University of Technology</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/dantonifa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dantonifa/parachute_jumper"><b>dantonifa/parachute&#95;jumper</b></a><br><sub>Jumper is a game in which the player seeks to solve a puzzle by guessing the letters of a secret word one at a time.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/LF-Flores.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LF-Flores/Julia-Introductorio-Semana-Carrera-Matematica"><b>LF-Flores/Julia-Introductorio-Semana-Carrera-Matematica</b></a><br><sub>Material para el curso &quot;Introducción de Julia para matemáticos&quot;, impartido en la semana de la carrera de matemática, 20…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Julia</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/LuisaeDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuisaeDev/FormValidator.js"><b>LuisaeDev/FormValidator.js</b></a><br><sub>Standalone form validator for javascript</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/nerdypunk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nerdypunk/First-Person-Shooter-Template---RPG-IN-A-BOX"><b>nerdypunk/First-Person-Shooter-Template---RPG-IN-A-BOX</b></a><br><sub>Template for a horror First Person Shooter in RPG IN A BOX</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/RonyVidaur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RonyVidaur/WPA"><b>RonyVidaur/WPA</b></a><br><sub>react progressive webapp</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/serlismaldonado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serlismaldonado/pi-convex"><b>serlismaldonado/pi-convex</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/VIRN2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VIRN2005/Pro2P3_Grupo2"><b>VIRN2005/Pro2P3&#95;Grupo2</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><img src="https://github.com/sahidv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sahidv/Proyecto1--CVW"><b>sahidv/Proyecto1--CVW</b></a></td>
+<td align="right">68</td>
+<td><img src="https://github.com/sahidv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sahidv/Proyecto1--CVW"><b>sahidv/Proyecto1--CVW</b></a><br><sub>Proyecto para la clase de Programacion 2, UNITEC SPS. Castlevania Vampire Wargame</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">68</td>
-<td><img src="https://github.com/FranciscoJGuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FranciscoJGuz/project.pagosUPH"><b>FranciscoJGuz/project.pagosUPH</b></a></td>
+<td align="right">69</td>
+<td><img src="https://github.com/FranciscoJGuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FranciscoJGuz/project.pagosUPH"><b>FranciscoJGuz/project.pagosUPH</b></a><br><sub>sistema de pagos codigo fuente</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/dannyaguilerar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannyaguilerar/afis-lite"><b>dannyaguilerar/afis-lite</b></a></td>
+<td align="right">70</td>
+<td><img src="https://github.com/dannyaguilerar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannyaguilerar/afis-lite"><b>dannyaguilerar/afis-lite</b></a><br><sub>Automated Fingerprint Identification System - Lite</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">70</td>
-<td><img src="https://github.com/HectorSabillon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HectorSabillon/Administraci-n-de-Proyectos-de-Inform-tica"><b>HectorSabillon/Administraci-n-de-Proyectos-de-Inform-tica</b></a></td>
+<td align="right">71</td>
+<td><img src="https://github.com/HectorSabillon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HectorSabillon/Administraci-n-de-Proyectos-de-Inform-tica"><b>HectorSabillon/Administraci-n-de-Proyectos-de-Inform-tica</b></a><br><sub>Proyecto MovieSAP</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/isaacrivas10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaacrivas10/arbol-proyecto-aed"><b>isaacrivas10/arbol-proyecto-aed</b></a></td>
+<td align="right">72</td>
+<td><img src="https://github.com/isaacrivas10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaacrivas10/arbol-proyecto-aed"><b>isaacrivas10/arbol-proyecto-aed</b></a><br><sub>Arbol para manejo de directorios</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/TiffMonique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TiffMonique/Proyecto-Data-Warehouse"><b>TiffMonique/Proyecto-Data-Warehouse</b></a></td>
+<td align="right">73</td>
+<td><img src="https://github.com/TiffMonique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TiffMonique/Proyecto-Data-Warehouse"><b>TiffMonique/Proyecto-Data-Warehouse</b></a><br><sub>Elabore un Data mart que contesta diferentes preguntas de negocio. Hice el proceso de ETL</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
-<td><img src="https://github.com/AdrianJMendez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrianJMendez/ContactJavaApp"><b>AdrianJMendez/ContactJavaApp</b></a></td>
+<td align="right">74</td>
+<td><img src="https://github.com/AdrianJMendez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrianJMendez/ContactJavaApp"><b>AdrianJMendez/ContactJavaApp</b></a><br><sub>Proyecto de la clase de Algoritmos y Estructuras de datos</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">74</td>
-<td><img src="https://github.com/Al3xDiaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Al3xDiaz/code-infrastructure"><b>Al3xDiaz/code-infrastructure</b></a></td>
+<td align="right">75</td>
+<td><img src="https://github.com/Al3xDiaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Al3xDiaz/code-infrastructure"><b>Al3xDiaz/code-infrastructure</b></a><br><sub>This is a collection of scripts and tools to help with the development of the deployment of the code infrastructure.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HCL</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/AlejoUziel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlejoUziel/Code-AgroSync"><b>AlejoUziel/Code-AgroSync</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
-<td><img src="https://github.com/axeldtch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axeldtch/tournamentPlatform"><b>axeldtch/tournamentPlatform</b></a></td>
+<td align="right">77</td>
+<td><img src="https://github.com/axeldtch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axeldtch/tournamentPlatform"><b>axeldtch/tournamentPlatform</b></a><br><sub>Tournament Platform</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><img src="https://github.com/BenchoDS79.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenchoDS79/BenchoDS79"><b>BenchoDS79/BenchoDS79</b></a></td>
+<td align="right">78</td>
+<td><img src="https://github.com/BenchoDS79.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenchoDS79/BenchoDS79"><b>BenchoDS79/BenchoDS79</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Bratth05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bratth05/convertidorWebP"><b>Bratth05/convertidorWebP</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><img src="https://github.com/CAMA3232.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CAMA3232/oriontest"><b>CAMA3232/oriontest</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">80</td>
-<td><img src="https://github.com/CristianH94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianH94/L3-Supermarket-Product-Clustering"><b>CristianH94/L3-Supermarket-Product-Clustering</b></a></td>
+<td><img src="https://github.com/CAMA3232.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CAMA3232/oriontest"><b>CAMA3232/oriontest</b></a><br><sub>test</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/DavidBurgos7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidBurgos7/server-npm-find-package-info"><b>DavidBurgos7/server-npm-find-package-info</b></a></td>
+<td><img src="https://github.com/CristianH94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianH94/L3-Supermarket-Product-Clustering"><b>CristianH94/L3-Supermarket-Product-Clustering</b></a><br><sub>Market Basket Analysis to identify product associations and optimize supermarket shelf placement and cross-selling stra…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/EdgardoGuzman08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdgardoGuzman08/HospitalApp"><b>EdgardoGuzman08/HospitalApp</b></a></td>
+<td><img src="https://github.com/DavidBurgos7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidBurgos7/server-npm-find-package-info"><b>DavidBurgos7/server-npm-find-package-info</b></a><br><sub>MCP server for querying NPM package information using npm view command</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/EduardoMGuillen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EduardoMGuillen/VirtualAssistant"><b>EduardoMGuillen/VirtualAssistant</b></a></td>
+<td><img src="https://github.com/EdgardoGuzman08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdgardoGuzman08/HospitalApp"><b>EdgardoGuzman08/HospitalApp</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/EduardoMGuillen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EduardoMGuillen/VirtualAssistant"><b>EduardoMGuillen/VirtualAssistant</b></a><br><sub>Virutal Assistant for daily tasks</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/f1lander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f1lander/create-web3-app"><b>f1lander/create-web3-app</b></a></td>
+<td align="right">85</td>
+<td><img src="https://github.com/f1lander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f1lander/create-web3-app"><b>f1lander/create-web3-app</b></a><br><sub>A modern Web3 project generator for creating Next.js applications with built-in blockchain integration, featuring Rainb…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><img src="https://github.com/gvarela90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gvarela90/efin-core"><b>gvarela90/efin-core</b></a></td>
+<td align="right">86</td>
+<td><img src="https://github.com/gvarela90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gvarela90/efin-core"><b>gvarela90/efin-core</b></a><br><sub>A efin-core sources precompiled</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/HaroruDa3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HaroruDa3/diagramas-personales"><b>HaroruDa3/diagramas-personales</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><img src="https://github.com/ivandcv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivandcv/beon_cloudformation_devops_fullstack_challenge"><b>ivandcv/beon&#95;cloudformation&#95;devops&#95;fullstack&#95;challenge</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">88</td>
-<td><img src="https://github.com/Javitonito-Javier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Javitonito-Javier/skillsarhn"><b>Javitonito-Javier/skillsarhn</b></a></td>
+<td><img src="https://github.com/ivandcv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivandcv/beon_cloudformation_devops_fullstack_challenge"><b>ivandcv/beon&#95;cloudformation&#95;devops&#95;fullstack&#95;challenge</b></a><br><sub>This CloudFormation Stack creates the services required for the FullStack Challenge for the beon account.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -648,80 +646,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/JrMadrid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JrMadrid/SightStatusJr"><b>JrMadrid/SightStatusJr</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/jshwelz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jshwelz/mm-ios"><b>jshwelz/mm-ios</b></a></td>
+<td><img src="https://github.com/jshwelz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jshwelz/mm-ios"><b>jshwelz/mm-ios</b></a><br><sub>Swift application that connects to arduino via bluetooth</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/lans89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lans89/java-briefcase"><b>lans89/java-briefcase</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><img src="https://github.com/LiriRaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LiriRaid/waymark"><b>LiriRaid/waymark</b></a></td>
+<td align="right">92</td>
+<td><img src="https://github.com/LiriRaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LiriRaid/waymark"><b>LiriRaid/waymark</b></a><br><sub>Guides your coding agent to the right decision. Departments, project memory and rules mark the path; the agent still de…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/Quiroz-Zuniga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Quiroz-Zuniga/diagnosqui"><b>Quiroz-Zuniga/diagnosqui</b></a></td>
+<td align="right">93</td>
+<td><img src="https://github.com/Quiroz-Zuniga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Quiroz-Zuniga/diagnosqui"><b>Quiroz-Zuniga/diagnosqui</b></a><br><sub>Administrador de hardware multiplataforma en Python (Linux/Windows). Diagnóstico de CPU, RAM, disco, red, USB, PCI y dr…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/RoyGeova07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoyGeova07/CARRERABUSES"><b>RoyGeova07/CARRERABUSES</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Rsoto95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rsoto95/SmashHouse"><b>Rsoto95/SmashHouse</b></a></td>
+<td align="right">95</td>
+<td><img src="https://github.com/Rsoto95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rsoto95/SmashHouse"><b>Rsoto95/SmashHouse</b></a><br><sub>This is My first Website</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/SOLFAHSA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SOLFAHSA/Estructura-Datos"><b>SOLFAHSA/Estructura-Datos</b></a></td>
+<td align="right">96</td>
+<td><img src="https://github.com/SOLFAHSA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SOLFAHSA/Estructura-Datos"><b>SOLFAHSA/Estructura-Datos</b></a><br><sub>Proyecto Show and Tell Gestion de Tickets</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Spenser-HN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spenser-HN/Moonlight"><b>Spenser-HN/Moonlight</b></a></td>
+<td align="right">97</td>
+<td><img src="https://github.com/Spenser-HN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spenser-HN/Moonlight"><b>Spenser-HN/Moonlight</b></a><br><sub>A new way to write native applications</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Tuxus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tuxus/ventas"><b>Tuxus/ventas</b></a></td>
+<td align="right">98</td>
+<td><img src="https://github.com/Tuxus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tuxus/ventas"><b>Tuxus/ventas</b></a><br><sub>Software elaborado en Python/Django para el control de inventario y ventas para empresas de bajo presupuestos.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">100</td>
-<td><img src="https://github.com/VictorTrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VictorTrab/SpotyGo"><b>VictorTrab/SpotyGo</b></a></td>
+<td align="right">99</td>
+<td><img src="https://github.com/VictorTrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VictorTrab/SpotyGo"><b>VictorTrab/SpotyGo</b></a><br><sub>High-fidelity terminal music player and client for Spotify built with Go, Bubble Tea, and librespot.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/XxLuisFer15xX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XxLuisFer15xX/Plantilla_proyectos_webs"><b>XxLuisFer15xX/Plantilla&#95;proyectos&#95;webs</b></a><br><sub>Esta es una plantilla para ser utilizada en el desarrollo de aplicaciones webs, con orientación a la administración y g…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>TSQL</td>
 </tr>
 </tbody>
 </table>
@@ -731,8 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2 stars; 148 attributed candidates are tracked.
-- 33 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 2 stars; 147 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

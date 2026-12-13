@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **115** | 23 Nov 2026 | <a href="../../data/contributors/YE.json">JSON</a> |
+| 🟡 Provisional | **115** | 24 Nov 2026 | <a href="../../data/contributors/YE.json">JSON</a> |
 
 </div>
 
@@ -205,15 +205,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WatheqAlshowaiter"><b>Watheq Alshowaiter</b></a><br><sub>&#64;WatheqAlshowaiter · 407 followers</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">160</td>
-<td align="right">23</td>
-<td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/mo3stx8"><img src="https://avatars.githubusercontent.com/u/241748964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mo3stx8"><b>Aogolo</b></a><br><sub>&#64;mo3stx8 · 3 followers</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">186</td>
@@ -222,7 +213,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/mohamedabass1"><img src="https://avatars.githubusercontent.com/u/203171090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedabass1"><b>Mohamed Abass</b></a><br><sub>&#64;mohamedabass1 · 3 followers</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">186</td>
@@ -231,7 +222,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Khaledll9"><img src="https://avatars.githubusercontent.com/u/117300245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khaledll9"><b>Eng-Khaled&#95;Alqady</b></a><br><sub>&#64;Khaledll9 · 2 followers</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">185</td>
@@ -240,12 +231,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/AymanAltairi73"><img src="https://avatars.githubusercontent.com/u/163068438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AymanAltairi73"><b>Ayman Ahmed Altairi</b></a><br><sub>&#64;AymanAltairi73 · 267 followers</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">184</td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WatheqAlshowaiter"><b>Watheq Alshowaiter</b></a><br><sub>&#64;WatheqAlshowaiter · 407 followers</sub></td>
+<td align="right"><b>188</b></td>
+<td align="right">149</td>
+<td align="right">14</td>
+<td align="right">1</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -1033,7 +1033,7 @@
 </tr>
 <tr>
 <td align="right">113</td>
-<td><a href="https://github.com/AladdinAlhazmi"><img src="https://avatars.githubusercontent.com/u/53558716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AladdinAlhazmi"><b>Aladdin Alhazmi</b></a><br><sub>&#64;AladdinAlhazmi · 111 followers</sub></td>
+<td><a href="https://github.com/AladdinAlhazmi"><img src="https://avatars.githubusercontent.com/u/53558716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AladdinAlhazmi"><b>Aladdin Alhazmi</b></a><br><sub>&#64;AladdinAlhazmi · 112 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

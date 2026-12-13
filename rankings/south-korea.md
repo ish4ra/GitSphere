@@ -618,17 +618,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/kordoc"><b>chrisryugj/kordoc</b></a><br><sub>📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CL…</sub></td>
+<td align="right"><b>3,311</b></td>
+<td align="right">577</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/deep-diver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deep-diver/LLM-As-Chatbot"><b>deep-diver/LLM-As-Chatbot</b></a><br><sub>LLM as a Chatbot Service</sub></td>
 <td align="right"><b>3,311</b></td>
 <td align="right">373</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/kordoc"><b>chrisryugj/kordoc</b></a><br><sub>📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CL…</sub></td>
-<td align="right"><b>3,310</b></td>
-<td align="right">576</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -710,7 +710,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/qwopqwop200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qwopqwop200/GPTQ-for-LLaMa"><b>qwopqwop200/GPTQ-for-LLaMa</b></a><br><sub>4 bits quantization of LLaMA using GPTQ</sub></td>
-<td align="right"><b>3,069</b></td>
+<td align="right"><b>3,070</b></td>
 <td align="right">445</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,043 stars; 150 attributed candidates are tracked.
-- 130 multi-repository owners are queued for expansion.
+- 125 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

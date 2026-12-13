@@ -5,7 +5,7 @@
 "country": {"code":"VN","name":"Vietnam","slug":"vietnam"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":922,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":132,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":170,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":922,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":127,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":170,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQfttOw","name":"ui-ux-pro-max-skill","nameWithOwner":"nextlevelbuilder/ui-ux-pro-max-skill","url":"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill","description":"An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.","stars":163025,"forks":17118,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2025-11-30T11:36:31Z","pushedAt":"2026-12-12T22:07:04Z","archived":false,"owner":{"login":"nextlevelbuilder","name":"Next Level Builder","type":"Organization","url":"https://github.com/nextlevelbuilder","location":"Vietnam","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk3MDQzMTEwNg==","name":"machine-learning-for-software-engineers","nameWithOwner":"ZuzooVn/machine-learning-for-software-engineers","url":"https://github.com/ZuzooVn/machine-learning-for-software-engineers","description":"A complete daily plan for studying to become a machine learning engineer.","stars":28890,"forks":6130,"primaryLanguage":null,"license":{"spdxId":"CC-BY-SA-4.0"},"createdAt":"2016-10-09T21:20:25Z","pushedAt":"2024-06-11T04:49:29Z","archived":false,"owner":{"login":"ZuzooVn","name":"Nam Vu","type":"User","url":"https://github.com/ZuzooVn","location":"Vietnam","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOPmULpg","name":"VTCode","nameWithOwner":"vinhnx/VTCode","url":"https://github.com/vinhnx/VTCode","description":"VT Code is an open-source agent harness.","stars":931,"forks":105,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-08-29T09:01:48Z","pushedAt":"2026-12-10T18:30:55Z","archived":false,"owner":{"login":"vinhnx","name":"Vinh Nguyen","type":"User","url":"https://github.com/vinhnx","location":"Chau Doc, An Giang. Vietnam","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"},
   {"rank":100,"id":"R_kgDOMJ_dyA","name":"euphonica","nameWithOwner":"htkhiem/euphonica","url":"https://github.com/htkhiem/euphonica","description":"Local music player with delusions of grandeur, powered by MPD","stars":922,"forks":37,"primaryLanguage":"Rust","license":{"spdxId":"GPL-3.0"},"createdAt":"2024-06-16T06:21:04Z","pushedAt":"2026-12-10T13:54:30Z","archived":false,"owner":{"login":"htkhiem","name":"Huỳnh Thiện Khiêm","type":"User","url":"https://github.com/htkhiem","location":"Hồ Chí Minh City, Việt Nam","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "09e5c93e69041c20",
-"updatedAt": "2026-12-13T05:55:23.527Z",
+"contentHash": "03e5d84606d66900",
+"updatedAt": "2026-12-13T06:38:55.169Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T05:55:23.527Z"
+"generatedAt": "2026-12-13T06:38:55.169Z"
 }

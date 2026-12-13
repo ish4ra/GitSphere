@@ -181,7 +181,7 @@
 - **Cutoff:** the last listed repository has 0 stars; 21 attributed candidates are tracked.
 - 17 entries were carried over from the previous dataset and are pending revalidation.
 - 26 multi-repository owners are queued for expansion.
-- **Location discovery:** term 3 of 35 in round 2.
+- **Location discovery:** term 6 of 35 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

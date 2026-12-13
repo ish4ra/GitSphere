@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **135** | 23 Nov 2026 | <a href="../../data/contributors/AF.json">JSON</a> |
+| 🟡 Provisional | **135** | 24 Nov 2026 | <a href="../../data/contributors/AF.json">JSON</a> |
 
 </div>
 
@@ -70,10 +70,10 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/YaserZarifi"><img src="https://avatars.githubusercontent.com/u/109222371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaserZarifi"><b>Yaser Zarifi</b></a><br><sub>&#64;YaserZarifi · 316 followers</sub></td>
-<td align="right"><b>968</b></td>
-<td align="right">900</td>
-<td align="right">35</td>
+<td><a href="https://github.com/YaserZarifi"><img src="https://avatars.githubusercontent.com/u/109222371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaserZarifi"><b>Yaser Zarifi</b></a><br><sub>&#64;YaserZarifi · 317 followers</sub></td>
+<td align="right"><b>1,124</b></td>
+<td align="right">1,032</td>
+<td align="right">52</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -313,9 +313,9 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/UstadYasin"><img src="https://avatars.githubusercontent.com/u/195287241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UstadYasin"><b>Muhammad Yasin Jamal</b></a><br><sub>&#64;UstadYasin · 427 followers</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">87</td>
+<td><a href="https://github.com/UstadYasin"><img src="https://avatars.githubusercontent.com/u/195287241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UstadYasin"><b>Muhammad Yasin Jamal</b></a><br><sub>&#64;UstadYasin · 432 followers</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">84</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -448,7 +448,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/Maryamahmadi2006"><img src="https://avatars.githubusercontent.com/u/207366056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maryamahmadi2006"><b>Maryam Ahmadi</b></a><br><sub>&#64;Maryamahmadi2006 · 101 followers</sub></td>
+<td><a href="https://github.com/Maryamahmadi2006"><img src="https://avatars.githubusercontent.com/u/207366056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maryamahmadi2006"><b>Maryam Ahmadi</b></a><br><sub>&#64;Maryamahmadi2006 · 110 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">36</td>
 <td align="right">0</td>

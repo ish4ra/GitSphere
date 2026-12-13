@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/astal"><b>Aylur/astal</b></a><br><sub>Building blocks for creating custom desktop shells</sub></td>
-<td align="right"><b>1,013</b></td>
+<td align="right"><b>1,014</b></td>
 <td align="right">109</td>
 <td>Vala</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 599 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 141 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

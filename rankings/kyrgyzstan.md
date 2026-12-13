@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/KG.json">JSON</a> |
 
-> **Not yet re-verified.** 6 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -494,231 +492,231 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/nasirovx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasirovx/deploy-docker"><b>nasirovx/deploy-docker</b></a><br><sub>создание API и Swagger django-rest-framework и развертывание с помощью докера</sub></td>
+<td><img src="https://github.com/Mardon-programm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mardon-programm/tabula-rasa-core"><b>Mardon-programm/tabula-rasa-core</b></a><br><sub>TR-Core (Tabula Rasa Core) — an experimental symbolic R&amp;D platform for compositional generalization and structural OOD…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/nasirovx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasirovx/deploy-docker"><b>nasirovx/deploy-docker</b></a><br><sub>создание API и Swagger django-rest-framework и развертывание с помощью докера</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/exzoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exzoc/trollsandelves"><b>exzoc/trollsandelves</b></a><br><sub>Recreating Trolls and Elves map from WarCraft 3 in Source 2 Engine.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/venera-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/venera-k/twitter-clone.github.io"><b>venera-k/twitter-clone.github.io</b></a><br><sub>Clone of Twitter &#124; Personal project</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Azimbai03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azimbai03/burger-builder"><b>Azimbai03/burger-builder</b></a><br><sub>https://big-burger-builder.netlify.app</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/DanilkaCrazy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanilkaCrazy/ClustMetaLearn"><b>DanilkaCrazy/ClustMetaLearn</b></a><br><sub>A meta-learning framework for automatic clustering algorithm selection and internal validation measure recommendation,…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/ernestnurma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ernestnurma/image_PySimpleGUI"><b>ernestnurma/image&#95;PySimpleGUI</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Turatkg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Turatkg/inputs"><b>Turatkg/inputs</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Vicrisbeka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vicrisbeka/LocationMVVM"><b>Vicrisbeka/LocationMVVM</b></a><br><sub>Example of Location Listener implementation</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/5ekastanx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5ekastanx/Voice-Synthesis"><b>5ekastanx/Voice-Synthesis</b></a><br><sub>Проект для синтеза речи с использованием модели fish-speech/xtts. Позволяет преобразовывать текст в речи с клонирование…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/addirossi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/addirossi/django_shop"><b>addirossi/django&#95;shop</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/AdiletG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdiletG/AdiletG"><b>AdiletG/AdiletG</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/anara18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anara18/About-me"><b>anara18/About-me</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/arzykul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arzykul/MetaCoreX"><b>arzykul/MetaCoreX</b></a><br><sub>Decentralized OS for digital civilization. Built on AI, DAO, Visual, and EventBus cores. Founded by Arzykul Muratov.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/bakwin27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bakwin27/My-works-3"><b>bakwin27/My-works-3</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/bazykrun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bazykrun/Guess-my-number"><b>bazykrun/Guess-my-number</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Dasakami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dasakami/ownkeyboard"><b>Dasakami/ownkeyboard</b></a><br><sub>My own custom keyboard</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/er-Bilim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/er-Bilim/er-Bilim"><b>er-Bilim/er-Bilim</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/EsNasyr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsNasyr/EsNasyr"><b>EsNasyr/EsNasyr</b></a><br><sub>It&#39;s my readme.md file</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/fruskate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fruskate/oc-frushop"><b>fruskate/oc-frushop</b></a><br><sub>E-commerce plugin</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/GairatbekovKasymbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GairatbekovKasymbek/assigment-9"><b>GairatbekovKasymbek/assigment-9</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/GromovoiStanislav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GromovoiStanislav/NestJS_Auth"><b>GromovoiStanislav/NestJS&#95;Auth</b></a><br><sub>NestJS Authentication/Authorization examples</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Naziralts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naziralts/currency_converter"><b>Naziralts/currency&#95;converter</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Nurbolottop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nurbolottop/April-lilac"><b>Nurbolottop/April-lilac</b></a><br><sub>Романтический одностраничный сайт, посвящённый годовщине отношений. Создан с любовью, с музыкой Bakr — Сирень и нежными…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/progyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/progyan/future-city"><b>progyan/future-city</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
+<td><img src="https://github.com/s0b0lev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s0b0lev/openapi-starter"><b>s0b0lev/openapi-starter</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/serg419.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serg419/claude-subagents"><b>serg419/claude-subagents</b></a><br><sub>Claude Code configuration: sub-agents and agent team</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Shamshievv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shamshievv/movie-toolkit"><b>Shamshievv/movie-toolkit</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Siztonee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Siztonee/crm_application"><b>Siztonee/crm&#95;application</b></a><br><sub>CRM application on Flutter with Django.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Kylych-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kylych-dev/izde_kg"><b>Kylych-dev/izde&#95;kg</b></a></td>
+<td align="right">97</td>
+<td><img src="https://github.com/Kylych-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kylych-dev/izde_kg"><b>Kylych-dev/izde&#95;kg</b></a><br><sub>Риэлторский сайт - это веб-приложение, разработанное для обеспечения удобного и эффективного поиска, продажи и аренды н…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Erjigit-code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Erjigit-code/toss_coin"><b>Erjigit-code/toss&#95;coin</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/smurzaliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smurzaliev/flutter-ai-skills"><b>smurzaliev/flutter-ai-skills</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/BekzatAbdilamituulu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BekzatAbdilamituulu/deep-lex-api-0011"><b>BekzatAbdilamituulu/deep-lex-api-0011</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/kowwalski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kowwalski/Home-Work-20"><b>kowwalski/Home-Work-20</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/l3acucm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l3acucm/django-moses"><b>l3acucm/django-moses</b></a></td>
+<td><img src="https://github.com/BekzatAbdilamituulu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BekzatAbdilamituulu/deep-lex-api-0011"><b>BekzatAbdilamituulu/deep-lex-api-0011</b></a><br><sub>Monorepo for a reading-centered language learning app. DeepLex helps users save words from books and texts, organize th…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -731,8 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 6 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 2 stars; 148 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

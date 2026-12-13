@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LA.json">JSON</a> |
 
-> **Not yet re-verified.** 80 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 59 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -165,21 +165,21 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/bobby-sills.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobby-sills/read-lao-app"><b>bobby-sills/read-lao-app</b></a></td>
+<td><img src="https://github.com/bobby-sills.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobby-sills/read-lao-app"><b>bobby-sills/read-lao-app</b></a><br><sub>Teaching Lao literacy through interactive lessons and spaced repetition</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/geek-ni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geek-ni/sup"><b>geek-ni/sup</b></a></td>
+<td><img src="https://github.com/geek-ni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geek-ni/sup"><b>geek-ni/sup</b></a><br><sub>Pass control and management system. Educational project</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/KETSANA-DOUANGPANYA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KETSANA-DOUANGPANYA/appdemo2"><b>KETSANA-DOUANGPANYA/appdemo2</b></a></td>
+<td><img src="https://github.com/KETSANA-DOUANGPANYA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KETSANA-DOUANGPANYA/appdemo2"><b>KETSANA-DOUANGPANYA/appdemo2</b></a><br><sub>demo</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Dart</td>
@@ -193,42 +193,42 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/SitthiphoneDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SitthiphoneDev/Login-Register"><b>SitthiphoneDev/Login-Register</b></a></td>
+<td><img src="https://github.com/SitthiphoneDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SitthiphoneDev/Login-Register"><b>SitthiphoneDev/Login-Register</b></a><br><sub>Login and Register(basic) using Flutter</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/tibeemts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tibeemts/laos_province_district_village"><b>tibeemts/laos&#95;province&#95;district&#95;village</b></a></td>
+<td><img src="https://github.com/tibeemts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tibeemts/laos_province_district_village"><b>tibeemts/laos&#95;province&#95;district&#95;village</b></a><br><sub>Database for Lao Provinces, Districts, Village in PostgreSQL Format</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
-<td>—</td>
+<td>PLpgSQL</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/Welnance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Welnance/smart-contract"><b>Welnance/smart-contract</b></a></td>
+<td><img src="https://github.com/Welnance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Welnance/smart-contract"><b>Welnance/smart-contract</b></a><br><sub>This smart-contract of Welnance</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Solidity</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/0101240207164.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0101240207164/ideal-octo-parakeet"><b>0101240207164/ideal-octo-parakeet</b></a></td>
+<td><img src="https://github.com/0101240207164.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0101240207164/ideal-octo-parakeet"><b>0101240207164/ideal-octo-parakeet</b></a><br><sub>08/26</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/1x000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1x000/zdzy"><b>1x000/zdzy</b></a></td>
+<td><img src="https://github.com/1x000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1x000/zdzy"><b>1x000/zdzy</b></a><br><sub>站点资源</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/Aftical.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aftical/kivotos-pick"><b>Aftical/kivotos-pick</b></a></td>
+<td><img src="https://github.com/Aftical.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aftical/kivotos-pick"><b>Aftical/kivotos-pick</b></a><br><sub>inspired by vercel-blue-archive-pick</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -242,14 +242,14 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/Bozzadyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bozzadyy/busbookinginjava"><b>Bozzadyy/busbookinginjava</b></a></td>
+<td><img src="https://github.com/Bozzadyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bozzadyy/busbookinginjava"><b>Bozzadyy/busbookinginjava</b></a><br><sub>Bus Booking System in Java</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/dhecaptain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhecaptain/dhecaptain"><b>dhecaptain/dhecaptain</b></a></td>
+<td><img src="https://github.com/dhecaptain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhecaptain/dhecaptain"><b>dhecaptain/dhecaptain</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -263,35 +263,35 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/kothsada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kothsada/cuteflow_v2"><b>kothsada/cuteflow&#95;v2</b></a></td>
+<td><img src="https://github.com/kothsada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kothsada/cuteflow_v2"><b>kothsada/cuteflow&#95;v2</b></a><br><sub>Version 2 of CuteFlow</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/LethDz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LethDz/Mono-Repo-FE"><b>LethDz/Mono-Repo-FE</b></a></td>
+<td><img src="https://github.com/LethDz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LethDz/Mono-Repo-FE"><b>LethDz/Mono-Repo-FE</b></a><br><sub>This is a mono repo for FE projects</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/Phonekham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Phonekham/mernQL-eventBooking"><b>Phonekham/mernQL-eventBooking</b></a></td>
+<td><img src="https://github.com/Phonekham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Phonekham/mernQL-eventBooking"><b>Phonekham/mernQL-eventBooking</b></a><br><sub>Building App with MERN Stack with GraphQL</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/Sengkue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sengkue/AI-SCRIPT"><b>Sengkue/AI-SCRIPT</b></a></td>
+<td><img src="https://github.com/Sengkue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sengkue/AI-SCRIPT"><b>Sengkue/AI-SCRIPT</b></a><br><sub>AI Chatbox</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/soulinmaikadua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soulinmaikadua/nkauj"><b>soulinmaikadua/nkauj</b></a></td>
+<td><img src="https://github.com/soulinmaikadua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soulinmaikadua/nkauj-astrojs"><b>soulinmaikadua/nkauj-astrojs</b></a><br><sub>Nkauj hmoob https://nkauj.netlify.app</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>MDX</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/TheBrown.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheBrown/spotipy"><b>TheBrown/spotipy</b></a></td>
+<td><img src="https://github.com/TheBrown.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheBrown/spotipy"><b>TheBrown/spotipy</b></a><br><sub>Takes top 100 music from date in past to creat a Spotify playlist</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 80 entries were carried over from the previous dataset and are pending revalidation.
+- 59 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

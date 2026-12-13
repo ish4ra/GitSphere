@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **92** | 23 Nov 2026 | <a href="../../data/contributors/PG.json">JSON</a> |
+| 🟡 Provisional | **92** | 24 Nov 2026 | <a href="../../data/contributors/PG.json">JSON</a> |
 
 </div>
 
@@ -476,7 +476,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/papuamart"><img src="https://avatars.githubusercontent.com/u/8179222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papuamart"><b>papuamart</b></a><br><sub>&#64;papuamart · 2 followers</sub></td>
-<td align="right"><b>23</b></td>
+<td align="right"><b>24</b></td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>

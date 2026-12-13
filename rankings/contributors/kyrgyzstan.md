@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **111** | 23 Nov 2026 | <a href="../../data/contributors/KG.json">JSON</a> |
+| 🟡 Provisional | **111** | 24 Nov 2026 | <a href="../../data/contributors/KG.json">JSON</a> |
 
 </div>
 
@@ -277,7 +277,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/kalybekovanurai"><img src="https://avatars.githubusercontent.com/u/228897886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalybekovanurai"><b>Nurai</b></a><br><sub>&#64;kalybekovanurai · 4 followers</sub></td>
+<td><a href="https://github.com/kalybekovanurai"><img src="https://avatars.githubusercontent.com/u/228897886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalybekovanurai"><b>Nurai</b></a><br><sub>&#64;kalybekovanurai · 3 followers</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">115</td>
 <td align="right">30</td>
@@ -485,8 +485,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/2bj"><img src="https://avatars.githubusercontent.com/u/71068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2bj"><b>Bakyt</b></a><br><sub>&#64;2bj · 63 followers</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">6</td>
+<td align="right"><b>43</b></td>
+<td align="right">7</td>
 <td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -664,19 +664,19 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/CyberLight"><img src="https://avatars.githubusercontent.com/u/2742061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberLight"><b>Aleksandr Vishniakov</b></a><br><sub>&#64;CyberLight · 123 followers</sub></td>
+<td><a href="https://github.com/Bektur756"><img src="https://avatars.githubusercontent.com/u/23317903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bektur756"><b>Bektur</b></a><br><sub>&#64;Bektur756 · 0 followers</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">14</td>
-<td align="right">0</td>
+<td align="right">3</td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/Bektur756"><img src="https://avatars.githubusercontent.com/u/23317903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bektur756"><b>Bektur</b></a><br><sub>&#64;Bektur756 · 0 followers</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">3</td>
-<td align="right">6</td>
+<td><a href="https://github.com/CyberLight"><img src="https://avatars.githubusercontent.com/u/2742061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberLight"><b>Aleksandr Vishniakov</b></a><br><sub>&#64;CyberLight · 123 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">13</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

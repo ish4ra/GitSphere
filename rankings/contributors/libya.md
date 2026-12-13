@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **129** | 23 Nov 2026 | <a href="../../data/contributors/LY.json">JSON</a> |
+| 🟡 Provisional | **129** | 24 Nov 2026 | <a href="../../data/contributors/LY.json">JSON</a> |
 
 </div>
 
@@ -106,6 +106,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/MElkmeshi"><img src="https://avatars.githubusercontent.com/u/95718825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MElkmeshi"><b>Mohamed Elkmeshi</b></a><br><sub>&#64;MElkmeshi · 34 followers</sub></td>
+<td align="right"><b>717</b></td>
+<td align="right">498</td>
+<td align="right">145</td>
+<td align="right">0</td>
+<td align="right">12</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/AbdulrahmanAbusnena"><img src="https://avatars.githubusercontent.com/u/130256608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulrahmanAbusnena"><b>Abdulrahman Abusnena</b></a><br><sub>&#64;AbdulrahmanAbusnena · 11 followers</sub></td>
 <td align="right"><b>706</b></td>
 <td align="right">651</td>
@@ -114,22 +123,13 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/fathialamre"><img src="https://avatars.githubusercontent.com/u/21340967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fathialamre"><b>Fathi Alamre</b></a><br><sub>&#64;fathialamre · 12 followers</sub></td>
 <td align="right"><b>624</b></td>
 <td align="right">566</td>
 <td align="right">48</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/MElkmeshi"><img src="https://avatars.githubusercontent.com/u/95718825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MElkmeshi"><b>Mohamed Elkmeshi</b></a><br><sub>&#64;MElkmeshi · 34 followers</sub></td>
-<td align="right"><b>513</b></td>
-<td align="right">432</td>
-<td align="right">31</td>
-<td align="right">0</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -367,15 +367,6 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/asonni"><img src="https://avatars.githubusercontent.com/u/11818560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asonni"><b>Aladdin Sonni</b></a><br><sub>&#64;asonni · 57 followers</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">117</td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/alma3lol"><img src="https://avatars.githubusercontent.com/u/46169717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alma3lol"><b>Omar Almalol</b></a><br><sub>&#64;alma3lol · 21 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">133</td>
@@ -384,13 +375,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/s8kun"><img src="https://avatars.githubusercontent.com/u/131611106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s8kun"><b>Elferjani</b></a><br><sub>&#64;s8kun · 6 followers</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">118</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/asonni"><img src="https://avatars.githubusercontent.com/u/11818560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asonni"><b>Aladdin Sonni</b></a><br><sub>&#64;asonni · 57 followers</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">109</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">42</td>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **152** | 23 Nov 2026 | <a href="../../data/contributors/PH.json">JSON</a> |
+| 🟡 Provisional | **152** | 24 Nov 2026 | <a href="../../data/contributors/PH.json">JSON</a> |
 
 </div>
 
@@ -88,12 +88,12 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/marcuwynu23"><img src="https://avatars.githubusercontent.com/u/61897063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcuwynu23"><b>Mark Wayne Menorca</b></a><br><sub>&#64;marcuwynu23 · 462 followers</sub></td>
-<td align="right"><b>7,252</b></td>
-<td align="right">7,048</td>
-<td align="right">46</td>
+<td><a href="https://github.com/marcuwynu23"><img src="https://avatars.githubusercontent.com/u/61897063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcuwynu23"><b>Mark Wayne Menorca</b></a><br><sub>&#64;marcuwynu23 · 464 followers</sub></td>
+<td align="right"><b>7,232</b></td>
+<td align="right">7,021</td>
+<td align="right">45</td>
 <td align="right">0</td>
-<td align="right">63</td>
+<td align="right">72</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -196,7 +196,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/Blankeos"><img src="https://avatars.githubusercontent.com/u/38070918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blankeos"><b>Carlo Taleon</b></a><br><sub>&#64;Blankeos · 182 followers</sub></td>
+<td><a href="https://github.com/Blankeos"><img src="https://avatars.githubusercontent.com/u/38070918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blankeos"><b>Carlo Taleon</b></a><br><sub>&#64;Blankeos · 183 followers</sub></td>
 <td align="right"><b>2,513</b></td>
 <td align="right">2,303</td>
 <td align="right">84</td>
@@ -223,7 +223,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/tyron12233"><img src="https://avatars.githubusercontent.com/u/74818961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyron12233"><b>tyron</b></a><br><sub>&#64;tyron12233 · 595 followers</sub></td>
+<td><a href="https://github.com/tyron12233"><img src="https://avatars.githubusercontent.com/u/74818961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyron12233"><b>tyron</b></a><br><sub>&#64;tyron12233 · 596 followers</sub></td>
 <td align="right"><b>2,364</b></td>
 <td align="right">2,337</td>
 <td align="right">10</td>
@@ -1398,7 +1398,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 999 discovered developers (840 awaiting measurement).
+- **Measured:** 159 of 1,001 discovered developers (842 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 210 in round 1.

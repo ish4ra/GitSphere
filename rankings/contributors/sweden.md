@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **151** | 23 Nov 2026 | <a href="../../data/contributors/SE.json">JSON</a> |
+| 🟡 Provisional | **151** | 24 Nov 2026 | <a href="../../data/contributors/SE.json">JSON</a> |
 
 </div>
 
@@ -133,21 +133,21 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/richelbilderbeek"><img src="https://avatars.githubusercontent.com/u/2098230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richelbilderbeek"><b>Richèl Bilderbeek</b></a><br><sub>&#64;richelbilderbeek · 416 followers</sub></td>
+<td align="right"><b>5,728</b></td>
+<td align="right">5,446</td>
+<td align="right">72</td>
+<td align="right">19</td>
+<td align="right">140</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/spydon"><img src="https://avatars.githubusercontent.com/u/744771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spydon"><b>Lukas Klingsbo</b></a><br><sub>&#64;spydon · 783 followers</sub></td>
 <td align="right"><b>5,657</b></td>
 <td align="right">2,786</td>
 <td align="right">1,622</td>
 <td align="right">1,137</td>
 <td align="right">79</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/richelbilderbeek"><img src="https://avatars.githubusercontent.com/u/2098230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richelbilderbeek"><b>Richèl Bilderbeek</b></a><br><sub>&#64;richelbilderbeek · 416 followers</sub></td>
-<td align="right"><b>5,209</b></td>
-<td align="right">4,953</td>
-<td align="right">58</td>
-<td align="right">17</td>
-<td align="right">138</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -268,6 +268,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/KristofferC"><img src="https://avatars.githubusercontent.com/u/1282691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KristofferC"><b>Kristoffer Carlsson</b></a><br><sub>&#64;KristofferC · 631 followers</sub></td>
+<td align="right"><b>3,120</b></td>
+<td align="right">1,556</td>
+<td align="right">1,216</td>
+<td align="right">133</td>
+<td align="right">131</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/AhsanAyaz"><img src="https://avatars.githubusercontent.com/u/9844254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhsanAyaz"><b>Muhammad Ahsan Ayaz</b></a><br><sub>&#64;AhsanAyaz · 1,679 followers</sub></td>
 <td align="right"><b>3,085</b></td>
 <td align="right">2,797</td>
@@ -276,22 +285,13 @@
 <td align="right">73</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/nevyn"><img src="https://avatars.githubusercontent.com/u/34791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nevyn"><b>Nevyn Bengtsson</b></a><br><sub>&#64;nevyn · 356 followers</sub></td>
 <td align="right"><b>3,015</b></td>
 <td align="right">2,663</td>
 <td align="right">249</td>
 <td align="right">13</td>
 <td align="right">73</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/KristofferC"><img src="https://avatars.githubusercontent.com/u/1282691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KristofferC"><b>Kristoffer Carlsson</b></a><br><sub>&#64;KristofferC · 630 followers</sub></td>
-<td align="right"><b>3,008</b></td>
-<td align="right">1,502</td>
-<td align="right">1,170</td>
-<td align="right">126</td>
-<td align="right">132</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1033,7 +1033,7 @@
 </tr>
 <tr>
 <td align="right">113</td>
-<td><a href="https://github.com/kyrias"><img src="https://avatars.githubusercontent.com/u/2285387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyrias"><b>Johannes Löthberg</b></a><br><sub>&#64;kyrias · 117 followers</sub></td>
+<td><a href="https://github.com/kyrias"><img src="https://avatars.githubusercontent.com/u/2285387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyrias"><b>Johannes Löthberg</b></a><br><sub>&#64;kyrias · 116 followers</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">118</td>
 <td align="right">6</td>

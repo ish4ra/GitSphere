@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GN.json">JSON</a> |
 
-> **Not yet re-verified.** 80 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 68 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -165,7 +165,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/1000TechLeaders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1000TechLeaders/drf-learn"><b>1000TechLeaders/drf-learn</b></a></td>
+<td><img src="https://github.com/1000TechLeaders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1000TechLeaders/drf-learn"><b>1000TechLeaders/drf-learn</b></a><br><sub>Learning path drf</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td>Python</td>
@@ -200,7 +200,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/andersongoumou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersongoumou/andersongoumou"><b>andersongoumou/andersongoumou</b></a></td>
+<td><img src="https://github.com/andersongoumou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersongoumou/andersongoumou"><b>andersongoumou/andersongoumou</b></a><br><sub>Développeur Flutter &amp; Web · Backend · Automatisation (n8n) · Intégration IA</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/kantelasso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kantelasso/Sbeikalin"><b>kantelasso/Sbeikalin</b></a></td>
+<td><img src="https://github.com/kantelasso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kantelasso/Sbeikalin"><b>kantelasso/Sbeikalin</b></a><br><sub>Sbeikalin is text editor for n&#39;ko language. It is built in Visual Basic.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Visual Basic</td>
@@ -228,14 +228,14 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/MkabaSk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MkabaSk/fetch_user_add_model"><b>MkabaSk/fetch&#95;user&#95;add&#95;model</b></a></td>
+<td><img src="https://github.com/MkabaSk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MkabaSk/fetch_user_add_model"><b>MkabaSk/fetch&#95;user&#95;add&#95;model</b></a><br><sub>Il s&#39;agit d&#39;une petit applicatio fait lors de mon apprentissage personnel, qui permet de recevoir des données via un AP…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/thebestofAKB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thebestofAKB/employeemanagerui"><b>thebestofAKB/employeemanagerui</b></a></td>
+<td><img src="https://github.com/thebestofAKB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thebestofAKB/employeemanagerui"><b>thebestofAKB/employeemanagerui</b></a><br><sub>This is the front-end of the simple application employeemanager with CRUD operations (front-end with Angular 13)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 80 entries were carried over from the previous dataset and are pending revalidation.
+- 68 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 76 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **127** | 23 Nov 2026 | <a href="../../data/contributors/SK.json">JSON</a> |
+| 🟡 Provisional | **127** | 24 Nov 2026 | <a href="../../data/contributors/SK.json">JSON</a> |
 
 </div>
 
@@ -98,8 +98,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/janbodnar"><img src="https://avatars.githubusercontent.com/u/16985640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janbodnar"><b>Jan Bodnar</b></a><br><sub>&#64;janbodnar · 565 followers</sub></td>
-<td align="right"><b>1,674</b></td>
-<td align="right">1,663</td>
+<td align="right"><b>1,781</b></td>
+<td align="right">1,770</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -277,7 +277,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/Peter-L-SVK"><img src="https://avatars.githubusercontent.com/u/64000980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Peter-L-SVK"><b>Peter Leukanič</b></a><br><sub>&#64;Peter-L-SVK · 115 followers</sub></td>
+<td><a href="https://github.com/Peter-L-SVK"><img src="https://avatars.githubusercontent.com/u/64000980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Peter-L-SVK"><b>Peter Leukanič</b></a><br><sub>&#64;Peter-L-SVK · 114 followers</sub></td>
 <td align="right"><b>611</b></td>
 <td align="right">505</td>
 <td align="right">98</td>
@@ -394,6 +394,15 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/Kixunil"><img src="https://avatars.githubusercontent.com/u/1178779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kixunil"><b>Martin Habovštiak</b></a><br><sub>&#64;Kixunil · 398 followers</sub></td>
+<td align="right"><b>408</b></td>
+<td align="right">116</td>
+<td align="right">54</td>
+<td align="right">144</td>
+<td align="right">81</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/filiphric"><img src="https://avatars.githubusercontent.com/u/23213553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filiphric"><b>Filip Hric</b></a><br><sub>&#64;filiphric · 720 followers</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">304</td>
@@ -402,22 +411,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelpatro"><b>Samuel</b></a><br><sub>&#64;samuelpatro · 126 followers</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">206</td>
 <td align="right">139</td>
 <td align="right">1</td>
 <td align="right">14</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/Kixunil"><img src="https://avatars.githubusercontent.com/u/1178779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kixunil"><b>Martin Habovštiak</b></a><br><sub>&#64;Kixunil · 398 followers</sub></td>
-<td align="right"><b>368</b></td>
-<td align="right">105</td>
-<td align="right">49</td>
-<td align="right">132</td>
-<td align="right">70</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -1173,7 +1173,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 796 discovered developers (640 awaiting measurement).
+- **Measured:** 156 of 800 discovered developers (644 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

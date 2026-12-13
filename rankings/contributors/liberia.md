@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **112** | 23 Nov 2026 | <a href="../../data/contributors/LR.json">JSON</a> |
+| 🟡 Provisional | **112** | 24 Nov 2026 | <a href="../../data/contributors/LR.json">JSON</a> |
 
 </div>
 
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/RA9"><img src="https://avatars.githubusercontent.com/u/20514920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RA9"><b>Carlos S. Nah</b></a><br><sub>&#64;RA9 · 101 followers</sub></td>
-<td align="right"><b>420</b></td>
-<td align="right">370</td>
+<td align="right"><b>413</b></td>
+<td align="right">363</td>
 <td align="right">10</td>
 <td align="right">3</td>
 <td align="right">34</td>
@@ -97,6 +97,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack · 155 followers</sub></td>
+<td align="right"><b>342</b></td>
+<td align="right">208</td>
+<td align="right">34</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/FranklinD10"><img src="https://avatars.githubusercontent.com/u/54560710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranklinD10"><b>FrApps</b></a><br><sub>&#64;FranklinD10 · 2 followers</sub></td>
 <td align="right"><b>337</b></td>
 <td align="right">225</td>
@@ -105,7 +114,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/Byaxy"><img src="https://avatars.githubusercontent.com/u/84663523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Byaxy"><b>Charles Byakutaga</b></a><br><sub>&#64;Byaxy · 0 followers</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">285</td>
@@ -114,7 +123,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/AlexUG0104"><img src="https://avatars.githubusercontent.com/u/186003917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexUG0104"><b>Alexander Umaña</b></a><br><sub>&#64;AlexUG0104 · 1 followers</sub></td>
 <td align="right"><b>271</b></td>
 <td align="right">231</td>
@@ -123,7 +132,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/prince14-D"><img src="https://avatars.githubusercontent.com/u/69342525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prince14-D"><b>Dr. Prince W Dahn Jr</b></a><br><sub>&#64;prince14-D · 3 followers</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">215</td>
@@ -132,7 +141,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Yennego"><img src="https://avatars.githubusercontent.com/u/78429947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yennego"><b>Zayzay J. Yennego</b></a><br><sub>&#64;Yennego · 0 followers</sub></td>
 <td align="right"><b>266</b></td>
 <td align="right">230</td>
@@ -141,7 +150,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/pastoreekahk96"><img src="https://avatars.githubusercontent.com/u/139224166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pastoreekahk96"><b>Pastoreekahk S Arthur</b></a><br><sub>&#64;pastoreekahk96 · 33 followers</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">245</td>
@@ -150,7 +159,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/FitzgeraldChallar"><img src="https://avatars.githubusercontent.com/u/67168506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FitzgeraldChallar"><b>Fitzgerald Challar</b></a><br><sub>&#64;FitzgeraldChallar · 1 followers</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">208</td>
@@ -159,7 +168,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Karam-0-Jasper"><img src="https://avatars.githubusercontent.com/u/241026211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karam-0-Jasper"><b>Karamba Zelany</b></a><br><sub>&#64;Karam-0-Jasper · 0 followers</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">132</td>
@@ -168,7 +177,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/singbah"><img src="https://avatars.githubusercontent.com/u/169096062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/singbah"><b>John P Singbah</b></a><br><sub>&#64;singbah · 0 followers</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">217</td>
@@ -177,7 +186,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/SimeonATarr231"><img src="https://avatars.githubusercontent.com/u/207529503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimeonATarr231"><b>Simeon Aseon Tarr</b></a><br><sub>&#64;SimeonATarr231 · 2 followers</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">177</td>
@@ -186,22 +195,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Deviskalo"><img src="https://avatars.githubusercontent.com/u/99690368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deviskalo"><b>Dev Iskalo</b></a><br><sub>&#64;Deviskalo · 19 followers</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">201</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack · 155 followers</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">57</td>
-<td align="right">34</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -250,15 +250,6 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/boakaidorborkamara"><img src="https://avatars.githubusercontent.com/u/52508120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boakaidorborkamara"><b>Boakai Dorbor Kamara</b></a><br><sub>&#64;boakaidorborkamara · 25 followers</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">120</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/FRANCIS72351"><img src="https://avatars.githubusercontent.com/u/196055738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FRANCIS72351"><b>Francis Brownell</b></a><br><sub>&#64;FRANCIS72351 · 0 followers</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">105</td>
@@ -267,10 +258,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/NathanrWatalah"><img src="https://avatars.githubusercontent.com/u/241113083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NathanrWatalah"><b>Nathan R Watalah</b></a><br><sub>&#64;NathanrWatalah · 0 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">100</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/boakaidorborkamara"><img src="https://avatars.githubusercontent.com/u/52508120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boakaidorborkamara"><b>Boakai Dorbor Kamara</b></a><br><sub>&#64;boakaidorborkamara · 25 followers</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">115</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

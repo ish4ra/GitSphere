@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 12 Dec 2026 | <a href="../data/SR.json">JSON</a> |
 
-> **Not yet re-verified.** 80 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 78 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -158,7 +158,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/divergentvisiontechnologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divergentvisiontechnologies/swarv"><b>divergentvisiontechnologies/swarv</b></a></td>
+<td><img src="https://github.com/divergentvisiontechnologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divergentvisiontechnologies/swarv"><b>divergentvisiontechnologies/swarv</b></a><br><sub>S.W.A.R.V. &#124; Software for Writing And Recording Vocals.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Vue</td>
@@ -172,7 +172,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/viramdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viramdin/TicTacToe"><b>viramdin/TicTacToe</b></a></td>
+<td><img src="https://github.com/viramdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viramdin/TicTacToe"><b>viramdin/TicTacToe</b></a><br><sub>Tic Tac Toe game built with Vanilla js</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 80 entries were carried over from the previous dataset and are pending revalidation.
+- 78 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

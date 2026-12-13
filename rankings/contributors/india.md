@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **153** | 23 Nov 2026 | <a href="../../data/contributors/IN.json">JSON</a> |
+| 🟡 Provisional | **153** | 24 Nov 2026 | <a href="../../data/contributors/IN.json">JSON</a> |
 
 </div>
 
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/kuluruvineeth"><img src="https://avatars.githubusercontent.com/u/47528651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuluruvineeth"><b>Kuluru Vineeth Kumar Reddy</b></a><br><sub>&#64;kuluruvineeth · 200 followers</sub></td>
+<td><a href="https://github.com/kuluruvineeth"><img src="https://avatars.githubusercontent.com/u/47528651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuluruvineeth"><b>Kuluru Vineeth Kumar Reddy</b></a><br><sub>&#64;kuluruvineeth · 201 followers</sub></td>
 <td align="right"><b>7,339</b></td>
 <td align="right">7,303</td>
 <td align="right">12</td>
@@ -80,11 +80,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ajeetraina"><img src="https://avatars.githubusercontent.com/u/313480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajeetraina"><b>Ajeet Singh Raina, Docker Captain, ARM Innovator,</b></a><br><sub>&#64;ajeetraina · 993 followers</sub></td>
-<td align="right"><b>4,235</b></td>
-<td align="right">3,206</td>
-<td align="right">316</td>
-<td align="right">25</td>
-<td align="right">595</td>
+<td align="right"><b>4,899</b></td>
+<td align="right">3,215</td>
+<td align="right">326</td>
+<td align="right">26</td>
+<td align="right">1,241</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -286,7 +286,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/AIAnytime"><img src="https://avatars.githubusercontent.com/u/30049737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AIAnytime"><b>AI Anytime</b></a><br><sub>&#64;AIAnytime · 2,364 followers</sub></td>
+<td><a href="https://github.com/AIAnytime"><img src="https://avatars.githubusercontent.com/u/30049737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AIAnytime"><b>AI Anytime</b></a><br><sub>&#64;AIAnytime · 2,365 followers</sub></td>
 <td align="right"><b>1,056</b></td>
 <td align="right">1,016</td>
 <td align="right">6</td>
@@ -421,21 +421,21 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/anjilinux"><img src="https://avatars.githubusercontent.com/u/94956350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anjilinux"><b>ANJIREDDY -Architect - AI-ML &#91; BNYMELLON.COM -PUNE&#93;</b></a><br><sub>&#64;anjilinux · 339 followers</sub></td>
-<td align="right"><b>670</b></td>
-<td align="right">593</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/thejeshgn"><img src="https://avatars.githubusercontent.com/u/76114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thejeshgn"><b>Thejesh GN</b></a><br><sub>&#64;thejeshgn · 956 followers</sub></td>
 <td align="right"><b>669</b></td>
 <td align="right">293</td>
 <td align="right">34</td>
 <td align="right">23</td>
 <td align="right">308</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/anjilinux"><img src="https://avatars.githubusercontent.com/u/94956350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anjilinux"><b>ANJIREDDY -Architect - AI-ML &#91; BNYMELLON.COM -PUNE&#93;</b></a><br><sub>&#64;anjilinux · 351 followers</sub></td>
+<td align="right"><b>661</b></td>
+<td align="right">590</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -529,7 +529,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/surajsahani"><img src="https://avatars.githubusercontent.com/u/22853459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/surajsahani"><b>Suraj Sahani</b></a><br><sub>&#64;surajsahani · 111 followers</sub></td>
+<td><a href="https://github.com/surajsahani"><img src="https://avatars.githubusercontent.com/u/22853459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/surajsahani"><b>Suraj Sahani</b></a><br><sub>&#64;surajsahani · 113 followers</sub></td>
 <td align="right"><b>468</b></td>
 <td align="right">405</td>
 <td align="right">19</td>
@@ -682,7 +682,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/rajeshm20"><img src="https://avatars.githubusercontent.com/u/8141399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rajeshm20"><b>Rajesh Mani</b></a><br><sub>&#64;rajeshm20 · 100 followers</sub></td>
+<td><a href="https://github.com/rajeshm20"><img src="https://avatars.githubusercontent.com/u/8141399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rajeshm20"><b>Rajesh Mani</b></a><br><sub>&#64;rajeshm20 · 112 followers</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">209</td>
 <td align="right">20</td>
@@ -1159,7 +1159,7 @@
 </tr>
 <tr>
 <td align="right">127</td>
-<td><a href="https://github.com/dineshresearch"><img src="https://avatars.githubusercontent.com/u/26215090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dineshresearch"><b>Dinesh Kumar Amara</b></a><br><sub>&#64;dineshresearch · 112 followers</sub></td>
+<td><a href="https://github.com/dineshresearch"><img src="https://avatars.githubusercontent.com/u/26215090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dineshresearch"><b>Dinesh Kumar Amara</b></a><br><sub>&#64;dineshresearch · 111 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">15</td>
 <td align="right">1</td>

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **27** | 11 Dec 2026 | <a href="../data/HM.json">JSON</a> |
 
-> **Not yet re-verified.** 25 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 23 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -39,14 +39,14 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><img src="https://github.com/ilikeshiny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilikeshiny/CHATAFT"><b>ilikeshiny/CHATAFT</b></a></td>
+<td><img src="https://github.com/ilikeshiny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilikeshiny/CHATAFT"><b>ilikeshiny/CHATAFT</b></a><br><sub>A multi-modular, multi-platform bridging bot for shitposters &amp; niche communities alike!</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/ygbnocap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ygbnocap/HEAR-ME-"><b>ygbnocap/HEAR-ME-</b></a></td>
+<td><img src="https://github.com/ygbnocap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ygbnocap/HEAR-ME-"><b>ygbnocap/HEAR-ME-</b></a><br><sub>Цифровая версия настольной игры для компании по мотивам шоу &quot;Громкий вопрос&quot; от ИМПРОКОМ. &#124; A digital version of a part…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Dart</td>
@@ -221,7 +221,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 27 attributed candidates are tracked.
-- 25 entries were carried over from the previous dataset and are pending revalidation.
+- 23 entries were carried over from the previous dataset and are pending revalidation.
 - 28 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

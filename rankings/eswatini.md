@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/SZ.json">JSON</a> |
 
-> **Not yet re-verified.** 77 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 61 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -95,42 +95,42 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/TheFaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheFaro/TheFaro.github.io"><b>TheFaro/TheFaro.github.io</b></a></td>
+<td><img src="https://github.com/TheFaro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheFaro/TheFaro.github.io"><b>TheFaro/TheFaro.github.io</b></a><br><sub>TheFaro testing free domain</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/0xSP4C3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xSP4C3/binance-spot"><b>0xSP4C3/binance-spot</b></a></td>
+<td><img src="https://github.com/0xSP4C3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xSP4C3/binance-spot"><b>0xSP4C3/binance-spot</b></a><br><sub>Retrive data from binance api/dump into database</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/KDlamini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KDlamini/Recipe-app"><b>KDlamini/Recipe-app</b></a></td>
+<td><img src="https://github.com/KDlamini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KDlamini/Recipe-app"><b>KDlamini/Recipe-app</b></a><br><sub>The Recipe app keeps track of all your recipes, ingredients, and inventory. It will allow you to save ingredients, keep…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/opensourcedlife.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opensourcedlife/book_app"><b>opensourcedlife/book&#95;app</b></a></td>
+<td><img src="https://github.com/opensourcedlife.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opensourcedlife/book_app"><b>opensourcedlife/book&#95;app</b></a><br><sub>An book application for writers and readers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/rapthar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rapthar/sync"><b>rapthar/sync</b></a></td>
+<td><img src="https://github.com/rapthar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rapthar/sync"><b>rapthar/sync</b></a><br><sub>Created with StackBlitz ⚡️</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/bandilepdlamini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandilepdlamini/PickMe"><b>bandilepdlamini/PickMe</b></a></td>
+<td><img src="https://github.com/bandilepdlamini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandilepdlamini/PickMe"><b>bandilepdlamini/PickMe</b></a><br><sub>An android application for assigning a random person to each person in a list</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
@@ -144,35 +144,35 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/BrianMsane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrianMsane/PySpark-Practical"><b>BrianMsane/PySpark-Practical</b></a></td>
+<td><img src="https://github.com/BrianMsane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrianMsane/PySpark-Practical"><b>BrianMsane/PySpark-Practical</b></a><br><sub>This practical is intended for IndabaX Eswatini 2025 and we&#39;re learning how to download, setup, install and run Apache…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/clawscarf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clawscarf/clawscarf"><b>clawscarf/clawscarf</b></a></td>
+<td><img src="https://github.com/clawscarf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clawscarf/clawscarf"><b>clawscarf/clawscarf</b></a> <sub>archived</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/Dalubuhle-Dlamini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dalubuhle-Dlamini/Diagnosis-App-Incomplete-"><b>Dalubuhle-Dlamini/Diagnosis-App-Incomplete-</b></a></td>
+<td><img src="https://github.com/Dalubuhle-Dlamini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dalubuhle-Dlamini/Diagnosis-App-Incomplete-"><b>Dalubuhle-Dlamini/Diagnosis-App-Incomplete-</b></a><br><sub>this is a python diagnosis app</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/Dwaynemaster007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dwaynemaster007/Campus-Room-Allocator"><b>Dwaynemaster007/Campus-Room-Allocator</b></a></td>
+<td><img src="https://github.com/Dwaynemaster007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dwaynemaster007/Campus-Room-Allocator"><b>Dwaynemaster007/Campus-Room-Allocator</b></a><br><sub>🏠 CampusRoom - Smart dorm allocation system! Auto-assigns rooms based on year level. Built with PHP, MySQL &amp; Bootstrap…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/intuitionsoftwaresystems.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intuitionsoftwaresystems/rabbit-playground"><b>intuitionsoftwaresystems/rabbit-playground</b></a></td>
+<td><img src="https://github.com/intuitionsoftwaresystems.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intuitionsoftwaresystems/rabbit-playground"><b>intuitionsoftwaresystems/rabbit-playground</b></a><br><sub>Code playground for Rabbit, the block-based programming language for tomorrow&#39;s developers.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -200,14 +200,14 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/umuntfunje.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umuntfunje/Quiet"><b>umuntfunje/Quiet</b></a></td>
+<td><img src="https://github.com/umuntfunje.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umuntfunje/Quiet"><b>umuntfunje/Quiet</b></a><br><sub>Another Envelope Volume Shaper tool made with iPlug2</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/Zweli-Sa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zweli-Sa/firecommerce"><b>Zweli-Sa/firecommerce</b></a></td>
+<td><img src="https://github.com/Zweli-Sa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zweli-Sa/firecommerce"><b>Zweli-Sa/firecommerce</b></a><br><sub>E-commerce site developed in React and Firestore as backend</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 77 entries were carried over from the previous dataset and are pending revalidation.
+- 61 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

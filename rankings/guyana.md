@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GY.json">JSON</a> |
 
-> **Not yet re-verified.** 77 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 68 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -207,42 +207,42 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/davidkothapally.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidkothapally/nfsmw-idiot"><b>davidkothapally/nfsmw-idiot</b></a></td>
+<td><img src="https://github.com/davidkothapally.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidkothapally/nfsmw-idiot"><b>davidkothapally/nfsmw-idiot</b></a><br><sub>Save file for Need For Speed: Most Wanted game, named &#39;IDIOT&#39;.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/deonthomasgy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deonthomasgy/XPS8940-OpenCore"><b>deonthomasgy/XPS8940-OpenCore</b></a></td>
+<td><img src="https://github.com/deonthomasgy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deonthomasgy/XPS8940-OpenCore"><b>deonthomasgy/XPS8940-OpenCore</b></a><br><sub>OpenCore EFI config for Dell XPS 8940</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/DSTitan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DSTitan/E621-E926-Themes"><b>DSTitan/E621-E926-Themes</b></a></td>
+<td><img src="https://github.com/DSTitan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DSTitan/E621-E926-Themes"><b>DSTitan/E621-E926-Themes</b></a><br><sub>Custom themes I made for e621 and e926 that you can use.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/Meltingman-melting3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Meltingman-melting3d/flexytrack"><b>Meltingman-melting3d/flexytrack</b></a></td>
+<td><img src="https://github.com/Meltingman-melting3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Meltingman-melting3d/flexytrack"><b>Meltingman-melting3d/flexytrack</b></a><br><sub># FlexyTrack FlexyTrack is a Blender extension that automatically applies chained Damped Track constraints from the act…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/qc-guyana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qc-guyana/website"><b>qc-guyana/website</b></a></td>
+<td><img src="https://github.com/qc-guyana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qc-guyana/website"><b>qc-guyana/website</b></a><br><sub>Queen&#39;s College Website</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/rayonhunte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rayonhunte/react-places"><b>rayonhunte/react-places</b></a></td>
+<td><img src="https://github.com/rayonhunte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rayonhunte/react-places"><b>rayonhunte/react-places</b></a><br><sub>React-Native mobile application</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 77 entries were carried over from the previous dataset and are pending revalidation.
+- 68 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **657** | 05 Dec 2026 | <a href="../../data/developers/JO.json">JSON</a> |
+| 🟡 Provisional | **658** | 06 Dec 2026 | <a href="../../data/developers/JO.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Asaqa988"><img src="https://avatars.githubusercontent.com/u/85874863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asaqa988"><b>Abedalraheem</b></a><br><sub>&#64;Asaqa988</sub></td>
-<td align="right"><b>740</b></td>
+<td align="right"><b>741</b></td>
 <td align="right">38</td>
 <td><sub>Amman, Amman Governorate, Jordan</sub></td>
 </tr>
@@ -324,17 +324,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/ameer2468"><img src="https://avatars.githubusercontent.com/u/33054370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameer2468"><b>Ameer Al Ashhab</b></a><br><sub>&#64;ameer2468</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">12</td>
+<td><sub>Amman, Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/fiercew1ngs"><img src="https://avatars.githubusercontent.com/u/214259460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fiercew1ngs"><b>♯┆𝐊𝐞𝐢𝐠𝐨 ⸝⸝ 𝑳𝒖 ♡</b></a><br><sub>&#64;fiercew1ngs</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">0</td>
 <td><sub>𐔌՞ ܸ.ˬ.ܸ՞𐦯 ; For Her ( Reprise ) - Jeremy Jor…</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/ameer2468"><img src="https://avatars.githubusercontent.com/u/33054370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameer2468"><b>Ameer Al Ashhab</b></a><br><sub>&#64;ameer2468</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">12</td>
-<td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/se-abdallah"><img src="https://avatars.githubusercontent.com/u/115467806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/se-abdallah"><b>Abdallah Al Magableh</b></a><br><sub>&#64;se-abdallah</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">5</td>
 <td><sub>Amman Jordan</sub></td>
 </tr>
@@ -4620,6 +4620,13 @@
 <td align="right">1</td>
 <td><sub>Jordan</sub></td>
 </tr>
+<tr>
+<td align="right">658</td>
+<td><a href="https://github.com/ZAYED-ENG-IT"><img src="https://avatars.githubusercontent.com/u/222662176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZAYED-ENG-IT"><b>zayed-almnaseer</b></a><br><sub>&#64;ZAYED-ENG-IT</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>amman,jordan</sub></td>
+</tr>
 </tbody>
 </table>
 
@@ -4628,7 +4635,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 657 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 658 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

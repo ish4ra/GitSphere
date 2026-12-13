@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **603** | 05 Dec 2026 | <a href="../../data/developers/ZW.json">JSON</a> |
+| 🟡 Provisional | **603** | 06 Dec 2026 | <a href="../../data/developers/ZW.json">JSON</a> |
 
 </div>
 
@@ -164,8 +164,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musungare-tanaka"><b>Tanaka Musungare Wonder</b></a><br><sub>&#64;musungare-tanaka</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">57</td>
+<td align="right"><b>111</b></td>
+<td align="right">58</td>
 <td><sub>Harare</sub></td>
 </tr>
 <tr>

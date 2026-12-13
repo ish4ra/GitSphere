@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LB.json">JSON</a> |
 
-> **Not yet re-verified.** 27 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 14 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -522,49 +522,49 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/ibrahim739.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahim739/Matlab-Simulink---DC-AC-Three-Phase-Inverter"><b>ibrahim739/Matlab-Simulink---DC-AC-Three-Phase-Inverter</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/Animentrydev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Animentrydev/CameraFollowObject-RotationButtons"><b>Animentrydev/CameraFollowObject-RotationButtons</b></a><br><sub>A C# code that will let your camera in unity Follow object and get rotated by Buttons</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/reduouo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reduouo/Increase-Decrease-Button"><b>reduouo/Increase-Decrease-Button</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
-<td><img src="https://github.com/ibrahim739.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahim739/Matlab-Simulink---DC-AC-Three-Phase-Inverter"><b>ibrahim739/Matlab-Simulink---DC-AC-Three-Phase-Inverter</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">75</td>
-<td><img src="https://github.com/moustafa-dimashkieh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moustafa-dimashkieh/android-notes-memos-application"><b>moustafa-dimashkieh/android-notes-memos-application</b></a></td>
+<td><img src="https://github.com/moustafa-dimashkieh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moustafa-dimashkieh/android-notes-memos-application"><b>moustafa-dimashkieh/android-notes-memos-application</b></a><br><sub>Just a simple android Notes application</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/rafeasaayfan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafeasaayfan/CodeVerse"><b>rafeasaayfan/CodeVerse</b></a></td>
+<td><img src="https://github.com/rafeasaayfan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafeasaayfan/CodeVerse"><b>rafeasaayfan/CodeVerse</b></a><br><sub>This is a snippets website where you can access code for various components and also create your own components.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Blade</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/AbdullahSahyoun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdullahSahyoun/slashhr"><b>AbdullahSahyoun/slashhr</b></a></td>
+<td><img src="https://github.com/AbdullahSahyoun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdullahSahyoun/slashhr"><b>AbdullahSahyoun/slashhr</b></a><br><sub>slashhr-fullstack</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/BassemND.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BassemND/Land-Use-Land-Cover-Mapping-South-Lebanon-2024"><b>BassemND/Land-Use-Land-Cover-Mapping-South-Lebanon-2024</b></a></td>
+<td><img src="https://github.com/BassemND.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BassemND/Land-Use-Land-Cover-Mapping-South-Lebanon-2024"><b>BassemND/Land-Use-Land-Cover-Mapping-South-Lebanon-2024</b></a><br><sub>Supervised classification of Landsat 8 imagery for South Lebanon Governorate using ArcGIS Pro. Includes maps, shapefile…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -578,14 +578,14 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/GaroK01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GaroK01/hackerrank-solutions"><b>GaroK01/hackerrank-solutions</b></a></td>
+<td><img src="https://github.com/GaroK01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GaroK01/hackerrank-solutions"><b>GaroK01/hackerrank-solutions</b></a><br><sub>Hackerrank solutions repository for all levels.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/GuyOjeil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuyOjeil/Dictionary_Website"><b>GuyOjeil/Dictionary&#95;Website</b></a></td>
+<td><img src="https://github.com/GuyOjeil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuyOjeil/Dictionary_Website"><b>GuyOjeil/Dictionary&#95;Website</b></a><br><sub>A web application to get the meaning, example and synonyms of any English given word.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
@@ -599,21 +599,21 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/MadyAlkurdi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadyAlkurdi/Cisco-Network-Lab"><b>MadyAlkurdi/Cisco-Network-Lab</b></a></td>
+<td><img src="https://github.com/MadyAlkurdi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadyAlkurdi/Cisco-Network-Lab"><b>MadyAlkurdi/Cisco-Network-Lab</b></a><br><sub>Small office network simulation using Cisco Packet Tracer with VLANs, DHCP, DNS, and ACLs</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/micheldani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micheldani/Psalmodium"><b>micheldani/Psalmodium</b></a></td>
+<td><img src="https://github.com/micheldani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micheldani/Psalmodium"><b>micheldani/Psalmodium</b></a><br><sub>Arabic Byzantine Chant of the Christian Orthodox Church</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/MutasemEnad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MutasemEnad/Real-Time-Car-Parking-using-YOLO-v8s"><b>MutasemEnad/Real-Time-Car-Parking-using-YOLO-v8s</b></a></td>
+<td><img src="https://github.com/MutasemEnad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MutasemEnad/Real-Time-Car-Parking-using-YOLO-v8s"><b>MutasemEnad/Real-Time-Car-Parking-using-YOLO-v8s</b></a><br><sub>This project addresses the real-time challenge of car parking using an object detection method. It implements YOLOv8s a…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 27 entries were carried over from the previous dataset and are pending revalidation.
+- 14 entries were carried over from the previous dataset and are pending revalidation.
 - 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

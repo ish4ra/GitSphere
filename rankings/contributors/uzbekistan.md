@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **119** | 23 Nov 2026 | <a href="../../data/contributors/UZ.json">JSON</a> |
+| 🟡 Provisional | **119** | 24 Nov 2026 | <a href="../../data/contributors/UZ.json">JSON</a> |
 
 </div>
 
@@ -79,7 +79,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/anfixit"><img src="https://avatars.githubusercontent.com/u/15155982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anfixit"><b>Anfisa Kovganyuk</b></a><br><sub>&#64;anfixit · 139 followers</sub></td>
+<td><a href="https://github.com/anfixit"><img src="https://avatars.githubusercontent.com/u/15155982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anfixit"><b>Anfisa Kovganyuk</b></a><br><sub>&#64;anfixit · 150 followers</sub></td>
 <td align="right"><b>1,266</b></td>
 <td align="right">1,187</td>
 <td align="right">63</td>
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/arsLan4k1390"><img src="https://avatars.githubusercontent.com/u/65973611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsLan4k1390"><b>Arslan Khadjibudinov</b></a><br><sub>&#64;arsLan4k1390 · 114 followers</sub></td>
+<td><a href="https://github.com/arsLan4k1390"><img src="https://avatars.githubusercontent.com/u/65973611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsLan4k1390"><b>Arslan Khadjibudinov</b></a><br><sub>&#64;arsLan4k1390 · 115 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">128</td>
 <td align="right">1</td>
@@ -1101,7 +1101,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 756 discovered developers (611 awaiting measurement).
+- **Measured:** 145 of 757 discovered developers (612 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 1.

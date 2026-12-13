@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **362** | 05 Dec 2026 | <a href="../../data/developers/IM.json">JSON</a> |
+| 🟡 Provisional | **362** | 06 Dec 2026 | <a href="../../data/developers/IM.json">JSON</a> |
 
 </div>
 
@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/tonypartridge"><img src="https://avatars.githubusercontent.com/u/1400982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonypartridge"><b>Tony Partridge</b></a><br><sub>&#64;tonypartridge</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">106</td>
+<td align="right">107</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/ybubuzi"><img src="https://avatars.githubusercontent.com/u/102141781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ybubuzi"><b>布布子</b></a><br><sub>&#64;ybubuzi</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">75</td>
+<td align="right">81</td>
 <td><sub>97353 ,Pamala Mill ,West Kerryview ,Kansas ,Isl…</sub></td>
 </tr>
 <tr>

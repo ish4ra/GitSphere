@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **79** | 23 Nov 2026 | <a href="../../data/contributors/DJ.json">JSON</a> |
+| 🟡 Provisional | **79** | 24 Nov 2026 | <a href="../../data/contributors/DJ.json">JSON</a> |
 
 </div>
 
@@ -70,19 +70,19 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/Filsan648"><img src="https://avatars.githubusercontent.com/u/180819728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Filsan648"><b>Filsan</b></a><br><sub>&#64;Filsan648 · 3 followers</sub></td>
-<td align="right"><b>138</b></td>
-<td align="right">132</td>
-<td align="right">0</td>
+<td><a href="https://github.com/kassimoussa"><img src="https://avatars.githubusercontent.com/u/65886600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kassimoussa"><b>Kassim Moussa Ali</b></a><br><sub>&#64;kassimoussa · 0 followers</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">142</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/kassimoussa"><img src="https://avatars.githubusercontent.com/u/65886600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kassimoussa"><b>Kassim Moussa Ali</b></a><br><sub>&#64;kassimoussa · 0 followers</sub></td>
-<td align="right"><b>137</b></td>
+<td><a href="https://github.com/Filsan648"><img src="https://avatars.githubusercontent.com/u/180819728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Filsan648"><b>Filsan</b></a><br><sub>&#64;Filsan648 · 3 followers</sub></td>
+<td align="right"><b>138</b></td>
 <td align="right">132</td>
-<td align="right">1</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -224,9 +224,9 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Ama-dou"><img src="https://avatars.githubusercontent.com/u/51505362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ama-dou"><b>Amadou Bah</b></a><br><sub>&#64;Ama-dou · 18 followers</sub></td>
-<td align="right"><b>41</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">0</td>
-<td align="right">41</td>
+<td align="right">37</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -277,7 +277,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/bassim18ramad"><img src="https://avatars.githubusercontent.com/u/85810945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bassim18ramad"><b>BassimRH</b></a><br><sub>&#64;bassim18ramad · 34 followers</sub></td>
+<td><a href="https://github.com/bassim18ramad"><img src="https://avatars.githubusercontent.com/u/85810945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bassim18ramad"><b>BassimRH</b></a><br><sub>&#64;bassim18ramad · 36 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
 <td align="right">1</td>
@@ -744,7 +744,7 @@
 - **Measured:** 182 of 203 discovered developers (21 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 22 of 37 in round 1.
+- **Location discovery:** term 25 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **149** | 23 Nov 2026 | <a href="../../data/contributors/CH.json">JSON</a> |
+| 🟡 Provisional | **149** | 24 Nov 2026 | <a href="../../data/contributors/CH.json">JSON</a> |
 
 </div>
 
@@ -106,21 +106,21 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/denysvitali"><img src="https://avatars.githubusercontent.com/u/4939519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denysvitali"><b>Denys Vitali</b></a><br><sub>&#64;denysvitali · 551 followers</sub></td>
+<td align="right"><b>7,862</b></td>
+<td align="right">7,744</td>
+<td align="right">41</td>
+<td align="right">17</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/jonesbusy"><img src="https://avatars.githubusercontent.com/u/825750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonesbusy"><b>Valentin Delaye</b></a><br><sub>&#64;jonesbusy · 229 followers</sub></td>
 <td align="right"><b>7,721</b></td>
 <td align="right">4,156</td>
 <td align="right">1,587</td>
 <td align="right">1,781</td>
 <td align="right">119</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/denysvitali"><img src="https://avatars.githubusercontent.com/u/4939519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denysvitali"><b>Denys Vitali</b></a><br><sub>&#64;denysvitali · 550 followers</sub></td>
-<td align="right"><b>7,653</b></td>
-<td align="right">7,532</td>
-<td align="right">43</td>
-<td align="right">17</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -322,7 +322,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/chrisburr"><img src="https://avatars.githubusercontent.com/u/5220533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisburr"><b>Chris Burr</b></a><br><sub>&#64;chrisburr · 106 followers</sub></td>
+<td><a href="https://github.com/chrisburr"><img src="https://avatars.githubusercontent.com/u/5220533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisburr"><b>Chris Burr</b></a><br><sub>&#64;chrisburr · 107 followers</sub></td>
 <td align="right"><b>2,426</b></td>
 <td align="right">1,586</td>
 <td align="right">467</td>
@@ -835,7 +835,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/FrancescoSaverioZuppichini"><img src="https://avatars.githubusercontent.com/u/15908060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancescoSaverioZuppichini"><b>Francesco Saverio Zuppichini</b></a><br><sub>&#64;FrancescoSaverioZuppichini · 1,296 followers</sub></td>
+<td><a href="https://github.com/FrancescoSaverioZuppichini"><img src="https://avatars.githubusercontent.com/u/15908060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancescoSaverioZuppichini"><b>Francesco Saverio Zuppichini</b></a><br><sub>&#64;FrancescoSaverioZuppichini · 1,295 followers</sub></td>
 <td align="right"><b>490</b></td>
 <td align="right">411</td>
 <td align="right">35</td>
@@ -907,6 +907,15 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><a href="https://github.com/makevoid"><img src="https://avatars.githubusercontent.com/u/14677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makevoid"><b>Francesco &#39;makevoid&#39; Canessa</b></a><br><sub>&#64;makevoid · 413 followers</sub></td>
+<td align="right"><b>393</b></td>
+<td align="right">367</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><a href="https://github.com/jonathanlurie"><img src="https://avatars.githubusercontent.com/u/1303310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanlurie"><b>Jonathan Lurie</b></a><br><sub>&#64;jonathanlurie · 113 followers</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">318</td>
@@ -915,22 +924,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/p-"><img src="https://avatars.githubusercontent.com/u/176818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p-"><b>Peter Stöckli</b></a><br><sub>&#64;p- · 174 followers</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">253</td>
 <td align="right">45</td>
 <td align="right">68</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/makevoid"><img src="https://avatars.githubusercontent.com/u/14677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makevoid"><b>Francesco &#39;makevoid&#39; Canessa</b></a><br><sub>&#64;makevoid · 413 followers</sub></td>
-<td align="right"><b>362</b></td>
-<td align="right">334</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">102</td>
@@ -1276,7 +1276,7 @@
 </tr>
 <tr>
 <td align="right">140</td>
-<td><a href="https://github.com/JamesMenetrey"><img src="https://avatars.githubusercontent.com/u/2522427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamesMenetrey"><b>Jämes Ménétrey</b></a><br><sub>&#64;JamesMenetrey · 110 followers</sub></td>
+<td><a href="https://github.com/JamesMenetrey"><img src="https://avatars.githubusercontent.com/u/2522427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamesMenetrey"><b>Jämes Ménétrey</b></a><br><sub>&#64;JamesMenetrey · 109 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
 <td align="right">1</td>
@@ -1371,7 +1371,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 1,338 discovered developers (1,185 awaiting measurement).
+- **Measured:** 153 of 1,335 discovered developers (1,182 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

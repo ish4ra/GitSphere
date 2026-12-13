@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/BN.json">JSON</a> |
 
-> **Not yet re-verified.** 84 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 73 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -137,28 +137,28 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/Anak-IT-Brunei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anak-IT-Brunei/jari2ku"><b>Anak-IT-Brunei/jari2ku</b></a></td>
+<td><img src="https://github.com/Anak-IT-Brunei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anak-IT-Brunei/jari2ku"><b>Anak-IT-Brunei/jari2ku</b></a><br><sub>Jari-Jari Ku app.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/kuroza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kuroza/EHR-Besu"><b>kuroza/EHR-Besu</b></a></td>
+<td><img src="https://github.com/kuroza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kuroza/EHR-Besu"><b>kuroza/EHR-Besu</b></a><br><sub>Blockchain-enabled Secure and Efficient Electronic Health Record Management System Using Hyperledger Besu, NuCypher, an…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/affen88plus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/affen88plus/affen88plus"><b>affen88plus/affen88plus</b></a></td>
+<td><img src="https://github.com/affen88plus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/affen88plus/affen88plus"><b>affen88plus/affen88plus</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/AlipAbdullah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlipAbdullah/AlipAbdullah"><b>AlipAbdullah/AlipAbdullah</b></a></td>
+<td><img src="https://github.com/AlipAbdullah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlipAbdullah/AlipAbdullah"><b>AlipAbdullah/AlipAbdullah</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -172,42 +172,42 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/Glywanago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Glywanago/MyDressUpDarlingERP_Modpack"><b>Glywanago/MyDressUpDarlingERP&#95;Modpack</b></a></td>
+<td><img src="https://github.com/Glywanago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Glywanago/MyDressUpDarlingERP_Modpack"><b>Glywanago/MyDressUpDarlingERP&#95;Modpack</b></a><br><sub>This repository existed because the arrangement of patching updates on our minecraft server is kinda upside down</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/hazimyussof.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hazimyussof/ios-shortcuts"><b>hazimyussof/ios-shortcuts</b></a></td>
+<td><img src="https://github.com/hazimyussof.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hazimyussof/ios-shortcuts"><b>hazimyussof/ios-shortcuts</b></a><br><sub>List of iOS shortcuts created by me ✨</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/KaramelBytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KaramelBytes/corporate-dynamics-engine"><b>KaramelBytes/corporate-dynamics-engine</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/KaramelBytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KaramelBytes/corporate-dynamics-engine"><b>KaramelBytes/corporate-dynamics-engine</b></a> <sub>archived</sub><br><sub>Complex AI-powered corporate simulation that demonstrates enterprise architecture patterns through an interactive busin…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/MuizzKasim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuizzKasim/gametutorial-pokemonlike"><b>MuizzKasim/gametutorial-pokemonlike</b></a></td>
+<td><img src="https://github.com/MuizzKasim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuizzKasim/gametutorial-pokemonlike"><b>MuizzKasim/gametutorial-pokemonlike</b></a><br><sub>A game tutorial project from Youtube which mimics the mechanics of popular monster-tamer game franchise called Pokemon.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/nhvayiris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nhvayiris/minorinastrology"><b>nhvayiris/minorinastrology</b></a></td>
+<td><img src="https://github.com/nhvayiris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nhvayiris/minorinastrology"><b>nhvayiris/minorinastrology</b></a><br><sub>A narrative-driven action-adventure with no cinematics. Explore a soul-searching journey through dreamy, celestial real…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/ZulkhairieAiman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZulkhairieAiman/Website-Design"><b>ZulkhairieAiman/Website-Design</b></a></td>
+<td><img src="https://github.com/ZulkhairieAiman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZulkhairieAiman/Website-Design"><b>ZulkhairieAiman/Website-Design</b></a><br><sub>This assignment is for WD2201 Basic Web Programming. The assignment is to create a fully functional and error free webs…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -732,9 +732,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 148 attributed candidates are tracked.
-- 84 entries were carried over from the previous dataset and are pending revalidation.
+- 73 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 20 of 47 in round 1.
+- **Location discovery:** term 23 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

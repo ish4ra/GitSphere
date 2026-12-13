@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **74** | 23 Nov 2026 | <a href="../../data/contributors/BS.json">JSON</a> |
+| 🟡 Provisional | **74** | 24 Nov 2026 | <a href="../../data/contributors/BS.json">JSON</a> |
 
 </div>
 
@@ -35,8 +35,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/JayRKyd"><img src="https://avatars.githubusercontent.com/u/63754188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JayRKyd"><b>Jay Knowles</b></a><br><sub>&#64;JayRKyd · 6 followers</sub></td>
-<td align="right"><b>538</b></td>
-<td align="right">527</td>
+<td align="right"><b>554</b></td>
+<td align="right">543</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/brandanpratt"><img src="https://avatars.githubusercontent.com/u/64559404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandanpratt"><b>Brandan Pratt</b></a><br><sub>&#64;brandanpratt · 93 followers</sub></td>
+<td><a href="https://github.com/brandanpratt"><img src="https://avatars.githubusercontent.com/u/64559404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandanpratt"><b>Brandan Pratt</b></a><br><sub>&#64;brandanpratt · 95 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">100</td>
 <td align="right">0</td>
@@ -699,7 +699,7 @@
 - **Measured:** 189 of 413 discovered developers (224 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 19 of 61 in round 1.
+- **Location discovery:** term 22 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

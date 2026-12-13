@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **413** | 05 Dec 2026 | <a href="../../data/developers/BS.json">JSON</a> |
+| 🟡 Provisional | **413** | 06 Dec 2026 | <a href="../../data/developers/BS.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/brandanpratt"><img src="https://avatars.githubusercontent.com/u/64559404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandanpratt"><b>Brandan Pratt</b></a><br><sub>&#64;brandanpratt</sub></td>
-<td align="right"><b>93</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">28</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mikkqu"><img src="https://avatars.githubusercontent.com/u/14262975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikkqu"><b>Mikhail Kalashnikov</b></a><br><sub>&#64;mikkqu</sub></td>
-<td align="right"><b>62</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">5</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/yemix"><img src="https://avatars.githubusercontent.com/u/37916923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yemix"><b>yemix</b></a><br><sub>&#64;yemix</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
@@ -387,17 +387,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/JayRKyd"><img src="https://avatars.githubusercontent.com/u/63754188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JayRKyd"><b>Jay Knowles</b></a><br><sub>&#64;JayRKyd</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">69</td>
+<td><sub>Grand Bahama, The Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/balasubramanian-rengasamy"><img src="https://avatars.githubusercontent.com/u/12533223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balasubramanian-rengasamy"><b>Bala</b></a><br><sub>&#64;balasubramanian-rengasamy</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">68</td>
 <td><sub>Bahamas</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/JayRKyd"><img src="https://avatars.githubusercontent.com/u/63754188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JayRKyd"><b>Jay Knowles</b></a><br><sub>&#64;JayRKyd</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">68</td>
-<td><sub>Grand Bahama, The Bahamas</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -2921,7 +2921,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 413 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 19 of 61 in round 1.
+- **Location discovery:** term 22 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

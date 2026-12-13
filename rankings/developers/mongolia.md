@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **506** | 05 Dec 2026 | <a href="../../data/developers/MN.json">JSON</a> |
+| 🟡 Provisional | **506** | 06 Dec 2026 | <a href="../../data/developers/MN.json">JSON</a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>393</b></td>
 <td align="right">40</td>
 <td><sub>Ulaanbaatar</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/buyaka"><img src="https://avatars.githubusercontent.com/u/36476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buyaka"><b>buyaka</b></a><br><sub>&#64;buyaka</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">1,310</td>
+<td align="right">1,312</td>
 <td><sub>Mongolia</sub></td>
 </tr>
 <tr>
@@ -1934,17 +1934,17 @@
 </tr>
 <tr>
 <td align="right">274</td>
+<td><a href="https://github.com/barkhai-ux"><img src="https://avatars.githubusercontent.com/u/227754497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barkhai-ux"><b>Arkhai Batsuuri</b></a><br><sub>&#64;barkhai-ux</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">17</td>
+<td><sub>Mongolia</sub></td>
+</tr>
+<tr>
+<td align="right">275</td>
 <td><a href="https://github.com/namuun1214"><img src="https://avatars.githubusercontent.com/u/50358593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/namuun1214"><b>Namuun Togoobor</b></a><br><sub>&#64;namuun1214</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">17</td>
 <td><sub>Mongolia, Ulaanbaatar</sub></td>
-</tr>
-<tr>
-<td align="right">275</td>
-<td><a href="https://github.com/barkhai-ux"><img src="https://avatars.githubusercontent.com/u/227754497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barkhai-ux"><b>Arkhai Batsuuri</b></a><br><sub>&#64;barkhai-ux</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">16</td>
-<td><sub>Mongolia</sub></td>
 </tr>
 <tr>
 <td align="right">276</td>

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **25** | 13 Dec 2026 | <a href="../data/AI.json">JSON</a> |
 
-> **Not yet re-verified.** 21 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 19 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -53,45 +53,45 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/TheSittingPenguin96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheSittingPenguin96/Waydroid-on-Halium-14"><b>TheSittingPenguin96/Waydroid-on-Halium-14</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><img src="https://github.com/ttalkkag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttalkkag/i-got-fired"><b>ttalkkag/i-got-fired</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Makefile</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><img src="https://github.com/KleinKodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KleinKodes/IntelliVerse"><b>KleinKodes/IntelliVerse</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">6</td>
 <td><img src="https://github.com/vincecate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vincecate/electronwaves"><b>vincecate/electronwaves</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">7</td>
 <td><img src="https://github.com/deepauto-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deepauto-io/errors"><b>deepauto-io/errors</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">8</td>
 <td><img src="https://github.com/EdithmarTorres.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdithmarTorres/My-UCC-App"><b>EdithmarTorres/My-UCC-App</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/TheSittingPenguin96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheSittingPenguin96/Waydroid-on-Halium-14"><b>TheSittingPenguin96/Waydroid-on-Halium-14</b></a><br><sub>Waydroid on Ubuntu Touch / Halium 14, root-caused to a single capability probe: waydroid 1.5.1 queries the graphics all…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/ttalkkag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttalkkag/i-got-fired"><b>ttalkkag/i-got-fired</b></a><br><sub>I-got-sued</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Makefile</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -207,7 +207,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 25 attributed candidates are tracked.
-- 21 entries were carried over from the previous dataset and are pending revalidation.
+- 19 entries were carried over from the previous dataset and are pending revalidation.
 - 25 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 11 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

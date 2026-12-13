@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **127** | 23 Nov 2026 | <a href="../../data/contributors/XK.json">JSON</a> |
+| 🟡 Provisional | **127** | 24 Nov 2026 | <a href="../../data/contributors/XK.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>23 Nov 2025</b> to <b>23 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,10 +26,10 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/vigan-abd"><img src="https://avatars.githubusercontent.com/u/20401969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vigan-abd"><b>Vigan Abdurrahmani</b></a><br><sub>&#64;vigan-abd · 43 followers</sub></td>
-<td align="right"><b>1,667</b></td>
-<td align="right">792</td>
-<td align="right">89</td>
-<td align="right">765</td>
+<td align="right"><b>1,725</b></td>
+<td align="right">818</td>
+<td align="right">73</td>
+<td align="right">816</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -287,9 +287,9 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/naimsulejmani"><img src="https://avatars.githubusercontent.com/u/12331526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naimsulejmani"><b>Naim Sulejmani</b></a><br><sub>&#64;naimsulejmani · 86 followers</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">108</td>
-<td align="right">3</td>
+<td align="right"><b>149</b></td>
+<td align="right">104</td>
+<td align="right">4</td>
 <td align="right">3</td>
 <td align="right">4</td>
 </tr>
@@ -475,21 +475,21 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/arditbe"><img src="https://avatars.githubusercontent.com/u/88629825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arditbe"><b>ardit</b></a><br><sub>&#64;arditbe · 153 followers</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">47</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/tribun04"><img src="https://avatars.githubusercontent.com/u/149729389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tribun04"><b>Tribun</b></a><br><sub>&#64;tribun04 · 1 followers</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">47</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/arditbe"><img src="https://avatars.githubusercontent.com/u/88629825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arditbe"><b>ardit</b></a><br><sub>&#64;arditbe · 155 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">37</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">53</td>

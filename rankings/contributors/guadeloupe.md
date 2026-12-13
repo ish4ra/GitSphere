@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **69** | 23 Nov 2026 | <a href="../../data/contributors/GP.json">JSON</a> |
+| 🟡 Provisional | **69** | 24 Nov 2026 | <a href="../../data/contributors/GP.json">JSON</a> |
 
 </div>
 
@@ -53,9 +53,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/FWICSS"><img src="https://avatars.githubusercontent.com/u/56607329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FWICSS"><b>FWICSS</b></a><br><sub>&#64;FWICSS · 1 followers</sub></td>
-<td align="right"><b>935</b></td>
-<td align="right">915</td>
-<td align="right">17</td>
+<td align="right"><b>926</b></td>
+<td align="right">904</td>
+<td align="right">19</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -205,19 +205,19 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/RomainLAU"><img src="https://avatars.githubusercontent.com/u/91966189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomainLAU"><b>Romain LAURENT</b></a><br><sub>&#64;RomainLAU · 9 followers</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">49</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/sype"><img src="https://avatars.githubusercontent.com/u/1100203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sype"><b>Sebastien Pincemail</b></a><br><sub>&#64;sype · 7 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">22</td>
 <td align="right">21</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/RomainLAU"><img src="https://avatars.githubusercontent.com/u/91966189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomainLAU"><b>Romain LAURENT</b></a><br><sub>&#64;RomainLAU · 9 followers</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">48</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>

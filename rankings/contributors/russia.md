@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **138** | 23 Nov 2026 | <a href="../../data/contributors/RU.json">JSON</a> |
+| 🟡 Provisional | **138** | 24 Nov 2026 | <a href="../../data/contributors/RU.json">JSON</a> |
 
 </div>
 
@@ -259,7 +259,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/avilliai"><img src="https://avatars.githubusercontent.com/u/99066610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avilliai"><b>Alpherg</b></a><br><sub>&#64;avilliai · 53 followers</sub></td>
+<td><a href="https://github.com/avilliai"><img src="https://avatars.githubusercontent.com/u/99066610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avilliai"><b>Alpherg</b></a><br><sub>&#64;avilliai · 54 followers</sub></td>
 <td align="right"><b>1,261</b></td>
 <td align="right">1,209</td>
 <td align="right">2</td>
@@ -529,21 +529,21 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/Blueberryy"><img src="https://avatars.githubusercontent.com/u/36592509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blueberryy"><b>Blueberryy</b></a><br><sub>&#64;Blueberryy · 381 followers</sub></td>
+<td align="right"><b>281</b></td>
+<td align="right">144</td>
+<td align="right">27</td>
+<td align="right">0</td>
+<td align="right">97</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/qrilka"><img src="https://avatars.githubusercontent.com/u/70110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qrilka"><b>Kirill Zaborsky</b></a><br><sub>&#64;qrilka · 77 followers</sub></td>
 <td align="right"><b>279</b></td>
 <td align="right">174</td>
 <td align="right">38</td>
 <td align="right">1</td>
 <td align="right">52</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/Blueberryy"><img src="https://avatars.githubusercontent.com/u/36592509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blueberryy"><b>Blueberryy</b></a><br><sub>&#64;Blueberryy · 381 followers</sub></td>
-<td align="right"><b>276</b></td>
-<td align="right">141</td>
-<td align="right">27</td>
-<td align="right">0</td>
-<td align="right">95</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -763,21 +763,21 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/bdemeshev"><img src="https://avatars.githubusercontent.com/u/1075773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bdemeshev"><b>Boris Demeshev</b></a><br><sub>&#64;bdemeshev · 463 followers</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">108</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/bozaro"><img src="https://avatars.githubusercontent.com/u/2458138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bozaro"><b>Artem V. Navrotskiy</b></a><br><sub>&#64;bozaro · 90 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">100</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/bdemeshev"><img src="https://avatars.githubusercontent.com/u/1075773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bdemeshev"><b>Boris Demeshev</b></a><br><sub>&#64;bdemeshev · 463 followers</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">106</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -799,7 +799,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/AlexGyver"><img src="https://avatars.githubusercontent.com/u/21090953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexGyver"><b>Alex</b></a><br><sub>&#64;AlexGyver · 3,801 followers</sub></td>
+<td><a href="https://github.com/AlexGyver"><img src="https://avatars.githubusercontent.com/u/21090953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexGyver"><b>Alex</b></a><br><sub>&#64;AlexGyver · 3,802 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">99</td>
 <td align="right">0</td>
@@ -844,7 +844,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/baydim"><img src="https://avatars.githubusercontent.com/u/57514595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baydim"><b>YourNoze</b></a><br><sub>&#64;baydim · 109 followers</sub></td>
+<td><a href="https://github.com/baydim"><img src="https://avatars.githubusercontent.com/u/57514595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baydim"><b>YourNoze</b></a><br><sub>&#64;baydim · 110 followers</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">17</td>
 <td align="right">0</td>
@@ -1006,7 +1006,7 @@
 </tr>
 <tr>
 <td align="right">110</td>
-<td><a href="https://github.com/mrmlnc"><img src="https://avatars.githubusercontent.com/u/7034281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrmlnc"><b>Denis Malinochkin</b></a><br><sub>&#64;mrmlnc · 369 followers</sub></td>
+<td><a href="https://github.com/mrmlnc"><img src="https://avatars.githubusercontent.com/u/7034281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrmlnc"><b>Denis Malinochkin</b></a><br><sub>&#64;mrmlnc · 368 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">28</td>
 <td align="right">17</td>

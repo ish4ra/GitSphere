@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **661** | 05 Dec 2026 | <a href="../../data/developers/PS.json">JSON</a> |
+| 🟡 Provisional | **661** | 06 Dec 2026 | <a href="../../data/developers/PS.json">JSON</a> |
 
 </div>
 

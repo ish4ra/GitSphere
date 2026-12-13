@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/SD.json">JSON</a> |
 
-> **Not yet re-verified.** 22 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 10 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -522,7 +522,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/Elzubair-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elzubair-Dev/Octopus_App"><b>Elzubair-Dev/Octopus&#95;App</b></a></td>
+<td><img src="https://github.com/Elzubair-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elzubair-Dev/Octopus_App"><b>Elzubair-Dev/Octopus&#95;App</b></a><br><sub>A simple application to explain, clarify and visualize the basics of computer network security.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
@@ -536,7 +536,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/mohdsalah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohdsalah/Feature-Extraction-using-Kernel-PCA"><b>mohdsalah/Feature-Extraction-using-Kernel-PCA</b></a></td>
+<td><img src="https://github.com/mohdsalah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohdsalah/Feature-Extraction-using-Kernel-PCA"><b>mohdsalah/Feature-Extraction-using-Kernel-PCA</b></a><br><sub>5/4/2018 DSP mini project that provides the description of dimension reduction method; namely Kernel Principal Componen…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
@@ -550,7 +550,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/Amar-Dev1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amar-Dev1/Thikra-deprecated"><b>Amar-Dev1/Thikra-deprecated</b></a></td>
+<td><img src="https://github.com/Amar-Dev1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amar-Dev1/Thikra-deprecated"><b>Amar-Dev1/Thikra-deprecated</b></a><br><sub>🕌 A mobile app for Dua, Dhikr, Salat times and more !</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -578,7 +578,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/hamadax2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamadax2/Wifi-hack"><b>hamadax2/Wifi-hack</b></a></td>
+<td><img src="https://github.com/hamadax2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamadax2/Wifi-hack"><b>hamadax2/Wifi-hack</b></a><br><sub>wifi hack android app</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -599,7 +599,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/M3D-249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M3D-249/CalcIt"><b>M3D-249/CalcIt</b></a></td>
+<td><img src="https://github.com/M3D-249.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M3D-249/CalcIt"><b>M3D-249/CalcIt</b></a><br><sub>simple calculator program</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C++</td>
@@ -613,14 +613,14 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/mmohamden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmohamden/scraping-vivino-api-"><b>mmohamden/scraping-vivino-api-</b></a></td>
+<td><img src="https://github.com/mmohamden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmohamden/scraping-vivino-api-"><b>mmohamden/scraping-vivino-api-</b></a><br><sub>This script is designed to scrape data from Vivino using api .then get the name, price ,manufacturer , bottle image and…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/MohamedMaliik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedMaliik/Supermarket-demo"><b>MohamedMaliik/Supermarket-demo</b></a></td>
+<td><img src="https://github.com/MohamedMaliik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedMaliik/Supermarket-demo"><b>MohamedMaliik/Supermarket-demo</b></a><br><sub>supermarket System demo using vb and sqlserver</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Visual Basic .NET</td>
@@ -634,14 +634,14 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/oqbahdx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oqbahdx/tic-tac-toe"><b>oqbahdx/tic-tac-toe</b></a></td>
+<td><img src="https://github.com/oqbahdx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oqbahdx/tic-tac-toe"><b>oqbahdx/tic-tac-toe</b></a><br><sub>tic tac toe game</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/yahia2mee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yahia2mee/hall_book"><b>yahia2mee/hall&#95;book</b></a></td>
+<td><img src="https://github.com/yahia2mee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yahia2mee/hall_book"><b>yahia2mee/hall&#95;book</b></a><br><sub>نظام حجز صالات الافراح php &amp; mysql</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 22 entries were carried over from the previous dataset and are pending revalidation.
+- 10 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

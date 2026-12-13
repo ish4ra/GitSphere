@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **66** | 23 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
+| 🟡 Provisional | **66** | 24 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
 
 </div>
 
@@ -178,6 +178,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/swelanauguste"><img src="https://avatars.githubusercontent.com/u/51264116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swelanauguste"><b>Swelan R. Auguste</b></a><br><sub>&#64;swelanauguste · 9 followers</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">38</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/UVLabs"><img src="https://avatars.githubusercontent.com/u/10324144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UVLabs"><b>Uriahs Victor</b></a><br><sub>&#64;UVLabs · 48 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">26</td>
@@ -186,7 +195,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/KingNeyme"><img src="https://avatars.githubusercontent.com/u/127268675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingNeyme"><b>Nehemiah Monrose</b></a><br><sub>&#64;KingNeyme · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">32</td>
@@ -195,7 +204,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/EdselEdward"><img src="https://avatars.githubusercontent.com/u/324449400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdselEdward"><b>Edsel Glen Edward</b></a><br><sub>&#64;EdselEdward · 0 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">29</td>
@@ -204,7 +213,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/uqleiguo"><img src="https://avatars.githubusercontent.com/u/5642943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uqleiguo"><b>Lei&#95;Guo&#95;UQ</b></a><br><sub>&#64;uqleiguo · 12 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">21</td>
@@ -213,7 +222,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Nathan-Dolor"><img src="https://avatars.githubusercontent.com/u/61763620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nathan-Dolor"><b>Nathan Dolor</b></a><br><sub>&#64;Nathan-Dolor · 0 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">21</td>
@@ -222,7 +231,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/aldanstomer"><img src="https://avatars.githubusercontent.com/u/57686098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldanstomer"><b>Aldan St. Omer</b></a><br><sub>&#64;aldanstomer · 0 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">19</td>
@@ -231,7 +240,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/ramie77"><img src="https://avatars.githubusercontent.com/u/56186068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramie77"><b>ramie77</b></a><br><sub>&#64;ramie77 · 1 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">16</td>
@@ -240,7 +249,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/sirjunai"><img src="https://avatars.githubusercontent.com/u/269225559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirjunai"><b>Junai</b></a><br><sub>&#64;sirjunai · 0 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">13</td>
@@ -249,7 +258,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/Ad-vaith13"><img src="https://avatars.githubusercontent.com/u/64787057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ad-vaith13"><b>Advaith Das Maharana</b></a><br><sub>&#64;Ad-vaith13 · 1 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">12</td>
@@ -258,7 +267,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/rassjuice1"><img src="https://avatars.githubusercontent.com/u/218543552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rassjuice1"><b>&#64;Path&#95;Finder#</b></a><br><sub>&#64;rassjuice1 · 1 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">8</td>
@@ -267,7 +276,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Azendae-Popo"><img src="https://avatars.githubusercontent.com/u/97713029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azendae-Popo"><b>Azendae Popo</b></a><br><sub>&#64;Azendae-Popo · 4 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">16</td>
@@ -276,19 +285,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/JhonOlmedo"><img src="https://avatars.githubusercontent.com/u/108556510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JhonOlmedo"><b>Jhon Israel Olmedo Olvera</b></a><br><sub>&#64;JhonOlmedo · 0 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">14</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/swelanauguste"><img src="https://avatars.githubusercontent.com/u/51264116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swelanauguste"><b>Swelan R. Auguste</b></a><br><sub>&#64;swelanauguste · 9 followers</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

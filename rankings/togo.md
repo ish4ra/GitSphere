@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/TG.json">JSON</a> |
 
-> **Not yet re-verified.** 10 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -515,213 +513,213 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/BenKL404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenKL404/lkm-player"><b>BenKL404/lkm-player</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/Bouda-Bissari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bouda-Bissari/laravel-make-pattern"><b>Bouda-Bissari/laravel-make-pattern</b></a><br><sub>Laravel package that generates a full CRUD scaffold (Model, Repository, Service, Controller, Requests, Resource, Policy…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
+<td><img src="https://github.com/clarkhawk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clarkhawk/todo"><b>clarkhawk/todo</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/CyrilleValentin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyrilleValentin/WordDetective_Flutter"><b>CyrilleValentin/WordDetective&#95;Flutter</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/digino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digino/pikro"><b>digino/pikro</b></a><br><sub>A modern MikroTik hotspot manager</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
+<td><img src="https://github.com/Fried-06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fried-06/Dashboard-Datavisualisation"><b>Fried-06/Dashboard-Datavisualisation</b></a><br><sub>Outil d’analyse de données permettant d’explorer et visualiser des datasets à partir de fichiers CSV/Excel. • Analyse a…</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/Gbessaya-joseph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gbessaya-joseph/n8n_workflows"><b>Gbessaya-joseph/n8n&#95;workflows</b></a><br><sub>this repositorie is for n8n worrkflows json</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/henocn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henocn/youtube-downloader"><b>henocn/youtube-downloader</b></a><br><sub>Package Python pour l&#39;extraction et le téléchargement de vidéos ou de playlists YouTube.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/iamwinner422.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamwinner422/yt-clip-downloader"><b>iamwinner422/yt-clip-downloader</b></a><br><sub>Youtube Clip Downloader is a NodeJS/NestJS-based tool that allows you to download specific video clips from YouTube by…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/idrivano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/idrivano/ixipick"><b>idrivano/ixipick</b></a><br><sub>Mobile app to : Remove bg, upscaly picture and converter image.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Igorballo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Igorballo/Real-Estate-App"><b>Igorballo/Real-Estate-App</b></a><br><sub>You already have your dream house? Sam Building will help you find the perfect home.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Maxime015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maxime015/Nexus"><b>Maxime015/Nexus</b></a><br><sub>Nexus est une application de réseau social moderne permettant aux utilisateurs de se connecter, partager leurs pensées…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/ojotemi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ojotemi/react-native-steps-modal"><b>ojotemi/react-native-steps-modal</b></a><br><sub>React Native steps with indicator in a modal</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/vicpro2162.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vicpro2162/Tech_final_project"><b>vicpro2162/Tech&#95;final&#95;project</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
-<td><img src="https://github.com/Cirecodeur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cirecodeur/ecom"><b>Cirecodeur/ecom</b></a></td>
+<td align="right">85</td>
+<td><img src="https://github.com/Cirecodeur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cirecodeur/ecom"><b>Cirecodeur/ecom</b></a><br><sub>Un site ecommerce basique avec intégration paypal</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/ahjoel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjoel/redevance-surete-portuaire"><b>ahjoel/redevance-surete-portuaire</b></a><br><sub>Logiciel web métier réalisé avec Delphi &#124; UniGUI</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/francis-tg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francis-tg/QrCodeApp"><b>francis-tg/QrCodeApp</b></a><br><sub>Generate and scan QrCode App</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/BENLK404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BENLK404/lkm-player"><b>BENLK404/lkm-player</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
+<td><img src="https://github.com/EmD-228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EmD-228/commit-bot"><b>EmD-228/commit-bot</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/0xbignuel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xbignuel/togo-geo-spring-boot-starter"><b>0xbignuel/togo-geo-spring-boot-starter</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Amedon-Roland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amedon-Roland/organize_dowload_folder"><b>Amedon-Roland/organize&#95;dowload&#95;folder</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/djabiridrissou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djabiridrissou/nazbu"><b>djabiridrissou/nazbu</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/EmD-228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EmD-228/commit-bot"><b>EmD-228/commit-bot</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/honoredev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/honoredev7/FullStack-MERN-TodoList"><b>honoredev7/FullStack-MERN-TodoList</b></a></td>
+<td align="right">93</td>
+<td><img src="https://github.com/honoredev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/honoredev7/FullStack-MERN-TodoList"><b>honoredev7/FullStack-MERN-TodoList</b></a><br><sub>A TodoList with Front-End React.js and Back-End Express.js</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/KodjoTouglo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KodjoTouglo/gli"><b>KodjoTouglo/gli</b></a><br><sub>Configure, secure, and provision a Linux VPS from one declarative file. Single Rust binary: idempotent, previewed, reve…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/MaFlore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaFlore/file-upload-spring-boot"><b>MaFlore/file-upload-spring-boot</b></a><br><sub>Petit projet pour la gestion des fichiers en Spring. Il nous permet d&#39;enregistrer les fichiers au niveau du back-end sa…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><img src="https://github.com/Rodrigue-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rodrigue-k/s_contact"><b>Rodrigue-k/s&#95;contact</b></a></td>
+<td align="right">96</td>
+<td><img src="https://github.com/Rodrigue-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rodrigue-k/s_contact"><b>Rodrigue-k/s&#95;contact</b></a><br><sub>S-Contact : Partagez vos contacts via QR code avec cette app Flutter open-source !</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Singosirutonamikaze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Singosirutonamikaze/medibloc_new_version"><b>Singosirutonamikaze/medibloc&#95;new&#95;version</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ABP01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ABP01/streamy"><b>ABP01/streamy</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Andtit4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andtit4/mysql-realtime-server"><b>Andtit4/mysql-realtime-server</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/arnaudskovich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arnaudskovich/SIMPLE-IMAGE-SHOWER"><b>arnaudskovich/SIMPLE-IMAGE-SHOWER</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/BenKL404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenKL404/lkm-player"><b>BenKL404/lkm-player</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/borisagbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borisagbo/alx-pre_course"><b>borisagbo/alx-pre&#95;course</b></a><br><sub>I&#39;m now a ALX Student, this is my first repository as a full-stack engineer</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/brightamouzou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brightamouzou/simple-calculator"><b>brightamouzou/simple-calculator</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -731,8 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 10 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 3 stars; 149 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **159** | 23 Nov 2026 | <a href="../../data/contributors/GR.json">JSON</a> |
+| 🟡 Provisional | **159** | 24 Nov 2026 | <a href="../../data/contributors/GR.json">JSON</a> |
 
 </div>
 
@@ -97,12 +97,12 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/geoand"><img src="https://avatars.githubusercontent.com/u/4374975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geoand"><b>Georgios Andrianakis</b></a><br><sub>&#64;geoand · 378 followers</sub></td>
-<td align="right"><b>4,302</b></td>
-<td align="right">2,029</td>
-<td align="right">525</td>
-<td align="right">1,705</td>
-<td align="right">25</td>
+<td><a href="https://github.com/geoand"><img src="https://avatars.githubusercontent.com/u/4374975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geoand"><b>Georgios Andrianakis</b></a><br><sub>&#64;geoand · 379 followers</sub></td>
+<td align="right"><b>4,394</b></td>
+<td align="right">2,051</td>
+<td align="right">512</td>
+<td align="right">1,790</td>
+<td align="right">24</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -178,6 +178,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skorokithakis"><b>Stavros Korokithakis</b></a><br><sub>&#64;skorokithakis · 950 followers</sub></td>
+<td align="right"><b>2,678</b></td>
+<td align="right">2,437</td>
+<td align="right">102</td>
+<td align="right">22</td>
+<td align="right">49</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/skmp"><img src="https://avatars.githubusercontent.com/u/393266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skmp"><b>Stefanos Kornilios Mitsis Poiitidis</b></a><br><sub>&#64;skmp · 254 followers</sub></td>
 <td align="right"><b>2,577</b></td>
 <td align="right">2,377</td>
@@ -186,7 +195,7 @@
 <td align="right">20</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/annakrystalli"><img src="https://avatars.githubusercontent.com/u/5583057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annakrystalli"><b>Anna Krystalli</b></a><br><sub>&#64;annakrystalli · 294 followers</sub></td>
 <td align="right"><b>2,343</b></td>
 <td align="right">1,477</td>
@@ -195,7 +204,7 @@
 <td align="right">368</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/mandarini"><img src="https://avatars.githubusercontent.com/u/6603745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandarini"><b>Katerina Skroumpelou</b></a><br><sub>&#64;mandarini · 549 followers</sub></td>
 <td align="right"><b>2,204</b></td>
 <td align="right">838</td>
@@ -204,7 +213,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/acidvegas"><img src="https://avatars.githubusercontent.com/u/14335118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acidvegas"><b>Dionysus</b></a><br><sub>&#64;acidvegas · 307 followers</sub></td>
 <td align="right"><b>2,191</b></td>
 <td align="right">2,136</td>
@@ -213,7 +222,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/daviwil"><img src="https://avatars.githubusercontent.com/u/79405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daviwil"><b>David Wilson</b></a><br><sub>&#64;daviwil · 1,984 followers</sub></td>
 <td align="right"><b>2,093</b></td>
 <td align="right">2,021</td>
@@ -222,22 +231,13 @@
 <td align="right">36</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/vrypan"><img src="https://avatars.githubusercontent.com/u/58812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vrypan"><b>Panagiotis Vryonis</b></a><br><sub>&#64;vrypan · 152 followers</sub></td>
 <td align="right"><b>2,092</b></td>
 <td align="right">2,049</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">10</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skorokithakis"><b>Stavros Korokithakis</b></a><br><sub>&#64;skorokithakis · 950 followers</sub></td>
-<td align="right"><b>2,054</b></td>
-<td align="right">1,847</td>
-<td align="right">86</td>
-<td align="right">21</td>
-<td align="right">41</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -1016,11 +1016,11 @@
 <tr>
 <td align="right">111</td>
 <td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis · 326 followers</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">112</td>
@@ -1461,7 +1461,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 173 of 1,006 discovered developers (833 awaiting measurement).
+- **Measured:** 173 of 1,011 discovered developers (838 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 149 in round 1.

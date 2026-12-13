@@ -493,8 +493,8 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/srwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srwi/EverythingToolbar"><b>srwi/EverythingToolbar</b></a><br><sub>Everything integration for the Windows taskbar.</sub></td>
-<td align="right"><b>15,235</b></td>
-<td align="right">578</td>
+<td align="right"><b>15,240</b></td>
+<td align="right">577</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -634,7 +634,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/h4cc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4cc/awesome-elixir"><b>h4cc/awesome-elixir</b></a><br><sub>A curated list of amazingly awesome Elixir and Erlang libraries, resources and shiny things. Updates:</sub></td>
 <td align="right"><b>13,160</b></td>
-<td align="right">1,192</td>
+<td align="right">1,193</td>
 <td>Elixir</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 12,306 stars; 150 attributed candidates are tracked.
-- 114 multi-repository owners are queued for expansion.
+- 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 137 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

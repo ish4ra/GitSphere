@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **948** | 05 Dec 2026 | <a href="../../data/developers/MK.json">JSON</a> |
+| 🟡 Provisional | **948** | 06 Dec 2026 | <a href="../../data/developers/MK.json">JSON</a> |
 
 </div>
 
@@ -331,38 +331,38 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/kapsarovL"><img src="https://avatars.githubusercontent.com/u/83881182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kapsarovL"><b>Lazar Kapsarov</b></a><br><sub>&#64;kapsarovL</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">18</td>
+<td><sub>North Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/iamdamjanmiloshevski"><img src="https://avatars.githubusercontent.com/u/11409518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamdamjanmiloshevski"><b>Damjan Miloshevski</b></a><br><sub>&#64;iamdamjanmiloshevski</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">11</td>
 <td><sub>Skopje, North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/KikoTheFinker"><img src="https://avatars.githubusercontent.com/u/139155973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KikoTheFinker"><b>Kristijan Stojanovski</b></a><br><sub>&#64;KikoTheFinker</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">11</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/object505"><img src="https://avatars.githubusercontent.com/u/3320548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/object505"><b>Bojan Petkovski</b></a><br><sub>&#64;object505</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td><sub>Skopje</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/gotch27"><img src="https://avatars.githubusercontent.com/u/64095669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gotch27"><b>Gorazd</b></a><br><sub>&#64;gotch27</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">43</td>
 <td><sub>Skopje, North Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/kapsarovL"><img src="https://avatars.githubusercontent.com/u/83881182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kapsarovL"><b>Lazar Kapsarov</b></a><br><sub>&#64;kapsarovL</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">18</td>
-<td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -905,87 +905,87 @@
 </tr>
 <tr>
 <td align="right">127</td>
+<td><a href="https://github.com/milagjurovska"><img src="https://avatars.githubusercontent.com/u/154895398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milagjurovska"><b>Mila Gjurovska</b></a><br><sub>&#64;milagjurovska</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">22</td>
+<td><sub>Skopje, North Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">128</td>
 <td><a href="https://github.com/githubdood21"><img src="https://avatars.githubusercontent.com/u/60526096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/githubdood21"><b>Vedran Ilievski</b></a><br><sub>&#64;githubdood21</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">10</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><a href="https://github.com/GjorgiNechovski"><img src="https://avatars.githubusercontent.com/u/133252142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GjorgiNechovski"><b>Gjorgi Nechovski</b></a><br><sub>&#64;GjorgiNechovski</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">10</td>
 <td><sub>Skopje, North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/ddojchinovski"><img src="https://avatars.githubusercontent.com/u/26362562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ddojchinovski"><b>Dimitri Dojchinovski</b></a><br><sub>&#64;ddojchinovski</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><a href="https://github.com/DorantTateshi"><img src="https://avatars.githubusercontent.com/u/64109717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DorantTateshi"><b>Dorant Tateshi</b></a><br><sub>&#64;DorantTateshi</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td><sub>Struga, North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><a href="https://github.com/damsa34"><img src="https://avatars.githubusercontent.com/u/143843076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damsa34"><b>Damjan Sokolovski</b></a><br><sub>&#64;damsa34</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Skopje, North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">132</td>
+<td align="right">133</td>
 <td><a href="https://github.com/goce13"><img src="https://avatars.githubusercontent.com/u/14920780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goce13"><b>goce</b></a><br><sub>&#64;goce13</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>North Macedonia, Skopje</sub></td>
 </tr>
 <tr>
-<td align="right">133</td>
+<td align="right">134</td>
 <td><a href="https://github.com/StefanAleksik"><img src="https://avatars.githubusercontent.com/u/22945751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StefanAleksik"><b>Stefan</b></a><br><sub>&#64;StefanAleksik</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">134</td>
+<td align="right">135</td>
 <td><a href="https://github.com/vTanchev"><img src="https://avatars.githubusercontent.com/u/57733295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vTanchev"><b>Vasko Tanchev</b></a><br><sub>&#64;vTanchev</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">43</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">135</td>
+<td align="right">136</td>
 <td><a href="https://github.com/dimebt"><img src="https://avatars.githubusercontent.com/u/22096002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimebt"><b>Dimitar Stefanovski</b></a><br><sub>&#64;dimebt</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">37</td>
 <td><sub>Bitola, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">136</td>
+<td align="right">137</td>
 <td><a href="https://github.com/therdean"><img src="https://avatars.githubusercontent.com/u/89374891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/therdean"><b>Dejan Ristevski</b></a><br><sub>&#64;therdean</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">27</td>
 <td><sub>Skopje, North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">137</td>
+<td align="right">138</td>
 <td><a href="https://github.com/srdzank"><img src="https://avatars.githubusercontent.com/u/95714529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srdzank"><b>Srdzan Kostenarov</b></a><br><sub>&#64;srdzank</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">25</td>
 <td><sub>North Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">138</td>
-<td><a href="https://github.com/milagjurovska"><img src="https://avatars.githubusercontent.com/u/154895398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milagjurovska"><b>Mila Gjurovska</b></a><br><sub>&#64;milagjurovska</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">22</td>
-<td><sub>Skopje, North Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">139</td>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **40** | 05 Dec 2026 | <a href="../../data/developers/MH.json">JSON</a> |
+| 🟡 Provisional | **39** | 06 Dec 2026 | <a href="../../data/developers/MH.json">JSON</a> |
 
 </div>
 
@@ -233,69 +233,62 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/kobe-bryant90"><img src="https://avatars.githubusercontent.com/u/227945153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kobe-bryant90"><b>big fish</b></a><br><sub>&#64;kobe-bryant90</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>marshall islands</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/laAnro"><img src="https://avatars.githubusercontent.com/u/107552728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laAnro"><b>T3CHBOB</b></a><br><sub>&#64;laAnro</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/mecrmi"><img src="https://avatars.githubusercontent.com/u/41980920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mecrmi"><b>mecrmi</b></a><br><sub>&#64;mecrmi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Majuro, Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/dbobrien"><img src="https://avatars.githubusercontent.com/u/60726007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbobrien"><b>Derrick Bukka O&#39;Brien</b></a><br><sub>&#64;dbobrien</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/effertz86202"><img src="https://avatars.githubusercontent.com/u/28994167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/effertz86202"><b>Suzanne Effertz</b></a><br><sub>&#64;effertz86202</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/goldenscode"><img src="https://avatars.githubusercontent.com/u/85261218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goldenscode"><b>GT</b></a><br><sub>&#64;goldenscode</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Republic of the Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/keanulebsack"><img src="https://avatars.githubusercontent.com/u/22991399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keanulebsack"><b>Jan</b></a><br><sub>&#64;keanulebsack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/opalihall"><img src="https://avatars.githubusercontent.com/u/30193502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/opalihall"><b>Neuro Boost IQ</b></a><br><sub>&#64;opalihall</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Trade12Trading"><img src="https://avatars.githubusercontent.com/u/24849588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trade12Trading"><b>Trade12Trading</b></a><br><sub>&#64;Trade12Trading</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Majuro, Marshall Islands</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Unli5672"><img src="https://avatars.githubusercontent.com/u/130369226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unli5672"><b>Kai kisim</b></a><br><sub>&#64;Unli5672</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -309,7 +302,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 40 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 39 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 24 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

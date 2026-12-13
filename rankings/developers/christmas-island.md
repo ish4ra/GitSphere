@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **67** | 05 Dec 2026 | <a href="../../data/developers/CX.json">JSON</a> |
+| 🟢 Published | **67** | 06 Dec 2026 | <a href="../../data/developers/CX.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ScriptKitKat"><img src="https://avatars.githubusercontent.com/u/34380354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScriptKitKat"><b>Priscilla Y</b></a><br><sub>&#64;ScriptKitKat</sub></td>
-<td align="right"><b>15</b></td>
+<td align="right"><b>14</b></td>
 <td align="right">46</td>
 <td><sub>Christmas Island</sub></td>
 </tr>

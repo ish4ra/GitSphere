@@ -67,7 +67,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/octopus"><b>bestruirui/octopus</b></a><br><sub>One Hub All LLMs For You &#124; 为个人打造的 LLM API 聚合网关</sub></td>
 <td align="right"><b>2,766</b></td>
-<td align="right">453</td>
+<td align="right">454</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 108 stars; 150 attributed candidates are tracked.
-- 144 multi-repository owners are queued for expansion.
+- 143 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **126** | 23 Nov 2026 | <a href="../../data/contributors/ZM.json">JSON</a> |
+| 🟡 Provisional | **126** | 24 Nov 2026 | <a href="../../data/contributors/ZM.json">JSON</a> |
 
 </div>
 

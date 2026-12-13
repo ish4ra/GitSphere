@@ -14,9 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 13 Dec 2026 | <a href="../data/CK.json">JSON</a> |
+| 🟡 Provisional | **33** | 13 Dec 2026 | <a href="../data/CK.json">JSON</a> |
 
-> **Not yet re-verified.** 29 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 26 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -46,7 +46,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/tumunu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumunu/tumunu-brains"><b>tumunu/tumunu-brains</b></a></td>
+<td><img src="https://github.com/tumunu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tumunu/tumunu-brains"><b>tumunu/tumunu-brains</b></a><br><sub>A forensic intelligence platform for advanced code analysis and pattern detection.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Rust</td>
@@ -95,7 +95,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/anead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anead/KiaOrana"><b>anead/KiaOrana</b></a></td>
+<td><img src="https://github.com/anead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anead/KiaOrana"><b>anead/KiaOrana</b></a><br><sub>Kia Orana koe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -151,97 +151,104 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/irot03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/irot03/MyFirstPy"><b>irot03/MyFirstPy</b></a><br><sub>My first python REST api project</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/Jasielprogramador.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jasielprogramador/PRUEBA-WEB-PA-BORRAR"><b>Jasielprogramador/PRUEBA-WEB-PA-BORRAR</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/KGaufAktien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KGaufAktien/WirLernenGit"><b>KGaufAktien/WirLernenGit</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/niejiangnangithub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niejiangnangithub/gitskills"><b>niejiangnangithub/gitskills</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/OffshoreCoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OffshoreCoin/OffshoreCoin"><b>OffshoreCoin/OffshoreCoin</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/okiefunnyfun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okiefunnyfun/okiefunnyfun"><b>okiefunnyfun/okiefunnyfun</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/romashkavegas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romashkavegas/romashkavegas"><b>romashkavegas/romashkavegas</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/SanctuaryTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SanctuaryTeam/.github"><b>SanctuaryTeam/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/SchanielDiffmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SchanielDiffmann/SchanielDiffmann"><b>SchanielDiffmann/SchanielDiffmann</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/stavrosflyingjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stavrosflyingjoe/stavrosflyingjoe"><b>stavrosflyingjoe/stavrosflyingjoe</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/stoneworkerlopd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stoneworkerlopd/stoneworkerlopd"><b>stoneworkerlopd/stoneworkerlopd</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><img src="https://github.com/timotick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timotick/geonode_proj"><b>timotick/geonode&#95;proj</b></a></td>
+<td align="right">30</td>
+<td><img src="https://github.com/timotick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timotick/geonode_proj"><b>timotick/geonode&#95;proj</b></a><br><sub>GeoNode Development Project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/TokenLabsLLC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenLabsLLC/marbles-20180425203037792"><b>TokenLabsLLC/marbles-20180425203037792</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/weareomniscienti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weareomniscienti/Zoomka"><b>weareomniscienti/Zoomka</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/ziziskalexander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ziziskalexander/ziziskalexander"><b>ziziskalexander/ziziskalexander</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -255,10 +262,10 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 32 attributed candidates are tracked.
-- 29 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 33 attributed candidates are tracked.
+- 26 entries were carried over from the previous dataset and are pending revalidation.
 - 33 multi-repository owners are queued for expansion.
-- **Location discovery:** term 24 of 29 in round 1.
+- **Location discovery:** term 27 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

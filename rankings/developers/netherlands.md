@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/pi0"><img src="https://avatars.githubusercontent.com/u/5158436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pi0"><b>Pooya Parsa</b></a><br><sub>&#64;pi0</sub></td>
-<td align="right"><b>5,341</b></td>
+<td align="right"><b>5,344</b></td>
 <td align="right">437</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/dirkjanm"><img src="https://avatars.githubusercontent.com/u/1773762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dirkjanm"><b>Dirk-jan</b></a><br><sub>&#64;dirkjanm</sub></td>
-<td align="right"><b>2,510</b></td>
+<td align="right"><b>2,514</b></td>
 <td align="right">47</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
@@ -318,7 +318,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/jeroen"><img src="https://avatars.githubusercontent.com/u/216319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeroen"><b>Jeroen Ooms</b></a><br><sub>&#64;jeroen</sub></td>
-<td align="right"><b>1,885</b></td>
+<td align="right"><b>1,884</b></td>
 <td align="right">134</td>
 <td><sub>Utrecht</sub></td>
 </tr>
@@ -1004,7 +1004,7 @@
 <tr>
 <td align="right">141</td>
 <td><a href="https://github.com/ManuCastrillonM"><img src="https://avatars.githubusercontent.com/u/10585946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManuCastrillonM"><b>Manu Castrillon</b></a><br><sub>&#64;ManuCastrillonM</sub></td>
-<td align="right"><b>741</b></td>
+<td align="right"><b>742</b></td>
 <td align="right">12</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -1138,7 +1138,7 @@
 <td align="right">160</td>
 <td><a href="https://github.com/WyriHaximus"><img src="https://avatars.githubusercontent.com/u/147145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WyriHaximus"><b>Cees-Jan Kiewiet</b></a><br><sub>&#64;WyriHaximus</sub></td>
 <td align="right"><b>659</b></td>
-<td align="right">540</td>
+<td align="right">541</td>
 <td><sub>Broek op Langedijk, The Netherlands</sub></td>
 </tr>
 <tr>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,393 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 1,395 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

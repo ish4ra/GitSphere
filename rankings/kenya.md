@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/SPACE-MD"><b>Dark-Xploit/SPACE-MD</b></a> <sub>archived</sub></td>
 <td align="right"><b>1,101</b></td>
-<td align="right">2,453</td>
+<td align="right">2,454</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -473,7 +473,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX-Ultra"><b>Dark-Xploit/CypherX-Ultra</b></a><br><sub>Mini Version of CypherX which is very lightweight and has multi-session support</sub></td>
 <td align="right"><b>256</b></td>
-<td align="right">937</td>
+<td align="right">939</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 182 stars; 150 attributed candidates are tracked.
-- 150 multi-repository owners are queued for expansion.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

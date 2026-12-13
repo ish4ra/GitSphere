@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **108** | 23 Nov 2026 | <a href="../../data/contributors/GE.json">JSON</a> |
+| 🟡 Provisional | **108** | 24 Nov 2026 | <a href="../../data/contributors/GE.json">JSON</a> |
 
 </div>
 
@@ -34,6 +34,15 @@
 </tr>
 <tr>
 <td align="right">2</td>
+<td><a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkomyno"><b>Alberto Schiabel</b></a><br><sub>&#64;jkomyno · 408 followers</sub></td>
+<td align="right"><b>6,104</b></td>
+<td align="right">4,367</td>
+<td align="right">1,073</td>
+<td align="right">601</td>
+<td align="right">34</td>
+</tr>
+<tr>
+<td align="right">3</td>
 <td><a href="https://github.com/roxblnfk"><img src="https://avatars.githubusercontent.com/u/4152481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roxblnfk"><b>Aleksei Gagarin</b></a><br><sub>&#64;roxblnfk · 160 followers</sub></td>
 <td align="right"><b>6,060</b></td>
 <td align="right">3,850</td>
@@ -42,7 +51,7 @@
 <td align="right">385</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">4</td>
 <td><a href="https://github.com/Komzpa"><img src="https://avatars.githubusercontent.com/u/810638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Komzpa"><b>Darafei Praliaskouski</b></a><br><sub>&#64;Komzpa · 187 followers</sub></td>
 <td align="right"><b>5,986</b></td>
 <td align="right">3,906</td>
@@ -51,22 +60,13 @@
 <td align="right">27</td>
 </tr>
 <tr>
-<td align="right">4</td>
-<td><a href="https://github.com/jkomyno"><img src="https://avatars.githubusercontent.com/u/12381818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkomyno"><b>Alberto Schiabel</b></a><br><sub>&#64;jkomyno · 408 followers</sub></td>
-<td align="right"><b>4,882</b></td>
-<td align="right">3,360</td>
-<td align="right">904</td>
-<td align="right">562</td>
-<td align="right">33</td>
-</tr>
-<tr>
 <td align="right">5</td>
 <td><a href="https://github.com/tornikegomareli"><img src="https://avatars.githubusercontent.com/u/24585160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tornikegomareli"><b>Tornike Gomareli</b></a><br><sub>&#64;tornikegomareli · 335 followers</sub></td>
-<td align="right"><b>4,503</b></td>
-<td align="right">3,979</td>
-<td align="right">365</td>
-<td align="right">23</td>
-<td align="right">81</td>
+<td align="right"><b>4,937</b></td>
+<td align="right">4,352</td>
+<td align="right">409</td>
+<td align="right">24</td>
+<td align="right">96</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -601,7 +601,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/gabriel-fallen"><img src="https://avatars.githubusercontent.com/u/1333595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-fallen"><b>Alexander Chichigin</b></a><br><sub>&#64;gabriel-fallen · 107 followers</sub></td>
+<td><a href="https://github.com/gabriel-fallen"><img src="https://avatars.githubusercontent.com/u/1333595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-fallen"><b>Alexander Chichigin</b></a><br><sub>&#64;gabriel-fallen · 108 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">31</td>
 <td align="right">3</td>
@@ -691,15 +691,6 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/rlidwka"><img src="https://avatars.githubusercontent.com/u/999113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rlidwka"><b>Alex Kocharin</b></a><br><sub>&#64;rlidwka · 480 followers</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">18</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/giomke"><img src="https://avatars.githubusercontent.com/u/19889044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giomke"><b>Giorgi Mkervalishvili</b></a><br><sub>&#64;giomke · 103 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">15</td>
@@ -708,13 +699,22 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/IrakliLomidze"><img src="https://avatars.githubusercontent.com/u/34007357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrakliLomidze"><b>Irakli Lomidze</b></a><br><sub>&#64;IrakliLomidze · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">8</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/rlidwka"><img src="https://avatars.githubusercontent.com/u/999113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rlidwka"><b>Alex Kocharin</b></a><br><sub>&#64;rlidwka · 480 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -1002,7 +1002,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 173 of 494 discovered developers (321 awaiting measurement).
+- **Measured:** 173 of 495 discovered developers (322 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 3 of 166 in round 2.

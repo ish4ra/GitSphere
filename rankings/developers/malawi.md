@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **519** | 05 Dec 2026 | <a href="../../data/developers/MW.json">JSON</a> |
+| 🟡 Provisional | **519** | 06 Dec 2026 | <a href="../../data/developers/MW.json">JSON</a> |
 
 </div>
 
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/ACT91"><img src="https://avatars.githubusercontent.com/u/123127143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACT91"><b>Stanley Gersom</b></a><br><sub>&#64;ACT91</sub></td>
 <td align="right"><b>756</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Blantyre , Malawi</sub></td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/madzalo"><img src="https://avatars.githubusercontent.com/u/126821882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madzalo"><b>Resten Madzalo</b></a><br><sub>&#64;madzalo</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">13</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/lapfoxtrax"><img src="https://avatars.githubusercontent.com/u/203366154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lapfoxtrax"><b>⦻ 𝐉𝐔𝐃𝐀𝐒 𝐕𝐀𝐋 ⦻</b></a><br><sub>&#64;lapfoxtrax</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>109</b></td>
 <td align="right">2</td>
 <td><sub>Sinyala • #1 Evan lover&lt;33</sub></td>
 </tr>
@@ -3042,7 +3042,7 @@
 <td align="right">432</td>
 <td><a href="https://github.com/jimmynyasulu98"><img src="https://avatars.githubusercontent.com/u/74991204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jimmynyasulu98"><b>jimmy nyasulu</b></a><br><sub>&#64;jimmynyasulu98</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>

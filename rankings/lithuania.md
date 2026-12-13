@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/ToyPathTracer"><b>aras-p/ToyPathTracer</b></a><br><sub>Toy path tracer for my own learning purposes (CPU/GPU, C++/C#, Win/Mac/Wasm, DX11/Metal, also Unity)</sub></td>
-<td align="right"><b>1,117</b></td>
+<td align="right"><b>1,116</b></td>
 <td align="right">113</td>
 <td>C++</td>
 </tr>
@@ -324,17 +324,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/hlsl2glslfork"><b>aras-p/hlsl2glslfork</b></a><br><sub>HLSL to GLSL language translator based on ATI&#39;s HLSL2GLSL. Used in Unity.</sub></td>
-<td align="right"><b>575</b></td>
-<td align="right">140</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><img src="https://github.com/mkobuolys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkobuolys/flutter-design-challenges"><b>mkobuolys/flutter-design-challenges</b></a><br><sub>Flutter Design Challenges</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">159</td>
 <td>Dart</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/hlsl2glslfork"><b>aras-p/hlsl2glslfork</b></a><br><sub>HLSL to GLSL language translator based on ATI&#39;s HLSL2GLSL. Used in Unity.</sub></td>
+<td align="right"><b>573</b></td>
+<td align="right">140</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -611,17 +611,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/DarkaOnLine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarkaOnLine/SwaggerLume"><b>DarkaOnLine/SwaggerLume</b></a><br><sub>Lumen swagger</sub></td>
-<td align="right"><b>330</b></td>
-<td align="right">84</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><img src="https://github.com/rokups.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokups/hello-vue-django"><b>rokups/hello-vue-django</b></a> <sub>archived</sub><br><sub>vuejs and Django integration with hot code reload. Dont use this, use https://github.com/NdagiStanley/vue-django or htt…</sub></td>
 <td align="right"><b>329</b></td>
 <td align="right">93</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/DarkaOnLine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarkaOnLine/SwaggerLume"><b>DarkaOnLine/SwaggerLume</b></a><br><sub>Lumen swagger</sub></td>
+<td align="right"><b>329</b></td>
+<td align="right">84</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 293 stars; 150 attributed candidates are tracked.
-- 150 multi-repository owners are queued for expansion.
+- 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

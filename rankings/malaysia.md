@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/Anlinux-Resources"><b>EXALAB/Anlinux-Resources</b></a><br><sub>Scripts, Rootfs and other content for AnLinux</sub></td>
-<td align="right"><b>1,218</b></td>
+<td align="right"><b>1,219</b></td>
 <td align="right">789</td>
 <td>Shell</td>
 </tr>
@@ -291,7 +291,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/nextjs-dashboard"><b>kitloong/nextjs-dashboard</b></a><br><sub>A Next.JS boilerplate with the famous Open Source Boostrap Admin Template, CoreUI.</sub></td>
 <td align="right"><b>683</b></td>
-<td align="right">240</td>
+<td align="right">241</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/EXALAB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EXALAB/AnLinux-Adfree"><b>EXALAB/AnLinux-Adfree</b></a><br><sub>AnLinux, Ad free version.</sub></td>
-<td align="right"><b>634</b></td>
+<td align="right"><b>635</b></td>
 <td align="right">61</td>
 <td>Java</td>
 </tr>
@@ -627,7 +627,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/json-server-vercel"><b>kitloong/json-server-vercel</b></a><br><sub>Deploy JSON Server to Vercel</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">767</td>
+<td align="right">768</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 269 stars; 150 attributed candidates are tracked.
-- 147 multi-repository owners are queued for expansion.
+- 144 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

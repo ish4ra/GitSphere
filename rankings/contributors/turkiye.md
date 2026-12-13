@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **134** | 23 Nov 2026 | <a href="../../data/contributors/TR.json">JSON</a> |
+| 🟡 Provisional | **134** | 24 Nov 2026 | <a href="../../data/contributors/TR.json">JSON</a> |
 
 </div>
 
@@ -79,10 +79,10 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/WhiteSymmetry"><img src="https://avatars.githubusercontent.com/u/5471497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WhiteSymmetry"><b>Mehmet Keçeci</b></a><br><sub>&#64;WhiteSymmetry · 996 followers</sub></td>
-<td align="right"><b>4,535</b></td>
-<td align="right">4,519</td>
-<td align="right">3</td>
+<td><a href="https://github.com/WhiteSymmetry"><img src="https://avatars.githubusercontent.com/u/5471497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WhiteSymmetry"><b>Mehmet Keçeci</b></a><br><sub>&#64;WhiteSymmetry · 1,003 followers</sub></td>
+<td align="right"><b>4,540</b></td>
+<td align="right">4,526</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
@@ -223,7 +223,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/FurkanGozukara"><img src="https://avatars.githubusercontent.com/u/19240467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FurkanGozukara"><b>Furkan Gözükara</b></a><br><sub>&#64;FurkanGozukara · 1,257 followers</sub></td>
+<td><a href="https://github.com/FurkanGozukara"><img src="https://avatars.githubusercontent.com/u/19240467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FurkanGozukara"><b>Furkan Gözükara</b></a><br><sub>&#64;FurkanGozukara · 1,258 followers</sub></td>
 <td align="right"><b>1,557</b></td>
 <td align="right">1,272</td>
 <td align="right">21</td>
@@ -574,7 +574,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/streamerd"><img src="https://avatars.githubusercontent.com/u/18402409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/streamerd"><b>Abbas Tolgay Yılmaz</b></a><br><sub>&#64;streamerd · 114 followers</sub></td>
+<td><a href="https://github.com/streamerd"><img src="https://avatars.githubusercontent.com/u/18402409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/streamerd"><b>Abbas Tolgay Yılmaz</b></a><br><sub>&#64;streamerd · 115 followers</sub></td>
 <td align="right"><b>302</b></td>
 <td align="right">256</td>
 <td align="right">34</td>

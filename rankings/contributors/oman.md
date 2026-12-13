@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **119** | 23 Nov 2026 | <a href="../../data/contributors/OM.json">JSON</a> |
+| 🟡 Provisional | **119** | 24 Nov 2026 | <a href="../../data/contributors/OM.json">JSON</a> |
 
 </div>
 
@@ -34,12 +34,12 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/prp-e"><img src="https://avatars.githubusercontent.com/u/1078404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prp-e"><b>Muhammadreza Haghiri</b></a><br><sub>&#64;prp-e · 399 followers</sub></td>
-<td align="right"><b>8,751</b></td>
-<td align="right">8,728</td>
-<td align="right">1</td>
+<td><a href="https://github.com/prp-e"><img src="https://avatars.githubusercontent.com/u/1078404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prp-e"><b>Muhammadreza Haghiri</b></a><br><sub>&#64;prp-e · 398 followers</sub></td>
+<td align="right"><b>16,899</b></td>
+<td align="right">16,856</td>
+<td align="right">5</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -188,11 +188,11 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjeed5"><b>Sanjeed</b></a><br><sub>&#64;sanjeed5 · 135 followers</sub></td>
-<td align="right"><b>526</b></td>
-<td align="right">358</td>
-<td align="right">96</td>
-<td align="right">15</td>
-<td align="right">8</td>
+<td align="right"><b>521</b></td>
+<td align="right">360</td>
+<td align="right">90</td>
+<td align="right">14</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">20</td>

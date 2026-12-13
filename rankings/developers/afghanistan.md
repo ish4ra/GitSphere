@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **764** | 05 Dec 2026 | <a href="../../data/developers/AF.json">JSON</a> |
+| 🟡 Provisional | **764** | 06 Dec 2026 | <a href="../../data/developers/AF.json">JSON</a> |
 
 </div>
 
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/UstadYasin"><img src="https://avatars.githubusercontent.com/u/195287241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UstadYasin"><b>Muhammad Yasin Jamal</b></a><br><sub>&#64;UstadYasin</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">18</td>
 <td><sub>Kabul</sub></td>
 </tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/YaserZarifi"><img src="https://avatars.githubusercontent.com/u/109222371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaserZarifi"><b>Yaser Zarifi</b></a><br><sub>&#64;YaserZarifi</sub></td>
-<td align="right"><b>316</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">65</td>
 <td><sub>Kabul</sub></td>
 </tr>
@@ -219,31 +219,31 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/Maryamahmadi2006"><img src="https://avatars.githubusercontent.com/u/207366056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maryamahmadi2006"><b>Maryam Ahmadi</b></a><br><sub>&#64;Maryamahmadi2006</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">17</td>
+<td><sub>Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/TheHadiAhmadi"><img src="https://avatars.githubusercontent.com/u/42554876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheHadiAhmadi"><b>Hadi Ahmadi</b></a><br><sub>&#64;TheHadiAhmadi</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">32</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Aalem"><img src="https://avatars.githubusercontent.com/u/3881951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aalem"><b>Aalem Daneshyar</b></a><br><sub>&#64;Aalem</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">33</td>
 <td><sub>Herat University, Herat-Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Hussain-hamim"><img src="https://avatars.githubusercontent.com/u/94266855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hussain-hamim"><b>Hussain Hamim</b></a><br><sub>&#64;Hussain-hamim</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">86</td>
 <td><sub>Khost, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/Maryamahmadi2006"><img src="https://avatars.githubusercontent.com/u/207366056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maryamahmadi2006"><b>Maryam Ahmadi</b></a><br><sub>&#64;Maryamahmadi2006</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">17</td>
-<td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -2944,7 +2944,7 @@
 <td align="right">418</td>
 <td><a href="https://github.com/Bazm-1404"><img src="https://avatars.githubusercontent.com/u/247519426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bazm-1404"><b>BAZM</b></a><br><sub>&#64;Bazm-1404</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 <tr>

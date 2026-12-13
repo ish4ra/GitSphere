@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **578** | 05 Dec 2026 | <a href="../../data/developers/LB.json">JSON</a> |
+| 🟡 Provisional | **578** | 06 Dec 2026 | <a href="../../data/developers/LB.json">JSON</a> |
 
 </div>
 
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/GaroK01"><img src="https://avatars.githubusercontent.com/u/64748704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaroK01"><b>Garo Kalfayan</b></a><br><sub>&#64;GaroK01</sub></td>
-<td align="right"><b>81</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">34</td>
 <td><sub>Lebanon</sub></td>
 </tr>
@@ -282,17 +282,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/HabibMrad"><img src="https://avatars.githubusercontent.com/u/30547523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HabibMrad"><b>Habib Mrad</b></a><br><sub>&#64;HabibMrad</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">1,684</td>
-<td><sub>Beirut - Lebanon</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/Bassel17"><img src="https://avatars.githubusercontent.com/u/37274596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bassel17"><b>Bassel Kanso</b></a><br><sub>&#64;Bassel17</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">13</td>
 <td><sub>Beirut, Lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/HabibMrad"><img src="https://avatars.githubusercontent.com/u/30547523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HabibMrad"><b>Habib Mrad</b></a><br><sub>&#64;HabibMrad</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">1,684</td>
+<td><sub>Beirut - Lebanon</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>

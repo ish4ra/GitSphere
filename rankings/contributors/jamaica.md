@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **126** | 23 Nov 2026 | <a href="../../data/contributors/JM.json">JSON</a> |
+| 🟡 Provisional | **126** | 24 Nov 2026 | <a href="../../data/contributors/JM.json">JSON</a> |
 
 </div>
 
@@ -197,8 +197,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/stefanocudini"><img src="https://avatars.githubusercontent.com/u/47107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanocudini"><b>Stefano Cudini</b></a><br><sub>&#64;stefanocudini · 335 followers</sub></td>
-<td align="right"><b>271</b></td>
-<td align="right">96</td>
+<td align="right"><b>277</b></td>
+<td align="right">103</td>
 <td align="right">70</td>
 <td align="right">62</td>
 <td align="right">42</td>
@@ -754,15 +754,6 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/dramalcolm"><img src="https://avatars.githubusercontent.com/u/5769109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dramalcolm"><b>Douglas A. Malcolm</b></a><br><sub>&#64;dramalcolm · 19 followers</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">0</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/kalecream"><img src="https://avatars.githubusercontent.com/u/44611104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalecream"><b>Sabrina Medwinter</b></a><br><sub>&#64;kalecream · 11 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
@@ -771,11 +762,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/robert903"><img src="https://avatars.githubusercontent.com/u/10853092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robert903"><b>Robert Richards</b></a><br><sub>&#64;robert903 · 4 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">10</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/dramalcolm"><img src="https://avatars.githubusercontent.com/u/5769109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dramalcolm"><b>Douglas A. Malcolm</b></a><br><sub>&#64;dramalcolm · 19 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">0</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

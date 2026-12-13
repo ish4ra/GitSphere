@@ -171,7 +171,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/elpapi42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elpapi42/pi-observational-memory"><b>elpapi42/pi-observational-memory</b></a><br><sub>Make Pi sessions feel endless</sub></td>
-<td align="right"><b>772</b></td>
+<td align="right"><b>775</b></td>
 <td align="right">110</td>
 <td>TypeScript</td>
 </tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Alorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alorse/pinescript-strategies"><b>Alorse/pinescript-strategies</b></a><br><sub>A collection of custom Pinescript files for TradingView. Includes indicators, multi-alert scripts, and over 50 custom t…</sub></td>
-<td align="right"><b>386</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">108</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 265 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

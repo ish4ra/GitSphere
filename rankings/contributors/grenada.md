@@ -223,7 +223,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/Edixlk"><img src="https://avatars.githubusercontent.com/u/114295187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edixlk"><b>jsh.dev</b></a><br><sub>&#64;Edixlk · 6 followers</sub></td>
+<td><a href="https://github.com/Edixlk"><img src="https://avatars.githubusercontent.com/u/114295187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edixlk"><b>jsh.dev</b></a><br><sub>&#64;Edixlk · 5 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">10</td>
 <td align="right">0</td>

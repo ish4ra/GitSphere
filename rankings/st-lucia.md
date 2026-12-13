@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **53** | 13 Dec 2026 | <a href="../data/LC.json">JSON</a> |
 
-> **Not yet re-verified.** 48 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 46 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -60,14 +60,14 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/DavidPacio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidPacio/PacioDAICO"><b>DavidPacio/PacioDAICO</b></a></td>
+<td><img src="https://github.com/DavidPacio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidPacio/PacioDAICO"><b>DavidPacio/PacioDAICO</b></a><br><sub>Pacio DAICO</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/uqroboticsclub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uqroboticsclub/Projects2025"><b>uqroboticsclub/Projects2025</b></a></td>
+<td><img src="https://github.com/uqroboticsclub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uqroboticsclub/Projects2025"><b>uqroboticsclub/Projects2025</b></a><br><sub>Hub for all robotics projects for UQ MARS in 2025</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -403,7 +403,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 53 attributed candidates are tracked.
-- 48 entries were carried over from the previous dataset and are pending revalidation.
+- 46 entries were carried over from the previous dataset and are pending revalidation.
 - 115 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 30 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

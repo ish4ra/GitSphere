@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **148** | 23 Nov 2026 | <a href="../../data/contributors/MY.json">JSON</a> |
+| 🟡 Provisional | **148** | 24 Nov 2026 | <a href="../../data/contributors/MY.json">JSON</a> |
 
 </div>
 
@@ -215,8 +215,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/dennislamcv1"><img src="https://avatars.githubusercontent.com/u/39684447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennislamcv1"><b>Dennis Lam</b></a><br><sub>&#64;dennislamcv1 · 378 followers</sub></td>
-<td align="right"><b>730</b></td>
-<td align="right">646</td>
+<td align="right"><b>716</b></td>
+<td align="right">635</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -880,9 +880,9 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/aditiapratama"><img src="https://avatars.githubusercontent.com/u/982553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aditiapratama"><b>Aditia A. Pratama</b></a><br><sub>&#64;aditiapratama · 228 followers</sub></td>
+<td><a href="https://github.com/aditiapratama"><img src="https://avatars.githubusercontent.com/u/982553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aditiapratama"><b>Aditia A. Pratama</b></a><br><sub>&#64;aditiapratama · 229 followers</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">69</td>
+<td align="right">68</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">6</td>
@@ -925,7 +925,7 @@
 </tr>
 <tr>
 <td align="right">101</td>
-<td><a href="https://github.com/DreamerChaserHAH"><img src="https://avatars.githubusercontent.com/u/109950820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DreamerChaserHAH"><b>Victor Mak</b></a><br><sub>&#64;DreamerChaserHAH · 111 followers</sub></td>
+<td><a href="https://github.com/DreamerChaserHAH"><img src="https://avatars.githubusercontent.com/u/109950820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DreamerChaserHAH"><b>Victor Mak</b></a><br><sub>&#64;DreamerChaserHAH · 112 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">50</td>
 <td align="right">0</td>
@@ -988,7 +988,7 @@
 </tr>
 <tr>
 <td align="right">108</td>
-<td><a href="https://github.com/SalmanEunus27"><img src="https://avatars.githubusercontent.com/u/52669020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalmanEunus27"><b>Salman Ibne Eunus</b></a><br><sub>&#64;SalmanEunus27 · 106 followers</sub></td>
+<td><a href="https://github.com/SalmanEunus27"><img src="https://avatars.githubusercontent.com/u/52669020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalmanEunus27"><b>Salman Ibne Eunus</b></a><br><sub>&#64;SalmanEunus27 · 113 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">42</td>
 <td align="right">0</td>
@@ -1321,7 +1321,7 @@
 </tr>
 <tr>
 <td align="right">145</td>
-<td><a href="https://github.com/asifmuntasir"><img src="https://avatars.githubusercontent.com/u/66783393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asifmuntasir"><b>Asif Muntasir Shuaib</b></a><br><sub>&#64;asifmuntasir · 108 followers</sub></td>
+<td><a href="https://github.com/asifmuntasir"><img src="https://avatars.githubusercontent.com/u/66783393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asifmuntasir"><b>Asif Muntasir Shuaib</b></a><br><sub>&#64;asifmuntasir · 109 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -1362,7 +1362,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 910 discovered developers (745 awaiting measurement).
+- **Measured:** 165 of 912 discovered developers (747 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

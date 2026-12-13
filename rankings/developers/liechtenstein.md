@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **286** | 05 Dec 2026 | <a href="../../data/developers/LI.json">JSON</a> |
+| 🟡 Provisional | **286** | 06 Dec 2026 | <a href="../../data/developers/LI.json">JSON</a> |
 
 </div>
 

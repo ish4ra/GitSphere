@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **127** | 23 Nov 2026 | <a href="../../data/contributors/QA.json">JSON</a> |
+| 🟡 Provisional | **127** | 24 Nov 2026 | <a href="../../data/contributors/QA.json">JSON</a> |
 
 </div>
 
@@ -466,7 +466,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/muratyaman"><img src="https://avatars.githubusercontent.com/u/1333990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratyaman"><b>Haci Murat Yaman</b></a><br><sub>&#64;muratyaman · 103 followers</sub></td>
+<td><a href="https://github.com/muratyaman"><img src="https://avatars.githubusercontent.com/u/1333990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratyaman"><b>Haci Murat Yaman</b></a><br><sub>&#64;muratyaman · 113 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">87</td>
 <td align="right">19</td>
@@ -1114,7 +1114,7 @@
 </tr>
 <tr>
 <td align="right">122</td>
-<td><a href="https://github.com/sahar-chatti"><img src="https://avatars.githubusercontent.com/u/109481343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sahar-chatti"><b>Sahar Chatti</b></a><br><sub>&#64;sahar-chatti · 112 followers</sub></td>
+<td><a href="https://github.com/sahar-chatti"><img src="https://avatars.githubusercontent.com/u/109481343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sahar-chatti"><b>Sahar Chatti</b></a><br><sub>&#64;sahar-chatti · 111 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>

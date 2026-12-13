@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **154** | 23 Nov 2026 | <a href="../../data/contributors/PT.json">JSON</a> |
+| 🟡 Provisional | **154** | 24 Nov 2026 | <a href="../../data/contributors/PT.json">JSON</a> |
 
 </div>
 
@@ -143,8 +143,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/JoseRFJuniorLLMs"><img src="https://avatars.githubusercontent.com/u/488409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoseRFJuniorLLMs"><b>Jose RF Junior</b></a><br><sub>&#64;JoseRFJuniorLLMs · 300 followers</sub></td>
-<td align="right"><b>4,331</b></td>
-<td align="right">3,767</td>
+<td align="right"><b>4,319</b></td>
+<td align="right">3,755</td>
 <td align="right">311</td>
 <td align="right">9</td>
 <td align="right">167</td>
@@ -557,11 +557,11 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/rochacbruno"><img src="https://avatars.githubusercontent.com/u/458654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rochacbruno"><b>Bruno Rocha</b></a><br><sub>&#64;rochacbruno · 4,710 followers</sub></td>
-<td align="right"><b>699</b></td>
-<td align="right">442</td>
-<td align="right">135</td>
-<td align="right">76</td>
-<td align="right">19</td>
+<td align="right"><b>670</b></td>
+<td align="right">428</td>
+<td align="right">132</td>
+<td align="right">63</td>
+<td align="right">20</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -799,15 +799,6 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/peterpt"><img src="https://avatars.githubusercontent.com/u/7487321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterpt"><b>peterpt</b></a><br><sub>&#64;peterpt · 420 followers</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">201</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/lazamar"><img src="https://avatars.githubusercontent.com/u/11493705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazamar"><b>Marcelo Lazaroni</b></a><br><sub>&#64;lazamar · 68 followers</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">158</td>
@@ -816,7 +807,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/melo"><img src="https://avatars.githubusercontent.com/u/485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melo"><b>Pedro Melo</b></a><br><sub>&#64;melo · 314 followers</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">193</td>
@@ -825,13 +816,22 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/pedrouid"><img src="https://avatars.githubusercontent.com/u/10136079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrouid"><b>Pedro Gomes</b></a><br><sub>&#64;pedrouid · 1,033 followers</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">180</td>
 <td align="right">15</td>
 <td align="right">2</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/peterpt"><img src="https://avatars.githubusercontent.com/u/7487321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterpt"><b>peterpt</b></a><br><sub>&#64;peterpt · 422 followers</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">179</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1416,7 +1416,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 1,272 discovered developers (1,113 awaiting measurement).
+- **Measured:** 159 of 1,285 discovered developers (1,126 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 108 in round 1.

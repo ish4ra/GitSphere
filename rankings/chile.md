@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/agucova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agucova/awesome-esp"><b>agucova/awesome-esp</b></a><br><sub>📶 A curated list of awesome ESP8266/32 projects and code</sub></td>
-<td align="right"><b>2,854</b></td>
+<td align="right"><b>2,855</b></td>
 <td align="right">199</td>
 <td>—</td>
 </tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ramaureirac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramaureirac/godot-tactical-rpg"><b>ramaureirac/godot-tactical-rpg</b></a><br><sub>A tactical role-playing game demo for the Godot Engine</sub></td>
-<td align="right"><b>989</b></td>
+<td align="right"><b>991</b></td>
 <td align="right">120</td>
 <td>GDScript</td>
 </tr>
@@ -213,7 +213,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/jsgrrchg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsgrrchg/NeverWrite"><b>jsgrrchg/NeverWrite</b></a><br><sub>Your ultimate agentic markdown workspace</sub></td>
-<td align="right"><b>812</b></td>
+<td align="right"><b>813</b></td>
 <td align="right">76</td>
 <td>TypeScript</td>
 </tr>
@@ -451,7 +451,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/CoffeSiberian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoffeSiberian/truck-tools"><b>CoffeSiberian/truck-tools</b></a><br><sub>Edit your saves game in Euro Truck Simulator 2 and American Truck Simulator with this simple Desktop App</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>388</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
@@ -598,7 +598,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/FxxMorgan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxxMorgan/anime1v-api"><b>FxxMorgan/anime1v-api</b></a><br><sub>Sistema de API para scraping de anime desde AnimeAV1.com totalmente open source, de fans para fans.</sub></td>
-<td align="right"><b>307</b></td>
+<td align="right"><b>308</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 259 stars; 150 attributed candidates are tracked.
-- 150 multi-repository owners are queued for expansion.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

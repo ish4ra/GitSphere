@@ -8,7 +8,7 @@ Discover the most-starred GitHub repositories by country.
 
 <sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/README.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/README.md">Top Contributors</a></sub>
 
-**250** countries and territories · 🟢 80 published · 🟡 170 provisional
+**250** countries and territories · 🟢 83 published · 🟡 167 provisional
 
 <sub><a href="#a">A</a> <a href="#b">B</a> <a href="#c">C</a> <a href="#d">D</a> <a href="#e">E</a> <a href="#f">F</a> <a href="#g">G</a> <a href="#h">H</a> <a href="#i">I</a> <a href="#j">J</a> <a href="#k">K</a> <a href="#l">L</a> <a href="#m">M</a> <a href="#n">N</a> <a href="#o">O</a> <a href="#p">P</a> <a href="#q">Q</a> <a href="#r">R</a> <a href="#s">S</a> <a href="#t">T</a> <a href="#u">U</a> <a href="#v">V</a> <a href="#w">W</a> <a href="#y">Y</a> <a href="#z">Z</a></sub>
 
@@ -22,7 +22,7 @@ Discover the most-starred GitHub repositories by country.
 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟡 Provisional | 67 | <sub>mayabot/mynlp · ★ 686</sub> | 10 Dec 2026 |
 | 🇦🇱 [Albania](./albania.md) | 🟡 Provisional | 100 | <sub>deniscerri/ytdlnis · ★ 12k</sub> | 10 Dec 2026 |
 | 🇩🇿 [Algeria](./algeria.md) | 🟢 Published | 100 | <sub>Manisso/fsociety · ★ 12k</sub> | 10 Dec 2026 |
-| 🇦🇸 [American Samoa](./american-samoa.md) | 🟡 Provisional | 44 | <sub>neoclide/coc.nvim · ★ 25k</sub> | 10 Dec 2026 |
+| 🇦🇸 [American Samoa](./american-samoa.md) | 🟡 Provisional | 48 | <sub>neoclide/coc.nvim · ★ 25k</sub> | 10 Dec 2026 |
 | 🇦🇩 [Andorra](./andorra.md) | 🟡 Provisional | 100 | <sub>John-Lluch/SWRevealViewController · ★ 4.5k</sub> | 10 Dec 2026 |
 | 🇦🇴 [Angola](./angola.md) | 🟡 Provisional | 100 | <sub>kurogai/100-redteam-projects · ★ 2.9k</sub> | 10 Dec 2026 |
 | 🇦🇮 [Anguilla](./anguilla.md) | 🟡 Provisional | 25 | <sub>datahaven-net/epp-python-client · ★ 20</sub> | 13 Dec 2026 |
@@ -46,7 +46,7 @@ Discover the most-starred GitHub repositories by country.
 | 🇧🇾 [Belarus](./belarus.md) | 🟢 Published | 100 | <sub>boykopovar/AnyPS5 · ★ 64k</sub> | 10 Dec 2026 |
 | 🇧🇪 [Belgium](./belgium.md) | 🟢 Published | 100 | <sub>CorentinJ/Real-Time-Voice-Cloning · ★ 60k</sub> | 10 Dec 2026 |
 | 🇧🇿 [Belize](./belize.md) | 🟡 Provisional | 100 | <sub>astros3x/Astri · ★ 131</sub> | 11 Dec 2026 |
-| 🇧🇯 [Benin](./benin.md) | 🟡 Provisional | 29 | <sub>JideGuru/FlutterEbookApp · ★ 3.3k</sub> | 10 Dec 2026 |
+| 🇧🇯 [Benin](./benin.md) | 🟡 Provisional | 100 | <sub>JideGuru/FlutterEbookApp · ★ 3.3k</sub> | 10 Dec 2026 |
 | 🇧🇲 [Bermuda](./bermuda.md) | 🟡 Provisional | 100 | <sub>OwshenNetwork/owshen · ★ 2.0k</sub> | 10 Dec 2026 |
 | 🇧🇹 [Bhutan](./bhutan.md) | 🟡 Provisional | 100 | <sub>bhutanio/anon.to · ★ 119</sub> | 12 Dec 2026 |
 | 🇧🇴 [Bolivia](./bolivia.md) | 🟡 Provisional | 100 | <sub>ospfranco/sol · ★ 3.3k</sub> | 10 Dec 2026 |
@@ -79,7 +79,7 @@ Discover the most-starred GitHub repositories by country.
 | 🇨🇨 [Cocos (Keeling) Islands](./cocos-keeling-islands.md) | 🟡 Provisional | 7 | <sub>rohwid/auto-nvidia-cuda-driver · ★ 6</sub> | 13 Dec 2026 |
 | 🇨🇴 [Colombia](./colombia.md) | 🟢 Published | 100 | <sub>nodesource/distributions · ★ 14k</sub> | 10 Dec 2026 |
 | 🇰🇲 [Comoros](./comoros.md) | 🟡 Provisional | 44 | <sub>faustfizz/footup · ★ 9</sub> | 13 Dec 2026 |
-| 🇨🇰 [Cook Islands](./cook-islands.md) | 🟡 Provisional | 32 | <sub>cacamelio/fatality-source-fixed · ★ 24</sub> | 13 Dec 2026 |
+| 🇨🇰 [Cook Islands](./cook-islands.md) | 🟡 Provisional | 33 | <sub>cacamelio/fatality-source-fixed · ★ 24</sub> | 13 Dec 2026 |
 | 🇨🇷 [Costa Rica](./costa-rica.md) | 🟢 Published | 100 | <sub>glittercowboy/taches-cc-resources · ★ 2.0k</sub> | 10 Dec 2026 |
 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 Provisional | 100 | <sub>finlandhl/kali-ios · ★ 490</sub> | 10 Dec 2026 |
 | 🇭🇷 [Croatia](./croatia.md) | 🟢 Published | 100 | <sub>stamparm/maltrail · ★ 8.7k</sub> | 10 Dec 2026 |
@@ -102,7 +102,7 @@ Discover the most-starred GitHub repositories by country.
 
 | Country | Status | Repositories | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇪🇨 [Ecuador](./ecuador.md) | 🟡 Provisional | 100 | <sub>eythaann/Seelen-UI · ★ 19k</sub> | 10 Dec 2026 |
+| 🇪🇨 [Ecuador](./ecuador.md) | 🟢 Published | 100 | <sub>eythaann/Seelen-UI · ★ 19k</sub> | 10 Dec 2026 |
 | 🇪🇬 [Egypt](./egypt.md) | 🟢 Published | 100 | <sub>D4Vinci/Scrapling · ★ 109k</sub> | 10 Dec 2026 |
 | 🇸🇻 [El Salvador](./el-salvador.md) | 🟢 Published | 100 | <sub>binux/pyspider · ★ 17k</sub> | 10 Dec 2026 |
 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟡 Provisional | 45 | <sub>ntu-aris/MMAUD · ★ 298</sub> | 10 Dec 2026 |
@@ -115,13 +115,13 @@ Discover the most-starred GitHub repositories by country.
 
 | Country | Status | Repositories | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇫🇰 [Falkland Islands](./falkland-islands.md) | 🟡 Provisional | 15 | <sub>hewn-py/hewn · ★ 2</sub> | — |
+| 🇫🇰 [Falkland Islands](./falkland-islands.md) | 🟡 Provisional | 15 | <sub>hewn-py/hewn · ★ 2</sub> | 13 Dec 2026 |
 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟡 Provisional | 100 | <sub>kruseio/hygg · ★ 364</sub> | 10 Dec 2026 |
 | 🇫🇯 [Fiji](./fiji.md) | 🟡 Provisional | 100 | <sub>mucsbr/ppt-agent-workflow-san · ★ 663</sub> | 10 Dec 2026 |
 | 🇫🇮 [Finland](./finland.md) | 🟢 Published | 100 | <sub>iluwatar/java-design-patterns · ★ 95k</sub> | 10 Dec 2026 |
 | 🇫🇷 [France](./france.md) | 🟢 Published | 100 | <sub>rtk-ai/rtk · ★ 90k</sub> | 12 Dec 2026 |
 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟡 Provisional | 70 | <sub>Equim-chan/Mortal · ★ 1.6k</sub> | 10 Dec 2026 |
-| 🇵🇫 [French Polynesia](./french-polynesia.md) | 🟡 Provisional | 89 | <sub>ch4mpy/spring-addons · ★ 673</sub> | 10 Dec 2026 |
+| 🇵🇫 [French Polynesia](./french-polynesia.md) | 🟡 Provisional | 88 | <sub>ch4mpy/spring-addons · ★ 673</sub> | 10 Dec 2026 |
 | 🇹🇫 [French Southern Territories](./french-southern-territories.md) | 🟡 Provisional | 9 | <sub>litmus-ritten/slurpy · ★ 2</sub> | 13 Dec 2026 |
 
 ### G
@@ -213,7 +213,7 @@ Discover the most-starred GitHub repositories by country.
 | 🇲🇾 [Malaysia](./malaysia.md) | 🟢 Published | 100 | <sub>MoonTechLab/LunaTV · ★ 11k</sub> | 10 Dec 2026 |
 | 🇲🇻 [Maldives](./maldives.md) | 🟡 Provisional | 100 | <sub>seerr-team/seerr · ★ 14k</sub> | 10 Dec 2026 |
 | 🇲🇱 [Mali](./mali.md) | 🟡 Provisional | 100 | <sub>mkantem/tikzedt · ★ 26</sub> | 13 Dec 2026 |
-| 🇲🇹 [Malta](./malta.md) | 🟡 Provisional | 100 | <sub>ripienaar/free-for-dev · ★ 145k</sub> | 10 Dec 2026 |
+| 🇲🇹 [Malta](./malta.md) | 🟢 Published | 100 | <sub>ripienaar/free-for-dev · ★ 145k</sub> | 10 Dec 2026 |
 | 🇲🇭 [Marshall Islands](./marshall-islands.md) | 🟡 Provisional | 60 | <sub>hashgraph-online/awesome-codex-plug… · ★ 1.7k</sub> | 10 Dec 2026 |
 | 🇲🇶 [Martinique](./martinique.md) | 🟡 Provisional | 100 | <sub>blazux/qwen3.8-Flash-DGX · ★ 565</sub> | 12 Dec 2026 |
 | 🇲🇷 [Mauritania](./mauritania.md) | 🟡 Provisional | 100 | <sub>Ziyadsk/scc · ★ 123</sub> | 10 Dec 2026 |
@@ -244,7 +244,7 @@ Discover the most-starred GitHub repositories by country.
 | 🇳🇪 [Niger](./niger.md) | 🟡 Provisional | 100 | <sub>kodjodevf/d4rt · ★ 77</sub> | 13 Dec 2026 |
 | 🇳🇬 [Nigeria](./nigeria.md) | 🟢 Published | 100 | <sub>abiosoft/colima · ★ 32k</sub> | 10 Dec 2026 |
 | 🇳🇺 [Niue](./niue.md) | 🟡 Provisional | 10 | <sub>ggai3/contrib-pool-3-346 · ★ 5</sub> | 13 Dec 2026 |
-| 🇳🇫 [Norfolk Island](./norfolk-island.md) | 🟡 Provisional | 6 | <sub>MoreChickenDelivered/liblogger · ★ 3</sub> | 13 Dec 2026 |
+| 🇳🇫 [Norfolk Island](./norfolk-island.md) | 🟡 Provisional | 5 | <sub>MoreChickenDelivered/liblogger · ★ 3</sub> | 13 Dec 2026 |
 | 🇰🇵 [North Korea](./north-korea.md) | 🟡 Provisional | 100 | <sub>EwingYangs/awesome-open-gpt · ★ 6.1k</sub> | 10 Dec 2026 |
 | 🇲🇰 [North Macedonia](./north-macedonia.md) | 🟡 Provisional | 100 | <sub>usekaneo/kaneo · ★ 10k</sub> | 10 Dec 2026 |
 | 🇲🇵 [Northern Mariana Islands](./northern-mariana-islands.md) | 🟡 Provisional | 19 | <sub>raipay/chronik · ★ 5</sub> | 13 Dec 2026 |
@@ -283,7 +283,7 @@ Discover the most-starred GitHub repositories by country.
 
 | Country | Status | Repositories | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
-| 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟡 Provisional | 37 | <sub>chronoss09/GoldHen-Cheats-PKG · ★ 155</sub> | 11 Dec 2026 |
+| 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟡 Provisional | 58 | <sub>chronoss09/GoldHen-Cheats-PKG · ★ 155</sub> | 11 Dec 2026 |
 | 🇷🇪 [Réunion](./reunion.md) | 🟡 Provisional | 100 | <sub>edouard-claude/snip · ★ 491</sub> | 10 Dec 2026 |
 | 🇷🇴 [Romania](./romania.md) | 🟢 Published | 100 | <sub>florinpop17/app-ideas · ★ 99k</sub> | 10 Dec 2026 |
 | 🇷🇺 [Russia](./russia.md) | 🟢 Published | 100 | <sub>ValdikSS/GoodbyeDPI · ★ 29k</sub> | 12 Dec 2026 |
@@ -322,7 +322,7 @@ Discover the most-starred GitHub repositories by country.
 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟡 Provisional | 35 | <sub>findonflow/find · ★ 33</sub> | 13 Dec 2026 |
 | 🇸🇩 [Sudan](./sudan.md) | 🟡 Provisional | 100 | <sub>wadgamaraldeen/My-Hunting-Methodolo… · ★ 457</sub> | 10 Dec 2026 |
 | 🇸🇷 [Suriname](./suriname.md) | 🟡 Provisional | 100 | <sub>giannisanni/pulsar · ★ 242</sub> | 12 Dec 2026 |
-| 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟡 Provisional | 32 | <sub>PrinsFrank/standards · ★ 489</sub> | 10 Dec 2026 |
+| 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟡 Provisional | 33 | <sub>PrinsFrank/standards · ★ 489</sub> | 10 Dec 2026 |
 | 🇸🇪 [Sweden](./sweden.md) | 🟢 Published | 100 | <sub>grafana/grafana · ★ 79k</sub> | 10 Dec 2026 |
 | 🇨🇭 [Switzerland](./switzerland.md) | 🟢 Published | 100 | <sub>docling-project/docling · ★ 72k</sub> | 10 Dec 2026 |
 | 🇸🇾 [Syria](./syria.md) | 🟡 Provisional | 100 | <sub>evoiz/Agentic-Design-Patterns · ★ 4.3k</sub> | 10 Dec 2026 |
@@ -351,14 +351,14 @@ Discover the most-starred GitHub repositories by country.
 | Country | Status | Repositories | Leader | Verified |
 | :-- | :-- | --: | :-- | :-- |
 | 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟡 Provisional | 8 | <sub>realjarvis69/NintenDeck · ★ 24</sub> | 13 Dec 2026 |
-| 🇻🇮 [U.S. Virgin Islands](./u-s-virgin-islands.md) | 🟡 Provisional | 14 | <sub>CousinRicky/POV-SpectralRender-mods · ★ 3</sub> | 13 Dec 2026 |
+| 🇻🇮 [U.S. Virgin Islands](./u-s-virgin-islands.md) | 🟡 Provisional | 14 | <sub>CousinRicky/POV-SpectralRender-mods · ★ 2</sub> | 13 Dec 2026 |
 | 🇺🇬 [Uganda](./uganda.md) | 🟡 Provisional | 100 | <sub>has2k1/plotnine · ★ 4.8k</sub> | 10 Dec 2026 |
 | 🇺🇦 [Ukraine](./ukraine.md) | 🟢 Published | 100 | <sub>serhii-londar/open-source-mac-os-ap… · ★ 52k</sub> | 10 Dec 2026 |
 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟢 Published | 100 | <sub>vxcontrol/pentagi · ★ 36k</sub> | 10 Dec 2026 |
 | 🇬🇧 [United Kingdom](./united-kingdom.md) | 🟢 Published | 100 | <sub>nilbuild/developer-roadmap · ★ 374k</sub> | 12 Dec 2026 |
 | 🇺🇸 [United States](./united-states.md) | 🟢 Published | 100 | <sub>codecrafters-io/build-your-own-x · ★ 569k</sub> | 12 Dec 2026 |
 | 🇺🇾 [Uruguay](./uruguay.md) | 🟢 Published | 100 | <sub>diegomura/react-pdf · ★ 17k</sub> | 10 Dec 2026 |
-| 🇺🇿 [Uzbekistan](./uzbekistan.md) | 🟡 Provisional | 100 | <sub>keylase/nvidia-patch · ★ 4.9k</sub> | 10 Dec 2026 |
+| 🇺🇿 [Uzbekistan](./uzbekistan.md) | 🟢 Published | 100 | <sub>keylase/nvidia-patch · ★ 4.9k</sub> | 10 Dec 2026 |
 
 ### V
 

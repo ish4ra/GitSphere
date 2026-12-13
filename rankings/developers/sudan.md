@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **574** | 05 Dec 2026 | <a href="../../data/developers/SD.json">JSON</a> |
+| 🟡 Provisional | **574** | 06 Dec 2026 | <a href="../../data/developers/SD.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/demonbell3"><img src="https://avatars.githubusercontent.com/u/243238607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demonbell3"><b>🪓 . 𝓒𝓱𝓪𝓻𝓵𝓸𝓽𝓽𝓮 ⸝⸝ &gt;ᴗ&lt;</b></a><br><sub>&#64;demonbell3</sub></td>
-<td align="right"><b>374</b></td>
+<td align="right"><b>378</b></td>
 <td align="right">3</td>
 <td><sub>Hellaverse, Forsaken/DW, CRK or Fnaf ! &#124; 🌈</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/adonese"><img src="https://avatars.githubusercontent.com/u/13869876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adonese"><b>Mohamed Yousif</b></a><br><sub>&#64;adonese</sub></td>
 <td align="right"><b>110</b></td>
-<td align="right">159</td>
+<td align="right">160</td>
 <td><sub>Sudan, Khartoum</sub></td>
 </tr>
 <tr>
@@ -996,52 +996,52 @@
 </tr>
 <tr>
 <td align="right">140</td>
+<td><a href="https://github.com/oqbahdx"><img src="https://avatars.githubusercontent.com/u/70256509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oqbahdx"><b>oqbah dx</b></a><br><sub>&#64;oqbahdx</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">44</td>
+<td><sub>Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">141</td>
 <td><a href="https://github.com/GarangMD"><img src="https://avatars.githubusercontent.com/u/301781940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GarangMD"><b>Garang Makuach Deng</b></a><br><sub>&#64;GarangMD</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">5</td>
 <td><sub>Central Equatoria state, Juba South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">141</td>
+<td align="right">142</td>
 <td><a href="https://github.com/m-elhabib-dev"><img src="https://avatars.githubusercontent.com/u/76164311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-elhabib-dev"><b>Mohamed Elhabib</b></a><br><sub>&#64;m-elhabib-dev</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">27</td>
 <td><sub>Sudan, Khartoum</sub></td>
 </tr>
 <tr>
-<td align="right">142</td>
+<td align="right">143</td>
 <td><a href="https://github.com/garango123"><img src="https://avatars.githubusercontent.com/u/216372077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garango123"><b>Garang Makuach Deng</b></a><br><sub>&#64;garango123</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
 <td><sub>Juba South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">143</td>
+<td align="right">144</td>
 <td><a href="https://github.com/devmotheg"><img src="https://avatars.githubusercontent.com/u/95340233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devmotheg"><b>Mohamed Muntasir</b></a><br><sub>&#64;devmotheg</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">59</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">144</td>
+<td align="right">145</td>
 <td><a href="https://github.com/yousifani16-source"><img src="https://avatars.githubusercontent.com/u/226441070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousifani16-source"><b>Ani1966</b></a><br><sub>&#64;yousifani16-source</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">54</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">145</td>
+<td align="right">146</td>
 <td><a href="https://github.com/abdosaeedelhassan"><img src="https://avatars.githubusercontent.com/u/15355610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdosaeedelhassan"><b>Abdelrahman Saeed Elhassan</b></a><br><sub>&#64;abdosaeedelhassan</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">50</td>
 <td><sub>Al-Thawrah H 19, Omdurman, Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">146</td>
-<td><a href="https://github.com/oqbahdx"><img src="https://avatars.githubusercontent.com/u/70256509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oqbahdx"><b>oqbah dx</b></a><br><sub>&#64;oqbahdx</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">44</td>
-<td><sub>Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">147</td>

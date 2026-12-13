@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/BS.json">JSON</a> |
 
-> **Not yet re-verified.** 65 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 48 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -242,63 +242,63 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/justnardo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justnardo/design-system-assets"><b>justnardo/design-system-assets</b></a><br><sub>A Claude Code skill that reads your design system first, then generates brand-aware visual assets — hero photos, illust…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/lmayorga1980.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lmayorga1980/packer-puppet"><b>lmayorga1980/packer-puppet</b></a><br><sub>Packer/Vagrant/Puppet Enterprise Demo</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/PingPaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PingPaid/main"><b>PingPaid/main</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/tyriem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyriem/STUDYPELAGO"><b>tyriem/STUDYPELAGO</b></a><br><sub>Multi-Platform Tutor Services App</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
-<td><img src="https://github.com/javanocollins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javanocollins/life-on-mars"><b>javanocollins/life-on-mars</b></a></td>
+<td align="right">36</td>
+<td><img src="https://github.com/javanocollins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javanocollins/life-on-mars"><b>javanocollins/life-on-mars</b></a><br><sub>A cool web application that displays information and images about Mars using the NASA API.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/kristenmo20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristenmo20/freqtrade-strategies"><b>kristenmo20/freqtrade-strategies</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">37</td>
-<td><img src="https://github.com/Azuregold2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azuregold2/Azuregold242"><b>Azuregold2/Azuregold242</b></a></td>
+<td align="right">38</td>
+<td><img src="https://github.com/Azuregold2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azuregold2/Azuregold242"><b>Azuregold2/Azuregold242</b></a><br><sub>Tokenization of Azure Group of Companies Ltd to develop the Islands of the Bahamas. http://www.azuregold242.com</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><img src="https://github.com/BahamaGames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BahamaGames/GoogleAccountsRestApi"><b>BahamaGames/GoogleAccountsRestApi</b></a></td>
+<td align="right">39</td>
+<td><img src="https://github.com/BahamaGames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BahamaGames/GoogleAccountsRestApi"><b>BahamaGames/GoogleAccountsRestApi</b></a><br><sub>A gml implementation of Google&#39;s Accounts Rest Api</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Game Maker Language</td>
 </tr>
 <tr>
-<td align="right">39</td>
-<td><img src="https://github.com/caynetic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/caynetic/cayvpn"><b>caynetic/cayvpn</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">40</td>
-<td><img src="https://github.com/emajeru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emajeru/wordpress-devcontainer-starter"><b>emajeru/wordpress-devcontainer-starter</b></a></td>
+<td><img src="https://github.com/emajeru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emajeru/wordpress-devcontainer-starter"><b>emajeru/wordpress-devcontainer-starter</b></a><br><sub>A scaffold to begin creating Wordpress sites using vscode dev containers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
@@ -319,136 +319,136 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/helder0xff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/helder0xff/datafus"><b>helder0xff/datafus</b></a></td>
+<td><img src="https://github.com/helder0xff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/helder0xff/datafus"><b>helder0xff/datafus</b></a><br><sub>Data fusion based on Kalman filter.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/justnardo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justnardo/design-system-assets"><b>justnardo/design-system-assets</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/KSSOMSMIL3S.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KSSOMSMIL3S/Printers-Report"><b>KSSOMSMIL3S/Printers-Report</b></a></td>
+<td><img src="https://github.com/KSSOMSMIL3S.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KSSOMSMIL3S/Printers-Report"><b>KSSOMSMIL3S/Printers-Report</b></a><br><sub>This is just a quick code I whipped up with the help of some PS repositories, to get reports on network-based printers.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">46</td>
-<td><img src="https://github.com/LuckyGFans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuckyGFans/intro"><b>LuckyGFans/intro</b></a></td>
+<td align="right">45</td>
+<td><img src="https://github.com/LuckyGFans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuckyGFans/intro"><b>LuckyGFans/intro</b></a><br><sub>all&#95;4&#95;u &#95;GFANS &#64;PRIV</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
-<td><img src="https://github.com/meruw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meruw/neetcode"><b>meruw/neetcode</b></a></td>
+<td align="right">46</td>
+<td><img src="https://github.com/meruw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meruw/neetcode"><b>meruw/neetcode</b></a><br><sub>leet</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><img src="https://github.com/mikkqu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikkqu/equility-xfce-theme"><b>mikkqu/equility-xfce-theme</b></a></td>
+<td align="right">47</td>
+<td><img src="https://github.com/mikkqu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikkqu/equility-xfce-theme"><b>mikkqu/equility-xfce-theme</b></a><br><sub>Equility: XFCE GTK2/GTK3 theme set</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><img src="https://github.com/nussjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nussjs/nussjs-core"><b>nussjs/nussjs-core</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
-<td><img src="https://github.com/ryaustin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ryaustin/factories_param"><b>ryaustin/factories&#95;param</b></a></td>
+<td align="right">49</td>
+<td><img src="https://github.com/ryaustin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ryaustin/factories_param"><b>ryaustin/factories&#95;param</b></a><br><sub>A clinic on using factory boy for creating objects, testing and using pytest parameterize to test multiple cases.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">51</td>
-<td><img src="https://github.com/Tec4Sho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tec4Sho/android_device_alps_tb8163p3_bsp"><b>Tec4Sho/android&#95;device&#95;alps&#95;tb8163p3&#95;bsp</b></a></td>
+<td align="right">50</td>
+<td><img src="https://github.com/Tec4Sho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tec4Sho/android_device_alps_tb8163p3_bsp"><b>Tec4Sho/android&#95;device&#95;alps&#95;tb8163p3&#95;bsp</b></a><br><sub>Custom Recovery compilation script based on Github Workflows (Actions) TWRP / OFRP For Android Radio</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">52</td>
-<td><img src="https://github.com/vmmie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmmie/MacOS-RobloxAccountManager"><b>vmmie/MacOS-RobloxAccountManager</b></a></td>
+<td align="right">51</td>
+<td><img src="https://github.com/vmmie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmmie/MacOS-RobloxAccountManager"><b>vmmie/MacOS-RobloxAccountManager</b></a><br><sub>MacOS-RobloxAccountManager is a native macOS port of Roblox Account Manager. The goal is to preserve the original appli…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Thorg-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thorg-Dev/ya-provider-winui"><b>Thorg-Dev/ya-provider-winui</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Glint-web18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Glint-web18/Personal-Portfolio"><b>Glint-web18/Personal-Portfolio</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><img src="https://github.com/lickitungxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lickitungxbt/baseduniswap"><b>lickitungxbt/baseduniswap</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><img src="https://github.com/ManInTheSky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ManInTheSky/MAGE"><b>ManInTheSky/MAGE</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><img src="https://github.com/valentin-mn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valentin-mn/S2_SAE4"><b>valentin-mn/S2&#95;SAE4</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/amcollie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amcollie/dragonball_super_ror"><b>amcollie/dragonball&#95;super&#95;ror</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><img src="https://github.com/AnonniX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnonniX/psdt-stack"><b>AnonniX/psdt-stack</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><img src="https://github.com/bondjacobbond.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bondjacobbond/react-complex-tree-poc"><b>bondjacobbond/react-complex-tree-poc</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><img src="https://github.com/BvsCapitalpay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BvsCapitalpay/BSD-wallet"><b>BvsCapitalpay/BSD-wallet</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Swift</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/caynetic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/caynetic/cayvpn"><b>caynetic/cayvpn</b></a><br><sub>Self-hosted VPN manager for Ubuntu with WireGuard, a private web panel, DNS controls, encrypted backups, and signed upd…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -732,9 +732,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 65 entries were carried over from the previous dataset and are pending revalidation.
+- 48 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 19 of 61 in round 1.
+- **Location discovery:** term 22 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/cam2ip"><b>gen2brain/cam2ip</b></a><br><sub>Turn any webcam into an IP camera</sub></td>
-<td align="right"><b>1,183</b></td>
+<td align="right"><b>1,182</b></td>
 <td align="right">120</td>
 <td>Go</td>
 </tr>
@@ -500,8 +500,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/open-bamboo-networking"><b>ClusterM/open-bamboo-networking</b></a><br><sub>Open-source drop-in replacement for Bambu Studio&#39;s proprietary &#96;bambu&#95;networking&#96; plugin.</sub></td>
-<td align="right"><b>653</b></td>
-<td align="right">157</td>
+<td align="right"><b>654</b></td>
+<td align="right">159</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -549,7 +549,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/slevithan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevithan/regex"><b>slevithan/regex</b></a><br><sub>JS regexes ➕ future. A template tag for readable, high-performance, native JS regexes with extended syntax, context-awa…</sub></td>
-<td align="right"><b>636</b></td>
+<td align="right"><b>635</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 465 stars; 150 attributed candidates are tracked.
-- 21 multi-repository owners are queued for expansion.
+- 18 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/HT.json">JSON</a> |
 
-> **Not yet re-verified.** 65 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 35 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -270,14 +270,14 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/CRUDEM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CRUDEM/bahmni-distro-hsc"><b>CRUDEM/bahmni-distro-hsc</b></a></td>
+<td><img src="https://github.com/CRUDEM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CRUDEM/bahmni-distro-hsc"><b>CRUDEM/bahmni-distro-hsc</b></a><br><sub>Artifacts for the HSC Bahmni distribution</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/Smeud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smeud/reconnaissance_emotion_faciale_cnn"><b>Smeud/reconnaissance&#95;emotion&#95;faciale&#95;cnn</b></a></td>
+<td><img src="https://github.com/Smeud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smeud/reconnaissance_emotion_faciale_cnn"><b>Smeud/reconnaissance&#95;emotion&#95;faciale&#95;cnn</b></a><br><sub>Dans le cadre du cours de reconnaissance de formes, ce projet est réalisé dans le but de reconnaitre les six emotions d…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
@@ -291,7 +291,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/GilTorch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GilTorch/rails-mooc-portfolio-project"><b>GilTorch/rails-mooc-portfolio-project</b></a></td>
+<td><img src="https://github.com/GilTorch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GilTorch/rails-mooc-portfolio-project"><b>GilTorch/rails-mooc-portfolio-project</b></a><br><sub>a A course platform where an admin user is able to add a courses that other users will be able to view and to pass!</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>CSS</td>
@@ -305,21 +305,21 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/Ayiti-Analytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ayiti-Analytics/Kolektif"><b>Ayiti-Analytics/Kolektif</b></a></td>
+<td><img src="https://github.com/Ayiti-Analytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ayiti-Analytics/Kolektif"><b>Ayiti-Analytics/Kolektif</b></a><br><sub>A public repository of Haiti&#39;s Data</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/dloHaiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dloHaiti/remote-monitoring-system"><b>dloHaiti/remote-monitoring-system</b></a></td>
+<td><img src="https://github.com/dloHaiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dloHaiti/remote-monitoring-system"><b>dloHaiti/remote-monitoring-system</b></a><br><sub>point of sale, monitoring, kiosks</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/evensonarisnord93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evensonarisnord93/virtualanum"><b>evensonarisnord93/virtualanum</b></a></td>
+<td><img src="https://github.com/evensonarisnord93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evensonarisnord93/virtualanum"><b>evensonarisnord93/virtualanum</b></a><br><sub>Application web de gestion scolaire - Version améliorée, par Evenson ARISNORD</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>PHP</td>
@@ -333,77 +333,77 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/SHARPRISE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHARPRISE/education-haiti"><b>SHARPRISE/education-haiti</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/SHARPRISE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHARPRISE/education-haiti"><b>SHARPRISE/education-haiti</b></a> <sub>archived</sub><br><sub>Education Haiti&#39;s website (in Django)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/cimyrichardson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cimyrichardson/cimyrichardson"><b>cimyrichardson/cimyrichardson</b></a></td>
+<td><img src="https://github.com/cimyrichardson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cimyrichardson/cimyrichardson"><b>cimyrichardson/cimyrichardson</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/devmarcellus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmarcellus/devmarcellus"><b>devmarcellus/devmarcellus</b></a></td>
+<td><img src="https://github.com/devmarcellus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmarcellus/devmarcellus"><b>devmarcellus/devmarcellus</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/dowpm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dowpm/upcoming-movies-tracker"><b>dowpm/upcoming-movies-tracker</b></a></td>
+<td><img src="https://github.com/dowpm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dowpm/upcoming-movies-tracker"><b>dowpm/upcoming-movies-tracker</b></a><br><sub>This simple web app allows user to keep track of upcoming movies.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/EdManDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdManDev/PeopleCode_Code"><b>EdManDev/PeopleCode&#95;Code</b></a></td>
+<td><img src="https://github.com/EdManDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdManDev/PeopleCode_Code"><b>EdManDev/PeopleCode&#95;Code</b></a><br><sub>PeopleCode EdMan</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/FalandyJEAN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FalandyJEAN/Group-Mackandal-RebrandAyiti"><b>FalandyJEAN/Group-Mackandal-RebrandAyiti</b></a></td>
+<td><img src="https://github.com/FalandyJEAN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FalandyJEAN/RebrandAyiti"><b>FalandyJEAN/RebrandAyiti</b></a><br><sub>RebrandAyiti se yon pwojè open-source Ayisyen ki vize rebay Ayiti yon vizibilite dijital pozitif. Nou itilize entèlijan…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/Gharths.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gharths/HT-MESSENGER"><b>Gharths/HT-MESSENGER</b></a></td>
+<td><img src="https://github.com/Gharths.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gharths/HT-MESSENGER"><b>Gharths/HT-MESSENGER</b></a><br><sub>For the Haitian messenger using telegram&#39;s API</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/gregpinchy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gregpinchy/Gregory-Pinchinat-churn-bi-project-final_version"><b>gregpinchy/Gregory-Pinchinat-churn-bi-project-final&#95;version</b></a></td>
+<td><img src="https://github.com/gregpinchy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gregpinchy/Gregory-Pinchinat-churn-bi-project-final_version"><b>gregpinchy/Gregory-Pinchinat-churn-bi-project-final&#95;version</b></a><br><sub>Customer Churn Analysis - Customer Segmentation (k-means clustering classification) - Logistic Regression</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/Ing-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ing-me/ansible"><b>Ing-me/ansible</b></a></td>
+<td><img src="https://github.com/Ing-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ing-me/ansible"><b>Ing-me/ansible</b></a><br><sub>This is a basic ansible course. In that course, we install ansible, create inventory, playbooks and configuration files</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/itzmars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itzmars/moncash-backend"><b>itzmars/moncash-backend</b></a></td>
+<td><img src="https://github.com/itzmars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itzmars/moncash-backend"><b>itzmars/moncash-backend</b></a><br><sub>MonCash Payment Gateway Backend (Node.js + Express) This project is a lightweight backend integration for the MonCash p…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/jkenley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkenley/glance-cli"><b>jkenley/glance-cli</b></a></td>
+<td><img src="https://github.com/jkenley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkenley/glance-cli"><b>jkenley/glance-cli</b></a><br><sub>AI-powered web reader for your terminal – Fetch, extract, and summarize webpages with local or cloud AI.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -417,7 +417,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/ledidi04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ledidi04/Sogo-Dovecot-Postfix-install"><b>ledidi04/Sogo-Dovecot-Postfix-install</b></a></td>
+<td><img src="https://github.com/ledidi04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ledidi04/Sogo-Dovecot-Postfix-install"><b>ledidi04/Sogo-Dovecot-Postfix-install</b></a><br><sub>Script d&#39;installation automatique d&#39;un serveur de messagerie complet (SOGo + Dovecot + Postfix) sur Debian 13 — webmail…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
@@ -431,14 +431,14 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/odilson-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/odilson-dev/odilson-italis"><b>odilson-dev/odilson-italis</b></a></td>
+<td><img src="https://github.com/odilson-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/odilson-dev/odilson-italis"><b>odilson-dev/odilson-italis</b></a><br><sub>My professional 3D Portfolio made with Next.js + Convex</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/roodjinocherilus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roodjinocherilus/todolist"><b>roodjinocherilus/todolist</b></a></td>
+<td><img src="https://github.com/roodjinocherilus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roodjinocherilus/todolist"><b>roodjinocherilus/todolist</b></a><br><sub>This Project iss Web App for a Todo List is a tool that helps you organize your day. It simply lists the things that yo…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -452,7 +452,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/Schleidens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Schleidens/cleep"><b>Schleidens/cleep</b></a></td>
+<td><img src="https://github.com/Schleidens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Schleidens/cleep"><b>Schleidens/cleep</b></a><br><sub>google keep basic clone &#91; reactJs, Firebase &#93;</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 65 entries were carried over from the previous dataset and are pending revalidation.
+- 35 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

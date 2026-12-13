@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **107** | 23 Nov 2026 | <a href="../../data/contributors/PS.json">JSON</a> |
+| 🟡 Provisional | **107** | 24 Nov 2026 | <a href="../../data/contributors/PS.json">JSON</a> |
 
 </div>
 
@@ -592,15 +592,6 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/msafadi"><img src="https://avatars.githubusercontent.com/u/301707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msafadi"><b>Mohammed Safadi</b></a><br><sub>&#64;msafadi · 494 followers</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">36</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/mohammedsalah7"><img src="https://avatars.githubusercontent.com/u/28189827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammedsalah7"><b>Mohammed M. Salah</b></a><br><sub>&#64;mohammedsalah7 · 73 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">30</td>
@@ -609,11 +600,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Taher-Abu-Tayyem"><img src="https://avatars.githubusercontent.com/u/100804250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taher-Abu-Tayyem"><b>Taher Abu Tayyem</b></a><br><sub>&#64;Taher-Abu-Tayyem · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">34</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/msafadi"><img src="https://avatars.githubusercontent.com/u/301707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msafadi"><b>Mohammed Safadi</b></a><br><sub>&#64;msafadi · 494 followers</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">34</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **586** | 05 Dec 2026 | <a href="../../data/developers/MT.json">JSON</a> |
+| 🟡 Provisional | **586** | 06 Dec 2026 | <a href="../../data/developers/MT.json">JSON</a> |
 
 </div>
 
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/mandyfarrugia"><img src="https://avatars.githubusercontent.com/u/107984232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandyfarrugia"><b>Mandy Farrugia</b></a><br><sub>&#64;mandyfarrugia</sub></td>
-<td align="right"><b>370</b></td>
+<td align="right"><b>368</b></td>
 <td align="right">57</td>
 <td><sub>Malta</sub></td>
 </tr>

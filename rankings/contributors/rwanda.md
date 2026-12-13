@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **118** | 23 Nov 2026 | <a href="../../data/contributors/RW.json">JSON</a> |
+| 🟡 Provisional | **118** | 24 Nov 2026 | <a href="../../data/contributors/RW.json">JSON</a> |
 
 </div>
 
@@ -53,9 +53,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Goal651"><img src="https://avatars.githubusercontent.com/u/151470917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goal651"><b>Wilson Goal BUGIRI</b></a><br><sub>&#64;Goal651 · 386 followers</sub></td>
-<td align="right"><b>2,387</b></td>
-<td align="right">2,156</td>
-<td align="right">199</td>
+<td align="right"><b>2,248</b></td>
+<td align="right">2,034</td>
+<td align="right">189</td>
 <td align="right">1</td>
 <td align="right">1</td>
 </tr>
@@ -124,6 +124,15 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144 · 1,855 followers</sub></td>
+<td align="right"><b>1,173</b></td>
+<td align="right">1,060</td>
+<td align="right">24</td>
+<td align="right">1</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/Mucyo-chris"><img src="https://avatars.githubusercontent.com/u/183734587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mucyo-chris"><b>Christian MUCYO</b></a><br><sub>&#64;Mucyo-chris · 387 followers</sub></td>
 <td align="right"><b>1,124</b></td>
 <td align="right">1,055</td>
@@ -132,17 +141,8 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144 · 1,854 followers</sub></td>
-<td align="right"><b>1,018</b></td>
-<td align="right">905</td>
-<td align="right">24</td>
-<td align="right">1</td>
-<td align="right">7</td>
-</tr>
-<tr>
 <td align="right">14</td>
-<td><a href="https://github.com/mourice-dev"><img src="https://avatars.githubusercontent.com/u/145772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourice-dev"><b>Nshuti Maurice</b></a><br><sub>&#64;mourice-dev · 111 followers</sub></td>
+<td><a href="https://github.com/mourice-dev"><img src="https://avatars.githubusercontent.com/u/145772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourice-dev"><b>Nshuti Maurice</b></a><br><sub>&#64;mourice-dev · 110 followers</sub></td>
 <td align="right"><b>880</b></td>
 <td align="right">817</td>
 <td align="right">0</td>
@@ -304,7 +304,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/leandreAlly"><img src="https://avatars.githubusercontent.com/u/78492995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandreAlly"><b>LEANDRE ALLY</b></a><br><sub>&#64;leandreAlly · 110 followers</sub></td>
+<td><a href="https://github.com/leandreAlly"><img src="https://avatars.githubusercontent.com/u/78492995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandreAlly"><b>LEANDRE ALLY</b></a><br><sub>&#64;leandreAlly · 109 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">328</td>
 <td align="right">41</td>
@@ -331,7 +331,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Mubaraklouis"><img src="https://avatars.githubusercontent.com/u/65467434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubaraklouis"><b>Mobarak Kuol Louis</b></a><br><sub>&#64;Mubaraklouis · 112 followers</sub></td>
+<td><a href="https://github.com/Mubaraklouis"><img src="https://avatars.githubusercontent.com/u/65467434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubaraklouis"><b>Mobarak Kuol Louis</b></a><br><sub>&#64;Mubaraklouis · 111 followers</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">267</td>
 <td align="right">20</td>

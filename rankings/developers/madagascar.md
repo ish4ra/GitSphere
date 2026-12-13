@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **625** | 05 Dec 2026 | <a href="../../data/developers/MG.json">JSON</a> |
+| 🟡 Provisional | **625** | 06 Dec 2026 | <a href="../../data/developers/MG.json">JSON</a> |
 
 </div>
 
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/hatixntsoa"><img src="https://avatars.githubusercontent.com/u/76181981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatixntsoa"><b>Hatix Ntsoa</b></a><br><sub>&#64;hatixntsoa</sub></td>
 <td align="right"><b>389</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
@@ -3553,7 +3553,7 @@
 <td align="right">505</td>
 <td><a href="https://github.com/Dorisranjaratiana"><img src="https://avatars.githubusercontent.com/u/112467150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dorisranjaratiana"><b>Doris RANJARATIANA</b></a><br><sub>&#64;Dorisranjaratiana</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>

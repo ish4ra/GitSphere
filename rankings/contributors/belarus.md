@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **91** | 23 Nov 2026 | <a href="../../data/contributors/BY.json">JSON</a> |
+| 🟡 Provisional | **91** | 24 Nov 2026 | <a href="../../data/contributors/BY.json">JSON</a> |
 
 </div>
 
@@ -44,11 +44,11 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/kirich1409"><img src="https://avatars.githubusercontent.com/u/2403657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirich1409"><b>Kirill Rozov</b></a><br><sub>&#64;kirich1409 · 479 followers</sub></td>
-<td align="right"><b>3,346</b></td>
-<td align="right">1,618</td>
-<td align="right">883</td>
-<td align="right">7</td>
-<td align="right">828</td>
+<td align="right"><b>3,400</b></td>
+<td align="right">1,621</td>
+<td align="right">894</td>
+<td align="right">11</td>
+<td align="right">864</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -62,11 +62,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Nice3point"><img src="https://avatars.githubusercontent.com/u/20504884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nice3point"><b>Roman</b></a><br><sub>&#64;Nice3point · 654 followers</sub></td>
-<td align="right"><b>2,475</b></td>
-<td align="right">1,623</td>
-<td align="right">798</td>
+<td align="right"><b>2,445</b></td>
+<td align="right">1,597</td>
+<td align="right">783</td>
 <td align="right">3</td>
-<td align="right">46</td>
+<td align="right">56</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -187,7 +187,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb · 28,863 followers</sub></td>
+<td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb · 28,864 followers</sub></td>
 <td align="right"><b>363</b></td>
 <td align="right">363</td>
 <td align="right">0</td>
@@ -849,7 +849,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 651 discovered developers (463 awaiting measurement).
+- **Measured:** 188 of 938 discovered developers (750 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 159 in round 1.

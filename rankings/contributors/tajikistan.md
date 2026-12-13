@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **118** | 23 Nov 2026 | <a href="../../data/contributors/TJ.json">JSON</a> |
+| 🟡 Provisional | **118** | 24 Nov 2026 | <a href="../../data/contributors/TJ.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/Khayom1"><img src="https://avatars.githubusercontent.com/u/142344499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khayom1"><b>Khayom Abdurahmonov</b></a><br><sub>&#64;Khayom1 · 1 followers</sub></td>
+<td><a href="https://github.com/Khayom1"><img src="https://avatars.githubusercontent.com/u/142344499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khayom1"><b>Абдураҳмонов Хайём Орифхуҷаевич</b></a><br><sub>&#64;Khayom1 · 1 followers</sub></td>
 <td align="right"><b>3,708</b></td>
 <td align="right">3,487</td>
 <td align="right">186</td>

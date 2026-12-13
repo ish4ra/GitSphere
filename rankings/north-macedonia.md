@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MK.json">JSON</a> |
 
-> **Not yet re-verified.** 6 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -683,45 +681,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/grune97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grune97/induction-motor-design-tool"><b>grune97/induction-motor-design-tool</b></a></td>
+<td><img src="https://github.com/grune97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grune97/induction-motor-design-tool"><b>grune97/induction-motor-design-tool</b></a><br><sub>This tool is intended to replace iterative calculations in the design of asynchronous motors</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/ovezoski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovezoski/Map-of-cultural-and-historical-heritage-of-Macedonia"><b>ovezoski/Map-of-cultural-and-historical-heritage-of-Macedonia</b></a></td>
+<td><img src="https://github.com/ovezoski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovezoski/Map-of-cultural-and-historical-heritage-of-Macedonia"><b>ovezoski/Map-of-cultural-and-historical-heritage-of-Macedonia</b></a><br><sub>Project for Software Design and Architecture</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/unlimitedcoderss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unlimitedcoderss/imagebox"><b>unlimitedcoderss/imagebox</b></a></td>
+<td><img src="https://github.com/unlimitedcoderss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unlimitedcoderss/imagebox"><b>unlimitedcoderss/imagebox</b></a><br><sub>An npm package that sets a beautified view of images and slide show with multiple options</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/gotch27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gotch27/llm-uni-assistant"><b>gotch27/llm-uni-assistant</b></a></td>
+<td><img src="https://github.com/gotch27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gotch27/llm-uni-assistant"><b>gotch27/llm-uni-assistant</b></a><br><sub>A configurable web app that helps modernize university labs and exams by enabling professors to control LLM assistants…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/mandibt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mandibt/rfrunner"><b>mandibt/rfrunner</b></a></td>
+<td><img src="https://github.com/mandibt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mandibt/rfrunner"><b>mandibt/rfrunner</b></a><br><sub>Docker build for RF scripts execution</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>RobotFramework</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/tosek4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tosek4/Musifier"><b>tosek4/Musifier</b></a></td>
+<td><img src="https://github.com/MonikaJov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MonikaJov/Image-Steganography-using-LSB"><b>MonikaJov/Image-Steganography-using-LSB</b></a><br><sub>This school project is a Java program that is focused on implementing form of steganography using the Least Significant…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
-<td>Dart</td>
+<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +730,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 148 attributed candidates are tracked.
-- 6 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

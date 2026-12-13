@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/TD.json">JSON</a> |
 
-> **Not yet re-verified.** 77 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 68 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -179,42 +179,42 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/Bobsinging.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bobsinging/bonkio"><b>Bobsinging/bonkio</b></a></td>
+<td><img src="https://github.com/Bobsinging.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bobsinging/bonkio"><b>Bobsinging/bonkio</b></a><br><sub>easy way to play bonkio if the link is blocked</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/Chads-of-GH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chads-of-GH/HackWithACrew"><b>Chads-of-GH/HackWithACrew</b></a></td>
+<td><img src="https://github.com/Chads-of-GH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chads-of-GH/HackWithACrew"><b>Chads-of-GH/HackWithACrew</b></a><br><sub>Hackathon Submission</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/bibahorizonservices.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bibahorizonservices/BHS"><b>bibahorizonservices/BHS</b></a></td>
+<td><img src="https://github.com/bibahorizonservices.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bibahorizonservices/BHS"><b>bibahorizonservices/BHS</b></a><br><sub>Site web de l&#39;agence de voyage Biba orizon Services (BHS)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/Craftnite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Craftnite/Patcher"><b>Craftnite/Patcher</b></a></td>
+<td><img src="https://github.com/Craftnite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Craftnite/Patcher"><b>Craftnite/Patcher</b></a><br><sub>Modify craftnite&#39;s game files.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/kisaigo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kisaigo/TDGS"><b>kisaigo/TDGS</b></a></td>
+<td><img src="https://github.com/kisaigo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kisaigo/TDGS"><b>kisaigo/TDGS</b></a><br><sub>Système de design officiel pour les services numériques de l&#39;État du Tchad — tokens, composants accessibles WCAG AA, do…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/Moles-LLC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moles-LLC/gohut"><b>Moles-LLC/gohut</b></a></td>
+<td><img src="https://github.com/Moles-LLC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moles-LLC/gohut"><b>Moles-LLC/gohut</b></a><br><sub>The Hut for the Gopher</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
@@ -228,14 +228,14 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/Star1ex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Star1ex/starlex-site"><b>Star1ex/starlex-site</b></a></td>
+<td><img src="https://github.com/Star1ex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Star1ex/starlex-site"><b>Star1ex/starlex-site</b></a><br><sub>Starlex - Co-op task manager with Markdown support</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/yayayou47.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yayayou47/two-feedback-vicsek"><b>yayayou47/two-feedback-vicsek</b></a></td>
+<td><img src="https://github.com/yayayou47.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yayayou47/two-feedback-vicsek"><b>yayayou47/two-feedback-vicsek</b></a><br><sub>Simulation code, analysis pipeline and manuscript companion for &#39;Density-gated noise rectification in a Vicsek-Couzin f…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 77 entries were carried over from the previous dataset and are pending revalidation.
+- 68 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 74 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

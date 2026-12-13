@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/sandhikagalih"><img src="https://avatars.githubusercontent.com/u/2681894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandhikagalih"><b>Sandhika Galih</b></a><br><sub>&#64;sandhikagalih</sub></td>
-<td align="right"><b>18,728</b></td>
+<td align="right"><b>18,735</b></td>
 <td align="right">107</td>
 <td><sub>Indonesia</sub></td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/zakirkun"><img src="https://avatars.githubusercontent.com/u/61570975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakirkun"><b>Muhammad Zakir Ramadhan</b></a><br><sub>&#64;zakirkun</sub></td>
-<td align="right"><b>1,194</b></td>
+<td align="right"><b>1,195</b></td>
 <td align="right">834</td>
 <td><sub>Jakarta</sub></td>
 </tr>
@@ -557,7 +557,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/alsyundawy"><img src="https://avatars.githubusercontent.com/u/6451849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alsyundawy"><b>༺ Initial H ༻</b></a><br><sub>&#64;alsyundawy</sub></td>
 <td align="right"><b>682</b></td>
-<td align="right">695</td>
+<td align="right">697</td>
 <td><sub>DKI Jakarta , Indonesia</sub></td>
 </tr>
 <tr>
@@ -696,7 +696,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/onedionys"><img src="https://avatars.githubusercontent.com/u/161098412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onedionys"><b>One Dionys</b></a><br><sub>&#64;onedionys</sub></td>
-<td align="right"><b>610</b></td>
+<td align="right"><b>609</b></td>
 <td align="right">132</td>
 <td><sub>Surabaya, East Java</sub></td>
 </tr>
@@ -926,17 +926,17 @@
 </tr>
 <tr>
 <td align="right">130</td>
+<td><a href="https://github.com/sglkc"><img src="https://avatars.githubusercontent.com/u/31957516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sglkc"><b>Seya</b></a><br><sub>&#64;sglkc</sub></td>
+<td align="right"><b>489</b></td>
+<td align="right">96</td>
+<td><sub>Indonesia</sub></td>
+</tr>
+<tr>
+<td align="right">131</td>
 <td><a href="https://github.com/zetbaitsu"><img src="https://avatars.githubusercontent.com/u/10556814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zetbaitsu"><b>Zetra</b></a><br><sub>&#64;zetbaitsu</sub></td>
 <td align="right"><b>488</b></td>
 <td align="right">62</td>
 <td><sub>Yogyakarta</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/sglkc"><img src="https://avatars.githubusercontent.com/u/31957516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sglkc"><b>Seya</b></a><br><sub>&#64;sglkc</sub></td>
-<td align="right"><b>487</b></td>
-<td align="right">96</td>
-<td><sub>Indonesia</sub></td>
 </tr>
 <tr>
 <td align="right">132</td>

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LS.json">JSON</a> |
 
-> **Not yet re-verified.** 87 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 75 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/khobatha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khobatha/CS3520"><b>khobatha/CS3520</b></a></td>
+<td><img src="https://github.com/khobatha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khobatha/CS3520"><b>khobatha/CS3520</b></a><br><sub>CS3520 repository</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">76</td>
+<td align="right">78</td>
 <td>Assembly</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/MapLesotho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MapLesotho/lesotho_laa_data"><b>MapLesotho/lesotho&#95;laa&#95;data</b></a></td>
+<td><img src="https://github.com/MapLesotho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MapLesotho/lesotho_laa_data"><b>MapLesotho/lesotho&#95;laa&#95;data</b></a><br><sub>Repo containing data from Lesotho LAA for #MapLesotho</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/1923k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1923k/alx-higher_level_programming"><b>1923k/alx-higher&#95;level&#95;programming</b></a></td>
+<td><img src="https://github.com/1923k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1923k/alx-higher_level_programming"><b>1923k/alx-higher&#95;level&#95;programming</b></a><br><sub>This is repo is for PYTHON programming</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -144,7 +144,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/Tlotliso-Wiinc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tlotliso-Wiinc/PHP-Datastructures"><b>Tlotliso-Wiinc/PHP-Datastructures</b></a></td>
+<td><img src="https://github.com/Tlotliso-Wiinc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tlotliso-Wiinc/PHP-Datastructures"><b>Tlotliso-Wiinc/PHP-Datastructures</b></a><br><sub>Implementations of some basic datastructures in PHP.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>PHP</td>
@@ -158,7 +158,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/LehlohonoloMoketa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LehlohonoloMoketa/spring-boot-keycloak-oidc-demo"><b>LehlohonoloMoketa/spring-boot-keycloak-oidc-demo</b></a></td>
+<td><img src="https://github.com/LehlohonoloMoketa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LehlohonoloMoketa/spring-boot-keycloak-oidc-demo"><b>LehlohonoloMoketa/spring-boot-keycloak-oidc-demo</b></a><br><sub>Spring Boot OpenID Connect authentication lab with Keycloak, PostgreSQL, local user provisioning, and tests.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
@@ -172,28 +172,28 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/ocaes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocaes/Lesotho-Ornithological-App"><b>ocaes/Lesotho-Ornithological-App</b></a></td>
+<td><img src="https://github.com/ocaes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocaes/Lesotho-Ornithological-App"><b>ocaes/Lesotho-Ornithological-App</b></a><br><sub>This is bird visualization app for Lesotho data extracted from Global Biodiversity Information Facility</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/Thato-Motseki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thato-Motseki/student-attendance-system"><b>Thato-Motseki/student-attendance-system</b></a></td>
+<td><img src="https://github.com/Thato-Motseki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thato-Motseki/student-attendance-system"><b>Thato-Motseki/student-attendance-system</b></a><br><sub>A web-based student attendance management system built with Java and Spring Boot.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/wydmav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wydmav/Common-Rust-Vulnerabilities-Scanner"><b>wydmav/Common-Rust-Vulnerabilities-Scanner</b></a></td>
+<td><img src="https://github.com/wydmav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wydmav/Common-Rust-Vulnerabilities-Scanner"><b>wydmav/Common-Rust-Vulnerabilities-Scanner</b></a><br><sub>Rust vulnerability testing toolkit exploring memory safety boundaries — from safe-Rust panics to raw unsafe memory bugs.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/zerocostaiway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zerocostaiway/Sociochain-blockchain-network"><b>zerocostaiway/Sociochain-blockchain-network</b></a></td>
+<td><img src="https://github.com/zerocostaiway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zerocostaiway/Sociochain-blockchain-network"><b>zerocostaiway/Sociochain-blockchain-network</b></a><br><sub>SocioChain, led by Ssemakula Peter Luyima, aims to reshape the digital economy by valuing and rewarding individuals&#39; co…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Rust</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 87 entries were carried over from the previous dataset and are pending revalidation.
+- 75 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 16 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

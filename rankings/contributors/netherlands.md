@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **157** | 23 Nov 2026 | <a href="../../data/contributors/NL.json">JSON</a> |
+| 🟡 Provisional | **157** | 24 Nov 2026 | <a href="../../data/contributors/NL.json">JSON</a> |
 
 </div>
 
@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/pi0"><img src="https://avatars.githubusercontent.com/u/5158436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pi0"><b>Pooya Parsa</b></a><br><sub>&#64;pi0 · 5,341 followers</sub></td>
+<td><a href="https://github.com/pi0"><img src="https://avatars.githubusercontent.com/u/5158436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pi0"><b>Pooya Parsa</b></a><br><sub>&#64;pi0 · 5,344 followers</sub></td>
 <td align="right"><b>6,415</b></td>
 <td align="right">4,942</td>
 <td align="right">222</td>
@@ -179,11 +179,11 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/WyriHaximus"><img src="https://avatars.githubusercontent.com/u/147145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WyriHaximus"><b>Cees-Jan Kiewiet</b></a><br><sub>&#64;WyriHaximus · 659 followers</sub></td>
-<td align="right"><b>4,607</b></td>
-<td align="right">3,639</td>
-<td align="right">688</td>
-<td align="right">264</td>
-<td align="right">7</td>
+<td align="right"><b>4,709</b></td>
+<td align="right">3,725</td>
+<td align="right">684</td>
+<td align="right">285</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -223,6 +223,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/egonw"><img src="https://avatars.githubusercontent.com/u/26721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egonw"><b>Egon Willighagen</b></a><br><sub>&#64;egonw · 328 followers</sub></td>
+<td align="right"><b>3,523</b></td>
+<td align="right">3,045</td>
+<td align="right">193</td>
+<td align="right">27</td>
+<td align="right">204</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/littledivy"><img src="https://avatars.githubusercontent.com/u/34997667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/littledivy"><b>Divy</b></a><br><sub>&#64;littledivy · 791 followers</sub></td>
 <td align="right"><b>3,518</b></td>
 <td align="right">2,300</td>
@@ -231,22 +240,13 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/cyberjunky"><img src="https://avatars.githubusercontent.com/u/5447161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberjunky"><b>cyberjunky</b></a><br><sub>&#64;cyberjunky · 279 followers</sub></td>
 <td align="right"><b>3,379</b></td>
 <td align="right">2,765</td>
 <td align="right">552</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/egonw"><img src="https://avatars.githubusercontent.com/u/26721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egonw"><b>Egon Willighagen</b></a><br><sub>&#64;egonw · 328 followers</sub></td>
-<td align="right"><b>3,370</b></td>
-<td align="right">2,872</td>
-<td align="right">201</td>
-<td align="right">31</td>
-<td align="right">213</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -511,21 +511,21 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/ErikSchierboom"><img src="https://avatars.githubusercontent.com/u/135246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErikSchierboom"><b>Erik Schierboom</b></a><br><sub>&#64;ErikSchierboom · 603 followers</sub></td>
+<td align="right"><b>1,466</b></td>
+<td align="right">1,104</td>
+<td align="right">71</td>
+<td align="right">266</td>
+<td align="right">20</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/Fokko"><img src="https://avatars.githubusercontent.com/u/1134248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fokko"><b>Fokko Driesprong</b></a><br><sub>&#64;Fokko · 435 followers</sub></td>
 <td align="right"><b>1,449</b></td>
 <td align="right">166</td>
 <td align="right">117</td>
 <td align="right">1,130</td>
 <td align="right">32</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/ErikSchierboom"><img src="https://avatars.githubusercontent.com/u/135246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErikSchierboom"><b>Erik Schierboom</b></a><br><sub>&#64;ErikSchierboom · 603 followers</sub></td>
-<td align="right"><b>1,424</b></td>
-<td align="right">1,092</td>
-<td align="right">67</td>
-<td align="right">244</td>
-<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -1078,7 +1078,7 @@
 </tr>
 <tr>
 <td align="right">118</td>
-<td><a href="https://github.com/msikma"><img src="https://avatars.githubusercontent.com/u/1507745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msikma"><b>Michiel Sikma</b></a><br><sub>&#64;msikma · 111 followers</sub></td>
+<td><a href="https://github.com/msikma"><img src="https://avatars.githubusercontent.com/u/1507745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msikma"><b>Michiel Sikma</b></a><br><sub>&#64;msikma · 112 followers</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">159</td>
 <td align="right">5</td>
@@ -1443,7 +1443,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 160 of 1,393 discovered developers (1,233 awaiting measurement).
+- **Measured:** 160 of 1,395 discovered developers (1,235 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

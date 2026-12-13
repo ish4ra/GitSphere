@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **54** | 11 Dec 2026 | <a href="../data/AG.json">JSON</a> |
 
-> **Not yet re-verified.** 48 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 47 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -67,7 +67,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/ticketing-test-app"><b>dadlian/ticketing-test-app</b></a></td>
+<td><img src="https://github.com/dadlian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadlian/ticketing-test-app"><b>dadlian/ticketing-test-app</b></a><br><sub>Test App for the TickeTing System</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -410,7 +410,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 54 attributed candidates are tracked.
-- 48 entries were carried over from the previous dataset and are pending revalidation.
+- 47 entries were carried over from the previous dataset and are pending revalidation.
 - 56 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

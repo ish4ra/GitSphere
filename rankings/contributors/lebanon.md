@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **107** | 23 Nov 2026 | <a href="../../data/contributors/LB.json">JSON</a> |
+| 🟡 Provisional | **107** | 24 Nov 2026 | <a href="../../data/contributors/LB.json">JSON</a> |
 
 </div>
 
@@ -98,8 +98,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/KABBOUCHI"><img src="https://avatars.githubusercontent.com/u/9212274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KABBOUCHI"><b>Georges KABBOUCHI</b></a><br><sub>&#64;KABBOUCHI · 156 followers</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">413</td>
+<td align="right"><b>426</b></td>
+<td align="right">412</td>
 <td align="right">2</td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -152,11 +152,11 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Kaakati"><img src="https://avatars.githubusercontent.com/u/5206411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaakati"><b>Mohamad Kaakati</b></a><br><sub>&#64;Kaakati · 56 followers</sub></td>
-<td align="right"><b>290</b></td>
-<td align="right">255</td>
+<td align="right"><b>289</b></td>
+<td align="right">256</td>
 <td align="right">12</td>
 <td align="right">0</td>
-<td align="right">9</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -178,10 +178,10 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/HabibMrad"><img src="https://avatars.githubusercontent.com/u/30547523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HabibMrad"><b>Habib Mrad</b></a><br><sub>&#64;HabibMrad · 62 followers</sub></td>
-<td align="right"><b>240</b></td>
-<td align="right">147</td>
-<td align="right">7</td>
+<td><a href="https://github.com/HabibMrad"><img src="https://avatars.githubusercontent.com/u/30547523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HabibMrad"><b>Habib Mrad</b></a><br><sub>&#64;HabibMrad · 61 followers</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">141</td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -691,7 +691,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/GaroK01"><img src="https://avatars.githubusercontent.com/u/64748704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaroK01"><b>Garo Kalfayan</b></a><br><sub>&#64;GaroK01 · 81 followers</sub></td>
+<td><a href="https://github.com/GaroK01"><img src="https://avatars.githubusercontent.com/u/64748704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaroK01"><b>Garo Kalfayan</b></a><br><sub>&#64;GaroK01 · 82 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">8</td>
 <td align="right">0</td>

@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/EC.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
 </div>
 
@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite"><b>jxlarrea/kiosk-satellite</b></a><br><sub>Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the gro…</sub></td>
-<td align="right"><b>3,386</b></td>
+<td align="right"><b>3,387</b></td>
 <td align="right">113</td>
 <td>Dart</td>
 </tr>
@@ -220,8 +220,8 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
-<td align="right"><b>237</b></td>
-<td align="right">11</td>
+<td align="right"><b>245</b></td>
+<td align="right">12</td>
 <td>C</td>
 </tr>
 <tr>
@@ -450,31 +450,31 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite-ground-control"><b>jxlarrea/kiosk-satellite-ground-control</b></a><br><sub>Ground Control is a companion service for Kiosk Satellite. It runs on a computer or server in your home and handles the…</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/allient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allient/create-fastapi-project"><b>allient/create-fastapi-project</b></a><br><sub>CLI to create Fastapi projects easily.</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">20</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/NgrokTH"><b>Darkmux/NgrokTH</b></a><br><sub>Instalación Correcta de Ngrok en Termux.</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">19</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/LuisReinoso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuisReinoso/git-history-browser-extension"><b>LuisReinoso/git-history-browser-extension</b></a><br><sub>Agrega un botón a la interfáz de archivos de github para ver su historial / Add a button to the github file interface t…</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite-ground-control"><b>jxlarrea/kiosk-satellite-ground-control</b></a><br><sub>Ground Control is a companion service for Kiosk Satellite. It runs on a computer or server in your home and handles the…</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -548,29 +548,29 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/wyoming-voice-match"><b>jxlarrea/wyoming-voice-match</b></a><br><sub>A Wyoming protocol ASR proxy that verifies speaker identity and isolates voice commands from background noise before fo…</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">5</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/Darkmux"><b>Darkmux/Darkmux</b></a></td>
 <td align="right"><b>100</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/NicolasWebDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NicolasWebDev/reinstall-magisk-on-lineageos"><b>NicolasWebDev/reinstall-magisk-on-lineageos</b></a><br><sub>Small bash script to reinstall magisk after each LineageOS update</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">18</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/wyoming-voice-match"><b>jxlarrea/wyoming-voice-match</b></a><br><sub>A Wyoming protocol ASR proxy that verifies speaker identity and isolates voice commands from background noise before fo…</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">5</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">79</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/portal-root-kiosk-satellite"><b>jxlarrea/portal-root-kiosk-satellite</b></a><br><sub>Root and provisioning for Meta Portal devices for optimal use with Kiosk Satellite.</sub></td>
-<td align="right"><b>94</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">21</td>
 <td>C</td>
 </tr>
@@ -709,17 +709,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/lmiguelvargasf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lmiguelvargasf/trajectory_tracking"><b>lmiguelvargasf/trajectory&#95;tracking</b></a><br><sub>An application to test controllers on mobile robots.</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">27</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-charts-demo"><b>asantibanez/livewire-charts-demo</b></a><br><sub>Livewire Charts demo app</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">20</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Davichobits.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davichobits/Challenge-31-social-media-dashboard-with-theme-switcher"><b>Davichobits/Challenge-31-social-media-dashboard-with-theme-switcher</b></a><br><sub>Social media dashboard with theme switcher using React and Tailwind</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -727,10 +727,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

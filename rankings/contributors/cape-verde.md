@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **126** | 23 Nov 2026 | <a href="../../data/contributors/CV.json">JSON</a> |
+| 🟡 Provisional | **126** | 24 Nov 2026 | <a href="../../data/contributors/CV.json">JSON</a> |
 
 </div>
 
@@ -43,6 +43,15 @@
 </tr>
 <tr>
 <td align="right">3</td>
+<td><a href="https://github.com/anaximeno"><img src="https://avatars.githubusercontent.com/u/63073056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anaximeno"><b>Anaxímeno Brito</b></a><br><sub>&#64;anaximeno · 21 followers</sub></td>
+<td align="right"><b>656</b></td>
+<td align="right">553</td>
+<td align="right">70</td>
+<td align="right">8</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/erilshackle"><img src="https://avatars.githubusercontent.com/u/74083037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erilshackle"><b>Eril TS Carvalho</b></a><br><sub>&#64;erilshackle · 6 followers</sub></td>
 <td align="right"><b>605</b></td>
 <td align="right">585</td>
@@ -51,22 +60,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/Benjaminsoosay"><img src="https://avatars.githubusercontent.com/u/210160654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benjaminsoosay"><b>Benjamin C. Soosay Iwuchukwu</b></a><br><sub>&#64;Benjaminsoosay · 2 followers</sub></td>
 <td align="right"><b>550</b></td>
 <td align="right">436</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">63</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/anaximeno"><img src="https://avatars.githubusercontent.com/u/63073056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anaximeno"><b>Anaxímeno Brito</b></a><br><sub>&#64;anaximeno · 21 followers</sub></td>
-<td align="right"><b>523</b></td>
-<td align="right">425</td>
-<td align="right">68</td>
-<td align="right">8</td>
-<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -304,7 +304,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Andreia797"><img src="https://avatars.githubusercontent.com/u/112090817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andreia797"><b>Andreia Semedo</b></a><br><sub>&#64;Andreia797 · 442 followers</sub></td>
+<td><a href="https://github.com/Andreia797"><img src="https://avatars.githubusercontent.com/u/112090817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andreia797"><b>Andreia Semedo</b></a><br><sub>&#64;Andreia797 · 449 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">89</td>
 <td align="right">1</td>
@@ -331,7 +331,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/gabrielfilippe"><img src="https://avatars.githubusercontent.com/u/146259619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabrielfilippe"><b>Gabriel Filippe</b></a><br><sub>&#64;gabrielfilippe · 10 followers</sub></td>
+<td><a href="https://github.com/gabrielfilippe"><img src="https://avatars.githubusercontent.com/u/146259619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabrielfilippe"><b>Gabriel Filippe</b></a><br><sub>&#64;gabrielfilippe · 11 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">70</td>
 <td align="right">12</td>
@@ -664,7 +664,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/tinabyte"><img src="https://avatars.githubusercontent.com/u/96496840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinabyte"><b>Tina Chi</b></a><br><sub>&#64;tinabyte · 621 followers</sub></td>
+<td><a href="https://github.com/tinabyte"><img src="https://avatars.githubusercontent.com/u/96496840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinabyte"><b>Tina Chi</b></a><br><sub>&#64;tinabyte · 623 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">25</td>
 <td align="right">3</td>
@@ -1164,10 +1164,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 437 discovered developers (252 awaiting measurement).
+- **Measured:** 185 of 438 discovered developers (253 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 20 of 120 in round 1.
+- **Location discovery:** term 23 of 120 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -5,7 +5,7 @@
 "country": {"code":"CI","name":"Côte d'Ivoire","slug":"cote-d-ivoire"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":151,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":151,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOLQyRcg","name":"kali-ios","nameWithOwner":"finlandhl/kali-ios","url":"https://github.com/finlandhl/kali-ios","description":"Kali-ios brings the power and versatility of Kali Linux right at your fingertips. It allows users to access Kali in text mode through a terminal emulator from…","stars":490,"forks":90,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2024-02-11T04:52:27Z","pushedAt":"2024-07-03T23:19:39Z","archived":false,"owner":{"login":"finlandhl","name":"Finland L.","type":"User","url":"https://github.com/finlandhl","location":"Abidjan","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk2NTY4MzY1NQ==","name":"medium-textview","nameWithOwner":"angebagui/medium-textview","url":"https://github.com/angebagui/medium-textview","description":"Medium android application displays content with text, image, video etc in post detail. It can be a pain to do it with content came from CMS. So i decided to d…","stars":485,"forks":61,"primaryLanguage":"Java","license":null,"createdAt":"2016-08-14T19:50:35Z","pushedAt":"2016-10-06T15:30:03Z","archived":false,"owner":{"login":"angebagui","name":"Ange Bagui","type":"User","url":"https://github.com/angebagui","location":"Abidjan","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDORye0aw","name":"lucky-scripts","nameWithOwner":"mvnuel9/lucky-scripts","url":"https://github.com/mvnuel9/lucky-scripts","description":"Scripts de configuration et d'installation d'un environnement dev","stars":3,"forks":0,"primaryLanguage":"Shell","license":null,"createdAt":"2026-03-27T15:21:28Z","pushedAt":"2026-03-29T03:02:39Z","archived":false,"owner":{"login":"mvnuel9","name":"Luck-Emmanuel Koffi","type":"User","url":"https://github.com/mvnuel9","location":"Abidjan, Côte d'Ivoire","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOGxVMdA","name":"project_management","nameWithOwner":"new-devto-project-management/project_management","url":"https://github.com/new-devto-project-management/project_management","description":"How to create a software assistant project management .","stars":3,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2022-02-01T12:34:24Z","pushedAt":"2022-04-25T10:50:48Z","archived":false,"owner":{"login":"new-devto-project-management","name":"New team devs develop a new sotware project management .","type":"Organization","url":"https://github.com/new-devto-project-management","location":"Côte d'Ivoire","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "5475431b91614f07",
-"updatedAt": "2026-12-13T05:55:23.527Z",
+"contentHash": "f518859afeb45f48",
+"updatedAt": "2026-12-13T06:38:55.169Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T05:55:23.527Z"
+"generatedAt": "2026-12-13T06:38:55.169Z"
 }

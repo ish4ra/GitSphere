@@ -403,7 +403,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/franciscoBSalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franciscoBSalgueiro/en-croissant"><b>franciscoBSalgueiro/en-croissant</b></a><br><sub>The Ultimate Chess Toolkit</sub></td>
 <td align="right"><b>2,117</b></td>
-<td align="right">396</td>
+<td align="right">397</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -682,8 +682,8 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/joaotavora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaotavora/sly"><b>joaotavora/sly</b></a><br><sub>Sylvester the Cat&#39;s Common Lisp IDE</sub></td>
-<td align="right"><b>1,457</b></td>
-<td align="right">160</td>
+<td align="right"><b>1,458</b></td>
+<td align="right">161</td>
 <td>Common Lisp</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,358 stars; 150 attributed candidates are tracked.
-- 134 multi-repository owners are queued for expansion.
+- 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

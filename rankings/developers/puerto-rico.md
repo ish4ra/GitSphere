@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **579** | 05 Dec 2026 | <a href="../../data/developers/PR.json">JSON</a> |
+| 🟡 Provisional | **579** | 06 Dec 2026 | <a href="../../data/developers/PR.json">JSON</a> |
 
 </div>
 
@@ -177,220 +177,220 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/hackingbutlegal"><img src="https://avatars.githubusercontent.com/u/1427897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hackingbutlegal"><b>Jackie Singh</b></a><br><sub>&#64;hackingbutlegal</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">4</td>
-<td><sub>San Juan, PR</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/jgmdev"><img src="https://avatars.githubusercontent.com/u/1702572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgmdev"><b>Jefferson González</b></a><br><sub>&#64;jgmdev</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">72</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/dylanb"><img src="https://avatars.githubusercontent.com/u/79245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dylanb"><b>Dylan Barrell</b></a><br><sub>&#64;dylanb</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">52</td>
 <td><sub>Isabela, PR</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/m4nd31br0t"><img src="https://avatars.githubusercontent.com/u/6145862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m4nd31br0t"><b>m4nd31br0t</b></a><br><sub>&#64;m4nd31br0t</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">59</td>
 <td><sub>Dorado, Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/PaulCapestany"><img src="https://avatars.githubusercontent.com/u/458245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulCapestany"><b>Paul Capestany</b></a><br><sub>&#64;PaulCapestany</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">63</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/sodiray"><img src="https://avatars.githubusercontent.com/u/15269623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sodiray"><b>Ray Epps</b></a><br><sub>&#64;sodiray</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">0</td>
 <td><sub>Treasure Valley</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/bmouler"><img src="https://avatars.githubusercontent.com/u/2917428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmouler"><b>Bert Mouler</b></a><br><sub>&#64;bmouler</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">10</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Cuperino"><img src="https://avatars.githubusercontent.com/u/1840407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cuperino"><b>Javier O. Cordero Pérez</b></a><br><sub>&#64;Cuperino</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">114</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/LuisMontejo"><img src="https://avatars.githubusercontent.com/u/31960642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisMontejo"><b>Luis Montejo</b></a><br><sub>&#64;LuisMontejo</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">8</td>
 <td><sub>Mayaguez, Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/n6617x"><img src="https://avatars.githubusercontent.com/u/59186634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n6617x"><b>blk</b></a><br><sub>&#64;n6617x</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">4</td>
 <td><sub>Yabucoa, Puerto Rico, United States</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/FutoRicky"><img src="https://avatars.githubusercontent.com/u/7366284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FutoRicky"><b>Ricardo A. Mercado</b></a><br><sub>&#64;FutoRicky</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">47</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/bombillazo"><img src="https://avatars.githubusercontent.com/u/44002321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bombillazo"><b>Hector Ayala</b></a><br><sub>&#64;bombillazo</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">12</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Josep1992"><img src="https://avatars.githubusercontent.com/u/24502597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josep1992"><b>Josep López</b></a><br><sub>&#64;Josep1992</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">2</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/pedrocruzio"><img src="https://avatars.githubusercontent.com/u/25227327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrocruzio"><b>Pedro Cruz</b></a><br><sub>&#64;pedrocruzio</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">80</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/jamesxv7"><img src="https://avatars.githubusercontent.com/u/121668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesxv7"><b>Jaime Olmo</b></a><br><sub>&#64;jamesxv7</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">63</td>
 <td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/mattvv"><img src="https://avatars.githubusercontent.com/u/117194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattvv"><b>Matt Van</b></a><br><sub>&#64;mattvv</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">118</td>
 <td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/ooovenenoso"><img src="https://avatars.githubusercontent.com/u/120500656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ooovenenoso"><b>ooovenenoso</b></a><br><sub>&#64;ooovenenoso</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">79</td>
 <td><sub>PUERTO RICO</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/adamb"><img src="https://avatars.githubusercontent.com/u/4441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamb"><b>Adam Beguelin</b></a><br><sub>&#64;adamb</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">75</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/doqmeat"><img src="https://avatars.githubusercontent.com/u/144864106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doqmeat"><b>des</b></a><br><sub>&#64;doqmeat</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">11</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/juaniquillo"><img src="https://avatars.githubusercontent.com/u/93321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juaniquillo"><b>Victor Sanchez</b></a><br><sub>&#64;juaniquillo</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">28</td>
 <td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/samanthamjohn"><img src="https://avatars.githubusercontent.com/u/126436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samanthamjohn"><b>Samantha</b></a><br><sub>&#64;samanthamjohn</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">82</td>
 <td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Waasi"><img src="https://avatars.githubusercontent.com/u/3706198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Waasi"><b>Eric Santos</b></a><br><sub>&#64;Waasi</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">39</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Jaxelr"><img src="https://avatars.githubusercontent.com/u/5913008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jaxelr"><b>Jaxel Rojas Lopez</b></a><br><sub>&#64;Jaxelr</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">147</td>
 <td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Xavier308"><img src="https://avatars.githubusercontent.com/u/43318400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xavier308"><b>Xavier J. Cruz</b></a><br><sub>&#64;Xavier308</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">37</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/elving"><img src="https://avatars.githubusercontent.com/u/476733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elving"><b>Elving Rodríguez</b></a><br><sub>&#64;elving</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">28</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/emily883"><img src="https://avatars.githubusercontent.com/u/65208944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emily883"><b>toph</b></a><br><sub>&#64;emily883</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">10</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Wolfkid200444"><img src="https://avatars.githubusercontent.com/u/32025746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wolfkid200444"><b>Wolfie</b></a><br><sub>&#64;Wolfkid200444</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">159</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/timolson"><img src="https://avatars.githubusercontent.com/u/1697115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timolson"><b>Tim Olson</b></a><br><sub>&#64;timolson</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">17</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/LizzGarleb"><img src="https://avatars.githubusercontent.com/u/96942307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LizzGarleb"><b>Lizz García</b></a><br><sub>&#64;LizzGarleb</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">2</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/ChrisTorresLugo"><img src="https://avatars.githubusercontent.com/u/7763583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrisTorresLugo"><b>Christopher Torres-Lugo</b></a><br><sub>&#64;ChrisTorresLugo</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">6</td>
 <td><sub>Puerto RIco</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/oliuz"><img src="https://avatars.githubusercontent.com/u/5214293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oliuz"><b>Jose Rosado</b></a><br><sub>&#64;oliuz</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">187</td>
 <td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/wink"><img src="https://avatars.githubusercontent.com/u/5205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wink"><b>Micah Winkelspecht</b></a><br><sub>&#64;wink</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">0</td>
+<td><sub>San Juan, PR</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>

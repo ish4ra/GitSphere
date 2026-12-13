@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **153** | 23 Nov 2026 | <a href="../../data/contributors/HR.json">JSON</a> |
+| 🟡 Provisional | **153** | 24 Nov 2026 | <a href="../../data/contributors/HR.json">JSON</a> |
 
 </div>
 
@@ -35,11 +35,11 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/nibzard"><img src="https://avatars.githubusercontent.com/u/6250945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nibzard"><b>Nikola Balic</b></a><br><sub>&#64;nibzard · 315 followers</sub></td>
-<td align="right"><b>6,254</b></td>
-<td align="right">5,706</td>
-<td align="right">399</td>
-<td align="right">29</td>
-<td align="right">56</td>
+<td align="right"><b>6,413</b></td>
+<td align="right">5,919</td>
+<td align="right">354</td>
+<td align="right">26</td>
+<td align="right">47</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -250,7 +250,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/dpavlin"><img src="https://avatars.githubusercontent.com/u/15665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpavlin"><b>Dobrica Pavlinušić</b></a><br><sub>&#64;dpavlin · 165 followers</sub></td>
+<td><a href="https://github.com/dpavlin"><img src="https://avatars.githubusercontent.com/u/15665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpavlin"><b>Dobrica Pavlinušić</b></a><br><sub>&#64;dpavlin · 166 followers</sub></td>
 <td align="right"><b>735</b></td>
 <td align="right">673</td>
 <td align="right">24</td>
@@ -457,21 +457,21 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/Martinsos"><img src="https://avatars.githubusercontent.com/u/1536647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Martinsos"><b>Martin Šošić</b></a><br><sub>&#64;Martinsos · 405 followers</sub></td>
-<td align="right"><b>333</b></td>
-<td align="right">228</td>
-<td align="right">20</td>
-<td align="right">43</td>
-<td align="right">40</td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/flauc"><img src="https://avatars.githubusercontent.com/u/4489834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flauc"><b>Filip Lauc</b></a><br><sub>&#64;flauc · 89 followers</sub></td>
 <td align="right"><b>328</b></td>
 <td align="right">287</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">32</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/Martinsos"><img src="https://avatars.githubusercontent.com/u/1536647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Martinsos"><b>Martin Šošić</b></a><br><sub>&#64;Martinsos · 406 followers</sub></td>
+<td align="right"><b>319</b></td>
+<td align="right">209</td>
+<td align="right">24</td>
+<td align="right">44</td>
+<td align="right">40</td>
 </tr>
 <tr>
 <td align="right">51</td>

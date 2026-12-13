@@ -702,24 +702,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/ahusan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahusan/mullion"><b>ahusan/mullion</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/amambe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amambe/dhivehi-transliteration"><b>amambe/dhivehi-transliteration</b></a><br><sub>Thaana to Latin script transliteration for Dhivehi using fine-tuned Flan-T5 models.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/MvDevsUnion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MvDevsUnion/Good-and-Naughty"><b>MvDevsUnion/Good-and-Naughty</b></a><br><sub>a repo for devs to keep track of companies that are Good and Naughty</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Usagi5677.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Usagi5677/multi-scraper"><b>Usagi5677/multi-scraper</b></a><br><sub>scrapes files (jpg, png, gif, webm) from website</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3 stars; 149 attributed candidates are tracked.
 - 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

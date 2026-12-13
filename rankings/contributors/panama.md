@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **110** | 23 Nov 2026 | <a href="../../data/contributors/PA.json">JSON</a> |
+| 🟡 Provisional | **110** | 24 Nov 2026 | <a href="../../data/contributors/PA.json">JSON</a> |
 
 </div>
 
@@ -88,21 +88,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/alebeta06"><img src="https://avatars.githubusercontent.com/u/94909757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alebeta06"><b>Alejandro Betancourt</b></a><br><sub>&#64;alebeta06 · 352 followers</sub></td>
-<td align="right"><b>804</b></td>
-<td align="right">789</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/notSoEliel"><img src="https://avatars.githubusercontent.com/u/73372783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/notSoEliel"><b>Eliel García</b></a><br><sub>&#64;notSoEliel · 2 followers</sub></td>
 <td align="right"><b>788</b></td>
 <td align="right">518</td>
 <td align="right">128</td>
 <td align="right">3</td>
 <td align="right">132</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/alebeta06"><img src="https://avatars.githubusercontent.com/u/94909757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alebeta06"><b>Alejandro Betancourt</b></a><br><sub>&#64;alebeta06 · 352 followers</sub></td>
+<td align="right"><b>756</b></td>
+<td align="right">742</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Kenth06"><img src="https://avatars.githubusercontent.com/u/83135116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenth06"><b>Kenneth Rios</b></a><br><sub>&#64;Kenth06 · 63 followers</sub></td>
+<td><a href="https://github.com/Kenth06"><img src="https://avatars.githubusercontent.com/u/83135116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenth06"><b>Kenneth Rios</b></a><br><sub>&#64;Kenth06 · 62 followers</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">346</td>
 <td align="right">16</td>

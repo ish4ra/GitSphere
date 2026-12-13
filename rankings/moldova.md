@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/vmihailenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmihailenco/taskq"><b>vmihailenco/taskq</b></a><br><sub>Golang asynchronous task/job queue with Redis, SQS, IronMQ, and in-memory backends</sub></td>
-<td align="right"><b>1,342</b></td>
+<td align="right"><b>1,341</b></td>
 <td align="right">108</td>
 <td>Go</td>
 </tr>
@@ -339,7 +339,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/eblan"><b>face-hh/eblan</b></a><br><sub>A chatbot trained on Counter-Strike 2 game chat, plus the toxicity benchmark and training pipeline behind it.</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
@@ -667,59 +667,59 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/01e9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01e9/snake-game-opengl"><b>01e9/snake-game-opengl</b></a><br><sub>:snake: Snake game in OpenGL using GLFW</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">13</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/go-treemux-realworld-example-app"><b>uptrace/go-treemux-realworld-example-app</b></a></td>
 <td align="right"><b>68</b></td>
 <td align="right">12</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/go-realworld-example-app"><b>uptrace/go-realworld-example-app</b></a><br><sub>Exemplary real world application built with Go, Gin, and go-pg</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">11</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/egor-n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egor-n/gunnner"><b>egor-n/gunnner</b></a><br><sub>A handy Dribbble client for Android.</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/lawmaxxing"><b>face-hh/lawmaxxing</b></a><br><sub>A maps website, that reports you to the police if detected speeding. (self-hosted, calls a number of your choice, a mem…</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">3</td>
+<td>Svelte</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/Borutsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Borutsky/neumorphism-android"><b>Borutsky/neumorphism-android</b></a><br><sub>Neumorphic components for Android</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">11</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Aragas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aragas/Bannerlord.MBOptionScreen"><b>Aragas/Bannerlord.MBOptionScreen</b></a><br><sub>Mod Configuration Menu. A Module for easy Setting integration. Documentation available.</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">18</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/vfarafonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarafonov/idea-intent-sender-plugin"><b>vfarafonov/idea-intent-sender-plugin</b></a><br><sub>Idea/AndroidStudio plugin for common operation that typically performed via adb shell</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">4</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Smekalisty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smekalisty/JustWebRTC"><b>Smekalisty/JustWebRTC</b></a><br><sub>WebRTC without signaling server for Android</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">6</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/uptrace-python"><b>uptrace/uptrace-python</b></a><br><sub>OpenTelemetry Python distribution for Uptrace</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">6</td>
-<td>Python</td>
+<td><img src="https://github.com/vmihailenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmihailenco/goblog"><b>vmihailenco/goblog</b></a><br><sub>Simple blog written in Golang and Gorilla Toolkit</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 29 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 42 stars; 150 attributed candidates are tracked.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

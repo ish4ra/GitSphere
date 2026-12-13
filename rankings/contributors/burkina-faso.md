@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **162** | 23 Nov 2026 | <a href="../../data/contributors/BF.json">JSON</a> |
+| 🟡 Provisional | **162** | 24 Nov 2026 | <a href="../../data/contributors/BF.json">JSON</a> |
 
 </div>
 
@@ -35,10 +35,10 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Y4NN777"><b>Ragnang-Newende Yanis Axel DABO</b></a><br><sub>&#64;Y4NN777 · 124 followers</sub></td>
-<td align="right"><b>3,502</b></td>
-<td align="right">3,005</td>
-<td align="right">325</td>
-<td align="right">18</td>
+<td align="right"><b>3,254</b></td>
+<td align="right">2,787</td>
+<td align="right">315</td>
+<td align="right">15</td>
 <td align="right">85</td>
 </tr>
 <tr>
@@ -1150,7 +1150,7 @@
 </tr>
 <tr>
 <td align="right">126</td>
-<td><a href="https://github.com/adamako"><img src="https://avatars.githubusercontent.com/u/40002929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamako"><b>Adama KO</b></a><br><sub>&#64;adamako · 107 followers</sub></td>
+<td><a href="https://github.com/adamako"><img src="https://avatars.githubusercontent.com/u/40002929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamako"><b>Adama KO</b></a><br><sub>&#64;adamako · 106 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">8</td>
 <td align="right">0</td>

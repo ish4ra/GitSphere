@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **564** | 05 Dec 2026 | <a href="../../data/developers/NI.json">JSON</a> |
+| 🟡 Provisional | **564** | 06 Dec 2026 | <a href="../../data/developers/NI.json">JSON</a> |
 
 </div>
 

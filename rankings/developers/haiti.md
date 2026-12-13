@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **733** | 05 Dec 2026 | <a href="../../data/developers/HT.json">JSON</a> |
+| 🟡 Provisional | **733** | 06 Dec 2026 | <a href="../../data/developers/HT.json">JSON</a> |
 
 </div>
 
@@ -1528,17 +1528,17 @@
 </tr>
 <tr>
 <td align="right">216</td>
+<td><a href="https://github.com/pdawens78-a11y"><img src="https://avatars.githubusercontent.com/u/230029412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pdawens78-a11y"><b>DAWENS HOLTZMAN PIERRE</b></a><br><sub>&#64;pdawens78-a11y</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">19</td>
+<td><sub>Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">217</td>
 <td><a href="https://github.com/SadockTheodor"><img src="https://avatars.githubusercontent.com/u/36313127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SadockTheodor"><b>Sadock</b></a><br><sub>&#64;SadockTheodor</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">19</td>
 <td><sub>Port-au-prince, Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">217</td>
-<td><a href="https://github.com/pdawens78-a11y"><img src="https://avatars.githubusercontent.com/u/230029412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pdawens78-a11y"><b>DAWENS HOLTZMAN PIERRE</b></a><br><sub>&#64;pdawens78-a11y</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">18</td>
-<td><sub>Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">218</td>

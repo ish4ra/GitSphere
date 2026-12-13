@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **123** | 05 Dec 2026 | <a href="../../data/developers/GD.json">JSON</a> |
+| 🟡 Provisional | **123** | 06 Dec 2026 | <a href="../../data/developers/GD.json">JSON</a> |
 
 </div>
 
@@ -282,23 +282,23 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/Edixlk"><img src="https://avatars.githubusercontent.com/u/114295187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edixlk"><b>jsh.dev</b></a><br><sub>&#64;Edixlk</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">13</td>
-<td><sub>Grenada</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/RockimSaintBernard"><img src="https://avatars.githubusercontent.com/u/71096103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RockimSaintBernard"><b>Rockim St. Bernard</b></a><br><sub>&#64;RockimSaintBernard</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">31</td>
 <td><sub>Grenada, West Indies</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/trudygill"><img src="https://avatars.githubusercontent.com/u/71855491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trudygill"><b>Trudy Gill</b></a><br><sub>&#64;trudygill</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
+<td><sub>Grenada</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/Edixlk"><img src="https://avatars.githubusercontent.com/u/114295187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edixlk"><b>jsh.dev</b></a><br><sub>&#64;Edixlk</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">13</td>
 <td><sub>Grenada</sub></td>
 </tr>
 <tr>

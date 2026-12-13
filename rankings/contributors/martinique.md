@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **77** | 23 Nov 2026 | <a href="../../data/contributors/MQ.json">JSON</a> |
+| 🟡 Provisional | **77** | 24 Nov 2026 | <a href="../../data/contributors/MQ.json">JSON</a> |
 
 </div>
 
@@ -44,11 +44,11 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/diasjorge"><img src="https://avatars.githubusercontent.com/u/2731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diasjorge"><b>Jorge Dias</b></a><br><sub>&#64;diasjorge · 86 followers</sub></td>
-<td align="right"><b>1,359</b></td>
-<td align="right">810</td>
-<td align="right">339</td>
-<td align="right">31</td>
-<td align="right">172</td>
+<td align="right"><b>1,249</b></td>
+<td align="right">751</td>
+<td align="right">305</td>
+<td align="right">19</td>
+<td align="right">169</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -116,9 +116,9 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/vevedh"><img src="https://avatars.githubusercontent.com/u/1430389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vevedh"><b>Hervé de CHAVIGNY</b></a><br><sub>&#64;vevedh · 5 followers</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">205</td>
-<td align="right">3</td>
+<td align="right"><b>231</b></td>
+<td align="right">208</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>

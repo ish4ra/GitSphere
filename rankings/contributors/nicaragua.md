@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **128** | 23 Nov 2026 | <a href="../../data/contributors/NI.json">JSON</a> |
+| 🟡 Provisional | **128** | 24 Nov 2026 | <a href="../../data/contributors/NI.json">JSON</a> |
 
 </div>
 
@@ -314,9 +314,9 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Requenez-Diaz"><img src="https://avatars.githubusercontent.com/u/95236561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Requenez-Diaz"><b>Requenez</b></a><br><sub>&#64;Requenez-Diaz · 6 followers</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">150</td>
-<td align="right">29</td>
+<td align="right"><b>175</b></td>
+<td align="right">143</td>
+<td align="right">27</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -340,6 +340,15 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/Elliam-Sanchez510"><img src="https://avatars.githubusercontent.com/u/88247130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elliam-Sanchez510"><b>Elliam Sánchez</b></a><br><sub>&#64;Elliam-Sanchez510 · 12 followers</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">127</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/hbodan"><img src="https://avatars.githubusercontent.com/u/165869858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hbodan"><b>Harry Bodán</b></a><br><sub>&#64;hbodan · 4 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">89</td>
@@ -348,7 +357,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/johs7"><img src="https://avatars.githubusercontent.com/u/64975893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johs7"><b>Johan</b></a><br><sub>&#64;johs7 · 3 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">76</td>
@@ -357,7 +366,7 @@
 <td align="right">32</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/franccesco"><img src="https://avatars.githubusercontent.com/u/6962824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franccesco"><b>Franccesco Orozco</b></a><br><sub>&#64;franccesco · 52 followers</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">47</td>
@@ -366,7 +375,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/kenny1504"><img src="https://avatars.githubusercontent.com/u/54905634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenny1504"><b>Kenny Saenz</b></a><br><sub>&#64;kenny1504 · 2 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">113</td>
@@ -375,7 +384,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/moises717"><img src="https://avatars.githubusercontent.com/u/30334174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moises717"><b>Moisés Barillas</b></a><br><sub>&#64;moises717 · 4 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">118</td>
@@ -384,7 +393,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Cema2019"><img src="https://avatars.githubusercontent.com/u/53409854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cema2019"><b>Carlos M</b></a><br><sub>&#64;Cema2019 · 4 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">99</td>
@@ -393,7 +402,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/st3v3n030707"><img src="https://avatars.githubusercontent.com/u/204416766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/st3v3n030707"><b>Steven Alexander flores Obregon</b></a><br><sub>&#64;st3v3n030707 · 0 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">91</td>
@@ -402,7 +411,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Bymatt10"><img src="https://avatars.githubusercontent.com/u/47090567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bymatt10"><b>Matthew Reyes</b></a><br><sub>&#64;Bymatt10 · 4 followers</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">87</td>
@@ -411,7 +420,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/LRodriguez30"><img src="https://avatars.githubusercontent.com/u/160787464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LRodriguez30"><b>Lester Antonio Rodríguez Tenorio</b></a><br><sub>&#64;LRodriguez30 · 3 followers</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">87</td>
@@ -420,22 +429,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/r4yb3l"><img src="https://avatars.githubusercontent.com/u/108087778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r4yb3l"><b>Raybel Hernández</b></a><br><sub>&#64;r4yb3l · 2 followers</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">44</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/Elliam-Sanchez510"><img src="https://avatars.githubusercontent.com/u/88247130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elliam-Sanchez510"><b>Elliam Sánchez</b></a><br><sub>&#64;Elliam-Sanchez510 · 12 followers</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">94</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">47</td>

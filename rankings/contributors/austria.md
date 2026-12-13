@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **187** | 23 Nov 2026 | <a href="../../data/contributors/AT.json">JSON</a> |
+| 🟡 Provisional | **187** | 24 Nov 2026 | <a href="../../data/contributors/AT.json">JSON</a> |
 
 </div>
 
@@ -295,7 +295,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrousavy"><b>Marc Rousavy</b></a><br><sub>&#64;mrousavy · 5,330 followers</sub></td>
+<td><a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrousavy"><b>Marc Rousavy</b></a><br><sub>&#64;mrousavy · 5,334 followers</sub></td>
 <td align="right"><b>2,586</b></td>
 <td align="right">1,340</td>
 <td align="right">1,052</td>
@@ -574,15 +574,6 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/peacekeeper"><img src="https://avatars.githubusercontent.com/u/290941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peacekeeper"><b>Markus Sabadello</b></a><br><sub>&#64;peacekeeper · 414 followers</sub></td>
-<td align="right"><b>1,293</b></td>
-<td align="right">1,171</td>
-<td align="right">21</td>
-<td align="right">53</td>
-<td align="right">32</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/julianrubisch"><img src="https://avatars.githubusercontent.com/u/4352208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julianrubisch"><b>Julian Rubisch</b></a><br><sub>&#64;julianrubisch · 207 followers</sub></td>
 <td align="right"><b>1,274</b></td>
 <td align="right">1,038</td>
@@ -591,13 +582,22 @@
 <td align="right">48</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/ahirner"><img src="https://avatars.githubusercontent.com/u/6055037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahirner"><b>Alexander Hirner</b></a><br><sub>&#64;ahirner · 68 followers</sub></td>
 <td align="right"><b>1,255</b></td>
 <td align="right">1,043</td>
 <td align="right">170</td>
 <td align="right">4</td>
 <td align="right">29</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/peacekeeper"><img src="https://avatars.githubusercontent.com/u/290941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peacekeeper"><b>Markus Sabadello</b></a><br><sub>&#64;peacekeeper · 414 followers</sub></td>
+<td align="right"><b>1,237</b></td>
+<td align="right">1,116</td>
+<td align="right">21</td>
+<td align="right">56</td>
+<td align="right">32</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -637,12 +637,12 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/reitermarkus"><img src="https://avatars.githubusercontent.com/u/1309829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reitermarkus"><b>Markus Reiter</b></a><br><sub>&#64;reitermarkus · 364 followers</sub></td>
-<td align="right"><b>1,047</b></td>
-<td align="right">568</td>
-<td align="right">162</td>
-<td align="right">282</td>
-<td align="right">11</td>
+<td><a href="https://github.com/reitermarkus"><img src="https://avatars.githubusercontent.com/u/1309829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reitermarkus"><b>Markus Reiter</b></a><br><sub>&#64;reitermarkus · 366 followers</sub></td>
+<td align="right"><b>985</b></td>
+<td align="right">537</td>
+<td align="right">163</td>
+<td align="right">252</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -889,7 +889,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/mandrasch"><img src="https://avatars.githubusercontent.com/u/777278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandrasch"><b>Matthias Andrasch</b></a><br><sub>&#64;mandrasch · 106 followers</sub></td>
+<td><a href="https://github.com/mandrasch"><img src="https://avatars.githubusercontent.com/u/777278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandrasch"><b>Matthias Andrasch</b></a><br><sub>&#64;mandrasch · 107 followers</sub></td>
 <td align="right"><b>456</b></td>
 <td align="right">387</td>
 <td align="right">43</td>
@@ -1600,7 +1600,7 @@
 </tr>
 <tr>
 <td align="right">176</td>
-<td><a href="https://github.com/saadaouihaithem"><img src="https://avatars.githubusercontent.com/u/33669057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saadaouihaithem"><b>SAADAOUI HAYTHEM</b></a><br><sub>&#64;saadaouihaithem · 110 followers</sub></td>
+<td><a href="https://github.com/saadaouihaithem"><img src="https://avatars.githubusercontent.com/u/33669057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saadaouihaithem"><b>SAADAOUI HAYTHEM</b></a><br><sub>&#64;saadaouihaithem · 111 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1713,7 +1713,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 190 of 1,419 discovered developers (1,229 awaiting measurement).
+- **Measured:** 190 of 1,427 discovered developers (1,237 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 2.

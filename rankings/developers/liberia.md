@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **828** | 05 Dec 2026 | <a href="../../data/developers/LR.json">JSON</a> |
+| 🟡 Provisional | **828** | 06 Dec 2026 | <a href="../../data/developers/LR.json">JSON</a> |
 
 </div>
 
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack</sub></td>
 <td align="right"><b>155</b></td>
-<td align="right">898</td>
+<td align="right">899</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
@@ -1556,66 +1556,66 @@
 </tr>
 <tr>
 <td align="right">220</td>
+<td><a href="https://github.com/ashford232"><img src="https://avatars.githubusercontent.com/u/181299031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashford232"><b>Darlingstone Kyne</b></a><br><sub>&#64;ashford232</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">16</td>
+<td><sub>Monrovia Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">221</td>
 <td><a href="https://github.com/joshuadev-eng"><img src="https://avatars.githubusercontent.com/u/193023649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuadev-eng"><b>joshuarandolph</b></a><br><sub>&#64;joshuadev-eng</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>liberia</sub></td>
 </tr>
 <tr>
-<td align="right">221</td>
+<td align="right">222</td>
 <td><a href="https://github.com/KLEMATK"><img src="https://avatars.githubusercontent.com/u/188533556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KLEMATK"><b>Aaron Thompson King</b></a><br><sub>&#64;KLEMATK</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">222</td>
+<td align="right">223</td>
 <td><a href="https://github.com/varveemkamara-art"><img src="https://avatars.githubusercontent.com/u/229946938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/varveemkamara-art"><b>Varvee M. Kamara</b></a><br><sub>&#64;varveemkamara-art</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">16</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">223</td>
+<td align="right">224</td>
 <td><a href="https://github.com/Karam-0-Jasper"><img src="https://avatars.githubusercontent.com/u/241026211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karam-0-Jasper"><b>Karamba Zelany</b></a><br><sub>&#64;Karam-0-Jasper</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">224</td>
+<td align="right">225</td>
 <td><a href="https://github.com/Kengbo"><img src="https://avatars.githubusercontent.com/u/167618579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kengbo"><b>Kenn</b></a><br><sub>&#64;Kengbo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">225</td>
+<td align="right">226</td>
 <td><a href="https://github.com/kwesimarkss"><img src="https://avatars.githubusercontent.com/u/39706718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kwesimarkss"><b>MZ3u5</b></a><br><sub>&#64;kwesimarkss</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">226</td>
+<td align="right">227</td>
 <td><a href="https://github.com/prinstinegroupofcompanies"><img src="https://avatars.githubusercontent.com/u/288333795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prinstinegroupofcompanies"><b>Prinstine Group of Companies</b></a><br><sub>&#64;prinstinegroupofcompanies</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">227</td>
+<td align="right">228</td>
 <td><a href="https://github.com/Ashantiking"><img src="https://avatars.githubusercontent.com/u/59713084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ashantiking"><b>King-Liven Kwaku Acheampong</b></a><br><sub>&#64;Ashantiking</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">228</td>
-<td><a href="https://github.com/ashford232"><img src="https://avatars.githubusercontent.com/u/181299031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashford232"><b>Darlingstone Kyne</b></a><br><sub>&#64;ashford232</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">14</td>
-<td><sub>Monrovia Liberia</sub></td>
 </tr>
 <tr>
 <td align="right">229</td>

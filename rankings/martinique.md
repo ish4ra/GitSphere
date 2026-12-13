@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 12 Dec 2026 | <a href="../data/MQ.json">JSON</a> |
 
-> **Not yet re-verified.** 92 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 85 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -81,49 +81,49 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/anthonyrenard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anthonyrenard/infobam-fullstack-test"><b>anthonyrenard/infobam-fullstack-test</b></a></td>
+<td><img src="https://github.com/anthonyrenard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anthonyrenard/infobam-fullstack-test"><b>anthonyrenard/infobam-fullstack-test</b></a><br><sub>Vehicle showcase application built with Next.js. Build a responsive platform with clean code and team practices.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/jsrdescamps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsrdescamps/jfractal"><b>jsrdescamps/jfractal</b></a></td>
+<td><img src="https://github.com/jsrdescamps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsrdescamps/jfractal"><b>jsrdescamps/jfractal</b></a><br><sub>A small javascript library to generate 2D fractals using HTML5 canvas</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/Jb-Analytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jb-Analytics/snowflake-dbt-tpch-medallion"><b>Jb-Analytics/snowflake-dbt-tpch-medallion</b></a></td>
+<td><img src="https://github.com/Jb-Analytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jb-Analytics/snowflake-dbt-tpch-medallion"><b>Jb-Analytics/snowflake-dbt-tpch-medallion</b></a><br><sub>End-to-end dbt project on Snowflake using TPC-H data. Implementing Medallion Architecture (Bronze, Silver, Gold) with d…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/Klere-Pitak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klere-Pitak/www"><b>Klere-Pitak/www</b></a></td>
+<td><img src="https://github.com/Klere-Pitak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klere-Pitak/www"><b>Klere-Pitak/www</b></a><br><sub>Frise chronologique de la Martinique</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/LaTeamPrep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaTeamPrep/The_Warthog_ECU"><b>LaTeamPrep/The&#95;Warthog&#95;ECU</b></a></td>
+<td><img src="https://github.com/LaTeamPrep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaTeamPrep/The_Warthog_ECU"><b>LaTeamPrep/The&#95;Warthog&#95;ECU</b></a><br><sub>DIY after market ECU based on Speeduino &amp; TunerStudio compatible!</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/mattari97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattari97/space-tourism-astro"><b>mattari97/space-tourism-astro</b></a></td>
+<td><img src="https://github.com/mattari97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattari97/space-tourism-astro"><b>mattari97/space-tourism-astro</b></a><br><sub>Frontend Mentor Challenge &#124; Space tourism multi-page website &#124; Astro</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/ricard33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricard33/my_django_tweaks"><b>ricard33/my&#95;django&#95;tweaks</b></a></td>
+<td><img src="https://github.com/ricard33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricard33/my_django_tweaks"><b>ricard33/my&#95;django&#95;tweaks</b></a><br><sub>A collection of various tools used to improve django and django rest framework developments</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 119 attributed candidates are tracked.
-- 92 entries were carried over from the previous dataset and are pending revalidation.
+- 85 entries were carried over from the previous dataset and are pending revalidation.
 - 136 multi-repository owners are queued for expansion.
 - **Location discovery:** term 22 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

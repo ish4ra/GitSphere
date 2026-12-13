@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **720** | 05 Dec 2026 | <a href="../../data/developers/IS.json">JSON</a> |
+| 🟡 Provisional | **720** | 06 Dec 2026 | <a href="../../data/developers/IS.json">JSON</a> |
 
 </div>
 
@@ -205,17 +205,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/HaoZeke"><img src="https://avatars.githubusercontent.com/u/4336207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaoZeke"><b>Rohit Goswami</b></a><br><sub>&#64;HaoZeke</sub></td>
-<td align="right"><b>295</b></td>
-<td align="right">473</td>
-<td><sub>University of Iceland</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/Citrusjime"><img src="https://avatars.githubusercontent.com/u/273702874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Citrusjime"><b>Med &#124; Haji</b></a><br><sub>&#64;Citrusjime</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">1</td>
 <td><sub>Mainly Danganronpa Area &amp; Party Island</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/HaoZeke"><img src="https://avatars.githubusercontent.com/u/4336207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaoZeke"><b>Rohit Goswami</b></a><br><sub>&#64;HaoZeke</sub></td>
+<td align="right"><b>294</b></td>
+<td align="right">473</td>
+<td><sub>University of Iceland</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -634,7 +634,7 @@
 <td align="right">88</td>
 <td><a href="https://github.com/HermannBjorgvin"><img src="https://avatars.githubusercontent.com/u/5817854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HermannBjorgvin"><b>Hermann Björgvin</b></a><br><sub>&#64;HermannBjorgvin</sub></td>
 <td align="right"><b>115</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>
 <tr>
@@ -668,7 +668,7 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/GR0WLBITE"><img src="https://avatars.githubusercontent.com/u/185728358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GR0WLBITE"><b>＊✩&#42;˚ 𝑮𝑹𝑶𝑾𝑳! &lt;𝟑 .・° •</b></a><br><sub>&#64;GR0WLBITE</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">1</td>
 <td><sub>︴usually roleplaying at upper docks or party is…</sub></td>
 </tr>
@@ -4281,7 +4281,7 @@
 <td align="right">609</td>
 <td><a href="https://github.com/hutton85is"><img src="https://avatars.githubusercontent.com/u/11911288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hutton85is"><b>John Russell Hutton</b></a><br><sub>&#64;hutton85is</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Iceland</sub></td>
 </tr>
 <tr>

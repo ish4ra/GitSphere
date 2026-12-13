@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **116** | 23 Nov 2026 | <a href="../../data/contributors/LV.json">JSON</a> |
+| 🟡 Provisional | **116** | 24 Nov 2026 | <a href="../../data/contributors/LV.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>24 Nov 2025</b> to <b>24 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,11 +26,11 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/mbrock"><img src="https://avatars.githubusercontent.com/u/8154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbrock"><b>Mikael Brockman</b></a><br><sub>&#64;mbrock · 201 followers</sub></td>
-<td align="right"><b>6,731</b></td>
-<td align="right">6,654</td>
-<td align="right">36</td>
+<td align="right"><b>7,052</b></td>
+<td align="right">6,988</td>
+<td align="right">30</td>
 <td align="right">0</td>
-<td align="right">12</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -610,6 +610,15 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/oleg-andreyev"><img src="https://avatars.githubusercontent.com/u/1244112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oleg-andreyev"><b>Oleg Andreyev</b></a><br><sub>&#64;oleg-andreyev · 124 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">10</td>
+<td align="right">12</td>
+<td align="right">3</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/alish22"><img src="https://avatars.githubusercontent.com/u/68840804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alish22"><b>Alish Vankawala</b></a><br><sub>&#64;alish22 · 0 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">33</td>
@@ -618,7 +627,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/skazhy"><img src="https://avatars.githubusercontent.com/u/168427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skazhy"><b>Kārlis Lauva</b></a><br><sub>&#64;skazhy · 33 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">40</td>
@@ -627,7 +636,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Areulius"><img src="https://avatars.githubusercontent.com/u/89476725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Areulius"><b>Valdis Arelis</b></a><br><sub>&#64;Areulius · 0 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">38</td>
@@ -636,7 +645,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/aaronsebast"><img src="https://avatars.githubusercontent.com/u/187509663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaronsebast"><b>AARON SEBASTIAN</b></a><br><sub>&#64;aaronsebast · 0 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">34</td>
@@ -645,7 +654,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/RobzLegz"><img src="https://avatars.githubusercontent.com/u/62758448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobzLegz"><b>Robert</b></a><br><sub>&#64;RobzLegz · 68 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">32</td>
@@ -654,7 +663,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/dvarava"><img src="https://avatars.githubusercontent.com/u/123888672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvarava"><b>Daniel Varava</b></a><br><sub>&#64;dvarava · 0 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">31</td>
@@ -663,7 +672,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/neizek"><img src="https://avatars.githubusercontent.com/u/171429126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neizek"><b>P. Huhrjanskis</b></a><br><sub>&#64;neizek · 0 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">35</td>
@@ -672,7 +681,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Aesonnn"><img src="https://avatars.githubusercontent.com/u/116262780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aesonnn"><b>Maksims</b></a><br><sub>&#64;Aesonnn · 0 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">34</td>
@@ -681,22 +690,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/adrianskalvis"><img src="https://avatars.githubusercontent.com/u/215214536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianskalvis"><b>adrianskalvis</b></a><br><sub>&#64;adrianskalvis · 0 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">14</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/oleg-andreyev"><img src="https://avatars.githubusercontent.com/u/1244112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oleg-andreyev"><b>Oleg Andreyev</b></a><br><sub>&#64;oleg-andreyev · 124 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">4</td>
-<td align="right">6</td>
-<td align="right">3</td>
-<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -1074,7 +1074,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 660 discovered developers (493 awaiting measurement).
+- **Measured:** 167 of 661 discovered developers (494 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 136 in round 1.

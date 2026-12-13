@@ -331,395 +331,395 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/SublimeKnitr"><b>andrewheiss/SublimeKnitr</b></a><br><sub>Plugin that adds knitr Markdown and LaTeX support in Sublime Text 2 and 3</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">9</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/OmarShafie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmarShafie/hadith"><b>OmarShafie/hadith</b></a><br><sub>a search engine which provides Visual analysis of Hadith Isnad tree</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/nirzaf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nirzaf/merconiq"><b>nirzaf/merconiq</b></a><br><sub>Open-source .NET business management platform evolving from inventory and procurement into a modular ERP.</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">11</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Sakib1263.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sakib1263/NABNet"><b>Sakib1263/NABNet</b></a><br><sub>NABNet: A Nested Attention-guided BiConvLSTM Network for a robust prediction of Blood Pressure components from reconstr…</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">4</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/telsayed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telsayed/IR-in-Arabic"><b>telsayed/IR-in-Arabic</b></a></td>
 <td align="right"><b>49</b></td>
 <td align="right">21</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/malfp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malfp/tormalwarefp"><b>malfp/tormalwarefp</b></a><br><sub>Traffic analysis for Tor-based malware detection and classification</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/akhalil-qa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akhalil-qa/SecurityPlus"><b>akhalil-qa/SecurityPlus</b></a><br><sub>تجربتي مع اختبار CompTIA Security+</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/kattaliraees.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kattaliraees/flutter_esp32_ble_ota"><b>kattaliraees/flutter&#95;esp32&#95;ble&#95;ota</b></a><br><sub>ESP32 OTA via BLE Flutter App</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/elorm116.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elorm116/devsecops-pipeline"><b>elorm116/devsecops-pipeline</b></a></td>
 <td align="right"><b>38</b></td>
 <td align="right">26</td>
 <td>HCL</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/TarikKaanKoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TarikKaanKoc/Java-React-Bootcamp"><b>TarikKaanKoc/Java-React-Bootcamp</b></a><br><sub>Education from zero to advanced</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/vipyoung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vipyoung/kharita"><b>vipyoung/kharita</b></a><br><sub>Robust and online map inference from gps data</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/murka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/murka/outlinevpn-api"><b>murka/outlinevpn-api</b></a><br><sub>Nodejs Client package for Jigsaw-Code/outline-server</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Aliskhan7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aliskhan7/sphere"><b>Aliskhan7/sphere</b></a></td>
 <td align="right"><b>31</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/tanweerdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanweerdev/fat_ecto"><b>tanweerdev/fat&#95;ecto</b></a><br><sub>Query mechanism for Ecto</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">4</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/m2ncef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m2ncef/Streak"><b>m2ncef/Streak</b></a><br><sub>Movies/Shows streaming webapp 📺</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/alexeiabrahams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexeiabrahams/social_media_observatory"><b>alexeiabrahams/social&#95;media&#95;observatory</b></a><br><sub>Repository of companion code for the digital humanities textbook named &quot;Social Media Observatory&quot;</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/qaixerabbas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qaixerabbas/youtube-frame-capture"><b>qaixerabbas/youtube-frame-capture</b></a><br><sub>Python cli script to download YouTube video frames without downloading videos</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/NomanNasirMinhas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NomanNasirMinhas/Ringer"><b>NomanNasirMinhas/Ringer</b></a><br><sub>Static + live analysis of Windows kernel drivers: extract IOCTL codes and shared ring-buffer strings, then load the dri…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/saad749.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saad749/BeginCollectionItemCore"><b>saad749/BeginCollectionItemCore</b></a><br><sub>This Html Helper leverages the default model binder in ASP.NET MVC Core and higher to materialize viewmodel collection…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Sidra-Chain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sidra-Chain/SidraChain"><b>Sidra-Chain/SidraChain</b></a><br><sub>Sidra Chain is a revolutionary blockchain platform delivering innovative technical solutions for the next generation of…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/tuanrpt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuanrpt/MOST"><b>tuanrpt/MOST</b></a><br><sub>Multi-Source Domain Adaptation via Optimal Transport for Student-Teacher Learning - UAI 2021</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/mrpaziresh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrpaziresh/resume"><b>mrpaziresh/resume</b></a><br><sub>my resume</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/tvlpirb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tvlpirb/desktop-env"><b>tvlpirb/desktop-env</b></a><br><sub>My personal wayland configurations for my linux setup</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Mostafamabrok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mostafamabrok/satellitescraper"><b>Mostafamabrok/satellitescraper</b></a><br><sub>Easy to use python package for scraping high-resolution satellite images from apple maps.🌎</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/nandalailatul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nandalailatul/br"><b>nandalailatul/br</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/thouseef-hamza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thouseef-hamza/E-Commerce"><b>thouseef-hamza/E-Commerce</b></a><br><sub>Project Name Game Py .This is a website of games selling ,pc and its accessories</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/zhshah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhshah/Azure-FinOps-Automation-Deployment-Utility"><b>zhshah/Azure-FinOps-Automation-Deployment-Utility</b></a><br><sub>Azure FinOps deployment utility orchestrate end to end deployment of FinOps Hub with Fabric workspace creation and post…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">20</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/adeanggins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adeanggins/petroleum-production-engineering"><b>adeanggins/petroleum-production-engineering</b></a><br><sub>Repository to implement python approach inspired by Petroleum Production Engineering book</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/FrazHackz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FrazHackz/Network-Intrusion-Detection-System-Deep-Learning"><b>FrazHackz/Network-Intrusion-Detection-System-Deep-Learning</b></a><br><sub>Neural Network based Intrusion Detection System (NIDS) on Intrusion Detection Evaluation Dataset (CICIDS2017)</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/yhunlu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yhunlu/nextjs-react-tailwindcss"><b>yhunlu/nextjs-react-tailwindcss</b></a><br><sub>initial setup without typescript</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">11</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/melvinprince.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melvinprince/Web-Presence"><b>melvinprince/Web-Presence</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/meenujomi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meenujomi/Lead-Scoring-Case-Study"><b>meenujomi/Lead-Scoring-Case-Study</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">37</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Jiydam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jiydam/haystack-elasticsearch-raw-query"><b>Jiydam/haystack-elasticsearch-raw-query</b></a><br><sub>This python class allows you to use elasticsearch raw queries with django-haystack</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Sidra-TBI-FCO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sidra-TBI-FCO/ISPC"><b>Sidra-TBI-FCO/ISPC</b></a><br><sub>Code for the paper on the ICR immune signatures and prognostic significance pan-cancer (TCGA)</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Hassan-Ashfaq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hassan-Ashfaq/Web-Scraping-From-Daraz"><b>Hassan-Ashfaq/Web-Scraping-From-Daraz</b></a><br><sub>In this project, I implemented a Web scraper that extracts product data from Daraz based on User Input. The web Scraper…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/muhammadqazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muhammadqazi/Hidden-Eye"><b>muhammadqazi/Hidden-Eye</b></a><br><sub>Hidden Eye is an all in one tool that can be used to perform a variety of online attacks on user accounts. It’s well lo…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Gubbu77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gubbu77/Expense-Tracker-Django"><b>Gubbu77/Expense-Tracker-Django</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/tariksalih412.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tariksalih412/st2110-learning-lab"><b>tariksalih412/st2110-learning-lab</b></a><br><sub>smpte-st2110 broadcast-engineering ip-media ptp nmos networking video audio simulation learning</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/brainconnect93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brainconnect93/TODO-List"><b>brainconnect93/TODO-List</b></a><br><sub>This project is a web application that enables users to add, edit and remove tasks they intend to perform. Built with J…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/YaqoobAnsari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YaqoobAnsari/GeoCrack-A-High-Resolution-Dataset-of-Fracture-Edges-in-Geological-Outcrops"><b>YaqoobAnsari/GeoCrack-A-High-Resolution-Dataset-of-Fracture-Edges-in-Geological-Outcrops</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Moein-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moein-dev/dio_flow"><b>Moein-dev/dio&#95;flow</b></a><br><sub>A powerful Flutter package that enhances Dio HTTP client with built-in support for caching, authentication, pagination,…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/MaktApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaktApp/Fatora-laravel"><b>MaktApp/Fatora-laravel</b></a><br><sub>integrate your laravel website with fatora payment gateway, for more details please check Fatora.io</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/AndrewEdward37.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewEdward37/Twitter_API_V2_Tutorial"><b>AndrewEdward37/Twitter&#95;API&#95;V2&#95;Tutorial</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/yifan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yifan/fstaligner"><b>yifan/fstaligner</b></a><br><sub>Text Alignment with openFst</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Aymen311.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aymen311/AI-DAY-WORKSHOP-NLP-TRANSFORMERS"><b>Aymen311/AI-DAY-WORKSHOP-NLP-TRANSFORMERS</b></a><br><sub>In this workshop we will be exploring NLP state of the art transformers, with SOTA models like T5 and BERT, then build…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/EshbanTheLearner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EshbanTheLearner/Certifications"><b>EshbanTheLearner/Certifications</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/0xrick-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xrick-dev/sentinelExtractor"><b>0xrick-dev/sentinelExtractor</b></a><br><sub>Sentinel Extractor is a Backup and Restore collection of scripts that can work standalone, deployed as a Function App o…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/osamadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osamadev/ESG-multimodal-GPT"><b>osamadev/ESG-multimodal-GPT</b></a><br><sub>ESG Multimodal GPT</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/abdallah-azzouni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdallah-azzouni/DoneJar"><b>abdallah-azzouni/DoneJar</b></a><br><sub>A visual task management application with a playful, paper-inspired design.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/chetan-kmr-0607.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chetan-kmr-0607/SimpleNetTracker"><b>chetan-kmr-0607/SimpleNetTracker</b></a><br><sub>SimpleNetTracker is a lightweight Swift library that tracks all API requests made via URLSession. No setup needed. View…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/hdaw1905.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hdaw1905/Qatari-License-Plate-Detection-with-YOLOv8"><b>hdaw1905/Qatari-License-Plate-Detection-with-YOLOv8</b></a><br><sub>This project implements a custom object detection model to detect Qatari license plates using YOLOv8. It leverages the…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/lioncarnes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lioncarnes/Akakce.com"><b>lioncarnes/Akakce.com</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/hassanannajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hassanannajjar/common_ui_toolkit"><b>hassanannajjar/common&#95;ui&#95;toolkit</b></a><br><sub>Common UI toolkit is a Flutter UI package that allows you to create stunning multi-brand cross-platform mobile applicat…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ashhadulislam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ashhadulislam/augmentdatalib_reg_source"><b>ashhadulislam/augmentdatalib&#95;reg&#95;source</b></a><br><sub>Oversampling for regression data</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/coderameen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderameen/DSA-Workshops"><b>coderameen/DSA-Workshops</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/muratyaman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muratyaman/holland-codes-personality-test-api"><b>muratyaman/holland-codes-personality-test-api</b></a><br><sub>Holland Codes Personality Test HTTP API using Node.js, Express.js and Knex.js</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/gmikros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmikros/katharevousa-nlp-tooling"><b>gmikros/katharevousa-nlp-tooling</b></a><br><sub>Reproducible Universal-Dependencies pipeline and XLM-R parser for Katharevousa Greek. Paper: arXiv:2605.22978.</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>

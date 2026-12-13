@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GD.json">JSON</a> |
 
-> **Not yet re-verified.** 58 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 55 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -256,7 +256,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/read-gd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/read-gd/read.gd"><b>read-gd/read.gd</b></a></td>
+<td><img src="https://github.com/read-gd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/read-gd/read.gd"><b>read-gd/read.gd</b></a><br><sub>A digital book publishing platform</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
@@ -270,7 +270,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/XeroWolf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XeroWolf/Godot-NDI-CSharp"><b>XeroWolf/Godot-NDI-CSharp</b></a></td>
+<td><img src="https://github.com/XeroWolf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XeroWolf/Godot-NDI-CSharp"><b>XeroWolf/Godot-NDI-CSharp</b></a><br><sub>Using NDI in Godot C#</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C#</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 116 attributed candidates are tracked.
-- 58 entries were carried over from the previous dataset and are pending revalidation.
+- 55 entries were carried over from the previous dataset and are pending revalidation.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 15 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

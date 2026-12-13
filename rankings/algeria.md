@@ -275,24 +275,24 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/syvixor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syvixor/skills-icons"><b>syvixor/skills-icons</b></a><br><sub>showcase skills in projects or profiles effortlessly.</sub></td>
+<td align="right"><b>288</b></td>
+<td align="right">44</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/nferhat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nferhat/fht-compositor"><b>nferhat/fht-compositor</b></a><br><sub>A dynamic tiling Wayland compositor.</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">16</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/ayadseghairi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayadseghairi/tornet"><b>ayadseghairi/tornet</b></a><br><sub>TorNet is a Python package that automates IP address changes using Tor. It is a top tool for securing your networks by…</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">44</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/syvixor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syvixor/skills-icons"><b>syvixor/skills-icons</b></a><br><sub>showcase skills in projects or profiles effortlessly.</sub></td>
-<td align="right"><b>286</b></td>
-<td align="right">43</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **443** | 05 Dec 2026 | <a href="../../data/developers/KP.json">JSON</a> |
+| 🟡 Provisional | **443** | 06 Dec 2026 | <a href="../../data/developers/KP.json">JSON</a> |
 
 </div>
 
@@ -212,17 +212,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/manlycracker65"><img src="https://avatars.githubusercontent.com/u/103338779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manlycracker65"><b>manlycracker65</b></a><br><sub>&#64;manlycracker65</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">68</td>
-<td><sub>Pyongyang, North Korea</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/AC-Unicorn"><img src="https://avatars.githubusercontent.com/u/10699892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AC-Unicorn"><b>Kim jong-un</b></a><br><sub>&#64;AC-Unicorn</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td><sub>North Korea</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/manlycracker65"><img src="https://avatars.githubusercontent.com/u/103338779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manlycracker65"><b>manlycracker65</b></a><br><sub>&#64;manlycracker65</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">68</td>
+<td><sub>Pyongyang, North Korea</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -1297,56 +1297,56 @@
 </tr>
 <tr>
 <td align="right">183</td>
+<td><a href="https://github.com/Oliver-Lee67"><img src="https://avatars.githubusercontent.com/u/106899194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oliver-Lee67"><b>Oliver</b></a><br><sub>&#64;Oliver-Lee67</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">7</td>
+<td><sub>North Korea</sub></td>
+</tr>
+<tr>
+<td align="right">184</td>
 <td><a href="https://github.com/trevor-420"><img src="https://avatars.githubusercontent.com/u/66349296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trevor-420"><b>trevor-420</b></a><br><sub>&#64;trevor-420</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Pyongyang, North Korea</sub></td>
 </tr>
 <tr>
-<td align="right">184</td>
+<td align="right">185</td>
 <td><a href="https://github.com/94q"><img src="https://avatars.githubusercontent.com/u/80714938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/94q"><b>94q</b></a><br><sub>&#64;94q</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>North Korea</sub></td>
 </tr>
 <tr>
-<td align="right">185</td>
+<td align="right">186</td>
 <td><a href="https://github.com/Ajattomasta-Unesta"><img src="https://avatars.githubusercontent.com/u/71595428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ajattomasta-Unesta"><b>lacrimosaV14</b></a><br><sub>&#64;Ajattomasta-Unesta</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Myohyang Mountain, North Korea</sub></td>
 </tr>
 <tr>
-<td align="right">186</td>
+<td align="right">187</td>
 <td><a href="https://github.com/FRBraatz"><img src="https://avatars.githubusercontent.com/u/31749590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FRBraatz"><b>Frederick Braatz</b></a><br><sub>&#64;FRBraatz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Pyongyang, Democratic People&#39;s Republic of Korea</sub></td>
 </tr>
 <tr>
-<td align="right">187</td>
+<td align="right">188</td>
 <td><a href="https://github.com/itruvian-guy"><img src="https://avatars.githubusercontent.com/u/138905520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itruvian-guy"><b>youcancallmegaas</b></a><br><sub>&#64;itruvian-guy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>North Korea</sub></td>
 </tr>
 <tr>
-<td align="right">188</td>
+<td align="right">189</td>
 <td><a href="https://github.com/Koalaity"><img src="https://avatars.githubusercontent.com/u/47805044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koalaity"><b>Koalaity</b></a><br><sub>&#64;Koalaity</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Pyongyang, DPRK</sub></td>
 </tr>
 <tr>
-<td align="right">189</td>
-<td><a href="https://github.com/lietcoin"><img src="https://avatars.githubusercontent.com/u/109925821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lietcoin"><b>ltecoin</b></a><br><sub>&#64;lietcoin</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>North Korea</sub></td>
-</tr>
-<tr>
 <td align="right">190</td>
-<td><a href="https://github.com/Oliver-Lee67"><img src="https://avatars.githubusercontent.com/u/106899194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oliver-Lee67"><b>Oliver</b></a><br><sub>&#64;Oliver-Lee67</sub></td>
+<td><a href="https://github.com/lietcoin"><img src="https://avatars.githubusercontent.com/u/109925821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lietcoin"><b>ltecoin</b></a><br><sub>&#64;lietcoin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>North Korea</sub></td>

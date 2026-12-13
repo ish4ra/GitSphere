@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **134** | 23 Nov 2026 | <a href="../../data/contributors/BT.json">JSON</a> |
+| 🟡 Provisional | **134** | 24 Nov 2026 | <a href="../../data/contributors/BT.json">JSON</a> |
 
 </div>
 
@@ -35,11 +35,11 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/Kzoeps"><img src="https://avatars.githubusercontent.com/u/36099147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kzoeps"><b>Karma Zoepa Yoezer</b></a><br><sub>&#64;Kzoeps · 31 followers</sub></td>
-<td align="right"><b>3,376</b></td>
-<td align="right">2,685</td>
-<td align="right">567</td>
-<td align="right">65</td>
-<td align="right">42</td>
+<td align="right"><b>3,675</b></td>
+<td align="right">2,935</td>
+<td align="right">611</td>
+<td align="right">69</td>
+<td align="right">43</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -53,11 +53,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/yesheytenzin"><img src="https://avatars.githubusercontent.com/u/133156653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesheytenzin"><b>Yeshey Tenzin</b></a><br><sub>&#64;yesheytenzin · 20 followers</sub></td>
-<td align="right"><b>1,266</b></td>
-<td align="right">1,142</td>
+<td align="right"><b>1,281</b></td>
+<td align="right">1,151</td>
 <td align="right">19</td>
 <td align="right">0</td>
-<td align="right">43</td>
+<td align="right">46</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -178,7 +178,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/JigmeZ"><img src="https://avatars.githubusercontent.com/u/175584446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JigmeZ"><b>JigmeZ</b></a><br><sub>&#64;JigmeZ · 0 followers</sub></td>
+<td><a href="https://github.com/JigmeZ"><img src="https://avatars.githubusercontent.com/u/175584446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JigmeZ"><b>JigmeZ</b></a><br><sub>&#64;JigmeZ · 1 followers</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">124</td>
 <td align="right">17</td>
@@ -1236,7 +1236,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 186 of 632 discovered developers (446 awaiting measurement).
+- **Measured:** 186 of 765 discovered developers (579 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 17 of 38 in round 1.

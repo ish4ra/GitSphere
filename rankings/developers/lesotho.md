@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **564** | 05 Dec 2026 | <a href="../../data/developers/LS.json">JSON</a> |
+| 🟡 Provisional | **564** | 06 Dec 2026 | <a href="../../data/developers/LS.json">JSON</a> |
 
 </div>
 
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/khauta"><img src="https://avatars.githubusercontent.com/u/32849264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khauta"><b>Khauta Maliehe</b></a><br><sub>&#64;khauta</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">971</td>
+<td align="right"><b>43</b></td>
+<td align="right">973</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>

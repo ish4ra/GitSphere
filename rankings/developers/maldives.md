@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **883** | 05 Dec 2026 | <a href="../../data/developers/MV.json">JSON</a> |
+| 🟡 Provisional | **883** | 06 Dec 2026 | <a href="../../data/developers/MV.json">JSON</a> |
 
 </div>
 
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/Adamwaheed"><img src="https://avatars.githubusercontent.com/u/677368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adamwaheed"><b>Adam</b></a><br><sub>&#64;Adamwaheed</sub></td>
 <td align="right"><b>44</b></td>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -529,7 +529,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/ashrafmajdee"><img src="https://avatars.githubusercontent.com/u/3441250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashrafmajdee"><b>Ashraf</b></a><br><sub>&#64;ashrafmajdee</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">443</td>
+<td align="right">444</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -856,86 +856,86 @@
 </tr>
 <tr>
 <td align="right">120</td>
+<td><a href="https://github.com/samynmhd"><img src="https://avatars.githubusercontent.com/u/13913227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samynmhd"><b>Mohamed Sameen Firaq</b></a><br><sub>&#64;samynmhd</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">6</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">121</td>
 <td><a href="https://github.com/Husainshafiu"><img src="https://avatars.githubusercontent.com/u/36979030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Husainshafiu"><b>Shafiu</b></a><br><sub>&#64;Husainshafiu</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">121</td>
+<td align="right">122</td>
 <td><a href="https://github.com/ismathz"><img src="https://avatars.githubusercontent.com/u/34836778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismathz"><b>Ismath</b></a><br><sub>&#64;ismathz</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><a href="https://github.com/crockalet"><img src="https://avatars.githubusercontent.com/u/60240500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crockalet"><b>crockalet</b></a><br><sub>&#64;crockalet</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">30</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">124</td>
 <td><a href="https://github.com/nahil1"><img src="https://avatars.githubusercontent.com/u/15139156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nahil1"><b>Nahil</b></a><br><sub>&#64;nahil1</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">27</td>
 <td><sub>Male&#39;, Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><a href="https://github.com/adhhamofficial"><img src="https://avatars.githubusercontent.com/u/32795085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adhhamofficial"><b>adhham</b></a><br><sub>&#64;adhhamofficial</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">24</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">126</td>
 <td><a href="https://github.com/shamoonis"><img src="https://avatars.githubusercontent.com/u/12333544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shamoonis"><b>Sammu Mufeed</b></a><br><sub>&#64;shamoonis</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">21</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">127</td>
 <td><a href="https://github.com/mushfau"><img src="https://avatars.githubusercontent.com/u/14769830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mushfau"><b>mushfau saeed</b></a><br><sub>&#64;mushfau</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">18</td>
 <td><sub>Addu, Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">128</td>
 <td><a href="https://github.com/icernn03"><img src="https://avatars.githubusercontent.com/u/16167236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icernn03"><b>Mohamed Isaan</b></a><br><sub>&#64;icernn03</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">14</td>
 <td><sub>Male,Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><a href="https://github.com/ihshareef"><img src="https://avatars.githubusercontent.com/u/7621646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ihshareef"><b>Ibrahim Shareef</b></a><br><sub>&#64;ihshareef</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">14</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/lairafreiberger"><img src="https://avatars.githubusercontent.com/u/127347225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lairafreiberger"><b>Laira Gabriela</b></a><br><sub>&#64;lairafreiberger</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">10</td>
 <td><sub>Maldivas</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><a href="https://github.com/n4t5ru"><img src="https://avatars.githubusercontent.com/u/87759334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n4t5ru"><b>n4t5u</b></a><br><sub>&#64;n4t5ru</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
-<td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/samynmhd"><img src="https://avatars.githubusercontent.com/u/13913227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samynmhd"><b>Mohamed Sameen Firaq</b></a><br><sub>&#64;samynmhd</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">6</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

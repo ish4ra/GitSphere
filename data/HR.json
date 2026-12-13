@@ -5,7 +5,7 @@
 "country": {"code":"HR","name":"Croatia","slug":"croatia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":759,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":145,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":145,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":759,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":143,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":145,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNzU2MTEwMg==","name":"maltrail","nameWithOwner":"stamparm/maltrail","url":"https://github.com/stamparm/maltrail","description":"Malicious traffic detection system","stars":8689,"forks":1276,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2014-12-04T21:33:46Z","pushedAt":"2026-12-13T01:50:40Z","archived":false,"owner":{"login":"stamparm","name":"Miroslav Stampar","type":"User","url":"https://github.com/stamparm","location":"Croatia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOJDk6Gw","name":"project_3D_developer_portfolio","nameWithOwner":"adrianhajdin/project_3D_developer_portfolio","url":"https://github.com/adrianhajdin/project_3D_developer_portfolio","description":"The most impressive websites in the world use 3D graphics and animations to bring their content to life. Learn how to build your own ThreeJS 3D Developer Portf…","stars":7144,"forks":1692,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-02-28T15:07:11Z","pushedAt":"2024-10-29T09:21:29Z","archived":false,"owner":{"login":"adrianhajdin","name":"Adrian Hajdin - JS Mastery","type":"User","url":"https://github.com/adrianhajdin","location":"Croatia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOMDG3fg","name":"podcastr","nameWithOwner":"adrianhajdin/podcastr","url":"https://github.com/adrianhajdin/podcastr","description":null,"stars":775,"forks":150,"primaryLanguage":"TypeScript","license":null,"createdAt":"2024-05-31T10:30:32Z","pushedAt":"2024-06-01T19:33:24Z","archived":false,"owner":{"login":"adrianhajdin","name":"Adrian Hajdin - JS Mastery","type":"User","url":"https://github.com/adrianhajdin","location":"Croatia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNjUwNDc5MDc=","name":"identYwaf","nameWithOwner":"stamparm/identYwaf","url":"https://github.com/stamparm/identYwaf","description":"Blind WAF identification tool","stars":759,"forks":128,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2019-01-10T11:27:58Z","pushedAt":"2026-09-10T15:25:45Z","archived":false,"owner":{"login":"stamparm","name":"Miroslav Stampar","type":"User","url":"https://github.com/stamparm","location":"Croatia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"}
 ],
-"contentHash": "249ce0c51926e095",
-"updatedAt": "2026-12-13T05:55:23.527Z",
+"contentHash": "7fcdc589f4d82c3c",
+"updatedAt": "2026-12-13T06:38:55.169Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T05:55:23.527Z"
+"generatedAt": "2026-12-13T06:38:55.169Z"
 }

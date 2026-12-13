@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **290** | 05 Dec 2026 | <a href="../../data/developers/KY.json">JSON</a> |
+| 🟡 Provisional | **290** | 06 Dec 2026 | <a href="../../data/developers/KY.json">JSON</a> |
 
 </div>
 

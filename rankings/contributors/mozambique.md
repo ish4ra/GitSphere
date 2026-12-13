@@ -233,9 +233,9 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmahota"><b>Guimaraes Mahota Jr.</b></a><br><sub>&#64;gmahota · 316 followers</sub></td>
-<td align="right"><b>230</b></td>
-<td align="right">166</td>
-<td align="right">47</td>
+<td align="right"><b>244</b></td>
+<td align="right">177</td>
+<td align="right">50</td>
 <td align="right">9</td>
 <td align="right">1</td>
 </tr>

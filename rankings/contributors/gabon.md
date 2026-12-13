@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **109** | 23 Nov 2026 | <a href="../../data/contributors/GA.json">JSON</a> |
+| 🟡 Provisional | **109** | 24 Nov 2026 | <a href="../../data/contributors/GA.json">JSON</a> |
 
 </div>
 
@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/Kedesh11"><img src="https://avatars.githubusercontent.com/u/212231192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kedesh11"><b>Sevan Kedesh IKISSA PENDY</b></a><br><sub>&#64;Kedesh11 · 0 followers</sub></td>
+<td><a href="https://github.com/Kedesh11"><img src="https://avatars.githubusercontent.com/u/212231192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kedesh11"><b>Sevan Kedesh IKISSA PENDY</b></a><br><sub>&#64;Kedesh11 · 1 followers</sub></td>
 <td align="right"><b>460</b></td>
 <td align="right">347</td>
 <td align="right">109</td>
@@ -719,7 +719,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/El-GeorgesW"><img src="https://avatars.githubusercontent.com/u/35881726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/El-GeorgesW"><b>El Georges William</b></a><br><sub>&#64;El-GeorgesW · 33 followers</sub></td>
-<td align="right"><b>10</b></td>
+<td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -925,7 +925,7 @@
 </tr>
 <tr>
 <td align="right">101</td>
-<td><a href="https://github.com/davcode92"><img src="https://avatars.githubusercontent.com/u/146979485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davcode92"><b>Davy Methe Nzeng</b></a><br><sub>&#64;davcode92 · 109 followers</sub></td>
+<td><a href="https://github.com/davcode92"><img src="https://avatars.githubusercontent.com/u/146979485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davcode92"><b>Davy Methe Nzeng</b></a><br><sub>&#64;davcode92 · 108 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **174** | 23 Nov 2026 | <a href="../../data/contributors/FI.json">JSON</a> |
+| 🟡 Provisional | **174** | 24 Nov 2026 | <a href="../../data/contributors/FI.json">JSON</a> |
 
 </div>
 
@@ -98,11 +98,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/rollecode"><img src="https://avatars.githubusercontent.com/u/1534150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rollecode"><b>Rolle Laukkarinen</b></a><br><sub>&#64;rollecode · 350 followers</sub></td>
-<td align="right"><b>6,251</b></td>
-<td align="right">5,948</td>
-<td align="right">183</td>
+<td align="right"><b>6,495</b></td>
+<td align="right">6,198</td>
+<td align="right">185</td>
 <td align="right">0</td>
-<td align="right">40</td>
+<td align="right">37</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -187,7 +187,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/jku"><img src="https://avatars.githubusercontent.com/u/31889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jku"><b>Jussi Kukkonen</b></a><br><sub>&#64;jku · 111 followers</sub></td>
+<td><a href="https://github.com/jku"><img src="https://avatars.githubusercontent.com/u/31889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jku"><b>Jussi Kukkonen</b></a><br><sub>&#64;jku · 112 followers</sub></td>
 <td align="right"><b>2,864</b></td>
 <td align="right">994</td>
 <td align="right">245</td>
@@ -349,15 +349,6 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/mstahv"><img src="https://avatars.githubusercontent.com/u/1478052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mstahv"><b>Matti Tahvonen</b></a><br><sub>&#64;mstahv · 632 followers</sub></td>
-<td align="right"><b>1,530</b></td>
-<td align="right">1,304</td>
-<td align="right">87</td>
-<td align="right">50</td>
-<td align="right">64</td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/tatupesonen"><img src="https://avatars.githubusercontent.com/u/7150217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatupesonen"><b>Tatu Pesonen</b></a><br><sub>&#64;tatupesonen · 109 followers</sub></td>
 <td align="right"><b>1,503</b></td>
 <td align="right">1,471</td>
@@ -366,7 +357,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/rambo"><img src="https://avatars.githubusercontent.com/u/33137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rambo"><b>Eero af Heurlin</b></a><br><sub>&#64;rambo · 109 followers</sub></td>
 <td align="right"><b>1,495</b></td>
 <td align="right">1,233</td>
@@ -375,13 +366,22 @@
 <td align="right">23</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/AriPerkkio"><img src="https://avatars.githubusercontent.com/u/14806298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AriPerkkio"><b>Ari Perkkiö</b></a><br><sub>&#64;AriPerkkio · 259 followers</sub></td>
 <td align="right"><b>1,488</b></td>
 <td align="right">570</td>
 <td align="right">361</td>
 <td align="right">462</td>
 <td align="right">60</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/mstahv"><img src="https://avatars.githubusercontent.com/u/1478052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mstahv"><b>Matti Tahvonen</b></a><br><sub>&#64;mstahv · 632 followers</sub></td>
+<td align="right"><b>1,485</b></td>
+<td align="right">1,273</td>
+<td align="right">79</td>
+<td align="right">48</td>
+<td align="right">58</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -1070,8 +1070,8 @@
 <tr>
 <td align="right">117</td>
 <td><a href="https://github.com/staltz"><img src="https://avatars.githubusercontent.com/u/90512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/staltz"><b>André Staltz</b></a><br><sub>&#64;staltz · 6,025 followers</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">135</td>
+<td align="right"><b>192</b></td>
+<td align="right">137</td>
 <td align="right">46</td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -1596,7 +1596,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 177 of 1,332 discovered developers (1,155 awaiting measurement).
+- **Measured:** 177 of 1,339 discovered developers (1,162 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 176 in round 1.

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **162** | 23 Nov 2026 | <a href="../../data/contributors/IE.json">JSON</a> |
+| 🟡 Provisional | **162** | 24 Nov 2026 | <a href="../../data/contributors/IE.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/v0l"><img src="https://avatars.githubusercontent.com/u/1172179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v0l"><b>Kieran</b></a><br><sub>&#64;v0l · 229 followers</sub></td>
+<td><a href="https://github.com/v0l"><img src="https://avatars.githubusercontent.com/u/1172179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v0l"><b>Kieran</b></a><br><sub>&#64;v0l · 230 followers</sub></td>
 <td align="right"><b>13,292</b></td>
 <td align="right">12,227</td>
 <td align="right">361</td>
@@ -736,7 +736,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/damienmaguire"><img src="https://avatars.githubusercontent.com/u/9742117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damienmaguire"><b>Damien Maguire</b></a><br><sub>&#64;damienmaguire · 1,105 followers</sub></td>
+<td><a href="https://github.com/damienmaguire"><img src="https://avatars.githubusercontent.com/u/9742117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damienmaguire"><b>Damien Maguire</b></a><br><sub>&#64;damienmaguire · 1,107 followers</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">224</td>
 <td align="right">36</td>
@@ -763,15 +763,6 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/skooter500"><img src="https://avatars.githubusercontent.com/u/1784787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skooter500"><b>Bryan Duggan</b></a><br><sub>&#64;skooter500 · 436 followers</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">236</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/ivarprudnikov"><img src="https://avatars.githubusercontent.com/u/1052642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivarprudnikov"><b>Ivar (aɪvɑr)</b></a><br><sub>&#64;ivarprudnikov · 40 followers</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">82</td>
@@ -780,11 +771,20 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/gavinlyonsrepo"><img src="https://avatars.githubusercontent.com/u/21970139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gavinlyonsrepo"><b>Liontron Systems</b></a><br><sub>&#64;gavinlyonsrepo · 194 followers</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">239</td>
 <td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/skooter500"><img src="https://avatars.githubusercontent.com/u/1784787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skooter500"><b>Bryan Duggan</b></a><br><sub>&#64;skooter500 · 437 followers</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">222</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1097,8 +1097,8 @@
 <tr>
 <td align="right">120</td>
 <td><a href="https://github.com/mhausenblas"><img src="https://avatars.githubusercontent.com/u/52594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhausenblas"><b>Michael Hausenblas</b></a><br><sub>&#64;mhausenblas · 1,328 followers</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">68</td>
+<td align="right"><b>84</b></td>
+<td align="right">69</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -1384,15 +1384,6 @@
 </tr>
 <tr>
 <td align="right">152</td>
-<td><a href="https://github.com/hmikihth"><img src="https://avatars.githubusercontent.com/u/79752640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmikihth"><b>Miklos Horvath</b></a><br><sub>&#64;hmikihth · 486 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">153</td>
 <td><a href="https://github.com/victor-cody"><img src="https://avatars.githubusercontent.com/u/69702944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victor-cody"><b>Victor Ikechukwu</b></a><br><sub>&#64;victor-cody · 129 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -1401,7 +1392,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">154</td>
+<td align="right">153</td>
 <td><a href="https://github.com/adityastic"><img src="https://avatars.githubusercontent.com/u/11988517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adityastic"><b>Aditya Gupta</b></a><br><sub>&#64;adityastic · 164 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
@@ -1410,10 +1401,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">155</td>
+<td align="right">154</td>
 <td><a href="https://github.com/peterdavidfagan"><img src="https://avatars.githubusercontent.com/u/42982057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterdavidfagan"><b>Peter David Fagan</b></a><br><sub>&#64;peterdavidfagan · 120 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">155</td>
+<td><a href="https://github.com/hmikihth"><img src="https://avatars.githubusercontent.com/u/79752640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmikihth"><b>Miklos Horvath</b></a><br><sub>&#64;hmikihth · 485 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1488,7 +1488,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 171 of 1,244 discovered developers (1,073 awaiting measurement).
+- **Measured:** 171 of 1,251 discovered developers (1,080 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 135 in round 1.

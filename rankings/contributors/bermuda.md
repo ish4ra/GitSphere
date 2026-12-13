@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **78** | 23 Nov 2026 | <a href="../../data/contributors/BM.json">JSON</a> |
+| 🟡 Provisional | **78** | 24 Nov 2026 | <a href="../../data/contributors/BM.json">JSON</a> |
 
 </div>
 
@@ -80,11 +80,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/littleblack111"><img src="https://avatars.githubusercontent.com/u/97672521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/littleblack111"><b>littleblack111</b></a><br><sub>&#64;littleblack111 · 17 followers</sub></td>
-<td align="right"><b>350</b></td>
-<td align="right">294</td>
-<td align="right">17</td>
+<td align="right"><b>317</b></td>
+<td align="right">274</td>
+<td align="right">15</td>
 <td align="right">0</td>
-<td align="right">11</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -735,7 +735,7 @@
 - **Measured:** 187 of 275 discovered developers (88 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 21 of 21 in round 1.
+- **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

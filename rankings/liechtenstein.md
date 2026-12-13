@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LI.json">JSON</a> |
 
-> **Not yet re-verified.** 43 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 29 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -375,147 +375,147 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><img src="https://github.com/ardimedia-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardimedia-com/visualstudio-binding-redirect-fixer"><b>ardimedia-com/visualstudio-binding-redirect-fixer</b></a><br><sub>Visual Studio 2026 extension that detects and repairs stale, missing, or orphaned assembly binding redirects in .NET Fr…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/FurryMAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FurryMAO/uav_data_harvesting-DDPG-ontesting"><b>FurryMAO/uav&#95;data&#95;harvesting-DDPG-ontesting</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
+<td><img src="https://github.com/MsPerlman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MsPerlman/Pixeezer"><b>MsPerlman/Pixeezer</b></a><br><sub>Personal fork of Pixer, an unofficial Deezer client for Android — which is itself a fork of PixelPlayerOSS. Hobby proje…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/ColinFL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColinFL/flexbraid"><b>ColinFL/flexbraid</b></a><br><sub>Seamless multi-WAN bonding tunnel with adaptive FEC</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">55</td>
 <td><img src="https://github.com/intellisoftalpin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intellisoftalpin/iwcore"><b>intellisoftalpin/iwcore</b></a><br><sub>Rust core for IntelliWallet</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">56</td>
 <td><img src="https://github.com/melvin-v-w.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melvin-v-w/go-apachetizer"><b>melvin-v-w/go-apachetizer</b></a><br><sub>Simple and lightweight Apache2 Config Detector and Parser</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><img src="https://github.com/tagion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tagion/alpha-one"><b>tagion/alpha-one</b></a><br><sub>Tagion AlphaOne Release. Use the Tagion Wallet CLI to send and receive Tagions.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><img src="https://github.com/xenok69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenok69/terminal-setup"><b>xenok69/terminal-setup</b></a><br><sub>My custom terminal setup; windows</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><img src="https://github.com/itcc-li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itcc-li/Lieventure-Android"><b>itcc-li/Lieventure-Android</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><img src="https://github.com/ironwallet-admin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ironwallet-admin/assets"><b>ironwallet-admin/assets</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">3</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/Akinou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akinou/dumpDB"><b>Akinou/dumpDB</b></a></td>
+<td align="right">60</td>
+<td><img src="https://github.com/Akinou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akinou/dumpDB"><b>Akinou/dumpDB</b></a><br><sub>ce script peut être utilisé pour extraire le contenu d&#39;une base de données en utilisant une injection SQL.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
-<td><img src="https://github.com/InsurePal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InsurePal/InsurePalApp_POC"><b>InsurePal/InsurePalApp&#95;POC</b></a></td>
+<td align="right">61</td>
+<td><img src="https://github.com/InsurePal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InsurePal/InsurePalApp_POC"><b>InsurePal/InsurePalApp&#95;POC</b></a><br><sub>POC InsurePal web app</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">61</td>
-<td><img src="https://github.com/shakespear95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shakespear95/LDPCBER"><b>shakespear95/LDPCBER</b></a></td>
+<td align="right">62</td>
+<td><img src="https://github.com/ironwallet-admin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ironwallet-admin/assets"><b>ironwallet-admin/assets</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/shakespear95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shakespear95/LDPCBER"><b>shakespear95/LDPCBER</b></a><br><sub>effect of code lenghth and code rate on on BER perfomace</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><img src="https://github.com/ardimedia-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardimedia-com/visualstudio-binding-redirect-fixer"><b>ardimedia-com/visualstudio-binding-redirect-fixer</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/ColinFrick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColinFrick/wicket-fomantic-ui"><b>ColinFrick/wicket-fomantic-ui</b></a></td>
+<td align="right">64</td>
+<td><img src="https://github.com/ColinFrick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColinFrick/wicket-fomantic-ui"><b>ColinFrick/wicket-fomantic-ui</b></a><br><sub>Integration of Fomantic UI into Wicket</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/d0dge-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d0dge-dev/message-bot"><b>d0dge-dev/message-bot</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/HatomProtocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HatomProtocol/hatom-sc-proxies"><b>HatomProtocol/hatom-sc-proxies</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">66</td>
-<td><img src="https://github.com/iresults.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iresults/sourcero"><b>iresults/sourcero</b></a></td>
+<td align="right">67</td>
+<td><img src="https://github.com/iresults.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iresults/sourcero"><b>iresults/sourcero</b></a><br><sub>Source code management from the TYPO3 CMS Backend</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><img src="https://github.com/monexag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monexag/4members"><b>monexag/4members</b></a></td>
+<td align="right">68</td>
+<td><img src="https://github.com/monexag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monexag/4members"><b>monexag/4members</b></a><br><sub>4members is an open-source membership management solution for clubs and associations, designed to be serviced from the…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
-<td><img src="https://github.com/MsPerlman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MsPerlman/Pixeezer"><b>MsPerlman/Pixeezer</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">69</td>
-<td><img src="https://github.com/Rhein-Industries.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rhein-Industries/riWork"><b>Rhein-Industries/riWork</b></a></td>
+<td><img src="https://github.com/Rhein-Industries.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rhein-Industries/riWork"><b>Rhein-Industries/riWork</b></a> <sub>archived</sub><br><sub>Beta macOS workspace with native Ghostty terminals, persistent shells, projects, and Git worktrees.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/StephanGeberl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StephanGeberl/Construction-Files-FreeCad-"><b>StephanGeberl/Construction-Files-FreeCad-</b></a></td>
+<td><img src="https://github.com/StephanGeberl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StephanGeberl/Construction-Files-FreeCad-"><b>StephanGeberl/Construction-Files-FreeCad-</b></a><br><sub>Construction Files (FreeCad) for Foam-Cutter and Foam-Milling Machine</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/xGreeny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xGreeny/fslogix-doctor"><b>xGreeny/fslogix-doctor</b></a></td>
+<td><img src="https://github.com/xGreeny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xGreeny/fslogix-doctor"><b>xGreeny/fslogix-doctor</b></a><br><sub>PowerShell diagnostics toolkit for Microsoft FSLogix. Decodes error, status and reason codes into plain-English causes…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 43 entries were carried over from the previous dataset and are pending revalidation.
+- 29 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -429,297 +429,297 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/estruyf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/estruyf/vscode-front-matter"><b>estruyf/vscode-front-matter</b></a><br><sub>Front Matter is a CMS running straight in Visual Studio Code. Can be used with static site generators like Hugo, Jekyll…</sub></td>
+<td align="right"><b>2,554</b></td>
+<td align="right">111</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/AssistoLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AssistoLab/DropDown"><b>AssistoLab/DropDown</b></a><br><sub>A Material Design drop down for iOS</sub></td>
 <td align="right"><b>2,552</b></td>
 <td align="right">648</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/driesvints.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driesvints/blade-icons"><b>driesvints/blade-icons</b></a><br><sub>A package to easily make use of SVG icons in your Laravel Blade views.</sub></td>
 <td align="right"><b>2,482</b></td>
 <td align="right">160</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/sodadata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sodadata/soda-core"><b>sodadata/soda-core</b></a><br><sub>Data Contracts engine for the modern data stack. https://www.soda.io</sub></td>
 <td align="right"><b>2,470</b></td>
 <td align="right">306</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-translatable"><b>spatie/laravel-translatable</b></a><br><sub>Making Eloquent models translatable</sub></td>
 <td align="right"><b>2,459</b></td>
 <td align="right">296</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/package-skeleton-laravel"><b>spatie/package-skeleton-laravel</b></a><br><sub>A skeleton repository for Spatie&#39;s Laravel Packages</sub></td>
 <td align="right"><b>2,430</b></td>
 <td align="right">648</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/getmeli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/getmeli/meli"><b>getmeli/meli</b></a><br><sub>Platform for deploying static sites and frontend applications easily. Automatic SSL, deploy previews, reverse proxy, an…</sub></td>
 <td align="right"><b>2,422</b></td>
 <td align="right">95</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/anthdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anthdm/hollywood"><b>anthdm/hollywood</b></a><br><sub>Blazingly fast and light-weight Actor engine written in Golang</sub></td>
 <td align="right"><b>2,351</b></td>
 <td align="right">182</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/fniessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fniessen/org-html-themes"><b>fniessen/org-html-themes</b></a><br><sub>Transform your Org mode files into stunning HTML documents in minutes with our Org mode HTML theme. Elevate your produc…</sub></td>
 <td align="right"><b>2,318</b></td>
 <td align="right">442</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/nadrad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadrad/h-m-m"><b>nadrad/h-m-m</b></a><br><sub>h-m-m, or Hackers Mind Map, is a simple, fast, keyboard-centric terminal-based tool for working with mind maps.</sub></td>
 <td align="right"><b>2,307</b></td>
 <td align="right">64</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/tempestphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tempestphp/tempest-framework"><b>tempestphp/tempest-framework</b></a><br><sub>The PHP framework that gets out of your way</sub></td>
 <td align="right"><b>2,285</b></td>
 <td align="right">187</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/itext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itext/itext-java"><b>itext/itext-java</b></a><br><sub>iText for Java represents the next level of SDKs for developers that want to take advantage of the benefits PDF can bri…</sub></td>
 <td align="right"><b>2,258</b></td>
 <td align="right">477</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/dreeveapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreeveapp/dreeve"><b>dreeveapp/dreeve</b></a><br><sub>Dreeve is a self-hosted, open-source dashboard for your sports and fitness data</sub></td>
 <td align="right"><b>2,244</b></td>
 <td align="right">154</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/data-transfer-object"><b>spatie/data-transfer-object</b></a> <sub>archived</sub><br><sub>Data transfer objects with batteries included</sub></td>
 <td align="right"><b>2,216</b></td>
 <td align="right">188</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/scambier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scambier/obsidian-omnisearch"><b>scambier/obsidian-omnisearch</b></a><br><sub>A search engine that &quot;just works&quot; for Obsidian.</sub></td>
 <td align="right"><b>2,216</b></td>
 <td align="right">125</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/JorenSix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JorenSix/TarsosDSP"><b>JorenSix/TarsosDSP</b></a><br><sub>A Real-Time Audio Processing Framework in Java</sub></td>
 <td align="right"><b>2,194</b></td>
 <td align="right">496</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/zen-mode.nvim"><b>folke/zen-mode.nvim</b></a><br><sub>🧘 Distraction-free coding for Neovim</sub></td>
 <td align="right"><b>2,166</b></td>
 <td align="right">77</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/probberechts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/probberechts/soccerdata"><b>probberechts/soccerdata</b></a><br><sub>⛏⚽ Scrape soccer data from Club Elo, ESPN, FBref, Football-Data.co.uk, Sofascore, SoFIFA, Understat and WhoScored.</sub></td>
 <td align="right"><b>2,160</b></td>
 <td align="right">333</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/nicoverbruggen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicoverbruggen/libron"><b>nicoverbruggen/libron</b></a><br><sub>A manually tuned font revision of Readerly, with reduced and altered serifs, optimized for digital reading and e-reader…</sub></td>
 <td align="right"><b>2,143</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/francoismassart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francoismassart/eslint-plugin-tailwindcss"><b>francoismassart/eslint-plugin-tailwindcss</b></a><br><sub>ESLint plugin for Tailwind CSS usage</sub></td>
 <td align="right"><b>2,069</b></td>
 <td align="right">117</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/jenssegers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenssegers/imagehash"><b>jenssegers/imagehash</b></a><br><sub>🌄 Perceptual image hashing for PHP</sub></td>
 <td align="right"><b>2,059</b></td>
 <td align="right">172</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/tcoopman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcoopman/image-webpack-loader"><b>tcoopman/image-webpack-loader</b></a> <sub>archived</sub><br><sub>Image loader module for webpack</sub></td>
 <td align="right"><b>2,007</b></td>
 <td align="right">125</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/neodev.nvim"><b>folke/neodev.nvim</b></a> <sub>archived</sub><br><sub>💻 Neovim setup for init.lua and plugin development with full signature help, docs and completion for the nvim lua API.</sub></td>
 <td align="right"><b>1,982</b></td>
 <td align="right">47</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/AndrewRadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewRadev/splitjoin.vim"><b>AndrewRadev/splitjoin.vim</b></a><br><sub>Switch between single-line and multiline forms of code</sub></td>
 <td align="right"><b>1,974</b></td>
 <td align="right">91</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/gotcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gotcha/ipdb"><b>gotcha/ipdb</b></a><br><sub>Integration of IPython pdb</sub></td>
 <td align="right"><b>1,971</b></td>
 <td align="right">154</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/AikidoSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AikidoSec/safe-chain"><b>AikidoSec/safe-chain</b></a><br><sub>Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Fre…</sub></td>
 <td align="right"><b>1,967</b></td>
 <td align="right">135</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/dashboard.spatie.be"><b>spatie/dashboard.spatie.be</b></a><br><sub>The source code of dashboard.spatie.be</sub></td>
 <td align="right"><b>1,957</b></td>
 <td align="right">405</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/itext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itext/itext-dotnet"><b>itext/itext-dotnet</b></a><br><sub>iText for .NET is the .NET version of the iText library, formerly known as iTextSharp, which it replaces. iText represe…</sub></td>
 <td align="right"><b>1,941</b></td>
 <td align="right">343</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/sleeyax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sleeyax/burp-awesome-tls"><b>sleeyax/burp-awesome-tls</b></a><br><sub>Burp extension to evade TLS fingerprinting. Bypass WAF, spoof any browser.</sub></td>
 <td align="right"><b>1,925</b></td>
 <td align="right">122</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-collection-macros"><b>spatie/laravel-collection-macros</b></a><br><sub>A set of useful Laravel collection macros</sub></td>
 <td align="right"><b>1,912</b></td>
 <td align="right">141</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/TimefoldAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimefoldAI/timefold-solver"><b>TimefoldAI/timefold-solver</b></a><br><sub>The open source Solver AI for Java and Kotlin to optimize scheduling and routing. Solve the vehicle routing problem, em…</sub></td>
 <td align="right"><b>1,902</b></td>
 <td align="right">247</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/corelan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/corelan/mona"><b>corelan/mona</b></a> <sub>archived</sub><br><sub>Corelan Repository for mona.py</sub></td>
 <td align="right"><b>1,898</b></td>
 <td align="right">602</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-fractal"><b>spatie/laravel-fractal</b></a><br><sub>An easy to use Fractal wrapper built for Laravel and Lumen applications</sub></td>
 <td align="right"><b>1,897</b></td>
 <td align="right">182</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/kubb-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kubb-labs/kubb"><b>kubb-labs/kubb</b></a><br><sub>🧡 Turn your API spec into type-safe code. Generate TypeScript types, API clients, hooks, validators and mocks from a s…</sub></td>
 <td align="right"><b>1,875</b></td>
 <td align="right">153</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/KasperZutterman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KasperZutterman/Second-Brain"><b>KasperZutterman/Second-Brain</b></a><br><sub>A curated list of awesome Public Zettelkastens 🗄️ / Second Brains 🧠 / Digital Gardens 🌱</sub></td>
 <td align="right"><b>1,866</b></td>
 <td align="right">102</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/emweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emweb/wt"><b>emweb/wt</b></a><br><sub>Wt, C++ Web Toolkit</sub></td>
 <td align="right"><b>1,858</b></td>
 <td align="right">393</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/thygate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thygate/stable-diffusion-webui-depthmap-script"><b>thygate/stable-diffusion-webui-depthmap-script</b></a><br><sub>High Resolution Depth Maps for Stable Diffusion WebUI</sub></td>
 <td align="right"><b>1,858</b></td>
 <td align="right">161</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-data"><b>spatie/laravel-data</b></a><br><sub>Powerful data objects for Laravel</sub></td>
 <td align="right"><b>1,804</b></td>
 <td align="right">300</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/belgattitude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/belgattitude/nextjs-monorepo-example"><b>belgattitude/nextjs-monorepo-example</b></a><br><sub>Collection of monorepo tips &amp; tricks</sub></td>
 <td align="right"><b>1,800</b></td>
 <td align="right">226</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/jenssegers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenssegers/date"><b>jenssegers/date</b></a><br><sub>🗓 A library to help you work with dates in multiple languages, based on Carbon.</sub></td>
 <td align="right"><b>1,794</b></td>
 <td align="right">248</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/intika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intika/Librefox"><b>intika/Librefox</b></a><br><sub>Librefox: Firefox with privacy enhancements</sub></td>
 <td align="right"><b>1,785</b></td>
 <td align="right">85</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Savjee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Savjee/SavjeeCoin"><b>Savjee/SavjeeCoin</b></a><br><sub>A simple blockchain in Javascript. For educational purposes only.</sub></td>
 <td align="right"><b>1,773</b></td>
 <td align="right">732</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/hugues-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugues-m/phpunit-vw"><b>hugues-m/phpunit-vw</b></a><br><sub>VW PHPUnit extension makes your failing test cases succeed under CI tools scrutiny</sub></td>
-<td align="right"><b>1,757</b></td>
-<td align="right">40</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,757 stars; 150 attributed candidates are tracked.
-- 131 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 1,773 stars; 150 attributed candidates are tracked.
+- 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

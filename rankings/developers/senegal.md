@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **447** | 05 Dec 2026 | <a href="../../data/developers/SN.json">JSON</a> |
+| 🟡 Provisional | **447** | 06 Dec 2026 | <a href="../../data/developers/SN.json">JSON</a> |
 
 </div>
 
@@ -240,38 +240,38 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniasse"><b>Adama Niasse</b></a><br><sub>&#64;aniasse</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">69</td>
-<td><sub>Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gblack98"><b>Ibrahima Gabar Diop</b></a><br><sub>&#64;Gblack98</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">65</td>
 <td><sub>Thies, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/LaurianeMD"><img src="https://avatars.githubusercontent.com/u/127349712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaurianeMD"><b>Lauriane Mbagdje Dorenan</b></a><br><sub>&#64;LaurianeMD</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">52</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
+<td align="right">34</td>
+<td><a href="https://github.com/khadimshiny2-beep"><img src="https://avatars.githubusercontent.com/u/254786202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadimshiny2-beep"><b>CirnoFlame221</b></a><br><sub>&#64;khadimshiny2-beep</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">9</td>
+<td><sub>Senegal</sub></td>
+</tr>
+<tr>
 <td align="right">35</td>
+<td><a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniasse"><b>Adama Niasse</b></a><br><sub>&#64;aniasse</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">69</td>
+<td><sub>Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/aloundoye"><img src="https://avatars.githubusercontent.com/u/45608228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aloundoye"><b>Alassane Ndoye</b></a><br><sub>&#64;aloundoye</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">44</td>
 <td><sub>Dakar, Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/khadimshiny2-beep"><img src="https://avatars.githubusercontent.com/u/254786202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadimshiny2-beep"><b>CirnoFlame221</b></a><br><sub>&#64;khadimshiny2-beep</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">9</td>
-<td><sub>Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1894,7 +1894,7 @@
 <td align="right">268</td>
 <td><a href="https://github.com/elwan"><img src="https://avatars.githubusercontent.com/u/628189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elwan"><b>Elwan Ndiaye</b></a><br><sub>&#64;elwan</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><sub>Dakar,Senegal</sub></td>
 </tr>
 <tr>

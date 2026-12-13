@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **134** | 23 Nov 2026 | <a href="../../data/contributors/MU.json">JSON</a> |
+| 🟡 Provisional | **134** | 24 Nov 2026 | <a href="../../data/contributors/MU.json">JSON</a> |
 
 </div>
 
@@ -493,21 +493,21 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/rahul-thakoor"><img src="https://avatars.githubusercontent.com/u/13220877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahul-thakoor"><b>Rahul Thakoor</b></a><br><sub>&#64;rahul-thakoor · 86 followers</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">57</td>
+<td align="right">28</td>
+<td align="right">7</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/Anu-bhav"><img src="https://avatars.githubusercontent.com/u/41940586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anu-bhav"><b>Anubhavsingh Sawdagur</b></a><br><sub>&#64;Anu-bhav · 16 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">94</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/rahul-thakoor"><img src="https://avatars.githubusercontent.com/u/13220877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahul-thakoor"><b>Rahul Thakoor</b></a><br><sub>&#64;rahul-thakoor · 86 followers</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">58</td>
-<td align="right">24</td>
-<td align="right">6</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">55</td>

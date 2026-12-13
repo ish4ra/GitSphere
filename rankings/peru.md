@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/devaige.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaige/MultiThreadDownloader"><b>devaige/MultiThreadDownloader</b></a><br><sub>Light weight and simple Multi-Thread Downloader for Android</sub></td>
-<td align="right"><b>1,016</b></td>
+<td align="right"><b>1,017</b></td>
 <td align="right">273</td>
 <td>Java</td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/Aura"><b>CristianOlivera1/Aura</b></a><br><sub>Ambient UI gradients built with layered CSS blend modes. Backgrounds that feel like light.</sub></td>
-<td align="right"><b>576</b></td>
+<td align="right"><b>579</b></td>
 <td align="right">37</td>
 <td>TypeScript</td>
 </tr>
@@ -548,17 +548,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Sparrow-Extended-UI-for-RIGOL-DHO800_DHO900"><b>mriscoc/Sparrow-Extended-UI-for-RIGOL-DHO800&#95;DHO900</b></a><br><sub>Sparrow Android GUI project for Rigol DHO800 and DHO900 series Oscilloscopes</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">13</td>
+<td>Smali</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/xavimondev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xavimondev/easyreadme"><b>xavimondev/easyreadme</b></a> <sub>archived</sub><br><sub>Easyreadme helps you simplify README creation and generate visually stunning ones with the help of AI and elegant pre-d…</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Sparrow-Extended-UI-for-RIGOL-DHO800_DHO900"><b>mriscoc/Sparrow-Extended-UI-for-RIGOL-DHO800&#95;DHO900</b></a><br><sub>Sparrow Android GUI project for Rigol DHO800 and DHO900 series Oscilloscopes</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">13</td>
-<td>Smali</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 139 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- 145 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

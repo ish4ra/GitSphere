@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **151** | 23 Nov 2026 | <a href="../../data/contributors/KR.json">JSON</a> |
+| 🟡 Provisional | **151** | 24 Nov 2026 | <a href="../../data/contributors/KR.json">JSON</a> |
 
 </div>
 
@@ -601,6 +601,15 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/honux77"><img src="https://avatars.githubusercontent.com/u/2168702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honux77"><b>Hoyoung Jung</b></a><br><sub>&#64;honux77 · 490 followers</sub></td>
+<td align="right"><b>601</b></td>
+<td align="right">525</td>
+<td align="right">11</td>
+<td align="right">3</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/jechol"><img src="https://avatars.githubusercontent.com/u/795125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jechol"><b>Jechol Lee</b></a><br><sub>&#64;jechol · 127 followers</sub></td>
 <td align="right"><b>584</b></td>
 <td align="right">399</td>
@@ -609,7 +618,7 @@
 <td align="right">16</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/seungha-kim"><img src="https://avatars.githubusercontent.com/u/767106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seungha-kim"><b>seungha-kim</b></a><br><sub>&#64;seungha-kim · 114 followers</sub></td>
 <td align="right"><b>579</b></td>
 <td align="right">392</td>
@@ -618,7 +627,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/goyusia"><img src="https://avatars.githubusercontent.com/u/971476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goyusia"><b>byunghoo.yu</b></a><br><sub>&#64;goyusia · 207 followers</sub></td>
 <td align="right"><b>566</b></td>
 <td align="right">562</td>
@@ -627,7 +636,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/nowgnas"><img src="https://avatars.githubusercontent.com/u/55802893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nowgnas"><b>sangwon</b></a><br><sub>&#64;nowgnas · 142 followers</sub></td>
 <td align="right"><b>564</b></td>
 <td align="right">409</td>
@@ -636,22 +645,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Violet-Bora-Lee"><img src="https://avatars.githubusercontent.com/u/6451384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Violet-Bora-Lee"><b>Bora Lee</b></a><br><sub>&#64;Violet-Bora-Lee · 696 followers</sub></td>
 <td align="right"><b>561</b></td>
 <td align="right">508</td>
 <td align="right">12</td>
 <td align="right">5</td>
 <td align="right">6</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/honux77"><img src="https://avatars.githubusercontent.com/u/2168702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honux77"><b>Hoyoung Jung</b></a><br><sub>&#64;honux77 · 490 followers</sub></td>
-<td align="right"><b>541</b></td>
-<td align="right">464</td>
-<td align="right">11</td>
-<td align="right">3</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -719,8 +719,8 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/pjt3591oo"><img src="https://avatars.githubusercontent.com/u/12229295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjt3591oo"><b>JeongTae Park</b></a><br><sub>&#64;pjt3591oo · 394 followers</sub></td>
-<td align="right"><b>383</b></td>
-<td align="right">280</td>
+<td align="right"><b>394</b></td>
+<td align="right">291</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -754,7 +754,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/mazelines"><img src="https://avatars.githubusercontent.com/u/4396439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mazelines"><b>jplee</b></a><br><sub>&#64;mazelines · 110 followers</sub></td>
+<td><a href="https://github.com/mazelines"><img src="https://avatars.githubusercontent.com/u/4396439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mazelines"><b>jplee</b></a><br><sub>&#64;mazelines · 111 followers</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">216</td>
 <td align="right">40</td>
@@ -1389,7 +1389,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 154 of 1,587 discovered developers (1,433 awaiting measurement).
+- **Measured:** 154 of 1,588 discovered developers (1,434 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

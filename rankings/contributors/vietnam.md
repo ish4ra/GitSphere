@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **133** | 23 Nov 2026 | <a href="../../data/contributors/VN.json">JSON</a> |
+| 🟡 Provisional | **133** | 24 Nov 2026 | <a href="../../data/contributors/VN.json">JSON</a> |
 
 </div>
 
@@ -772,7 +772,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/vic4key"><img src="https://avatars.githubusercontent.com/u/5672864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vic4key"><b>Vic P.</b></a><br><sub>&#64;vic4key · 343 followers</sub></td>
+<td><a href="https://github.com/vic4key"><img src="https://avatars.githubusercontent.com/u/5672864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vic4key"><b>Vic P.</b></a><br><sub>&#64;vic4key · 342 followers</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">48</td>
 <td align="right">5</td>
@@ -817,15 +817,6 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/congto"><img src="https://avatars.githubusercontent.com/u/5918118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/congto"><b>Tô Thành Công</b></a><br><sub>&#64;congto · 369 followers</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">23</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">46</td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/ToanPV90"><img src="https://avatars.githubusercontent.com/u/10155431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ToanPV90"><b>toanpham</b></a><br><sub>&#64;ToanPV90 · 140 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">1</td>
@@ -834,7 +825,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/vanhtuan0409"><img src="https://avatars.githubusercontent.com/u/8175932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanhtuan0409"><b>Tuấn Vương</b></a><br><sub>&#64;vanhtuan0409 · 112 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">67</td>
@@ -843,7 +834,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/foreverLoveWisdom"><img src="https://avatars.githubusercontent.com/u/63062498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foreverLoveWisdom"><b>Tien Do</b></a><br><sub>&#64;foreverLoveWisdom · 173 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">43</td>
@@ -852,7 +843,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/trgkyle"><img src="https://avatars.githubusercontent.com/u/45913828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trgkyle"><b>Nguyễn Xuân Trường</b></a><br><sub>&#64;trgkyle · 103 followers</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">53</td>
@@ -861,13 +852,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/tranleduy2000"><img src="https://avatars.githubusercontent.com/u/19369448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tranleduy2000"><b>Duy Tran</b></a><br><sub>&#64;tranleduy2000 · 391 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">11</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">40</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/congto"><img src="https://avatars.githubusercontent.com/u/5918118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/congto"><b>Tô Thành Công</b></a><br><sub>&#64;congto · 370 followers</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">50</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -970,7 +970,7 @@
 </tr>
 <tr>
 <td align="right">106</td>
-<td><a href="https://github.com/tungv"><img src="https://avatars.githubusercontent.com/u/1922462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tungv"><b>Tung Vu</b></a><br><sub>&#64;tungv · 158 followers</sub></td>
+<td><a href="https://github.com/tungv"><img src="https://avatars.githubusercontent.com/u/1922462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tungv"><b>Tung Vu</b></a><br><sub>&#64;tungv · 159 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">25</td>
 <td align="right">8</td>
@@ -1186,7 +1186,7 @@
 </tr>
 <tr>
 <td align="right">130</td>
-<td><a href="https://github.com/ngogiaphat"><img src="https://avatars.githubusercontent.com/u/54573446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngogiaphat"><b>Enterprise</b></a><br><sub>&#64;ngogiaphat · 108 followers</sub></td>
+<td><a href="https://github.com/ngogiaphat"><img src="https://avatars.githubusercontent.com/u/54573446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngogiaphat"><b>Enterprise</b></a><br><sub>&#64;ngogiaphat · 109 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1227,7 +1227,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 1,350 discovered developers (1,205 awaiting measurement).
+- **Measured:** 145 of 1,356 discovered developers (1,211 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 170 in round 1.

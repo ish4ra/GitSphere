@@ -277,15 +277,6 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/Vinnetou"><img src="https://avatars.githubusercontent.com/u/50320746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vinnetou"><b>Lukas Kloucek</b></a><br><sub>&#64;Vinnetou · 3 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/Asadeduddin"><img src="https://avatars.githubusercontent.com/u/255888841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asadeduddin"><b>Asadeduddin</b></a><br><sub>&#64;Asadeduddin · 2 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">16</td>
@@ -294,9 +285,18 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/martanovi"><img src="https://avatars.githubusercontent.com/u/184364783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martanovi"><b>Marta Novikova</b></a><br><sub>&#64;martanovi · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/Vinnetou"><img src="https://avatars.githubusercontent.com/u/50320746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vinnetou"><b>Lukas Kloucek</b></a><br><sub>&#64;Vinnetou · 3 followers</sub></td>
+<td align="right"><b>19</b></td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>

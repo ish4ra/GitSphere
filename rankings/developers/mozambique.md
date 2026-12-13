@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **458** | 05 Dec 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
+| 🟡 Provisional | **458** | 06 Dec 2026 | <a href="../../data/developers/MZ.json">JSON</a> |
 
 </div>
 
@@ -2013,7 +2013,7 @@
 <td align="right">285</td>
 <td><a href="https://github.com/irzelindo"><img src="https://avatars.githubusercontent.com/u/10888023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irzelindo"><b>Irzelindo Salvador</b></a><br><sub>&#64;irzelindo</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">113</td>
+<td align="right">110</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>

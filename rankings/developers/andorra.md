@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **500** | 05 Dec 2026 | <a href="../../data/developers/AD.json">JSON</a> |
+| 🟡 Provisional | **500** | 06 Dec 2026 | <a href="../../data/developers/AD.json">JSON</a> |
 
 </div>
 
@@ -233,23 +233,23 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/kopenkinda"><img src="https://avatars.githubusercontent.com/u/32075406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kopenkinda"><b>Kopenkin Dmitrii</b></a><br><sub>&#64;kopenkinda</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">48</td>
+<td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/prrrcl"><img src="https://avatars.githubusercontent.com/u/44324243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prrrcl"><b>Adri Porcel</b></a><br><sub>&#64;prrrcl</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">36</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/fr0zn"><img src="https://avatars.githubusercontent.com/u/8972753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fr0zn"><b>Ferran Celades</b></a><br><sub>&#64;fr0zn</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">65</td>
-<td><sub>Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/kopenkinda"><img src="https://avatars.githubusercontent.com/u/32075406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kopenkinda"><b>Kopenkin Dmitrii</b></a><br><sub>&#64;kopenkinda</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">48</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
@@ -942,7 +942,7 @@
 <td align="right">132</td>
 <td><a href="https://github.com/alvarofraguas"><img src="https://avatars.githubusercontent.com/u/69167722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarofraguas"><b>alvarofraguas</b></a><br><sub>&#64;alvarofraguas</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

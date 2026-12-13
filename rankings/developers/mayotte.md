@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **66** | 05 Dec 2026 | <a href="../../data/developers/YT.json">JSON</a> |
+| 🟡 Provisional | **66** | 06 Dec 2026 | <a href="../../data/developers/YT.json">JSON</a> |
 
 </div>
 

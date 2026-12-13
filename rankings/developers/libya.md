@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **441** | 05 Dec 2026 | <a href="../../data/developers/LY.json">JSON</a> |
+| 🟡 Provisional | **441** | 06 Dec 2026 | <a href="../../data/developers/LY.json">JSON</a> |
 
 </div>
 

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **713** | 05 Dec 2026 | <a href="../../data/developers/BF.json">JSON</a> |
+| 🟡 Provisional | **713** | 06 Dec 2026 | <a href="../../data/developers/BF.json">JSON</a> |
 
 </div>
 
@@ -79,17 +79,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/adamako"><img src="https://avatars.githubusercontent.com/u/40002929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamako"><b>Adama KO</b></a><br><sub>&#64;adamako</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">89</td>
-<td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/faso-dev"><img src="https://avatars.githubusercontent.com/u/40303326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faso-dev"><b>Clovis S.J Onadja</b></a><br><sub>&#64;faso-dev</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">131</td>
 <td><sub>Burkina-Faso,Ouagadougou</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/adamako"><img src="https://avatars.githubusercontent.com/u/40002929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamako"><b>Adama KO</b></a><br><sub>&#64;adamako</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">89</td>
+<td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1416,24 +1416,24 @@
 </tr>
 <tr>
 <td align="right">200</td>
-<td><a href="https://github.com/dalyo"><img src="https://avatars.githubusercontent.com/u/46114588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalyo"><b>Dalyo Sid Ousmane OURBA</b></a><br><sub>&#64;dalyo</sub></td>
+<td><a href="https://github.com/CheickOuedraogo"><img src="https://avatars.githubusercontent.com/u/223929654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CheickOuedraogo"><b>Ouedraogo Bonaventure Cheick Hamed</b></a><br><sub>&#64;CheickOuedraogo</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">24</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">201</td>
+<td><a href="https://github.com/dalyo"><img src="https://avatars.githubusercontent.com/u/46114588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalyo"><b>Dalyo Sid Ousmane OURBA</b></a><br><sub>&#64;dalyo</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">24</td>
+<td><sub>Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">202</td>
 <td><a href="https://github.com/abouattara"><img src="https://avatars.githubusercontent.com/u/183659151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abouattara"><b>Abdoulaye Ouattara</b></a><br><sub>&#64;abouattara</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">22</td>
 <td><sub>Bobo Dioulasso</sub></td>
-</tr>
-<tr>
-<td align="right">202</td>
-<td><a href="https://github.com/CheickOuedraogo"><img src="https://avatars.githubusercontent.com/u/223929654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CheickOuedraogo"><b>Ouedraogo Bonaventure Cheick Hamed</b></a><br><sub>&#64;CheickOuedraogo</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">21</td>
-<td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">203</td>

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GL.json">JSON</a> |
 
-> **Not yet re-verified.** 83 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 75 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -144,14 +144,14 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/RNO-G.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RNO-G/mattak"><b>RNO-G/mattak</b></a></td>
+<td><img src="https://github.com/RNO-G.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RNO-G/mattak"><b>RNO-G/mattak</b></a><br><sub>RNO-G dataformats</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/speech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/speech/speech.js"><b>speech/speech.js</b></a></td>
+<td><img src="https://github.com/speech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/speech/speech.js"><b>speech/speech.js</b></a><br><sub>Web interop for Namecoin</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
@@ -172,14 +172,14 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/HeadConan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeadConan/HeadConan"><b>HeadConan/HeadConan</b></a></td>
+<td><img src="https://github.com/HeadConan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeadConan/HeadConan"><b>HeadConan/HeadConan</b></a><br><sub>An AI-powered interface for turning imagination into interactive worlds.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/Mango-pomelo-sago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mango-pomelo-sago/myweb"><b>Mango-pomelo-sago/myweb</b></a></td>
+<td><img src="https://github.com/Mango-pomelo-sago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mango-pomelo-sago/myweb"><b>Mango-pomelo-sago/myweb</b></a><br><sub>我的个人网站！</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Vue</td>
@@ -193,7 +193,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/piaere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piaere/ETHDenver-solidity-bootcamp"><b>piaere/ETHDenver-solidity-bootcamp</b></a></td>
+<td><img src="https://github.com/piaere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piaere/ETHDenver-solidity-bootcamp"><b>piaere/ETHDenver-solidity-bootcamp</b></a><br><sub>Homework</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 122 attributed candidates are tracked.
-- 83 entries were carried over from the previous dataset and are pending revalidation.
+- 75 entries were carried over from the previous dataset and are pending revalidation.
 - 127 multi-repository owners are queued for expansion.
 - **Location discovery:** term 22 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

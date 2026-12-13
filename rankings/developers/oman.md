@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **402** | 05 Dec 2026 | <a href="../../data/developers/OM.json">JSON</a> |
+| 🟡 Provisional | **402** | 06 Dec 2026 | <a href="../../data/developers/OM.json">JSON</a> |
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/prp-e"><img src="https://avatars.githubusercontent.com/u/1078404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prp-e"><b>Muhammadreza Haghiri</b></a><br><sub>&#64;prp-e</sub></td>
-<td align="right"><b>399</b></td>
-<td align="right">330</td>
+<td align="right"><b>398</b></td>
+<td align="right">334</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
@@ -114,17 +114,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/salahalmahmeed"><img src="https://avatars.githubusercontent.com/u/301924676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salahalmahmeed"><b>Mohammad</b></a><br><sub>&#64;salahalmahmeed</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">1</td>
+<td><sub>Sultan Qaboos, Oman</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/alexanderjohnso"><img src="https://avatars.githubusercontent.com/u/301923318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderjohnso"><b>Musallama Mohammed Al-Kharusi</b></a><br><sub>&#64;alexanderjohnso</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">1</td>
 <td><sub>Seeb, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/salahalmahmeed"><img src="https://avatars.githubusercontent.com/u/301924676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salahalmahmeed"><b>Mohammad</b></a><br><sub>&#64;salahalmahmeed</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">1</td>
-<td><sub>Sultan Qaboos, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

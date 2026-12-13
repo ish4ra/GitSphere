@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **412** | 05 Dec 2026 | <a href="../../data/developers/TG.json">JSON</a> |
+| 🟡 Provisional | **412** | 06 Dec 2026 | <a href="../../data/developers/TG.json">JSON</a> |
 
 </div>
 
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/ibraum"><img src="https://avatars.githubusercontent.com/u/141491421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibraum"><b>KONDO Ibrahim</b></a><br><sub>&#64;ibraum</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">56</td>
 <td><sub>Lomé, TOGO</sub></td>
 </tr>
@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/itachixa"><img src="https://avatars.githubusercontent.com/u/177422079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itachixa"><b>SALIFOU Aléhéri Christian</b></a><br><sub>&#64;itachixa</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">31</td>
 <td><sub>Togo</sub></td>
 </tr>
@@ -1152,7 +1152,7 @@
 <td align="right">162</td>
 <td><a href="https://github.com/Fleury99"><img src="https://avatars.githubusercontent.com/u/112224001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fleury99"><b>FleuryTheGodDev</b></a><br><sub>&#64;Fleury99</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
@@ -1845,7 +1845,7 @@
 <td align="right">261</td>
 <td><a href="https://github.com/Shieldish"><img src="https://avatars.githubusercontent.com/u/52764988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shieldish"><b>Shieldish</b></a><br><sub>&#64;Shieldish</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>

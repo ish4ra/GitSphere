@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **108** | 23 Nov 2026 | <a href="../../data/contributors/SD.json">JSON</a> |
+| 🟡 Provisional | **108** | 24 Nov 2026 | <a href="../../data/contributors/SD.json">JSON</a> |
 
 </div>
 
@@ -187,20 +187,20 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/demonbell3"><img src="https://avatars.githubusercontent.com/u/243238607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demonbell3"><b>🪓 . 𝓒𝓱𝓪𝓻𝓵𝓸𝓽𝓽𝓮 ⸝⸝ &gt;ᴗ&lt;</b></a><br><sub>&#64;demonbell3 · 378 followers</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">182</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/hamadax2"><img src="https://avatars.githubusercontent.com/u/44388599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamadax2"><b>Mohamed Sulieman Alomda</b></a><br><sub>&#64;hamadax2 · 2 followers</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">163</td>
 <td align="right">3</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/demonbell3"><img src="https://avatars.githubusercontent.com/u/243238607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demonbell3"><b>🪓 . 𝓒𝓱𝓪𝓻𝓵𝓸𝓽𝓽𝓮 ⸝⸝ &gt;ᴗ&lt;</b></a><br><sub>&#64;demonbell3 · 374 followers</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">179</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -421,7 +421,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/oqbahdx"><img src="https://avatars.githubusercontent.com/u/70256509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oqbahdx"><b>oqbah dx</b></a><br><sub>&#64;oqbahdx · 9 followers</sub></td>
+<td><a href="https://github.com/oqbahdx"><img src="https://avatars.githubusercontent.com/u/70256509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oqbahdx"><b>oqbah dx</b></a><br><sub>&#64;oqbahdx · 11 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">42</td>
 <td align="right">17</td>

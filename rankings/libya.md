@@ -639,87 +639,87 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/devanasly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devanasly/fastapi-production-starter"><b>devanasly/fastapi-production-starter</b></a><br><sub>Production-ready FastAPI starter with PostgreSQL, async SQLAlchemy, Alembic, JWT authentication, Docker, testing, Ruff,…</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/moneermasoud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneermasoud/Lord_Of_War_Mailer"><b>moneermasoud/Lord&#95;Of&#95;War&#95;Mailer</b></a><br><sub>Lord Of War Mailer</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/ahmedalkabir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedalkabir/GigaWiFiSolver"><b>ahmedalkabir/GigaWiFiSolver</b></a><br><sub>if you encountered an issue of enabling WiFi of Arduino Giga R1 WiFi maybe this library can help you</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ARnoon-Media.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ARnoon-Media/Edfa3ly-Template"><b>ARnoon-Media/Edfa3ly-Template</b></a><br><sub>Edfa3ly-Template</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Kremed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kremed/Maukito"><b>Kremed/Maukito</b></a><br><sub>Maukito - .Net MAUI User interfaces &amp; User Experience App</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Omar25Muhammad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omar25Muhammad/frappe_omar_utils"><b>Omar25Muhammad/frappe&#95;omar&#95;utils</b></a><br><sub>Scripts to speed, automate, and ease working with Frappe/ERPNext</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/RodwanRamzi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RodwanRamzi/MyGraphicEngineOpenGL"><b>RodwanRamzi/MyGraphicEngineOpenGL</b></a><br><sub>A custom OpenGL 4.6 Deferred PBR Renderer &amp; Game Engine with Bloom, HDR, and a full ImGui Level Editor. Built entirely…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Abdullah-Arab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdullah-Arab/flutter_starter"><b>Abdullah-Arab/flutter&#95;starter</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/AlgeRiany01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlgeRiany01/libyan-guard"><b>AlgeRiany01/libyan-guard</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Benjaber-98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benjaber-98/laravel-https"><b>Benjaber-98/laravel-https</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/boomeradhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boomeradhd/Dropdowns"><b>boomeradhd/Dropdowns</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ebrahimmansur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebrahimmansur/contribution-design-pattern"><b>ebrahimmansur/contribution-design-pattern</b></a><br><sub>A design solution to deal with decoupling features from entry-points component like app-bar, sidebar and bottom-navigat…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/elforgaani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elforgaani/wallet_app_flutter_ui"><b>elforgaani/wallet&#95;app&#95;flutter&#95;ui</b></a><br><sub>Wallet App UI built using Flutter</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Dart</td>
 </tr>
 </tbody>
 </table>

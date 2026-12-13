@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **83** | 23 Nov 2026 | <a href="../../data/contributors/NC.json">JSON</a> |
+| 🟡 Provisional | **83** | 24 Nov 2026 | <a href="../../data/contributors/NC.json">JSON</a> |
 
 </div>
 
@@ -223,21 +223,21 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/maitredede"><img src="https://avatars.githubusercontent.com/u/1765408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maitredede"><b>Damien DALY</b></a><br><sub>&#64;maitredede · 15 followers</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">25</td>
-<td align="right">14</td>
-<td align="right">0</td>
-<td align="right">14</td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/fabmdln"><img src="https://avatars.githubusercontent.com/u/257908181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabmdln"><b>Fabien Madelaine</b></a><br><sub>&#64;fabmdln · 0 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">56</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/maitredede"><img src="https://avatars.githubusercontent.com/u/1765408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maitredede"><b>Damien DALY</b></a><br><sub>&#64;maitredede · 15 followers</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">19</td>
+<td align="right">14</td>
+<td align="right">0</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">25</td>

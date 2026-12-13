@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **96** | 23 Nov 2026 | <a href="../../data/contributors/BB.json">JSON</a> |
+| 🟡 Provisional | **96** | 24 Nov 2026 | <a href="../../data/contributors/BB.json">JSON</a> |
 
 </div>
 
@@ -503,7 +503,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/bajedev"><img src="https://avatars.githubusercontent.com/u/32736293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bajedev"><b>Theo Taylor</b></a><br><sub>&#64;bajedev · 9 followers</sub></td>
-<td align="right"><b>22</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>

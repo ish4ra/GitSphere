@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/BZ.json">JSON</a> |
 
-> **Not yet re-verified.** 80 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 65 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -165,70 +165,70 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/DavidAMcIntosh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidAMcIntosh/winston-app"><b>DavidAMcIntosh/winston-app</b></a></td>
+<td><img src="https://github.com/DavidAMcIntosh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidAMcIntosh/winston-app"><b>DavidAMcIntosh/winston-app</b></a><br><sub>This is an lb4 app used to display logging to a file using the Winston library.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/Energy-Ledger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Energy-Ledger/Energy-Ledger-User-UI"><b>Energy-Ledger/Energy-Ledger-User-UI</b></a></td>
+<td><img src="https://github.com/Energy-Ledger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Energy-Ledger/Energy-Ledger-User-UI"><b>Energy-Ledger/Energy-Ledger-User-UI</b></a><br><sub>The view panels seen by the supply chain users</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/iamnotamecha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamnotamecha/PIN2DMD-v1.37"><b>iamnotamecha/PIN2DMD-v1.37</b></a></td>
+<td><img src="https://github.com/iamnotamecha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamnotamecha/PIN2DMD-v1.37"><b>iamnotamecha/PIN2DMD-v1.37</b></a><br><sub>The original PIN2DMD V1.37 project as it seems to have disappeared..</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/krispyre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krispyre/fortress"><b>krispyre/fortress</b></a></td>
+<td><img src="https://github.com/krispyre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krispyre/fortress"><b>krispyre/fortress</b></a><br><sub>the awesome online multiplayer game based on 天下太平 i love squid gaym</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/BitcoinCopy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitcoinCopy/ICO-Sells-over-Telegram-added-Website-updates-done"><b>BitcoinCopy/ICO-Sells-over-Telegram-added-Website-updates-done</b></a></td>
+<td><img src="https://github.com/BitcoinCopy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitcoinCopy/ICO-Sells-over-Telegram-added-Website-updates-done"><b>BitcoinCopy/ICO-Sells-over-Telegram-added-Website-updates-done</b></a><br><sub>We added sells over Telegram and setted down the amount to participate in our ICO. It was a wish by our Community.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/Deaf-Web-Admin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Deaf-Web-Admin/Evaluacion1_CSS"><b>Deaf-Web-Admin/Evaluacion1&#95;CSS</b></a></td>
+<td><img src="https://github.com/Deaf-Web-Admin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Deaf-Web-Admin/Evaluacion1_CSS"><b>Deaf-Web-Admin/Evaluacion1&#95;CSS</b></a><br><sub>WepPage de Banda (Beethoven&#39;s Nightmare)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/DuckRun2FGCOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DuckRun2FGCOG/website"><b>DuckRun2FGCOG/website</b></a></td>
+<td><img src="https://github.com/DuckRun2FGCOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DuckRun2FGCOG/website"><b>DuckRun2FGCOG/website</b></a><br><sub>The website of the Full Gospel Church of God in Duck Run 2</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/ezlosswm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ezlosswm/bayside-buzz"><b>ezlosswm/bayside-buzz</b></a></td>
+<td><img src="https://github.com/ezlosswm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ezlosswm/bayside-buzz"><b>ezlosswm/bayside-buzz</b></a><br><sub>Bayside Buzz - Events buletin board made with Go, Templ, HTMX &amp; PostgreSQL.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>templ</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/franckporcher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franckporcher/perl5-Franckys-Error"><b>franckporcher/perl5-Franckys-Error</b></a></td>
+<td><img src="https://github.com/franckporcher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franckporcher/perl5-Franckys-Error"><b>franckporcher/perl5-Franckys-Error</b></a><br><sub>Franckys::Error - Developed for the &quot;MUTINY Tahiti&quot; Project</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Perl</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/GirlWhoCodes14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GirlWhoCodes14/Report-Card-Generator"><b>GirlWhoCodes14/Report-Card-Generator</b></a></td>
+<td><img src="https://github.com/GirlWhoCodes14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GirlWhoCodes14/Report-Card-Generator"><b>GirlWhoCodes14/Report-Card-Generator</b></a><br><sub>Report Card Generator by Alexis Ayuso.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
@@ -242,28 +242,28 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/happyherp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/happyherp/self-dev"><b>happyherp/self-dev</b></a></td>
+<td><img src="https://github.com/happyherp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/happyherp/self-dev"><b>happyherp/self-dev</b></a><br><sub>A self improving program</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/jennxsierra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jennxsierra/ub-formflow"><b>jennxsierra/ub-formflow</b></a></td>
+<td><img src="https://github.com/jennxsierra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jennxsierra/ub-formflow"><b>jennxsierra/ub-formflow</b></a><br><sub>Portfolio Website for SPP3 as part of the &#91;CMPS3141&#93; Human Computer Interface course at the University of Belize</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/jimidle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jimidle/tsqlparser"><b>jimidle/tsqlparser</b></a></td>
+<td><img src="https://github.com/jimidle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jimidle/tsqlparser"><b>jimidle/tsqlparser</b></a><br><sub>An implementation of an ANTLR4 TSQL grammar at the 2008R2 spec</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TSQL</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/PolyBTC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PolyBTC/Going-Away-from-MintMe-Exchange"><b>PolyBTC/Going-Away-from-MintMe-Exchange</b></a></td>
+<td><img src="https://github.com/PolyBTC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PolyBTC/Going-Away-from-MintMe-Exchange"><b>PolyBTC/Going-Away-from-MintMe-Exchange</b></a><br><sub>We are not the red cross or something, Mintmes ground setup is that the Owners pay a fee called DONATION at every trade…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,9 +732,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 80 entries were carried over from the previous dataset and are pending revalidation.
+- 65 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 20 of 48 in round 1.
+- **Location discovery:** term 23 of 48 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

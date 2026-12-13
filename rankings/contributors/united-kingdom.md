@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/leostera"><img src="https://avatars.githubusercontent.com/u/854222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leostera"><b>Leo Ostera</b></a><br><sub>&#64;leostera · 997 followers</sub></td>
+<td><a href="https://github.com/leostera"><img src="https://avatars.githubusercontent.com/u/854222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leostera"><b>Leo Ostera</b></a><br><sub>&#64;leostera · 1,013 followers</sub></td>
 <td align="right"><b>15,135</b></td>
 <td align="right">15,010</td>
 <td align="right">51</td>
@@ -115,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/M-Colley"><img src="https://avatars.githubusercontent.com/u/39366189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M-Colley"><b>Mark Colley</b></a><br><sub>&#64;M-Colley · 115 followers</sub></td>
+<td><a href="https://github.com/M-Colley"><img src="https://avatars.githubusercontent.com/u/39366189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M-Colley"><b>Mark Colley</b></a><br><sub>&#64;M-Colley · 114 followers</sub></td>
 <td align="right"><b>8,266</b></td>
 <td align="right">3,553</td>
 <td align="right">4,448</td>
@@ -529,7 +529,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/robmarkcole"><img src="https://avatars.githubusercontent.com/u/11855322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robmarkcole"><b>Robin Cole</b></a><br><sub>&#64;robmarkcole · 2,121 followers</sub></td>
+<td><a href="https://github.com/robmarkcole"><img src="https://avatars.githubusercontent.com/u/11855322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robmarkcole"><b>Robin Cole</b></a><br><sub>&#64;robmarkcole · 2,122 followers</sub></td>
 <td align="right"><b>1,410</b></td>
 <td align="right">834</td>
 <td align="right">179</td>
@@ -718,7 +718,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/salaboy"><img src="https://avatars.githubusercontent.com/u/271966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salaboy"><b>salaboy</b></a><br><sub>&#64;salaboy · 892 followers</sub></td>
+<td><a href="https://github.com/salaboy"><img src="https://avatars.githubusercontent.com/u/271966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salaboy"><b>salaboy</b></a><br><sub>&#64;salaboy · 891 followers</sub></td>
 <td align="right"><b>763</b></td>
 <td align="right">485</td>
 <td align="right">124</td>

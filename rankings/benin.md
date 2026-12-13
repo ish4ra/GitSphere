@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **29** | 10 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
+| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
 
 </div>
 
@@ -46,7 +46,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterTravel"><b>JideGuru/FlutterTravel</b></a><br><sub>Flutter representation of a Travel App Concept.</sub></td>
 <td align="right"><b>1,191</b></td>
-<td align="right">315</td>
+<td align="right">314</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -224,6 +224,503 @@
 <td align="right">19</td>
 <td>HTML</td>
 </tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/rich-alert-dialogs"><b>JideGuru/rich-alert-dialogs</b></a> <sub>archived</sub><br><sub>A Flutter plugin for displaying cool alert dialogs.</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">14</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/youtube_videos"><b>JideGuru/youtube&#95;videos</b></a></td>
+<td align="right"><b>53</b></td>
+<td align="right">46</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/weather_neumorphism_ui"><b>JideGuru/weather&#95;neumorphism&#95;ui</b></a></td>
+<td align="right"><b>35</b></td>
+<td align="right">1</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterTrailers"><b>JideGuru/FlutterTrailers</b></a><br><sub>A flutter App to download Movie Trailers.</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">16</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/material-about"><b>JideGuru/material-about</b></a> <sub>archived</sub><br><sub>An about screen to use in your Mobile apps.</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">7</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/Aw-Jeez"><b>JideGuru/Aw-Jeez</b></a><br><sub>A simple app to demonstrate riverpod using Rick and Morty API(https://rickandmortyapi.com/)</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">2</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/Pokemon-App"><b>JideGuru/Pokemon-App</b></a><br><sub>Pokemon App with animations, beautiful UI and network call.</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">9</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterWeb-Movies"><b>JideGuru/FlutterWeb-Movies</b></a></td>
+<td align="right"><b>27</b></td>
+<td align="right">10</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/dev_icons"><b>JideGuru/dev&#95;icons</b></a><br><sub>A Flutter package to use DevIcons https://devicon.dev/</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">1</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/terrain_gen_element_embedding_flutter"><b>JideGuru/terrain&#95;gen&#95;element&#95;embedding&#95;flutter</b></a></td>
+<td align="right"><b>23</b></td>
+<td align="right">1</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/flutter-tic-tac-toe"><b>JideGuru/flutter-tic-tac-toe</b></a><br><sub>This is a basic Tic-tac-toe game with sleek animations and AI opponent</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">4</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/basic_flutter_animations"><b>JideGuru/basic&#95;flutter&#95;animations</b></a></td>
+<td align="right"><b>19</b></td>
+<td align="right">3</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/simple-drawing-app-collab"><b>JideGuru/simple-drawing-app-collab</b></a></td>
+<td align="right"><b>15</b></td>
+<td align="right">1</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/flutter-web-samples"><b>JideGuru/flutter-web-samples</b></a><br><sub>Flutter Web Samples</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">2</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/monlasan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monlasan/Saasvite"><b>monlasan/Saasvite</b></a><br><sub>Open-source multi-tenant backend app built with AdonisJS and MongoDB 🍀.</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/flappy_bird_stream"><b>JideGuru/flappy&#95;bird&#95;stream</b></a></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/obrymec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obrymec/gitlab_home_page_clone"><b>obrymec/gitlab&#95;home&#95;page&#95;clone</b></a><br><sub>The old home page clone of GitLab website.</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/orace-github.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orace-github/ebpf-coupled-congestion-controler"><b>orace-github/ebpf-coupled-congestion-controler</b></a><br><sub>A master tcp congestion controler based on tcp&#95;reno, tcp&#95;cubic, tcp&#95;vegas, tcp&#95;bbr implemented with ebpf</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">1</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/Souraka229.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Souraka229/-founders-kit-fr"><b>Souraka229/-founders-kit-fr</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/Tryboy869.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tryboy869/llm-rag-booster-allpath"><b>Tryboy869/llm-rag-booster-allpath</b></a><br><sub>Lightweight LLM-agnostic RAG: BM25 retrieval + a universal LLM client (OpenAI, Groq, Anthropic, Ollama). No vector DB,…</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/Pinite37.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pinite37/Mario_game"><b>Pinite37/Mario&#95;game</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/roazagba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roazagba/apimtnmomo"><b>roazagba/apimtnmomo</b></a><br><sub>This package lets you directly integrate the MTN MoMo API for Laravel without using any payment aggregator, giving you…</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">2</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/maxoreli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxoreli/boilerplate-mvp"><b>maxoreli/boilerplate-mvp</b></a><br><sub>This is a boilerplate project Android for start MVP architecture</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/malickramzy-sopodou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malickramzy-sopodou/ctf-writeups"><b>malickramzy-sopodou/ctf-writeups</b></a><br><sub>🏆 Mes writeups de challenges CTF</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/delsDin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/delsDin/kadipy"><b>delsDin/kadipy</b></a><br><sub>Une bibliothèque Python conçue pour les agronomes, chercheurs et développeurs travaillant sur les données agricoles au…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/AresGn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AresGn/Breathly"><b>AresGn/Breathly</b></a><br><sub>Let your PC breathe 🌬️ Free, open-source tool that explains why your PC is slow and fixes it safely: diagnosis, safe d…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/misterkante.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misterkante/cc-model-router"><b>misterkante/cc-model-router</b></a><br><sub>Route Claude Code tasks to Haiku, Sonnet or Opus by task type, with a 48-run cost/quality benchmark, verification and e…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/Appolinairee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Appolinairee/modelisation-of-wireless-power-transfer"><b>Appolinairee/modelisation-of-wireless-power-transfer</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/chrisregis100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisregis100/regis-kit-starter"><b>chrisregis100/regis-kit-starter</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/barbeblanche96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barbeblanche96/feathers-fake-blog-api"><b>barbeblanche96/feathers-fake-blog-api</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">7</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/AchilleHnt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AchilleHnt/commandes"><b>AchilleHnt/commandes</b></a><br><sub>Mini Système de Gestion de Commandes</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/aureldsk02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aureldsk02/black-hole"><b>aureldsk02/black-hole</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/FreidCoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FreidCoders/halfSolution"><b>FreidCoders/halfSolution</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><img src="https://github.com/osiastossou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osiastossou/finite_volume_project"><b>osiastossou/finite&#95;volume&#95;project</b></a><br><sub>Finite volume method for two dimensional flow in Porous media</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>MATLAB</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/salemnouhou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salemnouhou/FTC-W3-SALEM"><b>salemnouhou/FTC-W3-SALEM</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/tohib09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tohib09/CVE-2025-69212-PoC"><b>tohib09/CVE-2025-69212-PoC</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/Hop-Syder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hop-Syder/Dexty-agent-skills-2026"><b>Hop-Syder/Dexty-agent-skills-2026</b></a><br><sub>Desty 3.0 - Système multi-agents et référentiel de skills d&#39;ingénierie full stack (2026). Développé par Nexus Partner.</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/Orphe-H.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orphe-H/iphone16-page-clone"><b>Orphe-H/iphone16-page-clone</b></a><br><sub>A clone of iphone 16 site https://www.apple.com/fr/iphone-16-pro/ visible on https://iphone16-siteclone-git-main-orphe-…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><img src="https://github.com/Vic-rider.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vic-rider/countries-speaking-languages"><b>Vic-rider/countries-speaking-languages</b></a><br><sub>Query country information to know if it has a language as official language or native language</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/Abdoul-wakilou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdoul-wakilou/abdoul-wakilou-tiga"><b>Abdoul-wakilou/abdoul-wakilou-tiga</b></a><br><sub>Portfolio</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/cjdotdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cjdotdev/linkedin-scheduler"><b>cjdotdev/linkedin-scheduler</b></a><br><sub>Write LinkedIn posts as Markdown, push, and a Cloudflare Worker on your own account publishes each one at its minute. N…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/Faridadss7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Faridadss7/awesome-tech-repos-2026"><b>Faridadss7/awesome-tech-repos-2026</b></a><br><sub>1,000 curated GitHub repos across 12 tech domains. 100% validation rate, automated discovery, bilingual docs, web inter…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/Maw1847.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maw1847/online_workspace"><b>Maw1847/online&#95;workspace</b></a><br><sub>application web d&#39;espace de travail en ligne</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/Medcell1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Medcell1/Taste-Food-App"><b>Medcell1/Taste-Food-App</b></a><br><sub>A flutter Food Ordering Platform &#124;&#124; FireBase&#124;&#124; Provider</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><img src="https://github.com/Noforcingabdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noforcingabdev/Noforcingabdev"><b>Noforcingabdev/Noforcingabdev</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/silassare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silassare/gobl"><b>silassare/gobl</b></a><br><sub>Gobl allows you to use a Database Abstraction Layer (DBAL) and Object-Relational Mapping (ORM) to query your database w…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/stevendaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevendaye/ebay-clone"><b>stevendaye/ebay-clone</b></a><br><sub>Ebay.com Clone &#124; MERN Stack - MongoDB - Express.js - React.js - Node.js - Redux Toolkit</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/thetallralph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thetallralph/creative-circle-website"><b>thetallralph/creative-circle-website</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/Diopa08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Diopa08/notes"><b>Diopa08/notes</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/donJusto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donJusto/Ticknet"><b>donJusto/Ticknet</b></a><br><sub>Ionic bus app</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/meschack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meschack/quickv-test"><b>meschack/quickv-test</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/zetsu01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zetsu01/flutter_androidnotificationlistener_plugin"><b>zetsu01/flutter&#95;androidnotificationlistener&#95;plugin</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/20Frederic20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/20Frederic20/concessionnaire"><b>20Frederic20/concessionnaire</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/AbdoulOuadoud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdoulOuadoud/Weight-Manager-CHATBOT"><b>AbdoulOuadoud/Weight-Manager-CHATBOT</b></a><br><sub>Programme nutritionnel et de gym personnalisé</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><img src="https://github.com/Cabrel17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cabrel17/Financial_news_sentiment_analysis"><b>Cabrel17/Financial&#95;news&#95;sentiment&#95;analysis</b></a><br><sub>This project focuses on the detailed analysis of a large corpus of financial news data to discover correlations between…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/Cyborg-229.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyborg-229/DREAM_ISLAND"><b>Cyborg-229/DREAM&#95;ISLAND</b></a><br><sub>Welcome to Dream Island.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/daphneniwaju.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daphneniwaju/fintechminer"><b>daphneniwaju/fintechminer</b></a><br><sub>Recommandation&#39;s system for the african fintechs</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/DeograciasAdanlokonon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeograciasAdanlokonon/NaturalLanguage"><b>DeograciasAdanlokonon/NaturalLanguage</b></a><br><sub>👨💻 Using Natural Language to insert data into GoogleSheet via Sheety API</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/elfridw4-ops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elfridw4-ops/NukeMap-3D-Edu"><b>elfridw4-ops/NukeMap-3D-Edu</b></a><br><sub>Educational tool reflecting historical nuclear scaling laws using 3D visualization.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/Faithy-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Faithy-dev/tic-tac-toe-js"><b>Faithy-dev/tic-tac-toe-js</b></a><br><sub>A simple Tic-Tac-Toe game built with JavaScript</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/fhermas22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fhermas22/ministore"><b>fhermas22/ministore</b></a><br><sub>MiniStore is a lightweight and elegant product showcase mobile application built with Flutter.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/GangloUlrich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GangloUlrich/dematerialisation-appels-d-offres"><b>GangloUlrich/dematerialisation-appels-d-offres</b></a><br><sub>Permettre le retrait numérique des dossiers d&#39;appels d&#39;offres , la soumission et l&#39;évaluation des offres.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Blade</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/GeekOnHeels01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeekOnHeels01/moi_aussi_flutter"><b>GeekOnHeels01/moi&#95;aussi&#95;flutter</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/Haks-DE-Worker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Haks-DE-Worker/applications-dart-programming"><b>Haks-DE-Worker/applications-dart-programming</b></a><br><sub>To push mini projects that I am working on to improve my skills in dart programming</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/Kazeo57.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kazeo57/benin_service_chatbot"><b>Kazeo57/benin&#95;service&#95;chatbot</b></a><br><sub>Here is a work on Chatbot for public service poewered by Retrieval Augmented Generation.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/KennethKpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KennethKpn/choose-site"><b>KennethKpn/choose-site</b></a><br><sub>Nike x CHOOSE - Landing page demo e-commerce chaussures (React + Tailwind CDN, fichier unique)</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/Kimmyungetouh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kimmyungetouh/dj_clean_database"><b>Kimmyungetouh/dj&#95;clean&#95;database</b></a><br><sub>Django utility to have a clean and updated database</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/Kinbor1994.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kinbor1994/cash_box_manager"><b>Kinbor1994/cash&#95;box&#95;manager</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/olalbns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olalbns/HyprClip"><b>olalbns/HyprClip</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/OthnielDona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OthnielDona/django-rest-tutorial"><b>OthnielDona/django-rest-tutorial</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/rophpad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rophpad/devxdev"><b>rophpad/devxdev</b></a><br><sub>Find working partners and explore GitHub developer profiles.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
 </tbody>
 </table>
 
@@ -232,8 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 70 stars; 29 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

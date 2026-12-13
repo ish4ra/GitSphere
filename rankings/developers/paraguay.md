@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **584** | 05 Dec 2026 | <a href="../../data/developers/PY.json">JSON</a> |
+| 🟡 Provisional | **584** | 06 Dec 2026 | <a href="../../data/developers/PY.json">JSON</a> |
 
 </div>
 
@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/blaszorrilla"><img src="https://avatars.githubusercontent.com/u/37028794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blaszorrilla"><b>Blas Zorrilla</b></a><br><sub>&#64;blaszorrilla</sub></td>
-<td align="right"><b>400</b></td>
+<td align="right"><b>410</b></td>
 <td align="right">26</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -387,17 +387,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/rparrapy"><img src="https://avatars.githubusercontent.com/u/742097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rparrapy"><b>Rodrigo Parra</b></a><br><sub>&#64;rparrapy</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">76</td>
-<td><sub>Asunción, Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/nicupop729"><img src="https://avatars.githubusercontent.com/u/83596135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicupop729"><b>Nicolae Pop</b></a><br><sub>&#64;nicupop729</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">56</td>
 <td><sub>Paraguay - at the moment</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/rparrapy"><img src="https://avatars.githubusercontent.com/u/742097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rparrapy"><b>Rodrigo Parra</b></a><br><sub>&#64;rparrapy</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">76</td>
+<td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

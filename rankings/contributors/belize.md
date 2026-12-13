@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **90** | 23 Nov 2026 | <a href="../../data/contributors/BZ.json">JSON</a> |
+| 🟡 Provisional | **90** | 24 Nov 2026 | <a href="../../data/contributors/BZ.json">JSON</a> |
 
 </div>
 
@@ -44,8 +44,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/DrianeDiojanPerez"><img src="https://avatars.githubusercontent.com/u/103059421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrianeDiojanPerez"><b>Driane Diojan Perez</b></a><br><sub>&#64;DrianeDiojanPerez · 2 followers</sub></td>
-<td align="right"><b>1,122</b></td>
-<td align="right">1,095</td>
+<td align="right"><b>1,310</b></td>
+<td align="right">1,282</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -313,15 +313,6 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/HungOnCode"><img src="https://avatars.githubusercontent.com/u/148939231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HungOnCode"><b>Dr. Daniel Hung</b></a><br><sub>&#64;HungOnCode · 12 followers</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">20</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/FranceCawich"><img src="https://avatars.githubusercontent.com/u/72179627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranceCawich"><b>Francis Cawich</b></a><br><sub>&#64;FranceCawich · 5 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">16</td>
@@ -330,13 +321,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/AsherDMckoy"><img src="https://avatars.githubusercontent.com/u/47760625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsherDMckoy"><b>Asher D. Mckoy</b></a><br><sub>&#64;AsherDMckoy · 0 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">28</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/HungOnCode"><img src="https://avatars.githubusercontent.com/u/148939231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HungOnCode"><b>Dr. Daniel Hung</b></a><br><sub>&#64;HungOnCode · 12 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">16</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -843,7 +843,7 @@
 - **Measured:** 188 of 374 discovered developers (186 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 20 of 48 in round 1.
+- **Location discovery:** term 23 of 48 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

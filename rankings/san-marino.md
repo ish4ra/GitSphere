@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/SM.json">JSON</a> |
 
-> **Not yet re-verified.** 85 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 80 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -130,35 +130,35 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/dsii-2020-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsii-2020-unirsm/archive"><b>dsii-2020-unirsm/archive</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/dsii-2020-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsii-2020-unirsm/archive"><b>dsii-2020-unirsm/archive</b></a> <sub>archived</sub><br><sub>DSII 2020 &#124; Laboratorio design di sistemi interattivi per informazione (ICAR/13)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/N1K0232.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/N1K0232/BarManagerApplication"><b>N1K0232/BarManagerApplication</b></a></td>
+<td><img src="https://github.com/N1K0232.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/N1K0232/BarManagerApplication"><b>N1K0232/BarManagerApplication</b></a><br><sub>my project for a beach bar application</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/botikasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/botikasm/lyj-framework"><b>botikasm/lyj-framework</b></a></td>
+<td><img src="https://github.com/botikasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/botikasm/lyj-framework"><b>botikasm/lyj-framework</b></a><br><sub>This is Botika&#39;s main framework used in production for many applications.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/NoWayToFix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoWayToFix/Reihitsu"><b>NoWayToFix/Reihitsu</b></a></td>
+<td><img src="https://github.com/NoWayToFix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoWayToFix/Reihitsu"><b>NoWayToFix/Reihitsu</b></a><br><sub>灵笔</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/robertgasperoni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertgasperoni/PLC_INOUT"><b>robertgasperoni/PLC&#95;INOUT</b></a></td>
+<td><img src="https://github.com/robertgasperoni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertgasperoni/PLC_INOUT"><b>robertgasperoni/PLC&#95;INOUT</b></a><br><sub>Demo for Using Arduino PLC IDE with Arduino OPTA 8, for ModBus TCP protocol</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 103 attributed candidates are tracked.
-- 85 entries were carried over from the previous dataset and are pending revalidation.
+- 80 entries were carried over from the previous dataset and are pending revalidation.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

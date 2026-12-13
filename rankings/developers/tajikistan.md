@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **452** | 05 Dec 2026 | <a href="../../data/developers/TJ.json">JSON</a> |
+| 🟡 Provisional | **452** | 06 Dec 2026 | <a href="../../data/developers/TJ.json">JSON</a> |
 
 </div>
 
@@ -2438,7 +2438,7 @@
 </tr>
 <tr>
 <td align="right">346</td>
-<td><a href="https://github.com/Khayom1"><img src="https://avatars.githubusercontent.com/u/142344499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khayom1"><b>Khayom Abdurahmonov</b></a><br><sub>&#64;Khayom1</sub></td>
+<td><a href="https://github.com/Khayom1"><img src="https://avatars.githubusercontent.com/u/142344499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khayom1"><b>Абдураҳмонов Хайём Орифхуҷаевич</b></a><br><sub>&#64;Khayom1</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">23</td>
 <td><sub>Tajikistan</sub></td>

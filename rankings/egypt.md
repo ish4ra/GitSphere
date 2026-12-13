@@ -87,8 +87,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/M-Abozaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M-Abozaid/esp32-c3-adblock"><b>M-Abozaid/esp32-c3-adblock</b></a><br><sub>Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit FNV-1a hashes in flash, binary-searche…</sub></td>
-<td align="right"><b>3,755</b></td>
-<td align="right">435</td>
+<td align="right"><b>3,756</b></td>
+<td align="right">436</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/amElnagdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amElnagdy/guard-skills"><b>amElnagdy/guard-skills</b></a><br><sub>Guard skills for coding agents, quality gates that catch AI-generated failure modes in code, tests, and docs</sub></td>
-<td align="right"><b>1,337</b></td>
+<td align="right"><b>1,340</b></td>
 <td align="right">143</td>
 <td>—</td>
 </tr>
@@ -486,7 +486,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/mohyware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohyware/clip-js"><b>mohyware/clip-js</b></a><br><sub>online video editor built with nextjs, remotion and ffmpeg (web assembly port) for render.</sub></td>
-<td align="right"><b>776</b></td>
+<td align="right"><b>777</b></td>
 <td align="right">95</td>
 <td>TypeScript</td>
 </tr>
@@ -716,10 +716,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Mostafa-Samir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mostafa-Samir/DNC-tensorflow"><b>Mostafa-Samir/DNC-tensorflow</b></a><br><sub>A TensorFlow implementation of DeepMind&#39;s Differential Neural Computers (DNC)</sub></td>
-<td align="right"><b>578</b></td>
-<td align="right">160</td>
-<td>Jupyter Notebook</td>
+<td><img src="https://github.com/abdumostafa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdumostafa/awesome-in-arabic"><b>abdumostafa/awesome-in-arabic</b></a><br><sub>A collection of awesome developer accounts (Twitter, Facebook,...) 👨💻 that enrich Arabic content, podcasts, articles,…</sub></td>
+<td align="right"><b>579</b></td>
+<td align="right">99</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 578 stars; 150 attributed candidates are tracked.
-- 144 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 579 stars; 150 attributed candidates are tracked.
+- 138 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

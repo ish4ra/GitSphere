@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LR.json">JSON</a> |
 
-> **Not yet re-verified.** 84 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 70 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -137,42 +137,42 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/gdgmonrovia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdgmonrovia/colabo"><b>gdgmonrovia/colabo</b></a></td>
+<td><img src="https://github.com/gdgmonrovia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdgmonrovia/colabo"><b>gdgmonrovia/colabo</b></a><br><sub>A space to get acquited with everything github and to learn how to collaborate with others - A GDG Monrovia Project</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/cruso003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cruso003/conduit"><b>cruso003/conduit</b></a></td>
+<td><img src="https://github.com/cruso003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cruso003/conduit"><b>cruso003/conduit</b></a><br><sub>Conduit is a high-performance web framework built on the Codon compiler. It compiles Python-like code to native machine…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>LLVM</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/holderj-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holderj-dev/Maui.CircularProgress.Net"><b>holderj-dev/Maui.CircularProgress.Net</b></a></td>
+<td><img src="https://github.com/holderj-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/holderj-dev/Maui.CircularProgress.Net"><b>holderj-dev/Maui.CircularProgress.Net</b></a><br><sub>A beautiful, highly customizable circular progress bar control for .NET MAUI with multiple shapes (Circular, Arch, Flat…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/Ogiwara-unu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ogiwara-unu/SafeSteps"><b>Ogiwara-unu/SafeSteps</b></a></td>
+<td><img src="https://github.com/Ogiwara-unu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ogiwara-unu/SafeSteps"><b>Ogiwara-unu/SafeSteps</b></a><br><sub>SafeSteps is a mobile application built with Ionic and Firebase, designed to enhance the hiking experience by providing…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/benjaminangafua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benjaminangafua/ekklesia-record"><b>benjaminangafua/ekklesia-record</b></a></td>
+<td><img src="https://github.com/benjaminangafua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benjaminangafua/ekklesia-record"><b>benjaminangafua/ekklesia-record</b></a><br><sub>Church App</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/Byaxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Byaxy/Byaxy.github.io"><b>Byaxy/Byaxy.github.io</b></a></td>
+<td><img src="https://github.com/Byaxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Byaxy/Byaxy.github.io"><b>Byaxy/Byaxy.github.io</b></a><br><sub>A static website created during the ALX-Frontend project using advanced HTML and CSS</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -186,7 +186,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/HerculesNimley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HerculesNimley/Portfolio"><b>HerculesNimley/Portfolio</b></a></td>
+<td><img src="https://github.com/HerculesNimley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HerculesNimley/Portfolio"><b>HerculesNimley/Portfolio</b></a><br><sub>Just trying things out</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -207,28 +207,28 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/korsorEmmanuel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/korsorEmmanuel/korsorEmmanuel"><b>korsorEmmanuel/korsorEmmanuel</b></a></td>
+<td><img src="https://github.com/korsorEmmanuel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/korsorEmmanuel/korsorEmmanuel"><b>korsorEmmanuel/korsorEmmanuel</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/pastoreekahk96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pastoreekahk96/alx-pre_course"><b>pastoreekahk96/alx-pre&#95;course</b></a></td>
+<td><img src="https://github.com/pastoreekahk96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pastoreekahk96/alx-pre_course"><b>pastoreekahk96/alx-pre&#95;course</b></a><br><sub>I&#39;m now a ALX Student, this is my first repository as a full-stack engineer</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/seaniaborbor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seaniaborbor/high-school-website"><b>seaniaborbor/high-school-website</b></a></td>
+<td><img src="https://github.com/seaniaborbor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seaniaborbor/high-school-website"><b>seaniaborbor/high-school-website</b></a><br><sub>A full stack website for high school in settings like Liberia</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/tangaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tangaye/schoolmate"><b>tangaye/schoolmate</b></a></td>
+<td><img src="https://github.com/tangaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tangaye/schoolmate"><b>tangaye/schoolmate</b></a><br><sub>This is a project that is aimed at providing a system that High schools will use to manage students information and as…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Blade</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 84 entries were carried over from the previous dataset and are pending revalidation.
+- 70 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 42 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

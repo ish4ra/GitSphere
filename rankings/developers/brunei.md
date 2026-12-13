@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **350** | 05 Dec 2026 | <a href="../../data/developers/BN.json">JSON</a> |
+| 🟡 Provisional | **350** | 06 Dec 2026 | <a href="../../data/developers/BN.json">JSON</a> |
 
 </div>
 
@@ -338,51 +338,51 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/KaramelBytes"><img src="https://avatars.githubusercontent.com/u/72232709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KaramelBytes"><b>Jeremiah Henning</b></a><br><sub>&#64;KaramelBytes</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">6</td>
+<td><sub>Brunei Darussalam</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/alijanah"><img src="https://avatars.githubusercontent.com/u/106218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alijanah"><b>Ali Janah Abdullah</b></a><br><sub>&#64;alijanah</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/adibsyauqi"><img src="https://avatars.githubusercontent.com/u/62271679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adibsyauqi"><b>Adib Syauqi</b></a><br><sub>&#64;adibsyauqi</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Bandar Seri Begawan</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Faiz-Rahim"><img src="https://avatars.githubusercontent.com/u/163799543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faiz-Rahim"><b>Faiz</b></a><br><sub>&#64;Faiz-Rahim</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/MuizzKasim"><img src="https://avatars.githubusercontent.com/u/125282326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuizzKasim"><b>Muizz Kasim</b></a><br><sub>&#64;MuizzKasim</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">15</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/nhvayiris"><img src="https://avatars.githubusercontent.com/u/16811332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nhvayiris"><b>nhvayiris</b></a><br><sub>&#64;nhvayiris</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">12</td>
 <td><sub>Brunei</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Amirulrosli"><img src="https://avatars.githubusercontent.com/u/60535207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amirulrosli"><b>Amirlrosli</b></a><br><sub>&#64;Amirulrosli</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">9</td>
-<td><sub>Brunei Darussalam</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/KaramelBytes"><img src="https://avatars.githubusercontent.com/u/72232709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KaramelBytes"><b>Jeremiah Henning</b></a><br><sub>&#64;KaramelBytes</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">6</td>
 <td><sub>Brunei Darussalam</sub></td>
 </tr>
 <tr>
@@ -2480,7 +2480,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 350 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 20 of 47 in round 1.
+- **Location discovery:** term 23 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

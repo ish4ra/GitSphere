@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
+| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/UZ.json">JSON</a> |
 
 </div>
 
@@ -716,10 +716,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/abadovsardor45-alt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abadovsardor45-alt/1"><b>abadovsardor45-alt/1</b></a></td>
+<td><img src="https://github.com/yunusga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yunusga/postcss-momentum-scrolling"><b>yunusga/postcss-momentum-scrolling</b></a><br><sub>PostCSS plugin add &#39;momentum&#39; style scrolling behavior (-webkit-overflow-scrolling: touch) for elements with overflow (…</sub></td>
 <td align="right"><b>70</b></td>
-<td align="right">0</td>
-<td>HTML</td>
+<td align="right">1</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -727,8 +727,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.

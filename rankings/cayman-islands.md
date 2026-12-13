@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/KY.json">JSON</a> |
 
-> **Not yet re-verified.** 12 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -634,17 +632,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/codecayman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codecayman/WomenCodeCayman"><b>codecayman/WomenCodeCayman</b></a></td>
+<td><img src="https://github.com/QuidLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuidLabs/IMO"><b>QuidLabs/IMO</b></a><br><sub>dictionary.com/browse/quid</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>HTML</td>
+<td align="right">2</td>
+<td>Solidity</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/QuidLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuidLabs/IMO"><b>QuidLabs/IMO</b></a></td>
+<td><img src="https://github.com/codecayman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codecayman/WomenCodeCayman"><b>codecayman/WomenCodeCayman</b></a><br><sub>Activity Files for WomenCodeCayman Course</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
-<td>Solidity</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -669,28 +667,28 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/DashInvests.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DashInvests/dif-ips"><b>DashInvests/dif-ips</b></a></td>
+<td><img src="https://github.com/DashInvests.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DashInvests/dif-ips"><b>DashInvests/dif-ips</b></a><br><sub>Dash Investment Foundation - Improvement Proposals</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/DCFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DCFoundation/agoric-vstorage-viewer"><b>DCFoundation/agoric-vstorage-viewer</b></a></td>
+<td><img src="https://github.com/DCFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DCFoundation/agoric-vstorage-viewer"><b>DCFoundation/agoric-vstorage-viewer</b></a><br><sub>Agoric chain Vstorage viewer</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/kap-foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kap-foundation/kap-foundation"><b>kap-foundation/kap-foundation</b></a></td>
+<td><img src="https://github.com/kap-foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kap-foundation/kap-foundation"><b>kap-foundation/kap-foundation</b></a><br><sub>This repository houses the DAO smart contracts for the KAP Games.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/keVIMena98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keVIMena98/CryptoPresis"><b>keVIMena98/CryptoPresis</b></a></td>
+<td><img src="https://github.com/keVIMena98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keVIMena98/CryptoPresis"><b>keVIMena98/CryptoPresis</b></a><br><sub>This is the Official Repository for the CryptoPresis NFT collection.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -711,14 +709,14 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/restaking-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/restaking-cloud/pno-for-plus"><b>restaking-cloud/pno-for-plus</b></a></td>
+<td><img src="https://github.com/restaking-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/restaking-cloud/pno-for-plus"><b>restaking-cloud/pno-for-plus</b></a><br><sub>Node Cloud Preferred Node Operator Management within MEV Plus</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/s95268.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s95268/RageUI"><b>s95268/RageUI</b></a></td>
+<td><img src="https://github.com/s95268.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s95268/RageUI"><b>s95268/RageUI</b></a><br><sub>Advanced RageUI lib for FiveM.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Lua</td>
@@ -732,7 +730,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 147 attributed candidates are tracked.
-- 12 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 67 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -646,80 +646,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/PaulChola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PaulChola/Connect-HTB-Writeup"><b>PaulChola/Connect-HTB-Writeup</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/richie1988.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richie1988/mobile-firstsetup"><b>richie1988/mobile-firstsetup</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/chaiwa-berian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chaiwa-berian/MomoAPIClientDemo"><b>chaiwa-berian/MomoAPIClientDemo</b></a><br><sub>Momo API Client Demo using Reactive Native</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Clodcodeking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clodcodeking/The-Android-App-Market-on-Google-Play"><b>Clodcodeking/The-Android-App-Market-on-Google-Play</b></a><br><sub>The project contains two datasets: Apps and review. Kindly look at the technics used to clean columns of the pandas Dat…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/cma1uba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cma1uba/Weather-app-main"><b>cma1uba/Weather-app-main</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/elisha2kyakpo1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elisha2kyakpo1/MyTodo-App"><b>elisha2kyakpo1/MyTodo-App</b></a><br><sub>This app helps user organize their work. A user can create a project and inside that project, he/she can create more to…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/emmanuel39hanks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emmanuel39hanks/mac-lid"><b>emmanuel39hanks/mac-lid</b></a><br><sub>macOS menu bar app that keeps your Mac awake while Claude Code or Codex CLI is in turn — then lets it sleep again.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Lembani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lembani/to-do-list"><b>Lembani/to-do-list</b></a><br><sub>A tool that helps to organize your day. It simply lists the things that you need to do and allows you to mark them as c…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/malgamves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malgamves/firebase2graphql-demo"><b>malgamves/firebase2graphql-demo</b></a> <sub>archived</sub><br><sub>A repository with two Web Apps that show a sealess migration from Firebase to GraphQL without losing any functionality</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/malgamves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malgamves/weaviate-servers"><b>malgamves/weaviate-servers</b></a><br><sub>express and hono servers in javascript (typescript coming soon)</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/medsonmoombe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medsonmoombe/leaderboad"><b>medsonmoombe/leaderboad</b></a><br><sub>This project is built with JavaScript, Webpack, HTML &amp; CSS, Leaderboard api. When user clicks on Refresh button it hits…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Musa70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Musa70/Periodontitis-Classification"><b>Musa70/Periodontitis-Classification</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
 </tr>
 </tbody>
 </table>

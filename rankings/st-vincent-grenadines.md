@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **35** | 13 Dec 2026 | <a href="../data/VC.json">JSON</a> |
 
-> **Not yet re-verified.** 32 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 28 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -46,28 +46,28 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/moinetworkllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moinetworkllc/airdrop-web"><b>moinetworkllc/airdrop-web</b></a></td>
+<td><img src="https://github.com/moinetworkllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moinetworkllc/airdrop-web"><b>moinetworkllc/airdrop-web</b></a><br><sub>MOI Airdrop Claim Web application</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/PokerChained"><b>GrapheneLab/PokerChained</b></a></td>
+<td><img src="https://github.com/GrapheneLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrapheneLab/PokerChained"><b>GrapheneLab/PokerChained</b></a><br><sub>Official PokerChained Repository</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/js-snackbar"><b>Kascique/js-snackbar</b></a></td>
+<td><img src="https://github.com/Kascique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kascique/js-snackbar"><b>Kascique/js-snackbar</b></a><br><sub>This is a custom build JavaScript Snackbar. This allow users to create snackbar from JavaScript allowing developers to…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/Colorwall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Colorwall/Colorwall-Interactives"><b>Colorwall/Colorwall-Interactives</b></a></td>
+<td><img src="https://github.com/Colorwall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Colorwall/Colorwall-Interactives"><b>Colorwall/Colorwall-Interactives</b></a><br><sub>This might look empty yes, but this will host, community/Made by me, Interactive wallpapers (one of many features of co…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -277,7 +277,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 35 attributed candidates are tracked.
-- 32 entries were carried over from the previous dataset and are pending revalidation.
+- 28 entries were carried over from the previous dataset and are pending revalidation.
 - 41 multi-repository owners are queued for expansion.
 - **Location discovery:** term 23 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

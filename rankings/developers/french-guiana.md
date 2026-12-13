@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **81** | 05 Dec 2026 | <a href="../../data/developers/GF.json">JSON</a> |
+| 🟡 Provisional | **81** | 06 Dec 2026 | <a href="../../data/developers/GF.json">JSON</a> |
 
 </div>
 

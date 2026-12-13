@@ -5,7 +5,7 @@
 "country": {"code":"SI","name":"Slovenia","slug":"slovenia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":227,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":143,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":220,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":227,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":141,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":220,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOUpvcvQ","name":"Strata","nameWithOwner":"Niko1221/Strata","url":"https://github.com/Niko1221/Strata","description":"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.","stars":61719,"forks":7035,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2026-09-24T16:40:20Z","pushedAt":"2026-12-12T19:06:05Z","archived":false,"owner":{"login":"Niko1221","name":"Niko Veit","type":"User","url":"https://github.com/Niko1221","location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTg4NjEyNzY=","name":"python-cheatsheet","nameWithOwner":"gto76/python-cheatsheet","url":"https://github.com/gto76/python-cheatsheet","description":"Comprehensive Python Cheatsheet","stars":39098,"forks":6691,"primaryLanguage":"Python","license":null,"createdAt":"2018-01-25T04:16:53Z","pushedAt":"2026-07-29T14:56:37Z","archived":false,"owner":{"login":"gto76","name":"Jure Šorn","type":"User","url":"https://github.com/gto76","location":"Ljubljana","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNjIwNDkyMw==","name":"HorizontalPicker","nameWithOwner":"blazsolar/HorizontalPicker","url":"https://github.com/blazsolar/HorizontalPicker","description":"Android widget allowing user to select one item from set of them by swiping left and right.","stars":228,"forks":79,"primaryLanguage":"Java","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-01-24T13:18:02Z","pushedAt":"2017-12-07T17:47:56Z","archived":false,"owner":{"login":"blazsolar","name":"Blaž Šolar","type":"User","url":"https://github.com/blazsolar","location":"Ljubljana, Slovenija","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMDA4MjI5NTg=","name":"ink-table","nameWithOwner":"maticzav/ink-table","url":"https://github.com/maticzav/ink-table","description":"📐A table component for Ink.","stars":227,"forks":36,"primaryLanguage":"TypeScript","license":null,"createdAt":"2017-08-19T21:45:12Z","pushedAt":"2026-12-10T19:02:57Z","archived":false,"owner":{"login":"maticzav","name":"Matic Zavadlal","type":"User","url":"https://github.com/maticzav","location":"Ljubljana, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "39e02fb0f7c5669b",
-"updatedAt": "2026-12-13T05:55:23.527Z",
+"contentHash": "46210b316e4c8d0e",
+"updatedAt": "2026-12-13T06:38:55.169Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T05:55:23.527Z"
+"generatedAt": "2026-12-13T06:38:55.169Z"
 }

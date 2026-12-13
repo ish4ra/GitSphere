@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **84** | 05 Dec 2026 | <a href="../../data/developers/CW.json">JSON</a> |
+| 🟢 Published | **84** | 06 Dec 2026 | <a href="../../data/developers/CW.json">JSON</a> |
 
 </div>
 

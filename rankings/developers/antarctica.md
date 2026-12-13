@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **556** | 05 Dec 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
+| 🟡 Provisional | **556** | 06 Dec 2026 | <a href="../../data/developers/AQ.json">JSON</a> |
 
 </div>
 
@@ -2746,52 +2746,52 @@
 </tr>
 <tr>
 <td align="right">390</td>
+<td><a href="https://github.com/Paradoxsh"><img src="https://avatars.githubusercontent.com/u/266874069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paradoxsh"><b>paradoxsh</b></a><br><sub>&#64;Paradoxsh</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">8</td>
+<td><sub>Antarctica :)</sub></td>
+</tr>
+<tr>
+<td align="right">391</td>
 <td><a href="https://github.com/The-Emperor10"><img src="https://avatars.githubusercontent.com/u/44948520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/The-Emperor10"><b>The-Emperor10</b></a><br><sub>&#64;The-Emperor10</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Not Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">391</td>
+<td align="right">392</td>
 <td><a href="https://github.com/TheJeff"><img src="https://avatars.githubusercontent.com/u/9341237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheJeff"><b>Jeff</b></a><br><sub>&#64;TheJeff</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">392</td>
+<td align="right">393</td>
 <td><a href="https://github.com/22audi"><img src="https://avatars.githubusercontent.com/u/46402328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/22audi"><b>jeff</b></a><br><sub>&#64;22audi</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">393</td>
+<td align="right">394</td>
 <td><a href="https://github.com/AnupKoirala0"><img src="https://avatars.githubusercontent.com/u/187854016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnupKoirala0"><b>ANUP KOIRALA</b></a><br><sub>&#64;AnupKoirala0</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">394</td>
+<td align="right">395</td>
 <td><a href="https://github.com/doggodoodle"><img src="https://avatars.githubusercontent.com/u/4633764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doggodoodle"><b>Doggo Doodle</b></a><br><sub>&#64;doggodoodle</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Mount Erebus, Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">395</td>
+<td align="right">396</td>
 <td><a href="https://github.com/nebukadnezar"><img src="https://avatars.githubusercontent.com/u/5976813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nebukadnezar"><b>Nebu Kadnezar</b></a><br><sub>&#64;nebukadnezar</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">396</td>
-<td><a href="https://github.com/Paradoxsh"><img src="https://avatars.githubusercontent.com/u/266874069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paradoxsh"><b>paradoxsh</b></a><br><sub>&#64;Paradoxsh</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">7</td>
-<td><sub>Antarctica :)</sub></td>
 </tr>
 <tr>
 <td align="right">397</td>
@@ -3250,51 +3250,51 @@
 </tr>
 <tr>
 <td align="right">462</td>
+<td><a href="https://github.com/GROTAXE"><img src="https://avatars.githubusercontent.com/u/218384889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GROTAXE"><b>Dmitriy</b></a><br><sub>&#64;GROTAXE</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">14</td>
+<td><sub>Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">463</td>
 <td><a href="https://github.com/Nick-zheng-official"><img src="https://avatars.githubusercontent.com/u/222342777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-zheng-official"><b>Zheng zihan</b></a><br><sub>&#64;Nick-zheng-official</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">463</td>
+<td align="right">464</td>
 <td><a href="https://github.com/penguin06329"><img src="https://avatars.githubusercontent.com/u/173049437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/penguin06329"><b>penguin06329</b></a><br><sub>&#64;penguin06329</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">464</td>
+<td align="right">465</td>
 <td><a href="https://github.com/prorit"><img src="https://avatars.githubusercontent.com/u/121749521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prorit"><b>White Bear</b></a><br><sub>&#64;prorit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">465</td>
+<td align="right">466</td>
 <td><a href="https://github.com/corn-snake"><img src="https://avatars.githubusercontent.com/u/39476773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corn-snake"><b>cornsnake</b></a><br><sub>&#64;corn-snake</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">466</td>
+<td align="right">467</td>
 <td><a href="https://github.com/EliTheHacker"><img src="https://avatars.githubusercontent.com/u/26034089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EliTheHacker"><b>Eli</b></a><br><sub>&#64;EliTheHacker</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">467</td>
+<td align="right">468</td>
 <td><a href="https://github.com/zero-fifteen"><img src="https://avatars.githubusercontent.com/u/72168099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zero-fifteen"><b>WMC S3-015</b></a><br><sub>&#64;zero-fifteen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">468</td>
-<td><a href="https://github.com/GROTAXE"><img src="https://avatars.githubusercontent.com/u/218384889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GROTAXE"><b>Dmitriy</b></a><br><sub>&#64;GROTAXE</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -3355,14 +3355,14 @@
 </tr>
 <tr>
 <td align="right">477</td>
-<td><a href="https://github.com/4b686f61-2c1b"><img src="https://avatars.githubusercontent.com/u/222079667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4b686f61-2c1b"><b>Candice</b></a><br><sub>&#64;4b686f61-2c1b</sub></td>
+<td><a href="https://github.com/pale-sanctum"><img src="https://avatars.githubusercontent.com/u/252216748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pale-sanctum"><b>Sartre</b></a><br><sub>&#64;pale-sanctum</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">478</td>
-<td><a href="https://github.com/marwan343343chif-debug"><img src="https://avatars.githubusercontent.com/u/252216748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marwan343343chif-debug"><b>Sartre</b></a><br><sub>&#64;marwan343343chif-debug</sub></td>
+<td><a href="https://github.com/4b686f61-2c1b"><img src="https://avatars.githubusercontent.com/u/222079667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4b686f61-2c1b"><b>Candice</b></a><br><sub>&#64;4b686f61-2c1b</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Antarctica</sub></td>

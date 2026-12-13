@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **791** | 05 Dec 2026 | <a href="../../data/developers/HR.json">JSON</a> |
+| 🟡 Provisional | **791** | 06 Dec 2026 | <a href="../../data/developers/HR.json">JSON</a> |
 
 </div>
 
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Martinsos"><img src="https://avatars.githubusercontent.com/u/1536647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Martinsos"><b>Martin Šošić</b></a><br><sub>&#64;Martinsos</sub></td>
-<td align="right"><b>405</b></td>
+<td align="right"><b>406</b></td>
 <td align="right">89</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/nibzard"><img src="https://avatars.githubusercontent.com/u/6250945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nibzard"><b>Nikola Balic</b></a><br><sub>&#64;nibzard</sub></td>
 <td align="right"><b>315</b></td>
-<td align="right">327</td>
+<td align="right">330</td>
 <td><sub>Split, Croatia</sub></td>
 </tr>
 <tr>
@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/dpavlin"><img src="https://avatars.githubusercontent.com/u/15665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpavlin"><b>Dobrica Pavlinušić</b></a><br><sub>&#64;dpavlin</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">156</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
@@ -2725,17 +2725,17 @@
 </tr>
 <tr>
 <td align="right">387</td>
+<td><a href="https://github.com/bkuzmic"><img src="https://avatars.githubusercontent.com/u/178479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bkuzmic"><b>Boris Kuzmic</b></a><br><sub>&#64;bkuzmic</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">28</td>
+<td><sub>Croatia</sub></td>
+</tr>
+<tr>
+<td align="right">388</td>
 <td><a href="https://github.com/fitodic"><img src="https://avatars.githubusercontent.com/u/9989566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitodic"><b>Filip Todic</b></a><br><sub>&#64;fitodic</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">17</td>
 <td><sub>Zagreb, Croatia</sub></td>
-</tr>
-<tr>
-<td align="right">388</td>
-<td><a href="https://github.com/bkuzmic"><img src="https://avatars.githubusercontent.com/u/178479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bkuzmic"><b>Boris Kuzmic</b></a><br><sub>&#64;bkuzmic</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">0</td>
-<td><sub>Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">389</td>
@@ -2746,31 +2746,31 @@
 </tr>
 <tr>
 <td align="right">390</td>
+<td><a href="https://github.com/kop7"><img src="https://avatars.githubusercontent.com/u/18327186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kop7"><b>Matija Kop</b></a><br><sub>&#64;kop7</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">30</td>
+<td><sub>Zagreb</sub></td>
+</tr>
+<tr>
+<td align="right">391</td>
 <td><a href="https://github.com/st3r4g"><img src="https://avatars.githubusercontent.com/u/23401174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/st3r4g"><b>Stefano Ragni</b></a><br><sub>&#64;st3r4g</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">22</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
-<td align="right">391</td>
+<td align="right">392</td>
 <td><a href="https://github.com/trakBan"><img src="https://avatars.githubusercontent.com/u/81049050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trakBan"><b>trakBan</b></a><br><sub>&#64;trakBan</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">10</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
-<td align="right">392</td>
+<td align="right">393</td>
 <td><a href="https://github.com/acehox"><img src="https://avatars.githubusercontent.com/u/16418183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acehox"><b>Tomislav Hosni</b></a><br><sub>&#64;acehox</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td><sub>Croatia</sub></td>
-</tr>
-<tr>
-<td align="right">393</td>
-<td><a href="https://github.com/kop7"><img src="https://avatars.githubusercontent.com/u/18327186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kop7"><b>Matija Kop</b></a><br><sub>&#64;kop7</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">0</td>
-<td><sub>Zagreb</sub></td>
 </tr>
 <tr>
 <td align="right">394</td>
@@ -2963,24 +2963,24 @@
 </tr>
 <tr>
 <td align="right">421</td>
+<td><a href="https://github.com/liovic"><img src="https://avatars.githubusercontent.com/u/63242274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liovic"><b>lpetronika</b></a><br><sub>&#64;liovic</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">8</td>
+<td><sub>Croatia, Split</sub></td>
+</tr>
+<tr>
+<td align="right">422</td>
 <td><a href="https://github.com/isindicic"><img src="https://avatars.githubusercontent.com/u/9803649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isindicic"><b>Ivica Sindicic</b></a><br><sub>&#64;isindicic</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>
-<td align="right">422</td>
+<td align="right">423</td>
 <td><a href="https://github.com/ivucicev"><img src="https://avatars.githubusercontent.com/u/7326253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivucicev"><b>Ivan Vucicevic</b></a><br><sub>&#64;ivucicev</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Croatia, Osijek</sub></td>
-</tr>
-<tr>
-<td align="right">423</td>
-<td><a href="https://github.com/liovic"><img src="https://avatars.githubusercontent.com/u/63242274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liovic"><b>lpetronika</b></a><br><sub>&#64;liovic</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td><sub>Croatia, Split</sub></td>
 </tr>
 <tr>
 <td align="right">424</td>

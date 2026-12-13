@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/NA.json">JSON</a> |
 
-> **Not yet re-verified.** 41 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 20 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -319,28 +319,28 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/Zunda-Group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zunda-Group/Int-Git-GitHub-Ops"><b>Zunda-Group/Int-Git-GitHub-Ops</b></a></td>
+<td><img src="https://github.com/Zunda-Group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zunda-Group/Int-Git-GitHub-Ops"><b>Zunda-Group/Int-Git-GitHub-Ops</b></a><br><sub>Introduction to Version control and Opensource contribution presentation</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/lighthouse-na.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lighthouse-na/trainease"><b>lighthouse-na/trainease</b></a></td>
+<td><img src="https://github.com/lighthouse-na.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lighthouse-na/trainease"><b>lighthouse-na/trainease</b></a><br><sub>TrainEase - A Laravel-based SaaS platform for efficient training management, enabling streamlined operations for traini…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td>Blade</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/Patritious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Patritious/AMR-Genomic-Surveillance"><b>Patritious/AMR-Genomic-Surveillance</b></a></td>
+<td><img src="https://github.com/Patritious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Patritious/AMR-Genomic-Surveillance"><b>Patritious/AMR-Genomic-Surveillance</b></a><br><sub>Training materials for the antimicrobial resistance genomic surveillance workshop</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/phishekwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phishekwa/AttendanceSystem"><b>phishekwa/AttendanceSystem</b></a></td>
+<td><img src="https://github.com/phishekwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phishekwa/AttendanceSystem"><b>phishekwa/AttendanceSystem</b></a><br><sub>Mobile based attendance system with Ai</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>Java</td>
@@ -368,21 +368,21 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/ICON-XB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ICON-XB/Study-Smart"><b>ICON-XB/Study-Smart</b></a></td>
+<td><img src="https://github.com/ICON-XB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ICON-XB/Study-Smart"><b>ICON-XB/Study-Smart</b></a><br><sub>AI-powered study organizer PWA for students</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/namitguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namitguy/NNSC"><b>namitguy/NNSC</b></a></td>
+<td><img src="https://github.com/namitguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namitguy/NNSC"><b>namitguy/NNSC</b></a><br><sub>Namibia National Cybersecurity 8th Competition</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/TinoDCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TinoDCodes/coin-toss-solana"><b>TinoDCodes/coin-toss-solana</b></a></td>
+<td><img src="https://github.com/TinoDCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TinoDCodes/coin-toss-solana"><b>TinoDCodes/coin-toss-solana</b></a><br><sub>Coin Toss Solana is a DApp for betting on hourly coin toss events using the Solana blockchain and Toss Coin. The DApp i…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
@@ -396,7 +396,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/Ayden-Herbst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ayden-Herbst/school-shooter"><b>Ayden-Herbst/school-shooter</b></a></td>
+<td><img src="https://github.com/Ayden-Herbst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ayden-Herbst/school-shooter"><b>Ayden-Herbst/school-shooter</b></a><br><sub>I wanna cry</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>GDScript</td>
@@ -417,42 +417,42 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/CalvinFrancasudo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CalvinFrancasudo/github-slideshow"><b>CalvinFrancasudo/github-slideshow</b></a></td>
+<td><img src="https://github.com/CalvinFrancasudo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CalvinFrancasudo/github-slideshow"><b>CalvinFrancasudo/github-slideshow</b></a><br><sub>A robot powered training repository :robot:</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/flory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flory/Advanced-Database-Systems"><b>flory/Advanced-Database-Systems</b></a></td>
+<td><img src="https://github.com/flory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flory/Advanced-Database-Systems"><b>flory/Advanced-Database-Systems</b></a><br><sub>Use as submission of my ADS projects purpose only</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/Hilta-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hilta-dev/codesentry-hackathon"><b>Hilta-dev/codesentry-hackathon</b></a></td>
+<td><img src="https://github.com/Hilta-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hilta-dev/codesentry-hackathon"><b>Hilta-dev/codesentry-hackathon</b></a><br><sub>AI-powered schema-aware code review tool - IBM TechXchange 2026 Hackathon</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/Jama-analyst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jama-analyst/Jama-analyst"><b>Jama-analyst/Jama-analyst</b></a></td>
+<td><img src="https://github.com/Jama-analyst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jama-analyst/Jama-analyst"><b>Jama-analyst/Jama-analyst</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/Jeandre-Groenewald.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeandre-Groenewald/Sloffies-Parametric_slides"><b>Jeandre-Groenewald/Sloffies-Parametric&#95;slides</b></a></td>
+<td><img src="https://github.com/Jeandre-Groenewald.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeandre-Groenewald/Sloffies-Parametric_slides"><b>Jeandre-Groenewald/Sloffies-Parametric&#95;slides</b></a><br><sub>Parametric slides designed with OpenSCAD</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>OpenSCAD</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/Justin-sketch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Justin-sketch/Gym-Management-System-Java-GUI-Application-"><b>Justin-sketch/Gym-Management-System-Java-GUI-Application-</b></a></td>
+<td><img src="https://github.com/Justin-sketch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Justin-sketch/Gym-Management-System-Java-GUI-Application-"><b>Justin-sketch/Gym-Management-System-Java-GUI-Application-</b></a><br><sub>This project is a Java-based Gym Management System designed to streamline and automate the operations of a gym or fitne…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -466,7 +466,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/Manyoo10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manyoo10/E-Commerce-Inventory-Microservice-with-Spring-Cloud-and-Kafka-"><b>Manyoo10/E-Commerce-Inventory-Microservice-with-Spring-Cloud-and-Kafka-</b></a></td>
+<td><img src="https://github.com/Manyoo10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manyoo10/E-Commerce-Inventory-Microservice-with-Spring-Cloud-and-Kafka-"><b>Manyoo10/E-Commerce-Inventory-Microservice-with-Spring-Cloud-and-Kafka-</b></a><br><sub>This is a microservice for managing product inventory in an e-commerce system. It integrates with Apache Kafka for even…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
@@ -480,7 +480,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/Omivah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omivah/alx-system_engineering-devops"><b>Omivah/alx-system&#95;engineering-devops</b></a></td>
+<td><img src="https://github.com/Omivah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omivah/alx-system_engineering-devops"><b>Omivah/alx-system&#95;engineering-devops</b></a><br><sub>I am an ALX Software Engineering student and this is my second repository.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
@@ -494,14 +494,14 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/sekhubede.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sekhubede/taskify"><b>sekhubede/taskify</b></a></td>
+<td><img src="https://github.com/sekhubede.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sekhubede/taskify"><b>sekhubede/taskify</b></a><br><sub>A productivity tool that extends M-Files assignment management.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/streetgeorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/streetgeorge/Electricity-Managment-System"><b>streetgeorge/Electricity-Managment-System</b></a></td>
+<td><img src="https://github.com/streetgeorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/streetgeorge/Electricity-Managment-System"><b>streetgeorge/Electricity-Managment-System</b></a><br><sub>This repository os for all modules concerning the PRG511S Group Assignment 2023 which is an application built in Java t…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
@@ -515,7 +515,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/xavyuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xavyuno/NotaBoard"><b>xavyuno/NotaBoard</b></a></td>
+<td><img src="https://github.com/xavyuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xavyuno/NotaBoard"><b>xavyuno/NotaBoard</b></a><br><sub>A Milanote-like task manager</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>GDScript</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 149 attributed candidates are tracked.
-- 41 entries were carried over from the previous dataset and are pending revalidation.
+- 20 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 91 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

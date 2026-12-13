@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/OM.json">JSON</a> |
 
-> **Not yet re-verified.** 6 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -613,115 +611,115 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/anamendocoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anamendocoder/FarmForge"><b>anamendocoder/FarmForge</b></a><br><sub>FarmForge is a cloud-based, distributed platform that automates resource data processing through its sophisticated orch…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/atherrehan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atherrehan/MultiLingualManager"><b>atherrehan/MultiLingualManager</b></a><br><sub>A modular .NET 9 solution designed to streamline the management of multilingual strings for modern web applications. Su…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/dev-habsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dev-habsi/ansible-semaphoreui-ssh-setup"><b>dev-habsi/ansible-semaphoreui-ssh-setup</b></a><br><sub>The document outlines a comprehensive guide for configuring SSH connectivity within the context of Ansible SEMAPHORE UI…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/dhyabi2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhyabi2/NANO_MCP_SERVER"><b>dhyabi2/NANO&#95;MCP&#95;SERVER</b></a> <sub>archived</sub><br><sub>Superseded by dhyabi2/nano-mcp-public - no longer maintained; the hosted instance is gone</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/granada-pride-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/granada-pride-co/paytabs-laravel"><b>granada-pride-co/paytabs-laravel</b></a><br><sub>PayTabs Payment Gateway Integration with Laravel Framework</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/jkbroot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkbroot/thawani"><b>jkbroot/thawani</b></a><br><sub>The jkbroot\Thawani package provides a Laravel-friendly interface to the Thawani API, allowing for easy integration of…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Laurrencia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laurrencia/Salesforce-clone"><b>Laurrencia/Salesforce-clone</b></a><br><sub>A Clone of salesforce.com landing page using Bootstrap</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/musabbolt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/musabbolt/flutter_navigation_service"><b>musabbolt/flutter&#95;navigation&#95;service</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/RanjbarAli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RanjbarAli/Laravel-Custom-Helper"><b>RanjbarAli/Laravel-Custom-Helper</b></a><br><sub>Make custom helper just with one command!</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
+<td><img src="https://github.com/salahalmahmeed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salahalmahmeed/DecentroPulse"><b>salahalmahmeed/DecentroPulse</b></a><br><sub>Enterprise-grade DecentroPulse delivers scalable, real-time processing and auto-scaling capabilities through its distri…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/sanjeed5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanjeed5/convert_pdf_to_jpg_on_mac"><b>sanjeed5/convert&#95;pdf&#95;to&#95;jpg&#95;on&#95;mac</b></a><br><sub>Quick Action on Mac to convert PDF to JPG - easy, local and private</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/SEBROVATER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEBROVATER/calculato_rs"><b>SEBROVATER/calculato&#95;rs</b></a><br><sub>Solver to the &quot;Calculator: The Game&quot; puzzles</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/profdrbala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/profdrbala/Jakarta-Faces"><b>profdrbala/Jakarta-Faces</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/abysamaldynkasht-create.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abysamaldynkasht-create/shouma-app1"><b>abysamaldynkasht-create/shouma-app1</b></a></td>
+<td align="right">98</td>
+<td><img src="https://github.com/abysamaldynkasht-create.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abysamaldynkasht-create/shouma-app1"><b>abysamaldynkasht-create/shouma-app1</b></a><br><sub>شومه منصه ارشاد سياحي للسياح في سلطنه عمان</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/eholzbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eholzbe/1D-transport-visualization"><b>eholzbe/1D-transport-visualization</b></a></td>
+<td align="right">99</td>
+<td><img src="https://github.com/eholzbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eholzbe/1D-transport-visualization"><b>eholzbe/1D-transport-visualization</b></a><br><sub>Visualization of Solute Transport in 1D Free and Porous Media Flow</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/kalbani50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalbani50/pitoman"><b>kalbani50/pitoman</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/muhamedroshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muhamedroshan/Odoo-Agent-Skills-Functional"><b>muhamedroshan/Odoo-Agent-Skills-Functional</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/96yahya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/96yahya/CourseMaterial"><b>96yahya/CourseMaterial</b></a></td>
+<td><img src="https://github.com/kalbani50.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalbani50/pitoman"><b>kalbani50/pitoman</b></a><br><sub>Trading bot for Binance and OKX runs as smoothly as possible without human intervention after the first run - not yet t…</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>—</td>
+<td align="right">1</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -731,8 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 6 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 2 stars; 148 attributed candidates are tracked.
 - 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 46 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **109** | 23 Nov 2026 | <a href="../../data/contributors/GN.json">JSON</a> |
+| 🟡 Provisional | **109** | 24 Nov 2026 | <a href="../../data/contributors/GN.json">JSON</a> |
 
 </div>
 
@@ -35,8 +35,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/SouleymaneSy7"><img src="https://avatars.githubusercontent.com/u/110754587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouleymaneSy7"><b>Souleymane Sy</b></a><br><sub>&#64;SouleymaneSy7 · 458 followers</sub></td>
-<td align="right"><b>2,094</b></td>
-<td align="right">2,092</td>
+<td align="right"><b>2,055</b></td>
+<td align="right">2,053</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -52,6 +52,15 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/sitatec"><img src="https://avatars.githubusercontent.com/u/62622509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitatec"><b>Sita Bérété</b></a><br><sub>&#64;sitatec · 43 followers</sub></td>
+<td align="right"><b>1,003</b></td>
+<td align="right">973</td>
+<td align="right">8</td>
+<td align="right">3</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/IbrahimaSS"><img src="https://avatars.githubusercontent.com/u/160127548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IbrahimaSS"><b>Ibrahima Sory Soumah</b></a><br><sub>&#64;IbrahimaSS · 1 followers</sub></td>
 <td align="right"><b>532</b></td>
 <td align="right">400</td>
@@ -60,22 +69,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/NoxCoreDev"><img src="https://avatars.githubusercontent.com/u/314329191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoxCoreDev"><b>NOX CORE DEV</b></a><br><sub>&#64;NoxCoreDev · 73 followers</sub></td>
 <td align="right"><b>495</b></td>
 <td align="right">478</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/sitatec"><img src="https://avatars.githubusercontent.com/u/62622509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitatec"><b>Sita Bérété</b></a><br><sub>&#64;sitatec · 43 followers</sub></td>
-<td align="right"><b>468</b></td>
-<td align="right">441</td>
-<td align="right">8</td>
-<td align="right">3</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">7</td>

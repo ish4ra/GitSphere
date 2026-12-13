@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **147** | 23 Nov 2026 | <a href="../../data/contributors/ES.json">JSON</a> |
+| 🟡 Provisional | **147** | 24 Nov 2026 | <a href="../../data/contributors/ES.json">JSON</a> |
 
 </div>
 
@@ -88,21 +88,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/vfarcic"><img src="https://avatars.githubusercontent.com/u/5716227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vfarcic"><b>Viktor Farcic</b></a><br><sub>&#64;vfarcic · 3,314 followers</sub></td>
+<td align="right"><b>8,616</b></td>
+<td align="right">5,626</td>
+<td align="right">1,539</td>
+<td align="right">187</td>
+<td align="right">1,230</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/Kikobeats"><img src="https://avatars.githubusercontent.com/u/2096101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kikobeats"><b>Jose Francisco &#39;Kiko&#39; Verdú Gambín</b></a><br><sub>&#64;Kikobeats · 1,752 followers</sub></td>
 <td align="right"><b>8,605</b></td>
 <td align="right">6,367</td>
 <td align="right">2,104</td>
 <td align="right">33</td>
 <td align="right">82</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/vfarcic"><img src="https://avatars.githubusercontent.com/u/5716227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vfarcic"><b>Viktor Farcic</b></a><br><sub>&#64;vfarcic · 3,314 followers</sub></td>
-<td align="right"><b>8,332</b></td>
-<td align="right">5,589</td>
-<td align="right">1,379</td>
-<td align="right">157</td>
-<td align="right">1,174</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -277,6 +277,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/kinow"><img src="https://avatars.githubusercontent.com/u/304786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinow"><b>Bruno P. Kinoshita</b></a><br><sub>&#64;kinow · 388 followers</sub></td>
+<td align="right"><b>2,356</b></td>
+<td align="right">1,124</td>
+<td align="right">105</td>
+<td align="right">889</td>
+<td align="right">211</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/mmasias"><img src="https://avatars.githubusercontent.com/u/8528047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmasias"><b>Manuel Masías</b></a><br><sub>&#64;mmasias · 127 followers</sub></td>
 <td align="right"><b>2,288</b></td>
 <td align="right">1,802</td>
@@ -285,7 +294,7 @@
 <td align="right">84</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/tomayac"><img src="https://avatars.githubusercontent.com/u/145676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomayac"><b>Thomas Steiner</b></a><br><sub>&#64;tomayac · 2,037 followers</sub></td>
 <td align="right"><b>2,280</b></td>
 <td align="right">1,662</td>
@@ -294,7 +303,7 @@
 <td align="right">65</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/0GiS0"><img src="https://avatars.githubusercontent.com/u/175379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0GiS0"><b>Gisela Torres</b></a><br><sub>&#64;0GiS0 · 660 followers</sub></td>
 <td align="right"><b>2,267</b></td>
 <td align="right">1,338</td>
@@ -303,22 +312,13 @@
 <td align="right">527</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/gianpaj"><img src="https://avatars.githubusercontent.com/u/899175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gianpaj"><b>Gianfranco P</b></a><br><sub>&#64;gianpaj · 170 followers</sub></td>
 <td align="right"><b>2,265</b></td>
 <td align="right">1,620</td>
 <td align="right">392</td>
 <td align="right">9</td>
 <td align="right">170</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/kinow"><img src="https://avatars.githubusercontent.com/u/304786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinow"><b>Bruno P. Kinoshita</b></a><br><sub>&#64;kinow · 388 followers</sub></td>
-<td align="right"><b>2,232</b></td>
-<td align="right">1,029</td>
-<td align="right">103</td>
-<td align="right">858</td>
-<td align="right">216</td>
 </tr>
 <tr>
 <td align="right">34</td>

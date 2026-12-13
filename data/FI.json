@@ -5,7 +5,7 @@
 "country": {"code":"FI","name":"Finland","slug":"finland"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":1768,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":124,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":176,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":1768,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":176,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMjc5MDQ4OA==","name":"java-design-patterns","nameWithOwner":"iluwatar/java-design-patterns","url":"https://github.com/iluwatar/java-design-patterns","description":"Design patterns implemented in Java","stars":94911,"forks":27294,"primaryLanguage":"Java","license":{"spdxId":"NOASSERTION"},"createdAt":"2014-08-09T16:45:18Z","pushedAt":"2026-10-08T12:44:21Z","archived":false,"owner":{"login":"iluwatar","name":"Ilkka Seppälä","type":"User","url":"https://github.com/iluwatar","location":"Finland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMjI3NTExMzE=","name":"30-Days-Of-Python","nameWithOwner":"Asabeneh/30-Days-Of-Python","url":"https://github.com/Asabeneh/30-Days-Of-Python","description":"The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge may take more than 100…","stars":80591,"forks":14392,"primaryLanguage":"Python","license":null,"createdAt":"2019-11-19T17:24:16Z","pushedAt":"2026-09-30T08:10:34Z","archived":false,"owner":{"login":"Asabeneh","name":"Asabeneh","type":"User","url":"https://github.com/Asabeneh","location":"Helsinki, Finland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk2NTUwODc=","name":"zoomooz","nameWithOwner":"jaukia/zoomooz","url":"https://github.com/jaukia/zoomooz","description":"An easy-to-use jQuery plugin for making zooming web pages.","stars":1769,"forks":266,"primaryLanguage":"JavaScript","license":null,"createdAt":"2010-05-07T14:31:23Z","pushedAt":"2017-03-12T18:48:04Z","archived":false,"owner":{"login":"jaukia","name":"Janne Aukia","type":"User","url":"https://github.com/jaukia","location":"Helsinki, Finland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOMLkkuQ","name":"ComfyUI-Florence2","nameWithOwner":"kijai/ComfyUI-Florence2","url":"https://github.com/kijai/ComfyUI-Florence2","description":"Inference Microsoft Florence2 VLM","stars":1768,"forks":139,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2024-06-19T17:58:14Z","pushedAt":"2026-05-06T09:00:47Z","archived":false,"owner":{"login":"kijai","name":"Jukka Seppänen","type":"User","url":"https://github.com/kijai","location":"Finland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "2b525d067263ddbc",
-"updatedAt": "2026-12-13T05:55:23.527Z",
+"contentHash": "87bc121ba5d65277",
+"updatedAt": "2026-12-13T06:38:55.169Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T05:55:23.527Z"
+"generatedAt": "2026-12-13T06:38:55.169Z"
 }

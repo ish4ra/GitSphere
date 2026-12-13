@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **177** | 23 Nov 2026 | <a href="../../data/contributors/BE.json">JSON</a> |
+| 🟡 Provisional | **177** | 24 Nov 2026 | <a href="../../data/contributors/BE.json">JSON</a> |
 
 </div>
 
@@ -43,21 +43,21 @@
 </tr>
 <tr>
 <td align="right">3</td>
+<td><a href="https://github.com/maleadt"><img src="https://avatars.githubusercontent.com/u/383068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maleadt"><b>Tim Besard</b></a><br><sub>&#64;maleadt · 700 followers</sub></td>
+<td align="right"><b>11,202</b></td>
+<td align="right">6,603</td>
+<td align="right">3,680</td>
+<td align="right">409</td>
+<td align="right">411</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/JoviDeCroock"><img src="https://avatars.githubusercontent.com/u/17125876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoviDeCroock"><b>Jovi De Croock</b></a><br><sub>&#64;JoviDeCroock · 784 followers</sub></td>
 <td align="right"><b>10,005</b></td>
 <td align="right">7,349</td>
 <td align="right">2,071</td>
 <td align="right">338</td>
 <td align="right">194</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/maleadt"><img src="https://avatars.githubusercontent.com/u/383068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maleadt"><b>Tim Besard</b></a><br><sub>&#64;maleadt · 695 followers</sub></td>
-<td align="right"><b>9,773</b></td>
-<td align="right">5,796</td>
-<td align="right">3,119</td>
-<td align="right">390</td>
-<td align="right">368</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -439,7 +439,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/nomisRev"><img src="https://avatars.githubusercontent.com/u/12424668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nomisRev"><b>Simon Vergauwen</b></a><br><sub>&#64;nomisRev · 488 followers</sub></td>
+<td><a href="https://github.com/nomisRev"><img src="https://avatars.githubusercontent.com/u/12424668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nomisRev"><b>Simon Vergauwen</b></a><br><sub>&#64;nomisRev · 489 followers</sub></td>
 <td align="right"><b>1,634</b></td>
 <td align="right">1,467</td>
 <td align="right">115</td>
@@ -772,7 +772,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/timdeschryver"><img src="https://avatars.githubusercontent.com/u/28659384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timdeschryver"><b>Tim Deschryver</b></a><br><sub>&#64;timdeschryver · 820 followers</sub></td>
+<td><a href="https://github.com/timdeschryver"><img src="https://avatars.githubusercontent.com/u/28659384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timdeschryver"><b>Tim Deschryver</b></a><br><sub>&#64;timdeschryver · 819 followers</sub></td>
 <td align="right"><b>569</b></td>
 <td align="right">281</td>
 <td align="right">106</td>
@@ -970,7 +970,7 @@
 </tr>
 <tr>
 <td align="right">106</td>
-<td><a href="https://github.com/SabatinoMasala"><img src="https://avatars.githubusercontent.com/u/2678345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SabatinoMasala"><b>Sabatino Masala</b></a><br><sub>&#64;SabatinoMasala · 113 followers</sub></td>
+<td><a href="https://github.com/SabatinoMasala"><img src="https://avatars.githubusercontent.com/u/2678345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SabatinoMasala"><b>Sabatino Masala</b></a><br><sub>&#64;SabatinoMasala · 112 followers</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">262</td>
 <td align="right">43</td>
@@ -1168,6 +1168,15 @@
 </tr>
 <tr>
 <td align="right">128</td>
+<td><a href="https://github.com/darobin"><img src="https://avatars.githubusercontent.com/u/38491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darobin"><b>Robin Berjon</b></a><br><sub>&#64;darobin · 352 followers</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">83</td>
+<td align="right">16</td>
+<td align="right">11</td>
+<td align="right">22</td>
+</tr>
+<tr>
+<td align="right">129</td>
 <td><a href="https://github.com/madnificent"><img src="https://avatars.githubusercontent.com/u/10514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madnificent"><b>Aad Versteden</b></a><br><sub>&#64;madnificent · 150 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">126</td>
@@ -1176,22 +1185,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><a href="https://github.com/btj"><img src="https://avatars.githubusercontent.com/u/1780310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/btj"><b>Bart Jacobs</b></a><br><sub>&#64;btj · 186 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">83</td>
 <td align="right">39</td>
 <td align="right">4</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">130</td>
-<td><a href="https://github.com/darobin"><img src="https://avatars.githubusercontent.com/u/38491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darobin"><b>Robin Berjon</b></a><br><sub>&#64;darobin · 352 followers</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">77</td>
-<td align="right">9</td>
-<td align="right">10</td>
-<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">131</td>
@@ -1322,7 +1322,7 @@
 <tr>
 <td align="right">145</td>
 <td><a href="https://github.com/goffinet"><img src="https://avatars.githubusercontent.com/u/16957043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goffinet"><b>goffinet</b></a><br><sub>&#64;goffinet · 336 followers</sub></td>
-<td align="right"><b>50</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">45</td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -1623,7 +1623,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 1,312 discovered developers (1,124 awaiting measurement).
+- **Measured:** 188 of 1,319 discovered developers (1,131 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

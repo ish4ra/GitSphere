@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **44** | 13 Dec 2026 | <a href="../data/KM.json">JSON</a> |
 
-> **Not yet re-verified.** 43 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 42 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -32,52 +32,52 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><img src="https://github.com/SanyaKRY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SanyaKRY/automation-training"><b>SanyaKRY/automation-training</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">3</td>
 <td><img src="https://github.com/AnkidineIbrahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnkidineIbrahim/PlatfIne"><b>AnkidineIbrahim/PlatfIne</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">3</td>
 <td><img src="https://github.com/azad-YM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azad-YM/learn-go-by-tdd"><b>azad-YM/learn-go-by-tdd</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">4</td>
 <td><img src="https://github.com/Faouzidine-Houdhaifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Faouzidine-Houdhaifi/karibufood"><b>Faouzidine-Houdhaifi/karibufood</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">5</td>
 <td><img src="https://github.com/fefe269.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fefe269/git_test"><b>fefe269/git&#95;test</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><img src="https://github.com/linkhousni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkhousni/twominutes"><b>linkhousni/twominutes</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><img src="https://github.com/MoneyXGG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoneyXGG/crash_v2"><b>MoneyXGG/crash&#95;v2</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/SanyaKRY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SanyaKRY/automation-training"><b>SanyaKRY/automation-training</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -340,7 +340,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 44 attributed candidates are tracked.
-- 43 entries were carried over from the previous dataset and are pending revalidation.
+- 42 entries were carried over from the previous dataset and are pending revalidation.
 - 47 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 88 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

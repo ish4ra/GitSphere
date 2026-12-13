@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **287** | 05 Dec 2026 | <a href="../../data/developers/TD.json">JSON</a> |
+| 🟡 Provisional | **287** | 06 Dec 2026 | <a href="../../data/developers/TD.json">JSON</a> |
 
 </div>
 
@@ -809,7 +809,7 @@
 <td align="right">113</td>
 <td><a href="https://github.com/abelmohsinmahamat-crypto"><img src="https://avatars.githubusercontent.com/u/266070729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abelmohsinmahamat-crypto"><b>ABDELMOHSIN MAHAMAT</b></a><br><sub>&#64;abelmohsinmahamat-crypto</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><sub>Chad</sub></td>
 </tr>
 <tr>

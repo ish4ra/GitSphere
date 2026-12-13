@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/VG.json">JSON</a> |
 
-> **Not yet re-verified.** 65 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 53 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -200,80 +200,80 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/whitechain-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whitechain-labs/bridge-contracts"><b>whitechain-labs/bridge-contracts</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">38</td>
+<td>Solidity</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/libbetanet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libbetanet/libbetanet"><b>libbetanet/libbetanet</b></a><br><sub>Library for using the Betanet protocol. Join our dev server; https://discord.gg/S4pYp77Vgz</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/kgen-protocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kgen-protocol/smartcontracts"><b>kgen-protocol/smartcontracts</b></a><br><sub>All smartcontracts used within KGeN</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Move</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/temtum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/temtum/temtumd"><b>temtum/temtumd</b></a><br><sub>Temtum node daemon</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/top-developers-group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/top-developers-group/words"><b>top-developers-group/words</b></a><br><sub>Commit a file but the file name is a word that exists somewhere probably.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/Tokens404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tokens404/Guilded-Joiner"><b>Tokens404/Guilded-Joiner</b></a><br><sub>🤖 &#124; The Best And Fastest Guilded Joiner</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/appbrewco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appbrewco/kanjiverse"><b>appbrewco/kanjiverse</b></a> <sub>archived</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Liquidity-Party.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Liquidity-Party/lmsr-amm"><b>Liquidity-Party/lmsr-amm</b></a><br><sub>Liquidity Party&#39;s multi-asset automated market maker based on the logarithmic market scoring rule</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/novovm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/novovm/supervm"><b>novovm/supervm</b></a><br><sub>A Decentralized Infrastructure Operator for the Web3 Era</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/SCNPay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SCNPay/Swiscoin-Master"><b>SCNPay/Swiscoin-Master</b></a><br><sub>MSCN to replace SCN. Swap SCN to MSCN on www.swiswallet.com</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/CryptoUnit-blockchain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CryptoUnit-blockchain/cryptounit"><b>CryptoUnit-blockchain/cryptounit</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>WebAssembly</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/whitechain-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whitechain-labs/bridge-contracts"><b>whitechain-labs/bridge-contracts</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">35</td>
-<td>Solidity</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -298,21 +298,21 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/Alcatrax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alcatrax/rsbot-scripts"><b>Alcatrax/rsbot-scripts</b></a></td>
+<td><img src="https://github.com/Alcatrax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alcatrax/rsbot-scripts"><b>Alcatrax/rsbot-scripts</b></a><br><sub>RSBot™ (Powerbot) - Runescape Scripts</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/dlichota.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dlichota/ocamaloca"><b>dlichota/ocamaloca</b></a></td>
+<td><img src="https://github.com/dlichota.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dlichota/ocamaloca"><b>dlichota/ocamaloca</b></a><br><sub>Oca Maloca Apartment - Tortola</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/drakos-gg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drakos-gg/drakos"><b>drakos-gg/drakos</b></a></td>
+<td><img src="https://github.com/drakos-gg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drakos-gg/drakos"><b>drakos-gg/drakos</b></a><br><sub>FFXIV crafting bot and Dalamud plugin. Drakos plans your orders, then crafts, gathers, and trades on the market board.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -326,28 +326,28 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/GPTScam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GPTScam/GPTScam"><b>GPTScam/GPTScam</b></a></td>
+<td><img src="https://github.com/GPTScam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GPTScam/GPTScam"><b>GPTScam/GPTScam</b></a><br><sub>🚨欢迎来到 GPTScam 项目！ 本项目旨在记录市场中公开售卖ChatGPT、谷歌GCP、AWS、微软Azure等API、中转或账号过程中存在诈骗、欺诈等违规行为的商家信息。我们欢迎大家积极参与，共同维护一个诚信、安全的交易环境。</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/Haiku-Trading.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Haiku-Trading/haiku-mcp-server"><b>Haiku-Trading/haiku-mcp-server</b></a></td>
+<td><img src="https://github.com/Haiku-Trading.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Haiku-Trading/haiku-mcp-server"><b>Haiku-Trading/haiku-mcp-server</b></a><br><sub>MCP server for DeFi execution — lets AI agents swap, provide liquidity, lend, bridge, and run yield strategies across 2…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/maximilian32541-spec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maximilian32541-spec/game-ai-utils"><b>maximilian32541-spec/game-ai-utils</b></a></td>
+<td><img src="https://github.com/maximilian32541-spec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maximilian32541-spec/game-ai-utils"><b>maximilian32541-spec/game-ai-utils</b></a><br><sub>CLI utilities for testing and debugging game AI pipelines</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/vantage-digital-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vantage-digital-labs/unreal-plugin"><b>vantage-digital-labs/unreal-plugin</b></a></td>
+<td><img src="https://github.com/vantage-digital-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vantage-digital-labs/unreal-plugin"><b>vantage-digital-labs/unreal-plugin</b></a><br><sub>Official Unreal Engine 5 plugin for Vantage Digital Labs AI-powered NPC systems</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 114 attributed candidates are tracked.
-- 65 entries were carried over from the previous dataset and are pending revalidation.
+- 53 entries were carried over from the previous dataset and are pending revalidation.
 - 112 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

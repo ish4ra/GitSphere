@@ -716,10 +716,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/alfredosebastiao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alfredosebastiao/Metodo-de-Gaus-Com-Pivot"><b>alfredosebastiao/Metodo-de-Gaus-Com-Pivot</b></a></td>
+<td><img src="https://github.com/afonsoDomingos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afonsoDomingos/rpa"><b>afonsoDomingos/rpa</b></a><br><sub>Recupera Aqui - Plataforma de Recuperação de Documentos Perdidos</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
-<td>Java</td>
+<td>Vue</td>
 </tr>
 </tbody>
 </table>

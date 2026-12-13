@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **424** | 05 Dec 2026 | <a href="../../data/developers/GM.json">JSON</a> |
+| 🟡 Provisional | **424** | 06 Dec 2026 | <a href="../../data/developers/GM.json">JSON</a> |
 
 </div>
 
@@ -65,17 +65,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Sannabs"><img src="https://avatars.githubusercontent.com/u/141773105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sannabs"><b>Sanna BS Jammeh</b></a><br><sub>&#64;Sannabs</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">14</td>
-<td><sub>Gambia banjul</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/pabicamz"><img src="https://avatars.githubusercontent.com/u/150404491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pabicamz"><b>Karamo</b></a><br><sub>&#64;pabicamz</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">27</td>
 <td><sub>The Gambia 🇬🇲</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/Sannabs"><img src="https://avatars.githubusercontent.com/u/141773105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sannabs"><b>Sanna BS Jammeh</b></a><br><sub>&#64;Sannabs</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">14</td>
+<td><sub>Gambia banjul</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -137,7 +137,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/Dawdaborje"><img src="https://avatars.githubusercontent.com/u/99279232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dawdaborje"><b>Dawda Börje Kujabi</b></a><br><sub>&#64;Dawdaborje</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>

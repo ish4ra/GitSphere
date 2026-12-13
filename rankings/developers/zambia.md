@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **502** | 05 Dec 2026 | <a href="../../data/developers/ZM.json">JSON</a> |
+| 🟡 Provisional | **502** | 06 Dec 2026 | <a href="../../data/developers/ZM.json">JSON</a> |
 
 </div>
 

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/TJ.json">JSON</a> |
 
-> **Not yet re-verified.** 23 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 9 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -452,21 +452,21 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/stellify-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stellify-org/water-simulation"><b>stellify-org/water-simulation</b></a></td>
+<td><img src="https://github.com/stellify-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stellify-org/water-simulation"><b>stellify-org/water-simulation</b></a><br><sub>You can see our project here 👇🏻</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/AbuSM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbuSM/app-learn"><b>AbuSM/app-learn</b></a></td>
+<td><img src="https://github.com/AbuSM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbuSM/app-learn"><b>AbuSM/app-learn</b></a><br><sub>AppLearn project with timers, courses, learning stuff in vanilla Js</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/khaydarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khaydarov/otus-microservices"><b>khaydarov/otus-microservices</b></a></td>
+<td><img src="https://github.com/khaydarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khaydarov/otus-microservices"><b>khaydarov/otus-microservices</b></a><br><sub>OTUS microservice architecture homeworks</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Go</td>
@@ -480,7 +480,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/SRP-Workshops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SRP-Workshops/asp.net-1"><b>SRP-Workshops/asp.net-1</b></a></td>
+<td><img src="https://github.com/SRP-Workshops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SRP-Workshops/asp.net-1"><b>SRP-Workshops/asp.net-1</b></a><br><sub>Workshop 2: ASP.NET 1</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C#</td>
@@ -508,7 +508,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/aflerium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aflerium/YouTube-Clone"><b>aflerium/YouTube-Clone</b></a></td>
+<td><img src="https://github.com/aflerium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aflerium/YouTube-Clone"><b>aflerium/YouTube-Clone</b></a><br><sub>YouTube / Clone : made with Html,Css,Js.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -536,14 +536,14 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/ElXak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElXak/dependency_injection"><b>ElXak/dependency&#95;injection</b></a></td>
+<td><img src="https://github.com/ElXak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElXak/dependency_injection"><b>ElXak/dependency&#95;injection</b></a><br><sub>InheritedWiget vs. get&#95;it</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/hitkey-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hitkey-io/strapi-plugin-region"><b>hitkey-io/strapi-plugin-region</b></a></td>
+<td><img src="https://github.com/hitkey-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hitkey-io/strapi-plugin-region"><b>hitkey-io/strapi-plugin-region</b></a><br><sub>Strapi 5 custom field — cascading Country → Region selector</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -557,7 +557,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/IlhomBek-F.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IlhomBek-F/school-management-system"><b>IlhomBek-F/school-management-system</b></a></td>
+<td><img src="https://github.com/IlhomBek-F.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IlhomBek-F/school-management-system"><b>IlhomBek-F/school-management-system</b></a><br><sub>School Management System is a comprehensive web application designed to streamline school operations. It helps administ…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Go</td>
@@ -585,7 +585,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/MrShahrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrShahrom/Sorting-on-PHP"><b>MrShahrom/Sorting-on-PHP</b></a></td>
+<td><img src="https://github.com/MrShahrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrShahrom/Sorting-on-PHP"><b>MrShahrom/Sorting-on-PHP</b></a><br><sub>This programm help us to sorting the photos by dd-mm-yy</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -606,122 +606,122 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/truesanjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truesanjar/capsulix"><b>truesanjar/capsulix</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><img src="https://github.com/UMARJO9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UMARJO9/NavoPlayerMusic"><b>UMARJO9/NavoPlayerMusic</b></a><br><sub>Navo — local offline music player for Android (Kotlin, Jetpack Compose)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/pulatov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pulatov/ajax_codeigniter"><b>pulatov/ajax&#95;codeigniter</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/tr34x0r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tr34x0r/nt_framework"><b>tr34x0r/nt&#95;framework</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/tagicmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tagicmi/opennt-5.2"><b>tagicmi/opennt-5.2</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/AlifAcademy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlifAcademy/TodoList"><b>AlifAcademy/TodoList</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/axdjuraev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axdjuraev/aiogram-pydantic-form-handler"><b>axdjuraev/aiogram-pydantic-form-handler</b></a> <sub>archived</sub><br><sub>This code simplifies the conversion of Pydantic schemas into Aiogram handler groups, making it easy to create form-fill…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/brimmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brimmann/sketchycodeglyn"><b>brimmann/sketchycodeglyn</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/GholibjonMadiyarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GholibjonMadiyarov/Bee.SQL"><b>GholibjonMadiyarov/Bee.SQL</b></a><br><sub>Implementation of C#, working with SQL Server database</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Isozoda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Isozoda/Isozoda"><b>Isozoda/Isozoda</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/shakhzodniyozov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shakhzodniyozov/Tatargram"><b>shakhzodniyozov/Tatargram</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/AbduvokhidovRustamzhon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbduvokhidovRustamzhon/nps"><b>AbduvokhidovRustamzhon/nps</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/afliyum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afliyum/afliyum"><b>afliyum/afliyum</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/afniyum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afniyum/React-Project-01"><b>afniyum/React-Project-01</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/anvarjonhakimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarjonhakimov/English-Russian-vocabulary--front-end"><b>anvarjonhakimov/English-Russian-vocabulary--front-end</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/bahodurnazarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bahodurnazarov/activity"><b>bahodurnazarov/activity</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/BahodurTursunov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BahodurTursunov/Csharp"><b>BahodurTursunov/Csharp</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/bekov0004.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekov0004/Muna"><b>bekov0004/Muna</b></a><br><sub>A Dynamic Island for GNOME Shell: music, calendar, clipboard, file tray and more in one capsule.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -731,8 +731,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 23 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 2 stars; 149 attributed candidates are tracked.
+- 9 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 97 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

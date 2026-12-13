@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **85** | 23 Nov 2026 | <a href="../../data/contributors/MC.json">JSON</a> |
+| 🟡 Provisional | **85** | 24 Nov 2026 | <a href="../../data/contributors/MC.json">JSON</a> |
 
 </div>
 
@@ -88,21 +88,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/vjandrea"><img src="https://avatars.githubusercontent.com/u/1639757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjandrea"><b>Andrea Bergamasco</b></a><br><sub>&#64;vjandrea · 39 followers</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">53</td>
+<td align="right">46</td>
+<td align="right">12</td>
+<td align="right">21</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/co-stig"><img src="https://avatars.githubusercontent.com/u/3603796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/co-stig"><b>Constantine</b></a><br><sub>&#64;co-stig · 13 followers</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">156</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">15</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/vjandrea"><img src="https://avatars.githubusercontent.com/u/1639757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjandrea"><b>Andrea Bergamasco</b></a><br><sub>&#64;vjandrea · 39 followers</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">39</td>
-<td align="right">35</td>
-<td align="right">12</td>
-<td align="right">19</td>
 </tr>
 <tr>
 <td align="right">10</td>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **112** | 23 Nov 2026 | <a href="../../data/contributors/TM.json">JSON</a> |
+| 🟡 Provisional | **112** | 24 Nov 2026 | <a href="../../data/contributors/TM.json">JSON</a> |
 
 </div>
 
@@ -574,6 +574,15 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/19Admin96"><img src="https://avatars.githubusercontent.com/u/209913361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/19Admin96"><b>Mekan</b></a><br><sub>&#64;19Admin96 · 1 followers</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/azamattajiyev"><img src="https://avatars.githubusercontent.com/u/103027477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamattajiyev"><b>Azamat Tajiyev</b></a><br><sub>&#64;azamattajiyev · 24 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">19</td>
@@ -582,7 +591,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/al-fara-bi"><img src="https://avatars.githubusercontent.com/u/89218416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/al-fara-bi"><b>Farhat Baymuradov</b></a><br><sub>&#64;al-fara-bi · 5 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">14</td>
@@ -591,17 +600,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><a href="https://github.com/arslanAta"><img src="https://avatars.githubusercontent.com/u/151555819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arslanAta"><b>Arslan</b></a><br><sub>&#64;arslanAta · 16 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">18</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">65</td>
-<td><a href="https://github.com/19Admin96"><img src="https://avatars.githubusercontent.com/u/209913361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/19Admin96"><b>Mekan</b></a><br><sub>&#64;19Admin96 · 1 followers</sub></td>
+<td><a href="https://github.com/arslanAta"><img src="https://avatars.githubusercontent.com/u/151555819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arslanAta"><b>Arslan</b></a><br><sub>&#64;arslanAta · 16 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">18</td>
 <td align="right">0</td>

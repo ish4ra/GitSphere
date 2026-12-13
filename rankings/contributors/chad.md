@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **93** | 23 Nov 2026 | <a href="../../data/contributors/TD.json">JSON</a> |
+| 🟡 Provisional | **93** | 24 Nov 2026 | <a href="../../data/contributors/TD.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>23 Nov 2025</b> to <b>23 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,9 +26,9 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/adoumouangnamouemmanuel"><img src="https://avatars.githubusercontent.com/u/125479958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adoumouangnamouemmanuel"><b>Emmanuel Adoum</b></a><br><sub>&#64;adoumouangnamouemmanuel · 28 followers</sub></td>
-<td align="right"><b>1,297</b></td>
-<td align="right">1,230</td>
-<td align="right">9</td>
+<td align="right"><b>2,156</b></td>
+<td align="right">2,081</td>
+<td align="right">16</td>
 <td align="right">1</td>
 <td align="right">42</td>
 </tr>
@@ -170,8 +170,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/abelmohsinmahamat-crypto"><img src="https://avatars.githubusercontent.com/u/266070729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abelmohsinmahamat-crypto"><b>ABDELMOHSIN MAHAMAT</b></a><br><sub>&#64;abelmohsinmahamat-crypto · 1 followers</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">61</td>
+<td align="right"><b>124</b></td>
+<td align="right">63</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
