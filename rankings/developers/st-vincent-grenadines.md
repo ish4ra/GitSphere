@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>44</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;192 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>44</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;193 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VC.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/lihadaway"><img src="https://avatars.githubusercontent.com/u/118571503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lihadaway"><b>Leslie</b></a><br><sub>&#64;lihadaway</sub></td>
-<td align="right"><b>15</b></td>
+<td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 44 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 23 of 34 in round 1.
+- **Location discovery:** term 26 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

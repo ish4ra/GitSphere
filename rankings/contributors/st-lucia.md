@@ -116,15 +116,6 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/dortizbarrientos"><img src="https://avatars.githubusercontent.com/u/12888901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dortizbarrientos"><b>Daniel Ortiz-Barrientos</b></a><br><sub>&#64;dortizbarrientos · 2 followers</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">132</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/fontius"><img src="https://avatars.githubusercontent.com/u/19306760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fontius"><b>fontius</b></a><br><sub>&#64;fontius · 2 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">79</td>
@@ -133,10 +124,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/Ojasva77"><img src="https://avatars.githubusercontent.com/u/205378595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ojasva77"><b>Ojasva Pandey</b></a><br><sub>&#64;Ojasva77 · 0 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">111</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/dortizbarrientos"><img src="https://avatars.githubusercontent.com/u/12888901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dortizbarrientos"><b>Daniel Ortiz-Barrientos</b></a><br><sub>&#64;dortizbarrientos · 2 followers</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">93</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -630,7 +630,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **562** | #1 |
 | 🥈 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **166** | #7 |
-| 🥉 | [fontius](https://github.com/fontius) <sub>&#64;fontius</sub> | **62** | #12 |
+| 🥉 | [fontius](https://github.com/fontius) <sub>&#64;fontius</sub> | **62** | #11 |
 | 4 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **37** | #10 |
 | 5 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **9** | #14 |
 | 6 | [Calixte](https://github.com/Calixte-Williams) <sub>&#64;Calixte-Williams</sub> | **8** | #17 |

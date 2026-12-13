@@ -89,11 +89,11 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/AlexDev404"><img src="https://avatars.githubusercontent.com/u/34188635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexDev404"><b>Immanuel Daviel A. Garcia</b></a><br><sub>&#64;AlexDev404 · 114 followers</sub></td>
-<td align="right"><b>469</b></td>
-<td align="right">333</td>
-<td align="right">52</td>
-<td align="right">14</td>
+<td><a href="https://github.com/AlexDev404"><img src="https://avatars.githubusercontent.com/u/34188635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexDev404"><b>Immanuel Daviel A. Garcia</b></a><br><sub>&#64;AlexDev404 · 112 followers</sub></td>
+<td align="right"><b>433</b></td>
+<td align="right">300</td>
+<td align="right">53</td>
+<td align="right">12</td>
 <td align="right">6</td>
 </tr>
 <tr>
@@ -848,8 +848,8 @@
 | 🥈 | [Karl Hulse](https://github.com/Kx96xx) <sub>&#64;Kx96xx</sub> | **205** | #6 |
 | 🥉 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **187** | #5 |
 | 4 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **104** | #13 |
-| 5 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **52** | #4 |
-| 6 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **52** | #8 |
+| 5 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **53** | #8 |
+| 6 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **52** | #4 |
 | 7 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **24** | #22 |
 | 8 | [Teryn-Guzman](https://github.com/Teryn-Guzman) <sub>&#64;Teryn-Guzman</sub> | **21** | #9 |
 | 9 | [Ingenious AI](https://github.com/Iceman2050) <sub>&#64;Iceman2050</sub> | **19** | #7 |
@@ -862,7 +862,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **14** | #8 |
+| 🥇 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **12** | #8 |
 | 🥈 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **6** | #22 |
 | 🥉 | [Andres Hung](https://github.com/andreshungbz) <sub>&#64;andreshungbz</sub> | **3** | #2 |
 | 4 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **1** | #5 |

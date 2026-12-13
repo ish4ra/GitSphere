@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Hubertformin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hubertformin/electron-pos-printer"><b>Hubertformin/electron-pos-printer</b></a><br><sub>Electron-pos-printer is a plugin that works to ease paper formatting and printing to thermal printers. it currently sup…</sub></td>
-<td align="right"><b>404</b></td>
+<td align="right"><b>405</b></td>
 <td align="right">118</td>
 <td>TypeScript</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 144 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

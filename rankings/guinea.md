@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 402</sub></a> | <a href="./contributors/guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 109</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 401</sub></a> | <a href="./contributors/guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 109</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -14,8 +14,6 @@
 <div align="center">
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;358 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GN.json">JSON</a>
-
-> **Not yet re-verified.** 3 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -719,7 +717,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/mapaycard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mapaycard/ccp-prestashop"><b>mapaycard/ccp-prestashop</b></a></td>
+<td><img src="https://github.com/mapaycard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mapaycard/ccp-prestashop"><b>mapaycard/ccp-prestashop</b></a><br><sub>Le plugin Prestashop de Chap Chap Pay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>PHP</td>
@@ -761,8 +759,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 3 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 76 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

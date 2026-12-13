@@ -507,220 +507,220 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/Tile-Breaker-Plugin"><b>SIsilicon/Tile-Breaker-Plugin</b></a><br><sub>A plugin for Godot 3.2 that enhances textured materials.</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">5</td>
+<td>GDScript</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/JavonDavis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JavonDavis/Android-View-Controller"><b>JavonDavis/Android-View-Controller</b></a><br><sub>An Android library for changing views through animations.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/jondoescoding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jondoescoding/awesome-ai-agents"><b>jondoescoding/awesome-ai-agents</b></a><br><sub>A collection of awesome web2 and web3 AI agents and workflows using OpenAI compatible LLMs.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/dons20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dons20/steam-review-editor"><b>dons20/steam-review-editor</b></a><br><sub>Easily create, format and preview your Steam reviews in real-time</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
+<td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/SM64-recreated-in-Godot"><b>SIsilicon/SM64-recreated-in-Godot</b></a> <sub>archived</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">5</td>
+<td>GDScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/Godot-Ocean-Demo"><b>SIsilicon/Godot-Ocean-Demo</b></a> <sub>archived</sub><br><sub>An ocean demo in Godot 3.0.</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">8</td>
+<td>GDScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/marcamillion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcamillion/craigslist-ruby-crawler"><b>marcamillion/craigslist-ruby-crawler</b></a><br><sub>Ruby Crawler that crawls Craigslist for specific keywords and returns HTML output with a list of links</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">11</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><img src="https://github.com/W-A-James.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/W-A-James/cellular"><b>W-A-James/cellular</b></a><br><sub>A simple command-line tool that generates gif images and animations from elementary cellular automata</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
+<td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/SPHater-Godot-Demo"><b>SIsilicon/SPHater-Godot-Demo</b></a><br><sub>Particle based water simulation demo in Godot 3.0</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">2</td>
+<td>GDScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/chenshuiluke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chenshuiluke/jresume"><b>chenshuiluke/jresume</b></a><br><sub>A simple program that uses JSON to generate web resumes.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">11</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">80</td>
 <td><img src="https://github.com/frazras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frazras/contentscribe"><b>frazras/contentscribe</b></a><br><sub>Interactive AI Content Creation platform</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">81</td>
 <td><img src="https://github.com/JamarTG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JamarTG/litrainer"><b>JamarTG/litrainer</b></a><br><sub>Open-source tool using Chess.com’s error classification to correct Lichess game mistakes</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">82</td>
+<td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/GDNative-Helper"><b>SIsilicon/GDNative-Helper</b></a><br><sub>A Godot plugin that&#39;ll make creating Native scripts easier (WIP)</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">5</td>
+<td>GDScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/Kode4Hue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kode4Hue/Plugin.Maui.TvDPad"><b>Kode4Hue/Plugin.Maui.TvDPad</b></a></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">84</td>
 <td><img src="https://github.com/NickgotGitHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NickgotGitHub/notebooklm-watermark-remover"><b>NickgotGitHub/notebooklm-watermark-remover</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">85</td>
+<td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/Goddard-ImportExport-Project"><b>SIsilicon/Goddard-ImportExport-Project</b></a><br><sub>A blender addon to allow the editing of the mario goddard head in SM64 decompilation projects.</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/tunecrew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tunecrew/apc40-mode"><b>tunecrew/apc40-mode</b></a><br><sub>A utility to switch firmware modes on the Akai APC40</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">87</td>
 <td><img src="https://github.com/harry-sm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harry-sm/BittrexRx"><b>harry-sm/BittrexRx</b></a><br><sub>BittrexRx is a rxjs node wrapper for the Bittrex Api</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">88</td>
 <td><img src="https://github.com/m-oniqu3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-oniqu3/bookmark-app"><b>m-oniqu3/bookmark-app</b></a><br><sub>Your online bookshelf. Keep track of the books you&#39;ve read and the books you want to read. Bookmark is a bookmarking ap…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">89</td>
+<td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/Godot-Anaglyph-Camera"><b>SIsilicon/Godot-Anaglyph-Camera</b></a><br><sub>A Godot plugin that adds an anaglyph camera effect to your project.</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">2</td>
+<td>GDScript</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/jasminetracey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasminetracey/lara8auth"><b>jasminetracey/lara8auth</b></a><br><sub>This is a simple auth starter setup for laravel 8 projects using bootstrap and laravel fortify</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">91</td>
 <td><img src="https://github.com/mdennis10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdennis10/EasyLite-Orm"><b>mdennis10/EasyLite-Orm</b></a><br><sub>A simple android orm</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">5</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">92</td>
 <td><img src="https://github.com/njbrown.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njbrown/loris"><b>njbrown/loris</b></a><br><sub>toy language used for making games, currently in development</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">93</td>
 <td><img src="https://github.com/shamar-morrison.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shamar-morrison/suburbia-skate"><b>shamar-morrison/suburbia-skate</b></a><br><sub>A modern, visually-rich, and interactive website for a fictional skateboard brand.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">94</td>
 <td><img src="https://github.com/iCosmosNeuroverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iCosmosNeuroverse/Cryptosynth"><b>iCosmosNeuroverse/Cryptosynth</b></a><br><sub>A Cryptosynth Aeon (created by God Bennett/Cryptosynth Labs) is an artificial intelligence powered, artistically realis…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">95</td>
 <td><img src="https://github.com/dimitriharding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimitriharding/supacoin"><b>dimitriharding/supacoin</b></a><br><sub>A Web3 project that&#39;s supported by Supabase storage and database.⚡️🪙⚡️</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">96</td>
+<td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/WorldEdit-BE-Docs"><b>SIsilicon/WorldEdit-BE-Docs</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">93</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/AnthonyLatty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnthonyLatty/Covid19.Forms"><b>AnthonyLatty/Covid19.Forms</b></a><br><sub>🦠 A simple and fast mobile app for tracking the global coronavirus (COVID-19, SARS-CoV-2) outbreak worldwide.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Berks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Berks/python_erc"><b>Berks/python&#95;erc</b></a><br><sub>Python implementation of the toyota ERC calculator. Code is working and on par with alexeyfadeev / erc-calculator from…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">99</td>
+<td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/Godot-MatCap-Plugin"><b>SIsilicon/Godot-MatCap-Plugin</b></a><br><sub>A plugin for Godot 3.2 that adds the ability to use matcaps in the engine.</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">3</td>
+<td>GDScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/skillbobby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skillbobby/Spiggle-Form-Builder-Core"><b>skillbobby/Spiggle-Form-Builder-Core</b></a><br><sub>Filament Form Builder Community Edition - public forms, submissions, CSV export (MIT).</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/jordan-barrett-jm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jordan-barrett-jm/ollama-tts-assistant"><b>jordan-barrett-jm/ollama-tts-assistant</b></a><br><sub>Add voice to your ollama model. Supports real-time speech generation and streaming output from your LLM.</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">1</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/ettalin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ettalin/life-structure"><b>ettalin/life-structure</b></a><br><sub>Life Structure — a calm personal PWA for money, routines, wellness, and long-term goals (Solo Leveling-inspired). Data…</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/Teino1978-Corp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teino1978-Corp/Teino1978-Corp-High-Frequency-Trading-Model-with-IB"><b>Teino1978-Corp/Teino1978-Corp-High-Frequency-Trading-Model-with-IB</b></a><br><sub>A high-frequency trading model using Interactive Brokers API with pairs and mean-reversion in Python</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">2</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/chadstewart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chadstewart/ts-node-executable-article-example"><b>chadstewart/ts-node-executable-article-example</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/heyjordn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyjordn/gatsby-slide-example"><b>heyjordn/gatsby-slide-example</b></a><br><sub>Example of a slideshow in gatsbyjs</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/pigeonflight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pigeonflight/web2py-unpacker"><b>pigeonflight/web2py-unpacker</b></a><br><sub>Unpack w2p packages</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/sdclarkelab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdclarkelab/jamstockex-api"><b>sdclarkelab/jamstockex-api</b></a><br><sub>Jamaica Stock Exchange (jamstockex/ JSE) API v2.</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/kareypowell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kareypowell/CakePHP-InPlace-Editing"><b>kareypowell/CakePHP-InPlace-Editing</b></a><br><sub>A simple helper that allows fields to be made editable from the views in CakePHP.</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">6</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/raheem81kg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raheem81kg/docsurf"><b>raheem81kg/docsurf</b></a></td>
-<td align="right"><b>8</b></td>
-<td align="right">6</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,30 +728,30 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by JavaScript (19 repositories)</summary>
+<summary><b>20 languages</b> — led by JavaScript (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 19 | ████████ | 5.5k | #2 <a href="https://github.com/ntfargo/Relapse-Exploit">ntfargo/Relapse-Exploit</a> |
-| C# | 12 | █████ | 6.0k | #1 <a href="https://github.com/HotCakeX/Harden-Windows-Security">HotCakeX/Harden-Windows-Security</a> |
-| TypeScript | 12 | █████ | 1.2k | #6 <a href="https://github.com/SIsilicon/WorldEdit-BE">SIsilicon/WorldEdit-BE</a> |
-| Python | 12 | █████ | 730 | #26 <a href="https://github.com/0xNslabs/CanaryTokenScanner">0xNslabs/CanaryTokenScanner</a> |
-| GDScript | 5 | ██▏ | 779 | #8 <a href="https://github.com/SIsilicon/Godot-Volumetrics-Plugin">SIsilicon/Godot-Volumetrics-Plugin</a> |
-| PHP | 5 | ██▏ | 295 | #18 <a href="https://github.com/michaelmior/zotero-remarkable">michaelmior/zotero-remarkable</a> |
-| Java | 5 | ██▏ | 214 | #32 <a href="https://github.com/marchof/javabubble">marchof/javabubble</a> |
-| HTML | 4 | █▋ | 1.3k | #3 <a href="https://github.com/marchof/java-almanac">marchof/java-almanac</a> |
-| Go | 4 | █▋ | 509 | #12 <a href="https://github.com/JonCooperWorks/judas">JonCooperWorks/judas</a> |
-| C++ | 3 | █▎ | 1.0k | #4 <a href="https://github.com/njbrown/texturelab">njbrown/texturelab</a> |
-| Shell | 3 | █▎ | 702 | #7 <a href="https://github.com/Gr1mmie/sumrecon">Gr1mmie/sumrecon</a> |
-| C | 3 | █▎ | 291 | #30 <a href="https://github.com/lab11/polypoint">lab11/polypoint</a> |
-| Jupyter Notebook | 2 | ▉ | 333 | #20 <a href="https://github.com/profConradi/eigenfish">profConradi/eigenfish</a> |
-| No language detected | 2 | ▉ | 310 | #10 <a href="https://github.com/tiannaparris/Data-Analysis-Portfolio">tiannaparris/Data-Analysis-Portfolio</a> |
-| PowerShell | 2 | ▉ | 149 | #50 <a href="https://github.com/HotCakeX/Privacy-Anonymity-Compartmentalization">HotCakeX/Privacy-Anonymity-Compartmenta…</a> |
-| Rust | 2 | ▉ | 130 | #40 <a href="https://github.com/HotCakeX/Official-IANA-IP-blocks">HotCakeX/Official-IANA-IP-blocks</a> |
-| CSS | 2 | ▉ | 106 | #43 <a href="https://github.com/lab11/signpost">lab11/signpost</a> |
-| Svelte | 1 | ▍ | 149 | #29 <a href="https://github.com/erskingardner/nostr-how">erskingardner/nostr-how</a> |
-| TSQL | 1 | ▍ | 73 | #56 <a href="https://github.com/CodeYourFuture/syllabus-archive">CodeYourFuture/syllabus-archive</a> |
-| Ruby | 1 | ▍ | 29 | #73 <a href="https://github.com/marcamillion/craigslist-ruby-crawler">marcamillion/craigslist-ruby-crawler</a> |
+| JavaScript | 17 | ████████ | 5.5k | #2 <a href="https://github.com/ntfargo/Relapse-Exploit">ntfargo/Relapse-Exploit</a> |
+| Python | 13 | ██████▏ | 750 | #26 <a href="https://github.com/0xNslabs/CanaryTokenScanner">0xNslabs/CanaryTokenScanner</a> |
+| C# | 12 | █████▋ | 6.0k | #1 <a href="https://github.com/HotCakeX/Harden-Windows-Security">HotCakeX/Harden-Windows-Security</a> |
+| GDScript | 12 | █████▋ | 967 | #8 <a href="https://github.com/SIsilicon/Godot-Volumetrics-Plugin">SIsilicon/Godot-Volumetrics-Plugin</a> |
+| TypeScript | 11 | █████▏ | 1.2k | #6 <a href="https://github.com/SIsilicon/WorldEdit-BE">SIsilicon/WorldEdit-BE</a> |
+| Java | 5 | ██▍ | 214 | #32 <a href="https://github.com/marchof/javabubble">marchof/javabubble</a> |
+| PHP | 4 | █▉ | 287 | #18 <a href="https://github.com/michaelmior/zotero-remarkable">michaelmior/zotero-remarkable</a> |
+| HTML | 3 | █▍ | 1.3k | #3 <a href="https://github.com/marchof/java-almanac">marchof/java-almanac</a> |
+| C++ | 3 | █▍ | 1.0k | #4 <a href="https://github.com/njbrown/texturelab">njbrown/texturelab</a> |
+| Shell | 3 | █▍ | 702 | #7 <a href="https://github.com/Gr1mmie/sumrecon">Gr1mmie/sumrecon</a> |
+| Go | 3 | █▍ | 499 | #12 <a href="https://github.com/JonCooperWorks/judas">JonCooperWorks/judas</a> |
+| C | 3 | █▍ | 291 | #30 <a href="https://github.com/lab11/polypoint">lab11/polypoint</a> |
+| Jupyter Notebook | 2 | █ | 333 | #20 <a href="https://github.com/profConradi/eigenfish">profConradi/eigenfish</a> |
+| PowerShell | 2 | █ | 149 | #50 <a href="https://github.com/HotCakeX/Privacy-Anonymity-Compartmentalization">HotCakeX/Privacy-Anonymity-Compartmenta…</a> |
+| Rust | 2 | █ | 130 | #40 <a href="https://github.com/HotCakeX/Official-IANA-IP-blocks">HotCakeX/Official-IANA-IP-blocks</a> |
+| No language detected | 1 | ▌ | 301 | #10 <a href="https://github.com/tiannaparris/Data-Analysis-Portfolio">tiannaparris/Data-Analysis-Portfolio</a> |
+| Svelte | 1 | ▌ | 149 | #29 <a href="https://github.com/erskingardner/nostr-how">erskingardner/nostr-how</a> |
+| CSS | 1 | ▌ | 97 | #43 <a href="https://github.com/lab11/signpost">lab11/signpost</a> |
+| TSQL | 1 | ▌ | 73 | #56 <a href="https://github.com/CodeYourFuture/syllabus-archive">CodeYourFuture/syllabus-archive</a> |
+| Ruby | 1 | ▌ | 29 | #76 <a href="https://github.com/marcamillion/craigslist-ruby-crawler">marcamillion/craigslist-ruby-crawler</a> |
 
 </details>
 
@@ -760,8 +760,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 8 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 10 stars; 150 attributed candidates are tracked.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

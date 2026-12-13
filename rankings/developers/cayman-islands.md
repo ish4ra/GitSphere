@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cayman-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 306</sub> | <a href="../contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 74</sub></a> |
+| <a href="../cayman-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 306</sub> | <a href="../contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 73</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>306</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>306</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KY.json">JSON</a>
 
 </div>
 
@@ -796,20 +796,20 @@
 | 162 | [FARGOCASHPAY](https://github.com/FARGOCASHPAY) <sub>&#64;FARGOCASHPAY</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
 | 163 | [GISC LoanCoin (GIS) ICO](https://github.com/GISCORP) <sub>&#64;GISCORP</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
 | 164 | [martin-saldinger](https://github.com/martin-saldinger) <sub>&#64;martin-saldinger</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
-| 165 | [Aleks Pausak](https://github.com/pausak) <sub>&#64;pausak</sub> | **0** | 3 | <sub>Grand Cayman</sub> |
-| 166 | [皇珠子](https://github.com/sslib) <sub>&#64;sslib</sub> | **0** | 3 | <sub>开曼群岛</sub> |
-| 167 | [David Clark](https://github.com/345dave) <sub>&#64;345dave</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 168 | [AlexMichailow](https://github.com/AlexMichailow) <sub>&#64;AlexMichailow</sub> | **0** | 2 | <sub>Cayman islands</sub> |
-| 169 | [Antony Wafula](https://github.com/antoweks) <sub>&#64;antoweks</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 170 | [Barrett Nixon](https://github.com/brnixon) <sub>&#64;brnixon</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 171 | [Mesm](https://github.com/ecobiubiu) <sub>&#64;ecobiubiu</sub> | **0** | 2 | <sub>1051 ,Elwood Manor ,East Opheli…</sub> |
-| 172 | [FMagenticL](https://github.com/FMagenticL) <sub>&#64;FMagenticL</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 173 | [Jimmy Raccoon](https://github.com/JimmyRaccoon) <sub>&#64;JimmyRaccoon</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 174 | [Jozef](https://github.com/JozefVo) <sub>&#64;JozefVo</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 175 | [Brown, Matthew Alexander](https://github.com/malexanderb) <sub>&#64;malexanderb</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 176 | [Matt Fox](https://github.com/MattDeFox) <sub>&#64;MattDeFox</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 177 | [Meegan Slattery](https://github.com/MeeganSlattery) <sub>&#64;MeeganSlattery</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 178 | [Mr. Nickson](https://github.com/mrnickson-hue) <sub>&#64;mrnickson-hue</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 165 | [Mr. Nickson](https://github.com/mrnickson-hue) <sub>&#64;mrnickson-hue</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
+| 166 | [Aleks Pausak](https://github.com/pausak) <sub>&#64;pausak</sub> | **0** | 3 | <sub>Grand Cayman</sub> |
+| 167 | [皇珠子](https://github.com/sslib) <sub>&#64;sslib</sub> | **0** | 3 | <sub>开曼群岛</sub> |
+| 168 | [David Clark](https://github.com/345dave) <sub>&#64;345dave</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 169 | [AlexMichailow](https://github.com/AlexMichailow) <sub>&#64;AlexMichailow</sub> | **0** | 2 | <sub>Cayman islands</sub> |
+| 170 | [Antony Wafula](https://github.com/antoweks) <sub>&#64;antoweks</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 171 | [Barrett Nixon](https://github.com/brnixon) <sub>&#64;brnixon</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 172 | [Mesm](https://github.com/ecobiubiu) <sub>&#64;ecobiubiu</sub> | **0** | 2 | <sub>1051 ,Elwood Manor ,East Opheli…</sub> |
+| 173 | [FMagenticL](https://github.com/FMagenticL) <sub>&#64;FMagenticL</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 174 | [Jimmy Raccoon](https://github.com/JimmyRaccoon) <sub>&#64;JimmyRaccoon</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 175 | [Jozef](https://github.com/JozefVo) <sub>&#64;JozefVo</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 176 | [Brown, Matthew Alexander](https://github.com/malexanderb) <sub>&#64;malexanderb</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 177 | [Matt Fox](https://github.com/MattDeFox) <sub>&#64;MattDeFox</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 178 | [Meegan Slattery](https://github.com/MeeganSlattery) <sub>&#64;MeeganSlattery</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
 | 179 | [nicholas mason](https://github.com/NicholasOmason) <sub>&#64;NicholasOmason</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
 | 180 | [Offshore Monero](https://github.com/offshoremonero) <sub>&#64;offshoremonero</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
 | 181 | [ournetinternational](https://github.com/ournetinternational) <sub>&#64;ournetinternational</sub> | **0** | 2 | <sub>Cayman Islands</sub> |

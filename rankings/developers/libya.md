@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>510</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>510</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LY.json">JSON</a>
 
 </div>
 
@@ -836,7 +836,7 @@
 | 202 | [Hamed Ezzu](https://github.com/HamedEzzu) <sub>&#64;HamedEzzu</sub> | **12** | 6 | <sub>Tripoli, Libya</sub> |
 | 203 | [verse](https://github.com/ayakablan) <sub>&#64;ayakablan</sub> | **12** | 3 | <sub>Benghazi / Libya</sub> |
 | 204 | [WalidBS](https://github.com/walidaun) <sub>&#64;walidaun</sub> | **11** | 97 | <sub>Libya</sub> |
-| 205 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **11** | 85 | <sub>Libya</sub> |
+| 205 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **11** | 86 | <sub>Libya</sub> |
 | 206 | [Hamdi Ben Jarrar](https://github.com/hamdibenjarrar) <sub>&#64;hamdibenjarrar</sub> | **11** | 52 | <sub>Tripoli, Libya</sub> |
 | 207 | [lujaiiin](https://github.com/lujaiiin) <sub>&#64;lujaiiin</sub> | **11** | 40 | <sub>Libya</sub> |
 | 208 | [Omar M. K. Shehada](https://github.com/Omar25Muhammad) <sub>&#64;Omar25Muhammad</sub> | **11** | 33 | <sub>Tripoli, Libya</sub> |

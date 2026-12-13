@@ -6,20 +6,20 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 16</sub></a> | <a href="../developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 216</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 65</sub> |
+| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 15</sub></a> | <a href="../developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 216</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 65</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>65</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>65</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,10 +27,10 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Akokonunes"><img src="https://avatars.githubusercontent.com/u/46332131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akokonunes"><b>Roberto Nunes</b></a><br><sub>&#64;Akokonunes · 77 followers</sub></td>
-<td align="right"><b>2,309</b></td>
-<td align="right">1,385</td>
-<td align="right">344</td>
-<td align="right">570</td>
+<td align="right"><b>2,389</b></td>
+<td align="right">1,431</td>
+<td align="right">335</td>
+<td align="right">613</td>
 <td align="right">4</td>
 </tr>
 <tr>
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/abindacarmo"><img src="https://avatars.githubusercontent.com/u/216846468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abindacarmo"><b>Brigida de Carvalho Carmo</b></a><br><sub>&#64;abindacarmo · 10 followers</sub></td>
+<td><a href="https://github.com/abindacarmo"><img src="https://avatars.githubusercontent.com/u/216846468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abindacarmo"><b>Brigida de Carvalho Carmo</b></a><br><sub>&#64;abindacarmo · 9 followers</sub></td>
 <td align="right"><b>1,129</b></td>
 <td align="right">798</td>
 <td align="right">169</td>
@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/ajitonelsonn"><img src="https://avatars.githubusercontent.com/u/24355938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajitonelsonn"><b>Ajito Nelson</b></a><br><sub>&#64;ajitonelsonn · 15 followers</sub></td>
-<td align="right"><b>479</b></td>
-<td align="right">467</td>
-<td align="right">2</td>
+<td align="right"><b>390</b></td>
+<td align="right">379</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/amandio-eto"><img src="https://avatars.githubusercontent.com/u/79157197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amandio-eto"><b>Jose Amandio de Almeida</b></a><br><sub>&#64;amandio-eto · 9 followers</sub></td>
+<td><a href="https://github.com/amandio-eto"><img src="https://avatars.githubusercontent.com/u/79157197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amandio-eto"><b>Jose Amandio de Almeida</b></a><br><sub>&#64;amandio-eto · 10 followers</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">209</td>
 <td align="right">0</td>
@@ -620,7 +620,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **387** | #4 |
-| 🥈 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **344** | #1 |
+| 🥈 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **335** | #1 |
 | 🥉 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **173** | #3 |
 | 4 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **169** | #5 |
 | 5 | [Florentino Pinto](https://github.com/Floren-pinto) <sub>&#64;Floren-pinto</sub> | **38** | #12 |
@@ -637,7 +637,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **570** | #1 |
+| 🥇 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **613** | #1 |
 | 🥈 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **86** | #5 |
 | 🥉 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **64** | #3 |
 | 4 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **13** | #4 |
@@ -670,7 +670,7 @@
 - **Measured:** 153 of 216 discovered developers (63 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 22 of 49 in round 1.
+- **Location discovery:** term 25 of 49 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

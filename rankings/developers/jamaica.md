@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>538</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>538</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JM.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/j0shua-daniel"><img src="https://avatars.githubusercontent.com/u/191962673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j0shua-daniel"><b>Joshua Daniel</b></a><br><sub>&#64;j0shua-daniel</sub></td>
-<td align="right"><b>629</b></td>
+<td align="right"><b>627</b></td>
 <td align="right">17</td>
 <td><sub>Reading, Berkshire</sub></td>
 </tr>

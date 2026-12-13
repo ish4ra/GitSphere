@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>158</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;137k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>158</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;138k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HK.json">JSON</a>
 
 </div>
 
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/poyea"><img src="https://avatars.githubusercontent.com/u/24757020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poyea"><b>John Law</b></a><br><sub>&#64;poyea · 857 followers</sub></td>
+<td><a href="https://github.com/poyea"><img src="https://avatars.githubusercontent.com/u/24757020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poyea"><b>John Law</b></a><br><sub>&#64;poyea · 856 followers</sub></td>
 <td align="right"><b>1,819</b></td>
 <td align="right">1,739</td>
 <td align="right">6</td>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/maxvint"><img src="https://avatars.githubusercontent.com/u/1715211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxvint"><b>Max</b></a><br><sub>&#64;maxvint · 743 followers</sub></td>
+<td><a href="https://github.com/maxvint"><img src="https://avatars.githubusercontent.com/u/1715211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxvint"><b>Max</b></a><br><sub>&#64;maxvint · 742 followers</sub></td>
 <td align="right"><b>1,226</b></td>
 <td align="right">716</td>
 <td align="right">412</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/eallion"><img src="https://avatars.githubusercontent.com/u/1698841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eallion"><b>Charles Chin</b></a><br><sub>&#64;eallion · 88 followers</sub></td>
+<td><a href="https://github.com/eallion"><img src="https://avatars.githubusercontent.com/u/1698841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eallion"><b>Charles Chin</b></a><br><sub>&#64;eallion · 87 followers</sub></td>
 <td align="right"><b>927</b></td>
 <td align="right">884</td>
 <td align="right">10</td>
@@ -710,6 +710,15 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/louiscklaw"><img src="https://avatars.githubusercontent.com/u/1376093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louiscklaw"><b>Louis Law, louiscklaw</b></a><br><sub>&#64;louiscklaw · 140 followers</sub></td>
+<td align="right"><b>292</b></td>
+<td align="right">241</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/calpa"><img src="https://avatars.githubusercontent.com/u/19569045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/calpa"><b>Calpa Liu</b></a><br><sub>&#64;calpa · 520 followers</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">185</td>
@@ -718,7 +727,7 @@
 <td align="right">39</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/hack3ric"><img src="https://avatars.githubusercontent.com/u/18899791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hack3ric"><b>Eric Long</b></a><br><sub>&#64;hack3ric · 140 followers</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">247</td>
@@ -727,7 +736,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/dcalsky"><img src="https://avatars.githubusercontent.com/u/9463958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcalsky"><b>Ethan</b></a><br><sub>&#64;dcalsky · 170 followers</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">187</td>
@@ -736,22 +745,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/skylee03"><img src="https://avatars.githubusercontent.com/u/24489025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylee03"><b>Yang Ming-Tian</b></a><br><sub>&#64;skylee03 · 301 followers</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">99</td>
 <td align="right">67</td>
 <td align="right">49</td>
 <td align="right">23</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/louiscklaw"><img src="https://avatars.githubusercontent.com/u/1376093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louiscklaw"><b>Louis Law, louiscklaw</b></a><br><sub>&#64;louiscklaw · 141 followers</sub></td>
-<td align="right"><b>249</b></td>
-<td align="right">197</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/patrixr"><img src="https://avatars.githubusercontent.com/u/1822532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patrixr"><b>Patrick R</b></a><br><sub>&#64;patrixr · 46 followers</sub></td>
+<td><a href="https://github.com/patrixr"><img src="https://avatars.githubusercontent.com/u/1822532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patrixr"><b>Patrick R</b></a><br><sub>&#64;patrixr · 45 followers</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">166</td>
 <td align="right">0</td>
@@ -1055,7 +1055,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 172 of 1,353 discovered developers (1,181 awaiting measurement).
+- **Measured:** 172 of 1,366 discovered developers (1,194 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

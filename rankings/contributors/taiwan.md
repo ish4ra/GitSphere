@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/taiwan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 145</sub> |
+| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/taiwan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 144</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;324k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;324k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TW.json">JSON</a>
 
 </div>
 
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narumiruna"><b>なるみ</b></a><br><sub>&#64;narumiruna · 601 followers</sub></td>
+<td><a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narumiruna"><b>なるみ</b></a><br><sub>&#64;narumiruna · 604 followers</sub></td>
 <td align="right"><b>23,879</b></td>
 <td align="right">18,964</td>
 <td align="right">4,547</td>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pan93412"><b>Yi-Jyun Pan</b></a><br><sub>&#64;pan93412 · 697 followers</sub></td>
+<td><a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pan93412"><b>Yi-Jyun Pan</b></a><br><sub>&#64;pan93412 · 703 followers</sub></td>
 <td align="right"><b>6,278</b></td>
 <td align="right">3,491</td>
 <td align="right">1,516</td>
@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/zonble"><img src="https://avatars.githubusercontent.com/u/53011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zonble"><b>Weizhong Yang a.k.a zonble</b></a><br><sub>&#64;zonble · 697 followers</sub></td>
+<td><a href="https://github.com/zonble"><img src="https://avatars.githubusercontent.com/u/53011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zonble"><b>Weizhong Yang a.k.a zonble</b></a><br><sub>&#64;zonble · 696 followers</sub></td>
 <td align="right"><b>5,224</b></td>
 <td align="right">4,783</td>
 <td align="right">82</td>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/ccckmit"><img src="https://avatars.githubusercontent.com/u/1188390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccckmit"><b>陳鍾誠</b></a><br><sub>&#64;ccckmit · 688 followers</sub></td>
+<td><a href="https://github.com/ccckmit"><img src="https://avatars.githubusercontent.com/u/1188390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccckmit"><b>陳鍾誠</b></a><br><sub>&#64;ccckmit · 687 followers</sub></td>
 <td align="right"><b>3,396</b></td>
 <td align="right">3,224</td>
 <td align="right">7</td>
@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/alanhc"><img src="https://avatars.githubusercontent.com/u/27885054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alanhc"><b>Alan Tseng</b></a><br><sub>&#64;alanhc · 107 followers</sub></td>
+<td><a href="https://github.com/alanhc"><img src="https://avatars.githubusercontent.com/u/27885054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alanhc"><b>Alan Tseng</b></a><br><sub>&#64;alanhc · 106 followers</sub></td>
 <td align="right"><b>703</b></td>
 <td align="right">533</td>
 <td align="right">77</td>
@@ -800,9 +800,9 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/KunYi"><img src="https://avatars.githubusercontent.com/u/2186922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KunYi"><b>KunYi Chen</b></a><br><sub>&#64;KunYi · 152 followers</sub></td>
-<td align="right"><b>336</b></td>
-<td align="right">303</td>
+<td><a href="https://github.com/KunYi"><img src="https://avatars.githubusercontent.com/u/2186922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KunYi"><b>KunYi Chen</b></a><br><sub>&#64;KunYi · 151 followers</sub></td>
+<td align="right"><b>339</b></td>
+<td align="right">306</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–145
+### Ranks 101–144
 
 <details>
-<summary><b>Ranks 101–145</b></summary>
+<summary><b>Ranks 101–144</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -977,8 +977,7 @@
 | 141 | [趙令文](https://github.com/bradchao) <sub>&#64;bradchao</sub> | **4** | 0 | 0 | 0 | 0 |
 | 142 | [othree](https://github.com/othree) <sub>&#64;othree</sub> | **3** | 3 | 0 | 0 | 0 |
 | 143 | [Henry Chuang](https://github.com/henrychuangtw) <sub>&#64;henrychuangtw</sub> | **3** | 0 | 0 | 0 | 0 |
-| 144 | [Chiu-Hsiang Hsu](https://github.com/wdv4758h) <sub>&#64;wdv4758h</sub> | **1** | 1 | 0 | 0 | 0 |
-| 145 | [Fly Chang](https://github.com/leo424y) <sub>&#64;leo424y</sub> | **1** | 0 | 0 | 0 | 0 |
+| 144 | [Fly Chang](https://github.com/leo424y) <sub>&#64;leo424y</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1042,7 +1041,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 1,397 discovered developers (1,244 awaiting measurement).
+- **Measured:** 153 of 1,317 discovered developers (1,164 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 57 in round 1.

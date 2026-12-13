@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>800</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>800</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BO.json">JSON</a>
 
 </div>
 
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Lotiel-Dev"><img src="https://avatars.githubusercontent.com/u/180131103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lotiel-Dev"><b>Carlos Antonio Gutierrez Copara</b></a><br><sub>&#64;Lotiel-Dev</sub></td>
-<td align="right"><b>165</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">20</td>
 <td><sub>Bolivia</sub></td>
 </tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/cchura94"><img src="https://avatars.githubusercontent.com/u/15663327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cchura94"><b>Cristian Chura Poma</b></a><br><sub>&#64;cchura94</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">478</td>
+<td align="right">481</td>
 <td><sub>La Paz, Bolivia</sub></td>
 </tr>
 <tr>

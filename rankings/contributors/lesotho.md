@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>108</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LS.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/PhiLouGii"><img src="https://avatars.githubusercontent.com/u/125802100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhiLouGii"><b>Philippa Louise Giibwa</b></a><br><sub>&#64;PhiLouGii · 10 followers</sub></td>
-<td align="right"><b>438</b></td>
-<td align="right">436</td>
+<td align="right"><b>437</b></td>
+<td align="right">435</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

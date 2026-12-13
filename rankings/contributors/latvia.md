@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 895</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 115</sub> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 896</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 115</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>115</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LV.json">JSON</a>
 
 </div>
 
@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/EriksRemess"><img src="https://avatars.githubusercontent.com/u/176241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EriksRemess"><b>Ēriks</b></a><br><sub>&#64;EriksRemess · 100 followers</sub></td>
-<td align="right"><b>741</b></td>
-<td align="right">648</td>
-<td align="right">34</td>
-<td align="right">1</td>
-<td align="right">1</td>
+<td><a href="https://github.com/Marcisbee"><img src="https://avatars.githubusercontent.com/u/16621507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcisbee"><b>Marcis Bergmanis</b></a><br><sub>&#64;Marcisbee · 104 followers</sub></td>
+<td align="right"><b>758</b></td>
+<td align="right">548</td>
+<td align="right">199</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Marcisbee"><img src="https://avatars.githubusercontent.com/u/16621507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcisbee"><b>Marcis Bergmanis</b></a><br><sub>&#64;Marcisbee · 104 followers</sub></td>
-<td align="right"><b>707</b></td>
-<td align="right">521</td>
-<td align="right">175</td>
-<td align="right">0</td>
-<td align="right">3</td>
+<td><a href="https://github.com/EriksRemess"><img src="https://avatars.githubusercontent.com/u/176241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EriksRemess"><b>Ēriks</b></a><br><sub>&#64;EriksRemess · 99 followers</sub></td>
+<td align="right"><b>742</b></td>
+<td align="right">650</td>
+<td align="right">34</td>
+<td align="right">1</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -755,15 +755,6 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/datorium"><img src="https://avatars.githubusercontent.com/u/45357320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datorium"><b>Datorium</b></a><br><sub>&#64;datorium · 140 followers</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">8</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/adilbekramazanov"><img src="https://avatars.githubusercontent.com/u/48477718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adilbekramazanov"><b>Adilbek Ramazanov</b></a><br><sub>&#64;adilbekramazanov · 0 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
@@ -772,13 +763,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/urpylka"><img src="https://avatars.githubusercontent.com/u/5459558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urpylka"><b>Artem Smirnov</b></a><br><sub>&#64;urpylka · 38 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/datorium"><img src="https://avatars.githubusercontent.com/u/45357320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datorium"><b>Datorium</b></a><br><sub>&#64;datorium · 140 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -882,8 +882,8 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/duksis"><img src="https://avatars.githubusercontent.com/u/222101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duksis"><b>Hugo Duksis</b></a><br><sub>&#64;duksis · 145 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">5</td>
+<td align="right"><b>5</b></td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -963,8 +963,8 @@
 | 🥈 | [Arturs Sosins](https://github.com/ar2rsawseen) <sub>&#64;ar2rsawseen</sub> | **403** | #5 |
 | 🥉 | [Kaspars Dambis](https://github.com/kasparsd) <sub>&#64;kasparsd</sub> | **378** | #4 |
 | 4 | [Yar Kravtsov](https://github.com/yarlson) <sub>&#64;yarlson</sub> | **350** | #6 |
-| 5 | [Aigars Silkalns](https://github.com/puikinsh) <sub>&#64;puikinsh</sub> | **188** | #3 |
-| 6 | [Marcis Bergmanis](https://github.com/Marcisbee) <sub>&#64;Marcisbee</sub> | **175** | #12 |
+| 5 | [Marcis Bergmanis](https://github.com/Marcisbee) <sub>&#64;Marcisbee</sub> | **199** | #11 |
+| 6 | [Aigars Silkalns](https://github.com/puikinsh) <sub>&#64;puikinsh</sub> | **188** | #3 |
 | 7 | [Eduard Ruzga](https://github.com/wonderwhy-er) <sub>&#64;wonderwhy-er</sub> | **97** | #13 |
 | 8 | [Kristaps Kaupe](https://github.com/kristapsk) <sub>&#64;kristapsk</sub> | **88** | #22 |
 | 9 | [Reinis Ivanovs](https://github.com/slikts) <sub>&#64;slikts</sub> | **86** | #27 |
@@ -1012,7 +1012,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 166 of 895 discovered developers (729 awaiting measurement).
+- **Measured:** 166 of 896 discovered developers (730 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 136 in round 1.

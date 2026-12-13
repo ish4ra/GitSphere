@@ -670,13 +670,13 @@
 <td align="right">93</td>
 <td><img src="https://github.com/yuhenobi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuhenobi/awesome-product-manager"><b>yuhenobi/awesome-product-manager</b></a><br><sub>A curated list of awesome resources for product managers to learn and grow.</sub></td>
 <td align="right"><b>342</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/VizzleTF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VizzleTF/luci-theme-footstrap"><b>VizzleTF/luci-theme-footstrap</b></a><br><sub>A faster, better-looking LuCI. Theme for OpenWrt 24.10+ with SPA navigation and real mobile layout</sub></td>
-<td align="right"><b>341</b></td>
+<td align="right"><b>342</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 331 stars; 150 attributed candidates are tracked.
-- 125 multi-repository owners are queued for expansion.
+- 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

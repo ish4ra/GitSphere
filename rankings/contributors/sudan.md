@@ -180,9 +180,9 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/amolood"><img src="https://avatars.githubusercontent.com/u/8304924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amolood"><b>ABDALRAHMAN MOLOOD</b></a><br><sub>&#64;amolood · 151 followers</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">149</td>
-<td align="right">12</td>
+<td align="right"><b>194</b></td>
+<td align="right">147</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/DrRoot85"><img src="https://avatars.githubusercontent.com/u/12204231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrRoot85"><b>Mahmoud Hassan Ahmed</b></a><br><sub>&#64;DrRoot85 · 43 followers</sub></td>
+<td><a href="https://github.com/DrRoot85"><img src="https://avatars.githubusercontent.com/u/12204231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrRoot85"><b>Mahmoud Hassan Ahmed</b></a><br><sub>&#64;DrRoot85 · 42 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">61</td>
 <td align="right">3</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/Buidlender"><img src="https://avatars.githubusercontent.com/u/65054182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buidlender"><b>Buidlender</b></a><br><sub>&#64;Buidlender · 4 followers</sub></td>
+<td><a href="https://github.com/Buidlender"><img src="https://avatars.githubusercontent.com/u/65054182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Buidlender"><b>Buidlender</b></a><br><sub>&#64;Buidlender · 3 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">8</td>
 <td align="right">0</td>

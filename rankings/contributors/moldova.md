@@ -62,11 +62,11 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/Aragas"><img src="https://avatars.githubusercontent.com/u/5411011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aragas"><b>Vitalii Mikhailov</b></a><br><sub>&#64;Aragas · 65 followers</sub></td>
-<td align="right"><b>2,428</b></td>
-<td align="right">1,378</td>
-<td align="right">433</td>
-<td align="right">606</td>
+<td><a href="https://github.com/Aragas"><img src="https://avatars.githubusercontent.com/u/5411011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aragas"><b>Vitalii Mikhailov</b></a><br><sub>&#64;Aragas · 64 followers</sub></td>
+<td align="right"><b>2,353</b></td>
+<td align="right">1,334</td>
+<td align="right">422</td>
+<td align="right">586</td>
 <td align="right">4</td>
 </tr>
 <tr>
@@ -261,8 +261,8 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/sergiuchilat"><img src="https://avatars.githubusercontent.com/u/14886372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiuchilat"><b>Sergiu Chilat</b></a><br><sub>&#64;sergiuchilat · 293 followers</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">254</td>
+<td align="right"><b>254</b></td>
+<td align="right">248</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -962,7 +962,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Vitaliy Unguryan](https://github.com/Magistrus) <sub>&#64;Magistrus</sub> | **737** | #4 |
 | 🥈 | [Maxim Masiutin](https://github.com/maximmasiutin) <sub>&#64;maximmasiutin</sub> | **701** | #7 |
-| 🥉 | [Vitalii Mikhailov](https://github.com/Aragas) <sub>&#64;Aragas</sub> | **433** | #5 |
+| 🥉 | [Vitalii Mikhailov](https://github.com/Aragas) <sub>&#64;Aragas</sub> | **422** | #5 |
 | 4 | [Aurel Branzeanu](https://github.com/texpert) <sub>&#64;texpert</sub> | **387** | #1 |
 | 5 | [Artiom Diomin](https://github.com/kron4eg) <sub>&#64;kron4eg</sub> | **237** | #8 |
 | 6 | [Евгений Степанов](https://github.com/only1stumpy) <sub>&#64;only1stumpy</sub> | **171** | #14 |
@@ -978,7 +978,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Vitalii Mikhailov](https://github.com/Aragas) <sub>&#64;Aragas</sub> | **606** | #5 |
+| 🥇 | [Vitalii Mikhailov](https://github.com/Aragas) <sub>&#64;Aragas</sub> | **586** | #5 |
 | 🥈 | [Artiom Diomin](https://github.com/kron4eg) <sub>&#64;kron4eg</sub> | **389** | #8 |
 | 🥉 | [Vitaliy Unguryan](https://github.com/Magistrus) <sub>&#64;Magistrus</sub> | **70** | #4 |
 | 4 | [Kirill Podoprigora](https://github.com/Eclips4) <sub>&#64;Eclips4</sub> | **48** | #50 |

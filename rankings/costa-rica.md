@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 920</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 113</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 922</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 113</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/r0r0x-xx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity"><b>r0r0x-xx/AeroSpace-Cybersecurity</b></a></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">49</td>
 <td>—</td>
 </tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 81 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 139 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

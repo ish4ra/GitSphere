@@ -5,7 +5,7 @@
 "country": {"code":"LR","name":"Liberia","slug":"liberia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":42,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":42,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGLA3vg","name":"biliDownloader_GUI","nameWithOwner":"JimmyLiang-lzm/biliDownloader_GUI","url":"https://github.com/JimmyLiang-lzm/biliDownloader_GUI","description":"B站视频下载程序，BiliBili视频下载器，支持下载B站视频、交互\\互动视频，支持下载区域限制视频资源。Bili Downloader GUI Program for Stable.😊","stars":867,"forks":73,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-10-06T12:24:40Z","pushedAt":"2023-04-07T00:34:09Z","archived":false,"owner":{"login":"JimmyLiang-lzm","name":"Jimmy Liang","type":"User","url":"https://github.com/JimmyLiang-lzm","location":"BUAA","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk3MjU2MDY1","name":"livingstyleguide","nameWithOwner":"livingstyleguide/livingstyleguide","url":"https://github.com/livingstyleguide/livingstyleguide","description":"Easily create front-end style guides with Markdown and Sass/SCSS.","stars":866,"forks":81,"primaryLanguage":"Ruby","license":{"spdxId":"NOASSERTION"},"createdAt":"2012-12-20T10:38:38Z","pushedAt":"2019-10-24T16:57:44Z","archived":false,"owner":{"login":"livingstyleguide","name":"LivingStyleGuide","type":"Organization","url":"https://github.com/livingstyleguide","location":"Sasstown","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOVJEUaA","name":"LibShare","nameWithOwner":"princegbolon3-debu/LibShare","url":"https://github.com/princegbolon3-debu/LibShare","description":"🇱🇷 Digital Susu Management System Digital Susu Management System is a web-based application designed to help Susu groups in Liberia manage their savings acti…","stars":1,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2026-10-14T11:25:23Z","pushedAt":"2026-10-14T12:28:30Z","archived":false,"owner":{"login":"princegbolon3-debu","name":"Prince M Gbolon","type":"User","url":"https://github.com/princegbolon3-debu","location":"Liberia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOSpdCPw","name":"LIB-Staffconnect","nameWithOwner":"prinstinegroupofcompanies/LIB-Staffconnect","url":"https://github.com/prinstinegroupofcompanies/LIB-Staffconnect","description":null,"stars":1,"forks":0,"primaryLanguage":"CSS","license":null,"createdAt":"2026-05-27T15:07:40Z","pushedAt":"2026-05-27T15:19:27Z","archived":false,"owner":{"login":"prinstinegroupofcompanies","name":"Prinstine Group of Companies","type":"User","url":"https://github.com/prinstinegroupofcompanies","location":"Liberia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "d5614381f2a71076",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "fd3a675c4672f804",
+"updatedAt": "2026-12-13T22:43:05.912Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-13T22:43:05.912Z"
 }

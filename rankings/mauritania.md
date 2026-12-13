@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;519 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MR.json">JSON</a>
 
-> **Not yet re-verified.** 24 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -565,7 +563,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/lekbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lekbar/-ouliv"><b>lekbar/-ouliv</b></a></td>
+<td><img src="https://github.com/lekbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lekbar/-ouliv"><b>lekbar/-ouliv</b></a><br><sub>nature</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
@@ -593,7 +591,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/0xmr-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xmr-org/.github"><b>0xmr-org/.github</b></a></td>
+<td><img src="https://github.com/0xmr-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xmr-org/.github"><b>0xmr-org/.github</b></a><br><sub>community description</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -607,21 +605,21 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/8amt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/8amt/8amt"><b>8amt/8amt</b></a></td>
+<td><img src="https://github.com/8amt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/8amt/8amt"><b>8amt/8amt</b></a><br><sub>8AMT is a Mauritanian heritage game focused on strategy and planning.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/aadeina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aadeina/Dewaye"><b>aadeina/Dewaye</b></a></td>
+<td><img src="https://github.com/aadeina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aadeina/Dewaye"><b>aadeina/Dewaye</b></a><br><sub>Dewaye helps patients quickly find medications available in nearby pharmacies, solving the common problem of visiting m…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/AbdelkaderBah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdelkaderBah/master-of-science-data-science"><b>AbdelkaderBah/master-of-science-data-science</b></a></td>
+<td><img src="https://github.com/AbdelkaderBah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdelkaderBah/master-of-science-data-science"><b>AbdelkaderBah/master-of-science-data-science</b></a><br><sub>MS Data Science — CU Boulder &#124; Interactive marimo notebooks with AI tutor</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -642,7 +640,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/Aberrahman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aberrahman/dev-strategy"><b>Aberrahman/dev-strategy</b></a></td>
+<td><img src="https://github.com/Aberrahman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aberrahman/dev-strategy"><b>Aberrahman/dev-strategy</b></a><br><sub>Module strategy developpment</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -684,21 +682,21 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/ahmed-elkory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-elkory/user-authentication-service"><b>ahmed-elkory/user-authentication-service</b></a></td>
+<td><img src="https://github.com/ahmed-elkory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-elkory/user-authentication-service"><b>ahmed-elkory/user-authentication-service</b></a><br><sub>JWT-based authentication and authorization service built with Spring Boot, MySQL, Docker, and GitHub Actions.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/AhmeddHabib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmeddHabib/AhmeddHabib"><b>AhmeddHabib/AhmeddHabib</b></a></td>
+<td><img src="https://github.com/AhmeddHabib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmeddHabib/AhmeddHabib"><b>AhmeddHabib/AhmeddHabib</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/ajbarly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajbarly/market"><b>ajbarly/market</b></a></td>
+<td><img src="https://github.com/ajbarly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajbarly/market"><b>ajbarly/market</b></a><br><sub>Ajbarly Market is a website that manages shared store and product links, generates appropriate meta tag descriptions, s…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Astro</td>
@@ -767,8 +765,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 24 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 148 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 23 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

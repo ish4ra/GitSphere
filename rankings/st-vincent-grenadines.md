@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>35</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;102 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VC.json">JSON</a>
 
-> **Not yet re-verified.** 23 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -131,66 +129,66 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/bigbossheadshooter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigbossheadshooter/bigbossheadshooter"><b>bigbossheadshooter/bigbossheadshooter</b></a></td>
+<td><img src="https://github.com/bigbossheadshooter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigbossheadshooter/bigbossheadshooter"><b>bigbossheadshooter/bigbossheadshooter</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/cryptotanks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptotanks/exchange_token"><b>cryptotanks/exchange&#95;token</b></a></td>
+<td><img src="https://github.com/cryptotanks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptotanks/exchange_token"><b>cryptotanks/exchange&#95;token</b></a><br><sub>TANK exchange token</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/dellon28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dellon28/Weatherstation"><b>dellon28/Weatherstation</b></a></td>
+<td><img src="https://github.com/dellon28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dellon28/Weatherstation"><b>dellon28/Weatherstation</b></a><br><sub>ELET2415 ESP32 powered weather monitoring IoT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/devroshancodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devroshancodes/spyderwebWM"><b>devroshancodes/spyderwebWM</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>QML</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><img src="https://github.com/JaesonBowens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JaesonBowens/EscuelaDigital"><b>JaesonBowens/EscuelaDigital</b></a></td>
+<td><img src="https://github.com/JaesonBowens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JaesonBowens/EscuelaDigital"><b>JaesonBowens/EscuelaDigital</b></a><br><sub>Education software</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><img src="https://github.com/JIGGYTZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JIGGYTZ/JAPI-Master-Project"><b>JIGGYTZ/JAPI-Master-Project</b></a></td>
+<td align="right">20</td>
+<td><img src="https://github.com/JIGGYTZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JIGGYTZ/JAPI-Master-Project"><b>JIGGYTZ/JAPI-Master-Project</b></a><br><sub>I am building JAPI, an AI-assisted adaptive decision and learning support platform focused on helping people transform…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><img src="https://github.com/KelvinPompey-40718390.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KelvinPompey-40718390/demo"><b>KelvinPompey-40718390/demo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">23</td>
-<td><img src="https://github.com/lifegoodzorgan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lifegoodzorgan/lifegoodzorgan"><b>lifegoodzorgan/lifegoodzorgan</b></a></td>
+<td align="right">22</td>
+<td><img src="https://github.com/lifegoodzorgan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lifegoodzorgan/lifegoodzorgan"><b>lifegoodzorgan/lifegoodzorgan</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><img src="https://github.com/lihadaway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lihadaway/textile_fibers_analysis"><b>lihadaway/textile&#95;fibers&#95;analysis</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/livecoded.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/livecoded/spyderwebWM"><b>livecoded/spyderwebWM</b></a><br><sub>A Quickshell based Wayland shell for mangoWM.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>QML</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -257,14 +255,14 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/stalkrdancingman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stalkrdancingman/stalkrdancingman"><b>stalkrdancingman/stalkrdancingman</b></a></td>
+<td><img src="https://github.com/stalkrdancingman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stalkrdancingman/stalkrdancingman"><b>stalkrdancingman/stalkrdancingman</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/stokegoldpage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stokegoldpage/stokegoldpage"><b>stokegoldpage/stokegoldpage</b></a></td>
+<td><img src="https://github.com/stokegoldpage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stokegoldpage/stokegoldpage"><b>stokegoldpage/stokegoldpage</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -281,7 +279,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 14 | ████████ | 6 | #5 <a href="https://github.com/GrapheneLab/PokerChained">GrapheneLab/PokerChained</a> |
 | JavaScript | 5 | ██▉ | 10 | #4 <a href="https://github.com/moinetworkllc/airdrop-web">moinetworkllc/airdrop-web</a> |
-| HTML | 3 | █▊ | 0 | #20 <a href="https://github.com/JaesonBowens/EscuelaDigital">JaesonBowens/EscuelaDigital</a> |
+| HTML | 3 | █▊ | 0 | #19 <a href="https://github.com/JaesonBowens/EscuelaDigital">JaesonBowens/EscuelaDigital</a> |
 | Python | 2 | █▏ | 0 | #15 <a href="https://github.com/aku1234567890/Tekstianalyysi">aku1234567890/Tekstianalyysi</a> |
 | Solidity | 2 | █▏ | 0 | #17 <a href="https://github.com/cryptotanks/exchange_token">cryptotanks/exchange&#95;token</a> |
 | Cadence | 1 | ▋ | 33 | #1 <a href="https://github.com/findonflow/find">findonflow/find</a> |
@@ -291,8 +289,8 @@
 | TypeScript | 1 | ▋ | 1 | #12 <a href="https://github.com/tomaaslabs/tomaas-next-app">tomaaslabs/tomaas-next-app</a> |
 | Jupyter Notebook | 1 | ▋ | 0 | #27 <a href="https://github.com/NIS-Nikolai/IBM_Assignment">NIS-Nikolai/IBM&#95;Assignment</a> |
 | PHP | 1 | ▋ | 0 | #33 <a href="https://github.com/seanaeroache/BMI2system_group_project">seanaeroache/BMI2system&#95;group&#95;project</a> |
-| QML | 1 | ▋ | 0 | #19 <a href="https://github.com/devroshancodes/spyderwebWM">devroshancodes/spyderwebWM</a> |
-| R | 1 | ▋ | 0 | #24 <a href="https://github.com/lihadaway/textile_fibers_analysis">lihadaway/textile&#95;fibers&#95;analysis</a> |
+| QML | 1 | ▋ | 0 | #24 <a href="https://github.com/livecoded/spyderwebWM">livecoded/spyderwebWM</a> |
+| R | 1 | ▋ | 0 | #23 <a href="https://github.com/lihadaway/textile_fibers_analysis">lihadaway/textile&#95;fibers&#95;analysis</a> |
 
 </details>
 
@@ -302,9 +300,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 35 attributed candidates are tracked.
-- 23 entries were carried over from the previous dataset and are pending revalidation.
 - 41 multi-repository owners are queued for expansion.
-- **Location discovery:** term 23 of 34 in round 1.
+- **Location discovery:** term 26 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../nauru.md">⭐<br><sub>Repositories</sub><br><sub>🟡 14</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 15</sub> | <a href="../contributors/nauru.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
+| <a href="../nauru.md">⭐<br><sub>Repositories</sub><br><sub>🟡 13</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 15</sub> | <a href="../contributors/nauru.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;135 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;135 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NR.json">JSON</a>
 
 </div>
 

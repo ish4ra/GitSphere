@@ -437,31 +437,31 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/Alorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alorse/pinescript-strategies"><b>Alorse/pinescript-strategies</b></a><br><sub>A collection of custom Pinescript files for TradingView. Includes indicators, multi-alert scripts, and over 50 custom t…</sub></td>
+<td align="right"><b>399</b></td>
+<td align="right">108</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/CafeFPS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CafeFPS/r5_flowstate"><b>CafeFPS/r5&#95;flowstate</b></a><br><sub>Flowstate scripts. Bugs fixes, new features and more content. (REPOSITORY DEPRECATED)</sub></td>
 <td align="right"><b>399</b></td>
 <td align="right">56</td>
 <td>Squirrel</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/rodrigo-arenas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodrigo-arenas/Sklearn-genetic-opt"><b>rodrigo-arenas/Sklearn-genetic-opt</b></a><br><sub>Genetic-algorithm hyperparameter tuning and feature selection for scikit-learn. Drop-in GridSearchCV / RandomizedSearch…</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">146</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Edu4rdSHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Edu4rdSHL/unimap"><b>Edu4rdSHL/unimap</b></a><br><sub>Scan only once by IP address and reduce scan times with Nmap for large amounts of data.</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">41</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/Alorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alorse/pinescript-strategies"><b>Alorse/pinescript-strategies</b></a><br><sub>A collection of custom Pinescript files for TradingView. Includes indicators, multi-alert scripts, and over 50 custom t…</sub></td>
-<td align="right"><b>397</b></td>
-<td align="right">108</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -750,7 +750,7 @@
 | Vim Script | 1 | ▋ | 3.6k | #2 <a href="https://github.com/tomasr/molokai">tomasr/molokai</a> |
 | Ruby | 1 | ▋ | 1.1k | #12 <a href="https://github.com/amro/gibbon">amro/gibbon</a> |
 | Verilog | 1 | ▋ | 660 | #28 <a href="https://github.com/fguzman82/gateGPT">fguzman82/gateGPT</a> |
-| Squirrel | 1 | ▋ | 399 | #60 <a href="https://github.com/CafeFPS/r5_flowstate">CafeFPS/r5&#95;flowstate</a> |
+| Squirrel | 1 | ▋ | 399 | #61 <a href="https://github.com/CafeFPS/r5_flowstate">CafeFPS/r5&#95;flowstate</a> |
 | Erlang | 1 | ▋ | 299 | #90 <a href="https://github.com/cabol/shards">cabol/shards</a> |
 | Swift | 1 | ▋ | 294 | #91 <a href="https://github.com/andresilvagomez/Localize">andresilvagomez/Localize</a> |
 | CSS | 1 | ▋ | 281 | #95 <a href="https://github.com/teffcode/sass-workshop">teffcode/sass-workshop</a> |
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 268 stars; 150 attributed candidates are tracked.
-- 125 multi-repository owners are queued for expansion.
+- 115 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

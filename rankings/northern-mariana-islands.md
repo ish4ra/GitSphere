@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>19</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;17 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MP.json">JSON</a>
 
-> **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -110,14 +108,14 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/bratmasarukioto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bratmasarukioto/bratmasarukioto"><b>bratmasarukioto/bratmasarukioto</b></a></td>
+<td><img src="https://github.com/bratmasarukioto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bratmasarukioto/bratmasarukioto"><b>bratmasarukioto/bratmasarukioto</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/chris-yng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chris-yng/tether-swing"><b>chris-yng/tether-swing</b></a></td>
+<td><img src="https://github.com/chris-yng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chris-yng/tether-swing"><b>chris-yng/tether-swing</b></a><br><sub>a browser 2D game of a ball rolling down an endless vertical tunnel, swinging on a spring tether around anchors to buil…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -131,14 +129,14 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/isaaccalvo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaaccalvo/bhwcode"><b>isaaccalvo/bhwcode</b></a></td>
+<td><img src="https://github.com/isaaccalvo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaaccalvo/bhwcode"><b>isaaccalvo/bhwcode</b></a><br><sub>bhwstuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/wk1_assign2"><b>michaelrodgers-marianas/wk1&#95;assign2</b></a></td>
+<td><img src="https://github.com/michaelrodgers-marianas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelrodgers-marianas/wk1_assign2"><b>michaelrodgers-marianas/wk1&#95;assign2</b></a><br><sub>folder that stores homework for week 1 assignment 2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -152,7 +150,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/stephenalonzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenalonzo/band-archive"><b>stephenalonzo/band-archive</b></a></td>
+<td><img src="https://github.com/stephenalonzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenalonzo/band-archive"><b>stephenalonzo/band-archive</b></a><br><sub>An archiving tool to easily find past chords.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -185,7 +183,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 19 attributed candidates are tracked.
-- 11 entries were carried over from the previous dataset and are pending revalidation.
 - 19 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

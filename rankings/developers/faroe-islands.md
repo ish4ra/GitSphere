@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../faroe-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 98</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 120</sub> | <a href="../contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 55</sub></a> |
+| <a href="../faroe-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 120</sub> | <a href="../contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 55</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>120</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;663 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>120</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;663 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
 
 </div>
 
@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/softsock"><img src="https://avatars.githubusercontent.com/u/296958267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/softsock"><b>liac</b></a><br><sub>&#64;softsock</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">12</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/odinellefsen"><img src="https://avatars.githubusercontent.com/u/49004766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/odinellefsen"><b>odinellefsen</b></a><br><sub>&#64;odinellefsen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Vestara Bryggja 15, Tórshavn, Faroe Islands</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/softsock"><img src="https://avatars.githubusercontent.com/u/296958267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/softsock"><b>liac</b></a><br><sub>&#64;softsock</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">11</td>
+<td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

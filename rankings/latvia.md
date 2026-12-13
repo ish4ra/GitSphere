@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 895</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 115</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 896</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 115</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,8 +389,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/Crypt32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Crypt32/PSPKI"><b>Crypt32/PSPKI</b></a><br><sub>PowerShell PKI Module</sub></td>
-<td align="right"><b>454</b></td>
-<td align="right">66</td>
+<td align="right"><b>453</b></td>
+<td align="right">67</td>
 <td>PowerShell</td>
 </tr>
 <tr>
@@ -749,7 +749,7 @@
 | GDScript | 1 | ▌ | 1.7k | #16 <a href="https://github.com/nezvers/Godot-GameTemplate">nezvers/Godot-GameTemplate</a> |
 | Smarty | 1 | ▌ | 716 | #37 <a href="https://github.com/containerum/containerum">containerum/containerum</a> |
 | Ruby | 1 | ▌ | 569 | #48 <a href="https://github.com/rsim/oracle-enhanced">rsim/oracle-enhanced</a> |
-| PowerShell | 1 | ▌ | 454 | #53 <a href="https://github.com/Crypt32/PSPKI">Crypt32/PSPKI</a> |
+| PowerShell | 1 | ▌ | 453 | #53 <a href="https://github.com/Crypt32/PSPKI">Crypt32/PSPKI</a> |
 | Rust | 1 | ▌ | 444 | #54 <a href="https://github.com/bakape/shamichan">bakape/shamichan</a> |
 | Kotlin | 1 | ▌ | 407 | #60 <a href="https://github.com/ChiliLabs/ChiliPhotoPicker">ChiliLabs/ChiliPhotoPicker</a> |
 | Batchfile | 1 | ▌ | 389 | #64 <a href="https://github.com/denis-g/windows10-latency-optimization">denis-g/windows10-latency-optimization</a> |
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 253 stars; 150 attributed candidates are tracked.
-- 127 multi-repository owners are queued for expansion.
+- 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

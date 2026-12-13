@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 452</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 118</sub> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 611</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 118</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
 
 </div>
 
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/DinHubb"><img src="https://avatars.githubusercontent.com/u/89912128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DinHubb"><b>Ahliddin</b></a><br><sub>&#64;DinHubb · 10 followers</sub></td>
+<td><a href="https://github.com/DinHubb"><img src="https://avatars.githubusercontent.com/u/89912128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DinHubb"><b>Ahliddin</b></a><br><sub>&#64;DinHubb · 9 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">23</td>
 <td align="right">0</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/guloff"><img src="https://avatars.githubusercontent.com/u/38394572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guloff"><b>Rustam Gulov</b></a><br><sub>&#64;guloff · 3 followers</sub></td>
+<td><a href="https://github.com/guloff"><img src="https://avatars.githubusercontent.com/u/38394572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guloff"><b>Rustam Gulov</b></a><br><sub>&#64;guloff · 4 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">18</td>
 <td align="right">0</td>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/brimmann"><img src="https://avatars.githubusercontent.com/u/58560473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brimmann"><b>Rashid</b></a><br><sub>&#64;brimmann · 7 followers</sub></td>
+<td><a href="https://github.com/brimmann"><img src="https://avatars.githubusercontent.com/u/58560473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brimmann"><b>Rashid</b></a><br><sub>&#64;brimmann · 6 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">15</td>
 <td align="right">0</td>
@@ -1015,7 +1015,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 452 discovered developers (299 awaiting measurement).
+- **Measured:** 153 of 611 discovered developers (458 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 97 in round 1.

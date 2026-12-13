@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 584</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 826</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -89,18 +89,18 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/Eng-Hasan-Hajjar"><img src="https://avatars.githubusercontent.com/u/110938732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Hasan-Hajjar"><b>Eng Hasan Hajjar</b></a><br><sub>&#64;Eng-Hasan-Hajjar · 125 followers</sub></td>
-<td align="right"><b>631</b></td>
-<td align="right">590</td>
+<td><a href="https://github.com/Eng-Hasan-Hajjar"><img src="https://avatars.githubusercontent.com/u/110938732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Hasan-Hajjar"><b>Eng Hasan Hajjar</b></a><br><sub>&#64;Eng-Hasan-Hajjar · 124 followers</sub></td>
+<td align="right"><b>666</b></td>
+<td align="right">619</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/AmmarCodes"><img src="https://avatars.githubusercontent.com/u/351256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmmarCodes"><b>Ammar Alakkad</b></a><br><sub>&#64;AmmarCodes · 103 followers</sub></td>
-<td align="right"><b>581</b></td>
-<td align="right">537</td>
+<td align="right"><b>544</b></td>
+<td align="right">500</td>
 <td align="right">19</td>
 <td align="right">6</td>
 <td align="right">8</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/meory101"><img src="https://avatars.githubusercontent.com/u/113821964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meory101"><b>Nour Othman</b></a><br><sub>&#64;meory101 · 731 followers</sub></td>
+<td><a href="https://github.com/meory101"><img src="https://avatars.githubusercontent.com/u/113821964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meory101"><b>Nour Othman</b></a><br><sub>&#64;meory101 · 730 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">11</td>
 <td align="right">0</td>
@@ -985,10 +985,10 @@
 | 4 | [HazemMeqdad](https://github.com/HazemMeqdad) <sub>&#64;HazemMeqdad</sub> | **4** | #68 |
 | 5 | [Mouayad Alhamwi](https://github.com/DMouayad) <sub>&#64;DMouayad</sub> | **3** | #13 |
 | 6 | [Mohammad Issawi](https://github.com/Red1C3) <sub>&#64;Red1C3</sub> | **2** | #97 |
-| 7 | [Mohamad Bashir](https://github.com/moh-bash) <sub>&#64;moh-bash</sub> | **1** | #11 |
-| 8 | [Yahiea Dada](https://github.com/Dada6x) <sub>&#64;Dada6x</sub> | **1** | #24 |
-| 9 | [Mohammad Mokhmaljy](https://github.com/mohammadmokhmaljy1) <sub>&#64;mohammadmokhmaljy1</sub> | **1** | #30 |
-| 10 | [Mike Eliovits](https://github.com/mike-elio) <sub>&#64;mike-elio</sub> | **1** | #33 |
+| 7 | [Eng Hasan Hajjar](https://github.com/Eng-Hasan-Hajjar) <sub>&#64;Eng-Hasan-Hajjar</sub> | **1** | #8 |
+| 8 | [Mohamad Bashir](https://github.com/moh-bash) <sub>&#64;moh-bash</sub> | **1** | #11 |
+| 9 | [Yahiea Dada](https://github.com/Dada6x) <sub>&#64;Dada6x</sub> | **1** | #24 |
+| 10 | [Mohammad Mokhmaljy](https://github.com/mohammadmokhmaljy1) <sub>&#64;mohammadmokhmaljy1</sub> | **1** | #30 |
 
 </details>
 
@@ -1014,7 +1014,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 584 discovered developers (431 awaiting measurement).
+- **Measured:** 153 of 826 discovered developers (673 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 136 in round 1.

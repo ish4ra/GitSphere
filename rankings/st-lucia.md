@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>54</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;68 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LC.json">JSON</a>
 
-> **Not yet re-verified.** 37 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -138,14 +136,14 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/Ad-vaith13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ad-vaith13/Music-Streaming-Db"><b>Ad-vaith13/Music-Streaming-Db</b></a></td>
+<td><img src="https://github.com/Ad-vaith13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ad-vaith13/Music-Streaming-Db"><b>Ad-vaith13/Music-Streaming-Db</b></a><br><sub>Relational database for a music streaming app — full schema design, ER modelling, and SQL queries covering joins, aggre…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/bBankert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bBankert/golang-playground"><b>bBankert/golang-playground</b></a></td>
+<td><img src="https://github.com/bBankert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bBankert/golang-playground"><b>bBankert/golang-playground</b></a><br><sub>Learning playground for golang</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Go</td>
@@ -159,7 +157,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/Cameron-J-Baker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cameron-J-Baker/Baker_et_al_2023_Ani_Behav"><b>Cameron-J-Baker/Baker&#95;et&#95;al&#95;2023&#95;Ani&#95;Behav</b></a></td>
+<td><img src="https://github.com/Cameron-J-Baker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cameron-J-Baker/Baker_et_al_2023_Ani_Behav"><b>Cameron-J-Baker/Baker&#95;et&#95;al&#95;2023&#95;Ani&#95;Behav</b></a><br><sub>The supporting code from Baker et. al 2023 Long-term tracking reveals a dynamic crocodylian social system published in…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
@@ -173,28 +171,28 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/easykingdom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/easykingdom/gadgets"><b>easykingdom/gadgets</b></a></td>
+<td><img src="https://github.com/easykingdom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/easykingdom/gadgets"><b>easykingdom/gadgets</b></a><br><sub>small gadgets of big usefulness</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/edwinkendra43-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edwinkendra43-dev/Kendra"><b>edwinkendra43-dev/Kendra</b></a></td>
+<td><img src="https://github.com/edwinkendra43-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edwinkendra43-dev/Kendra"><b>edwinkendra43-dev/Kendra</b></a><br><sub>Upcoming &amp; Project Management</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/elishagernemar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elishagernemar/elishagernemar"><b>elishagernemar/elishagernemar</b></a></td>
+<td><img src="https://github.com/elishagernemar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elishagernemar/elishagernemar"><b>elishagernemar/elishagernemar</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/Felix-Frederick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Felix-Frederick/AboutFelix.md"><b>Felix-Frederick/AboutFelix.md</b></a></td>
+<td><img src="https://github.com/Felix-Frederick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Felix-Frederick/AboutFelix.md"><b>Felix-Frederick/AboutFelix.md</b></a><br><sub>This repository is a brief introduction on who I am.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -208,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/imogene-code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imogene-code/Arts-website"><b>imogene-code/Arts-website</b></a></td>
+<td><img src="https://github.com/imogene-code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imogene-code/Arts-website"><b>imogene-code/Arts-website</b></a><br><sub>business website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -229,21 +227,21 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/KirbyXL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KirbyXL/Feebas"><b>KirbyXL/Feebas</b></a></td>
+<td><img src="https://github.com/KirbyXL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KirbyXL/Feebas"><b>KirbyXL/Feebas</b></a><br><sub>A tool for Pokemmo to keep track of the feebas tile</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/kisnam911.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kisnam911/teemd-releases"><b>kisnam911/teemd-releases</b></a></td>
+<td><img src="https://github.com/kisnam911.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kisnam911/teemd-releases"><b>kisnam911/teemd-releases</b></a><br><sub>Public download artifacts for the teemd desktop app.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/LoverlyAnthony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LoverlyAnthony/datasciencecoursera"><b>LoverlyAnthony/datasciencecoursera</b></a></td>
+<td><img src="https://github.com/LoverlyAnthony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LoverlyAnthony/datasciencecoursera"><b>LoverlyAnthony/datasciencecoursera</b></a><br><sub>repo for data science course project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -264,14 +262,14 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/oneshotproagressor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oneshotproagressor/oneshotproagressor"><b>oneshotproagressor/oneshotproagressor</b></a></td>
+<td><img src="https://github.com/oneshotproagressor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oneshotproagressor/oneshotproagressor"><b>oneshotproagressor/oneshotproagressor</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/ParthPatel51.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParthPatel51/myProject"><b>ParthPatel51/myProject</b></a></td>
+<td><img src="https://github.com/ParthPatel51.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParthPatel51/myProject"><b>ParthPatel51/myProject</b></a><br><sub>First GitHub Repo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -292,7 +290,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/ramie77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramie77/pongamiabrowser"><b>ramie77/pongamiabrowser</b></a></td>
+<td><img src="https://github.com/ramie77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramie77/pongamiabrowser"><b>ramie77/pongamiabrowser</b></a><br><sub>This project is part of the Integrative Legume Research Group&#39;s effort to solve the accessibility and usability issues…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -306,14 +304,14 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/rindermrzamo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rindermrzamo/rindermrzamo"><b>rindermrzamo/rindermrzamo</b></a></td>
+<td><img src="https://github.com/rindermrzamo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rindermrzamo/rindermrzamo"><b>rindermrzamo/rindermrzamo</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/saer1241.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saer1241/SJ"><b>saer1241/SJ</b></a></td>
+<td><img src="https://github.com/saer1241.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saer1241/SJ"><b>saer1241/SJ</b></a><br><sub>i am a young student in his final year of high school and wants to learn computer programming.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -334,28 +332,28 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/starlethyboys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/starlethyboys/starlethyboys"><b>starlethyboys/starlethyboys</b></a></td>
+<td><img src="https://github.com/starlethyboys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/starlethyboys/starlethyboys"><b>starlethyboys/starlethyboys</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/TirtaAkdiTomaMesoyaHulu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TirtaAkdiTomaMesoyaHulu/Team2_DECO6500"><b>TirtaAkdiTomaMesoyaHulu/Team2&#95;DECO6500</b></a></td>
+<td><img src="https://github.com/TirtaAkdiTomaMesoyaHulu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TirtaAkdiTomaMesoyaHulu/Team2_DECO6500"><b>TirtaAkdiTomaMesoyaHulu/Team2&#95;DECO6500</b></a><br><sub>DECO6500 project exploring how international students decide which bin to use for household waste items.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/ToeTolle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ToeTolle/hello-world"><b>ToeTolle/hello-world</b></a></td>
+<td><img src="https://github.com/ToeTolle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ToeTolle/hello-world"><b>ToeTolle/hello-world</b></a><br><sub>Just another repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/TripCarib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TripCarib/st-lucia-airport-transfer-guide"><b>TripCarib/st-lucia-airport-transfer-guide</b></a></td>
+<td><img src="https://github.com/TripCarib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TripCarib/st-lucia-airport-transfer-guide"><b>TripCarib/st-lucia-airport-transfer-guide</b></a><br><sub>Practical guide to getting from St. Lucia&#39;s airports (UVF and SLU) to your hotel, with transfer tips by TripCarib</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -376,14 +374,14 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/uq-aibe-owner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uq-aibe-owner/spir-oz"><b>uq-aibe-owner/spir-oz</b></a></td>
+<td><img src="https://github.com/uq-aibe-owner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uq-aibe-owner/spir-oz"><b>uq-aibe-owner/spir-oz</b></a><br><sub>Adaptation of the Simple yet Powerful solution method and InterRegional model of Cai and Judd (2021), the python code o…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/uqgaitch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uqgaitch/UQHCMS"><b>uqgaitch/UQHCMS</b></a></td>
+<td><img src="https://github.com/uqgaitch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uqgaitch/UQHCMS"><b>uqgaitch/UQHCMS</b></a><br><sub>Repository for HMCS code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TSQL</td>
@@ -397,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/xumukrampageog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xumukrampageog/xumukrampageog"><b>xumukrampageog/xumukrampageog</b></a></td>
+<td><img src="https://github.com/xumukrampageog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xumukrampageog/xumukrampageog"><b>xumukrampageog/xumukrampageog</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -439,7 +437,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 54 attributed candidates are tracked.
-- 37 entries were carried over from the previous dataset and are pending revalidation.
 - 115 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 30 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../san-marino.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/san-marino.md">👥<br><sub>Developers</sub><br><sub>🟢 129</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 58</sub> |
+| <a href="../san-marino.md">⭐<br><sub>Repositories</sub><br><sub>🟡 99</sub></a> | <a href="../developers/san-marino.md">👥<br><sub>Developers</sub><br><sub>🟢 129</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 58</sub> |
 | :---: | :---: | :---: |
 
 </div>

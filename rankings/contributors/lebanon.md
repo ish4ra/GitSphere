@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LB.json">JSON</a>
 
 </div>
 
@@ -116,10 +116,10 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/kamicut"><img src="https://avatars.githubusercontent.com/u/719357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamicut"><b>Marc Farra</b></a><br><sub>&#64;kamicut · 140 followers</sub></td>
-<td align="right"><b>393</b></td>
-<td align="right">280</td>
-<td align="right">42</td>
+<td><a href="https://github.com/kamicut"><img src="https://avatars.githubusercontent.com/u/719357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamicut"><b>Marc Farra</b></a><br><sub>&#64;kamicut · 139 followers</sub></td>
+<td align="right"><b>380</b></td>
+<td align="right">266</td>
+<td align="right">43</td>
 <td align="right">62</td>
 <td align="right">7</td>
 </tr>
@@ -288,8 +288,8 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Moemen12"><img src="https://avatars.githubusercontent.com/u/99843903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moemen12"><b>moemen saadeh</b></a><br><sub>&#64;Moemen12 · 61 followers</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">86</td>
+<td align="right"><b>105</b></td>
+<td align="right">85</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -341,20 +341,20 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/EliasTamer"><img src="https://avatars.githubusercontent.com/u/93489117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EliasTamer"><b>Elias Tamer</b></a><br><sub>&#64;EliasTamer · 78 followers</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">68</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/samish-dev"><img src="https://avatars.githubusercontent.com/u/47642506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samish-dev"><b>Sami Shames El Deen</b></a><br><sub>&#64;samish-dev · 76 followers</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">25</td>
 <td align="right">1</td>
 <td align="right">39</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/EliasTamer"><img src="https://avatars.githubusercontent.com/u/93489117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EliasTamer"><b>Elias Tamer</b></a><br><sub>&#64;EliasTamer · 76 followers</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">65</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -378,11 +378,11 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/abbood"><img src="https://avatars.githubusercontent.com/u/774379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbood"><b>Abdullah Bakhach</b></a><br><sub>&#64;abbood · 183 followers</sub></td>
-<td align="right"><b>59</b></td>
+<td align="right"><b>58</b></td>
 <td align="right">36</td>
 <td align="right">12</td>
 <td align="right">0</td>
-<td align="right">6</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -959,7 +959,7 @@
 | 6 | [Jay Khawaja](https://github.com/jihadkhawaja) <sub>&#64;jihadkhawaja</sub> | **54** | #10 |
 | 7 | [Monica Khoury](https://github.com/monicakh) <sub>&#64;monicakh</sub> | **54** | #27 |
 | 8 | [Hamza Jadid](https://github.com/Ghamza-Jd) <sub>&#64;Ghamza-Jd</sub> | **50** | #12 |
-| 9 | [Marc Farra](https://github.com/kamicut) <sub>&#64;kamicut</sub> | **42** | #11 |
+| 9 | [Marc Farra](https://github.com/kamicut) <sub>&#64;kamicut</sub> | **43** | #11 |
 | 10 | [Jean Paul Abou Gharib](https://github.com/JpAbg) <sub>&#64;JpAbg</sub> | **40** | #29 |
 
 </details>
@@ -973,7 +973,7 @@
 | 🥈 | [Raghd Hamzeh](https://github.com/rhamzeh) <sub>&#64;rhamzeh</sub> | **489** | #4 |
 | 🥉 | [Bassel Kanso](https://github.com/Bassel17) <sub>&#64;Bassel17</sub> | **139** | #13 |
 | 4 | [Marc Farra](https://github.com/kamicut) <sub>&#64;kamicut</sub> | **62** | #11 |
-| 5 | [Sami Shames El Deen](https://github.com/samish-dev) <sub>&#64;samish-dev</sub> | **39** | #37 |
+| 5 | [Sami Shames El Deen](https://github.com/samish-dev) <sub>&#64;samish-dev</sub> | **39** | #36 |
 | 6 | [ع](https://github.com/khatibomar) <sub>&#64;khatibomar</sub> | **37** | #6 |
 | 7 | [Monica Khoury](https://github.com/monicakh) <sub>&#64;monicakh</sub> | **20** | #27 |
 | 8 | [Hamza Jadid](https://github.com/Ghamza-Jd) <sub>&#64;Ghamza-Jd</sub> | **10** | #12 |
@@ -995,8 +995,8 @@
 | 6 | [Raghd Hamzeh](https://github.com/rhamzeh) <sub>&#64;rhamzeh</sub> | **8** | #4 |
 | 7 | [Marc Farra](https://github.com/kamicut) <sub>&#64;kamicut</sub> | **7** | #11 |
 | 8 | [Mohamad Kaakati](https://github.com/Kaakati) <sub>&#64;Kaakati</sub> | **7** | #15 |
-| 9 | [Abdullah Bakhach](https://github.com/abbood) <sub>&#64;abbood</sub> | **6** | #40 |
-| 10 | [Hadi Dbouk](https://github.com/hadiidbouk) <sub>&#64;hadiidbouk</sub> | **5** | #34 |
+| 9 | [Hadi Dbouk](https://github.com/hadiidbouk) <sub>&#64;hadiidbouk</sub> | **5** | #34 |
+| 10 | [Abdullah Bakhach](https://github.com/abbood) <sub>&#64;abbood</sub> | **5** | #40 |
 
 </details>
 

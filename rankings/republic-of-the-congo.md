@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>60</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;590 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CG.json">JSON</a>
 
-> **Not yet re-verified.** 20 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -306,7 +304,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/Caleb-LEBON.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Caleb-LEBON/Caleb-LEBON.github.io"><b>Caleb-LEBON/Caleb-LEBON.github.io</b></a></td>
+<td><img src="https://github.com/Caleb-LEBON.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Caleb-LEBON/Caleb-LEBON.github.io"><b>Caleb-LEBON/Caleb-LEBON.github.io</b></a><br><sub>Système d&#39;alerte météorologique</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Hack</td>
@@ -320,35 +318,35 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/Chadrack513.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chadrack513/GestionImmobiliere"><b>Chadrack513/GestionImmobiliere</b></a></td>
+<td><img src="https://github.com/Chadrack513.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chadrack513/GestionImmobiliere"><b>Chadrack513/GestionImmobiliere</b></a><br><sub>Projet de gestion des Immobiliers</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/christdiamoneka22-maker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christdiamoneka22-maker/Wive"><b>christdiamoneka22-maker/Wive</b></a></td>
+<td><img src="https://github.com/christdiamoneka22-maker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christdiamoneka22-maker/Wive"><b>christdiamoneka22-maker/Wive</b></a><br><sub>⚡ WIVE — The African Humanoid Robot &#124; Full hydraulic system + Embedded AI &#124; Hand-built from scratch in Congo 🇨🇬 &#124; The…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/christianjerry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christianjerry/provinces-master"><b>christianjerry/provinces-master</b></a></td>
+<td><img src="https://github.com/christianjerry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christianjerry/provinces-master"><b>christianjerry/provinces-master</b></a><br><sub>Une piece de logiciel pour faciliter l</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/elongastarks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elongastarks/demo-web"><b>elongastarks/demo-web</b></a></td>
+<td><img src="https://github.com/elongastarks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elongastarks/demo-web"><b>elongastarks/demo-web</b></a><br><sub>Site de démonstration professionnel pour entreprises. Exemples de sites : restaurant, boutique, hôtel, SaaS, portfolio,…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/Falcon-G-Technolgy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Falcon-G-Technolgy/fg-website"><b>Falcon-G-Technolgy/fg-website</b></a></td>
+<td><img src="https://github.com/Falcon-G-Technolgy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Falcon-G-Technolgy/fg-website"><b>Falcon-G-Technolgy/fg-website</b></a><br><sub>Ce repository concerne le projet du site web de notre organisation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -362,7 +360,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/gracefulnes-lag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gracefulnes-lag/Ma-Marketplace-E-shop"><b>gracefulnes-lag/Ma-Marketplace-E-shop</b></a></td>
+<td><img src="https://github.com/gracefulnes-lag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gracefulnes-lag/MaMarketplacee"><b>gracefulnes-lag/MaMarketplacee</b></a><br><sub>Sell and byu whatever you want in Congo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -376,14 +374,14 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/Johanna0815.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johanna0815/Datenanalyse_Effizienz"><b>Johanna0815/Datenanalyse&#95;Effizienz</b></a></td>
+<td><img src="https://github.com/Johanna0815.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johanna0815/Datenanalyse_Effizienz"><b>Johanna0815/Datenanalyse&#95;Effizienz</b></a><br><sub>Dieser Codeteil dient nur dazu die build-Zeiten der pipelines auszulesen und statistisch auszuwerten.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/JordanLlumbwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JordanLlumbwe/Test_PHP_ESIS"><b>JordanLlumbwe/Test&#95;PHP&#95;ESIS</b></a></td>
+<td><img src="https://github.com/JordanLlumbwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JordanLlumbwe/Test_PHP_ESIS"><b>JordanLlumbwe/Test&#95;PHP&#95;ESIS</b></a><br><sub>Juste un petit test avec nos démos!!</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -418,7 +416,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/omangaben.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omangaben/website-templates"><b>omangaben/website-templates</b></a></td>
+<td><img src="https://github.com/omangaben.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omangaben/website-templates"><b>omangaben/website-templates</b></a><br><sub>100+ Free Editable Website Templates</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -439,7 +437,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/yeabsirabirhanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeabsirabirhanu/AI-Learning-Journey"><b>yeabsirabirhanu/AI-Learning-Journey</b></a></td>
+<td><img src="https://github.com/yeabsirabirhanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeabsirabirhanu/AI-Learning-Journey"><b>yeabsirabirhanu/AI-Learning-Journey</b></a><br><sub>My journey to becoming an AI Evaluator, Python developer, and Healthcare AI professional.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -480,7 +478,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 60 attributed candidates are tracked.
-- 20 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 2 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/matteing"><img src="https://avatars.githubusercontent.com/u/7959397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteing"><b>Sergio Mattei</b></a><br><sub>&#64;matteing · 206 followers</sub></td>
+<td><a href="https://github.com/matteing"><img src="https://avatars.githubusercontent.com/u/7959397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteing"><b>Sergio Mattei</b></a><br><sub>&#64;matteing · 205 followers</sub></td>
 <td align="right"><b>351</b></td>
 <td align="right">319</td>
 <td align="right">20</td>
@@ -990,7 +990,7 @@
 - **Measured:** 151 of 825 discovered developers (674 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 15 of 46 in round 1.
+- **Location discovery:** term 18 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 937</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 89</sub> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 938</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 89</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -377,20 +377,20 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/alexzhirkevich"><img src="https://avatars.githubusercontent.com/u/63979218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexzhirkevich"><b>Alexander Zhirkevich</b></a><br><sub>&#64;alexzhirkevich · 164 followers</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">67</td>
+<td align="right">9</td>
+<td align="right">8</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/EVAST9919"><img src="https://avatars.githubusercontent.com/u/22874522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EVAST9919"><b>Andrei Zavatski</b></a><br><sub>&#64;EVAST9919 · 98 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">65</td>
 <td align="right">19</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/alexzhirkevich"><img src="https://avatars.githubusercontent.com/u/63979218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexzhirkevich"><b>Alexander Zhirkevich</b></a><br><sub>&#64;alexzhirkevich · 164 followers</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">65</td>
-<td align="right">9</td>
-<td align="right">8</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/avodonosov"><img src="https://avatars.githubusercontent.com/u/2444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avodonosov"><b>Anton Vodonosov</b></a><br><sub>&#64;avodonosov · 103 followers</sub></td>
+<td><a href="https://github.com/avodonosov"><img src="https://avatars.githubusercontent.com/u/2444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avodonosov"><b>Anton Vodonosov</b></a><br><sub>&#64;avodonosov · 102 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">24</td>
 <td align="right">0</td>
@@ -888,7 +888,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 187 of 937 discovered developers (750 awaiting measurement).
+- **Measured:** 187 of 938 discovered developers (751 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 159 in round 1.

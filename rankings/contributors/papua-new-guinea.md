@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 556</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 92</sub> |
+| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 555</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 92</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/rudoq007"><img src="https://avatars.githubusercontent.com/u/62269969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rudoq007"><b>WanixRSGIS</b></a><br><sub>&#64;rudoq007 · 3 followers</sub></td>
-<td align="right"><b>667</b></td>
-<td align="right">660</td>
+<td align="right"><b>637</b></td>
+<td align="right">631</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -296,19 +296,19 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/MFave-xtc"><img src="https://avatars.githubusercontent.com/u/179553205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MFave-xtc"><b>MARIOSU STEPHEN FAVE</b></a><br><sub>&#64;MFave-xtc · 3 followers</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">49</td>
-<td align="right">3</td>
+<td><a href="https://github.com/glenhayoge"><img src="https://avatars.githubusercontent.com/u/10877530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glenhayoge"><b>Glen G Hayoge</b></a><br><sub>&#64;glenhayoge · 9 followers</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">76</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/glenhayoge"><img src="https://avatars.githubusercontent.com/u/10877530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glenhayoge"><b>Glen G Hayoge</b></a><br><sub>&#64;glenhayoge · 9 followers</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">76</td>
-<td align="right">0</td>
+<td><a href="https://github.com/MFave-xtc"><img src="https://avatars.githubusercontent.com/u/179553205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MFave-xtc"><b>MARIOSU STEPHEN FAVE</b></a><br><sub>&#64;MFave-xtc · 3 followers</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">49</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -910,7 +910,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 556 discovered developers (397 awaiting measurement).
+- **Measured:** 159 of 555 discovered developers (396 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 21 of 68 in round 1.

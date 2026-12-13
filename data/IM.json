@@ -5,7 +5,7 @@
 "country": {"code":"IM","name":"Isle of Man","slug":"isle-of-man"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":149,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":39,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":149,"candidates":147,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":39,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0OTAwOTk1MA==","name":"HowToBeAProgrammer","nameWithOwner":"braydie/HowToBeAProgrammer","url":"https://github.com/braydie/HowToBeAProgrammer","description":"A guide on how to be a Programmer - originally published by Robert L Read","stars":16330,"forks":1349,"primaryLanguage":null,"license":null,"createdAt":"2016-01-04T16:47:54Z","pushedAt":"2025-09-28T17:08:19Z","archived":false,"owner":{"login":"braydie","name":"Braydie Grove","type":"User","url":"https://github.com/braydie","location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNzIxNzYx","name":"autosize","nameWithOwner":"jackmoore/autosize","url":"https://github.com/jackmoore/autosize","description":"Autosize is a small, stand-alone script to automatically adjust textarea height to fit text.","stars":5076,"forks":689,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2011-11-06T19:21:21Z","pushedAt":"2023-02-15T07:30:24Z","archived":true,"owner":{"login":"jackmoore","name":"Jack Moore","type":"User","url":"https://github.com/jackmoore","location":"Florida, man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOM6qT_Q","name":"Portfolio","nameWithOwner":"KSnape34/Portfolio","url":"https://github.com/KSnape34/Portfolio","description":"Personal Portfolio Website","stars":1,"forks":0,"primaryLanguage":"CSS","license":null,"createdAt":"2024-10-02T23:30:18Z","pushedAt":"2024-10-02T23:32:58Z","archived":false,"owner":{"login":"KSnape34","name":"Katie Louise Snape","type":"User","url":"https://github.com/KSnape34","location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxODQ4MTMyMw==","name":"sublime-codekit","nameWithOwner":"ManxStef/sublime-codekit","url":"https://github.com/ManxStef/sublime-codekit","description":"CodeKit .kit file syntax highlighting for Sublime Text","stars":1,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2014-04-06T02:26:25Z","pushedAt":"2014-04-06T03:25:26Z","archived":false,"owner":{"login":"ManxStef","name":"Stef Pause","type":"User","url":"https://github.com/ManxStef","location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "3040900321e8b803",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "3e70279f1a08ca87",
+"updatedAt": "2026-12-13T22:43:05.912Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-13T22:43:05.912Z"
 }

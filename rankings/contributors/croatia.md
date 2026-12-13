@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 990</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 153</sub> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 991</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 153</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>153</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;88k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>153</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;87k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HR.json">JSON</a>
 
 </div>
 
@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/moljac"><img src="https://avatars.githubusercontent.com/u/1768576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moljac"><b>moljac</b></a><br><sub>&#64;moljac · 157 followers</sub></td>
-<td align="right"><b>2,802</b></td>
-<td align="right">2,785</td>
-<td align="right">13</td>
+<td align="right"><b>2,698</b></td>
+<td align="right">2,682</td>
+<td align="right">12</td>
 <td align="right">2</td>
 <td align="right">1</td>
 </tr>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/vuki656"><img src="https://avatars.githubusercontent.com/u/8104698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vuki656"><b>Domagoj Vukovic</b></a><br><sub>&#64;vuki656 · 34 followers</sub></td>
+<td><a href="https://github.com/vuki656"><img src="https://avatars.githubusercontent.com/u/8104698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vuki656"><b>Domagoj Vukovic</b></a><br><sub>&#64;vuki656 · 33 followers</sub></td>
 <td align="right"><b>890</b></td>
 <td align="right">871</td>
 <td align="right">7</td>
@@ -440,12 +440,12 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/xan1242"><img src="https://avatars.githubusercontent.com/u/8014093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xan1242"><b>Lovro Pleše</b></a><br><sub>&#64;xan1242 · 191 followers</sub></td>
-<td align="right"><b>354</b></td>
-<td align="right">325</td>
+<td><a href="https://github.com/xan1242"><img src="https://avatars.githubusercontent.com/u/8014093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xan1242"><b>Lovro Pleše</b></a><br><sub>&#64;xan1242 · 190 followers</sub></td>
+<td align="right"><b>352</b></td>
+<td align="right">321</td>
 <td align="right">12</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -585,8 +585,8 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/denibertovic"><img src="https://avatars.githubusercontent.com/u/807660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denibertovic"><b>Deni Bertovic</b></a><br><sub>&#64;denibertovic · 143 followers</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">182</td>
+<td align="right"><b>188</b></td>
+<td align="right">180</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -1050,7 +1050,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 182 of 990 discovered developers (808 awaiting measurement).
+- **Measured:** 182 of 991 discovered developers (809 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 145 in round 1.

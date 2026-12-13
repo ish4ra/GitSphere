@@ -13,9 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>4</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;0 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;— &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BL.json">JSON</a>
-
-> **Not yet re-verified.** 4 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>4</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;0 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BL.json">JSON</a>
 
 </div>
 
@@ -26,21 +24,21 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><img src="https://github.com/bambinafrankriver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bambinafrankriver/bambinafrankriver"><b>bambinafrankriver/bambinafrankriver</b></a></td>
+<td><img src="https://github.com/bambinafrankriver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bambinafrankriver/bambinafrankriver"><b>bambinafrankriver/bambinafrankriver</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><img src="https://github.com/malmesbourne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malmesbourne/malmesbourne"><b>malmesbourne/malmesbourne</b></a></td>
+<td><img src="https://github.com/malmesbourne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malmesbourne/malmesbourne"><b>malmesbourne/malmesbourne</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><img src="https://github.com/sandstormundead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandstormundead/sandstormundead"><b>sandstormundead/sandstormundead</b></a></td>
+<td><img src="https://github.com/sandstormundead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandstormundead/sandstormundead"><b>sandstormundead/sandstormundead</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -73,7 +71,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 4 attributed candidates are tracked.
-- 4 entries were carried over from the previous dataset and are pending revalidation.
 - 9 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 02 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

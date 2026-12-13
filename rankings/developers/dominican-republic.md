@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>869</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>869</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;29k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DO.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/johansitoweb"><img src="https://avatars.githubusercontent.com/u/147890607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johansitoweb"><b>Johan Antonio</b></a><br><sub>&#64;johansitoweb</sub></td>
-<td align="right"><b>939</b></td>
+<td align="right"><b>937</b></td>
 <td align="right">1,024</td>
 <td><sub>Dominican republic</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Magtimus"><img src="https://avatars.githubusercontent.com/u/23414153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Magtimus"><b>Magtimus</b></a><br><sub>&#64;Magtimus</sub></td>
-<td align="right"><b>630</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">120</td>
 <td><sub>La Romana Republica Dominicana</sub></td>
 </tr>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/francisbrito"><img src="https://avatars.githubusercontent.com/u/2180822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisbrito"><b>Francis Brito</b></a><br><sub>&#64;francisbrito</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">131</td>
-<td><sub>Santo Domingo, Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/oldani"><img src="https://avatars.githubusercontent.com/u/17304097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oldani"><b>Ordanis Sanchez</b></a><br><sub>&#64;oldani</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">47</td>
 <td><sub>Dominican Republic</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/francisbrito"><img src="https://avatars.githubusercontent.com/u/2180822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisbrito"><b>Francis Brito</b></a><br><sub>&#64;francisbrito</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">131</td>
+<td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -1331,7 +1331,7 @@
 | 681 | [Vyzaldy Sanchez](https://github.com/vyzaldysanchez) <sub>&#64;vyzaldysanchez</sub> | **0** | 81 | <sub>Dominican Republic &#124; dominican</sub> |
 | 682 | [Roddy Rafael Tejeda Rosario](https://github.com/Roddy-21-25) <sub>&#64;Roddy-21-25</sub> | **0** | 66 | <sub>Dominican Republic</sub> |
 | 683 | [Emanuel](https://github.com/Jimenez-X) <sub>&#64;Jimenez-X</sub> | **0** | 63 | <sub>Dominican Republic</sub> |
-| 684 | [Graviel Peralta Vásquez](https://github.com/GravielPV) <sub>&#64;GravielPV</sub> | **0** | 58 | <sub>Bajos de Haina, Dominican Repub…</sub> |
+| 684 | [Graviel Peralta Vásquez](https://github.com/GravielPV) <sub>&#64;GravielPV</sub> | **0** | 59 | <sub>Bajos de Haina, Dominican Repub…</sub> |
 | 685 | [Josue De Los Santos](https://github.com/JosueDeLosSantos) <sub>&#64;JosueDeLosSantos</sub> | **0** | 58 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 686 | [Veneury Devers Nolasco](https://github.com/Veneury) <sub>&#64;Veneury</sub> | **0** | 54 | <sub>Dominican Republic</sub> |
 | 687 | [Patryck Yandell Jimenez Ogando](https://github.com/jpatryck04) <sub>&#64;jpatryck04</sub> | **0** | 50 | <sub>Dominican Republic</sub> |

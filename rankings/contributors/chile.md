@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/jbkunst"><img src="https://avatars.githubusercontent.com/u/56481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbkunst"><b>Joshua Kunst</b></a><br><sub>&#64;jbkunst · 520 followers</sub></td>
+<td><a href="https://github.com/jbkunst"><img src="https://avatars.githubusercontent.com/u/56481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbkunst"><b>Joshua Kunst</b></a><br><sub>&#64;jbkunst · 521 followers</sub></td>
 <td align="right"><b>2,796</b></td>
 <td align="right">2,634</td>
 <td align="right">135</td>
@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/CleoMenezesJr"><img src="https://avatars.githubusercontent.com/u/54215258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CleoMenezesJr"><b>Cleo Menezes Jr.</b></a><br><sub>&#64;CleoMenezesJr · 210 followers</sub></td>
+<td><a href="https://github.com/CleoMenezesJr"><img src="https://avatars.githubusercontent.com/u/54215258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CleoMenezesJr"><b>Cleo Menezes Jr.</b></a><br><sub>&#64;CleoMenezesJr · 209 followers</sub></td>
 <td align="right"><b>1,405</b></td>
 <td align="right">1,368</td>
 <td align="right">19</td>
@@ -791,15 +791,6 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/ljavierrodriguez"><img src="https://avatars.githubusercontent.com/u/3824619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ljavierrodriguez"><b>Luis J. Rodriguez O.</b></a><br><sub>&#64;ljavierrodriguez · 152 followers</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">112</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/ColdGrub1384"><img src="https://avatars.githubusercontent.com/u/19255527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ColdGrub1384"><b>Emma Cold</b></a><br><sub>&#64;ColdGrub1384 · 628 followers</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">168</td>
@@ -808,7 +799,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/bgm"><img src="https://avatars.githubusercontent.com/u/26081543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgm"><b>José Benavente</b></a><br><sub>&#64;bgm · 226 followers</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">123</td>
@@ -817,13 +808,22 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/maxtoroq"><img src="https://avatars.githubusercontent.com/u/2112966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxtoroq"><b>Max Toro</b></a><br><sub>&#64;maxtoroq · 29 followers</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">169</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/ljavierrodriguez"><img src="https://avatars.githubusercontent.com/u/3824619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ljavierrodriguez"><b>Luis J. Rodriguez O.</b></a><br><sub>&#64;ljavierrodriguez · 152 followers</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">106</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -937,11 +937,11 @@
 | 101 | [Carlos Carrasco Varas](https://github.com/KrlitosForever) <sub>&#64;KrlitosForever</sub> | **112** | 80 | 7 | 12 | 7 |
 | 102 | [Claudia P. R. Soto](https://github.com/ClaudiaRojasSoto) <sub>&#64;ClaudiaRojasSoto</sub> | **107** | 93 | 2 | 0 | 0 |
 | 103 | [Juan Puelpan](https://github.com/Jpuelpan) <sub>&#64;Jpuelpan</sub> | **106** | 99 | 1 | 0 | 0 |
-| 104 | [Damian Clarke](https://github.com/damiancclarke) <sub>&#64;damiancclarke</sub> | **102** | 86 | 7 | 0 | 0 |
-| 105 | [Claudio Bustos](https://github.com/clbustos) <sub>&#64;clbustos</sub> | **101** | 101 | 0 | 0 | 0 |
-| 106 | [Hugo Araya Carrasco](https://github.com/hugo-araya) <sub>&#64;hugo-araya</sub> | **99** | 90 | 0 | 0 | 0 |
-| 107 | [Byron Villegas Moya](https://github.com/byron-villegas) <sub>&#64;byron-villegas</sub> | **98** | 95 | 0 | 0 | 1 |
-| 108 | [Marcelo Crisóstomo](https://github.com/Marcelo-Crisostomo) <sub>&#64;Marcelo-Crisostomo</sub> | **98** | 72 | 0 | 0 | 0 |
+| 104 | [Marcelo Crisóstomo](https://github.com/Marcelo-Crisostomo) <sub>&#64;Marcelo-Crisostomo</sub> | **104** | 78 | 0 | 0 | 0 |
+| 105 | [Damian Clarke](https://github.com/damiancclarke) <sub>&#64;damiancclarke</sub> | **102** | 86 | 7 | 0 | 0 |
+| 106 | [Claudio Bustos](https://github.com/clbustos) <sub>&#64;clbustos</sub> | **101** | 101 | 0 | 0 | 0 |
+| 107 | [Hugo Araya Carrasco](https://github.com/hugo-araya) <sub>&#64;hugo-araya</sub> | **99** | 90 | 0 | 0 | 0 |
+| 108 | [Byron Villegas Moya](https://github.com/byron-villegas) <sub>&#64;byron-villegas</sub> | **98** | 95 | 0 | 0 | 1 |
 | 109 | [Fabián](https://github.com/Fabianko) <sub>&#64;Fabianko</sub> | **95** | 47 | 1 | 45 | 0 |
 | 110 | [Jose Bustos](https://github.com/korbek99) <sub>&#64;korbek99</sub> | **93** | 83 | 0 | 0 | 0 |
 | 111 | [Emerson Espinoza](https://github.com/emersonxinay) <sub>&#64;emersonxinay</sub> | **92** | 66 | 1 | 0 | 0 |
@@ -1064,7 +1064,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 184 of 1,119 discovered developers (935 awaiting measurement).
+- **Measured:** 184 of 1,125 discovered developers (941 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 113 in round 1.

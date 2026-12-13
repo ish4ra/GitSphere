@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 584</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 117</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 826</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 117</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SY.json">JSON</a>
 
 </div>
 
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/arakium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arakium/IRST-VMD-Drivers"><b>arakium/IRST-VMD-Drivers</b></a><br><sub>Raw Intel Rapid Storage Technology (RST) VMD drivers for Windows installation on 8th-15th Gen Intel platforms. Useful f…</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>
@@ -346,381 +346,381 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/omar-mahfouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven"><b>omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven</b></a><br><sub>A 3d Unity simulation for self car driven by Evolution Deep Neural Network Using Genetic Algorithm to train the neural…</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">11</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/RakoSY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RakoSY/RakoAI"><b>RakoSY/RakoAI</b></a><br><sub>مشروع قيادة سيارات بالذكاء الاصطناعي بايثون</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/ObaidaNa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ObaidaNa/syria-marks"><b>ObaidaNa/syria-marks</b></a><br><sub>This is a Telegram bot written in Python that gets student&#39;s marks based on their ID number</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/Abdalqader27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdalqader27/Driveta"><b>Abdalqader27/Driveta</b></a></td>
 <td align="right"><b>27</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Blacktoviche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo"><b>Blacktoviche/springboot-graphql-sqqr-jwt-demo</b></a><br><sub>GraphQL java backend representing the right way to authenticate/authorize using Spring boot, graphql-spqr &amp; jsonwebtoken</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/nebrassy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP"><b>nebrassy/device&#95;xiaomi&#95;vayu-TWRP</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">36</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
+<td><img src="https://github.com/ibrahimkarimeddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahimkarimeddin/postgres-extensions-pg_ttl"><b>ibrahimkarimeddin/postgres-extensions-pg&#95;ttl</b></a><br><sub>ttl index</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">3</td>
+<td>PLpgSQL</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/kaledhoshme123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaledhoshme123/Early-Detection-of-Collective-or-Individual-Theft-Attempts-Us-ing-Long-term-Recurrent-Convolutional-"><b>kaledhoshme123/Early-Detection-of-Collective-or-Individual-Theft-Attempts-Us-ing-Long-term-Recurrent-Convolutional-</b></a><br><sub>I designed an intelligent system capable of analyzing movement within the videos and detecting suspicious movement that…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">55</td>
 <td><img src="https://github.com/EyasWannous.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EyasWannous/school_management_system_flutter"><b>EyasWannous/school&#95;management&#95;system&#95;flutter</b></a><br><sub>School management system app for teachers and students made using Flutter.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">56</td>
 <td><img src="https://github.com/GitGud-f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GitGud-f/Delta"><b>GitGud-f/Delta</b></a><br><sub>A Lightweight Deep Learning Model for Depth Estimation. Aimed to run on edge devices and provide near-real-time results…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><img src="https://github.com/jamilhelal37.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamilhelal37/node-backend-training"><b>jamilhelal37/node-backend-training</b></a><br><sub>Hands-on JavaScript, TypeScript, and Node.js exercises covering backend fundamentals, HTTP, file handling, and layered…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
+<td><img src="https://github.com/toffeeframe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toffeeframe/awesome-raylib"><b>toffeeframe/awesome-raylib</b></a><br><sub>Curated list of awesome stuff for raylib, Simple and easy-to-use library to enjoy videogames programming.</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/AbdAlrahmanShammout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbdAlrahmanShammout/UltimateBreadcrumbsView"><b>AbdAlrahmanShammout/UltimateBreadcrumbsView</b></a><br><sub>UltimaleBreadcrumbView is a customized Breadcrumbs with many added flexible features that give you control over your co…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">60</td>
 <td><img src="https://github.com/muhammedelsami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muhammedelsami/Toastoy"><b>muhammedelsami/Toastoy</b></a><br><sub>Custom Toast library</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Rakwan007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rakwan007/supermarcket-python"><b>Rakwan007/supermarcket-python</b></a><br><sub>مشروع سوبر ماركيت مع الفواتير وحفظها</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">62</td>
 <td><img src="https://github.com/offpic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/offpic/OV7670-CAMERA-STM32-TFT-FSMC-DCMI-STM32F407-SSD1289-AND-ILI9341"><b>offpic/OV7670-CAMERA-STM32-TFT-FSMC-DCMI-STM32F407-SSD1289-AND-ILI9341</b></a><br><sub>OV7670 CAMERA STM32 TFT FSMC DCMI STM32F407 ILI9341 ILI9320 ILI9325 ILI9328 ILI9331 SSD1298 SSD1289 ST7781 LGDP4531 SPF…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">63</td>
+<td><img src="https://github.com/mm6x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mm6x/Baridmail-App"><b>mm6x/Baridmail-App</b></a><br><sub>Barid App is a modern, lightweight Android application designed for managing temporary, disposable email addresses. Bui…</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">2</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/Moayad30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moayad30/Reva_Player"><b>Moayad30/Reva&#95;Player</b></a><br><sub>An open source Linux media player.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">65</td>
+<td><img src="https://github.com/wolf46russia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wolf46russia/ASPXSpy-sh3ll"><b>wolf46russia/ASPXSpy-sh3ll</b></a></td>
+<td align="right"><b>17</b></td>
+<td align="right">5</td>
+<td>ASP</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/Ahmad-Nour-Haidar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmad-Nour-Haidar/pharmageddon-mobile"><b>Ahmad-Nour-Haidar/pharmageddon-mobile</b></a><br><sub>⭐️ Goal: It is a mobile application for pharmacies. Features include secure authentication, medicine browsing, order tr…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">67</td>
 <td><img src="https://github.com/samirajaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samirajaj/autonest"><b>samirajaj/autonest</b></a><br><sub>AutoNest is a full-stack vehicle marketplace and fleet-management platform. It provides a public catalog for discoverin…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">68</td>
 <td><img src="https://github.com/AliAssalem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliAssalem/RickMorty"><b>AliAssalem/RickMorty</b></a><br><sub>MVVM ,Hilt DI ,Paging3 , RemoteMediator ,LiveData ,Flow ,SharedFlow ,Room ,Retrofit ,Coroutine , Navigation Component ,…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">69</td>
+<td><img src="https://github.com/AlaaAlShammaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlaaAlShammaa/Luminance"><b>AlaaAlShammaa/Luminance</b></a><br><sub>Magic Auto Brightness based on screen contents 💡</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">1</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/n313s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n313s/Hack-wifi-Fb-insta-gmail-hotmai-"><b>n313s/Hack-wifi-Fb-insta-gmail-hotmai-</b></a><br><sub>اداه اختراق وايفاي wifi-hacker 《 جميع الحقوق محفوظة 》 تحتاج روت 《 محمد مهدي من سوريا 》 m313s&#64; Wifi paswoord wps/2 نبدأ…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">71</td>
 <td><img src="https://github.com/MuhammadSulaiman001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MuhammadSulaiman001/opengl-lab"><b>MuhammadSulaiman001/opengl-lab</b></a><br><sub>Modern OpenGL Tutorials and Exercises</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">72</td>
 <td><img src="https://github.com/sader1992.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sader1992/sader_scripts"><b>sader1992/sader&#95;scripts</b></a><br><sub>those are the files i make for ragnarok/rAthena</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">14</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Mouiad-JRA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mouiad-JRA/Lane-Line-Detection-using-Image-Processing-vs-Deep-Learning"><b>Mouiad-JRA/Lane-Line-Detection-using-Image-Processing-vs-Deep-Learning</b></a><br><sub>Lane line detection technique is used in many self-driving autonomous vehicles as well as line-following robots,We deve…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">74</td>
+<td><img src="https://github.com/MajdKi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MajdKi/spiral_animation"><b>MajdKi/spiral&#95;animation</b></a><br><sub>beautiful animation UI</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">2</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/suliman-99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suliman-99/django-seeding"><b>suliman-99/django-seeding</b></a><br><sub>This is a Django package that gives the developer easy implementations for seeding real data in the database</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">76</td>
 <td><img src="https://github.com/AhmadKharfan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadKharfan/Android-Studio-Lite"><b>AhmadKharfan/Android-Studio-Lite</b></a><br><sub>Build Android apps from your phone or tablet code editor, Git, terminal, and remote Gradle builds.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">77</td>
 <td><img src="https://github.com/niyuki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niyuki/discord-channel-role-backup-bot"><b>niyuki/discord-channel-role-backup-bot</b></a><br><sub>Advanced Discord Channel and Role Backup Bot for your server with extra commands (/w MongoDB)</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">78</td>
+<td><img src="https://github.com/sofanati-nour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sofanati-nour/obsidian-canvas-web-renderer"><b>sofanati-nour/obsidian-canvas-web-renderer</b></a><br><sub>A web-based viewer for Obsidian Canvas files that allows you to view and interact with your canvas files directly in th…</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/AbSamrah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbSamrah/SkillCraft"><b>AbSamrah/SkillCraft</b></a><br><sub>An AI-powered learning guide for developers to create and follow custom skill roadmaps. Built with a .NET modular monol…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">80</td>
 <td><img src="https://github.com/ahmadshahal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmadshahal/tawfeer"><b>ahmadshahal/tawfeer</b></a><br><sub>An E-Commerce mobile application designed to provide a seamless shopping experience to users.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Nourshosharah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nourshosharah/Assistant-Application-for-Deaf-and-dumb-using-deep-learning-techniques"><b>Nourshosharah/Assistant-Application-for-Deaf-and-dumb-using-deep-learning-techniques</b></a><br><sub>communication application to make Complete conversation with deaf people</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">82</td>
 <td><img src="https://github.com/0Arafa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0Arafa/0.1ArafaAllDoS"><b>0Arafa/0.1ArafaAllDoS</b></a><br><sub>The most powerful and fastest DoS Attack Tool</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">83</td>
 <td><img src="https://github.com/KaremSD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KaremSD/KaremSD"><b>KaremSD/KaremSD</b></a><br><sub>Special readme profile 🕵️♀️🔥 (Don&#39;t Just Download, star too 🥺)</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">84</td>
 <td><img src="https://github.com/AshameTheDestroyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AshameTheDestroyer/Engineers-Mathematical-Guide"><b>AshameTheDestroyer/Engineers-Mathematical-Guide</b></a><br><sub>Unlock Engineering Potential Through Math 🟰➗🔢</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">85</td>
 <td><img src="https://github.com/HusseinnHM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HusseinnHM/Neptunee.EntityFrameworkCore.MultiLanguage"><b>HusseinnHM/Neptunee.EntityFrameworkCore.MultiLanguage</b></a><br><sub>Working with multi-language database efficiently using EF Core.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">86</td>
 <td><img src="https://github.com/OmarAlkousa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmarAlkousa/Spectral-Analysis-Web-App"><b>OmarAlkousa/Spectral-Analysis-Web-App</b></a><br><sub>This web app allows you to decompose your signal data or time series using FFT and gives the opportunity to interactive…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">87</td>
+<td><img src="https://github.com/M7MMAD-OMAR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M7MMAD-OMAR/sbarbase"><b>M7MMAD-OMAR/sbarbase</b></a><br><sub>Open source multi-project self-hosting built on original Supabase services. In development.</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/loaidev64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loaidev64/woocommerce_flutter_api"><b>loaidev64/woocommerce&#95;flutter&#95;api</b></a><br><sub>Woocommerce flutter api integration with external plugin created by &#91;email&#93; and published by &#91;email&#93;.</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">11</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/aymansalkhatib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aymansalkhatib/school-dashboard"><b>aymansalkhatib/school-dashboard</b></a><br><sub>Windows desktop app for school administration, built with Flutter, GetX and Hive. Manage student and teacher records wi…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">90</td>
 <td><img src="https://github.com/muawiya98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muawiya98/FANETs-Routing"><b>muawiya98/FANETs-Routing</b></a><br><sub>This project implements a network simulation environment that utilizes reinforcement learning techniques, specifically…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">91</td>
+<td><img src="https://github.com/TarekMineRoyal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TarekMineRoyal/minipascal-compiler"><b>TarekMineRoyal/minipascal-compiler</b></a><br><sub>End-to-end compiler for MiniPascal, a simplified Pascal language. Built with C++, Flex, and Bison, it parses, semantica…</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/YaraGh22-engs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YaraGh22-engs/Secure-ASP-.NET-Core-8-API-with-JWT-Authentication-and-Refresh-Token"><b>YaraGh22-engs/Secure-ASP-.NET-Core-8-API-with-JWT-Authentication-and-Refresh-Token</b></a><br><sub>A simple authentication API built using ASP.NET Core and JSON Web Tokens (JWT). Provides user registration, login, and…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">93</td>
+<td><img src="https://github.com/ZakariaZhlat125.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZakariaZhlat125/Bytes4Future-Tutorial-"><b>ZakariaZhlat125/Bytes4Future-Tutorial-</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/coder-ammar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coder-ammar/SendMsg"><b>coder-ammar/SendMsg</b></a><br><sub>Automate WhatsApp and send messages with pyautogui</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">95</td>
+<td><img src="https://github.com/NourAliAbdou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NourAliAbdou/express-typescript-mongoose-boilerplate"><b>NourAliAbdou/express-typescript-mongoose-boilerplate</b></a><br><sub>simple starter for newbies.</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/Ahmadjarad47.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmadjarad47/Ecom-App-.NET-8-With-Angular"><b>Ahmadjarad47/Ecom-App-.NET-8-With-Angular</b></a><br><sub>.NET 8 e-commerce Web API with layered architecture (API / Core / Infrastructure).</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">97</td>
+<td><img src="https://github.com/HamzaAlmahrous.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HamzaAlmahrous/jigsaw-genius"><b>HamzaAlmahrous/jigsaw-genius</b></a><br><sub>jigsaw puzzle and grid puzzle solver</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/ahmetbasmaci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmetbasmaci/Islamic_App"><b>ahmetbasmaci/Islamic&#95;App</b></a><br><sub>this app allows you to read quran and hadith and azkar</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Philip-Droubi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Philip-Droubi/Laravel-Sanctum-Socialite-example"><b>Philip-Droubi/Laravel-Sanctum-Socialite-example</b></a><br><sub>This is example about using Laravel Sanctum+Socialite to authenticate users in your app via APIs</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">100</td>
 <td><img src="https://github.com/IyadAlanssary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IyadAlanssary/Mahallna"><b>IyadAlanssary/Mahallna</b></a><br><sub>Don’t let your products go to waste! Mahallna is the app that lets you sell your items to other people. You can make so…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/leventozdemir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leventozdemir/Machine-Learning-projects-2017-2019"><b>leventozdemir/Machine-Learning-projects-2017-2019</b></a><br><sub>Here is some of my old Projects 2017-2019</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/RedWn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedWn/OpenGL-Univ-Project"><b>RedWn/OpenGL-Univ-Project</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/SedrAlex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SedrAlex/Java-script-Fund-Me"><b>SedrAlex/Java-script-Fund-Me</b></a><br><sub>Java-script-Fund-Me is a project that used both javascript and solidity to work with blockchain</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/Taha1dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Taha1dev/image-converter-cli"><b>Taha1dev/image-converter-cli</b></a><br><sub>Desktop and CLI image optimizer for converting large assets into production-ready WebP/AVIF files using Sharp.</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/HasanKhadd0ur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HasanKhadd0ur/GPDocs"><b>HasanKhadd0ur/GPDocs</b></a><br><sub>the reports, diagrams and references for my 5tth year project</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/mohammadmokhmaljy1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohammadmokhmaljy1/digit-app-landing-page"><b>mohammadmokhmaljy1/digit-app-landing-page</b></a></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/rasheed-k-mozaffar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasheed-k-mozaffar/Flow"><b>rasheed-k-mozaffar/Flow</b></a><br><sub>Flow is a real-time messaging application built with Blazor WebAssembly and .NET Web API</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/SalmanMohsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SalmanMohsen/Auction-Guard"><b>SalmanMohsen/Auction-Guard</b></a><br><sub>This project details a real estate auction platform focusing on user accounts, property listings with detailed views, a…</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Suleiman-Rman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suleiman-Rman/Besnik-Food"><b>Suleiman-Rman/Besnik-Food</b></a><br><sub>Besnik is a fully responsive website that offers all kinds of food. The skills used in the project are HTML Css JavaScr…</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">3</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Almouhannad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Almouhannad/SightMate-Mobile-Application"><b>Almouhannad/SightMate-Mobile-Application</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/rksh1997.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rksh1997/todo-api"><b>rksh1997/todo-api</b></a><br><sub>Sharpening my Node.js skills</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/amurru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amurru/hakase"><b>amurru/hakase</b></a><br><sub>High-autonomy personal AI agent in Go — TUI, web UI, and Telegram; MCP tools, sandboxed execution, self-evolving skills</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/simabilony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simabilony/book_store"><b>simabilony/book&#95;store</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/zaher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaher/tafkit"><b>zaher/tafkit</b></a><br><sub>Tafkit, Arabic number to text, with good grammer apply</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>Pascal</td>
 </tr>
 </tbody>
 </table>
@@ -728,28 +728,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by Python (19 repositories)</summary>
+<summary><b>18 languages</b> — led by Python (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 19 | ████████ | 1.6k | #2 <a href="https://github.com/yaser01/mkv-muxing-batch-gui">yaser01/mkv-muxing-batch-gui</a> |
-| Dart | 13 | █████▌ | 440 | #14 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
-| No language detected | 12 | █████ | 1.2k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
-| JavaScript | 12 | █████ | 641 | #10 <a href="https://github.com/nihaocami/berb">nihaocami/berb</a> |
-| TypeScript | 8 | ███▍ | 529 | #15 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
-| C# | 8 | ███▍ | 92 | #62 <a href="https://github.com/samirajaj/autonest">samirajaj/autonest</a> |
-| C++ | 6 | ██▌ | 233 | #26 <a href="https://github.com/YamanQD/AntWare">YamanQD/AntWare</a> |
-| Jupyter Notebook | 4 | █▋ | 4.3k | #1 <a href="https://github.com/evoiz/Agentic-Design-Patterns">evoiz/Agentic-Design-Patterns</a> |
+| Python | 20 | ████████ | 1.6k | #2 <a href="https://github.com/yaser01/mkv-muxing-batch-gui">yaser01/mkv-muxing-batch-gui</a> |
+| No language detected | 14 | █████▋ | 1.3k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
+| Dart | 14 | █████▋ | 458 | #14 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
+| JavaScript | 9 | ███▋ | 621 | #10 <a href="https://github.com/nihaocami/berb">nihaocami/berb</a> |
+| TypeScript | 9 | ███▋ | 538 | #15 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
+| C# | 7 | ██▊ | 105 | #47 <a href="https://github.com/omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven">omar-mahfouz/Evolution-of-Deep-Neural-N…</a> |
+| C++ | 6 | ██▍ | 234 | #26 <a href="https://github.com/YamanQD/AntWare">YamanQD/AntWare</a> |
 | Kotlin | 4 | █▋ | 156 | #13 <a href="https://github.com/osamaalek/Kiosk-Launcher">osamaalek/Kiosk-Launcher</a> |
+| Java | 4 | █▋ | 80 | #51 <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo">Blacktoviche/springboot-graphql-sqqr-jw…</a> |
+| Jupyter Notebook | 3 | █▎ | 4.3k | #1 <a href="https://github.com/evoiz/Agentic-Design-Patterns">evoiz/Agentic-Design-Patterns</a> |
 | Shell | 3 | █▎ | 321 | #9 <a href="https://github.com/firasuke/mussel">firasuke/mussel</a> |
-| Java | 2 | ▉ | 46 | #50 <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo">Blacktoviche/springboot-graphql-sqqr-jw…</a> |
-| Go | 2 | ▉ | 39 | #44 <a href="https://github.com/Red1C3/go-pong">Red1C3/go-pong</a> |
-| PHP | 2 | ▉ | 16 | #85 <a href="https://github.com/Philip-Droubi/Laravel-Sanctum-Socialite-example">Philip-Droubi/Laravel-Sanctum-Socialite…</a> |
 | Swift | 1 | ▍ | 173 | #6 <a href="https://github.com/musamatini/WarpKey">musamatini/WarpKey</a> |
 | HTML | 1 | ▍ | 154 | #7 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
-| Makefile | 1 | ▍ | 25 | #51 <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP">nebrassy/device&#95;xiaomi&#95;vayu-TWRP</a> |
-| CSS | 1 | ▍ | 7 | #95 <a href="https://github.com/Suleiman-Rman/Besnik-Food">Suleiman-Rman/Besnik-Food</a> |
-| Pascal | 1 | ▍ | 6 | #100 <a href="https://github.com/zaher/tafkit">zaher/tafkit</a> |
+| Go | 1 | ▍ | 32 | #44 <a href="https://github.com/Red1C3/go-pong">Red1C3/go-pong</a> |
+| Makefile | 1 | ▍ | 25 | #52 <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP">nebrassy/device&#95;xiaomi&#95;vayu-TWRP</a> |
+| PLpgSQL | 1 | ▍ | 24 | #53 <a href="https://github.com/ibrahimkarimeddin/postgres-extensions-pg_ttl">ibrahimkarimeddin/postgres-extensions-p…</a> |
+| ASP | 1 | ▍ | 17 | #65 <a href="https://github.com/wolf46russia/ASPXSpy-sh3ll">wolf46russia/ASPXSpy-sh3ll</a> |
+| PHP | 1 | ▍ | 9 | #99 <a href="https://github.com/Philip-Droubi/Laravel-Sanctum-Socialite-example">Philip-Droubi/Laravel-Sanctum-Socialite…</a> |
 
 </details>
 
@@ -758,7 +758,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
 - 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

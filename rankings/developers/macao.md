@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>538</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>538</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MO.json">JSON</a>
 
 </div>
 
@@ -874,7 +874,7 @@
 | 240 | [Bai Yu](https://github.com/baiyu8bit) <sub>&#64;baiyu8bit</sub> | **4** | 0 | <sub>Macao</sub> |
 | 241 | [Castiel Lin](https://github.com/amoyyean) <sub>&#64;amoyyean</sub> | **3** | 265 | <sub>Zhuhai, Macau</sub> |
 | 242 | [gdarkness](https://github.com/gdrakness) <sub>&#64;gdrakness</sub> | **3** | 74 | <sub>Macau</sub> |
-| 243 | [Weng Long Pang](https://github.com/weng-pang) <sub>&#64;weng-pang</sub> | **3** | 71 | <sub>Macao</sub> |
+| 243 | [Weng Long Pang](https://github.com/weng-pang) <sub>&#64;weng-pang</sub> | **3** | 72 | <sub>Macao</sub> |
 | 244 | [Zhang Jiahao](https://github.com/nkuzjh) <sub>&#64;nkuzjh</sub> | **3** | 61 | <sub>Macau</sub> |
 | 245 | [Vito](https://github.com/em14Vito) <sub>&#64;em14Vito</sub> | **3** | 56 | <sub>Macau</sub> |
 | 246 | [Damonpkl](https://github.com/Damonpkl) <sub>&#64;Damonpkl</sub> | **3** | 49 | <sub>Macau</sub> |

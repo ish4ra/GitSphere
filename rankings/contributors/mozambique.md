@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;35k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MZ.json">JSON</a>
 
 </div>
 
@@ -189,8 +189,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/irzelindo"><img src="https://avatars.githubusercontent.com/u/10888023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irzelindo"><b>Irzelindo Salvador</b></a><br><sub>&#64;irzelindo · 5 followers</sub></td>
-<td align="right"><b>297</b></td>
-<td align="right">285</td>
+<td align="right"><b>296</b></td>
+<td align="right">284</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/joseseie"><img src="https://avatars.githubusercontent.com/u/18400142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joseseie"><b>Jose Seie</b></a><br><sub>&#64;joseseie · 283 followers</sub></td>
-<td align="right"><b>269</b></td>
-<td align="right">267</td>
+<td align="right"><b>270</b></td>
+<td align="right">268</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/Jay-Ubisse"><img src="https://avatars.githubusercontent.com/u/80850402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jay-Ubisse"><b>Jay Ubisse</b></a><br><sub>&#64;Jay-Ubisse · 45 followers</sub></td>
+<td><a href="https://github.com/Jay-Ubisse"><img src="https://avatars.githubusercontent.com/u/80850402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jay-Ubisse"><b>Jay Ubisse</b></a><br><sub>&#64;Jay-Ubisse · 44 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">65</td>
 <td align="right">10</td>

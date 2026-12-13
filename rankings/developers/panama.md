@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>681</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PA.json">JSON</a>
 
 </div>
 
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/issaiass"><img src="https://avatars.githubusercontent.com/u/4116031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/issaiass"><b>Rangel Isaías Alvarado Walles</b></a><br><sub>&#64;issaiass</sub></td>
 <td align="right"><b>94</b></td>
-<td align="right">124</td>
+<td align="right">125</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
@@ -1113,7 +1113,7 @@
 | 471 | [Emilio8](https://github.com/8-880-985) <sub>&#64;8-880-985</sub> | **1** | 1 | <sub>Panama</sub> |
 | 472 | [Edilberto Samudio](https://github.com/esamudio24) <sub>&#64;esamudio24</sub> | **1** | 1 | <sub>Costa del Este, Panama City, Pa…</sub> |
 | 473 | [Envi Foundation](https://github.com/envifoundation) <sub>&#64;envifoundation</sub> | **0** | 65 | <sub>Panama</sub> |
-| 474 | [Dorien](https://github.com/tanDivina) <sub>&#64;tanDivina</sub> | **0** | 64 | <sub>Panama</sub> |
+| 474 | [Dorien](https://github.com/tanDivina) <sub>&#64;tanDivina</sub> | **0** | 65 | <sub>Panama</sub> |
 | 475 | [Marlon Rodriguez Rivera](https://github.com/marlon7piri) <sub>&#64;marlon7piri</sub> | **0** | 47 | <sub>Panama</sub> |
 | 476 | [Alfredo Echeverria](https://github.com/alfredo69e) <sub>&#64;alfredo69e</sub> | **0** | 45 | <sub>panama</sub> |
 | 477 | [Abraham Vega](https://github.com/Abner97) <sub>&#64;Abner97</sub> | **0** | 39 | <sub>Panama</sub> |

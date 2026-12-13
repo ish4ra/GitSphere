@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>402</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>402</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/OM.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/shihabal3amri"><img src="https://avatars.githubusercontent.com/u/42039842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihabal3amri"><b>Shihab</b></a><br><sub>&#64;shihabal3amri</sub></td>
-<td align="right"><b>732</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">17</td>
 <td><sub>Oman</sub></td>
 </tr>
@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/Fahad-Al-Maashani"><img src="https://avatars.githubusercontent.com/u/122757915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fahad-Al-Maashani"><b>Fahad Al Maashani</b></a><br><sub>&#64;Fahad-Al-Maashani</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">138</td>
+<td><sub>Salalah, Oman</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/Mahanmmi"><img src="https://avatars.githubusercontent.com/u/43912482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahanmmi"><b>Mahan Zendedel DH</b></a><br><sub>&#64;Mahanmmi</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">39</td>
 <td><sub>Muscat, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/Fahad-Al-Maashani"><img src="https://avatars.githubusercontent.com/u/122757915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fahad-Al-Maashani"><b>Fahad Al Maashani</b></a><br><sub>&#64;Fahad-Al-Maashani</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">138</td>
-<td><sub>Salalah, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -1056,7 +1056,7 @@
 | Muscat Oman | 6 | ▌ | #23 <a href="https://github.com/byteab">&#64;byteab</a> |
 | Sultanate of Oman | 5 | ▍ | #6 <a href="https://github.com/salim3dd">&#64;salim3dd</a> |
 | Oman Muscat | 4 | ▍ | #217 <a href="https://github.com/AsmaAljabri">&#64;AsmaAljabri</a> |
-| Salalah | 3 | ▎ | #20 <a href="https://github.com/Fahad-Al-Maashani">&#64;Fahad-Al-Maashani</a> |
+| Salalah | 3 | ▎ | #19 <a href="https://github.com/Fahad-Al-Maashani">&#64;Fahad-Al-Maashani</a> |
 | Sohar | 3 | ▎ | #94 <a href="https://github.com/sqbqamar">&#64;sqbqamar</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

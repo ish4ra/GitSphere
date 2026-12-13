@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/mfdiop"><img src="https://avatars.githubusercontent.com/u/79643457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfdiop"><b>Mouhamadou Fadel DIOP</b></a><br><sub>&#64;mfdiop · 2 followers</sub></td>
+<td><a href="https://github.com/mfdiop"><img src="https://avatars.githubusercontent.com/u/79643457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfdiop"><b>Mouhamadou Fadel DIOP</b></a><br><sub>&#64;mfdiop · 3 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">74</td>
 <td align="right">1</td>

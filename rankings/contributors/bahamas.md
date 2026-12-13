@@ -107,10 +107,10 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/brandanpratt"><img src="https://avatars.githubusercontent.com/u/64559404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandanpratt"><b>Brandan Pratt</b></a><br><sub>&#64;brandanpratt · 95 followers</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">100</td>
-<td align="right">0</td>
+<td><a href="https://github.com/brandanpratt"><img src="https://avatars.githubusercontent.com/u/64559404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandanpratt"><b>Brandan Pratt</b></a><br><sub>&#64;brandanpratt · 94 followers</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">111</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -152,18 +152,18 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/tayteadderley"><img src="https://avatars.githubusercontent.com/u/27514533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tayteadderley"><b>Tayte M. Adderley</b></a><br><sub>&#64;tayteadderley · 2 followers</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">71</td>
+<td><a href="https://github.com/ejay010"><img src="https://avatars.githubusercontent.com/u/6069216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ejay010"><b>Eulond Kelly III</b></a><br><sub>&#64;ejay010 · 7 followers</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">67</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/ejay010"><img src="https://avatars.githubusercontent.com/u/6069216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ejay010"><b>Eulond Kelly III</b></a><br><sub>&#64;ejay010 · 7 followers</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">66</td>
+<td><a href="https://github.com/tayteadderley"><img src="https://avatars.githubusercontent.com/u/27514533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tayteadderley"><b>Tayte M. Adderley</b></a><br><sub>&#64;tayteadderley · 2 followers</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">71</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -404,21 +404,21 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/Hydrodone"><img src="https://avatars.githubusercontent.com/u/127539027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hydrodone"><b>Julia Kim</b></a><br><sub>&#64;Hydrodone · 5 followers</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/KSSOMSMIL3S"><img src="https://avatars.githubusercontent.com/u/98176412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KSSOMSMIL3S"><b>KSSOMSMIL3S</b></a><br><sub>&#64;KSSOMSMIL3S · 2 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/Hydrodone"><img src="https://avatars.githubusercontent.com/u/127539027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hydrodone"><b>Julia Kim</b></a><br><sub>&#64;Hydrodone · 5 followers</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -732,7 +732,7 @@
 | 🥈 | [samsam](https://github.com/itzzzryze) <sub>&#64;itzzzryze</sub> | **13** | #6 |
 | 🥉 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **6** | #29 |
 | 4 | [Cheng&#95;FANG](https://github.com/AmoyNo9) <sub>&#64;AmoyNo9</sub> | **5** | #57 |
-| 5 | [KSSOMSMIL3S](https://github.com/KSSOMSMIL3S) <sub>&#64;KSSOMSMIL3S</sub> | **3** | #43 |
+| 5 | [KSSOMSMIL3S](https://github.com/KSSOMSMIL3S) <sub>&#64;KSSOMSMIL3S</sub> | **3** | #44 |
 | 6 | [Just&#95;Nardo](https://github.com/justnardo) <sub>&#64;justnardo</sub> | **2** | #21 |
 | 7 | [Scott E. MacKenzie](https://github.com/scott-mackenzie) <sub>&#64;scott-mackenzie</sub> | **2** | #45 |
 | 8 | [btcwoot](https://github.com/btcwoot) <sub>&#64;btcwoot</sub> | **2** | #55 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>49</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;5.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>49</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;5.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SC.json">JSON</a>
 
 </div>
 
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Attica-oss"><img src="https://avatars.githubusercontent.com/u/114845359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Attica-oss"><b>Garry Mounac</b></a><br><sub>&#64;Attica-oss · 3 followers</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">203</td>
+<td align="right"><b>216</b></td>
+<td align="right">202</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/JulienLebranchu"><img src="https://avatars.githubusercontent.com/u/41307311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JulienLebranchu"><b>Julien Lebranchu</b></a><br><sub>&#64;JulienLebranchu · 7 followers</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">51</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/gacphillips"><img src="https://avatars.githubusercontent.com/u/62413401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gacphillips"><b>Genevieve Phillips</b></a><br><sub>&#64;gacphillips · 1 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">67</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/JulienLebranchu"><img src="https://avatars.githubusercontent.com/u/41307311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JulienLebranchu"><b>Julien Lebranchu</b></a><br><sub>&#64;JulienLebranchu · 7 followers</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">51</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -478,7 +478,7 @@
 | 🥇 | [websphera](https://github.com/neowebsphere) <sub>&#64;neowebsphere</sub> | **82** | #6 |
 | 🥈 | [Masayoshi](https://github.com/0xMasayoshi) <sub>&#64;0xMasayoshi</sub> | **33** | #8 |
 | 🥉 | [Spartan117](https://github.com/bobnautic) <sub>&#64;bobnautic</sub> | **20** | #15 |
-| 4 | [Julien Lebranchu](https://github.com/JulienLebranchu) <sub>&#64;JulienLebranchu</sub> | **12** | #13 |
+| 4 | [Julien Lebranchu](https://github.com/JulienLebranchu) <sub>&#64;JulienLebranchu</sub> | **12** | #12 |
 | 5 | [Olivier Cornu](https://github.com/ocornu) <sub>&#64;ocornu</sub> | **8** | #18 |
 | 6 | [Garry Mounac](https://github.com/Attica-oss) <sub>&#64;Attica-oss</sub> | **5** | #7 |
 | 7 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **3** | #21 |
@@ -507,7 +507,7 @@
 | 🥇 | [websphera](https://github.com/neowebsphere) <sub>&#64;neowebsphere</sub> | **25** | #6 |
 | 🥈 | [Interra](https://github.com/InterraMedia) <sub>&#64;InterraMedia</sub> | **19** | #20 |
 | 🥉 | [Olivier Cornu](https://github.com/ocornu) <sub>&#64;ocornu</sub> | **11** | #18 |
-| 4 | [Julien Lebranchu](https://github.com/JulienLebranchu) <sub>&#64;JulienLebranchu</sub> | **8** | #13 |
+| 4 | [Julien Lebranchu](https://github.com/JulienLebranchu) <sub>&#64;JulienLebranchu</sub> | **8** | #12 |
 | 5 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **4** | #22 |
 | 6 | [nidhogg-1](https://github.com/nidhogg-1) <sub>&#64;nidhogg-1</sub> | **4** | #36 |
 | 7 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |

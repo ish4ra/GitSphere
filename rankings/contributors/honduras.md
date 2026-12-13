@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,17 +27,17 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Siumauricio"><img src="https://avatars.githubusercontent.com/u/47042324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siumauricio"><b>Mauricio Siu</b></a><br><sub>&#64;Siumauricio · 627 followers</sub></td>
-<td align="right"><b>3,439</b></td>
-<td align="right">2,624</td>
-<td align="right">606</td>
-<td align="right">201</td>
-<td align="right">3</td>
+<td align="right"><b>3,601</b></td>
+<td align="right">2,657</td>
+<td align="right">587</td>
+<td align="right">351</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/MGeovany"><img src="https://avatars.githubusercontent.com/u/37640685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MGeovany"><b>Marlon Geovany Castro</b></a><br><sub>&#64;MGeovany · 36 followers</sub></td>
-<td align="right"><b>1,941</b></td>
-<td align="right">1,725</td>
+<td align="right"><b>1,921</b></td>
+<td align="right">1,704</td>
 <td align="right">179</td>
 <td align="right">8</td>
 <td align="right">0</td>
@@ -396,11 +396,11 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/aalvrz"><img src="https://avatars.githubusercontent.com/u/6859247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aalvrz"><b>Andrés Álvarez</b></a><br><sub>&#64;aalvrz · 89 followers</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">91</td>
+<td align="right"><b>103</b></td>
+<td align="right">95</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">4</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -960,7 +960,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mauricio Siu](https://github.com/Siumauricio) <sub>&#64;Siumauricio</sub> | **606** | #1 |
+| 🥇 | [Mauricio Siu](https://github.com/Siumauricio) <sub>&#64;Siumauricio</sub> | **587** | #1 |
 | 🥈 | [Marlon Geovany Castro](https://github.com/MGeovany) <sub>&#64;MGeovany</sub> | **179** | #2 |
 | 🥉 | [Dan Siegel](https://github.com/dansiegel) <sub>&#64;dansiegel</sub> | **128** | #7 |
 | 4 | [ethdax](https://github.com/f1lander) <sub>&#64;f1lander</sub> | **128** | #18 |
@@ -978,7 +978,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mauricio Siu](https://github.com/Siumauricio) <sub>&#64;Siumauricio</sub> | **201** | #1 |
+| 🥇 | [Mauricio Siu](https://github.com/Siumauricio) <sub>&#64;Siumauricio</sub> | **351** | #1 |
 | 🥈 | [ethdax](https://github.com/f1lander) <sub>&#64;f1lander</sub> | **76** | #18 |
 | 🥉 | [Roy Umaña](https://github.com/RoyGeova07) <sub>&#64;RoyGeova07</sub> | **47** | #25 |
 | 4 | [Ricardo Chavarria](https://github.com/ricardochl) <sub>&#64;ricardochl</sub> | **28** | #28 |
@@ -1003,9 +1003,9 @@
 | 5 | [Fernando Rivera](https://github.com/Asterki) <sub>&#64;Asterki</sub> | **16** | #13 |
 | 6 | [Daniel Reyes](https://github.com/DanielDevHN) <sub>&#64;DanielDevHN</sub> | **8** | #45 |
 | 7 | [Angel Bulnes](https://github.com/abulnes16) <sub>&#64;abulnes16</sub> | **7** | #40 |
-| 8 | [Alberth Godoy](https://github.com/AlexVila0204) <sub>&#64;AlexVila0204</sub> | **5** | #11 |
-| 9 | [David Antonio Fajardo Ponce](https://github.com/dantonifa) <sub>&#64;dantonifa</sub> | **5** | #15 |
-| 10 | [Roberto Ramírez](https://github.com/robertraf) <sub>&#64;robertraf</sub> | **4** | #37 |
+| 8 | [Andrés Álvarez](https://github.com/aalvrz) <sub>&#64;aalvrz</sub> | **7** | #42 |
+| 9 | [Alberth Godoy](https://github.com/AlexVila0204) <sub>&#64;AlexVila0204</sub> | **5** | #11 |
+| 10 | [David Antonio Fajardo Ponce](https://github.com/dantonifa) <sub>&#64;dantonifa</sub> | **5** | #15 |
 
 </details>
 

@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ · 725 followers</sub></td>
+<td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ · 723 followers</sub></td>
 <td align="right"><b>1,663</b></td>
 <td align="right">1,392</td>
 <td align="right">230</td>
@@ -233,15 +233,6 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/alcaeus"><img src="https://avatars.githubusercontent.com/u/383198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alcaeus"><b>Andreas Braun</b></a><br><sub>&#64;alcaeus · 314 followers</sub></td>
-<td align="right"><b>455</b></td>
-<td align="right">106</td>
-<td align="right">133</td>
-<td align="right">189</td>
-<td align="right">17</td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/512banque"><img src="https://avatars.githubusercontent.com/u/3962578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/512banque"><b>Kevin Richard</b></a><br><sub>&#64;512banque · 28 followers</sub></td>
 <td align="right"><b>450</b></td>
 <td align="right">431</td>
@@ -250,13 +241,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Utee"><img src="https://avatars.githubusercontent.com/u/12440317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Utee"><b>Uteehacks</b></a><br><sub>&#64;Utee · 2 followers</sub></td>
 <td align="right"><b>439</b></td>
 <td align="right">385</td>
 <td align="right">35</td>
 <td align="right">0</td>
 <td align="right">6</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/alcaeus"><img src="https://avatars.githubusercontent.com/u/383198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alcaeus"><b>Andreas Braun</b></a><br><sub>&#64;alcaeus · 314 followers</sub></td>
+<td align="right"><b>436</b></td>
+<td align="right">103</td>
+<td align="right">130</td>
+<td align="right">176</td>
+<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/marclamberti"><img src="https://avatars.githubusercontent.com/u/6460539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marclamberti"><b>Marc Lamberti</b></a><br><sub>&#64;marclamberti · 632 followers</sub></td>
+<td><a href="https://github.com/marclamberti"><img src="https://avatars.githubusercontent.com/u/6460539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marclamberti"><b>Marc Lamberti</b></a><br><sub>&#64;marclamberti · 631 followers</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">65</td>
 <td align="right">0</td>
@@ -984,7 +984,7 @@
 | 4 | [Abdur-Rahmaan Janhangeer](https://github.com/Abdur-rahmaanJ) <sub>&#64;Abdur-rahmaanJ</sub> | **230** | #4 |
 | 5 | [Loganaden Velvindron](https://github.com/loganaden) <sub>&#64;loganaden</sub> | **215** | #28 |
 | 6 | [Bruno Bernard](https://github.com/eznix86) <sub>&#64;eznix86</sub> | **174** | #7 |
-| 7 | [Andreas Braun](https://github.com/alcaeus) <sub>&#64;alcaeus</sub> | **133** | #24 |
+| 7 | [Andreas Braun](https://github.com/alcaeus) <sub>&#64;alcaeus</sub> | **130** | #26 |
 | 8 | [Zafir Sk Heerah](https://github.com/zfir) <sub>&#64;zfir</sub> | **123** | #15 |
 | 9 | [Daniel Githiomi](https://github.com/danielgithiomi) <sub>&#64;danielgithiomi</sub> | **111** | #8 |
 | 10 | [Nissaar](https://github.com/Nissaar) <sub>&#64;Nissaar</sub> | **108** | #21 |
@@ -996,7 +996,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Andreas Braun](https://github.com/alcaeus) <sub>&#64;alcaeus</sub> | **189** | #24 |
+| 🥇 | [Andreas Braun](https://github.com/alcaeus) <sub>&#64;alcaeus</sub> | **176** | #26 |
 | 🥈 | [Shaan Nobee](https://github.com/shaan1337) <sub>&#64;shaan1337</sub> | **42** | #58 |
 | 🥉 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **39** | #5 |
 | 4 | [Zafir Sk Heerah](https://github.com/zfir) <sub>&#64;zfir</sub> | **16** | #15 |

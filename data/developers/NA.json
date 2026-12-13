@@ -303,7 +303,7 @@
   {"rank":294,"id":"MDQ6VXNlcjM2MTY4NzI1","login":"dikuwa","name":"Martin Mukoya","url":"https://github.com/dikuwa","avatarUrl":"https://avatars.githubusercontent.com/u/36168725?s=80&v=4","followers":1,"publicRepos":15,"location":"swakopmund, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":295,"id":"U_kgDOCFvkUg","login":"Edna-Silva","name":"Edna Alexandre","url":"https://github.com/Edna-Silva","avatarUrl":"https://avatars.githubusercontent.com/u/140239954?s=80&v=4","followers":1,"publicRepos":15,"location":"Namibia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":296,"id":"U_kgDOByte4Q","login":"mthobim","name":"mthobi mlilo","url":"https://github.com/mthobim","avatarUrl":"https://avatars.githubusercontent.com/u/120282849?s=80&v=4","followers":1,"publicRepos":15,"location":"Windhoek, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
-  {"rank":297,"id":"U_kgDOCsKrsA","login":"andriesdaniellouw","name":"Daniël","url":"https://github.com/andriesdaniellouw","avatarUrl":"https://avatars.githubusercontent.com/u/180530096?s=80&v=4","followers":1,"publicRepos":14,"location":"Windhoek, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-06"},
+  {"rank":297,"id":"U_kgDOCsKrsA","login":"andriesdaniellouw","name":"Daniël","url":"https://github.com/andriesdaniellouw","avatarUrl":"https://avatars.githubusercontent.com/u/180530096?s=80&v=4","followers":1,"publicRepos":14,"location":"Windhoek, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":298,"id":"MDQ6VXNlcjI5MTkzOTY0","login":"baptista007","name":"Baptista Joao","url":"https://github.com/baptista007","avatarUrl":"https://avatars.githubusercontent.com/u/29193964?s=80&v=4","followers":1,"publicRepos":14,"location":"Windhoek, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":299,"id":"U_kgDOC-V3xQ","login":"dukejohannesA","name":"Johannes Alfred","url":"https://github.com/dukejohannesA","avatarUrl":"https://avatars.githubusercontent.com/u/199587781?s=80&v=4","followers":1,"publicRepos":14,"location":"Windhoek, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":300,"id":"U_kgDOCfWRHg","login":"OliveiraHambaena","name":"Oliveira Hambaena","url":"https://github.com/OliveiraHambaena","avatarUrl":"https://avatars.githubusercontent.com/u/167088414?s=80&v=4","followers":1,"publicRepos":14,"location":"Windhoek, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
@@ -570,8 +570,8 @@
   {"rank":561,"id":"U_kgDOC3QKbg","login":"preciousagba","name":"Precious🪽","url":"https://github.com/preciousagba","avatarUrl":"https://avatars.githubusercontent.com/u/192154222?s=80&v=4","followers":0,"publicRepos":1,"location":"Windhoek, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-11"},
   {"rank":562,"id":"MDQ6VXNlcjE3MzIxNzk=","login":"rafikipress","name":"Rafiki Webmaster","url":"https://github.com/rafikipress","avatarUrl":"https://avatars.githubusercontent.com/u/1732179?s=80&v=4","followers":0,"publicRepos":1,"location":"Gobabis, Namibia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-11"}
 ],
-"contentHash": "c8afb4da2c83b669",
-"updatedAt": "2026-12-13T21:59:58.102Z",
-"verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"contentHash": "8fd89fb16977cef5",
+"updatedAt": "2026-12-13T22:43:05.912Z",
+"verifiedOn": "2026-12-07",
+"generatedAt": "2026-12-13T22:43:05.912Z"
 }

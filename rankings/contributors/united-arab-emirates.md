@@ -423,9 +423,9 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/super28creator"><img src="https://avatars.githubusercontent.com/u/156613049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/super28creator"><b>Super&#95;Creator&#95;</b></a><br><sub>&#64;super28creator · 190 followers</sub></td>
-<td align="right"><b>506</b></td>
+<td align="right"><b>507</b></td>
 <td align="right">499</td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -566,21 +566,21 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/shahbaz17"><img src="https://avatars.githubusercontent.com/u/6962565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahbaz17"><b>Mohammad Shahbaz Alam</b></a><br><sub>&#64;shahbaz17 · 171 followers</sub></td>
-<td align="right"><b>248</b></td>
-<td align="right">97</td>
-<td align="right">56</td>
-<td align="right">77</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/nebrass"><img src="https://avatars.githubusercontent.com/u/2045375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nebrass"><b>Nebrass Lamouchi</b></a><br><sub>&#64;nebrass · 330 followers</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">129</td>
 <td align="right">46</td>
 <td align="right">6</td>
 <td align="right">33</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/shahbaz17"><img src="https://avatars.githubusercontent.com/u/6962565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahbaz17"><b>Mohammad Shahbaz Alam</b></a><br><sub>&#64;shahbaz17 · 171 followers</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">92</td>
+<td align="right">51</td>
+<td align="right">72</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -1003,8 +1003,8 @@
 | 🥉 | [Thomas Schmelzer](https://github.com/tschm) <sub>&#64;tschm</sub> | **167** | #3 |
 | 4 | [Manav Arya Singh](https://github.com/Manavarya09) <sub>&#64;Manavarya09</sub> | **167** | #11 |
 | 5 | [Erwin L.](https://github.com/guilyx) <sub>&#64;guilyx</sub> | **82** | #12 |
-| 6 | [Mohammad Shahbaz Alam](https://github.com/shahbaz17) <sub>&#64;shahbaz17</sub> | **77** | #61 |
-| 7 | [Danil Ovchinnikov](https://github.com/Danil42Russia) <sub>&#64;Danil42Russia</sub> | **75** | #18 |
+| 6 | [Danil Ovchinnikov](https://github.com/Danil42Russia) <sub>&#64;Danil42Russia</sub> | **75** | #18 |
+| 7 | [Mohammad Shahbaz Alam](https://github.com/shahbaz17) <sub>&#64;shahbaz17</sub> | **72** | #62 |
 | 8 | [Mariano Gappa](https://github.com/marianogappa) <sub>&#64;marianogappa</sub> | **70** | #27 |
 | 9 | [Nidal Al](https://github.com/level09) <sub>&#64;level09</sub> | **67** | #21 |
 | 10 | [Imran Imtiaz](https://github.com/Imran-imtiaz48) <sub>&#64;Imran-imtiaz48</sub> | **61** | #57 |
@@ -1033,7 +1033,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 148 of 1,300 discovered developers (1,152 awaiting measurement).
+- **Measured:** 148 of 1,309 discovered developers (1,161 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 98 in round 1.

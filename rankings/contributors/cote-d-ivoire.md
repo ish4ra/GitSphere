@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papac"><b>Franck DAKIA</b></a><br><sub>&#64;papac · 140 followers</sub></td>
-<td align="right"><b>870</b></td>
-<td align="right">674</td>
-<td align="right">191</td>
+<td align="right"><b>918</b></td>
+<td align="right">726</td>
+<td align="right">186</td>
 <td align="right">2</td>
 <td align="right">2</td>
 </tr>
@@ -991,7 +991,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Franck DAKIA](https://github.com/papac) <sub>&#64;papac</sub> | **191** | #5 |
+| 🥇 | [Franck DAKIA](https://github.com/papac) <sub>&#64;papac</sub> | **186** | #5 |
 | 🥈 | [Flavien HUGS](https://github.com/flavien-hugs) <sub>&#64;flavien-hugs</sub> | **139** | #12 |
 | 🥉 | [Code Scooper](https://github.com/codescooper) <sub>&#64;codescooper</sub> | **132** | #3 |
 | 4 | [Roland Edi](https://github.com/lambirou) <sub>&#64;lambirou</sub> | **115** | #10 |

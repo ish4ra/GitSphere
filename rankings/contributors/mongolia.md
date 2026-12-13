@@ -332,6 +332,15 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/hurelhuyag"><img src="https://avatars.githubusercontent.com/u/1059242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hurelhuyag"><b>Khurelkhuyag</b></a><br><sub>&#64;hurelhuyag · 46 followers</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">128</td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/bilguunint"><img src="https://avatars.githubusercontent.com/u/51571681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilguunint"><b>Bilguun Nyamlhagva</b></a><br><sub>&#64;bilguunint · 242 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">133</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Badralbb"><img src="https://avatars.githubusercontent.com/u/171021396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Badralbb"><b>badral</b></a><br><sub>&#64;Badralbb · 2 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">120</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Amarsanaa0908"><img src="https://avatars.githubusercontent.com/u/78354619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amarsanaa0908"><b>Amarsanaa</b></a><br><sub>&#64;Amarsanaa0908 · 0 followers</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">129</td>
@@ -358,22 +367,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/ByamB4"><img src="https://avatars.githubusercontent.com/u/43212232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ByamB4"><b>Byambadalai Sumiya</b></a><br><sub>&#64;ByamB4 · 229 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">66</td>
 <td align="right">3</td>
 <td align="right">1</td>
 <td align="right">56</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/hurelhuyag"><img src="https://avatars.githubusercontent.com/u/1059242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hurelhuyag"><b>Khurelkhuyag</b></a><br><sub>&#64;hurelhuyag · 46 followers</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">86</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -692,15 +692,6 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/altai861"><img src="https://avatars.githubusercontent.com/u/52363186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altai861"><b>Altai</b></a><br><sub>&#64;altai861 · 2 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">6</td>
-<td align="right">5</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/temuulennibno"><img src="https://avatars.githubusercontent.com/u/111716909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temuulennibno"><b>Temuulen</b></a><br><sub>&#64;temuulennibno · 56 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
@@ -709,7 +700,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/biligunb"><img src="https://avatars.githubusercontent.com/u/26878066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biligunb"><b>biligunb</b></a><br><sub>&#64;biligunb · 44 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">20</td>
@@ -718,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/alkhimch"><img src="https://avatars.githubusercontent.com/u/51736616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alkhimch"><b>Shinenbayar Gansukh</b></a><br><sub>&#64;alkhimch · 0 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">18</td>
@@ -727,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/ochko"><img src="https://avatars.githubusercontent.com/u/17640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ochko"><b>Ochko</b></a><br><sub>&#64;ochko · 103 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">19</td>
@@ -736,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/EnkhturBaina"><img src="https://avatars.githubusercontent.com/u/66661090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnkhturBaina"><b>EnkhturBaina</b></a><br><sub>&#64;EnkhturBaina · 2 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">18</td>
@@ -745,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/bgerelmaa"><img src="https://avatars.githubusercontent.com/u/42595849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgerelmaa"><b>gerelmaa battsetseg</b></a><br><sub>&#64;bgerelmaa · 3 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">16</td>
@@ -754,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/ulziibox"><img src="https://avatars.githubusercontent.com/u/37016940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulziibox"><b>Bat-Ulzii Batbayar</b></a><br><sub>&#64;ulziibox · 36 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">16</td>
@@ -763,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/KInGATiLLa"><img src="https://avatars.githubusercontent.com/u/17881842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KInGATiLLa"><b>KInGATiLLa</b></a><br><sub>&#64;KInGATiLLa · 99 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
@@ -772,7 +763,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/Tuuduu"><img src="https://avatars.githubusercontent.com/u/106473897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tuuduu"><b>Munkhtogtokh</b></a><br><sub>&#64;Tuuduu · 1 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">15</td>
@@ -781,7 +772,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/ankhbileg01"><img src="https://avatars.githubusercontent.com/u/98585815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ankhbileg01"><b>Ankhbileg Tsogtbayar</b></a><br><sub>&#64;ankhbileg01 · 1 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">6</td>
@@ -790,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/vonqo"><img src="https://avatars.githubusercontent.com/u/7321444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vonqo"><b>Enkh-Amar Gantulga</b></a><br><sub>&#64;vonqo · 52 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">8</td>
@@ -799,7 +790,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/BoldErdene1221"><img src="https://avatars.githubusercontent.com/u/50978688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BoldErdene1221"><b>Bold-Erdene Purevsuren</b></a><br><sub>&#64;BoldErdene1221 · 1 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
@@ -808,7 +799,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Yalalt"><img src="https://avatars.githubusercontent.com/u/3418272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yalalt"><b>Yalalt Gandush</b></a><br><sub>&#64;Yalalt · 37 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
@@ -817,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/mkhantamir"><img src="https://avatars.githubusercontent.com/u/71761687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkhantamir"><b>mkhantamir</b></a><br><sub>&#64;mkhantamir · 0 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">8</td>
@@ -826,11 +817,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/munkhjin0223"><img src="https://avatars.githubusercontent.com/u/8898384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munkhjin0223"><b>Munkhjin</b></a><br><sub>&#64;munkhjin0223 · 64 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">12</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/altai861"><img src="https://avatars.githubusercontent.com/u/52363186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altai861"><b>Altai</b></a><br><sub>&#64;altai861 · 2 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">2</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -986,8 +986,8 @@
 | 6 | [Yueming CHEN](https://github.com/mchigm) <sub>&#64;mchigm</sub> | **11** | #17 |
 | 7 | [Temuulen](https://github.com/battulgamulen-png) <sub>&#64;battulgamulen-png</sub> | **7** | #32 |
 | 8 | [khangaikhuu](https://github.com/khangaikhuu) <sub>&#64;khangaikhuu</sub> | **5** | #23 |
-| 9 | [badral](https://github.com/Badralbb) <sub>&#64;Badralbb</sub> | **3** | #36 |
-| 10 | [Temuulen](https://github.com/temuulennibno) <sub>&#64;temuulennibno</sub> | **3** | #76 |
+| 9 | [badral](https://github.com/Badralbb) <sub>&#64;Badralbb</sub> | **3** | #37 |
+| 10 | [Temuulen](https://github.com/temuulennibno) <sub>&#64;temuulennibno</sub> | **3** | #75 |
 
 </details>
 
@@ -1000,7 +1000,7 @@
 | 🥈 | [khangaikhuu](https://github.com/khangaikhuu) <sub>&#64;khangaikhuu</sub> | **75** | #23 |
 | 🥉 | [kyuna0312](https://github.com/kyuna0312) <sub>&#64;kyuna0312</sub> | **71** | #5 |
 | 4 | [B ZOLBAYAR](https://github.com/Zolb646) <sub>&#64;Zolb646</sub> | **57** | #6 |
-| 5 | [Byambadalai Sumiya](https://github.com/ByamB4) <sub>&#64;ByamB4</sub> | **56** | #38 |
+| 5 | [Byambadalai Sumiya](https://github.com/ByamB4) <sub>&#64;ByamB4</sub> | **56** | #39 |
 | 6 | [Turtuvshin Byambaa](https://github.com/tortuvshin) <sub>&#64;tortuvshin</sub> | **49** | #1 |
 | 7 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **38** | #30 |
 | 8 | [Monho12](https://github.com/Monho12) <sub>&#64;Monho12</sub> | **35** | #22 |

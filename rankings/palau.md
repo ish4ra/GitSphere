@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>17</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PW.json">JSON</a>
 
-> **Not yet re-verified.** 10 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -82,21 +80,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/bcys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcys/Learn_Note-"><b>bcys/Learn&#95;Note-</b></a></td>
+<td><img src="https://github.com/bcys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bcys/Learn_Note-"><b>bcys/Learn&#95;Note-</b></a><br><sub>Daily Record</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/courteousgold.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/courteousgold/courteousgold"><b>courteousgold/courteousgold</b></a></td>
+<td><img src="https://github.com/courteousgold.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/courteousgold/courteousgold"><b>courteousgold/courteousgold</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/dohrnii-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dohrnii-dev/DHN-V2-Logo"><b>dohrnii-dev/DHN-V2-Logo</b></a></td>
+<td><img src="https://github.com/dohrnii-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dohrnii-dev/DHN-V2-Logo"><b>dohrnii-dev/DHN-V2-Logo</b></a><br><sub>This Repo is only for the New DHN V2 Logo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -110,7 +108,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/fatobeedeepee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fatobeedeepee/fatobeedeepee"><b>fatobeedeepee/fatobeedeepee</b></a></td>
+<td><img src="https://github.com/fatobeedeepee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fatobeedeepee/fatobeedeepee"><b>fatobeedeepee/fatobeedeepee</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -127,11 +125,11 @@
 <td><img src="https://github.com/lustrecker-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lustrecker-lang/fwt-email-kit"><b>lustrecker-lang/fwt-email-kit</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/Redacted85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Redacted85/Razor-Gale-Tenk-no-Kaze-F-jin-Tenk-no-Kaze-"><b>Redacted85/Razor-Gale-Tenk-no-Kaze-F-jin-Tenk-no-Kaze-</b></a></td>
+<td><img src="https://github.com/Redacted85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Redacted85/Razor-Gale-Tenk-no-Kaze-F-jin-Tenk-no-Kaze-"><b>Redacted85/Razor-Gale-Tenk-no-Kaze-F-jin-Tenk-no-Kaze-</b></a><br><sub>//blinding speed solana tx&#39;s - money printer on steroids</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -157,7 +155,7 @@
 | Java | 2 | █▍ | 3 | #2 <a href="https://github.com/CMPUT301F25chicks/chicks-events">CMPUT301F25chicks/chicks-events</a> |
 | TypeScript | 1 | ▋ | 2 | #3 <a href="https://github.com/rite-of-moloch/RiteOfMoloch-v1.0">rite-of-moloch/RiteOfMoloch-v1.0</a> |
 | CSS | 1 | ▋ | 0 | #12 <a href="https://github.com/Dohrnii-Labs/DohrniiAcademyBackoffice">Dohrnii-Labs/DohrniiAcademyBackoffice</a> |
-| HTML | 1 | ▋ | 0 | #15 <a href="https://github.com/lustrecker-lang/fwt-email-kit">lustrecker-lang/fwt-email-kit</a> |
+| JavaScript | 1 | ▋ | 0 | #15 <a href="https://github.com/lustrecker-lang/fwt-email-kit">lustrecker-lang/fwt-email-kit</a> |
 
 </details>
 
@@ -167,7 +165,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 17 attributed candidates are tracked.
-- 10 entries were carried over from the previous dataset and are pending revalidation.
 - 16 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 40 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

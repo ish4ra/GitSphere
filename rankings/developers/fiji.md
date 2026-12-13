@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>478</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>478</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FJ.json">JSON</a>
 
 </div>
 
@@ -733,31 +733,31 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [jiangjinlei](https://github.com/jsjjl) <sub>&#64;jsjjl</sub> | **4** | 93 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 102 | [Jason](https://github.com/cxc1357) <sub>&#64;cxc1357</sub> | **4** | 72 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 103 | [Alex&#95;Woo](https://github.com/alexwoo79) <sub>&#64;alexwoo79</sub> | **4** | 62 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 104 | [Liu WenFeng](https://github.com/nibabadebababa) <sub>&#64;nibabadebababa</sub> | **4** | 37 | <sub>Fiji</sub> |
-| 105 | [Shainesh Nand](https://github.com/shaineshnand) <sub>&#64;shaineshnand</sub> | **4** | 27 | <sub>Suva,Fiji</sub> |
-| 106 | [Krish](https://github.com/krishneelkamalsingh) <sub>&#64;krishneelkamalsingh</sub> | **4** | 24 | <sub>Fiji</sub> |
-| 107 | [Ian Yi](https://github.com/IanIsMyUsername) <sub>&#64;IanIsMyUsername</sub> | **4** | 22 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 108 | [Langford](https://github.com/LangfordKuo) <sub>&#64;LangfordKuo</sub> | **4** | 20 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 109 | [Shoneel](https://github.com/Shoneel) <sub>&#64;Shoneel</sub> | **4** | 16 | <sub>Fiji, Suva</sub> |
-| 110 | [Marvin](https://github.com/MHao008) <sub>&#64;MHao008</sub> | **4** | 14 | <sub>0589, Emelie Rest, Marcelenepor…</sub> |
-| 111 | [Deshant Singh](https://github.com/deshantDEV29) <sub>&#64;deshantDEV29</sub> | **4** | 10 | <sub>Fiji</sub> |
-| 112 | [shivneel narayan](https://github.com/Jinxz117) <sub>&#64;Jinxz117</sub> | **4** | 10 | <sub>fiji</sub> |
-| 113 | [Amena Vadei](https://github.com/amenavadei) <sub>&#64;amenavadei</sub> | **4** | 9 | <sub>Suva Fiji, South Pacific</sub> |
-| 114 | [jumeng](https://github.com/jumeng) <sub>&#64;jumeng</sub> | **4** | 9 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 115 | [Lagilava Paulo](https://github.com/Lagilava) <sub>&#64;Lagilava</sub> | **4** | 8 | <sub>Fiji</sub> |
-| 116 | [Ghost From Heaven](https://github.com/GhostFromHeaven) <sub>&#64;GhostFromHeaven</sub> | **4** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 117 | [OneMan](https://github.com/OneManJS) <sub>&#64;OneManJS</sub> | **4** | 7 | <sub>9858 ,Emelia Rest ,Marcelenepor…</sub> |
-| 118 | [huang yao](https://github.com/huangyao110) <sub>&#64;huangyao110</sub> | **4** | 6 | <sub>Emelia Rest ,Marceleneport ,Ida…</sub> |
-| 119 | [haiwen](https://github.com/iamhaiwen) <sub>&#64;iamhaiwen</sub> | **4** | 6 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 120 | [Adrian Keen](https://github.com/i-Adrian-K) <sub>&#64;i-Adrian-K</sub> | **4** | 5 | <sub>Nadi, Fiji</sub> |
-| 121 | [S11066691](https://github.com/mariatamani) <sub>&#64;mariatamani</sub> | **4** | 1 | <sub>Suva, Fiji.</sub> |
-| 122 | [Gaurav Sharma](https://github.com/Angeloftranny) <sub>&#64;Angeloftranny</sub> | **4** | 0 | <sub>Fiji</sub> |
-| 123 | [Shivinesh](https://github.com/shiv-7n) <sub>&#64;shiv-7n</sub> | **4** | 0 | <sub>Suva, Fiji</sub> |
-| 124 | [Zhuopeng Roger](https://github.com/pengguoguo) <sub>&#64;pengguoguo</sub> | **3** | 160 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 125 | [swiftlc](https://github.com/swiftlc) <sub>&#64;swiftlc</sub> | **3** | 96 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 126 | [Segen](https://github.com/lqsyyy) <sub>&#64;lqsyyy</sub> | **3** | 93 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 102 | [Alex&#95;Woo](https://github.com/alexwoo79) <sub>&#64;alexwoo79</sub> | **4** | 62 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 103 | [Liu WenFeng](https://github.com/nibabadebababa) <sub>&#64;nibabadebababa</sub> | **4** | 37 | <sub>Fiji</sub> |
+| 104 | [Shainesh Nand](https://github.com/shaineshnand) <sub>&#64;shaineshnand</sub> | **4** | 27 | <sub>Suva,Fiji</sub> |
+| 105 | [Krish](https://github.com/krishneelkamalsingh) <sub>&#64;krishneelkamalsingh</sub> | **4** | 24 | <sub>Fiji</sub> |
+| 106 | [Ian Yi](https://github.com/IanIsMyUsername) <sub>&#64;IanIsMyUsername</sub> | **4** | 22 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 107 | [Langford](https://github.com/LangfordKuo) <sub>&#64;LangfordKuo</sub> | **4** | 20 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 108 | [Shoneel](https://github.com/Shoneel) <sub>&#64;Shoneel</sub> | **4** | 16 | <sub>Fiji, Suva</sub> |
+| 109 | [Marvin](https://github.com/MHao008) <sub>&#64;MHao008</sub> | **4** | 14 | <sub>0589, Emelie Rest, Marcelenepor…</sub> |
+| 110 | [Deshant Singh](https://github.com/deshantDEV29) <sub>&#64;deshantDEV29</sub> | **4** | 10 | <sub>Fiji</sub> |
+| 111 | [shivneel narayan](https://github.com/Jinxz117) <sub>&#64;Jinxz117</sub> | **4** | 10 | <sub>fiji</sub> |
+| 112 | [Amena Vadei](https://github.com/amenavadei) <sub>&#64;amenavadei</sub> | **4** | 9 | <sub>Suva Fiji, South Pacific</sub> |
+| 113 | [jumeng](https://github.com/jumeng) <sub>&#64;jumeng</sub> | **4** | 9 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 114 | [Lagilava Paulo](https://github.com/Lagilava) <sub>&#64;Lagilava</sub> | **4** | 8 | <sub>Fiji</sub> |
+| 115 | [Ghost From Heaven](https://github.com/GhostFromHeaven) <sub>&#64;GhostFromHeaven</sub> | **4** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 116 | [OneMan](https://github.com/OneManJS) <sub>&#64;OneManJS</sub> | **4** | 7 | <sub>9858 ,Emelia Rest ,Marcelenepor…</sub> |
+| 117 | [huang yao](https://github.com/huangyao110) <sub>&#64;huangyao110</sub> | **4** | 6 | <sub>Emelia Rest ,Marceleneport ,Ida…</sub> |
+| 118 | [haiwen](https://github.com/iamhaiwen) <sub>&#64;iamhaiwen</sub> | **4** | 6 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 119 | [Adrian Keen](https://github.com/i-Adrian-K) <sub>&#64;i-Adrian-K</sub> | **4** | 5 | <sub>Nadi, Fiji</sub> |
+| 120 | [S11066691](https://github.com/mariatamani) <sub>&#64;mariatamani</sub> | **4** | 1 | <sub>Suva, Fiji.</sub> |
+| 121 | [Gaurav Sharma](https://github.com/Angeloftranny) <sub>&#64;Angeloftranny</sub> | **4** | 0 | <sub>Fiji</sub> |
+| 122 | [Shivinesh](https://github.com/shiv-7n) <sub>&#64;shiv-7n</sub> | **4** | 0 | <sub>Suva, Fiji</sub> |
+| 123 | [Zhuopeng Roger](https://github.com/pengguoguo) <sub>&#64;pengguoguo</sub> | **3** | 160 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 124 | [swiftlc](https://github.com/swiftlc) <sub>&#64;swiftlc</sub> | **3** | 96 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 125 | [Segen](https://github.com/lqsyyy) <sub>&#64;lqsyyy</sub> | **3** | 93 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 126 | [Jason](https://github.com/cxc1357) <sub>&#64;cxc1357</sub> | **3** | 72 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 127 | [John Smith](https://github.com/zionchao) <sub>&#64;zionchao</sub> | **3** | 54 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 128 | [xiaofan](https://github.com/gurlan) <sub>&#64;gurlan</sub> | **3** | 53 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 129 | [Kevin](https://github.com/codekevcode) <sub>&#64;codekevcode</sub> | **3** | 41 | <sub>Fiji</sub> |
@@ -1135,7 +1135,7 @@
 | Fiji Islands | 5 | ▏ | #64 <a href="https://github.com/zamceaser">&#64;zamceaser</a> |
 | Emelia Rest | 4 | ▏ | #56 <a href="https://github.com/luis1232005">&#64;luis1232005</a> |
 | 0578 | 3 | ▏ | #45 <a href="https://github.com/Boxser567">&#64;Boxser567</a> |
-| 0589 | 3 | ▏ | #110 <a href="https://github.com/MHao008">&#64;MHao008</a> |
+| 0589 | 3 | ▏ | #109 <a href="https://github.com/MHao008">&#64;MHao008</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

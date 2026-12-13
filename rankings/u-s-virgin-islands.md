@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 14</sub> | <a href="./developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 43</sub></a> | <a href="./contributors/u-s-virgin-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 14</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 14</sub> | <a href="./developers/u-s-virgin-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | <a href="./contributors/u-s-virgin-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 14</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -15,7 +15,7 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>14</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VI.json">JSON</a>
 
-> **Not yet re-verified.** 12 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/nnLabs-ProjectAlpha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nnLabs-ProjectAlpha/.github"><b>nnLabs-ProjectAlpha/.github</b></a></td>
+<td><img src="https://github.com/nnLabs-ProjectAlpha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nnLabs-ProjectAlpha/.github"><b>nnLabs-ProjectAlpha/.github</b></a><br><sub>Organization defaults: security policy, contributing guide, templates</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -148,9 +148,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 14 attributed candidates are tracked.
-- 12 entries were carried over from the previous dataset and are pending revalidation.
+- 11 entries were carried over from the previous dataset and are pending revalidation.
 - 21 multi-repository owners are queued for expansion.
-- **Location discovery:** term 23 of 24 in round 1.
+- **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

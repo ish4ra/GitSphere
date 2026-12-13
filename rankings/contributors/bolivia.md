@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/alphaonex86"><img src="https://avatars.githubusercontent.com/u/778581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alphaonex86"><b>BRULE Herman Jacques Roger</b></a><br><sub>&#64;alphaonex86 · 73 followers</sub></td>
-<td align="right"><b>2,577</b></td>
-<td align="right">2,546</td>
+<td align="right"><b>2,547</b></td>
+<td align="right">2,516</td>
 <td align="right">4</td>
 <td align="right">0</td>
-<td align="right">4</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -80,11 +80,11 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Lotiel-Dev"><img src="https://avatars.githubusercontent.com/u/180131103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lotiel-Dev"><b>Carlos Antonio Gutierrez Copara</b></a><br><sub>&#64;Lotiel-Dev · 165 followers</sub></td>
-<td align="right"><b>1,108</b></td>
-<td align="right">1,094</td>
+<td><a href="https://github.com/Lotiel-Dev"><img src="https://avatars.githubusercontent.com/u/180131103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lotiel-Dev"><b>Carlos Antonio Gutierrez Copara</b></a><br><sub>&#64;Lotiel-Dev · 163 followers</sub></td>
+<td align="right"><b>1,082</b></td>
+<td align="right">1,075</td>
 <td align="right">0</td>
-<td align="right">8</td>
+<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/cchura94"><img src="https://avatars.githubusercontent.com/u/15663327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cchura94"><b>Cristian Chura Poma</b></a><br><sub>&#64;cchura94 · 64 followers</sub></td>
-<td align="right"><b>710</b></td>
-<td align="right">607</td>
+<td align="right"><b>695</b></td>
+<td align="right">592</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -991,10 +991,10 @@
 | 4 | [Sergio Alejandro Ribera Costa](https://github.com/SergioRibera) <sub>&#64;SergioRibera</sub> | **47** | #2 |
 | 5 | [Luishiño](https://github.com/Pericena) <sub>&#64;Pericena</sub> | **25** | #22 |
 | 6 | [Simon Abasto Martinis](https://github.com/Frosmin) <sub>&#64;Frosmin</sub> | **10** | #14 |
-| 7 | [Carlos Antonio Gutierrez Copara](https://github.com/Lotiel-Dev) <sub>&#64;Lotiel-Dev</sub> | **8** | #7 |
-| 8 | [Oscar Franco](https://github.com/ospfranco) <sub>&#64;ospfranco</sub> | **5** | #11 |
-| 9 | [Mario-César](https://github.com/mariocesar) <sub>&#64;mariocesar</sub> | **4** | #8 |
-| 10 | [Owen Peredo Diaz](https://github.com/owen2345) <sub>&#64;owen2345</sub> | **4** | #92 |
+| 7 | [Oscar Franco](https://github.com/ospfranco) <sub>&#64;ospfranco</sub> | **5** | #11 |
+| 8 | [Mario-César](https://github.com/mariocesar) <sub>&#64;mariocesar</sub> | **4** | #8 |
+| 9 | [Owen Peredo Diaz](https://github.com/owen2345) <sub>&#64;owen2345</sub> | **4** | #92 |
+| 10 | [Carlos Antonio Gutierrez Copara](https://github.com/Lotiel-Dev) <sub>&#64;Lotiel-Dev</sub> | **2** | #7 |
 
 </details>
 

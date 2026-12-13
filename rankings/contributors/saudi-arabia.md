@@ -71,10 +71,10 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/nn6n"><img src="https://avatars.githubusercontent.com/u/90692015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nn6n"><b>nn6n</b></a><br><sub>&#64;nn6n · 155 followers</sub></td>
-<td align="right"><b>1,649</b></td>
+<td><a href="https://github.com/nn6n"><img src="https://avatars.githubusercontent.com/u/90692015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nn6n"><b>nn6n</b></a><br><sub>&#64;nn6n · 156 followers</sub></td>
+<td align="right"><b>1,413</b></td>
 <td align="right">0</td>
-<td align="right">1,643</td>
+<td align="right">1,401</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -215,21 +215,21 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/PYTHON01100100"><img src="https://avatars.githubusercontent.com/u/66333040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PYTHON01100100"><b>ABDULRAHMAN ALMYMAN</b></a><br><sub>&#64;PYTHON01100100 · 185 followers</sub></td>
+<td align="right"><b>504</b></td>
+<td align="right">382</td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">17</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/BrCraft131313"><img src="https://avatars.githubusercontent.com/u/272484352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrCraft131313"><b>BrCraft131313 🇸🇦</b></a><br><sub>&#64;BrCraft131313 · 124 followers</sub></td>
 <td align="right"><b>501</b></td>
 <td align="right">444</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/PYTHON01100100"><img src="https://avatars.githubusercontent.com/u/66333040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PYTHON01100100"><b>ABDULRAHMAN ALMYMAN</b></a><br><sub>&#64;PYTHON01100100 · 187 followers</sub></td>
-<td align="right"><b>437</b></td>
-<td align="right">323</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">18</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -278,21 +278,21 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anqorithm"><b>Abdullah Alqahtani</b></a><br><sub>&#64;anqorithm · 178 followers</sub></td>
+<td align="right"><b>328</b></td>
+<td align="right">158</td>
+<td align="right">112</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/Almo7aya"><img src="https://avatars.githubusercontent.com/u/17254073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Almo7aya"><b>Ali Almohaya</b></a><br><sub>&#64;Almo7aya · 175 followers</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">260</td>
 <td align="right">21</td>
 <td align="right">0</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/anqorithm"><img src="https://avatars.githubusercontent.com/u/61029571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anqorithm"><b>Abdullah Alqahtani</b></a><br><sub>&#64;anqorithm · 179 followers</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">131</td>
-<td align="right">93</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/drmakerr"><img src="https://avatars.githubusercontent.com/u/233486384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drmakerr"><b>Dr. Maker</b></a><br><sub>&#64;drmakerr · 999 followers</sub></td>
+<td><a href="https://github.com/drmakerr"><img src="https://avatars.githubusercontent.com/u/233486384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drmakerr"><b>Dr. Maker</b></a><br><sub>&#64;drmakerr · 1,001 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">15</td>
 <td align="right">0</td>
@@ -972,14 +972,14 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mohannad Faihan Otaibi](https://github.com/mo9a7i) <sub>&#64;mo9a7i</sub> | **2,344** | #2 |
-| 🥈 | [nn6n](https://github.com/nn6n) <sub>&#64;nn6n</sub> | **1,643** | #6 |
+| 🥈 | [nn6n](https://github.com/nn6n) <sub>&#64;nn6n</sub> | **1,401** | #6 |
 | 🥉 | [Dramex](https://github.com/Dramex) <sub>&#64;Dramex</sub> | **269** | #8 |
 | 4 | [Fouad Almalki](https://github.com/Eng-Fouad) <sub>&#64;Eng-Fouad</sub> | **242** | #3 |
 | 5 | [DEV.Sumayyah](https://github.com/Semsemq) <sub>&#64;Semsemq</sub> | **198** | #33 |
 | 6 | [smashah](https://github.com/smashah) <sub>&#64;smashah</sub> | **167** | #4 |
 | 7 | [Timofey Mukha](https://github.com/timofeymukha) <sub>&#64;timofeymukha</sub> | **136** | #17 |
-| 8 | [Lisandro Dalcin](https://github.com/dalcinl) <sub>&#64;dalcinl</sub> | **97** | #13 |
-| 9 | [Abdullah Alqahtani](https://github.com/anqorithm) <sub>&#64;anqorithm</sub> | **93** | #30 |
+| 8 | [Abdullah Alqahtani](https://github.com/anqorithm) <sub>&#64;anqorithm</sub> | **112** | #29 |
+| 9 | [Lisandro Dalcin](https://github.com/dalcinl) <sub>&#64;dalcinl</sub> | **97** | #13 |
 | 10 | [Faris Hijazi](https://github.com/FarisHijazi) <sub>&#64;FarisHijazi</sub> | **78** | #10 |
 
 </details>
@@ -1015,7 +1015,7 @@
 | 6 | [Khatab Wedatalla](https://github.com/khatabwedaa) <sub>&#64;khatabwedaa</sub> | **27** | #36 |
 | 7 | [David Ketcheson](https://github.com/ketch) <sub>&#64;ketch</sub> | **22** | #11 |
 | 8 | [Fouad Almalki](https://github.com/Eng-Fouad) <sub>&#64;Eng-Fouad</sub> | **20** | #3 |
-| 9 | [ABDULRAHMAN ALMYMAN](https://github.com/PYTHON01100100) <sub>&#64;PYTHON01100100</sub> | **18** | #23 |
+| 9 | [ABDULRAHMAN ALMYMAN](https://github.com/PYTHON01100100) <sub>&#64;PYTHON01100100</sub> | **17** | #22 |
 | 10 | [Mamdouh](https://github.com/Mamdouh66) <sub>&#64;Mamdouh66</sub> | **13** | #52 |
 
 </details>
@@ -1024,7 +1024,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 1,022 discovered developers (866 awaiting measurement).
+- **Measured:** 156 of 1,025 discovered developers (869 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 141 in round 1.

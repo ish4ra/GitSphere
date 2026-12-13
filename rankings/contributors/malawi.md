@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>145</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MW.json">JSON</a>
 
 </div>
 
@@ -188,18 +188,18 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/BLESS06703"><img src="https://avatars.githubusercontent.com/u/223319096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BLESS06703"><b>BLESSINGS KAUNDA</b></a><br><sub>&#64;BLESS06703 · 1 followers</sub></td>
-<td align="right"><b>365</b></td>
-<td align="right">349</td>
+<td><a href="https://github.com/GeoffreyPaul3"><img src="https://avatars.githubusercontent.com/u/110961738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeoffreyPaul3"><b>Geoffrey</b></a><br><sub>&#64;GeoffreyPaul3 · 7 followers</sub></td>
+<td align="right"><b>366</b></td>
+<td align="right">362</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/GeoffreyPaul3"><img src="https://avatars.githubusercontent.com/u/110961738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeoffreyPaul3"><b>Geoffrey</b></a><br><sub>&#64;GeoffreyPaul3 · 7 followers</sub></td>
-<td align="right"><b>361</b></td>
-<td align="right">357</td>
+<td><a href="https://github.com/BLESS06703"><img src="https://avatars.githubusercontent.com/u/223319096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BLESS06703"><b>BLESSINGS KAUNDA</b></a><br><sub>&#64;BLESS06703 · 1 followers</sub></td>
+<td align="right"><b>365</b></td>
+<td align="right">349</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -387,8 +387,8 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/Mzota2"><img src="https://avatars.githubusercontent.com/u/103681065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mzota2"><b>Emmanuel Chirambo</b></a><br><sub>&#64;Mzota2 · 20 followers</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">158</td>
+<td align="right"><b>178</b></td>
+<td align="right">153</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/ACT91"><img src="https://avatars.githubusercontent.com/u/123127143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACT91"><b>Stanley Gersom</b></a><br><sub>&#64;ACT91 · 756 followers</sub></td>
+<td><a href="https://github.com/ACT91"><img src="https://avatars.githubusercontent.com/u/123127143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACT91"><b>Stanley Gersom</b></a><br><sub>&#64;ACT91 · 753 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">57</td>
 <td align="right">1</td>

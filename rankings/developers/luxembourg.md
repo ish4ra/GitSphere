@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>870</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>870</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LU.json">JSON</a>
 
 </div>
 
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/morteza"><img src="https://avatars.githubusercontent.com/u/222198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morteza"><b>Morteza Ansarinia</b></a><br><sub>&#64;morteza</sub></td>
-<td align="right"><b>302</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">65</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -1274,7 +1274,7 @@
 | 624 | [Marc Allara](https://github.com/Allomac) <sub>&#64;Allomac</sub> | **0** | 53 | <sub>Luxembourg</sub> |
 | 625 | [Dimitra Mazaraki](https://github.com/mazaraki) <sub>&#64;mazaraki</sub> | **0** | 48 | <sub>Luxembourg</sub> |
 | 626 | [xavier Villamuera](https://github.com/xavsio4) <sub>&#64;xavsio4</sub> | **0** | 45 | <sub>Luxembourg</sub> |
-| 627 | [Anastasiia Aghfir](https://github.com/AnastasiiaAghfir) <sub>&#64;AnastasiiaAghfir</sub> | **0** | 43 | <sub>Luxembourg</sub> |
+| 627 | [Anastasiia Aghfir](https://github.com/AnastasiiaAghfir) <sub>&#64;AnastasiiaAghfir</sub> | **0** | 44 | <sub>Luxembourg</sub> |
 | 628 | [Hay Li bi](https://github.com/haylibi) <sub>&#64;haylibi</sub> | **0** | 36 | <sub>Luxembourg</sub> |
 | 629 | [Andrei Ursan](https://github.com/andreiursan23) <sub>&#64;andreiursan23</sub> | **0** | 35 | <sub>Luxembourg</sub> |
 | 630 | [Rodrigo Nascimento](https://github.com/rodrigocmn) <sub>&#64;rodrigocmn</sub> | **0** | 34 | <sub>Luxembourg</sub> |

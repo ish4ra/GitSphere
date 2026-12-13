@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 47</sub> | <a href="./developers/tonga.md">👥<br><sub>Developers</sub><br><sub>🟡 115</sub></a> | <a href="./contributors/tonga.md">🔥<br><sub>Contributors</sub><br><sub>🟡 38</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 46</sub> | <a href="./developers/tonga.md">👥<br><sub>Developers</sub><br><sub>🟡 115</sub></a> | <a href="./contributors/tonga.md">🔥<br><sub>Contributors</sub><br><sub>🟡 38</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>47</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TO.json">JSON</a>
-
-> **Not yet re-verified.** 33 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>46</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TO.json">JSON</a>
 
 </div>
 
@@ -173,7 +171,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/FHTmp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FHTmp/niu"><b>FHTmp/niu</b></a></td>
+<td><img src="https://github.com/FHTmp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FHTmp/niu"><b>FHTmp/niu</b></a><br><sub>App for SET TVET Project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -194,7 +192,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/flynewerswhitefox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flynewerswhitefox/flynewerswhitefox"><b>flynewerswhitefox/flynewerswhitefox</b></a></td>
+<td><img src="https://github.com/flynewerswhitefox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flynewerswhitefox/flynewerswhitefox"><b>flynewerswhitefox/flynewerswhitefox</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -208,21 +206,21 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/FortuneDev1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FortuneDev1/AI-Course-2026"><b>FortuneDev1/AI-Course-2026</b></a></td>
+<td><img src="https://github.com/FortuneDev1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FortuneDev1/AI-Course-2026"><b>FortuneDev1/AI-Course-2026</b></a><br><sub>Advanced Diploma AI course 2026</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/hotzarzimximik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hotzarzimximik/hotzarzimximik"><b>hotzarzimximik/hotzarzimximik</b></a></td>
+<td><img src="https://github.com/hotzarzimximik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hotzarzimximik/hotzarzimximik"><b>hotzarzimximik/hotzarzimximik</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/JonLiki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonLiki/CS412-Project"><b>JonLiki/CS412-Project</b></a></td>
+<td><img src="https://github.com/JonLiki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonLiki/CS412-Project"><b>JonLiki/CS412-Project</b></a><br><sub>CS412 Group Project 2026</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
@@ -236,35 +234,35 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/losanateutau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/losanateutau/losanateutau"><b>losanateutau/losanateutau</b></a></td>
+<td><img src="https://github.com/losanateutau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/losanateutau/losanateutau"><b>losanateutau/losanateutau</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/maileh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maileh/packetbeat"><b>maileh/packetbeat</b></a></td>
+<td><img src="https://github.com/maileh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maileh/packetbeat"><b>maileh/packetbeat</b></a><br><sub>packetbeat to monitor network</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/Maletino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maletino/LinkToRStudio"><b>Maletino/LinkToRStudio</b></a></td>
+<td><img src="https://github.com/Maletino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maletino/LinkToRStudio"><b>Maletino/LinkToRStudio</b></a><br><sub>To create a link to RStudion</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/massimodidato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massimodidato/atomsync"><b>massimodidato/atomsync</b></a></td>
+<td><img src="https://github.com/massimodidato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massimodidato/atomsync"><b>massimodidato/atomsync</b></a><br><sub>Sync with Atom</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/melermarcussanti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melermarcussanti/melermarcussanti"><b>melermarcussanti/melermarcussanti</b></a></td>
+<td><img src="https://github.com/melermarcussanti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melermarcussanti/melermarcussanti"><b>melermarcussanti/melermarcussanti</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -285,7 +283,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/Nefu-Fili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nefu-Fili/Nefu-Fili"><b>Nefu-Fili/Nefu-Fili</b></a></td>
+<td><img src="https://github.com/Nefu-Fili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nefu-Fili/Nefu-Fili"><b>Nefu-Fili/Nefu-Fili</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -299,7 +297,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/siumafua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siumafua/nextjs-dashboard"><b>siumafua/nextjs-dashboard</b></a></td>
+<td><img src="https://github.com/siumafua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siumafua/nextjs-dashboard"><b>siumafua/nextjs-dashboard</b></a><br><sub>Playing around with nextjs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -327,7 +325,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/TWICT25.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TWICT25/twict"><b>TWICT25/twict</b></a></td>
+<td><img src="https://github.com/TWICT25.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TWICT25/twict"><b>TWICT25/twict</b></a><br><sub>TWICT is offering a repository for Webmaster Bootcamp competition for high schools in Tonga</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -341,14 +339,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/wrenkj2mvq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wrenkj2mvq/kubernetes-health-checker"><b>wrenkj2mvq/kubernetes-health-checker</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><img src="https://github.com/XornRetux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XornRetux/XornPloit"><b>XornRetux/XornPloit</b></a></td>
+<td><img src="https://github.com/XornRetux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XornRetux/XornPloit"><b>XornRetux/XornPloit</b></a><br><sub>Windows 10/7/8 Hackingtool</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -359,12 +350,12 @@
 ## 🧩 By language
 
 <details>
-<summary><b>8 languages</b> — led by No language detected (27 repositories)</summary>
+<summary><b>8 languages</b> — led by No language detected (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 27 | ████████ | 580 | #1 <a href="https://github.com/Cartus/Automated-Fact-Checking-Resources">Cartus/Automated-Fact-Checking-Resources</a> |
-| Python | 10 | ███ | 558 | #2 <a href="https://github.com/Cartus/AGGCN">Cartus/AGGCN</a> |
+| No language detected | 26 | ████████ | 580 | #1 <a href="https://github.com/Cartus/Automated-Fact-Checking-Resources">Cartus/Automated-Fact-Checking-Resources</a> |
+| Python | 10 | ███▏ | 558 | #2 <a href="https://github.com/Cartus/AGGCN">Cartus/AGGCN</a> |
 | HTML | 3 | ▉ | 0 | #16 <a href="https://github.com/byte315/namecheap-">byte315/namecheap-</a> |
 | JavaScript | 2 | ▋ | 7 | #7 <a href="https://github.com/Tonspay/Tonspay-monitor">Tonspay/Tonspay-monitor</a> |
 | TypeScript | 2 | ▋ | 1 | #12 <a href="https://github.com/The-Kids-Hub/the-kids-hub-fe">The-Kids-Hub/the-kids-hub-fe</a> |
@@ -379,10 +370,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 47 attributed candidates are tracked.
-- 33 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 46 attributed candidates are tracked.
 - 69 multi-repository owners are queued for expansion.
-- **Location discovery:** term 22 of 29 in round 1.
+- **Location discovery:** term 25 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

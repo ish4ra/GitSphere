@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/jahirfiquitiva"><img src="https://avatars.githubusercontent.com/u/10360816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jahirfiquitiva"><b>Jahir Fiquitiva ☻</b></a><br><sub>&#64;jahirfiquitiva</sub></td>
-<td align="right"><b>930</b></td>
+<td align="right"><b>929</b></td>
 <td align="right">82</td>
 <td><sub>Duitama, Colombia</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ccordoba12"><img src="https://avatars.githubusercontent.com/u/365293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccordoba12"><b>Carlos Cordoba</b></a><br><sub>&#64;ccordoba12</sub></td>
-<td align="right"><b>726</b></td>
+<td align="right"><b>725</b></td>
 <td align="right">121</td>
 <td><sub>Bogota, Colombia</sub></td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/esbanarango"><img src="https://avatars.githubusercontent.com/u/1156865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esbanarango"><b>Esteban</b></a><br><sub>&#64;esbanarango</sub></td>
-<td align="right"><b>234</b></td>
+<td align="right"><b>233</b></td>
 <td align="right">173</td>
 <td><sub>Envigado, Colombia</sub></td>
 </tr>
@@ -762,7 +762,7 @@
 | 128 | [Mauro Infante](https://github.com/Maurux01) <sub>&#64;Maurux01</sub> | **169** | 67 | <sub>colombia</sub> |
 | 129 | [Tomas Restrepo](https://github.com/tomasr) <sub>&#64;tomasr</sub> | **168** | 48 | <sub>Colombia</sub> |
 | 130 | [Augusto Salazar SIlva](https://github.com/augustosalazar) <sub>&#64;augustosalazar</sub> | **167** | 216 | <sub>Barranquilla, Colombia</sub> |
-| 131 | [Sebastian Gomez](https://github.com/seagomezar) <sub>&#64;seagomezar</sub> | **166** | 163 | <sub>Medellín, Colombia</sub> |
+| 131 | [Sebastian Gomez](https://github.com/seagomezar) <sub>&#64;seagomezar</sub> | **165** | 163 | <sub>Medellín, Colombia</sub> |
 | 132 | [Melina Mejía Bedoya](https://github.com/MelinaMejia95) <sub>&#64;MelinaMejia95</sub> | **165** | 62 | <sub>Medellín - Colombia</sub> |
 | 133 | [Dev101x](https://github.com/DevCop95) <sub>&#64;DevCop95</sub> | **165** | 36 | <sub>Colombia</sub> |
 | 134 | [Santiago Bernal](https://github.com/santiaguf) <sub>&#64;santiaguf</sub> | **165** | 25 | <sub>Colombia</sub> |

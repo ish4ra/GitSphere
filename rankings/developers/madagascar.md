@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>829</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>829</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MG.json">JSON</a>
 
 </div>
 
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Angellatoky"><img src="https://avatars.githubusercontent.com/u/181120440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angellatoky"><b>Harilanto Angella</b></a><br><sub>&#64;Angellatoky</sub></td>
-<td align="right"><b>850</b></td>
+<td align="right"><b>858</b></td>
 <td align="right">7</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/DavFilsDev"><img src="https://avatars.githubusercontent.com/u/167893149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavFilsDev"><b>F. Miharisoa David Fils RATIANDRAIBE</b></a><br><sub>&#64;DavFilsDev</sub></td>
-<td align="right"><b>619</b></td>
+<td align="right"><b>616</b></td>
 <td align="right">107</td>
 <td><sub>Antananarivo Madagascar</sub></td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/judicaelandria"><img src="https://avatars.githubusercontent.com/u/46365844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judicaelandria"><b>Judicael</b></a><br><sub>&#64;judicaelandria</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">107</td>
+<td align="right">108</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>

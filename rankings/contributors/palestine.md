@@ -134,21 +134,21 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/sondosaabed"><img src="https://avatars.githubusercontent.com/u/65151701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sondosaabed"><b>Sondos Ahmad Aabed</b></a><br><sub>&#64;sondosaabed · 823 followers</sub></td>
+<td><a href="https://github.com/Bamieh"><img src="https://avatars.githubusercontent.com/u/6191849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bamieh"><b>Ahmad Bamieh</b></a><br><sub>&#64;Bamieh · 152 followers</sub></td>
+<td align="right"><b>274</b></td>
+<td align="right">30</td>
+<td align="right">56</td>
+<td align="right">165</td>
+<td align="right">21</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/sondosaabed"><img src="https://avatars.githubusercontent.com/u/65151701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sondosaabed"><b>Sondos Ahmad Aabed</b></a><br><sub>&#64;sondosaabed · 815 followers</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">259</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/Bamieh"><img src="https://avatars.githubusercontent.com/u/6191849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bamieh"><b>Ahmad Bamieh</b></a><br><sub>&#64;Bamieh · 152 followers</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">31</td>
-<td align="right">52</td>
-<td align="right">162</td>
-<td align="right">21</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/heba-mustafa59"><img src="https://avatars.githubusercontent.com/u/163648306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heba-mustafa59"><b>Heba Jalil ☆</b></a><br><sub>&#64;heba-mustafa59 · 643 followers</sub></td>
+<td><a href="https://github.com/heba-mustafa59"><img src="https://avatars.githubusercontent.com/u/163648306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heba-mustafa59"><b>Heba Jalil ☆</b></a><br><sub>&#64;heba-mustafa59 · 635 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">77</td>
 <td align="right">8</td>
@@ -956,7 +956,7 @@
 | 🥉 | [Mohammed Almusaddar](https://github.com/mhmdio) <sub>&#64;mhmdio</sub> | **71** | #8 |
 | 4 | [Eslam Rami Hassan Madhoun](https://github.com/eslammadhoun) <sub>&#64;eslammadhoun</sub> | **63** | #4 |
 | 5 | [Abdallah A. Zaqout](https://github.com/zaqoutabed) <sub>&#64;zaqoutabed</sub> | **57** | #20 |
-| 6 | [Ahmad Bamieh](https://github.com/Bamieh) <sub>&#64;Bamieh</sub> | **52** | #14 |
+| 6 | [Ahmad Bamieh](https://github.com/Bamieh) <sub>&#64;Bamieh</sub> | **56** | #13 |
 | 7 | [iza](https://github.com/izadoesdev) <sub>&#64;izadoesdev</sub> | **38** | #3 |
 | 8 | [Ibrahem Jamal Badawi](https://github.com/IbrahemJBadawi) <sub>&#64;IbrahemJBadawi</sub> | **36** | #18 |
 | 9 | [Meqdad Darwish](https://github.com/MeqdadDev) <sub>&#64;MeqdadDev</sub> | **35** | #27 |
@@ -969,7 +969,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ahmad Bamieh](https://github.com/Bamieh) <sub>&#64;Bamieh</sub> | **162** | #14 |
+| 🥇 | [Ahmad Bamieh](https://github.com/Bamieh) <sub>&#64;Bamieh</sub> | **165** | #13 |
 | 🥈 | [Mohammed Almusaddar](https://github.com/mhmdio) <sub>&#64;mhmdio</sub> | **33** | #8 |
 | 🥉 | [Mohammad Abohasan](https://github.com/Mohammad-Abohasan) <sub>&#64;Mohammad-Abohasan</sub> | **17** | #81 |
 | 4 | [Osama Qonaibe](https://github.com/Osama-Qonaibe) <sub>&#64;Osama-Qonaibe</sub> | **9** | #16 |
@@ -987,7 +987,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ahmad Bamieh](https://github.com/Bamieh) <sub>&#64;Bamieh</sub> | **21** | #14 |
+| 🥇 | [Ahmad Bamieh](https://github.com/Bamieh) <sub>&#64;Bamieh</sub> | **21** | #13 |
 | 🥈 | [Muna Zeer](https://github.com/Muna-Zeer) <sub>&#64;Muna-Zeer</sub> | **14** | #43 |
 | 🥉 | [Osama Qonaibe](https://github.com/Osama-Qonaibe) <sub>&#64;Osama-Qonaibe</sub> | **11** | #16 |
 | 4 | [iza](https://github.com/izadoesdev) <sub>&#64;izadoesdev</sub> | **4** | #3 |

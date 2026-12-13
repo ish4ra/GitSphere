@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/liobrasil"><img src="https://avatars.githubusercontent.com/u/86023228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liobrasil"><b>Lionel LIMOL</b></a><br><sub>&#64;liobrasil · 74 followers</sub></td>
-<td align="right"><b>572</b></td>
-<td align="right">349</td>
-<td align="right">120</td>
-<td align="right">30</td>
-<td align="right">68</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/Sion971"><img src="https://avatars.githubusercontent.com/u/291319994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sion971"><b>Selbonne</b></a><br><sub>&#64;Sion971 · 1 followers</sub></td>
 <td align="right"><b>534</b></td>
 <td align="right">524</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/liobrasil"><img src="https://avatars.githubusercontent.com/u/86023228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liobrasil"><b>Lionel LIMOL</b></a><br><sub>&#64;liobrasil · 74 followers</sub></td>
+<td align="right"><b>522</b></td>
+<td align="right">311</td>
+<td align="right">112</td>
+<td align="right">29</td>
+<td align="right">66</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -134,19 +134,19 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Virguiles"><img src="https://avatars.githubusercontent.com/u/144740857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Virguiles"><b>Virgile</b></a><br><sub>&#64;Virguiles · 1 followers</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">115</td>
-<td align="right">1</td>
+<td><a href="https://github.com/sboli"><img src="https://avatars.githubusercontent.com/u/984240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sboli"><b>Bolivar Stephen</b></a><br><sub>&#64;sboli · 14 followers</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">117</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/sboli"><img src="https://avatars.githubusercontent.com/u/984240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sboli"><b>Bolivar Stephen</b></a><br><sub>&#64;sboli · 14 followers</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">112</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Virguiles"><img src="https://avatars.githubusercontent.com/u/144740857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Virguiles"><b>Virgile</b></a><br><sub>&#64;Virguiles · 1 followers</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">115</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -396,11 +396,11 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/BLVCK971"><img src="https://avatars.githubusercontent.com/u/40273232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BLVCK971"><b>Yoel Pépin</b></a><br><sub>&#64;BLVCK971 · 18 followers</sub></td>
-<td align="right"><b>14</b></td>
+<td align="right"><b>15</b></td>
 <td align="right">13</td>
 <td align="right">1</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/iamcryptoki"><img src="https://avatars.githubusercontent.com/u/22425397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamcryptoki"><b>Gael Gentil</b></a><br><sub>&#64;iamcryptoki · 142 followers</sub></td>
+<td><a href="https://github.com/iamcryptoki"><img src="https://avatars.githubusercontent.com/u/22425397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamcryptoki"><b>Gael Gentil</b></a><br><sub>&#64;iamcryptoki · 143 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -659,7 +659,7 @@
 | 🥈 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **493** | #2 |
 | 🥉 | [macojaune](https://github.com/macojaune) <sub>&#64;macojaune</sub> | **241** | #5 |
 | 4 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **237** | #8 |
-| 5 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **120** | #6 |
+| 5 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **112** | #7 |
 | 6 | [Nobody](https://github.com/TearsOfCloud) <sub>&#64;TearsOfCloud</sub> | **81** | #11 |
 | 7 | [Sebastien Pincemail](https://github.com/sype) <sub>&#64;sype</sub> | **21** | #22 |
 | 8 | [FWICSS](https://github.com/FWICSS) <sub>&#64;FWICSS</sub> | **19** | #4 |
@@ -674,7 +674,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **531** | #1 |
-| 🥈 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **30** | #6 |
+| 🥈 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **29** | #7 |
 | 🥉 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **15** | #2 |
 | 4 | [Thomas Fontaine](https://github.com/totopsy) <sub>&#64;totopsy</sub> | **8** | #38 |
 | 5 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **1** | #8 |
@@ -688,7 +688,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **148** | #1 |
-| 🥈 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **68** | #6 |
+| 🥈 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **66** | #7 |
 | 🥉 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **48** | #2 |
 | 4 | [Julie Galendo](https://github.com/juliegalendo-cpu) <sub>&#64;juliegalendo-cpu</sub> | **7** | #39 |
 | 5 | [Sébastien Guyader](https://github.com/sguyader) <sub>&#64;sguyader</sub> | **5** | #36 |
@@ -696,7 +696,7 @@
 | 7 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **2** | #8 |
 | 8 | [Romain LAURENT](https://github.com/RomainLAU) <sub>&#64;RomainLAU</sub> | **2** | #21 |
 | 9 | [FWICSS](https://github.com/FWICSS) <sub>&#64;FWICSS</sub> | **1** | #4 |
-| 10 | [Selbonne](https://github.com/Sion971) <sub>&#64;Sion971</sub> | **1** | #7 |
+| 10 | [Selbonne](https://github.com/Sion971) <sub>&#64;Sion971</sub> | **1** | #6 |
 
 </details>
 

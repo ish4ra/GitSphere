@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../aruba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 96</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 156</sub> | <a href="../contributors/aruba.md">🔥<br><sub>Contributors</sub><br><sub>🟢 52</sub></a> |
+| <a href="../aruba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 96</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 156</sub> | <a href="../contributors/aruba.md">🔥<br><sub>Contributors</sub><br><sub>🟢 51</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;242 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;242 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AW.json">JSON</a>
 
 </div>
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>89</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>89</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JE.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/digitalbuddha"><img src="https://avatars.githubusercontent.com/u/4528092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitalbuddha"><b>Mike Nakhimovich</b></a><br><sub>&#64;digitalbuddha</sub></td>
 <td align="right"><b>792</b></td>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><sub>The dirty (jersey)</sub></td>
 </tr>
 <tr>

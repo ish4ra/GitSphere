@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>746</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>746</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ML.json">JSON</a>
 
 </div>
 
@@ -861,9 +861,9 @@
 | 227 | [Mamadou A Maiga](https://github.com/M2AML) <sub>&#64;M2AML</sub> | **1** | 27 | <sub>Mali, Bamako</sub> |
 | 228 | [Mamoutou Yalcouyé](https://github.com/MoutouBoys) <sub>&#64;MoutouBoys</sub> | **1** | 25 | <sub>Mali, Bamako, kalaban coura ACI</sub> |
 | 229 | [SKYPPER](https://github.com/skypper109) <sub>&#64;skypper109</sub> | **1** | 22 | <sub>Mali</sub> |
-| 230 | [Coulibaly](https://github.com/ckabah) <sub>&#64;ckabah</sub> | **1** | 19 | <sub>Mali</sub> |
-| 231 | [Noumouténè Traoré](https://github.com/Noum684) <sub>&#64;Noum684</sub> | **1** | 18 | <sub>Mali</sub> |
-| 232 | [Malet Sidibe](https://github.com/sidibemallet8-sudo) <sub>&#64;sidibemallet8-sudo</sub> | **1** | 18 | <sub>MALI</sub> |
+| 230 | [Malet Sidibe](https://github.com/sidibemallet8-sudo) <sub>&#64;sidibemallet8-sudo</sub> | **1** | 20 | <sub>MALI</sub> |
+| 231 | [Coulibaly](https://github.com/ckabah) <sub>&#64;ckabah</sub> | **1** | 19 | <sub>Mali</sub> |
+| 232 | [Noumouténè Traoré](https://github.com/Noum684) <sub>&#64;Noum684</sub> | **1** | 18 | <sub>Mali</sub> |
 | 233 | [Fatou Touré](https://github.com/phatwo) <sub>&#64;phatwo</sub> | **1** | 17 | <sub>Bamako, Mali</sub> |
 | 234 | [Maimouna T. Coulibaly](https://github.com/mymunah-07lmtc) <sub>&#64;mymunah-07lmtc</sub> | **1** | 16 | <sub>Bamako, Mali</sub> |
 | 235 | [Mr Robot](https://github.com/camara-eng) <sub>&#64;camara-eng</sub> | **1** | 14 | <sub>MALI</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>592</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>592</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
 
 </div>
 
@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/kozetchanny52-gif"><img src="https://avatars.githubusercontent.com/u/265514125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kozetchanny52-gif"><b>KOZE TCHANY</b></a><br><sub>&#64;kozetchanny52-gif</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">14</td>
+<td><sub>Burundi/Bujumbura</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/wivinnasri"><img src="https://avatars.githubusercontent.com/u/135437815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wivinnasri"><b>Wivin Nasri</b></a><br><sub>&#64;wivinnasri</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">3</td>
 <td><sub>Bujumbura,Burundi</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/kozetchanny52-gif"><img src="https://avatars.githubusercontent.com/u/265514125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kozetchanny52-gif"><b>KOZE TCHANY</b></a><br><sub>&#64;kozetchanny52-gif</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">13</td>
-<td><sub>Burundi/Bujumbura</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><a href="https://github.com/JubuNiyokoDev"><img src="https://avatars.githubusercontent.com/u/134217666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JubuNiyokoDev"><b>Jubu Niyoko Dev</b></a><br><sub>&#64;JubuNiyokoDev</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>

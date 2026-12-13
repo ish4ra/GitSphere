@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>539</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>539</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BW.json">JSON</a>
 
 </div>
 
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><a href="https://github.com/BakangMonei"><img src="https://avatars.githubusercontent.com/u/78691569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BakangMonei"><b>Monei Bakang</b></a><br><sub>&#64;BakangMonei</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">285</td>
+<td align="right">284</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>

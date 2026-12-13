@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/ktsaou"><img src="https://avatars.githubusercontent.com/u/2662304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ktsaou"><b>Costa Tsaousis</b></a><br><sub>&#64;ktsaou · 711 followers</sub></td>
+<td><a href="https://github.com/ktsaou"><img src="https://avatars.githubusercontent.com/u/2662304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ktsaou"><b>Costa Tsaousis</b></a><br><sub>&#64;ktsaou · 710 followers</sub></td>
 <td align="right"><b>5,626</b></td>
 <td align="right">4,820</td>
 <td align="right">611</td>
@@ -422,19 +422,19 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/foo123"><img src="https://avatars.githubusercontent.com/u/1263582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foo123"><b>Nikos M.</b></a><br><sub>&#64;foo123 · 163 followers</sub></td>
-<td align="right"><b>740</b></td>
-<td align="right">675</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/bergercookie"><img src="https://avatars.githubusercontent.com/u/5816719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bergercookie"><b>Nikos Koukis</b></a><br><sub>&#64;bergercookie · 134 followers</sub></td>
 <td align="right"><b>697</b></td>
 <td align="right">681</td>
 <td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/foo123"><img src="https://avatars.githubusercontent.com/u/1263582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foo123"><b>Nikos M.</b></a><br><sub>&#64;foo123 · 163 followers</sub></td>
+<td align="right"><b>696</b></td>
+<td align="right">632</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/petrostrak"><img src="https://avatars.githubusercontent.com/u/45797153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrostrak"><b>petrostrak</b></a><br><sub>&#64;petrostrak · 157 followers</sub></td>
+<td><a href="https://github.com/petrostrak"><img src="https://avatars.githubusercontent.com/u/45797153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrostrak"><b>petrostrak</b></a><br><sub>&#64;petrostrak · 153 followers</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">298</td>
 <td align="right">3</td>
@@ -792,8 +792,8 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/iani"><img src="https://avatars.githubusercontent.com/u/181956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iani"><b>Iannis Zannos</b></a><br><sub>&#64;iani · 172 followers</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">186</td>
+<td align="right"><b>192</b></td>
+<td align="right">180</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1056,7 +1056,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 173 of 1,217 discovered developers (1,044 awaiting measurement).
+- **Measured:** 173 of 1,220 discovered developers (1,047 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 149 in round 1.

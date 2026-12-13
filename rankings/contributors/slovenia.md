@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 963</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 119</sub> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 964</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 119</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/igorpecovnik"><img src="https://avatars.githubusercontent.com/u/6281704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorpecovnik"><b>Igor</b></a><br><sub>&#64;igorpecovnik · 934 followers</sub></td>
+<td><a href="https://github.com/igorpecovnik"><img src="https://avatars.githubusercontent.com/u/6281704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorpecovnik"><b>Igor</b></a><br><sub>&#64;igorpecovnik · 932 followers</sub></td>
 <td align="right"><b>8,396</b></td>
 <td align="right">4,486</td>
 <td align="right">2,103</td>
@@ -432,9 +432,9 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/dorkamotorka"><img src="https://avatars.githubusercontent.com/u/48418580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorkamotorka"><b>Teodor Janez Podobnik</b></a><br><sub>&#64;dorkamotorka · 249 followers</sub></td>
-<td align="right"><b>273</b></td>
-<td align="right">244</td>
-<td align="right">11</td>
+<td align="right"><b>270</b></td>
+<td align="right">243</td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
@@ -522,11 +522,11 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/matjaz"><img src="https://avatars.githubusercontent.com/u/10425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matjaz"><b>Matjaž Lipuš</b></a><br><sub>&#64;matjaz · 132 followers</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">111</td>
+<td align="right"><b>135</b></td>
+<td align="right">113</td>
 <td align="right">14</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -1016,7 +1016,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 963 discovered developers (807 awaiting measurement).
+- **Measured:** 156 of 964 discovered developers (808 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 220 in round 1.

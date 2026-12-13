@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>106</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;90k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>106</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;90k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LT.json">JSON</a>
 
 </div>
 
@@ -71,12 +71,12 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/simison"><img src="https://avatars.githubusercontent.com/u/87168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simison"><b>Mikael Korpela</b></a><br><sub>&#64;simison · 224 followers</sub></td>
-<td align="right"><b>2,656</b></td>
-<td align="right">1,654</td>
-<td align="right">430</td>
-<td align="right">548</td>
-<td align="right">20</td>
+<td><a href="https://github.com/simison"><img src="https://avatars.githubusercontent.com/u/87168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simison"><b>Mikael Korpela</b></a><br><sub>&#64;simison · 223 followers</sub></td>
+<td align="right"><b>2,794</b></td>
+<td align="right">1,746</td>
+<td align="right">455</td>
+<td align="right">565</td>
+<td align="right">23</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -179,21 +179,21 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/Almantask"><img src="https://avatars.githubusercontent.com/u/40486932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Almantask"><b>Kaisinel</b></a><br><sub>&#64;Almantask · 141 followers</sub></td>
+<td align="right"><b>1,376</b></td>
+<td align="right">1,169</td>
+<td align="right">93</td>
+<td align="right">20</td>
+<td align="right">56</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/ArnasDon"><img src="https://avatars.githubusercontent.com/u/61235555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnasDon"><b>Arnas Donauskas</b></a><br><sub>&#64;ArnasDon · 237 followers</sub></td>
 <td align="right"><b>1,340</b></td>
 <td align="right">884</td>
 <td align="right">376</td>
 <td align="right">35</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/Almantask"><img src="https://avatars.githubusercontent.com/u/40486932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Almantask"><b>Kaisinel</b></a><br><sub>&#64;Almantask · 141 followers</sub></td>
-<td align="right"><b>1,279</b></td>
-<td align="right">1,076</td>
-<td align="right">93</td>
-<td align="right">20</td>
-<td align="right">56</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -233,21 +233,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/TheNeovimmer"><img src="https://avatars.githubusercontent.com/u/163532480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheNeovimmer"><b>TheNeovimmer</b></a><br><sub>&#64;TheNeovimmer · 289 followers</sub></td>
-<td align="right"><b>676</b></td>
-<td align="right">570</td>
-<td align="right">13</td>
-<td align="right">3</td>
-<td align="right">14</td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/2m"><img src="https://avatars.githubusercontent.com/u/422086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2m"><b>Martynas Mickevičius</b></a><br><sub>&#64;2m · 182 followers</sub></td>
 <td align="right"><b>663</b></td>
 <td align="right">640</td>
 <td align="right">12</td>
 <td align="right">2</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/TheNeovimmer"><img src="https://avatars.githubusercontent.com/u/163532480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheNeovimmer"><b>TheNeovimmer</b></a><br><sub>&#64;TheNeovimmer · 287 followers</sub></td>
+<td align="right"><b>658</b></td>
+<td align="right">563</td>
+<td align="right">11</td>
+<td align="right">3</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -954,8 +954,8 @@
 | 🥈 | [Mangirdas Judeikis](https://github.com/mjudeikis) <sub>&#64;mjudeikis</sub> | **1,100** | #5 |
 | 🥉 | [Domas Bitvinskas](https://github.com/Nedomas) <sub>&#64;Nedomas</sub> | **988** | #2 |
 | 4 | [Tadas Sutkaitis](https://github.com/fitbeard) <sub>&#64;fitbeard</sub> | **595** | #8 |
-| 5 | [Mikael Korpela](https://github.com/simison) <sub>&#64;simison</sub> | **430** | #6 |
-| 6 | [Arnas Donauskas](https://github.com/ArnasDon) <sub>&#64;ArnasDon</sub> | **376** | #18 |
+| 5 | [Mikael Korpela](https://github.com/simison) <sub>&#64;simison</sub> | **455** | #6 |
+| 6 | [Arnas Donauskas](https://github.com/ArnasDon) <sub>&#64;ArnasDon</sub> | **376** | #19 |
 | 7 | [Donatas Abraitis](https://github.com/ton31337) <sub>&#64;ton31337</sub> | **275** | #12 |
 | 8 | [Roman Kelesidis](https://github.com/belomaxorka) <sub>&#64;belomaxorka</sub> | **252** | #15 |
 | 9 | [Ilia Averianov](https://github.com/savonarola) <sub>&#64;savonarola</sub> | **204** | #7 |
@@ -969,7 +969,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mangirdas Judeikis](https://github.com/mjudeikis) <sub>&#64;mjudeikis</sub> | **718** | #5 |
-| 🥈 | [Mikael Korpela](https://github.com/simison) <sub>&#64;simison</sub> | **548** | #6 |
+| 🥈 | [Mikael Korpela](https://github.com/simison) <sub>&#64;simison</sub> | **565** | #6 |
 | 🥉 | [Donatas Abraitis](https://github.com/ton31337) <sub>&#64;ton31337</sub> | **424** | #12 |
 | 4 | [Igor Savin](https://github.com/kibertoad) <sub>&#64;kibertoad</sub> | **340** | #1 |
 | 5 | [Keith Hall](https://github.com/keith-hall) <sub>&#64;keith-hall</sub> | **339** | #9 |
@@ -990,7 +990,7 @@
 | 🥈 | [Mangirdas Judeikis](https://github.com/mjudeikis) <sub>&#64;mjudeikis</sub> | **149** | #5 |
 | 🥉 | [M](https://github.com/blinkinglight) <sub>&#64;blinkinglight</sub> | **86** | #4 |
 | 4 | [Antoni Silvestrovič](https://github.com/bring-shrubbery) <sub>&#64;bring-shrubbery</sub> | **72** | #11 |
-| 5 | [Kaisinel](https://github.com/Almantask) <sub>&#64;Almantask</sub> | **56** | #19 |
+| 5 | [Kaisinel](https://github.com/Almantask) <sub>&#64;Almantask</sub> | **56** | #18 |
 | 6 | [Dmitrij Koniajev](https://github.com/dimchansky) <sub>&#64;dimchansky</sub> | **56** | #20 |
 | 7 | [deniz](https://github.com/deniz-blue) <sub>&#64;deniz-blue</sub> | **44** | #10 |
 | 8 | [Tomas Norkūnas](https://github.com/norkunas) <sub>&#64;norkunas</sub> | **43** | #35 |

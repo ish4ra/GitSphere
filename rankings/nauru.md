@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 14</sub> | <a href="./developers/nauru.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/nauru.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 13</sub> | <a href="./developers/nauru.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/nauru.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>14</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NR.json">JSON</a>
-
-> **Not yet re-verified.** 10 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NR.json">JSON</a>
 
 </div>
 
@@ -68,7 +66,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/bonifacyfirefly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bonifacyfirefly/bonifacyfirefly"><b>bonifacyfirefly/bonifacyfirefly</b></a></td>
+<td><img src="https://github.com/bonifacyfirefly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bonifacyfirefly/bonifacyfirefly"><b>bonifacyfirefly/bonifacyfirefly</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -89,34 +87,27 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/poxmetologdwarf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poxmetologdwarf/poxmetologdwarf"><b>poxmetologdwarf/poxmetologdwarf</b></a></td>
+<td><img src="https://github.com/poxmetologdwarf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poxmetologdwarf/poxmetologdwarf"><b>poxmetologdwarf/poxmetologdwarf</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/rabbitwolfder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rabbitwolfder/rabbitwolfder"><b>rabbitwolfder/rabbitwolfder</b></a></td>
+<td><img src="https://github.com/rabbitwolfder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rabbitwolfder/rabbitwolfder"><b>rabbitwolfder/rabbitwolfder</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/rejectX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rejectX/rejectX"><b>rejectX/rejectX</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><img src="https://github.com/SatiaLee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SatiaLee/Soundness"><b>SatiaLee/Soundness</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><img src="https://github.com/therealsocke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therealsocke/power-assert"><b>therealsocke/power-assert</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -128,15 +119,15 @@
 ## 🧩 By language
 
 <details>
-<summary><b>5 languages</b> — led by No language detected (8 repositories)</summary>
+<summary><b>5 languages</b> — led by No language detected (7 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 8 | ████████ | 0 | #5 <a href="https://github.com/01LuckyStrike10/overtone">01LuckyStrike10/overtone</a> |
-| HTML | 3 | ███ | 4 | #2 <a href="https://github.com/nauru-jp/nauru">nauru-jp/nauru</a> |
-| Shell | 1 | █ | 11 | #1 <a href="https://github.com/Melonbwead/lucky-zsh-theme">Melonbwead/lucky-zsh-theme</a> |
-| Rust | 1 | █ | 1 | #4 <a href="https://github.com/nutsi/rust-mysql">nutsi/rust-mysql</a> |
-| CSS | 1 | █ | 0 | #9 <a href="https://github.com/ktpnn/re">ktpnn/re</a> |
+| No language detected | 7 | ████████ | 0 | #5 <a href="https://github.com/01LuckyStrike10/overtone">01LuckyStrike10/overtone</a> |
+| HTML | 3 | ███▍ | 4 | #2 <a href="https://github.com/nauru-jp/nauru">nauru-jp/nauru</a> |
+| Shell | 1 | █▏ | 11 | #1 <a href="https://github.com/Melonbwead/lucky-zsh-theme">Melonbwead/lucky-zsh-theme</a> |
+| Rust | 1 | █▏ | 1 | #4 <a href="https://github.com/nutsi/rust-mysql">nutsi/rust-mysql</a> |
+| CSS | 1 | █▏ | 0 | #9 <a href="https://github.com/ktpnn/re">ktpnn/re</a> |
 
 </details>
 
@@ -145,8 +136,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 14 attributed candidates are tracked.
-- 10 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 13 attributed candidates are tracked.
 - 16 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

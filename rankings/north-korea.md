@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KP.json">JSON</a>
 
-> **Not yet re-verified.** 8 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -670,7 +668,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/hermoniuscapensis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hermoniuscapensis/BANDERSNATCH"><b>hermoniuscapensis/BANDERSNATCH</b></a></td>
+<td><img src="https://github.com/hermoniuscapensis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hermoniuscapensis/BANDERSNATCH"><b>hermoniuscapensis/BANDERSNATCH</b></a><br><sub>A Jack the Ripper mystery game based on Bandersnatch with multiple endings/storylines. The programmer wants to die.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -691,21 +689,21 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/vsyakoedlyavw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vsyakoedlyavw/lightsout"><b>vsyakoedlyavw/lightsout</b></a></td>
+<td><img src="https://github.com/vsyakoedlyavw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vsyakoedlyavw/lightsout"><b>vsyakoedlyavw/lightsout</b></a><br><sub>LO Solver</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/0w3nKn1ght.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0w3nKn1ght/Owen"><b>0w3nKn1ght/Owen</b></a></td>
+<td><img src="https://github.com/0w3nKn1ght.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0w3nKn1ght/Owen"><b>0w3nKn1ght/Owen</b></a><br><sub>test repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/1017x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1017x/iris"><b>1017x/iris</b></a></td>
+<td><img src="https://github.com/1017x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1017x/iris"><b>1017x/iris</b></a><br><sub>Idk when ima start working on this shit but its gonna be a unblocked games site</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -770,7 +768,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 144 attributed candidates are tracked.
-- 8 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

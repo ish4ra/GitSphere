@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>413</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>413</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BS.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/brandanpratt"><img src="https://avatars.githubusercontent.com/u/64559404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandanpratt"><b>Brandan Pratt</b></a><br><sub>&#64;brandanpratt</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">28</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
@@ -936,12 +936,12 @@
 | 294 | [Joel William Wilson](https://github.com/242willy) <sub>&#64;242willy</sub> | **0** | 7 | <sub>NASSAU, THE BAHAMAS</sub> |
 | 295 | [sweetcheeksbourne](https://github.com/sweetcheeksbourne) <sub>&#64;sweetcheeksbourne</sub> | **0** | 6 | <sub>Bahamas (BS)</sub> |
 | 296 | [Matthew Strachan](https://github.com/BrilliantDeveloper) <sub>&#64;BrilliantDeveloper</sub> | **0** | 5 | <sub>Nassau, Bahamas</sub> |
-| 297 | [murazorejykbtanke](https://github.com/murazorejykbtanke) <sub>&#64;murazorejykbtanke</sub> | **0** | 4 | <sub>Bahamas (BS)</sub> |
-| 298 | [leo](https://github.com/vmmie) <sub>&#64;vmmie</sub> | **0** | 4 | <sub>Cat Island</sub> |
-| 299 | [GOLD](https://github.com/CoinbaseGOLD) <sub>&#64;CoinbaseGOLD</sub> | **0** | 3 | <sub>Bahamas</sub> |
-| 300 | [AJ](https://github.com/NoLimit242) <sub>&#64;NoLimit242</sub> | **0** | 3 | <sub>The Bahamas</sub> |
-| 301 | [Geno Knowles](https://github.com/SKGeronimo) <sub>&#64;SKGeronimo</sub> | **0** | 3 | <sub>Bahamas</sub> |
-| 302 | [Kevin Wright](https://github.com/stijnsingh594) <sub>&#64;stijnsingh594</sub> | **0** | 3 | <sub>Vieja Bahamas</sub> |
+| 297 | [Kevin Wright](https://github.com/stijnsingh594) <sub>&#64;stijnsingh594</sub> | **0** | 5 | <sub>Vieja Bahamas</sub> |
+| 298 | [murazorejykbtanke](https://github.com/murazorejykbtanke) <sub>&#64;murazorejykbtanke</sub> | **0** | 4 | <sub>Bahamas (BS)</sub> |
+| 299 | [leo](https://github.com/vmmie) <sub>&#64;vmmie</sub> | **0** | 4 | <sub>Cat Island</sub> |
+| 300 | [GOLD](https://github.com/CoinbaseGOLD) <sub>&#64;CoinbaseGOLD</sub> | **0** | 3 | <sub>Bahamas</sub> |
+| 301 | [AJ](https://github.com/NoLimit242) <sub>&#64;NoLimit242</sub> | **0** | 3 | <sub>The Bahamas</sub> |
+| 302 | [Geno Knowles](https://github.com/SKGeronimo) <sub>&#64;SKGeronimo</sub> | **0** | 3 | <sub>Bahamas</sub> |
 | 303 | [Geemo](https://github.com/AIR-RE10) <sub>&#64;AIR-RE10</sub> | **0** | 2 | <sub>Bahamas</sub> |
 | 304 | [akeem](https://github.com/akeemrolle) <sub>&#64;akeemrolle</sub> | **0** | 2 | <sub>Bahamas</sub> |
 | 305 | [Cheng&#95;FANG](https://github.com/AmoyNo9) <sub>&#64;AmoyNo9</sub> | **0** | 2 | <sub>King and George Streets, Nassau…</sub> |

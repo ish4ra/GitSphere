@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jan-jao"><img src="https://avatars.githubusercontent.com/u/18229355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jan-jao"><b>Jan Jao</b></a><br><sub>&#64;jan-jao · 43 followers</sub></td>
-<td align="right"><b>1,400</b></td>
-<td align="right">1,191</td>
-<td align="right">204</td>
+<td align="right"><b>1,632</b></td>
+<td align="right">1,398</td>
+<td align="right">228</td>
 <td align="right">0</td>
-<td align="right">4</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -144,9 +144,9 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/JarnKet"><img src="https://avatars.githubusercontent.com/u/100824073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JarnKet"><b>Ketsadaphone BOUTPANYDA</b></a><br><sub>&#64;JarnKet · 14 followers</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">125</td>
-<td align="right">20</td>
+<td align="right"><b>171</b></td>
+<td align="right">129</td>
+<td align="right">26</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/esticrayon"><img src="https://avatars.githubusercontent.com/u/179394853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esticrayon"><b>. 𝒚𝟑𝒐𝒉𝒘𝒂𝟕 ๑</b></a><br><sub>&#64;esticrayon · 611 followers</sub></td>
+<td><a href="https://github.com/esticrayon"><img src="https://avatars.githubusercontent.com/u/179394853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esticrayon"><b>. 𝒚𝟑𝒐𝒉𝒘𝒂𝟕 ๑</b></a><br><sub>&#64;esticrayon · 609 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">30</td>
 <td align="right">0</td>
@@ -962,12 +962,12 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **204** | #2 |
+| 🥇 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **228** | #2 |
 | 🥈 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **46** | #5 |
 | 🥉 | [Vongsi](https://github.com/Vongsi) <sub>&#64;Vongsi</sub> | **46** | #15 |
-| 4 | [Lohn Xongmixay](https://github.com/lohnxongmixay) <sub>&#64;lohnxongmixay</sub> | **24** | #35 |
-| 5 | [Thanongsine Chanthakham](https://github.com/Tedev555) <sub>&#64;Tedev555</sub> | **23** | #20 |
-| 6 | [Ketsadaphone BOUTPANYDA](https://github.com/JarnKet) <sub>&#64;JarnKet</sub> | **20** | #14 |
+| 4 | [Ketsadaphone BOUTPANYDA](https://github.com/JarnKet) <sub>&#64;JarnKet</sub> | **26** | #14 |
+| 5 | [Lohn Xongmixay](https://github.com/lohnxongmixay) <sub>&#64;lohnxongmixay</sub> | **24** | #35 |
+| 6 | [Thanongsine Chanthakham](https://github.com/Tedev555) <sub>&#64;Tedev555</sub> | **23** | #20 |
 | 7 | [Bobby Sills](https://github.com/bobby-sills) <sub>&#64;bobby-sills</sub> | **19** | #3 |
 | 8 | [BarlusCuda](https://github.com/barluscuda) <sub>&#64;barluscuda</sub> | **15** | #10 |
 | 9 | [KYE](https://github.com/SouksavathPMS) <sub>&#64;SouksavathPMS</sub> | **14** | #25 |
@@ -996,7 +996,7 @@
 | 🥇 | [KYE](https://github.com/SouksavathPMS) <sub>&#64;SouksavathPMS</sub> | **47** | #25 |
 | 🥈 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **10** | #51 |
 | 🥉 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **8** | #5 |
-| 4 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **4** | #2 |
+| 4 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **5** | #2 |
 | 5 | [BarlusCuda](https://github.com/barluscuda) <sub>&#64;barluscuda</sub> | **3** | #10 |
 | 6 | [Jalana Vongxay](https://github.com/jvongxay0308) <sub>&#64;jvongxay0308</sub> | **2** | #70 |
 | 7 | [平胖kiki](https://github.com/1x000) <sub>&#64;1x000</sub> | **2** | #75 |

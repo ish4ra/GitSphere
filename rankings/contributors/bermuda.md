@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ThomasBatistaidk"><img src="https://avatars.githubusercontent.com/u/260696448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThomasBatistaidk"><b>Thomas</b></a><br><sub>&#64;ThomasBatistaidk · 8 followers</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">125</td>
+<td align="right"><b>157</b></td>
+<td align="right">127</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/404name"><img src="https://avatars.githubusercontent.com/u/56631419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/404name"><b>404name</b></a><br><sub>&#64;404name · 193 followers</sub></td>
+<td><a href="https://github.com/404name"><img src="https://avatars.githubusercontent.com/u/56631419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/404name"><b>404name</b></a><br><sub>&#64;404name · 192 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">45</td>
 <td align="right">5</td>
@@ -252,8 +252,8 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/wuwenrufeng"><img src="https://avatars.githubusercontent.com/u/45844514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wuwenrufeng"><b>wuwenrufeng</b></a><br><sub>&#64;wuwenrufeng · 9 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">46</td>
+<td align="right"><b>58</b></td>
+<td align="right">47</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -404,18 +404,18 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/bugcowboy"><img src="https://avatars.githubusercontent.com/u/127704372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bugcowboy"><b>Tobias Kessler</b></a><br><sub>&#64;bugcowboy · 1 followers</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">0</td>
+<td><a href="https://github.com/laze-onnelly"><img src="https://avatars.githubusercontent.com/u/247497876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laze-onnelly"><b>laze-onnelly</b></a><br><sub>&#64;laze-onnelly · 1 followers</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/laze-onnelly"><img src="https://avatars.githubusercontent.com/u/247497876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laze-onnelly"><b>laze-onnelly</b></a><br><sub>&#64;laze-onnelly · 1 followers</sub></td>
+<td><a href="https://github.com/bugcowboy"><img src="https://avatars.githubusercontent.com/u/127704372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bugcowboy"><b>Tobias Kessler</b></a><br><sub>&#64;bugcowboy · 1 followers</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">7</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

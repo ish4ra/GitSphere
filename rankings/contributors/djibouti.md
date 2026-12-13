@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DJ.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/djama77"><img src="https://avatars.githubusercontent.com/u/218698209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djama77"><b>Djama Ali Houssein</b></a><br><sub>&#64;djama77 · 4 followers</sub></td>
-<td align="right"><b>423</b></td>
-<td align="right">321</td>
-<td align="right">85</td>
+<td align="right"><b>612</b></td>
+<td align="right">493</td>
+<td align="right">98</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/zeynabhabib"><img src="https://avatars.githubusercontent.com/u/124172575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeynabhabib"><b>Zeinab Habib Hassan</b></a><br><sub>&#64;zeynabhabib · 11 followers</sub></td>
+<td><a href="https://github.com/zeynabhabib"><img src="https://avatars.githubusercontent.com/u/124172575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeynabhabib"><b>Zeinab Habib Hassan</b></a><br><sub>&#64;zeynabhabib · 10 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -745,7 +745,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Djama Ali Houssein](https://github.com/djama77) <sub>&#64;djama77</sub> | **85** | #1 |
+| 🥇 | [Djama Ali Houssein](https://github.com/djama77) <sub>&#64;djama77</sub> | **98** | #1 |
 | 🥈 | [Amadou Bah](https://github.com/Ama-dou) <sub>&#64;Ama-dou</sub> | **37** | #23 |
 | 🥉 | [Naeemali](https://github.com/Naeemalis) <sub>&#64;Naeemalis</sub> | **25** | #2 |
 | 4 | [YACIN YOUSSOUF](https://github.com/YACIN-DEV-100) <sub>&#64;YACIN-DEV-100</sub> | **22** | #24 |

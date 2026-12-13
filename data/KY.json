@@ -5,7 +5,7 @@
 "country": {"code":"KY","name":"Cayman Islands","slug":"cayman-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":10,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":145,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":22,"terms":67,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":10,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":144,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":22,"terms":67,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5Njc2NzIwNg==","name":"web","nameWithOwner":"gitcoinco/web","url":"https://github.com/gitcoinco/web","description":"Grow Open Source","stars":1822,"forks":771,"primaryLanguage":"JavaScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-07-10T10:53:45Z","pushedAt":"2024-08-09T22:35:57Z","archived":false,"owner":{"login":"gitcoinco","name":"Gitcoin","type":"Organization","url":"https://github.com/gitcoinco","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOSVFaHw","name":"deeptide","nameWithOwner":"paean-ai/deeptide","url":"https://github.com/paean-ai/deeptide","description":"Built by DeepSeek, for DeepSeek — a Swift-native macOS coding agent","stars":1112,"forks":142,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-05-05T16:40:06Z","pushedAt":"2026-08-22T08:56:10Z","archived":false,"owner":{"login":"paean-ai","name":"Paean","type":"Organization","url":"https://github.com/paean-ai","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzOTA3MzQwMzE=","name":"XRC721-SMART-CONTRACT","nameWithOwner":"XDCFoundation/XRC721-SMART-CONTRACT","url":"https://github.com/XDCFoundation/XRC721-SMART-CONTRACT","description":"Non-fungible token implementation for XDC Hybrid Blockchains .","stars":10,"forks":4,"primaryLanguage":"Solidity","license":{"spdxId":"MIT"},"createdAt":"2021-07-29T13:31:53Z","pushedAt":"2023-01-09T16:37:13Z","archived":false,"owner":{"login":"XDCFoundation","name":"XDC Foundation","type":"Organization","url":"https://github.com/XDCFoundation","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOQ_KT-A","name":"agy-retry","nameWithOwner":"paean-ai/agy-retry","url":"https://github.com/paean-ai/agy-retry","description":null,"stars":10,"forks":2,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-01-22T16:53:40Z","pushedAt":"2026-02-10T14:46:17Z","archived":false,"owner":{"login":"paean-ai","name":"Paean","type":"Organization","url":"https://github.com/paean-ai","location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "0cb7d3cae2f1700b",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "fef80f6ac7de3060",
+"updatedAt": "2026-12-13T22:43:05.912Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-13T22:43:05.912Z"
 }

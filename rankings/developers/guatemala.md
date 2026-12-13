@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>861</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>861</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GT.json">JSON</a>
 
 </div>
 
@@ -101,16 +101,16 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/XaviAlvarado18"><img src="https://avatars.githubusercontent.com/u/77702824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XaviAlvarado18"><b>Javier Alvarado</b></a><br><sub>&#64;XaviAlvarado18</sub></td>
+<td><a href="https://github.com/ericknavarro"><img src="https://avatars.githubusercontent.com/u/20389251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericknavarro"><b>Erick Navarro</b></a><br><sub>&#64;ericknavarro</sub></td>
 <td align="right"><b>159</b></td>
-<td align="right">80</td>
+<td align="right">30</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/ericknavarro"><img src="https://avatars.githubusercontent.com/u/20389251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericknavarro"><b>Erick Navarro</b></a><br><sub>&#64;ericknavarro</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">30</td>
+<td><a href="https://github.com/XaviAlvarado18"><img src="https://avatars.githubusercontent.com/u/77702824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XaviAlvarado18"><b>Javier Alvarado</b></a><br><sub>&#64;XaviAlvarado18</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">80</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -122,23 +122,23 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Alvaro-SP"><img src="https://avatars.githubusercontent.com/u/82612644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alvaro-SP"><b>Alvaro Socop</b></a><br><sub>&#64;Alvaro-SP</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">89</td>
-<td><sub>Guatemala</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/luislopez-dev"><img src="https://avatars.githubusercontent.com/u/48783255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luislopez-dev"><b>Luis René López</b></a><br><sub>&#64;luislopez-dev</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">16</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/brandonT2002"><img src="https://avatars.githubusercontent.com/u/98117886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandonT2002"><b>Brandon Tejaxún</b></a><br><sub>&#64;brandonT2002</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">56</td>
+<td><sub>Guatemala</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/Alvaro-SP"><img src="https://avatars.githubusercontent.com/u/82612644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alvaro-SP"><b>Alvaro Socop</b></a><br><sub>&#64;Alvaro-SP</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">89</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>

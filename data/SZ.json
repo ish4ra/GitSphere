@@ -5,7 +5,7 @@
 "country": {"code":"SZ","name":"Eswatini","slug":"eswatini"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":19,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":22,"terms":36,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOMTzMDQ","name":"InventorySystem","nameWithOwner":"Njabulo240/InventorySystem","url":"https://github.com/Njabulo240/InventorySystem","description":"An advanced Inventory Management System for managing IT assets, providing features such as inventory tracking, user management, reports and analytics, asset ma…","stars":39,"forks":23,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2024-07-09T03:50:30Z","pushedAt":"2024-07-25T12:43:48Z","archived":false,"owner":{"login":"Njabulo240","name":"Njabulo Mamba","type":"User","url":"https://github.com/Njabulo240","location":"Eswatini, Manzini","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOJYwHXg","name":"crawler","nameWithOwner":"crypto-jobs-fyi/crawler","url":"https://github.com/crypto-jobs-fyi/crawler","description":"The idea is to collect existing jobs directly from Web3 companies and aggregate them for future use and analysis","stars":8,"forks":3,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2023-04-19T10:18:36Z","pushedAt":"2026-12-12T23:03:26Z","archived":false,"owner":{"login":"crypto-jobs-fyi","name":"crypto-jobs","type":"Organization","url":"https://github.com/crypto-jobs-fyi","location":"Swaziland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOMVxj3Q","name":"Football-Analytics","nameWithOwner":"Bayabonga/Football-Analytics","url":"https://github.com/Bayabonga/Football-Analytics","description":null,"stars":0,"forks":0,"primaryLanguage":"Jupyter Notebook","license":null,"createdAt":"2024-07-13T08:26:37Z","pushedAt":"2026-05-21T10:26:35Z","archived":false,"owner":{"login":"Bayabonga","name":"Bayabonga Nhlabatsi","type":"User","url":"https://github.com/Bayabonga","location":"Eswatini","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOQ32GTA","name":"farm-planner","nameWithOwner":"Bheki12/farm-planner","url":"https://github.com/Bheki12/farm-planner","description":"Terminal-based Farm Planner with login, audit, and reports","stars":0,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-01-11T17:47:39Z","pushedAt":"2026-01-11T17:58:14Z","archived":false,"owner":{"login":"Bheki12","name":"Bhekisisa Dlamini","type":"User","url":"https://github.com/Bheki12","location":"Eswatini","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "85dfb888ac0a8cf9",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "fa74be1f19c55ef4",
+"updatedAt": "2026-12-13T22:43:05.912Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-13T22:43:05.912Z"
 }

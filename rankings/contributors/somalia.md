@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/rihhanna"><img src="https://avatars.githubusercontent.com/u/135016746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rihhanna"><b>Rehana Hassan Muhumed</b></a><br><sub>&#64;rihhanna · 667 followers</sub></td>
+<td><a href="https://github.com/rihhanna"><img src="https://avatars.githubusercontent.com/u/135016746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rihhanna"><b>Rehana Hassan Muhumed</b></a><br><sub>&#64;rihhanna · 670 followers</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">256</td>
 <td align="right">30</td>
@@ -278,9 +278,9 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/engabdullah-2024"><img src="https://avatars.githubusercontent.com/u/173546517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engabdullah-2024"><b>Abdullah Ali</b></a><br><sub>&#64;engabdullah-2024 · 136 followers</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">92</td>
+<td><a href="https://github.com/engabdullah-2024"><img src="https://avatars.githubusercontent.com/u/173546517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engabdullah-2024"><b>Abdullah Ali</b></a><br><sub>&#64;engabdullah-2024 · 128 followers</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">101</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -485,7 +485,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/ENG-CJ"><img src="https://avatars.githubusercontent.com/u/77126546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ENG-CJ"><b>Abdulrahman</b></a><br><sub>&#64;ENG-CJ · 108 followers</sub></td>
+<td><a href="https://github.com/ENG-CJ"><img src="https://avatars.githubusercontent.com/u/77126546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ENG-CJ"><b>Abdulrahman</b></a><br><sub>&#64;ENG-CJ · 107 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">32</td>
 <td align="right">2</td>

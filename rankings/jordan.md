@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 872</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 98</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 873</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 97</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Swift &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JO.json">JSON</a>
 
 </div>
 
@@ -605,122 +605,122 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/nesreensada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nesreensada/Python-and-Django-Full-Stack-Web-Developer-Bootcamp"><b>nesreensada/Python-and-Django-Full-Stack-Web-Developer-Bootcamp</b></a><br><sub>Python and Django Full Stack Web Developer Bootcamp udemy course</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">49</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/AngularJSTwoFactorAuthentication"><b>tjoudeh/AngularJSTwoFactorAuthentication</b></a><br><sub>Tutorial shows how to enable Two Factor Authentication using AngularJS, ASP.NET Web API, and Google Authenticator</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">24</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
+<td><img src="https://github.com/RashadSaleh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RashadSaleh/vuex-basement"><b>RashadSaleh/vuex-basement</b></a><br><sub>Vuex state persistance and synchronization between tabs/windows.</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">4</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/samertall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samertall/AgriEmpower"><b>samertall/AgriEmpower</b></a><br><sub>A platform to educate female farmers in Rwanda to fight food insecurity and child malnutrition.</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
+<td><img src="https://github.com/yazd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazd/DKit"><b>yazd/DKit</b></a><br><sub>DKit is a package to aid developing D programs using Sublime Text 3.</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">23</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/orpc-shield"><b>omar-dulaimi/orpc-shield</b></a><br><sub>🛡 An oRPC tool to ease the creation of permission layer</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/malkouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malkouz/MKColorPicker"><b>malkouz/MKColorPicker</b></a><br><sub>ColorPicker is a fantastic color picker 🎨 written in Swift. Developers can use our color picker as is or they can cust…</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">24</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/malkouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malkouz/SwiftTransition"><b>malkouz/SwiftTransition</b></a><br><sub>Beautiful transition animation like bubbles.</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">5</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Natshah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Natshah/bootstrap-print"><b>Natshah/bootstrap-print</b></a><br><sub>To manage print media for Twitter Bootstrap v3.</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">23</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-yup-generator"><b>omar-dulaimi/prisma-yup-generator</b></a><br><sub>Prisma 2+ generator to emit Yup schemas from your Prisma schema</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/hussc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hussc/DimensionsPickerView"><b>hussc/DimensionsPickerView</b></a></td>
 <td align="right"><b>53</b></td>
 <td align="right">7</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/IbraheemTuffaha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IbraheemTuffaha/python-fastapi-template"><b>IbraheemTuffaha/python-fastapi-template</b></a><br><sub>A template for a Python FastAPI service with uv &amp; Devcontainer</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mohaidr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohaidr/lps-tool"><b>mohaidr/lps-tool</b></a><br><sub>Load Performance Stress Testing Tool</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-trpc-shield-generator"><b>omar-dulaimi/prisma-trpc-shield-generator</b></a><br><sub>Prisma +2 generator to emit a tRPC shield from your Prisma schema</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/TasksTracker.ContainerApps"><b>tjoudeh/TasksTracker.ContainerApps</b></a><br><sub>Sample repository to cover Azure Container Apps and Dapr Integration. Detailed tutorial can be found on the link below</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">25</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/muayyad-alsadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muayyad-alsadi/containerized-xorg-spice"><b>muayyad-alsadi/containerized-xorg-spice</b></a><br><sub>containerized remote xorg using spice, can be accessed using included html5 client</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">8</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/zAbuQasem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zAbuQasem/MyNotes"><b>zAbuQasem/MyNotes</b></a><br><sub>My notes from courses,books ..etc</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">5</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/MohammadShehadeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohammadShehadeh/hirael"><b>MohammadShehadeh/hirael</b></a><br><sub>A collection of shadcn/ui components, blocks and page templates for building modern, fast and beautiful websites. Built…</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/json-to-prisma-schema-convertor"><b>omar-dulaimi/json-to-prisma-schema-convertor</b></a><br><sub>Converts a Json schema to a Prisma schema</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">4</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-joi-generator"><b>omar-dulaimi/prisma-joi-generator</b></a><br><sub>Prisma 2+ generator to emit Joi schemas from your Prisma schema</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">8</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,9 +733,9 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Swift | 17 | ████████ | 4.4k | #5 <a href="https://github.com/Ahmadalsofi/SOTabBar">Ahmadalsofi/SOTabBar</a> |
-| Python | 15 | ███████ | 2.0k | #22 <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k">tamerthamoqa/facenet-pytorch-glint360k</a> |
-| TypeScript | 14 | ██████▋ | 3.4k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
-| JavaScript | 10 | ████▊ | 1.8k | #8 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
+| Python | 17 | ████████ | 2.1k | #22 <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k">tamerthamoqa/facenet-pytorch-glint360k</a> |
+| TypeScript | 11 | █████▏ | 3.3k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
+| JavaScript | 11 | █████▏ | 1.8k | #8 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
 | C# | 9 | ████▎ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
 | No language detected | 7 | ███▎ | 968 | #15 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
 | Java | 5 | ██▍ | 1.4k | #13 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
@@ -760,8 +760,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 45 stars; 150 attributed candidates are tracked.
-- 138 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 49 stars; 150 attributed candidates are tracked.
+- 135 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

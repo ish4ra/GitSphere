@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>68</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;MoonScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MS.json">JSON</a>
 
-> **Not yet re-verified.** 38 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -166,14 +164,14 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/synlog"><b>Belkworks/synlog</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/synlog"><b>Belkworks/synlog</b></a> <sub>archived</sub><br><sub>A visual logger for Synapse V3</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/bucket"><b>Belkworks/bucket</b></a></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/bucket"><b>Belkworks/bucket</b></a><br><sub>A leaky bucket class for Roblox</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
@@ -194,7 +192,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/SpicePayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpicePayne/set08801"><b>SpicePayne/set08801</b></a></td>
+<td><img src="https://github.com/SpicePayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpicePayne/set08801"><b>SpicePayne/set08801</b></a><br><sub>BSc Computing - Web Technologies Course</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>HTML</td>
@@ -208,42 +206,42 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/builder"><b>Belkworks/builder</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/builder"><b>Belkworks/builder</b></a> <sub>archived</sub><br><sub>a table builder in MoonScript</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/chain"><b>Belkworks/chain</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/chain"><b>Belkworks/chain</b></a> <sub>archived</sub><br><sub>A middleware runner in MoonScript</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/chalk"><b>Belkworks/chalk</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/chalk"><b>Belkworks/chalk</b></a> <sub>archived</sub><br><sub>Terminal styling in MoonScript</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/chance"><b>Belkworks/chance</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/chance"><b>Belkworks/chance</b></a> <sub>archived</sub><br><sub>A port of Chance.js in MoonScript</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/charm-utils"><b>Belkworks/charm-utils</b></a></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/charm-utils"><b>Belkworks/charm-utils</b></a><br><sub>A collection of useful helpers for Charm</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/clerk"><b>Belkworks/clerk</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/clerk"><b>Belkworks/clerk</b></a> <sub>archived</sub><br><sub>Throttled DataStore queue</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -257,161 +255,161 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/couchdb"><b>Belkworks/couchdb</b></a></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/couchdb"><b>Belkworks/couchdb</b></a><br><sub>CouchDB client for Roblox</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/day"><b>Belkworks/day</b></a></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/day"><b>Belkworks/day</b></a><br><sub>Immutable date library for rbxts</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/envo"><b>Belkworks/envo</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/envo"><b>Belkworks/envo</b></a> <sub>archived</sub><br><sub>Secure environment variables for Synapse</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/flags"><b>Belkworks/flags</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/flags"><b>Belkworks/flags</b></a> <sub>archived</sub><br><sub>A flag setter in MoonScript</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/flamework-template"><b>Belkworks/flamework-template</b></a></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/flamework-template"><b>Belkworks/flamework-template</b></a><br><sub>Opinionated template for Flamework</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/flat"><b>Belkworks/flat</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/flat"><b>Belkworks/flat</b></a> <sub>archived</sub><br><sub>A simple Lua flatfile</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/flipt-roblox"><b>Belkworks/flipt-roblox</b></a></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/flipt-roblox"><b>Belkworks/flipt-roblox</b></a><br><sub>Flipt client for Roblox</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Luau</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/gate"><b>Belkworks/gate</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/gate"><b>Belkworks/gate</b></a> <sub>archived</sub><br><sub>An event handler in MoonScript</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/lambda"><b>Belkworks/lambda</b></a></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/lambda"><b>Belkworks/lambda</b></a><br><sub>A command console for Roblox</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/logfile"><b>Belkworks/logfile</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/logfile"><b>Belkworks/logfile</b></a> <sub>archived</sub><br><sub>A simple logger written in MoonScript</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/machine"><b>Belkworks/machine</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/machine"><b>Belkworks/machine</b></a> <sub>archived</sub><br><sub>A state machine in MoonScript</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/maybe"><b>Belkworks/maybe</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/maybe"><b>Belkworks/maybe</b></a> <sub>archived</sub><br><sub>a wrapper for values that may not exist</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/mono"><b>Belkworks/mono</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/mono"><b>Belkworks/mono</b></a> <sub>archived</sub><br><sub>A text table builder in MoonScript</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/ms"><b>Belkworks/ms</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/ms"><b>Belkworks/ms</b></a> <sub>archived</sub><br><sub>A simple duration parser in MoonScript</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/nest"><b>Belkworks/nest</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/nest"><b>Belkworks/nest</b></a> <sub>archived</sub><br><sub>An event emitter in MoonScript.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/promise-queue"><b>Belkworks/promise-queue</b></a></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/promise-queue"><b>Belkworks/promise-queue</b></a><br><sub>Promise queue for rbxts</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/quick2"><b>Belkworks/quick2</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/quick2"><b>Belkworks/quick2</b></a> <sub>archived</sub><br><sub>Functional programming utilities</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/record-keeper"><b>Belkworks/record-keeper</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/record-keeper"><b>Belkworks/record-keeper</b></a> <sub>archived</sub><br><sub>DataStore wrapper for rbxts</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/result"><b>Belkworks/result</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/result"><b>Belkworks/result</b></a> <sub>archived</sub><br><sub>a one-time setter in MoonScript</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/show"><b>Belkworks/show</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/show"><b>Belkworks/show</b></a> <sub>archived</sub><br><sub>A visual debug library for Synapse</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/sieve"><b>Belkworks/sieve</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/sieve"><b>Belkworks/sieve</b></a> <sub>archived</sub><br><sub>A searching utility in MoonScript.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/stringy"><b>Belkworks/stringy</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/stringy"><b>Belkworks/stringy</b></a> <sub>archived</sub><br><sub>A pretty printer for Synapse</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/synlog-sink"><b>Belkworks/synlog-sink</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/synlog-sink"><b>Belkworks/synlog-sink</b></a> <sub>archived</sub><br><sub>A log sink for Synlog</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -439,7 +437,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/crd-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crd-project/qs-simple-landing-no-backend"><b>crd-project/qs-simple-landing-no-backend</b></a></td>
+<td><img src="https://github.com/crd-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crd-project/qs-simple-landing-no-backend"><b>crd-project/qs-simple-landing-no-backend</b></a><br><sub>Webpack HMR + Pug + SASS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -531,7 +529,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 68 attributed candidates are tracked.
-- 38 entries were carried over from the previous dataset and are pending revalidation.
 - 17 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 28 Nov 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

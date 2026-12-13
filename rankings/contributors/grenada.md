@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/rubenlagus"><img src="https://avatars.githubusercontent.com/u/2874352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubenlagus"><b>Ruben Bermudez</b></a><br><sub>&#64;rubenlagus · 668 followers</sub></td>
+<td><a href="https://github.com/rubenlagus"><img src="https://avatars.githubusercontent.com/u/2874352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubenlagus"><b>Ruben Bermudez</b></a><br><sub>&#64;rubenlagus · 669 followers</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">58</td>
 <td align="right">22</td>

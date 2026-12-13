@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>112</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>112</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LR.json">JSON</a>
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jdaltonll02"><img src="https://avatars.githubusercontent.com/u/234013161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdaltonll02"><b>John Dalton Gibson</b></a><br><sub>&#64;jdaltonll02 · 1 followers</sub></td>
-<td align="right"><b>847</b></td>
-<td align="right">697</td>
+<td align="right"><b>909</b></td>
+<td align="right">773</td>
 <td align="right">107</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -125,19 +125,19 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/AlexUG0104"><img src="https://avatars.githubusercontent.com/u/186003917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexUG0104"><b>Alexander Umaña</b></a><br><sub>&#64;AlexUG0104 · 1 followers</sub></td>
-<td align="right"><b>271</b></td>
-<td align="right">231</td>
-<td align="right">7</td>
+<td><a href="https://github.com/prince14-D"><img src="https://avatars.githubusercontent.com/u/69342525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prince14-D"><b>Dr. Prince W Dahn Jr</b></a><br><sub>&#64;prince14-D · 3 followers</sub></td>
+<td align="right"><b>272</b></td>
+<td align="right">218</td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/prince14-D"><img src="https://avatars.githubusercontent.com/u/69342525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prince14-D"><b>Dr. Prince W Dahn Jr</b></a><br><sub>&#64;prince14-D · 3 followers</sub></td>
-<td align="right"><b>269</b></td>
-<td align="right">215</td>
-<td align="right">6</td>
+<td><a href="https://github.com/AlexUG0104"><img src="https://avatars.githubusercontent.com/u/186003917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexUG0104"><b>Alexander Umaña</b></a><br><sub>&#64;AlexUG0104 · 1 followers</sub></td>
+<td align="right"><b>271</b></td>
+<td align="right">231</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -197,9 +197,9 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/Deviskalo"><img src="https://avatars.githubusercontent.com/u/99690368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deviskalo"><b>Dev Iskalo</b></a><br><sub>&#64;Deviskalo · 19 followers</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">201</td>
+<td><a href="https://github.com/Deviskalo"><img src="https://avatars.githubusercontent.com/u/99690368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deviskalo"><b>Dev Iskalo</b></a><br><sub>&#64;Deviskalo · 18 followers</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">192</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -458,19 +458,19 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/seaniaborbor"><img src="https://avatars.githubusercontent.com/u/111107480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seaniaborbor"><b>Tarnue Pythagoras Borbor</b></a><br><sub>&#64;seaniaborbor · 7 followers</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">42</td>
-<td align="right">0</td>
+<td><a href="https://github.com/stanleytmmenbahjr-gif"><img src="https://avatars.githubusercontent.com/u/233772670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stanleytmmenbahjr-gif"><b>Stanley T M Menbah Jr</b></a><br><sub>&#64;stanleytmmenbahjr-gif · 6 followers</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">41</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/stanleytmmenbahjr-gif"><img src="https://avatars.githubusercontent.com/u/233772670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stanleytmmenbahjr-gif"><b>Stanley T M Menbah Jr</b></a><br><sub>&#64;stanleytmmenbahjr-gif · 6 followers</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">41</td>
-<td align="right">2</td>
+<td><a href="https://github.com/seaniaborbor"><img src="https://avatars.githubusercontent.com/u/111107480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seaniaborbor"><b>Tarnue Pythagoras Borbor</b></a><br><sub>&#64;seaniaborbor · 7 followers</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">39</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -549,7 +549,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/JamesKolleh"><img src="https://avatars.githubusercontent.com/u/18312264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamesKolleh"><b>James Kolleh</b></a><br><sub>&#64;JamesKolleh · 0 followers</sub></td>
-<td align="right"><b>38</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">27</td>
 <td align="right">0</td>
 <td align="right">0</td>

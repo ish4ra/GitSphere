@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>645</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>645</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BA.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/marjanovicbrane"><img src="https://avatars.githubusercontent.com/u/61464267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marjanovicbrane"><b>Brane Marjanovic</b></a><br><sub>&#64;marjanovicbrane</sub></td>
-<td align="right"><b>973</b></td>
+<td align="right"><b>970</b></td>
 <td align="right">17</td>
 <td><sub>Banja Luka, Serb Republic</sub></td>
 </tr>
@@ -633,23 +633,23 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/kimamovic21"><img src="https://avatars.githubusercontent.com/u/79793398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimamovic21"><b>Kerim Imamović</b></a><br><sub>&#64;kimamovic21</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">206</td>
-<td><sub>Bosnia and Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/merima98"><img src="https://avatars.githubusercontent.com/u/55186271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/merima98"><b>Merima Aličić</b></a><br><sub>&#64;merima98</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">58</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/emchooo"><img src="https://avatars.githubusercontent.com/u/6212652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emchooo"><b>Emir Softić</b></a><br><sub>&#64;emchooo</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">13</td>
+<td><sub>Bosnia and Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/kimamovic21"><img src="https://avatars.githubusercontent.com/u/79793398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimamovic21"><b>Kerim Imamović</b></a><br><sub>&#64;kimamovic21</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">206</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>

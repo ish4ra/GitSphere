@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 549</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 96</sub> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 552</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 96</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;71k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;72k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KZ.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/kmmbvnr"><img src="https://avatars.githubusercontent.com/u/282529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmmbvnr"><b>Mikhail Podgurskiy</b></a><br><sub>&#64;kmmbvnr · 263 followers</sub></td>
-<td align="right"><b>5,429</b></td>
-<td align="right">4,839</td>
-<td align="right">154</td>
+<td align="right"><b>6,564</b></td>
+<td align="right">5,244</td>
+<td align="right">512</td>
 <td align="right">0</td>
-<td align="right">424</td>
+<td align="right">793</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -440,21 +440,21 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/bobur554396"><img src="https://avatars.githubusercontent.com/u/8087549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobur554396"><b>Bobur</b></a><br><sub>&#64;bobur554396 · 263 followers</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">97</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/proffix4"><img src="https://avatars.githubusercontent.com/u/27403545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/proffix4"><b>Talipov S.N.</b></a><br><sub>&#64;proffix4 · 77 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">97</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/bobur554396"><img src="https://avatars.githubusercontent.com/u/8087549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobur554396"><b>Bobur</b></a><br><sub>&#64;bobur554396 · 262 followers</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">95</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -530,21 +530,21 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/ZhymabekRoman"><img src="https://avatars.githubusercontent.com/u/61125068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZhymabekRoman"><b>Zhymabek Roman</b></a><br><sub>&#64;ZhymabekRoman · 408 followers</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">32</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/Kirill8805"><img src="https://avatars.githubusercontent.com/u/126455983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kirill8805"><b>WebStudioPvl</b></a><br><sub>&#64;Kirill8805 · 107 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">37</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/ZhymabekRoman"><img src="https://avatars.githubusercontent.com/u/61125068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZhymabekRoman"><b>Zhymabek Roman</b></a><br><sub>&#64;ZhymabekRoman · 408 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">30</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/temirlanZH"><img src="https://avatars.githubusercontent.com/u/86709653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temirlanZH"><b>tima?!</b></a><br><sub>&#64;temirlanZH · 102 followers</sub></td>
+<td><a href="https://github.com/temirlanZH"><img src="https://avatars.githubusercontent.com/u/86709653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temirlanZH"><b>tima?!</b></a><br><sub>&#64;temirlanZH · 101 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -900,11 +900,11 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Danil Silantyev](https://github.com/rldyourmnd) <sub>&#64;rldyourmnd</sub> | **3,206** | #1 |
 | 🥈 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **917** | #3 |
-| 🥉 | [Anuar Ustayev (aka Anu)](https://github.com/anuveyatsu) <sub>&#64;anuveyatsu</sub> | **486** | #8 |
-| 4 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **446** | #7 |
-| 5 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **359** | #9 |
-| 6 | [Konstantin Skobeltsyn](https://github.com/Skobeltsyn) <sub>&#64;Skobeltsyn</sub> | **213** | #12 |
-| 7 | [Mikhail Podgurskiy](https://github.com/kmmbvnr) <sub>&#64;kmmbvnr</sub> | **154** | #2 |
+| 🥉 | [Mikhail Podgurskiy](https://github.com/kmmbvnr) <sub>&#64;kmmbvnr</sub> | **512** | #2 |
+| 4 | [Anuar Ustayev (aka Anu)](https://github.com/anuveyatsu) <sub>&#64;anuveyatsu</sub> | **486** | #8 |
+| 5 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **446** | #7 |
+| 6 | [Yevgeniy Zakharov](https://github.com/fnc12) <sub>&#64;fnc12</sub> | **359** | #9 |
+| 7 | [Konstantin Skobeltsyn](https://github.com/Skobeltsyn) <sub>&#64;Skobeltsyn</sub> | **213** | #12 |
 | 8 | [Alex Kuleshov](https://github.com/0xAX) <sub>&#64;0xAX</sub> | **149** | #13 |
 | 9 | [Nikita Tsukanov](https://github.com/kekekeks) <sub>&#64;kekekeks</sub> | **128** | #15 |
 | 10 | [hamondev](https://github.com/HmnDev-Tech) <sub>&#64;HmnDev-Tech</sub> | **83** | #14 |
@@ -935,7 +935,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Danil Silantyev](https://github.com/rldyourmnd) <sub>&#64;rldyourmnd</sub> | **1,216** | #1 |
-| 🥈 | [Mikhail Podgurskiy](https://github.com/kmmbvnr) <sub>&#64;kmmbvnr</sub> | **424** | #2 |
+| 🥈 | [Mikhail Podgurskiy](https://github.com/kmmbvnr) <sub>&#64;kmmbvnr</sub> | **793** | #2 |
 | 🥉 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **317** | #7 |
 | 4 | [PhysShell](https://github.com/PhysShell) <sub>&#64;PhysShell</sub> | **255** | #3 |
 | 5 | [Arman Jussupgaliyev](https://github.com/shinovon) <sub>&#64;shinovon</sub> | **63** | #6 |
@@ -951,7 +951,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 549 discovered developers (382 awaiting measurement).
+- **Measured:** 167 of 552 discovered developers (385 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 2.

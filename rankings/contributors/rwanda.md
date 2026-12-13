@@ -62,10 +62,10 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/ndizeyedavid"><img src="https://avatars.githubusercontent.com/u/126089767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndizeyedavid"><b>David Ndizeye</b></a><br><sub>&#64;ndizeyedavid · 164 followers</sub></td>
-<td align="right"><b>1,977</b></td>
-<td align="right">1,830</td>
-<td align="right">68</td>
+<td><a href="https://github.com/ndizeyedavid"><img src="https://avatars.githubusercontent.com/u/126089767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndizeyedavid"><b>David Ndizeye</b></a><br><sub>&#64;ndizeyedavid · 163 followers</sub></td>
+<td align="right"><b>2,000</b></td>
+<td align="right">1,855</td>
+<td align="right">66</td>
 <td align="right">28</td>
 <td align="right">5</td>
 </tr>
@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/codeWithEdison"><img src="https://avatars.githubusercontent.com/u/116379485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeWithEdison"><b>Edison UWIHANGANYE</b></a><br><sub>&#64;codeWithEdison · 1,011 followers</sub></td>
+<td><a href="https://github.com/codeWithEdison"><img src="https://avatars.githubusercontent.com/u/116379485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeWithEdison"><b>Edison UWIHANGANYE</b></a><br><sub>&#64;codeWithEdison · 1,008 followers</sub></td>
 <td align="right"><b>697</b></td>
 <td align="right">672</td>
 <td align="right">1</td>
@@ -225,7 +225,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/pacifiquem"><img src="https://avatars.githubusercontent.com/u/96472682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pacifiquem"><b>Murangwa Pacifique</b></a><br><sub>&#64;pacifiquem · 208 followers</sub></td>
-<td align="right"><b>571</b></td>
+<td align="right"><b>570</b></td>
 <td align="right">474</td>
 <td align="right">70</td>
 <td align="right">15</td>
@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/Nsoro-Allan"><img src="https://avatars.githubusercontent.com/u/135638821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nsoro-Allan"><b>Nsoro Allan</b></a><br><sub>&#64;Nsoro-Allan · 968 followers</sub></td>
+<td><a href="https://github.com/Nsoro-Allan"><img src="https://avatars.githubusercontent.com/u/135638821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nsoro-Allan"><b>Nsoro Allan</b></a><br><sub>&#64;Nsoro-Allan · 966 followers</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">204</td>
 <td align="right">0</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/ProgrammerDATCH"><img src="https://avatars.githubusercontent.com/u/128073754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProgrammerDATCH"><b>Mr. David</b></a><br><sub>&#64;ProgrammerDATCH · 890 followers</sub></td>
+<td><a href="https://github.com/ProgrammerDATCH"><img src="https://avatars.githubusercontent.com/u/128073754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProgrammerDATCH"><b>Mr. David</b></a><br><sub>&#64;ProgrammerDATCH · 889 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">69</td>
 <td align="right">6</td>

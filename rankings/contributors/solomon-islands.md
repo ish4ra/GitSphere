@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 53</sub></a> | <a href="../developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 95</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 25</sub> |
+| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 52</sub></a> | <a href="../developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 95</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 25</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Killcode-tech"><img src="https://avatars.githubusercontent.com/u/216891356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Killcode-tech"><b>Killcode&#95;DK</b></a><br><sub>&#64;Killcode-tech · 4 followers</sub></td>
+<td><a href="https://github.com/Killcode-tech"><img src="https://avatars.githubusercontent.com/u/216891356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Killcode-tech"><b>Killcode&#95;DK</b></a><br><sub>&#64;Killcode-tech · 3 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td align="right">0</td>

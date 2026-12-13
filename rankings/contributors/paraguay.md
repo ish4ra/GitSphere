@@ -126,9 +126,9 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/nemesiscodex"><img src="https://avatars.githubusercontent.com/u/3976562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nemesiscodex"><b>Julio Daniel Reyes</b></a><br><sub>&#64;nemesiscodex · 208 followers</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">377</td>
-<td align="right">8</td>
+<td align="right"><b>410</b></td>
+<td align="right">372</td>
+<td align="right">15</td>
 <td align="right">2</td>
 <td align="right">3</td>
 </tr>

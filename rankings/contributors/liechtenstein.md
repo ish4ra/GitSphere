@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
 
 </div>
 
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/masteradhoc"><img src="https://avatars.githubusercontent.com/u/6242098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masteradhoc"><b>Brian</b></a><br><sub>&#64;masteradhoc · 31 followers</sub></td>
+<td><a href="https://github.com/masteradhoc"><img src="https://avatars.githubusercontent.com/u/6242098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masteradhoc"><b>Brian</b></a><br><sub>&#64;masteradhoc · 30 followers</sub></td>
 <td align="right"><b>757</b></td>
 <td align="right">480</td>
 <td align="right">144</td>
@@ -269,15 +269,6 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/secures92"><img src="https://avatars.githubusercontent.com/u/5305542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/secures92"><b>Samuel Kranz</b></a><br><sub>&#64;secures92 · 9 followers</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">22</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/anonymouslyanonymous1"><img src="https://avatars.githubusercontent.com/u/99310000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonymouslyanonymous1"><b>Anonymously Anonymous</b></a><br><sub>&#64;anonymouslyanonymous1 · 15 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">40</td>
@@ -286,8 +277,17 @@
 <td align="right">1</td>
 </tr>
 <tr>
+<td align="right">29</td>
+<td><a href="https://github.com/secures92"><img src="https://avatars.githubusercontent.com/u/5305542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/secures92"><b>Samuel Kranz</b></a><br><sub>&#64;secures92 · 9 followers</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">30</td>
-<td><a href="https://github.com/ColinFrick"><img src="https://avatars.githubusercontent.com/u/5517677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ColinFrick"><b>Colin Frick</b></a><br><sub>&#64;ColinFrick · 21 followers</sub></td>
+<td><a href="https://github.com/ColinFrick"><img src="https://avatars.githubusercontent.com/u/5517677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ColinFrick"><b>Colin Frick</b></a><br><sub>&#64;ColinFrick · 20 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">17</td>
 <td align="right">12</td>

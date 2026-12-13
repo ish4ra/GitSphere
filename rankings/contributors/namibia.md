@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;27k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NA.json">JSON</a>
 
 </div>
 
@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mou-rush"><img src="https://avatars.githubusercontent.com/u/69241623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mou-rush"><b>Moureen</b></a><br><sub>&#64;mou-rush · 12 followers</sub></td>
-<td align="right"><b>407</b></td>
-<td align="right">363</td>
-<td align="right">37</td>
+<td align="right"><b>437</b></td>
+<td align="right">383</td>
+<td align="right">47</td>
 <td align="right">0</td>
 <td align="right">5</td>
 </tr>
@@ -683,15 +683,6 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/iam-matheus"><img src="https://avatars.githubusercontent.com/u/61382592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iam-matheus"><b>Matheus Mulundu</b></a><br><sub>&#64;iam-matheus · 9 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">18</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/RaoulBock"><img src="https://avatars.githubusercontent.com/u/52930905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaoulBock"><b>RAOUL BOCK</b></a><br><sub>&#64;RaoulBock · 14 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">20</td>
@@ -700,10 +691,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/nanocell"><img src="https://avatars.githubusercontent.com/u/519853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nanocell"><b>Van Aarde Krynauw</b></a><br><sub>&#64;nanocell · 11 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/iam-matheus"><img src="https://avatars.githubusercontent.com/u/61382592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iam-matheus"><b>Matheus Mulundu</b></a><br><sub>&#64;iam-matheus · 9 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -967,7 +967,7 @@
 | 4 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **96** | #5 |
 | 5 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **66** | #10 |
 | 6 | [Michael Sekhubede](https://github.com/sekhubede) <sub>&#64;sekhubede</sub> | **48** | #26 |
-| 7 | [Moureen](https://github.com/mou-rush) <sub>&#64;mou-rush</sub> | **37** | #8 |
+| 7 | [Moureen](https://github.com/mou-rush) <sub>&#64;mou-rush</sub> | **47** | #8 |
 | 8 | [Jason](https://github.com/yaasoniii) <sub>&#64;yaasoniii</sub> | **34** | #14 |
 | 9 | [Luke Cloete](https://github.com/LukeCloete) <sub>&#64;LukeCloete</sub> | **33** | #16 |
 | 10 | [alisonKYoung](https://github.com/alisonKYoung) <sub>&#64;alisonKYoung</sub> | **33** | #24 |

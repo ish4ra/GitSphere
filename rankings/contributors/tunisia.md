@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 764</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 124</sub> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 124</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -143,12 +143,12 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Loukious"><img src="https://avatars.githubusercontent.com/u/24696530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Loukious"><b>Loukious</b></a><br><sub>&#64;Loukious · 247 followers</sub></td>
-<td align="right"><b>1,002</b></td>
-<td align="right">830</td>
-<td align="right">89</td>
+<td><a href="https://github.com/Loukious"><img src="https://avatars.githubusercontent.com/u/24696530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Loukious"><b>Loukious</b></a><br><sub>&#64;Loukious · 248 followers</sub></td>
+<td align="right"><b>1,090</b></td>
+<td align="right">904</td>
+<td align="right">101</td>
 <td align="right">0</td>
-<td align="right">9</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -530,21 +530,21 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/TalelMejri"><img src="https://avatars.githubusercontent.com/u/96019025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TalelMejri"><b>Talel Mejri</b></a><br><sub>&#64;TalelMejri · 152 followers</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">108</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/omarabid"><img src="https://avatars.githubusercontent.com/u/909237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarabid"><b>Abid Omar</b></a><br><sub>&#64;omarabid · 175 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">103</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">3</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/TalelMejri"><img src="https://avatars.githubusercontent.com/u/96019025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TalelMejri"><b>Talel Mejri</b></a><br><sub>&#64;TalelMejri · 151 followers</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">90</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/jassercherif"><img src="https://avatars.githubusercontent.com/u/147918952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jassercherif"><b>jasser cherif</b></a><br><sub>&#64;jassercherif · 601 followers</sub></td>
+<td><a href="https://github.com/jassercherif"><img src="https://avatars.githubusercontent.com/u/147918952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jassercherif"><b>jasser cherif</b></a><br><sub>&#64;jassercherif · 609 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">46</td>
 <td align="right">4</td>
@@ -710,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/tekteku"><img src="https://avatars.githubusercontent.com/u/185788515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tekteku"><b>Taher Chabaane</b></a><br><sub>&#64;tekteku · 603 followers</sub></td>
+<td><a href="https://github.com/tekteku"><img src="https://avatars.githubusercontent.com/u/185788515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tekteku"><b>Taher Chabaane</b></a><br><sub>&#64;tekteku · 606 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">39</td>
 <td align="right">0</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/MohamedKhattat"><img src="https://avatars.githubusercontent.com/u/76012233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedKhattat"><b>Mohamed Habib Khattat - DarwinX</b></a><br><sub>&#64;MohamedKhattat · 680 followers</sub></td>
+<td><a href="https://github.com/MohamedKhattat"><img src="https://avatars.githubusercontent.com/u/76012233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedKhattat"><b>Mohamed Habib Khattat - DarwinX</b></a><br><sub>&#64;MohamedKhattat · 683 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">18</td>
 <td align="right">8</td>
@@ -854,7 +854,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/Oussama1403"><img src="https://avatars.githubusercontent.com/u/64992449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oussama1403"><b>Oussama Ben Sassi</b></a><br><sub>&#64;Oussama1403 · 994 followers</sub></td>
+<td><a href="https://github.com/Oussama1403"><img src="https://avatars.githubusercontent.com/u/64992449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oussama1403"><b>Oussama Ben Sassi</b></a><br><sub>&#64;Oussama1403 · 995 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">21</td>
 <td align="right">0</td>
@@ -977,7 +977,7 @@
 | 7 | [Aziz Becha](https://github.com/azizbecha) <sub>&#64;azizbecha</sub> | **143** | #20 |
 | 8 | [pebble](https://github.com/ignorant05) <sub>&#64;ignorant05</sub> | **117** | #21 |
 | 9 | [Mohammed Aziz Hammemi](https://github.com/AzyzHm) <sub>&#64;AzyzHm</sub> | **113** | #9 |
-| 10 | [Yosri Khiari](https://github.com/yosrikhiari) <sub>&#64;yosrikhiari</sub> | **94** | #12 |
+| 10 | [Loukious](https://github.com/Loukious) <sub>&#64;Loukious</sub> | **101** | #14 |
 
 </details>
 
@@ -1021,7 +1021,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 150 of 764 discovered developers (614 awaiting measurement).
+- **Measured:** 150 of 1,044 discovered developers (894 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

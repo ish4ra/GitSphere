@@ -563,164 +563,164 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/alcaeus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alcaeus/bootstrap-table-responsive"><b>alcaeus/bootstrap-table-responsive</b></a><br><sub>A responsive table based on twitter bootstrap</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">3</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/fz3hra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fz3hra/flutter_create_qr_code"><b>fz3hra/flutter&#95;create&#95;qr&#95;code</b></a><br><sub>This application allows a user to enter website url, email addressses or wifi passwords to generate QR codes to be shar…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/w1am.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w1am/Vending-Machine"><b>w1am/Vending-Machine</b></a><br><sub>Python and Tkinter GUI were used to create the whole project.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/raj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raj/imdb-dataset-importer"><b>raj/imdb-dataset-importer</b></a><br><sub>a simple go application that download imdb tsv files and import in postgresql</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/ishwon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ishwon/opensuse-tex-beamer-tpl"><b>ishwon/opensuse-tex-beamer-tpl</b></a><br><sub>A LaTeX beamer template for openSUSE</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/kervin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kervin/sublime-svn"><b>kervin/sublime-svn</b></a><br><sub>SVN support for sublime text</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/rrikesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rrikesh/Koken-Scroll-To-Top-Plugin"><b>rrikesh/Koken-Scroll-To-Top-Plugin</b></a><br><sub>A Koken plugin that adds a Scroll-To-Top button to your website.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Nayar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nayar/ipbxmanager"><b>Nayar/ipbxmanager</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/HassanSardar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HassanSardar/GBWhatsApp_Raw"><b>HassanSardar/GBWhatsApp&#95;Raw</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>Smali</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/puchka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puchka/BetaX-Community"><b>puchka/BetaX-Community</b></a><br><sub>This repository contains the scripts and the results we got when using way points to generate the path followed by buse…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Emmastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Emmastro/RSA-Factoring-Challenge"><b>Emmastro/RSA-Factoring-Challenge</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/rahul-thakoor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahul-thakoor/wamr-sys"><b>rahul-thakoor/wamr-sys</b></a><br><sub>Rust bindings to WebAssembly Micro Runtime(wamr)</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td>CMake</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/cbillowes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cbillowes/gatsby-remark-interactive-gifs"><b>cbillowes/gatsby-remark-interactive-gifs</b></a> <sub>archived</sub><br><sub>A Gatsby plugin to add interactive animated gifs to markdown files.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/sjdvda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sjdvda/myt-usage-checker"><b>sjdvda/myt-usage-checker</b></a> <sub>archived</sub><br><sub>my.t Usage Checker</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Abdurrahman-gurib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdurrahman-gurib/Secure-Access-Control"><b>Abdurrahman-gurib/Secure-Access-Control</b></a><br><sub>Final Year project 2023 (Capstone/Dissertation)Enhancing Modern Voting through Cybersecurity Monitoring</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/balzacLeGeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balzacLeGeek/telma-sms-ussd"><b>balzacLeGeek/telma-sms-ussd</b></a><br><sub>Send &amp; receive SMS / USSD from HTTP using Telma Madagascar, Modem (or Phone) and NodeJs to provide an flexible API (RES…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/saijun97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saijun97/erp"><b>saijun97/erp</b></a><br><sub>Multi-Cloud-based ERP System</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/EvilPyScripts-zipcracker"><b>thatstraw/EvilPyScripts-zipcracker</b></a><br><sub>A simple python script for cracking password protected zip files</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/tlcl"><b>thatstraw/tlcl</b></a><br><sub>The Linux Command Line</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/wkhayrattee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wkhayrattee/training-phpextensions"><b>wkhayrattee/training-phpextensions</b></a><br><sub>My learning experience with creating PHP Extensions, mentored by Sara Golemon</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ziyaadramdianee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ziyaadramdianee/ISO-IEC-27001-2022"><b>ziyaadramdianee/ISO-IEC-27001-2022</b></a><br><sub>Mapping ISO/IEC 27001:2022 Annex A controls into an actionable checklist for easier implementation, gap analysis, and a…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/danshilm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danshilm/MoBouzer"><b>danshilm/MoBouzer</b></a><br><sub>A cross-platform mobile app for navigating Mauritius via public transport</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/George7h.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/George7h/Module-1-capstone-project"><b>George7h/Module-1-capstone-project</b></a><br><sub>NPConnect is a website to connect people that are interested in the role-playing game: Dungeons and Dragons. This websi…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Matthieu-MG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matthieu-MG/Water-Simple-Gerstner-Waves-Simulation"><b>Matthieu-MG/Water-Simple-Gerstner-Waves-Simulation</b></a><br><sub>A simple wave simulation (No FFT) in C++ and OpenGL</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -744,18 +744,18 @@
 | TypeScript | 3 | █▏ | 40 | #57 <a href="https://github.com/MrSunshyne/mauritius-dataset-electricity">MrSunshyne/mauritius-dataset-electricity</a> |
 | C | 3 | █▏ | 36 | #65 <a href="https://github.com/Chatur27/Eureka-Kernel-Exynos7885-Q-R">Chatur27/Eureka-Kernel-Exynos7885-Q-R</a> |
 | Dart | 2 | ▊ | 41 | #46 <a href="https://github.com/MaskyS/daily_steps">MaskyS/daily&#95;steps</a> |
-| C++ | 2 | ▊ | 20 | #72 <a href="https://github.com/rahul-thakoor/rgbSliderfiles">rahul-thakoor/rgbSliderfiles</a> |
+| CSS | 2 | ▊ | 18 | #78 <a href="https://github.com/alcaeus/bootstrap-table-responsive">alcaeus/bootstrap-table-responsive</a> |
 | Swift | 1 | ▍ | 356 | #5 <a href="https://github.com/SwiftArchitect/TGPControls">SwiftArchitect/TGPControls</a> |
 | Jupyter Notebook | 1 | ▍ | 231 | #14 <a href="https://github.com/yuvraj108c/4k-video-upscaler-colab">yuvraj108c/4k-video-upscaler-colab</a> |
 | Vue | 1 | ▍ | 158 | #20 <a href="https://github.com/J3-Tech/Vue-Tree-Navigation">J3-Tech/Vue-Tree-Navigation</a> |
 | Visual Basic | 1 | ▍ | 51 | #38 <a href="https://github.com/arwinneil/albanian-virus">arwinneil/albanian-virus</a> |
 | Scala | 1 | ▍ | 22 | #53 <a href="https://github.com/krishnenc/akka-resque">krishnenc/akka-resque</a> |
 | Astro | 1 | ▍ | 14 | #69 <a href="https://github.com/houzyk/thephilosophicalcode">houzyk/thephilosophicalcode</a> |
-| TeX | 1 | ▍ | 10 | #81 <a href="https://github.com/ishwon/opensuse-tex-beamer-tpl">ishwon/opensuse-tex-beamer-tpl</a> |
-| Smali | 1 | ▍ | 9 | #85 <a href="https://github.com/HassanSardar/GBWhatsApp_Raw">HassanSardar/GBWhatsApp&#95;Raw</a> |
-| CMake | 1 | ▍ | 8 | #88 <a href="https://github.com/rahul-thakoor/wamr-sys">rahul-thakoor/wamr-sys</a> |
-| CSS | 1 | ▍ | 7 | #99 <a href="https://github.com/George7h/Module-1-capstone-project">George7h/Module-1-capstone-project</a> |
-| Java | 1 | ▍ | 7 | #93 <a href="https://github.com/saijun97/erp">saijun97/erp</a> |
+| C++ | 1 | ▍ | 13 | #72 <a href="https://github.com/rahul-thakoor/rgbSliderfiles">rahul-thakoor/rgbSliderfiles</a> |
+| TeX | 1 | ▍ | 10 | #82 <a href="https://github.com/ishwon/opensuse-tex-beamer-tpl">ishwon/opensuse-tex-beamer-tpl</a> |
+| Smali | 1 | ▍ | 9 | #86 <a href="https://github.com/HassanSardar/GBWhatsApp_Raw">HassanSardar/GBWhatsApp&#95;Raw</a> |
+| CMake | 1 | ▍ | 8 | #89 <a href="https://github.com/rahul-thakoor/wamr-sys">rahul-thakoor/wamr-sys</a> |
+| Java | 1 | ▍ | 7 | #94 <a href="https://github.com/saijun97/erp">saijun97/erp</a> |
 
 </details>
 
@@ -765,7 +765,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

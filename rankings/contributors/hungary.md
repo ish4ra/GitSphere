@@ -108,11 +108,11 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/mfazekas"><img src="https://avatars.githubusercontent.com/u/52435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfazekas"><b>Miklós Fazekas</b></a><br><sub>&#64;mfazekas · 167 followers</sub></td>
-<td align="right"><b>1,898</b></td>
+<td align="right"><b>1,871</b></td>
 <td align="right">983</td>
-<td align="right">694</td>
-<td align="right">157</td>
-<td align="right">44</td>
+<td align="right">679</td>
+<td align="right">146</td>
+<td align="right">43</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Aylur"><img src="https://avatars.githubusercontent.com/u/104676705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aylur"><b>Kristóf Demeter</b></a><br><sub>&#64;Aylur · 578 followers</sub></td>
+<td><a href="https://github.com/Aylur"><img src="https://avatars.githubusercontent.com/u/104676705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aylur"><b>Kristóf Demeter</b></a><br><sub>&#64;Aylur · 577 followers</sub></td>
 <td align="right"><b>733</b></td>
 <td align="right">713</td>
 <td align="right">3</td>
@@ -323,6 +323,15 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/oroszgy"><img src="https://avatars.githubusercontent.com/u/145334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oroszgy"><b>György Orosz</b></a><br><sub>&#64;oroszgy · 182 followers</sub></td>
+<td align="right"><b>674</b></td>
+<td align="right">508</td>
+<td align="right">9</td>
+<td align="right">2</td>
+<td align="right">141</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/zsmb13"><img src="https://avatars.githubusercontent.com/u/12054216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zsmb13"><b>Márton Braun</b></a><br><sub>&#64;zsmb13 · 1,032 followers</sub></td>
 <td align="right"><b>647</b></td>
 <td align="right">399</td>
@@ -331,7 +340,7 @@
 <td align="right">16</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/kvch"><img src="https://avatars.githubusercontent.com/u/3876218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kvch"><b>Noémi Ványi</b></a><br><sub>&#64;kvch · 150 followers</sub></td>
 <td align="right"><b>616</b></td>
 <td align="right">250</td>
@@ -340,7 +349,7 @@
 <td align="right">28</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/kissgyorgy"><img src="https://avatars.githubusercontent.com/u/244203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kissgyorgy"><b>György Kiss</b></a><br><sub>&#64;kissgyorgy · 139 followers</sub></td>
 <td align="right"><b>612</b></td>
 <td align="right">590</td>
@@ -349,22 +358,13 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/renatahodovan"><img src="https://avatars.githubusercontent.com/u/3356404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renatahodovan"><b>Renáta Hodován</b></a><br><sub>&#64;renatahodovan · 139 followers</sub></td>
 <td align="right"><b>598</b></td>
 <td align="right">390</td>
 <td align="right">83</td>
 <td align="right">60</td>
 <td align="right">62</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/oroszgy"><img src="https://avatars.githubusercontent.com/u/145334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oroszgy"><b>György Orosz</b></a><br><sub>&#64;oroszgy · 183 followers</sub></td>
-<td align="right"><b>587</b></td>
-<td align="right">449</td>
-<td align="right">8</td>
-<td align="right">2</td>
-<td align="right">116</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/morcibacsi"><img src="https://avatars.githubusercontent.com/u/6507173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morcibacsi"><b>Peter Pinter</b></a><br><sub>&#64;morcibacsi · 175 followers</sub></td>
+<td><a href="https://github.com/morcibacsi"><img src="https://avatars.githubusercontent.com/u/6507173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morcibacsi"><b>Peter Pinter</b></a><br><sub>&#64;morcibacsi · 176 followers</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">193</td>
 <td align="right">29</td>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/icebob"><img src="https://avatars.githubusercontent.com/u/306521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icebob"><b>Icebob</b></a><br><sub>&#64;icebob · 831 followers</sub></td>
+<td><a href="https://github.com/icebob"><img src="https://avatars.githubusercontent.com/u/306521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icebob"><b>Icebob</b></a><br><sub>&#64;icebob · 830 followers</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">189</td>
 <td align="right">11</td>
@@ -863,7 +863,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Csaba79-coder"><img src="https://avatars.githubusercontent.com/u/77699103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Csaba79-coder"><b>Csaba Vadász MSc</b></a><br><sub>&#64;Csaba79-coder · 775 followers</sub></td>
+<td><a href="https://github.com/Csaba79-coder"><img src="https://avatars.githubusercontent.com/u/77699103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Csaba79-coder"><b>Csaba Vadász MSc</b></a><br><sub>&#64;Csaba79-coder · 771 followers</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">85</td>
 <td align="right">3</td>
@@ -1005,7 +1005,7 @@
 | 🥉 | [Dániel Buga](https://github.com/bugadani) <sub>&#64;bugadani</sub> | **1,285** | #6 |
 | 4 | [Anton Zinovyev](https://github.com/xobotyi) <sub>&#64;xobotyi</sub> | **990** | #3 |
 | 5 | [Márk Sági-Kazár](https://github.com/sagikazarmark) <sub>&#64;sagikazarmark</sub> | **787** | #2 |
-| 6 | [Miklós Fazekas](https://github.com/mfazekas) <sub>&#64;mfazekas</sub> | **694** | #10 |
+| 6 | [Miklós Fazekas](https://github.com/mfazekas) <sub>&#64;mfazekas</sub> | **679** | #10 |
 | 7 | [David Szabo-Stuban](https://github.com/ssdavidai) <sub>&#64;ssdavidai</sub> | **616** | #17 |
 | 8 | [Dávid Balatoni](https://github.com/balcsida) <sub>&#64;balcsida</sub> | **583** | #5 |
 | 9 | [Gergő Móricz](https://github.com/mogery) <sub>&#64;mogery</sub> | **526** | #20 |
@@ -1043,9 +1043,9 @@
 | 5 | [Daniel Vigovszky](https://github.com/vigoo) <sub>&#64;vigoo</sub> | **344** | #4 |
 | 6 | [David Szabo-Stuban](https://github.com/ssdavidai) <sub>&#64;ssdavidai</sub> | **201** | #17 |
 | 7 | [Dániel Buga](https://github.com/bugadani) <sub>&#64;bugadani</sub> | **161** | #6 |
-| 8 | [KissPeter](https://github.com/KissPeter) <sub>&#64;KissPeter</sub> | **128** | #31 |
-| 9 | [György Orosz](https://github.com/oroszgy) <sub>&#64;oroszgy</sub> | **116** | #38 |
-| 10 | [Renáta Hodován](https://github.com/renatahodovan) <sub>&#64;renatahodovan</sub> | **62** | #37 |
+| 8 | [György Orosz](https://github.com/oroszgy) <sub>&#64;oroszgy</sub> | **141** | #34 |
+| 9 | [KissPeter](https://github.com/KissPeter) <sub>&#64;KissPeter</sub> | **128** | #31 |
+| 10 | [Renáta Hodován](https://github.com/renatahodovan) <sub>&#64;renatahodovan</sub> | **62** | #38 |
 
 </details>
 
@@ -1053,7 +1053,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 1,207 discovered developers (1,037 awaiting measurement).
+- **Measured:** 170 of 1,208 discovered developers (1,038 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

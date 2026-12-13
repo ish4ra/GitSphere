@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/xbze3"><img src="https://avatars.githubusercontent.com/u/155508437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xbze3"><b>Ezra Minty</b></a><br><sub>&#64;xbze3 · 230 followers</sub></td>
+<td><a href="https://github.com/xbze3"><img src="https://avatars.githubusercontent.com/u/155508437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xbze3"><b>Ezra Minty</b></a><br><sub>&#64;xbze3 · 228 followers</sub></td>
 <td align="right"><b>472</b></td>
 <td align="right">457</td>
 <td align="right">3</td>
@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/adi-pr"><img src="https://avatars.githubusercontent.com/u/108494423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adi-pr"><b>Aditya (Ruben) Prasad</b></a><br><sub>&#64;adi-pr · 8 followers</sub></td>
-<td align="right"><b>272</b></td>
-<td align="right">245</td>
-<td align="right">14</td>
+<td align="right"><b>302</b></td>
+<td align="right">274</td>
+<td align="right">15</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
@@ -777,7 +777,7 @@
 | 🥉 | [Chavez Harris](https://github.com/codedbychavez) <sub>&#64;codedbychavez</sub> | **48** | #9 |
 | 4 | [Jason Barnwell](https://github.com/barnwell) <sub>&#64;barnwell</sub> | **36** | #7 |
 | 5 | [Chris Tulsi](https://github.com/christulsi) <sub>&#64;christulsi</sub> | **17** | #22 |
-| 6 | [Aditya (Ruben) Prasad](https://github.com/adi-pr) <sub>&#64;adi-pr</sub> | **14** | #8 |
+| 6 | [Aditya (Ruben) Prasad](https://github.com/adi-pr) <sub>&#64;adi-pr</sub> | **15** | #8 |
 | 7 | [Leandre Jack](https://github.com/leandrejack-afk) <sub>&#64;leandrejack-afk</sub> | **12** | #19 |
 | 8 | [Craig Sullivan](https://github.com/craig-sul) <sub>&#64;craig-sul</sub> | **12** | #21 |
 | 9 | [Ken Andrew Taylor](https://github.com/ktappdev) <sub>&#64;ktappdev</sub> | **10** | #1 |

@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ST.json">JSON</a>
 
-> **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -75,14 +73,14 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/bigdaddydobby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigdaddydobby/bigdaddydobby"><b>bigdaddydobby/bigdaddydobby</b></a></td>
+<td><img src="https://github.com/bigdaddydobby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigdaddydobby/bigdaddydobby"><b>bigdaddydobby/bigdaddydobby</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/danielneto81.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danielneto81/Tool-System"><b>danielneto81/Tool-System</b></a></td>
+<td><img src="https://github.com/danielneto81.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danielneto81/Tool-System"><b>danielneto81/Tool-System</b></a><br><sub>Help update phones &amp; Alls</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -96,7 +94,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/EuclidesPn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EuclidesPn/EuclidesPn"><b>EuclidesPn/EuclidesPn</b></a></td>
+<td><img src="https://github.com/EuclidesPn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EuclidesPn/EuclidesPn"><b>EuclidesPn/EuclidesPn</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -110,7 +108,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/JoaoNoel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoaoNoel/admin-tempalte"><b>JoaoNoel/admin-tempalte</b></a></td>
+<td><img src="https://github.com/JoaoNoel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoaoNoel/admin-tempalte"><b>JoaoNoel/admin-tempalte</b></a><br><sub>template for administration off project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -124,28 +122,28 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/kotvnaskefunmaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kotvnaskefunmaker/kotvnaskefunmaker"><b>kotvnaskefunmaker/kotvnaskefunmaker</b></a></td>
+<td><img src="https://github.com/kotvnaskefunmaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kotvnaskefunmaker/kotvnaskefunmaker"><b>kotvnaskefunmaker/kotvnaskefunmaker</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/linkolndanyamirny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkolndanyamirny/linkolndanyamirny"><b>linkolndanyamirny/linkolndanyamirny</b></a></td>
+<td><img src="https://github.com/linkolndanyamirny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkolndanyamirny/linkolndanyamirny"><b>linkolndanyamirny/linkolndanyamirny</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/pretpo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pretpo/RunJS"><b>pretpo/RunJS</b></a></td>
+<td><img src="https://github.com/pretpo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pretpo/RunJS"><b>pretpo/RunJS</b></a><br><sub>Run JavaScript instantly in your browser.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/thebestfragbetman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thebestfragbetman/thebestfragbetman"><b>thebestfragbetman/thebestfragbetman</b></a></td>
+<td><img src="https://github.com/thebestfragbetman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thebestfragbetman/thebestfragbetman"><b>thebestfragbetman/thebestfragbetman</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -176,9 +174,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 18 attributed candidates are tracked.
-- 11 entries were carried over from the previous dataset and are pending revalidation.
 - 20 multi-repository owners are queued for expansion.
-- **Location discovery:** term 24 of 33 in round 1.
+- **Location discovery:** term 27 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

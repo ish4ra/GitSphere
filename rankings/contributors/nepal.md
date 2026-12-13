@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/sanamhub"><img src="https://avatars.githubusercontent.com/u/31341013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanamhub"><b>Sanam Pakuwal</b></a><br><sub>&#64;sanamhub · 823 followers</sub></td>
+<td><a href="https://github.com/sanamhub"><img src="https://avatars.githubusercontent.com/u/31341013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanamhub"><b>Sanam Pakuwal</b></a><br><sub>&#64;sanamhub · 824 followers</sub></td>
 <td align="right"><b>3,501</b></td>
 <td align="right">2,818</td>
 <td align="right">620</td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/HeyIamMarasiniAmrit"><img src="https://avatars.githubusercontent.com/u/101445427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeyIamMarasiniAmrit"><b>Amrit Marasini</b></a><br><sub>&#64;HeyIamMarasiniAmrit · 838 followers</sub></td>
+<td><a href="https://github.com/HeyIamMarasiniAmrit"><img src="https://avatars.githubusercontent.com/u/101445427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeyIamMarasiniAmrit"><b>Amrit Marasini</b></a><br><sub>&#64;HeyIamMarasiniAmrit · 830 followers</sub></td>
 <td align="right"><b>747</b></td>
 <td align="right">715</td>
 <td align="right">0</td>
@@ -413,21 +413,21 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/siddhantbhattarai"><img src="https://avatars.githubusercontent.com/u/94698034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siddhantbhattarai"><b>Siddhant Bhattarai</b></a><br><sub>&#64;siddhantbhattarai · 155 followers</sub></td>
+<td align="right"><b>346</b></td>
+<td align="right">311</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/beesou777"><img src="https://avatars.githubusercontent.com/u/103716649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beesou777"><b>Bishwa Jung Shah</b></a><br><sub>&#64;beesou777 · 102 followers</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">263</td>
 <td align="right">53</td>
 <td align="right">1</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/siddhantbhattarai"><img src="https://avatars.githubusercontent.com/u/94698034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siddhantbhattarai"><b>Siddhant Bhattarai</b></a><br><sub>&#64;siddhantbhattarai · 156 followers</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">296</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -467,12 +467,12 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/regmicmahesh"><img src="https://avatars.githubusercontent.com/u/64764773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/regmicmahesh"><b>Mahesh C. Regmi</b></a><br><sub>&#64;regmicmahesh · 195 followers</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">141</td>
+<td><a href="https://github.com/regmicmahesh"><img src="https://avatars.githubusercontent.com/u/64764773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/regmicmahesh"><b>Mahesh C. Regmi</b></a><br><sub>&#64;regmicmahesh · 194 followers</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">127</td>
 <td align="right">61</td>
 <td align="right">43</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/SajanGhimire1"><img src="https://avatars.githubusercontent.com/u/122589374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SajanGhimire1"><b>Sajan Ghimire</b></a><br><sub>&#64;SajanGhimire1 · 749 followers</sub></td>
+<td><a href="https://github.com/SajanGhimire1"><img src="https://avatars.githubusercontent.com/u/122589374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SajanGhimire1"><b>Sajan Ghimire</b></a><br><sub>&#64;SajanGhimire1 · 748 followers</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">54</td>
 <td align="right">26</td>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/ritesh-chauhan0x1"><img src="https://avatars.githubusercontent.com/u/155845254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritesh-chauhan0x1"><b>Ritesh Chauhan</b></a><br><sub>&#64;ritesh-chauhan0x1 · 844 followers</sub></td>
+<td><a href="https://github.com/ritesh-chauhan0x1"><img src="https://avatars.githubusercontent.com/u/155845254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritesh-chauhan0x1"><b>Ritesh Chauhan</b></a><br><sub>&#64;ritesh-chauhan0x1 · 842 followers</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">74</td>
 <td align="right">0</td>
@@ -1043,7 +1043,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 161 of 1,095 discovered developers (934 awaiting measurement).
+- **Measured:** 161 of 1,097 discovered developers (936 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

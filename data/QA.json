@@ -5,7 +5,7 @@
 "country": {"code":"QA","name":"Qatar","slug":"qatar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":11,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":149,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":43,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":11,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":148,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":43,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDONNMPsA","name":"ShadowDumper","nameWithOwner":"Offensive-Panda/ShadowDumper","url":"https://github.com/Offensive-Panda/ShadowDumper","description":"Shadow Dumper is a powerful tool used to dump LSASS memory, often needed in penetration testing and red teaming. It uses multiple advanced techniques to dump m…","stars":596,"forks":90,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2024-11-10T15:26:28Z","pushedAt":"2025-05-22T10:20:38Z","archived":false,"owner":{"login":"Offensive-Panda","name":"Usman Sikander","type":"User","url":"https://github.com/Offensive-Panda","location":"Qatar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"R_kgDOMmACRQ","name":"ProcessInjectionTechniques","nameWithOwner":"Offensive-Panda/ProcessInjectionTechniques","url":"https://github.com/Offensive-Panda/ProcessInjectionTechniques","description":"This comprehensive process injection series is crafted for cybersecurity enthusiasts, researchers, and professionals who aim to stay at the forefront of the fi…","stars":477,"forks":86,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2024-08-20T17:24:23Z","pushedAt":"2026-06-10T19:56:25Z","archived":false,"owner":{"login":"Offensive-Panda","name":"Usman Sikander","type":"User","url":"https://github.com/Offensive-Panda","location":"Qatar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOSb0feg","name":"nanoresearch","nameWithOwner":"saadmsft/nanoresearch","url":"https://github.com/saadmsft/nanoresearch","description":"Tri-level co-evolving multi-agent research automation — a faithful re-implementation of arXiv:2605.10813 with a ChatGPT-style web UI.","stars":12,"forks":1,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-05-12T22:51:39Z","pushedAt":"2026-05-12T22:57:17Z","archived":false,"owner":{"login":"saadmsft","name":"Saad Mahmood","type":"User","url":"https://github.com/saadmsft","location":"Qatar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOG2CPPA","name":"nextjs-react-tailwindcss","nameWithOwner":"yhunlu/nextjs-react-tailwindcss","url":"https://github.com/yhunlu/nextjs-react-tailwindcss","description":"initial setup without typescript","stars":11,"forks":11,"primaryLanguage":"CSS","license":null,"createdAt":"2022-02-14T20:20:05Z","pushedAt":"2022-02-14T20:22:34Z","archived":false,"owner":{"login":"yhunlu","name":"YAHYA UNLU","type":"User","url":"https://github.com/yhunlu","location":"Qatar, Doha","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "e4beea170141c7c6",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "53043cff93b82055",
+"updatedAt": "2026-12-13T22:43:05.912Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-13T22:43:05.912Z"
 }

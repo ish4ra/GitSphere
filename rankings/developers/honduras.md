@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>777</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>777</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HN.json">JSON</a>
 
 </div>
 
@@ -1164,7 +1164,7 @@
 | 514 | [Hector A Herrera](https://github.com/profeharmando) <sub>&#64;profeharmando</sub> | **3** | 2 | <sub>Honduras</sub> |
 | 515 | [Camilo Henriquez](https://github.com/hnkatze) <sub>&#64;hnkatze</sub> | **2** | 108 | <sub>Honduras</sub> |
 | 516 | [Leonel Carvajal](https://github.com/leonel-carvajal) <sub>&#64;leonel-carvajal</sub> | **2** | 53 | <sub>Tegucigalpa,Honduras</sub> |
-| 517 | [Alberth Godoy](https://github.com/AlexVila0204) <sub>&#64;AlexVila0204</sub> | **2** | 51 | <sub>Honduras</sub> |
+| 517 | [Alberth Godoy](https://github.com/AlexVila0204) <sub>&#64;AlexVila0204</sub> | **2** | 50 | <sub>Honduras</sub> |
 | 518 | [Joshua Welchez](https://github.com/jshwelz) <sub>&#64;jshwelz</sub> | **2** | 50 | <sub>Honduras</sub> |
 | 519 | [Ariel Matute](https://github.com/RamonMatute2003) <sub>&#64;RamonMatute2003</sub> | **2** | 45 | <sub>San Pedro Sula/Honduras</sub> |
 | 520 | [John Jesús Orellana Salazar](https://github.com/johnCoor) <sub>&#64;johnCoor</sub> | **2** | 36 | <sub>Siguatepeque,Honduras</sub> |

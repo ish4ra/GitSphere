@@ -503,19 +503,19 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/saloum45"><img src="https://avatars.githubusercontent.com/u/64892800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saloum45"><b>Salem DEV</b></a><br><sub>&#64;saloum45 · 22 followers</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">98</td>
-<td align="right">0</td>
+<td><a href="https://github.com/khadetou"><img src="https://avatars.githubusercontent.com/u/67600641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadetou"><b>khadetou</b></a><br><sub>&#64;khadetou · 9 followers</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">66</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/khadetou"><img src="https://avatars.githubusercontent.com/u/67600641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadetou"><b>khadetou</b></a><br><sub>&#64;khadetou · 9 followers</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">63</td>
-<td align="right">3</td>
+<td><a href="https://github.com/saloum45"><img src="https://avatars.githubusercontent.com/u/64892800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saloum45"><b>Salem DEV</b></a><br><sub>&#64;saloum45 · 22 followers</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">98</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -809,18 +809,18 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/bmaxtar"><img src="https://avatars.githubusercontent.com/u/57157288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmaxtar"><b>Moctar Mamadou</b></a><br><sub>&#64;bmaxtar · 63 followers</sub></td>
+<td><a href="https://github.com/mouhamed1296"><img src="https://avatars.githubusercontent.com/u/60544454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouhamed1296"><b>Mamadou Sarr</b></a><br><sub>&#64;mouhamed1296 · 10 followers</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">22</td>
+<td align="right">14</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/mouhamed1296"><img src="https://avatars.githubusercontent.com/u/60544454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouhamed1296"><b>Mamadou Sarr</b></a><br><sub>&#64;mouhamed1296 · 10 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">14</td>
+<td><a href="https://github.com/bmaxtar"><img src="https://avatars.githubusercontent.com/u/57157288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmaxtar"><b>Moctar Mamadou</b></a><br><sub>&#64;bmaxtar · 63 followers</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">22</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
 
 </div>
 
@@ -90,11 +90,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/enriquephl"><img src="https://avatars.githubusercontent.com/u/70942788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enriquephl"><b>enriquephl</b></a><br><sub>&#64;enriquephl · 33 followers</sub></td>
-<td align="right"><b>1,836</b></td>
-<td align="right">1,166</td>
-<td align="right">552</td>
+<td align="right"><b>2,037</b></td>
+<td align="right">1,244</td>
+<td align="right">669</td>
 <td align="right">0</td>
-<td align="right">93</td>
+<td align="right">99</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -995,7 +995,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mörgæsis](https://github.com/morgaesis) <sub>&#64;morgaesis</sub> | **1,112** | #4 |
 | 🥈 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **941** | #6 |
-| 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **552** | #8 |
+| 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **669** | #8 |
 | 4 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **502** | #1 |
 | 5 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **241** | #5 |
 | 6 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **171** | #10 |
@@ -1032,7 +1032,7 @@
 | 🥇 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **471** | #9 |
 | 🥈 | [Tetstack](https://github.com/PicasoTheDeal) <sub>&#64;PicasoTheDeal</sub> | **215** | #2 |
 | 🥉 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **180** | #10 |
-| 4 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **93** | #8 |
+| 4 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **99** | #8 |
 | 5 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **76** | #6 |
 | 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **63** | #5 |
 | 7 | [Joel Cato](https://github.com/joelcato) <sub>&#64;joelcato</sub> | **62** | #58 |

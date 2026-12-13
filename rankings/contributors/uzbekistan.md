@@ -6,29 +6,29 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 758</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 118</sub> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 118</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;100k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UZ.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/CodesByUmar"><img src="https://avatars.githubusercontent.com/u/193395601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodesByUmar"><b>Muhammad Umar Asatillayev</b></a><br><sub>&#64;CodesByUmar · 160 followers</sub></td>
-<td align="right"><b>69,709</b></td>
-<td align="right">69,618</td>
+<td><a href="https://github.com/CodesByUmar"><img src="https://avatars.githubusercontent.com/u/193395601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodesByUmar"><b>Muhammad Umar Asatillayev</b></a><br><sub>&#64;CodesByUmar · 159 followers</sub></td>
+<td align="right"><b>68,009</b></td>
+<td align="right">67,918</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -53,8 +53,8 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/phanthom335"><img src="https://avatars.githubusercontent.com/u/244536535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phanthom335"><b>phanthom</b></a><br><sub>&#64;phanthom335 · 149 followers</sub></td>
-<td align="right"><b>2,936</b></td>
+<td><a href="https://github.com/phanthom335"><img src="https://avatars.githubusercontent.com/u/244536535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phanthom335"><b>phanthom</b></a><br><sub>&#64;phanthom335 · 148 followers</sub></td>
+<td align="right"><b>2,935</b></td>
 <td align="right">2,837</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Zuhriddin2010"><img src="https://avatars.githubusercontent.com/u/233602085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zuhriddin2010"><b>zuhriddin</b></a><br><sub>&#64;Zuhriddin2010 · 972 followers</sub></td>
+<td><a href="https://github.com/Zuhriddin2010"><img src="https://avatars.githubusercontent.com/u/233602085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zuhriddin2010"><b>zuhriddin</b></a><br><sub>&#64;Zuhriddin2010 · 973 followers</sub></td>
 <td align="right"><b>696</b></td>
 <td align="right">676</td>
 <td align="right">3</td>
@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Xushnudd"><img src="https://avatars.githubusercontent.com/u/107742731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xushnudd"><b>Xushnud</b></a><br><sub>&#64;Xushnudd · 494 followers</sub></td>
+<td><a href="https://github.com/Xushnudd"><img src="https://avatars.githubusercontent.com/u/107742731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xushnudd"><b>Xushnud</b></a><br><sub>&#64;Xushnudd · 493 followers</sub></td>
 <td align="right"><b>576</b></td>
 <td align="right">539</td>
 <td align="right">8</td>
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/foregroundUser"><img src="https://avatars.githubusercontent.com/u/123409030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foregroundUser"><b>Khasan</b></a><br><sub>&#64;foregroundUser · 934 followers</sub></td>
+<td><a href="https://github.com/foregroundUser"><img src="https://avatars.githubusercontent.com/u/123409030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foregroundUser"><b>Khasan</b></a><br><sub>&#64;foregroundUser · 935 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">7</td>
 <td align="right">1</td>
@@ -1015,7 +1015,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 758 discovered developers (613 awaiting measurement).
+- **Measured:** 145 of 1,048 discovered developers (903 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 1.

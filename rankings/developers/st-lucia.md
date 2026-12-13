@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>206</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;494 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>206</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;494 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LC.json">JSON</a>
 
 </div>
 
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/MrFixITslu"><img src="https://avatars.githubusercontent.com/u/64741013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrFixITslu"><b>Vision79</b></a><br><sub>&#64;MrFixITslu</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><sub>Saint Lucia</sub></td>
 </tr>
 <tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><a href="https://github.com/Paganets"><img src="https://avatars.githubusercontent.com/u/26026486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paganets"><b>Alex</b></a><br><sub>&#64;Paganets</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><sub>Santa Lucia</sub></td>
 </tr>
 <tr>

@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 83</sub> | <a href="./developers/marshall-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 39</sub></a> | <a href="./contributors/marshall-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 8</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 82</sub> | <a href="./developers/marshall-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 39</sub></a> | <a href="./contributors/marshall-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 8</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>83</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MH.json">JSON</a>
-
-> **Not yet re-verified.** 28 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>82</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MH.json">JSON</a>
 
 </div>
 
@@ -411,35 +409,35 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/IOTAContentCreatorDAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IOTAContentCreatorDAO/discord-ultimate-price-bot"><b>IOTAContentCreatorDAO/discord-ultimate-price-bot</b></a></td>
+<td><img src="https://github.com/IOTAContentCreatorDAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IOTAContentCreatorDAO/discord-ultimate-price-bot"><b>IOTAContentCreatorDAO/discord-ultimate-price-bot</b></a><br><sub>WIP: IOTA Server&#39;s New Price Bot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/pythonkwaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pythonkwaj/python_basics_with_jupyter"><b>pythonkwaj/python&#95;basics&#95;with&#95;jupyter</b></a></td>
+<td><img src="https://github.com/pythonkwaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pythonkwaj/python_basics_with_jupyter"><b>pythonkwaj/python&#95;basics&#95;with&#95;jupyter</b></a><br><sub>A gentle introduction to Jupyter Notebooks and Python</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/tasdao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tasdao/digest"><b>tasdao/digest</b></a></td>
+<td><img src="https://github.com/tasdao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tasdao/digest"><b>tasdao/digest</b></a><br><sub>Ape Society Digest</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/AGON-Markets.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AGON-Markets/agon-markets.github.io"><b>AGON-Markets/agon-markets.github.io</b></a></td>
+<td><img src="https://github.com/AGON-Markets.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AGON-Markets/agon-markets.github.io"><b>AGON-Markets/agon-markets.github.io</b></a><br><sub>AGON litepaper — on-chain sports betting &amp; an open AI Agent Arena on Base. Public testnet, pre-token. Canonical: agon.m…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/AHALIA-COMPUTER-SOCIETY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHALIA-COMPUTER-SOCIETY/.github"><b>AHALIA-COMPUTER-SOCIETY/.github</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/AHALIA-COMPUTER-SOCIETY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHALIA-COMPUTER-SOCIETY/.github"><b>AHALIA-COMPUTER-SOCIETY/.github</b></a> <sub>archived</sub><br><sub>just a readme.md</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -453,35 +451,35 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/bloodangelbourne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bloodangelbourne/bloodangelbourne"><b>bloodangelbourne/bloodangelbourne</b></a></td>
+<td><img src="https://github.com/bloodangelbourne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bloodangelbourne/bloodangelbourne"><b>bloodangelbourne/bloodangelbourne</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/broomredzilla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/broomredzilla/broomredzilla"><b>broomredzilla/broomredzilla</b></a></td>
+<td><img src="https://github.com/broomredzilla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/broomredzilla/broomredzilla"><b>broomredzilla/broomredzilla</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/cakespolbatona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cakespolbatona/cakespolbatona"><b>cakespolbatona/cakespolbatona</b></a></td>
+<td><img src="https://github.com/cakespolbatona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cakespolbatona/cakespolbatona"><b>cakespolbatona/cakespolbatona</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/casanovacoolboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casanovacoolboy/casanovacoolboy"><b>casanovacoolboy/casanovacoolboy</b></a></td>
+<td><img src="https://github.com/casanovacoolboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casanovacoolboy/casanovacoolboy"><b>casanovacoolboy/casanovacoolboy</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/cryptortrust.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptortrust/WBIBToken"><b>cryptortrust/WBIBToken</b></a></td>
+<td><img src="https://github.com/cryptortrust.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptortrust/WBIBToken"><b>cryptortrust/WBIBToken</b></a><br><sub>Wrapped Blockchain Investor Bearer Token (ERC20)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
@@ -502,104 +500,97 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/disasterboyximik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disasterboyximik/disasterboyximik"><b>disasterboyximik/disasterboyximik</b></a></td>
+<td><img src="https://github.com/disasterboyximik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disasterboyximik/disasterboyximik"><b>disasterboyximik/disasterboyximik</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/djan-girl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djan-girl/EduPortal"><b>djan-girl/EduPortal</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><img src="https://github.com/djan-god.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djan-god/DJANGO-squared"><b>djan-god/DJANGO-squared</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/djan-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djan-guru/portal"><b>djan-guru/portal</b></a></td>
+<td align="right">71</td>
+<td><img src="https://github.com/djan-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djan-guru/portal"><b>djan-guru/portal</b></a><br><sub>portal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/EKSwitaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EKSwitaj/datasciencecoursera"><b>EKSwitaj/datasciencecoursera</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
-<td><img src="https://github.com/harvardarrow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harvardarrow/harvardarrow"><b>harvardarrow/harvardarrow</b></a></td>
+<td align="right">73</td>
+<td><img src="https://github.com/harvardarrow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harvardarrow/harvardarrow"><b>harvardarrow/harvardarrow</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/joschbrennerfloor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joschbrennerfloor/node-bunyan"><b>joschbrennerfloor/node-bunyan</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">75</td>
+<td><img src="https://github.com/Jotrandhawa86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jotrandhawa86/Jotrandhawa86"><b>Jotrandhawa86/Jotrandhawa86</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">76</td>
-<td><img src="https://github.com/Jotrandhawa86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jotrandhawa86/Jotrandhawa86"><b>Jotrandhawa86/Jotrandhawa86</b></a></td>
+<td><img src="https://github.com/laAnro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laAnro/laAnro"><b>laAnro/laAnro</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/laAnro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laAnro/laAnro"><b>laAnro/laAnro</b></a></td>
+<td><img src="https://github.com/luckyguykeep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luckyguykeep/luckyguykeep"><b>luckyguykeep/luckyguykeep</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/luckyguykeep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luckyguykeep/luckyguykeep"><b>luckyguykeep/luckyguykeep</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><img src="https://github.com/mecrmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mecrmi/MS365CallFlowVisual"><b>mecrmi/MS365CallFlowVisual</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/ms-spring.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ms-spring/Springgame2"><b>ms-spring/Springgame2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">81</td>
-<td><img src="https://github.com/onetwosfunnycraft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onetwosfunnycraft/onetwosfunnycraft"><b>onetwosfunnycraft/onetwosfunnycraft</b></a></td>
+<td align="right">80</td>
+<td><img src="https://github.com/onetwosfunnycraft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onetwosfunnycraft/onetwosfunnycraft"><b>onetwosfunnycraft/onetwosfunnycraft</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/The-Enhanced-Company.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The-Enhanced-Company/.github"><b>The-Enhanced-Company/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/zettahash-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zettahash-dev/security-audit"><b>zettahash-dev/security-audit</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -622,15 +613,15 @@
 | C++ | 4 | █ | 287 | #10 <a href="https://github.com/portable-lce/portable-lce">portable-lce/portable-lce</a> |
 | Rust | 3 | ▊ | 1.2k | #4 <a href="https://github.com/hashgraph-online/hol-guard">hashgraph-online/hol-guard</a> |
 | Solidity | 3 | ▊ | 2 | #41 <a href="https://github.com/deltav-deltaverse/DeltaVerse">deltav-deltaverse/DeltaVerse</a> |
-| HTML | 3 | ▊ | 1 | #46 <a href="https://github.com/djan-goon/Fitness-thing">djan-goon/Fitness-thing</a> |
+| HTML | 2 | ▌ | 1 | #46 <a href="https://github.com/djan-goon/Fitness-thing">djan-goon/Fitness-thing</a> |
 | Go | 1 | ▎ | 325 | #7 <a href="https://github.com/hashgraph-online/standards-sdk-go">hashgraph-online/standards-sdk-go</a> |
 | C | 1 | ▎ | 73 | #13 <a href="https://github.com/Naville/MobileGestaltHooking">Naville/MobileGestaltHooking</a> |
 | Blade | 1 | ▎ | 1 | #54 <a href="https://github.com/TheErebusProject/ErebusMarketplaceScript">TheErebusProject/ErebusMarketplaceScript</a> |
 | Verilog | 1 | ▎ | 1 | #55 <a href="https://github.com/usrlibzy/w5100s-verilog">usrlibzy/w5100s-verilog</a> |
 | C# | 1 | ▎ | 0 | #56 <a href="https://github.com/IOTAContentCreatorDAO/discord-ultimate-price-bot">IOTAContentCreatorDAO/discord-ultimate-…</a> |
-| Java | 1 | ▎ | 0 | #80 <a href="https://github.com/ms-spring/Springgame2">ms-spring/Springgame2</a> |
+| Java | 1 | ▎ | 0 | #79 <a href="https://github.com/ms-spring/Springgame2">ms-spring/Springgame2</a> |
 | Jupyter Notebook | 1 | ▎ | 0 | #57 <a href="https://github.com/pythonkwaj/python_basics_with_jupyter">pythonkwaj/python&#95;basics&#95;with&#95;jupyter</a> |
-| PowerShell | 1 | ▎ | 0 | #79 <a href="https://github.com/mecrmi/MS365CallFlowVisual">mecrmi/MS365CallFlowVisual</a> |
+| PowerShell | 1 | ▎ | 0 | #78 <a href="https://github.com/mecrmi/MS365CallFlowVisual">mecrmi/MS365CallFlowVisual</a> |
 
 </details>
 
@@ -639,9 +630,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 83 attributed candidates are tracked.
-- 28 entries were carried over from the previous dataset and are pending revalidation.
-- 56 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 82 attributed candidates are tracked.
+- 55 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

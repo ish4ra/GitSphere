@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 556</sub></a> | <a href="./contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 92</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 555</sub></a> | <a href="./contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 92</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -14,8 +14,6 @@
 <div align="center">
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;14 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PG.json">JSON</a>
-
-> **Not yet re-verified.** 4 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -124,7 +122,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/2021313068.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2021313068/2021313068"><b>2021313068/2021313068</b></a></td>
+<td><img src="https://github.com/2021313068.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2021313068/2021313068"><b>2021313068/2021313068</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -257,7 +255,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/austinpolin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/austinpolin/melanesianbuiltenvironment.github.io"><b>austinpolin/melanesianbuiltenvironment.github.io</b></a></td>
+<td><img src="https://github.com/austinpolin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/austinpolin/melanesianbuiltenvironment.github.io"><b>austinpolin/melanesianbuiltenvironment.github.io</b></a><br><sub>Melanesian Built Enviroment Journal is a Journal for Architecture &amp; Construction Management at the PNG University of Te…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -670,7 +668,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/mrmonsterburgh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrmonsterburgh/mrmonsterburgh"><b>mrmonsterburgh/mrmonsterburgh</b></a></td>
+<td><img src="https://github.com/mrmonsterburgh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrmonsterburgh/mrmonsterburgh"><b>mrmonsterburgh/mrmonsterburgh</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -698,7 +696,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/Olivempa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Olivempa/dipsagroup-"><b>Olivempa/dipsagroup-</b></a></td>
+<td><img src="https://github.com/Olivempa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Olivempa/dipsagroup-"><b>Olivempa/dipsagroup-</b></a><br><sub>Family Business</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -757,7 +755,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 125 attributed candidates are tracked.
-- 4 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

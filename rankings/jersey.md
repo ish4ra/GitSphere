@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>89</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JE.json">JSON</a>
 
-> **Not yet re-verified.** 55 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -236,14 +234,14 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/EricMGoldstein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EricMGoldstein/hello-world"><b>EricMGoldstein/hello-world</b></a></td>
+<td><img src="https://github.com/EricMGoldstein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EricMGoldstein/hello-world"><b>EricMGoldstein/hello-world</b></a><br><sub>Learning how to do this...</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/polly-creative.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polly-creative/ComfyUI_Polly_Nodes"><b>polly-creative/ComfyUI&#95;Polly&#95;Nodes</b></a></td>
+<td><img src="https://github.com/polly-creative.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polly-creative/ComfyUI_Polly_Nodes"><b>polly-creative/ComfyUI&#95;Polly&#95;Nodes</b></a><br><sub>High-quality texture utility nodes for extracting vivid emissive maps and masks.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -271,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/aidantomes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aidantomes/Q-n-A"><b>aidantomes/Q-n-A</b></a></td>
+<td><img src="https://github.com/aidantomes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aidantomes/Q-n-A"><b>aidantomes/Q-n-A</b></a><br><sub>Questions</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -285,7 +283,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/AManteneri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AManteneri/simple-website"><b>AManteneri/simple-website</b></a></td>
+<td><img src="https://github.com/AManteneri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AManteneri/simple-website"><b>AManteneri/simple-website</b></a><br><sub>Phonetic alphabet website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -299,21 +297,21 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/arsdesigns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arsdesigns/sandbox"><b>arsdesigns/sandbox</b></a></td>
+<td><img src="https://github.com/arsdesigns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arsdesigns/sandbox"><b>arsdesigns/sandbox</b></a><br><sub>Public repo intended to contain multiple, generally considered small in size and in complexity, solutions usually that…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/Axel1991.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axel1991/Axel1991.github.io"><b>Axel1991/Axel1991.github.io</b></a></td>
+<td><img src="https://github.com/Axel1991.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axel1991/Axel1991.github.io"><b>Axel1991/Axel1991.github.io</b></a><br><sub>CV</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/brayantB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brayantB/hello-world"><b>brayantB/hello-world</b></a></td>
+<td><img src="https://github.com/brayantB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brayantB/hello-world"><b>brayantB/hello-world</b></a><br><sub>Practice project on Github</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -334,14 +332,14 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/ClareJouanny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClareJouanny/hello-world"><b>ClareJouanny/hello-world</b></a></td>
+<td><img src="https://github.com/ClareJouanny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClareJouanny/hello-world"><b>ClareJouanny/hello-world</b></a><br><sub>first one ever</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/ColinLubout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColinLubout/BAH_Francais"><b>ColinLubout/BAH&#95;Francais</b></a></td>
+<td><img src="https://github.com/ColinLubout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColinLubout/BAH_Francais"><b>ColinLubout/BAH&#95;Francais</b></a><br><sub>Mobile App to Learn French</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dart</td>
@@ -355,7 +353,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/ggibson2371.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggibson2371/firstproject"><b>ggibson2371/firstproject</b></a></td>
+<td><img src="https://github.com/ggibson2371.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggibson2371/firstproject"><b>ggibson2371/firstproject</b></a><br><sub>initial work with github from coursera training</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -376,21 +374,21 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/jcettina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcettina/Processofmakingbeer"><b>jcettina/Processofmakingbeer</b></a></td>
+<td><img src="https://github.com/jcettina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcettina/Processofmakingbeer"><b>jcettina/Processofmakingbeer</b></a><br><sub>Files for website process of making beer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/jerseyfoxcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jerseyfoxcom/dotnetconfig"><b>jerseyfoxcom/dotnetconfig</b></a></td>
+<td><img src="https://github.com/jerseyfoxcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jerseyfoxcom/dotnetconfig"><b>jerseyfoxcom/dotnetconfig</b></a><br><sub>DotNetConfig for Chef</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/jimi-j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jimi-j/myappsample"><b>jimi-j/myappsample</b></a></td>
+<td><img src="https://github.com/jimi-j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jimi-j/myappsample"><b>jimi-j/myappsample</b></a><br><sub>sample app for tutorial</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -404,14 +402,14 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/KandyCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KandyCodes/CoinLedger"><b>KandyCodes/CoinLedger</b></a></td>
+<td><img src="https://github.com/KandyCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KandyCodes/CoinLedger"><b>KandyCodes/CoinLedger</b></a><br><sub>Ledger for my crypto currencies</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/kevinackerman7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevinackerman7/hello-world"><b>kevinackerman7/hello-world</b></a></td>
+<td><img src="https://github.com/kevinackerman7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevinackerman7/hello-world"><b>kevinackerman7/hello-world</b></a><br><sub>my first one! //I love hello-world</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -425,7 +423,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/Laserberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laserberg/Hello-World"><b>Laserberg/Hello-World</b></a></td>
+<td><img src="https://github.com/Laserberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laserberg/Hello-World"><b>Laserberg/Hello-World</b></a><br><sub>Test Application</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -439,42 +437,42 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/ljacoby27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ljacoby27/Temporary_add_to_version_control"><b>ljacoby27/Temporary&#95;add&#95;to&#95;version&#95;control</b></a></td>
+<td><img src="https://github.com/ljacoby27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ljacoby27/Temporary_add_to_version_control"><b>ljacoby27/Temporary&#95;add&#95;to&#95;version&#95;control</b></a><br><sub>Using a pre-existing R-project with GitHub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/lzhu06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lzhu06/learning"><b>lzhu06/learning</b></a></td>
+<td><img src="https://github.com/lzhu06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lzhu06/learning"><b>lzhu06/learning</b></a><br><sub>beginner learning code note</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/majotiytaskk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majotiytaskk/How-To"><b>majotiytaskk/How-To</b></a></td>
+<td><img src="https://github.com/majotiytaskk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majotiytaskk/How-To"><b>majotiytaskk/How-To</b></a><br><sub>My how to guide as i learn my way through the source language</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/MattCouthon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MattCouthon/gitTraining"><b>MattCouthon/gitTraining</b></a></td>
+<td><img src="https://github.com/MattCouthon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MattCouthon/gitTraining"><b>MattCouthon/gitTraining</b></a><br><sub>linking my first repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/MayurHChauhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MayurHChauhan/BIAD"><b>MayurHChauhan/BIAD</b></a></td>
+<td><img src="https://github.com/MayurHChauhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MayurHChauhan/BIAD"><b>MayurHChauhan/BIAD</b></a><br><sub>Sample BOT Lab Project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/mcthorpe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcthorpe/mcthorpe"><b>mcthorpe/mcthorpe</b></a></td>
+<td><img src="https://github.com/mcthorpe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcthorpe/mcthorpe"><b>mcthorpe/mcthorpe</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -488,21 +486,21 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/mfbrady1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mfbrady1/Longford"><b>mfbrady1/Longford</b></a></td>
+<td><img src="https://github.com/mfbrady1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mfbrady1/Longford"><b>mfbrady1/Longford</b></a><br><sub>Marketing</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/michaelmolnar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelmolnar/hello-world"><b>michaelmolnar/hello-world</b></a></td>
+<td><img src="https://github.com/michaelmolnar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michaelmolnar/hello-world"><b>michaelmolnar/hello-world</b></a><br><sub>Just another repo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/Mick66.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mick66/solaredge-mcp"><b>Mick66/solaredge-mcp</b></a></td>
+<td><img src="https://github.com/Mick66.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mick66/solaredge-mcp"><b>Mick66/solaredge-mcp</b></a><br><sub>MCP Server to talk to SolarEdge API</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -516,7 +514,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/Naybiggs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naybiggs/Tidy_tuesday"><b>Naybiggs/Tidy&#95;tuesday</b></a></td>
+<td><img src="https://github.com/Naybiggs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naybiggs/Tidy_tuesday"><b>Naybiggs/Tidy&#95;tuesday</b></a><br><sub>Tidy Tuesday Data Visz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -530,21 +528,21 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/RaluCris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaluCris/RaluCris.github.io"><b>RaluCris/RaluCris.github.io</b></a></td>
+<td><img src="https://github.com/RaluCris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaluCris/RaluCris.github.io"><b>RaluCris/RaluCris.github.io</b></a><br><sub>golfWebsite</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/randando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/randando/randando.github.io"><b>randando/randando.github.io</b></a></td>
+<td><img src="https://github.com/randando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/randando/randando.github.io"><b>randando/randando.github.io</b></a><br><sub>WIP portfolio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/ranjithspandana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranjithspandana/WebApi"><b>ranjithspandana/WebApi</b></a></td>
+<td><img src="https://github.com/ranjithspandana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranjithspandana/WebApi"><b>ranjithspandana/WebApi</b></a><br><sub>Web Api Solution</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
@@ -558,14 +556,14 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/redragon1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redragon1/SurveyForm"><b>redragon1/SurveyForm</b></a></td>
+<td><img src="https://github.com/redragon1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redragon1/SurveyForm"><b>redragon1/SurveyForm</b></a><br><sub>FCC Survey Form Project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/rgthumann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rgthumann/datasciencecoursera"><b>rgthumann/datasciencecoursera</b></a></td>
+<td><img src="https://github.com/rgthumann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rgthumann/datasciencecoursera"><b>rgthumann/datasciencecoursera</b></a><br><sub>for Data Science course assigment</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -579,14 +577,14 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/RmkJersey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RmkJersey/Xamarin-Android-CakeList"><b>RmkJersey/Xamarin-Android-CakeList</b></a></td>
+<td><img src="https://github.com/RmkJersey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RmkJersey/Xamarin-Android-CakeList"><b>RmkJersey/Xamarin-Android-CakeList</b></a><br><sub>Test Android project for displaying a list of cakes, downloaded from external resource, sorted and duplicates removed.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/rpm61.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rpm61/TestBed"><b>rpm61/TestBed</b></a></td>
+<td><img src="https://github.com/rpm61.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rpm61/TestBed"><b>rpm61/TestBed</b></a><br><sub>3 guesses</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
@@ -600,28 +598,28 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/sdwssa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdwssa/odin-recipes"><b>sdwssa/odin-recipes</b></a></td>
+<td><img src="https://github.com/sdwssa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdwssa/odin-recipes"><b>sdwssa/odin-recipes</b></a><br><sub>Recipe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/shotkin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shotkin/oomation"><b>shotkin/oomation</b></a></td>
+<td><img src="https://github.com/shotkin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shotkin/oomation"><b>shotkin/oomation</b></a><br><sub>Object Oriented Automation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/smkerstein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smkerstein/hello-world"><b>smkerstein/hello-world</b></a></td>
+<td><img src="https://github.com/smkerstein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smkerstein/hello-world"><b>smkerstein/hello-world</b></a><br><sub>just my R repository for playing around and school</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/sropert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sropert/hello-world"><b>sropert/hello-world</b></a></td>
+<td><img src="https://github.com/sropert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sropert/hello-world"><b>sropert/hello-world</b></a><br><sub>test repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -635,14 +633,14 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/theleviathan75.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theleviathan75/dice-game"><b>theleviathan75/dice-game</b></a></td>
+<td><img src="https://github.com/theleviathan75.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theleviathan75/dice-game"><b>theleviathan75/dice-game</b></a><br><sub>Two players go at it in a dice game. First person to get to 50 wins!</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/Weatherba0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Weatherba0/Weatherba0"><b>Weatherba0/Weatherba0</b></a></td>
+<td><img src="https://github.com/Weatherba0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Weatherba0/Weatherba0"><b>Weatherba0/Weatherba0</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -681,7 +679,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 89 attributed candidates are tracked.
-- 55 entries were carried over from the previous dataset and are pending revalidation.
 - 83 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 17 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

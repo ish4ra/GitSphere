@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <b>🧊 Antarctica</b></sub>
 
-| <a href="./antarctica.md#-top-repositories-in-antarctica">⭐<br><sub>Repositories</sub><br><sub>159 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-developers-in-antarctica">👥<br><sub>Developers</sub><br><sub>618 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-contributors-in-antarctica">🔥<br><sub>Contributors</sub><br><sub>166 ranked · 5 countries</sub></a> |
+| <a href="./antarctica.md#-top-repositories-in-antarctica">⭐<br><sub>Repositories</sub><br><sub>160 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-developers-in-antarctica">👥<br><sub>Developers</sub><br><sub>619 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-contributors-in-antarctica">🔥<br><sub>Contributors</sub><br><sub>166 ranked · 5 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 | 5 | <img src="https://avatars.githubusercontent.com/u/83889502?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/MntRushmore"><b>Rushil</b></a> <sub>&#64;MntRushmore</sub> | <b>3,035</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/9524628?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/shangyian"><b>Yian</b></a> <sub>&#64;shangyian</sub> | <b>2,321</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/36997863?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/FreezingSnail"><b>Freezing Snail</b></a> <sub>&#64;FreezingSnail</sub> | <b>2,280</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/70942788?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/enriquephl"><b>enriquephl</b></a> <sub>&#64;enriquephl</sub> | <b>1,836</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/70942788?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/enriquephl"><b>enriquephl</b></a> <sub>&#64;enriquephl</sub> | <b>2,037</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/176070311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/krwg"><b>アイダ ミール</b></a> <sub>&#64;krwg</sub> | <b>1,725</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 10 | <img src="https://avatars.githubusercontent.com/u/151192805?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/antedotee"><b>ky505</b></a> <sub>&#64;antedotee</sub> | <b>1,095</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 
@@ -74,7 +74,7 @@ Every country of Antarctica side by side. Select a count to open that ranking; t
 | 🇬🇸 <a href="../south-georgia-south-sandwich-islands.md">South Georgia &amp; South Sandwich Islands</a> | 🟡 <a href="../south-georgia-south-sandwich-islands.md">5</a> | 928 | 🟢 <a href="../developers/south-georgia-south-sandwich-islands.md">15</a> | 🟢 <a href="../contributors/south-georgia-south-sandwich-islands.md">3</a> |
 | 🇭🇲 <a href="../heard-mcdonald-islands.md">Heard &amp; McDonald Islands</a> | 🟡 <a href="../heard-mcdonald-islands.md">27</a> | 216 | 🟢 <a href="../developers/heard-mcdonald-islands.md">13</a> | 🟢 <a href="../contributors/heard-mcdonald-islands.md">8</a> |
 | 🇧🇻 <a href="../bouvet-island.md">Bouvet Island</a> | 🟡 <a href="../bouvet-island.md">18</a> | 113 | 🟢 <a href="../developers/bouvet-island.md">18</a> | 🟢 <a href="../contributors/bouvet-island.md">5</a> |
-| 🇹🇫 <a href="../french-southern-territories.md">French Southern Territories</a> | 🟡 <a href="../french-southern-territories.md">9</a> | 2 | 🟡 <a href="../developers/french-southern-territories.md">16</a> | 🟡 <a href="../contributors/french-southern-territories.md">1</a> |
+| 🇹🇫 <a href="../french-southern-territories.md">French Southern Territories</a> | 🟡 <a href="../french-southern-territories.md">10</a> | 19 | 🟡 <a href="../developers/french-southern-territories.md">17</a> | 🟡 <a href="../contributors/french-southern-territories.md">1</a> |
 
 
 ---

@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>20</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;182 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FM.json">JSON</a>
 
-> **Not yet re-verified.** 15 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -61,14 +59,14 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/aildelobitmap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aildelobitmap/aildelobitmap"><b>aildelobitmap/aildelobitmap</b></a></td>
+<td><img src="https://github.com/aildelobitmap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aildelobitmap/aildelobitmap"><b>aildelobitmap/aildelobitmap</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/breakthroughs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/breakthroughs/hello-world"><b>breakthroughs/hello-world</b></a></td>
+<td><img src="https://github.com/breakthroughs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/breakthroughs/hello-world"><b>breakthroughs/hello-world</b></a><br><sub>this is an exercise repo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -96,7 +94,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/iomfsmlabio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iomfsmlabio/iomfsmlabio"><b>iomfsmlabio/iomfsmlabio</b></a></td>
+<td><img src="https://github.com/iomfsmlabio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iomfsmlabio/iomfsmlabio"><b>iomfsmlabio/iomfsmlabio</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -110,14 +108,14 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/linkangren.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkangren/linkangren"><b>linkangren/linkangren</b></a></td>
+<td><img src="https://github.com/linkangren.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkangren/linkangren"><b>linkangren/linkangren</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/malehz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malehz/Test-Test"><b>malehz/Test-Test</b></a></td>
+<td><img src="https://github.com/malehz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malehz/Test-Test"><b>malehz/Test-Test</b></a><br><sub>Test driving</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -131,7 +129,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/R-e-t-r-o-C-l-o-u-d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R-e-t-r-o-C-l-o-u-d/SALSA-vintergatan-uwu"><b>R-e-t-r-o-C-l-o-u-d/SALSA-vintergatan-uwu</b></a></td>
+<td><img src="https://github.com/R-e-t-r-o-C-l-o-u-d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R-e-t-r-o-C-l-o-u-d/SALSA-vintergatan-uwu"><b>R-e-t-r-o-C-l-o-u-d/SALSA-vintergatan-uwu</b></a><br><sub>Program for kartälgga vintergatan from SALSA fits files</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
@@ -145,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/RyanQuwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RyanQuwan/hello-world"><b>RyanQuwan/hello-world</b></a></td>
+<td><img src="https://github.com/RyanQuwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RyanQuwan/hello-world"><b>RyanQuwan/hello-world</b></a><br><sub>First repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/soldebug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soldebug/alldomainschecker"><b>soldebug/alldomainschecker</b></a></td>
+<td><img src="https://github.com/soldebug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soldebug/alldomainschecker"><b>soldebug/alldomainschecker</b></a><br><sub>Checker for the AllDomains project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/sxup-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sxup-tech/.github"><b>sxup-tech/.github</b></a></td>
+<td><img src="https://github.com/sxup-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sxup-tech/.github"><b>sxup-tech/.github</b></a><br><sub>readme</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -191,7 +189,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 20 attributed candidates are tracked.
-- 15 entries were carried over from the previous dataset and are pending revalidation.
 - 20 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 59 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>50</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;35 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/YT.json">JSON</a>
 
-> **Not yet re-verified.** 38 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -96,14 +94,14 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/toiha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toiha/WebCup-Rodrigues-2017"><b>toiha/WebCup-Rodrigues-2017</b></a></td>
+<td><img src="https://github.com/toiha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toiha/WebCup-Rodrigues-2017"><b>toiha/WebCup-Rodrigues-2017</b></a><br><sub>Projet pour la compétition de la WebCup 2017 à Rodrigues</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/163sqrgq3t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/163sqrgq3t/kaikaikaiangel"><b>163sqrgq3t/kaikaikaiangel</b></a></td>
+<td><img src="https://github.com/163sqrgq3t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/163sqrgq3t/kaikaikaiangel"><b>163sqrgq3t/kaikaikaiangel</b></a><br><sub>(((</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -117,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/anniou21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anniou21/blog"><b>anniou21/blog</b></a></td>
+<td><img src="https://github.com/anniou21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anniou21/blog"><b>anniou21/blog</b></a><br><sub>blog ppour réapprendre ruby on rails</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
@@ -131,7 +129,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/cg976.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cg976/msadaWeb"><b>cg976/msadaWeb</b></a></td>
+<td><img src="https://github.com/cg976.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cg976/msadaWeb"><b>cg976/msadaWeb</b></a><br><sub>Logiciel Open Source de gestion de l&#39;action sociale</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -145,14 +143,14 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/Douhouchina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Douhouchina/Douhouchina"><b>Douhouchina/Douhouchina</b></a></td>
+<td><img src="https://github.com/Douhouchina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Douhouchina/Douhouchina"><b>Douhouchina/Douhouchina</b></a><br><sub>who am i? what i do?</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/Dronego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dronego/ValidationSystem"><b>Dronego/ValidationSystem</b></a></td>
+<td><img src="https://github.com/Dronego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dronego/ValidationSystem"><b>Dronego/ValidationSystem</b></a><br><sub>codes for validating sensor system before working on it or to debug</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
@@ -166,7 +164,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/elidu976.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elidu976/github-slideshow"><b>elidu976/github-slideshow</b></a></td>
+<td><img src="https://github.com/elidu976.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elidu976/github-slideshow"><b>elidu976/github-slideshow</b></a><br><sub>A robot powered training repository :robot:</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
@@ -187,7 +185,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/fardiben.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fardiben/fardiben1"><b>fardiben/fardiben1</b></a></td>
+<td><img src="https://github.com/fardiben.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fardiben/fardiben1"><b>fardiben/fardiben1</b></a><br><sub>qui je suis? ce que je fais?</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -201,28 +199,28 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/Gepomay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gepomay/petit_duc"><b>Gepomay/petit&#95;duc</b></a></td>
+<td><img src="https://github.com/Gepomay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gepomay/petit_duc"><b>Gepomay/petit&#95;duc</b></a><br><sub>This code was used as part of Adrien Mannier&#39;s Master 2 internship on the habitat preference and vocal activity of the…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/GwendyBZH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GwendyBZH/GwendyBZH"><b>GwendyBZH/GwendyBZH</b></a></td>
+<td><img src="https://github.com/GwendyBZH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GwendyBZH/GwendyBZH"><b>GwendyBZH/GwendyBZH</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/issihaka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/issihaka/Appzf3"><b>issihaka/Appzf3</b></a></td>
+<td><img src="https://github.com/issihaka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/issihaka/Appzf3"><b>issihaka/Appzf3</b></a><br><sub>Ma première application Zend Framework 3 avec Login mot de passe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/Izoros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Izoros/LDF"><b>Izoros/LDF</b></a></td>
+<td><img src="https://github.com/Izoros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Izoros/LDF"><b>Izoros/LDF</b></a><br><sub>Site ecommerce des magasins Les Délices Frozen à Mayotte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -257,7 +255,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/michelc976.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michelc976/projet1"><b>michelc976/projet1</b></a></td>
+<td><img src="https://github.com/michelc976.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michelc976/projet1"><b>michelc976/projet1</b></a><br><sub>Test Framework Django</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -285,7 +283,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/ndzakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndzakou/SAYNA-SITE-TEST"><b>ndzakou/SAYNA-SITE-TEST</b></a></td>
+<td><img src="https://github.com/ndzakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndzakou/SAYNA-SITE-TEST"><b>ndzakou/SAYNA-SITE-TEST</b></a><br><sub>Site de test</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -299,21 +297,21 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/shamounni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shamounni/Keyminder"><b>shamounni/Keyminder</b></a></td>
+<td><img src="https://github.com/shamounni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shamounni/Keyminder"><b>shamounni/Keyminder</b></a><br><sub>Reminder display program, very intuitive, designed to adapt to a new desktop keys commands. TWM (Tiling Windows Manager…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/sirel976ent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirel976ent/maecha-vow-vow"><b>sirel976ent/maecha-vow-vow</b></a></td>
+<td><img src="https://github.com/sirel976ent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirel976ent/maecha-vow-vow"><b>sirel976ent/maecha-vow-vow</b></a><br><sub>BD Webtoon — Maecha VowVow (Le Courage d&#39;Amina + Le Ciel Bleu de Mayotte)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/spartapidoras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spartapidoras/spartapidoras"><b>spartapidoras/spartapidoras</b></a></td>
+<td><img src="https://github.com/spartapidoras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spartapidoras/spartapidoras"><b>spartapidoras/spartapidoras</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -327,14 +325,14 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/TechNerdSam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TechNerdSam/silver-octo-disco"><b>TechNerdSam/silver-octo-disco</b></a></td>
+<td><img src="https://github.com/TechNerdSam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TechNerdSam/silver-octo-disco"><b>TechNerdSam/silver-octo-disco</b></a><br><sub>1er plateforme mondiale gratuite de Ruqyah FVC proposé par Samyn-Antoy ABASSE.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/Thanane15M.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thanane15M/telegram-agent-router"><b>Thanane15M/telegram-agent-router</b></a></td>
+<td><img src="https://github.com/Thanane15M.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thanane15M/telegram-agent-router"><b>Thanane15M/telegram-agent-router</b></a><br><sub>Multi-agent Telegram bot architecture with PostgreSQL-native state. Claude Skill.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PLpgSQL</td>
@@ -362,14 +360,14 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/w6srgsssbs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w6srgsssbs-ai/portailV3"><b>w6srgsssbs-ai/portailV3</b></a></td>
+<td><img src="https://github.com/w6srgsssbs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w6srgsssbs-ai/portailV3"><b>w6srgsssbs-ai/portailV3</b></a><br><sub>Portail de Mayotte Digital Press</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/ysirus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ysirus/sayna-Commentinternetfonctionne-Entrainementnternet"><b>ysirus/sayna-Commentinternetfonctionne-Entrainementnternet</b></a></td>
+<td><img src="https://github.com/ysirus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ysirus/sayna-Commentinternetfonctionne-Entrainementnternet"><b>ysirus/sayna-Commentinternetfonctionne-Entrainementnternet</b></a><br><sub>Entraînement sur les bases d’internet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -405,9 +403,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 50 attributed candidates are tracked.
-- 38 entries were carried over from the previous dataset and are pending revalidation.
 - 52 multi-repository owners are queued for expansion.
-- **Location discovery:** term 23 of 56 in round 1.
+- **Location discovery:** term 26 of 56 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

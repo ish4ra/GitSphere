@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;98k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/al-the-bear"><img src="https://avatars.githubusercontent.com/u/14160320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/al-the-bear"><b>Peter Nicolai Alexis Kyaw</b></a><br><sub>&#64;al-the-bear · 3 followers</sub></td>
-<td align="right"><b>11,908</b></td>
-<td align="right">11,850</td>
+<td align="right"><b>15,880</b></td>
+<td align="right">15,817</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">5</td>
@@ -593,7 +593,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/fr0zn"><img src="https://avatars.githubusercontent.com/u/8972753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fr0zn"><b>Ferran Celades</b></a><br><sub>&#64;fr0zn · 28 followers</sub></td>
+<td><a href="https://github.com/fr0zn"><img src="https://avatars.githubusercontent.com/u/8972753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fr0zn"><b>Ferran Celades</b></a><br><sub>&#64;fr0zn · 27 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">29</td>
 <td align="right">2</td>
@@ -1024,7 +1024,7 @@
 - **Measured:** 188 of 500 discovered developers (312 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 20 of 23 in round 1.
+- **Location discovery:** term 23 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟡 412</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 128</sub> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟡 503</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 128</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -89,9 +89,9 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/icichainz"><img src="https://avatars.githubusercontent.com/u/20707053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icichainz"><b>Abel Koudaya</b></a><br><sub>&#64;icichainz · 14 followers</sub></td>
-<td align="right"><b>1,084</b></td>
-<td align="right">1,042</td>
+<td><a href="https://github.com/icichainz"><img src="https://avatars.githubusercontent.com/u/20707053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icichainz"><b>Abel Koudaya</b></a><br><sub>&#64;icichainz · 13 followers</sub></td>
+<td align="right"><b>1,080</b></td>
+<td align="right">1,039</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -342,7 +342,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/elisco-latour"><img src="https://avatars.githubusercontent.com/u/7362692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elisco-latour"><b>Eli</b></a><br><sub>&#64;elisco-latour · 12 followers</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">191</td>
 <td align="right">17</td>
 <td align="right">0</td>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/Dev14Justin"><img src="https://avatars.githubusercontent.com/u/193911406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dev14Justin"><b>Justin MONDJI</b></a><br><sub>&#64;Dev14Justin · 4 followers</sub></td>
+<td><a href="https://github.com/Dev14Justin"><img src="https://avatars.githubusercontent.com/u/193911406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dev14Justin"><b>Justin MONDJI</b></a><br><sub>&#64;Dev14Justin · 5 followers</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">58</td>
 <td align="right">0</td>
@@ -1025,7 +1025,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 151 of 412 discovered developers (261 awaiting measurement).
+- **Measured:** 151 of 503 discovered developers (352 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 37 in round 1.

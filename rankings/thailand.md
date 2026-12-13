@@ -599,8 +599,8 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
-<td align="right"><b>668</b></td>
-<td align="right">68</td>
+<td align="right"><b>674</b></td>
+<td align="right">69</td>
 <td>Zig</td>
 </tr>
 <tr>
@@ -753,7 +753,7 @@
 | Swift | 1 | ▌ | 1.4k | #41 <a href="https://github.com/zoonooz/ZFRippleButton">zoonooz/ZFRippleButton</a> |
 | Elixir | 1 | ▌ | 1.3k | #42 <a href="https://github.com/riverrun/comeonin">riverrun/comeonin</a> |
 | Ruby | 1 | ▌ | 1.1k | #48 <a href="https://github.com/james2m/seedbank">james2m/seedbank</a> |
-| Zig | 1 | ▌ | 668 | #83 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
+| Zig | 1 | ▌ | 674 | #83 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
 | C | 1 | ▌ | 646 | #85 <a href="https://github.com/DevL0rd/SkyNX">DevL0rd/SkyNX</a> |
 
 </details>
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 547 stars; 150 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

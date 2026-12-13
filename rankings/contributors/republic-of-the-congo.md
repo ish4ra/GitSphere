@@ -251,15 +251,6 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/MakVieSAinte"><img src="https://avatars.githubusercontent.com/u/125467048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MakVieSAinte"><b>MakVieSAinte</b></a><br><sub>&#64;MakVieSAinte · 4 followers</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">132</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/TJ2107"><img src="https://avatars.githubusercontent.com/u/222837418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TJ2107"><b>Teddy-Jordan</b></a><br><sub>&#64;TJ2107 · 0 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">121</td>
@@ -268,7 +259,25 @@
 <td align="right">0</td>
 </tr>
 <tr>
+<td align="right">27</td>
+<td><a href="https://github.com/MakVieSAinte"><img src="https://avatars.githubusercontent.com/u/125467048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MakVieSAinte"><b>MakVieSAinte</b></a><br><sub>&#64;MakVieSAinte · 4 followers</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">118</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">28</td>
+<td><a href="https://github.com/nathanbangwa243"><img src="https://avatars.githubusercontent.com/u/33934115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathanbangwa243"><b>NATHAN I.L. BANGWA</b></a><br><sub>&#64;nathanbangwa243 · 19 followers</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">106</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/FranckNz05"><img src="https://avatars.githubusercontent.com/u/163849734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranckNz05"><b>Franck Nz</b></a><br><sub>&#64;FranckNz05 · 1 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">110</td>
@@ -277,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/thierrylouppe"><img src="https://avatars.githubusercontent.com/u/29181160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thierrylouppe"><b>thierry louppe</b></a><br><sub>&#64;thierrylouppe · 2 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">105</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/crack17o"><img src="https://avatars.githubusercontent.com/u/191474062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crack17o"><b>Joël Stone</b></a><br><sub>&#64;crack17o · 19 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">99</td>
@@ -295,17 +304,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
-<td><a href="https://github.com/nathanbangwa243"><img src="https://avatars.githubusercontent.com/u/33934115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathanbangwa243"><b>NATHAN I.L. BANGWA</b></a><br><sub>&#64;nathanbangwa243 · 19 followers</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">94</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">6</td>
-</tr>
-<tr>
 <td align="right">32</td>
-<td><a href="https://github.com/jiramaru"><img src="https://avatars.githubusercontent.com/u/84083922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiramaru"><b>M!ster D. Ace</b></a><br><sub>&#64;jiramaru · 7 followers</sub></td>
+<td><a href="https://github.com/jiramaru"><img src="https://avatars.githubusercontent.com/u/84083922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiramaru"><b>M!ster D. Ace</b></a><br><sub>&#64;jiramaru · 8 followers</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">88</td>
 <td align="right">5</td>
@@ -1007,7 +1007,7 @@
 | 6 | [Aleck Yann](https://github.com/aleck2209) <sub>&#64;aleck2209</sub> | **19** | #5 |
 | 7 | [Logan CodeMaker](https://github.com/lepresk) <sub>&#64;lepresk</sub> | **9** | #16 |
 | 8 | [bienfait shomari](https://github.com/bienfaitshm) <sub>&#64;bienfaitshm</sub> | **8** | #4 |
-| 9 | [NATHAN I.L. BANGWA](https://github.com/nathanbangwa243) <sub>&#64;nathanbangwa243</sub> | **6** | #31 |
+| 9 | [NATHAN I.L. BANGWA](https://github.com/nathanbangwa243) <sub>&#64;nathanbangwa243</sub> | **6** | #28 |
 | 10 | [Coeurcy](https://github.com/yota-E363) <sub>&#64;yota-E363</sub> | **5** | #42 |
 
 </details>

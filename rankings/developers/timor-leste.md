@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 16</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 216</sub> | <a href="../contributors/timor-leste.md">🔥<br><sub>Contributors</sub><br><sub>🟡 65</sub></a> |
+| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 15</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 216</sub> | <a href="../contributors/timor-leste.md">🔥<br><sub>Contributors</sub><br><sub>🟡 65</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>216</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;391 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>216</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;391 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
 
 </div>
 
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/ajitonelsonn"><img src="https://avatars.githubusercontent.com/u/24355938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajitonelsonn"><b>Ajito Nelson</b></a><br><sub>&#64;ajitonelsonn</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><sub>Timor Leste</sub></td>
 </tr>
 <tr>
@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/abindacarmo"><img src="https://avatars.githubusercontent.com/u/216846468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abindacarmo"><b>Brigida de Carvalho Carmo</b></a><br><sub>&#64;abindacarmo</sub></td>
+<td><a href="https://github.com/amandio-eto"><img src="https://avatars.githubusercontent.com/u/79157197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amandio-eto"><b>Jose Amandio de Almeida</b></a><br><sub>&#64;amandio-eto</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">29</td>
-<td><sub>Timor-Leste</sub></td>
+<td align="right">28</td>
+<td><sub>Rua china Rate Lahane Oreintal Dili Timor Leste</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/amandio-eto"><img src="https://avatars.githubusercontent.com/u/79157197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amandio-eto"><b>Jose Amandio de Almeida</b></a><br><sub>&#64;amandio-eto</sub></td>
+<td><a href="https://github.com/abindacarmo"><img src="https://avatars.githubusercontent.com/u/216846468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abindacarmo"><b>Brigida de Carvalho Carmo</b></a><br><sub>&#64;abindacarmo</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">28</td>
-<td><sub>Rua china Rate Lahane Oreintal Dili Timor Leste</sub></td>
+<td align="right">29</td>
+<td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/Odoly23"><img src="https://avatars.githubusercontent.com/u/213057228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Odoly23"><b>Onósio Aleixo da Conceição</b></a><br><sub>&#64;Odoly23</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
@@ -875,7 +875,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 216 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 22 of 49 in round 1.
+- **Location discovery:** term 25 of 49 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

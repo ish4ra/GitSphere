@@ -197,6 +197,15 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/hypergadam"><img src="https://avatars.githubusercontent.com/u/165657997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hypergadam"><b>Gadam Jumayev</b></a><br><sub>&#64;hypergadam · 87 followers</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">88</td>
+<td align="right">19</td>
+<td align="right">7</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/nurgelli"><img src="https://avatars.githubusercontent.com/u/77510714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurgelli"><b>Nurgeldi Tuvakov</b></a><br><sub>&#64;nurgelli · 8 followers</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">138</td>
@@ -205,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/komekovv"><img src="https://avatars.githubusercontent.com/u/120425627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/komekovv"><b>Kakamyrat Komekov</b></a><br><sub>&#64;komekovv · 5 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">130</td>
@@ -214,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/DovranA"><img src="https://avatars.githubusercontent.com/u/148775679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DovranA"><b>Döwran Ataýew</b></a><br><sub>&#64;DovranA · 6 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">123</td>
@@ -223,7 +232,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/SerdarOrazmyradov"><img src="https://avatars.githubusercontent.com/u/170329682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SerdarOrazmyradov"><b>Serdar</b></a><br><sub>&#64;SerdarOrazmyradov · 4 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">74</td>
@@ -232,22 +241,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Akmyrat03"><img src="https://avatars.githubusercontent.com/u/180042184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akmyrat03"><b>Aky</b></a><br><sub>&#64;Akmyrat03 · 30 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">102</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/hypergadam"><img src="https://avatars.githubusercontent.com/u/165657997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hypergadam"><b>Gadam Jumayev</b></a><br><sub>&#64;hypergadam · 88 followers</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">60</td>
-<td align="right">17</td>
-<td align="right">6</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -964,7 +964,7 @@
 | 6 | [Googa Dev](https://github.com/northernwolf00) <sub>&#64;northernwolf00</sub> | **40** | #11 |
 | 7 | [Mekan](https://github.com/msoltanov) <sub>&#64;msoltanov</sub> | **26** | #16 |
 | 8 | [Leonid](https://github.com/leonid-belousov) <sub>&#64;leonid-belousov</sub> | **22** | #12 |
-| 9 | [Gadam Jumayev](https://github.com/hypergadam) <sub>&#64;hypergadam</sub> | **17** | #25 |
+| 9 | [Gadam Jumayev](https://github.com/hypergadam) <sub>&#64;hypergadam</sub> | **19** | #20 |
 | 10 | [Agamyrat](https://github.com/agamyratchariyev) <sub>&#64;agamyratchariyev</sub> | **11** | #28 |
 
 </details>
@@ -975,7 +975,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,338** | #2 |
-| 🥈 | [Gadam Jumayev](https://github.com/hypergadam) <sub>&#64;hypergadam</sub> | **6** | #25 |
+| 🥈 | [Gadam Jumayev](https://github.com/hypergadam) <sub>&#64;hypergadam</sub> | **7** | #20 |
 | 🥉 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **2** | #3 |
 | 4 | [Erkin Ovlyagulyyev](https://github.com/erknvl) <sub>&#64;erknvl</sub> | **2** | #44 |
 | 5 | [Mekan Baymyradov](https://github.com/mekanbaymyradov) <sub>&#64;mekanbaymyradov</sub> | **1** | #9 |
@@ -990,13 +990,13 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,018** | #2 |
 | 🥈 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **220** | #3 |
-| 🥉 | [Aky](https://github.com/Akmyrat03) <sub>&#64;Akmyrat03</sub> | **102** | #24 |
+| 🥉 | [Aky](https://github.com/Akmyrat03) <sub>&#64;Akmyrat03</sub> | **102** | #25 |
 | 4 | [Kerim](https://github.com/Kerim002) <sub>&#64;Kerim002</sub> | **25** | #29 |
 | 5 | [Merdan Gochmuradov](https://github.com/mgochmuradov) <sub>&#64;mgochmuradov</sub> | **14** | #70 |
 | 6 | [Vladimir Bauer](https://github.com/vbauerster) <sub>&#64;vbauerster</sub> | **9** | #5 |
 | 7 | [Mekan Baymyradov](https://github.com/mekanbaymyradov) <sub>&#64;mekanbaymyradov</sub> | **9** | #9 |
-| 8 | [Döwran Ataýew](https://github.com/DovranA) <sub>&#64;DovranA</sub> | **3** | #22 |
-| 9 | [Gadam Jumayev](https://github.com/hypergadam) <sub>&#64;hypergadam</sub> | **3** | #25 |
+| 8 | [Gadam Jumayev](https://github.com/hypergadam) <sub>&#64;hypergadam</sub> | **4** | #20 |
+| 9 | [Döwran Ataýew](https://github.com/DovranA) <sub>&#64;DovranA</sub> | **3** | #23 |
 | 10 | [Merdan Caryyew](https://github.com/AnonimTM1) <sub>&#64;AnonimTM1</sub> | **3** | #67 |
 
 </details>
@@ -1008,7 +1008,7 @@
 - **Measured:** 148 of 623 discovered developers (475 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 0 of 132 in round 2.
+- **Location discovery:** term 2 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

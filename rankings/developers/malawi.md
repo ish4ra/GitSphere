@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>585</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>585</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MW.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ACT91"><img src="https://avatars.githubusercontent.com/u/123127143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACT91"><b>Stanley Gersom</b></a><br><sub>&#64;ACT91</sub></td>
-<td align="right"><b>756</b></td>
+<td align="right"><b>753</b></td>
 <td align="right">22</td>
 <td><sub>Blantyre , Malawi</sub></td>
 </tr>
@@ -794,8 +794,8 @@
 | 160 | [Daison Witing Mwanyali](https://github.com/241933) <sub>&#64;241933</sub> | **21** | 11 | <sub>Malawi</sub> |
 | 161 | [Promise Mphoola](https://github.com/Mphoola) <sub>&#64;Mphoola</sub> | **21** | 11 | <sub>Blantyre, Malawi</sub> |
 | 162 | [Alexander Mtembenuzeni](https://github.com/exprin) <sub>&#64;exprin</sub> | **21** | 2 | <sub>Lilongwe, Malawi</sub> |
-| 163 | [Emmanuel Chirambo](https://github.com/Mzota2) <sub>&#64;Mzota2</sub> | **20** | 63 | <sub>Malawi</sub> |
-| 164 | [Lennox Mountain](https://github.com/120lennox) <sub>&#64;120lennox</sub> | **20** | 62 | <sub>Malawi</sub> |
+| 163 | [Lennox Mountain](https://github.com/120lennox) <sub>&#64;120lennox</sub> | **20** | 62 | <sub>Malawi</sub> |
+| 164 | [Emmanuel Chirambo](https://github.com/Mzota2) <sub>&#64;Mzota2</sub> | **20** | 62 | <sub>Malawi</sub> |
 | 165 | [Robert Maneno](https://github.com/robertjmaneno) <sub>&#64;robertjmaneno</sub> | **20** | 18 | <sub>Blantyre, Malawi</sub> |
 | 166 | [Mackay Chirwa](https://github.com/mackaychirwa) <sub>&#64;mackaychirwa</sub> | **20** | 16 | <sub>Malawi</sub> |
 | 167 | [Christopher Kamowatimwa](https://github.com/Christopher0985) <sub>&#64;Christopher0985</sub> | **20** | 11 | <sub>Blantyre, Malawi</sub> |

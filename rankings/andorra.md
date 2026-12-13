@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/Danziger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Danziger/starsjs"><b>Danziger/starsjs</b></a><br><sub>✨ Generate a rotating galaxy in a canvas.</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/medical-gemma-3n"><b>ericrisco/medical-gemma-3n</b></a><br><sub>A comprehensive pipeline for training and deploying medical AI models for offline emergency assistance. This project fi…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">6</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/niwinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niwinz/Green-Mine"><b>niwinz/Green-Mine</b></a><br><sub>Project management web application with scrum in the mind! Build on top of Django</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/DownToWorld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DownToWorld/laravel-devops"><b>DownToWorld/laravel-devops</b></a><br><sub>Laravel Cloudflare Tunnels Based Production Docker-Compose</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/ps3autotests"><b>AlexAltea/ps3autotests</b></a><br><sub>Automated PS3 integration tests for emulators</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/gneotux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gneotux/spray-swagger-slick-seed"><b>gneotux/spray-swagger-slick-seed</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/blockmaker-academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blockmaker-academy/repositorios-de-codigo"><b>blockmaker-academy/repositorios-de-codigo</b></a><br><sub>Este repositorio contiene un proyecto base para que los estudiantes puedan practicar con los conceptos fundamentales de…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">81</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/invoice"><b>AlexAltea/invoice</b></a><br><sub>Template to generate HTML/PDF invoices</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/pfs-fuse"><b>AlexAltea/pfs-fuse</b></a> <sub>archived</sub><br><sub>FUSE driver for the PlayStation File System</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/henrydm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrydm/Air-Mouse-Android"><b>henrydm/Air-Mouse-Android</b></a><br><sub>Air Mouse Client for Android</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">8</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/niwinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niwinz/cljs-workshop"><b>niwinz/cljs-workshop</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">5</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/niwinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niwinz/djorm-ext-pgjson"><b>niwinz/djorm-ext-pgjson</b></a><br><sub>PostgreSQL native json field support for Django.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/niwinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niwinz/djorm-ext-pgbytea"><b>niwinz/djorm-ext-pgbytea</b></a><br><sub>Django extension for postgresql bytea field and other usefull toos for dealing with binary data.</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">5</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/ida"><b>AlexAltea/ida</b></a><br><sub>Collection of IDA Python plugins/scripts/modules</sub></td>
-<td align="right"><b>11</b></td>
+<td><img src="https://github.com/Danziger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Danziger/gmzcodes"><b>Danziger/gmzcodes</b></a><br><sub>👨💻 Dani Gamez&#39;s personal website PWA built using JavaScript, SCSS and HTML5.</sub></td>
+<td align="right"><b>13</b></td>
 <td align="right">1</td>
-<td>Python</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>28 languages</b> — led by Python (23 repositories)</summary>
+<summary><b>28 languages</b> — led by Python (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 23 | ████████ | 1.7k | #12 <a href="https://github.com/niwinz/django-jinja">niwinz/django-jinja</a> |
-| JavaScript | 15 | █████▎ | 2.5k | #4 <a href="https://github.com/ericrisco/rsc-harness">ericrisco/rsc-harness</a> |
-| TypeScript | 8 | ██▊ | 562 | #16 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
-| C++ | 6 | ██▏ | 934 | #5 <a href="https://github.com/niwinz/phantompy">niwinz/phantompy</a> |
-| Elixir | 6 | ██▏ | 430 | #27 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
-| PHP | 5 | █▊ | 2.2k | #3 <a href="https://github.com/jorge07/symfony-7-es-cqrs-boilerplate">jorge07/symfony-7-es-cqrs-boilerplate</a> |
-| C | 4 | █▍ | 3.8k | #2 <a href="https://github.com/AlexAltea/orbital">AlexAltea/orbital</a> |
-| Dockerfile | 4 | █▍ | 420 | #19 <a href="https://github.com/roboticswithjulia/ros2_rust_workshop">roboticswithjulia/ros2&#95;rust&#95;workshop</a> |
-| HTML | 4 | █▍ | 178 | #32 <a href="https://github.com/AlexAltea/keystone.js">AlexAltea/keystone.js</a> |
-| Java | 3 | █ | 431 | #15 <a href="https://github.com/facundomedica/fast_qr_reader_view">facundomedica/fast&#95;qr&#95;reader&#95;view</a> |
-| No language detected | 3 | █ | 56 | #78 <a href="https://github.com/pedro-seo/skills-seo-claude">pedro-seo/skills-seo-claude</a> |
+| Python | 21 | ████████ | 1.7k | #12 <a href="https://github.com/niwinz/django-jinja">niwinz/django-jinja</a> |
+| JavaScript | 17 | ██████▌ | 2.5k | #4 <a href="https://github.com/ericrisco/rsc-harness">ericrisco/rsc-harness</a> |
+| TypeScript | 8 | ███ | 562 | #16 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
+| C++ | 6 | ██▎ | 934 | #5 <a href="https://github.com/niwinz/phantompy">niwinz/phantompy</a> |
+| Elixir | 6 | ██▎ | 430 | #27 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
+| PHP | 5 | █▉ | 2.2k | #3 <a href="https://github.com/jorge07/symfony-7-es-cqrs-boilerplate">jorge07/symfony-7-es-cqrs-boilerplate</a> |
+| C | 4 | █▌ | 3.8k | #2 <a href="https://github.com/AlexAltea/orbital">AlexAltea/orbital</a> |
+| Dockerfile | 4 | █▌ | 420 | #19 <a href="https://github.com/roboticswithjulia/ros2_rust_workshop">roboticswithjulia/ros2&#95;rust&#95;workshop</a> |
+| HTML | 4 | █▌ | 178 | #32 <a href="https://github.com/AlexAltea/keystone.js">AlexAltea/keystone.js</a> |
+| Java | 3 | █▏ | 431 | #15 <a href="https://github.com/facundomedica/fast_qr_reader_view">facundomedica/fast&#95;qr&#95;reader&#95;view</a> |
+| No language detected | 3 | █▏ | 56 | #78 <a href="https://github.com/pedro-seo/skills-seo-claude">pedro-seo/skills-seo-claude</a> |
 | Objective-C | 2 | ▊ | 4.9k | #1 <a href="https://github.com/John-Lluch/SWRevealViewController">John-Lluch/SWRevealViewController</a> |
 | Ruby | 2 | ▊ | 106 | #41 <a href="https://github.com/solso/source2swagger">solso/source2swagger</a> |
 | Go | 1 | ▍ | 553 | #8 <a href="https://github.com/jmpsec/osctrl">jmpsec/osctrl</a> |
@@ -757,9 +757,9 @@
 | Shell | 1 | ▍ | 30 | #65 <a href="https://github.com/trebormc/ddev-ai-workspace">trebormc/ddev-ai-workspace</a> |
 | Swift | 1 | ▍ | 27 | #67 <a href="https://github.com/2stable/Meow">2stable/Meow</a> |
 | TeX | 1 | ▍ | 26 | #71 <a href="https://github.com/AdrianMastronardi/bookwright">AdrianMastronardi/bookwright</a> |
-| Jupyter Notebook | 1 | ▍ | 16 | #88 <a href="https://github.com/ericrisco/medical-gemma-3n">ericrisco/medical-gemma-3n</a> |
-| Scala | 1 | ▍ | 15 | #92 <a href="https://github.com/gneotux/spray-swagger-slick-seed">gneotux/spray-swagger-slick-seed</a> |
-| Clojure | 1 | ▍ | 13 | #97 <a href="https://github.com/niwinz/cljs-workshop">niwinz/cljs-workshop</a> |
+| Jupyter Notebook | 1 | ▍ | 16 | #89 <a href="https://github.com/ericrisco/medical-gemma-3n">ericrisco/medical-gemma-3n</a> |
+| Scala | 1 | ▍ | 15 | #93 <a href="https://github.com/gneotux/spray-swagger-slick-seed">gneotux/spray-swagger-slick-seed</a> |
+| Clojure | 1 | ▍ | 13 | #98 <a href="https://github.com/niwinz/cljs-workshop">niwinz/cljs-workshop</a> |
 
 </details>
 
@@ -768,9 +768,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 11 stars; 150 attributed candidates are tracked.
-- 144 multi-repository owners are queued for expansion.
-- **Location discovery:** term 20 of 23 in round 1.
+- **Cutoff:** the last listed repository has 13 stars; 150 attributed candidates are tracked.
+- 142 multi-repository owners are queued for expansion.
+- **Location discovery:** term 23 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

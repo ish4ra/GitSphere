@@ -5,7 +5,7 @@
 "country": {"code":"EC","name":"Ecuador","slug":"ecuador"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":70,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":136,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":117,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":70,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":134,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":117,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOLTetxw","name":"Seelen-UI","nameWithOwner":"eythaann/Seelen-UI","url":"https://github.com/eythaann/Seelen-UI","description":"The Fully Customizable Desktop Environment for Windows 10/11.","stars":18947,"forks":715,"primaryLanguage":"Rust","license":{"spdxId":"AGPL-3.0"},"createdAt":"2024-02-16T18:03:35Z","pushedAt":"2026-12-11T23:57:08Z","archived":false,"owner":{"login":"eythaann","name":"Eythan David","type":"User","url":"https://github.com/eythaann","location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOTY6V2Q","name":"kiosk-satellite","nameWithOwner":"jxlarrea/kiosk-satellite","url":"https://github.com/jxlarrea/kiosk-satellite","description":"Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up.","stars":3387,"forks":113,"primaryLanguage":"Dart","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-07-15T04:19:12Z","pushedAt":"2026-12-13T03:38:57Z","archived":false,"owner":{"login":"jxlarrea","name":"Xavier Larrea","type":"User","url":"https://github.com/jxlarrea","location":"Ecuador","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk3MDEzMTEwMQ==","name":"trajectory_tracking","nameWithOwner":"lmiguelvargasf/trajectory_tracking","url":"https://github.com/lmiguelvargasf/trajectory_tracking","description":"An application to test controllers on mobile robots.","stars":70,"forks":27,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2016-10-06T07:09:57Z","pushedAt":"2017-07-28T16:28:56Z","archived":false,"owner":{"login":"lmiguelvargasf","name":"M","type":"User","url":"https://github.com/lmiguelvargasf","location":"Quito, Ecuador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzMDU0Nzk3NDI=","name":"livewire-charts-demo","nameWithOwner":"asantibanez/livewire-charts-demo","url":"https://github.com/asantibanez/livewire-charts-demo","description":"Livewire Charts demo app","stars":70,"forks":20,"primaryLanguage":"PHP","license":null,"createdAt":"2020-10-19T18:36:13Z","pushedAt":"2023-03-01T12:37:24Z","archived":false,"owner":{"login":"asantibanez","name":"Andrés Santibáñez","type":"User","url":"https://github.com/asantibanez","location":"Guayaquil, Ecuador","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "dc5fccb8aef25ea6",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "9bc1bee78c9baa28",
+"updatedAt": "2026-12-13T22:43:05.912Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-13T22:43:05.912Z"
 }

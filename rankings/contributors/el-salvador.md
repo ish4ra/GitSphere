@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 646</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 130</sub> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 857</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 130</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/KazuCocoa"><img src="https://avatars.githubusercontent.com/u/5511591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KazuCocoa"><b>Kazuaki Matsuo</b></a><br><sub>&#64;KazuCocoa · 635 followers</sub></td>
+<td><a href="https://github.com/KazuCocoa"><img src="https://avatars.githubusercontent.com/u/5511591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KazuCocoa"><b>Kazuaki Matsuo</b></a><br><sub>&#64;KazuCocoa · 634 followers</sub></td>
 <td align="right"><b>3,913</b></td>
 <td align="right">1,472</td>
 <td align="right">1,042</td>
@@ -125,6 +125,15 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/grempe"><img src="https://avatars.githubusercontent.com/u/117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grempe"><b>Glenn Rempe</b></a><br><sub>&#64;grempe · 172 followers</sub></td>
+<td align="right"><b>829</b></td>
+<td align="right">546</td>
+<td align="right">163</td>
+<td align="right">0</td>
+<td align="right">99</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/saulhdev"><img src="https://avatars.githubusercontent.com/u/6044050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saulhdev"><b>Saul Henriquez</b></a><br><sub>&#64;saulhdev · 57 followers</sub></td>
 <td align="right"><b>746</b></td>
 <td align="right">738</td>
@@ -133,7 +142,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Skalas"><img src="https://avatars.githubusercontent.com/u/5437081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skalas"><b>Miguel Angel Escalante</b></a><br><sub>&#64;Skalas · 87 followers</sub></td>
 <td align="right"><b>722</b></td>
 <td align="right">190</td>
@@ -142,22 +151,13 @@
 <td align="right">352</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/ewilderj"><img src="https://avatars.githubusercontent.com/u/9475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ewilderj"><b>Edd Wilder-James</b></a><br><sub>&#64;ewilderj · 245 followers</sub></td>
 <td align="right"><b>698</b></td>
 <td align="right">648</td>
 <td align="right">18</td>
 <td align="right">1</td>
 <td align="right">12</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/grempe"><img src="https://avatars.githubusercontent.com/u/117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grempe"><b>Glenn Rempe</b></a><br><sub>&#64;grempe · 172 followers</sub></td>
-<td align="right"><b>663</b></td>
-<td align="right">455</td>
-<td align="right">119</td>
-<td align="right">0</td>
-<td align="right">72</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -171,9 +171,9 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/pietrozullo"><img src="https://avatars.githubusercontent.com/u/62951181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pietrozullo"><b>Pietro Zullo</b></a><br><sub>&#64;pietrozullo · 208 followers</sub></td>
-<td align="right"><b>527</b></td>
-<td align="right">384</td>
-<td align="right">74</td>
+<td align="right"><b>506</b></td>
+<td align="right">372</td>
+<td align="right">68</td>
 <td align="right">6</td>
 <td align="right">40</td>
 </tr>
@@ -197,10 +197,10 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/chepecarlos"><img src="https://avatars.githubusercontent.com/u/1410988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chepecarlos"><b>Jose Carlos Garcia Diaz</b></a><br><sub>&#64;chepecarlos · 158 followers</sub></td>
-<td align="right"><b>472</b></td>
-<td align="right">466</td>
-<td align="right">1</td>
+<td><a href="https://github.com/chepecarlos"><img src="https://avatars.githubusercontent.com/u/1410988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chepecarlos"><b>Jose Carlos Garcia Diaz</b></a><br><sub>&#64;chepecarlos · 157 followers</sub></td>
+<td align="right"><b>475</b></td>
+<td align="right">449</td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/ferjoaguilar"><img src="https://avatars.githubusercontent.com/u/86094628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferjoaguilar"><b>Fernando Jose Aguilar Rivas</b></a><br><sub>&#64;ferjoaguilar · 147 followers</sub></td>
+<td><a href="https://github.com/ferjoaguilar"><img src="https://avatars.githubusercontent.com/u/86094628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferjoaguilar"><b>Fernando Jose Aguilar Rivas</b></a><br><sub>&#64;ferjoaguilar · 146 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">40</td>
 <td align="right">0</td>
@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/max"><img src="https://avatars.githubusercontent.com/u/111631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/max"><b>Max Schoening</b></a><br><sub>&#64;max · 674 followers</sub></td>
+<td><a href="https://github.com/max"><img src="https://avatars.githubusercontent.com/u/111631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/max"><b>Max Schoening</b></a><br><sub>&#64;max · 673 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">27</td>
 <td align="right">8</td>
@@ -979,10 +979,10 @@
 | 🥉 | [Honghao](https://github.com/honghaoz) <sub>&#64;honghaoz</sub> | **375** | #8 |
 | 4 | [Esun Kim](https://github.com/veblush) <sub>&#64;veblush</sub> | **362** | #11 |
 | 5 | [Kevin Aleman](https://github.com/KevLehman) <sub>&#64;KevLehman</sub> | **339** | #6 |
-| 6 | [Miguel Angel Escalante](https://github.com/Skalas) <sub>&#64;Skalas</sub> | **165** | #13 |
-| 7 | [Thomas Farstrike](https://github.com/ThomasFarstrike) <sub>&#64;ThomasFarstrike</sub> | **126** | #1 |
-| 8 | [Walter Morales](https://github.com/wmoralesdev) <sub>&#64;wmoralesdev</sub> | **121** | #9 |
-| 9 | [Glenn Rempe](https://github.com/grempe) <sub>&#64;grempe</sub> | **119** | #15 |
+| 6 | [Miguel Angel Escalante](https://github.com/Skalas) <sub>&#64;Skalas</sub> | **165** | #14 |
+| 7 | [Glenn Rempe](https://github.com/grempe) <sub>&#64;grempe</sub> | **163** | #12 |
+| 8 | [Thomas Farstrike](https://github.com/ThomasFarstrike) <sub>&#64;ThomasFarstrike</sub> | **126** | #1 |
+| 9 | [Walter Morales](https://github.com/wmoralesdev) <sub>&#64;wmoralesdev</sub> | **121** | #9 |
 | 10 | [Fuji Nguyen](https://github.com/workcontrolgit) <sub>&#64;workcontrolgit</sub> | **116** | #4 |
 
 </details>
@@ -1010,10 +1010,10 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Miguel Angel Escalante](https://github.com/Skalas) <sub>&#64;Skalas</sub> | **352** | #13 |
+| 🥇 | [Miguel Angel Escalante](https://github.com/Skalas) <sub>&#64;Skalas</sub> | **352** | #14 |
 | 🥈 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **148** | #7 |
 | 🥉 | [Honghao](https://github.com/honghaoz) <sub>&#64;honghaoz</sub> | **108** | #8 |
-| 4 | [Glenn Rempe](https://github.com/grempe) <sub>&#64;grempe</sub> | **72** | #15 |
+| 4 | [Glenn Rempe](https://github.com/grempe) <sub>&#64;grempe</sub> | **99** | #12 |
 | 5 | [Kazuaki Matsuo](https://github.com/KazuCocoa) <sub>&#64;KazuCocoa</sub> | **71** | #2 |
 | 6 | [Anthony Short](https://github.com/anthonyshort) <sub>&#64;anthonyshort</sub> | **58** | #27 |
 | 7 | [Fuji Nguyen](https://github.com/workcontrolgit) <sub>&#64;workcontrolgit</sub> | **50** | #4 |
@@ -1027,7 +1027,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 180 of 646 discovered developers (466 awaiting measurement).
+- **Measured:** 180 of 857 discovered developers (677 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 71 in round 1.

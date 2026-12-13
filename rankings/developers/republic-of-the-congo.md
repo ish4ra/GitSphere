@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>360</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>360</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CG.json">JSON</a>
 
 </div>
 
@@ -409,38 +409,38 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/jiramaru"><img src="https://avatars.githubusercontent.com/u/84083922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiramaru"><b>M!ster D. Ace</b></a><br><sub>&#64;jiramaru</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">27</td>
+<td><sub>Congo Brazzaville</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/EtienneSelem"><img src="https://avatars.githubusercontent.com/u/100324689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EtienneSelem"><b>EtienneSelem</b></a><br><sub>&#64;EtienneSelem</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">21</td>
 <td><sub>Congo DR</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/RICKOLLAS12"><img src="https://avatars.githubusercontent.com/u/192689209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RICKOLLAS12"><b>rick ollas</b></a><br><sub>&#64;RICKOLLAS12</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">20</td>
 <td><sub>Republic of the Congo</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/robland"><img src="https://avatars.githubusercontent.com/u/30968655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robland"><b>Léon R.</b></a><br><sub>&#64;robland</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">15</td>
 <td><sub>Brazzaville, République du Congo</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/chanahapa"><img src="https://avatars.githubusercontent.com/u/62605568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chanahapa"><b>Keveen Niongolo</b></a><br><sub>&#64;chanahapa</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td><sub>Pointe-Noire, Congo-Brazzaville</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/jiramaru"><img src="https://avatars.githubusercontent.com/u/84083922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiramaru"><b>M!ster D. Ace</b></a><br><sub>&#64;jiramaru</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">27</td>
-<td><sub>Congo Brazzaville</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>

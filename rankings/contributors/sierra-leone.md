@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/walonCode"><img src="https://avatars.githubusercontent.com/u/193446375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walonCode"><b>Mohamed Lamin Walon Jalloh</b></a><br><sub>&#64;walonCode · 11 followers</sub></td>
+<td><a href="https://github.com/walonCode"><img src="https://avatars.githubusercontent.com/u/193446375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walonCode"><b>Mohamed Lamin Walon Jalloh</b></a><br><sub>&#64;walonCode · 10 followers</sub></td>
 <td align="right"><b>1,984</b></td>
 <td align="right">1,807</td>
 <td align="right">150</td>
@@ -107,9 +107,9 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/mkk2026"><img src="https://avatars.githubusercontent.com/u/175357468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkk2026"><b>Momodu Kamara-Kolleh</b></a><br><sub>&#64;mkk2026 · 18 followers</sub></td>
-<td align="right"><b>801</b></td>
-<td align="right">210</td>
+<td><a href="https://github.com/mkk2026"><img src="https://avatars.githubusercontent.com/u/175357468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkk2026"><b>Momodu Kamara-Kolleh</b></a><br><sub>&#64;mkk2026 · 17 followers</sub></td>
+<td align="right"><b>816</b></td>
+<td align="right">225</td>
 <td align="right">505</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -323,6 +323,15 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/Dumbuya1475"><img src="https://avatars.githubusercontent.com/u/148585277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dumbuya1475"><b>Mohamed Super Dumbuy</b></a><br><sub>&#64;Dumbuya1475 · 18 followers</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">150</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/Dennis2340"><img src="https://avatars.githubusercontent.com/u/113228672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dennis2340"><b>Dennis Stephen Kamara</b></a><br><sub>&#64;Dennis2340 · 14 followers</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">169</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/dominicOT"><img src="https://avatars.githubusercontent.com/u/110516773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dominicOT"><b>Dominic Oladapo-Tonade</b></a><br><sub>&#64;dominicOT · 64 followers</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">128</td>
@@ -340,20 +349,11 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/nulliejames"><img src="https://avatars.githubusercontent.com/u/216416989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nulliejames"><b>NULLIE JAMES</b></a><br><sub>&#64;nulliejames · 0 followers</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">159</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/Dumbuya1475"><img src="https://avatars.githubusercontent.com/u/148585277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dumbuya1475"><b>Mohamed Super Dumbuy</b></a><br><sub>&#64;Dumbuya1475 · 17 followers</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">136</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1012,7 +1012,7 @@
 | 6 | [Christiana Mabel Nyuma](https://github.com/Mabel007) <sub>&#64;Mabel007</sub> | **10** | #13 |
 | 7 | [Ibraihim Fuhad Suma](https://github.com/Ifuhad622) <sub>&#64;Ifuhad622</sub> | **6** | #104 |
 | 8 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **3** | #6 |
-| 9 | [Dominic Oladapo-Tonade](https://github.com/dominicOT) <sub>&#64;dominicOT</sub> | **3** | #35 |
+| 9 | [Dominic Oladapo-Tonade](https://github.com/dominicOT) <sub>&#64;dominicOT</sub> | **3** | #36 |
 | 10 | [Theodore Rogers](https://github.com/TheLoneWulf-WA) <sub>&#64;TheLoneWulf-WA</sub> | **3** | #52 |
 
 </details>

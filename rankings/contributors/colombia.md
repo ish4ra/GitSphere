@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/ccordoba12"><img src="https://avatars.githubusercontent.com/u/365293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccordoba12"><b>Carlos Cordoba</b></a><br><sub>&#64;ccordoba12 · 726 followers</sub></td>
+<td><a href="https://github.com/ccordoba12"><img src="https://avatars.githubusercontent.com/u/365293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccordoba12"><b>Carlos Cordoba</b></a><br><sub>&#64;ccordoba12 · 725 followers</sub></td>
 <td align="right"><b>1,204</b></td>
 <td align="right">649</td>
 <td align="right">163</td>
@@ -261,17 +261,17 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/khriztianmoreno"><img src="https://avatars.githubusercontent.com/u/1481964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khriztianmoreno"><b>Khriztian Moreno</b></a><br><sub>&#64;khriztianmoreno · 364 followers</sub></td>
-<td align="right"><b>591</b></td>
-<td align="right">428</td>
-<td align="right">65</td>
+<td align="right"><b>595</b></td>
+<td align="right">432</td>
+<td align="right">66</td>
 <td align="right">7</td>
 <td align="right">82</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/seagomezar"><img src="https://avatars.githubusercontent.com/u/2058936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seagomezar"><b>Sebastian Gomez</b></a><br><sub>&#64;seagomezar · 166 followers</sub></td>
-<td align="right"><b>571</b></td>
-<td align="right">504</td>
+<td><a href="https://github.com/seagomezar"><img src="https://avatars.githubusercontent.com/u/2058936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seagomezar"><b>Sebastian Gomez</b></a><br><sub>&#64;seagomezar · 165 followers</sub></td>
+<td align="right"><b>590</b></td>
+<td align="right">526</td>
 <td align="right">39</td>
 <td align="right">5</td>
 <td align="right">0</td>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/jahirfiquitiva"><img src="https://avatars.githubusercontent.com/u/10360816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jahirfiquitiva"><b>Jahir Fiquitiva ☻</b></a><br><sub>&#64;jahirfiquitiva · 930 followers</sub></td>
+<td><a href="https://github.com/jahirfiquitiva"><img src="https://avatars.githubusercontent.com/u/10360816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jahirfiquitiva"><b>Jahir Fiquitiva ☻</b></a><br><sub>&#64;jahirfiquitiva · 929 followers</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">145</td>
 <td align="right">23</td>
@@ -584,15 +584,6 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/trainingLeader"><img src="https://avatars.githubusercontent.com/u/131613955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trainingLeader"><b>Johlver Jose Pardo</b></a><br><sub>&#64;trainingLeader · 142 followers</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">117</td>
-<td align="right">13</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/darkanita"><img src="https://avatars.githubusercontent.com/u/2288860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkanita"><b>Ana María López Moreno</b></a><br><sub>&#64;darkanita · 145 followers</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">147</td>
@@ -601,12 +592,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/talcual"><img src="https://avatars.githubusercontent.com/u/1000677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/talcual"><b>Luis Toscano</b></a><br><sub>&#64;talcual · 121 followers</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">177</td>
 <td align="right">3</td>
 <td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/trainingLeader"><img src="https://avatars.githubusercontent.com/u/131613955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trainingLeader"><b>Johlver Jose Pardo</b></a><br><sub>&#64;trainingLeader · 142 followers</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">109</td>
+<td align="right">13</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/esbanarango"><img src="https://avatars.githubusercontent.com/u/1156865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esbanarango"><b>Esteban</b></a><br><sub>&#64;esbanarango · 234 followers</sub></td>
+<td><a href="https://github.com/esbanarango"><img src="https://avatars.githubusercontent.com/u/1156865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esbanarango"><b>Esteban</b></a><br><sub>&#64;esbanarango · 233 followers</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">133</td>
 <td align="right">1</td>

@@ -107,19 +107,19 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/JubuNiyokoDev"><img src="https://avatars.githubusercontent.com/u/134217666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JubuNiyokoDev"><b>Jubu Niyoko Dev</b></a><br><sub>&#64;JubuNiyokoDev · 10 followers</sub></td>
-<td align="right"><b>400</b></td>
-<td align="right">355</td>
-<td align="right">23</td>
+<td><a href="https://github.com/Ndikuma"><img src="https://avatars.githubusercontent.com/u/114569011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ndikuma"><b>Idris Ndikumana</b></a><br><sub>&#64;Ndikuma · 18 followers</sub></td>
+<td align="right"><b>385</b></td>
+<td align="right">351</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/Ndikuma"><img src="https://avatars.githubusercontent.com/u/114569011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ndikuma"><b>Idris Ndikumana</b></a><br><sub>&#64;Ndikuma · 18 followers</sub></td>
-<td align="right"><b>385</b></td>
-<td align="right">351</td>
-<td align="right">4</td>
+<td><a href="https://github.com/JubuNiyokoDev"><img src="https://avatars.githubusercontent.com/u/134217666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JubuNiyokoDev"><b>Jubu Niyoko Dev</b></a><br><sub>&#64;JubuNiyokoDev · 10 followers</sub></td>
+<td align="right"><b>373</b></td>
+<td align="right">337</td>
+<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/kozetchanny52-gif"><img src="https://avatars.githubusercontent.com/u/265514125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kozetchanny52-gif"><b>KOZE TCHANY</b></a><br><sub>&#64;kozetchanny52-gif · 27 followers</sub></td>
+<td><a href="https://github.com/kozetchanny52-gif"><img src="https://avatars.githubusercontent.com/u/265514125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kozetchanny52-gif"><b>KOZE TCHANY</b></a><br><sub>&#64;kozetchanny52-gif · 28 followers</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">222</td>
 <td align="right">0</td>
@@ -988,7 +988,7 @@
 | 🥉 | [calvinDev](https://github.com/Mutimanwa) <sub>&#64;Mutimanwa</sub> | **30** | #5 |
 | 4 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **30** | #19 |
 | 5 | [Franck Nsabimana](https://github.com/sgenlecroyant) <sub>&#64;sgenlecroyant</sub> | **29** | #44 |
-| 6 | [Jubu Niyoko Dev](https://github.com/JubuNiyokoDev) <sub>&#64;JubuNiyokoDev</sub> | **23** | #10 |
+| 6 | [Jubu Niyoko Dev](https://github.com/JubuNiyokoDev) <sub>&#64;JubuNiyokoDev</sub> | **23** | #11 |
 | 7 | [Vital Zagabe Neophite](https://github.com/Ir-vital) <sub>&#64;Ir-vital</sub> | **12** | #73 |
 | 8 | [Bonheur Chris S. ISHIMWE](https://github.com/Leseul0-1) <sub>&#64;Leseul0-1</sub> | **8** | #28 |
 | 9 | [Yvan Igor AHISHAKIYE](https://github.com/ahishakiyeyv) <sub>&#64;ahishakiyeyv</sub> | **8** | #39 |

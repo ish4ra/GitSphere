@@ -5,7 +5,7 @@
 "country": {"code":"TD","name":"Chad","slug":"chad"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":74,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":24,"terms":74,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOJRlHMw","name":"rust-book-es","nameWithOwner":"RustLangES/rust-book-es","url":"https://github.com/RustLangES/rust-book-es","description":"Libro oficial de Rust en traducido al Español por la comunidad!","stars":183,"forks":50,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2023-04-02T03:06:55Z","pushedAt":"2026-11-24T16:18:42Z","archived":false,"owner":{"login":"RustLangES","name":"RustLang en Español","type":"Organization","url":"https://github.com/RustLangES","location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDONonIFg","name":"chrome-extension","nameWithOwner":"0xIntuition/chrome-extension","url":"https://github.com/0xIntuition/chrome-extension","description":"Building a Safer Web, Together","stars":154,"forks":25,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-01-10T18:44:24Z","pushedAt":"2026-05-05T00:28:32Z","archived":false,"owner":{"login":"0xIntuition","name":"Intuition","type":"Organization","url":"https://github.com/0xIntuition","location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOHvfSNA","name":"issahassan5555","nameWithOwner":"issahassan5555/issahassan5555","url":"https://github.com/issahassan5555/issahassan5555","description":"Config files for my GitHub profile.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2022-07-30T15:50:21Z","pushedAt":"2022-07-30T15:51:20Z","archived":false,"owner":{"login":"issahassan5555","name":"ISSA MAHAMAT HASSAN","type":"User","url":"https://github.com/issahassan5555","location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOTgagCg","name":"ui-kit","nameWithOwner":"jibaleysolution/ui-kit","url":"https://github.com/jibaleysolution/ui-kit","description":"Jibaley ecosystem design system — Vue 3 + Inertia + reka-ui + Tailwind 4 admin-panel component kit (44 components, runtime brand theming, RTL-first).","stars":0,"forks":0,"primaryLanguage":"Vue","license":{"spdxId":"MIT"},"createdAt":"2026-07-22T16:58:08Z","pushedAt":"2026-11-27T16:51:41Z","archived":false,"owner":{"login":"jibaleysolution","name":"Jibaley Solution","type":"Organization","url":"https://github.com/jibaleysolution","location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "3a7874f881202fac",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "6ec8d35096dffc86",
+"updatedAt": "2026-12-13T22:43:05.912Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-13T22:43:05.912Z"
 }

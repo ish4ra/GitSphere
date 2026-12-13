@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/Voulnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Voulnet/training-schedule"><b>Voulnet/training-schedule</b></a><br><sub>Schedule of my public security training courses!</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/vpnplatform.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vpnplatform/VPN-Platform"><b>vpnplatform/VPN-Platform</b></a><br><sub>An easy web based interface to manage multiple VPN services via a web browser</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">12</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/bluebit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluebit/django-firewall"><b>bluebit/django-firewall</b></a><br><sub>A Django app that acts as a firewall to block visitors from certain parts of the website</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/EdwardMuturi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdwardMuturi/Sare"><b>EdwardMuturi/Sare</b></a><br><sub>A personal finance app for tracking your expenses and viewing your set budget status</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/codedlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedlabs/KC-FinalProject"><b>codedlabs/KC-FinalProject</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">399</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/drhema.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drhema/digital-marketing-agency-nextjs"><b>drhema/digital-marketing-agency-nextjs</b></a><br><sub>Modern, bilingual (Arabic/English) digital marketing agency website built with Next.js 15.1.6</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">23</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/terraform-aws-ecs-superset"><b>obytes/terraform-aws-ecs-superset</b></a> <sub>archived</sub><br><sub>Superset on AWS ECS using Terraform</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">10</td>
 <td>HCL</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/aesmail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aesmail/ecto_flex"><b>aesmail/ecto&#95;flex</b></a><br><sub>A flexible way to query your schemas</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td>Elixir</td>
 </tr>
 </tbody>
 </table>
@@ -734,20 +734,20 @@
 | :-- | --: | :-- | --: | :-- |
 | C# | 26 | ████████ | 5.9k | #3 <a href="https://github.com/NYAN-x-CAT/AsyncRAT-C-Sharp">NYAN-x-CAT/AsyncRAT-C-Sharp</a> |
 | Python | 15 | ████▋ | 2.5k | #7 <a href="https://github.com/arabcoders/ytptube">arabcoders/ytptube</a> |
+| No language detected | 6 | █▉ | 298 | #29 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |
 | TypeScript | 5 | █▌ | 5.2k | #1 <a href="https://github.com/obytes/react-native-template-obytes">obytes/react-native-template-obytes</a> |
 | Java | 5 | █▌ | 1.2k | #8 <a href="https://github.com/telly/MrVector">telly/MrVector</a> |
 | JavaScript | 5 | █▌ | 602 | #22 <a href="https://github.com/iZaL/real-estate-app-ui">iZaL/real-estate-app-ui</a> |
-| No language detected | 5 | █▌ | 283 | #29 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |
 | Kotlin | 4 | █▎ | 661 | #10 <a href="https://github.com/geniusforapp/fancyDialog">geniusforapp/fancyDialog</a> |
 | Swift | 4 | █▎ | 317 | #31 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
 | C++ | 4 | █▎ | 212 | #32 <a href="https://github.com/hassanyousufx/Simple-Server-and-Chat-Program">hassanyousufx/Simple-Server-and-Chat-Pr…</a> |
 | Visual Basic | 3 | ▉ | 1.4k | #6 <a href="https://github.com/NYAN-x-CAT/Lime-RAT">NYAN-x-CAT/Lime-RAT</a> |
 | Objective-C | 2 | ▋ | 3.8k | #2 <a href="https://github.com/telly/TLYShyNavBar">telly/TLYShyNavBar</a> |
 | PHP | 2 | ▋ | 1.7k | #4 <a href="https://github.com/arabcoders/watchstate">arabcoders/watchstate</a> |
-| Elixir | 2 | ▋ | 1.4k | #5 <a href="https://github.com/aesmail/kaffy">aesmail/kaffy</a> |
 | Lua | 2 | ▋ | 238 | #30 <a href="https://github.com/selmux/Alhasawi-ICS-OT-Security-projetcs">selmux/Alhasawi-ICS-OT-Security-projetcs</a> |
 | C | 2 | ▋ | 174 | #45 <a href="https://github.com/MaaSTaaR/SSFS">MaaSTaaR/SSFS</a> |
 | Shell | 2 | ▋ | 91 | #50 <a href="https://github.com/kutometa/carnet">kutometa/carnet</a> |
+| Elixir | 1 | ▎ | 1.4k | #5 <a href="https://github.com/aesmail/kaffy">aesmail/kaffy</a> |
 | Assembly | 1 | ▎ | 258 | #16 <a href="https://github.com/MaaSTaaR/539kernel">MaaSTaaR/539kernel</a> |
 | CSS | 1 | ▎ | 175 | #27 <a href="https://github.com/smokeme/airstrike">smokeme/airstrike</a> |
 | Ruby | 1 | ▎ | 169 | #28 <a href="https://github.com/Dreamersoul/administrate-field-active_storage">Dreamersoul/administrate-field-active&#95;s…</a> |
@@ -758,8 +758,8 @@
 | AutoIt | 1 | ▎ | 33 | #74 <a href="https://github.com/NYAN-x-CAT/AutoIt-PowerShell-Loader">NYAN-x-CAT/AutoIt-PowerShell-Loader</a> |
 | Batchfile | 1 | ▎ | 21 | #84 <a href="https://github.com/Im-Usif/CSGO-Ping-Tester">Im-Usif/CSGO-Ping-Tester</a> |
 | Roff | 1 | ▎ | 21 | #83 <a href="https://github.com/aabouissa/blog-django-ar">aabouissa/blog-django-ar</a> |
-| HCL | 1 | ▎ | 13 | #99 <a href="https://github.com/obytes/terraform-aws-ecs-superset">obytes/terraform-aws-ecs-superset</a> |
-| HTML | 1 | ▎ | 13 | #98 <a href="https://github.com/drhema/digital-marketing-agency-nextjs">drhema/digital-marketing-agency-nextjs</a> |
+| HCL | 1 | ▎ | 13 | #100 <a href="https://github.com/obytes/terraform-aws-ecs-superset">obytes/terraform-aws-ecs-superset</a> |
+| HTML | 1 | ▎ | 13 | #99 <a href="https://github.com/drhema/digital-marketing-agency-nextjs">drhema/digital-marketing-agency-nextjs</a> |
 
 </details>
 
@@ -769,7 +769,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 13 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 145 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

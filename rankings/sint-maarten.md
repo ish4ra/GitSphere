@@ -13,9 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SX.json">JSON</a>
-
-> **Not yet re-verified.** 19 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SX.json">JSON</a>
 
 </div>
 
@@ -54,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/alphagayelite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alphagayelite/alphagayelite"><b>alphagayelite/alphagayelite</b></a></td>
+<td><img src="https://github.com/alphagayelite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alphagayelite/alphagayelite"><b>alphagayelite/alphagayelite</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -68,28 +66,28 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/ccnicholls99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccnicholls99/akauntiger"><b>ccnicholls99/akauntiger</b></a></td>
+<td><img src="https://github.com/ccnicholls99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccnicholls99/akauntiger"><b>ccnicholls99/akauntiger</b></a><br><sub>Akaunting to vTiger integration</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/demselp92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/demselp92/demselp92"><b>demselp92/demselp92</b></a></td>
+<td><img src="https://github.com/demselp92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/demselp92/demselp92"><b>demselp92/demselp92</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/DiceyOrganic922.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiceyOrganic922/Kooly-Carwash721"><b>DiceyOrganic922/Kooly-Carwash721</b></a></td>
+<td><img src="https://github.com/DiceyOrganic922.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiceyOrganic922/Kooly-Carwash721"><b>DiceyOrganic922/Kooly-Carwash721</b></a><br><sub>my 2nd project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>SCSS</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/frizythidden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frizythidden/frizythidden"><b>frizythidden/frizythidden</b></a></td>
+<td><img src="https://github.com/frizythidden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frizythidden/frizythidden"><b>frizythidden/frizythidden</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -103,21 +101,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/kyepai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyepai/kyepa"><b>kyepai/kyepa</b></a></td>
+<td><img src="https://github.com/kyepai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyepai/kyepa"><b>kyepai/kyepa</b></a><br><sub>38 multipurpose website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/loforeenanikefeed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loforeenanikefeed/loforeenanikefeed"><b>loforeenanikefeed/loforeenanikefeed</b></a></td>
+<td><img src="https://github.com/loforeenanikefeed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loforeenanikefeed/loforeenanikefeed"><b>loforeenanikefeed/loforeenanikefeed</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/mowbearubear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mowbearubear/mowbearubear"><b>mowbearubear/mowbearubear</b></a></td>
+<td><img src="https://github.com/mowbearubear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mowbearubear/mowbearubear"><b>mowbearubear/mowbearubear</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -138,21 +136,21 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/staunidoiwant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staunidoiwant/staunidoiwant"><b>staunidoiwant/staunidoiwant</b></a></td>
+<td><img src="https://github.com/staunidoiwant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staunidoiwant/staunidoiwant"><b>staunidoiwant/staunidoiwant</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/steveduzanson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/steveduzanson/-datasciencecoursera"><b>steveduzanson/-datasciencecoursera</b></a></td>
+<td><img src="https://github.com/steveduzanson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/steveduzanson/-datasciencecoursera"><b>steveduzanson/-datasciencecoursera</b></a><br><sub>repo for project 1 courser</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/sunshinepuku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunshinepuku/sunshinepuku"><b>sunshinepuku/sunshinepuku</b></a></td>
+<td><img src="https://github.com/sunshinepuku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunshinepuku/sunshinepuku"><b>sunshinepuku/sunshinepuku</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -166,14 +164,14 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/twittyobiron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twittyobiron/twittyobiron"><b>twittyobiron/twittyobiron</b></a></td>
+<td><img src="https://github.com/twittyobiron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twittyobiron/twittyobiron"><b>twittyobiron/twittyobiron</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/wavltopia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wavltopia/.github"><b>wavltopia/.github</b></a></td>
+<td><img src="https://github.com/wavltopia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wavltopia/.github"><b>wavltopia/.github</b></a><br><sub>wsg cuh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -191,16 +189,15 @@
 ## 🧩 By language
 
 <details>
-<summary><b>8 languages</b> — led by No language detected (14 repositories)</summary>
+<summary><b>7 languages</b> — led by No language detected (14 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 14 | ████████ | 1 | #4 <a href="https://github.com/Nyanport/laser.io">Nyanport/laser.io</a> |
+| JavaScript | 2 | █▏ | 7 | #1 <a href="https://github.com/SxMAbel/web_vulnerabilities_checker">SxMAbel/web&#95;vulnerabilities&#95;checker</a> |
 | Python | 2 | █▏ | 2 | #3 <a href="https://github.com/regattaguru/Build123d_to_CAD">regattaguru/Build123d&#95;to&#95;CAD</a> |
 | PHP | 2 | █▏ | 0 | #7 <a href="https://github.com/ccnicholls99/akauntiger">ccnicholls99/akauntiger</a> |
-| JavaScript | 1 | ▋ | 7 | #1 <a href="https://github.com/SxMAbel/web_vulnerabilities_checker">SxMAbel/web&#95;vulnerabilities&#95;checker</a> |
 | Makefile | 1 | ▋ | 5 | #2 <a href="https://github.com/maartenSXM/espmake">maartenSXM/espmake</a> |
-| HTML | 1 | ▋ | 0 | #12 <a href="https://github.com/kyepai/kyepa">kyepai/kyepa</a> |
 | Ruby | 1 | ▋ | 0 | #11 <a href="https://github.com/GoSolarSXM/gosolarsxm.github.io">GoSolarSXM/gosolarsxm.github.io</a> |
 | SCSS | 1 | ▋ | 0 | #9 <a href="https://github.com/DiceyOrganic922/Kooly-Carwash721">DiceyOrganic922/Kooly-Carwash721</a> |
 
@@ -212,7 +209,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 23 attributed candidates are tracked.
-- 19 entries were carried over from the previous dataset and are pending revalidation.
 - 23 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 01 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

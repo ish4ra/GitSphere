@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/Optane002.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Optane002/ZPhisher"><b>Optane002/ZPhisher</b></a><br><sub>Automated Phishing Tool.🐱💻🧷</sub></td>
+<td align="right"><b>458</b></td>
+<td align="right">112</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/kadirahq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kadirahq/react-no-ssr"><b>kadirahq/react-no-ssr</b></a><br><sub>React component to wrap non SSR friendly components</sub></td>
 <td align="right"><b>458</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/Optane002.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Optane002/ZPhisher"><b>Optane002/ZPhisher</b></a><br><sub>Automated Phishing Tool.🐱💻🧷</sub></td>
-<td align="right"><b>457</b></td>
-<td align="right">112</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -743,7 +743,7 @@
 | Swift | 3 | ▉ | 2.0k | #20 <a href="https://github.com/sameerasw/airsync-mac">sameerasw/airsync-mac</a> |
 | CSS | 3 | ▉ | 1.8k | #29 <a href="https://github.com/nimsandu/spicetify-bloom">nimsandu/spicetify-bloom</a> |
 | PHP | 3 | ▉ | 1.2k | #51 <a href="https://github.com/Thavarshan/fetch-php">Thavarshan/fetch-php</a> |
-| HTML | 3 | ▉ | 1.0k | #49 <a href="https://github.com/Optane002/ZPhisher">Optane002/ZPhisher</a> |
+| HTML | 3 | ▉ | 1.0k | #48 <a href="https://github.com/Optane002/ZPhisher">Optane002/ZPhisher</a> |
 | Go | 2 | ▋ | 907 | #38 <a href="https://github.com/kasvith/simplelb">kasvith/simplelb</a> |
 | Java | 2 | ▋ | 856 | #36 <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices">JavatoDev-com/internet-banking-concept-…</a> |
 | Lua | 2 | ▋ | 770 | #47 <a href="https://github.com/s1n7ax/nvim-window-picker">s1n7ax/nvim-window-picker</a> |
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 222 stars; 150 attributed candidates are tracked.
-- 124 multi-repository owners are queued for expansion.
+- 112 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

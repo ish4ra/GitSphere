@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>384</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>384</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MC.json">JSON</a>
 
 </div>
 
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/LovelessCodes"><img src="https://avatars.githubusercontent.com/u/45143926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LovelessCodes"><b>LovelessCodes</b></a><br><sub>&#64;LovelessCodes</sub></td>
-<td align="right"><b>22</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">72</td>
 <td><sub>Monaco</sub></td>
 </tr>
@@ -213,37 +213,37 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/brocedes"><img src="https://avatars.githubusercontent.com/u/190531147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brocedes"><b>★</b></a><br><sub>&#64;brocedes</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td><sub>Monaco</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/alekzandev"><img src="https://avatars.githubusercontent.com/u/35435216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alekzandev"><b>Aleksandr Vallejo-Sánchez</b></a><br><sub>&#64;alekzandev</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">60</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/giraudremi92"><img src="https://avatars.githubusercontent.com/u/61706260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giraudremi92"><b>Rémi</b></a><br><sub>&#64;giraudremi92</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">15</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/linux-ur"><img src="https://avatars.githubusercontent.com/u/189643558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linux-ur"><b>Linux.user</b></a><br><sub>&#64;linux-ur</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">13</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/MDVsoft"><img src="https://avatars.githubusercontent.com/u/32441330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MDVsoft"><b>Andreas Beranek</b></a><br><sub>&#64;MDVsoft</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
+<td><sub>Monaco</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/brocedes"><img src="https://avatars.githubusercontent.com/u/190531147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brocedes"><b>★</b></a><br><sub>&#64;brocedes</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>

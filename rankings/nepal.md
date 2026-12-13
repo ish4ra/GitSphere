@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/vijaythapa333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaythapa333/django-student-management-system"><b>vijaythapa333/django-student-management-system</b></a><br><sub>This is a Simple Student Management System Developed for Educational Purpose using Python (Django).</sub></td>
 <td align="right"><b>443</b></td>
-<td align="right">278</td>
+<td align="right">279</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/AbhishekBarali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbhishekBarali/SpeakoFlow"><b>AbhishekBarali/SpeakoFlow</b></a><br><sub>Free, open-source offline voice dictation for Windows, macOS, and Linux. A Wispr Flow alternative with an AI assistant…</sub></td>
+<td align="right"><b>420</b></td>
+<td align="right">48</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/sarbagyastha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarbagyastha/flutter_rating_bar"><b>sarbagyastha/flutter&#95;rating&#95;bar</b></a><br><sub>⭐ Customizable rating bar for Flutter: any fraction, any icon, shape or widget, Material 3 Expressive morphing shapes,…</sub></td>
 <td align="right"><b>419</b></td>
 <td align="right">117</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/AbhishekBarali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbhishekBarali/SpeakoFlow"><b>AbhishekBarali/SpeakoFlow</b></a><br><sub>Free, open-source offline voice dictation for Windows, macOS, and Linux. A Wispr Flow alternative with an AI assistant…</sub></td>
-<td align="right"><b>419</b></td>
-<td align="right">48</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/vijaythapa333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaythapa333/web-design-course-restaurant"><b>vijaythapa333/web-design-course-restaurant</b></a><br><sub>This is a Restaurant Theme Website Template, designed using html and css.</sub></td>
 <td align="right"><b>274</b></td>
-<td align="right">200</td>
+<td align="right">199</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -740,7 +740,7 @@
 | HTML | 4 | █▊ | 1.4k | #24 <a href="https://github.com/NischalDawadi/Hyprlust">NischalDawadi/Hyprlust</a> |
 | Kotlin | 3 | █▍ | 2.8k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |
 | Java | 3 | █▍ | 1.1k | #31 <a href="https://github.com/gtiwari333/spring-boot-real-world-web-application-example">gtiwari333/spring-boot-real-world-web-a…</a> |
-| Rust | 3 | █▍ | 1.0k | #33 <a href="https://github.com/AbhishekBarali/SpeakoFlow">AbhishekBarali/SpeakoFlow</a> |
+| Rust | 3 | █▍ | 1.0k | #32 <a href="https://github.com/AbhishekBarali/SpeakoFlow">AbhishekBarali/SpeakoFlow</a> |
 | PHP | 3 | █▍ | 731 | #41 <a href="https://github.com/TheBinitGhimire/Web-Shells">TheBinitGhimire/Web-Shells</a> |
 | Go | 2 | ▉ | 967 | #23 <a href="https://github.com/dipeshdulal/clean-gin">dipeshdulal/clean-gin</a> |
 | Jupyter Notebook | 2 | ▉ | 899 | #17 <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing">ghimiresunil/LLM-PowerHouse-A-Curated-G…</a> |
@@ -760,7 +760,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 155 stars; 150 attributed candidates are tracked.
-- 134 multi-repository owners are queued for expansion.
+- 122 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/taiwan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/taiwan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 144</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/lin-ycv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lin-ycv/EverythingPowerToys"><b>lin-ycv/EverythingPowerToys</b></a><br><sub>Everything search plugin for PowerToys Run</sub></td>
-<td align="right"><b>3,398</b></td>
+<td align="right"><b>3,400</b></td>
 <td align="right">69</td>
 <td>C#</td>
 </tr>
@@ -445,8 +445,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/hothero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hothero/awesome-rails-gem"><b>hothero/awesome-rails-gem</b></a><br><sub>A collection of awesome Ruby Gems for Rails development.</sub></td>
-<td align="right"><b>2,801</b></td>
-<td align="right">280</td>
+<td align="right"><b>2,802</b></td>
+<td align="right">281</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,824 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

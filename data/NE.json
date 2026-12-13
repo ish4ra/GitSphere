@@ -5,7 +5,7 @@
 "country": {"code":"NE","name":"Niger","slug":"niger"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":65,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":17,"terms":65,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOOnQ8Wg","name":"d4rt","nameWithOwner":"kodjodevf/d4rt","url":"https://github.com/kodjodevf/d4rt","description":"An interpreter and runtime for the Dart language","stars":77,"forks":10,"primaryLanguage":"Dart","license":{"spdxId":"MIT"},"createdAt":"2025-05-09T14:56:50Z","pushedAt":"2026-10-21T12:35:37Z","archived":false,"owner":{"login":"kodjodevf","name":"Moustapha Kodjo Amadou","type":"User","url":"https://github.com/kodjodevf","location":"Niamey,Niger","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOOQL1zw","name":"aiomax","nameWithOwner":"dpnspn/aiomax","url":"https://github.com/dpnspn/aiomax","description":"Asynchronous framework for Max Bot API","stars":41,"forks":20,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2025-03-28T10:54:11Z","pushedAt":"2026-07-14T21:49:11Z","archived":true,"owner":{"login":"dpnspn","name":"OAA DPNSPN","type":"Organization","url":"https://github.com/dpnspn","location":"Niger","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOL2i41Q","name":"Bank","nameWithOwner":"Le0Staf/Bank","url":"https://github.com/Le0Staf/Bank","description":null,"stars":1,"forks":0,"primaryLanguage":"C#","license":null,"createdAt":"2024-05-03T07:19:59Z","pushedAt":"2024-05-24T08:13:41Z","archived":false,"owner":{"login":"Le0Staf","name":"Leo Staf","type":"User","url":"https://github.com/Le0Staf","location":"Niger","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOPbElsw","name":"Forge-1.7.10-JNI-SDK","nameWithOwner":"LeftClicka/Forge-1.7.10-JNI-SDK","url":"https://github.com/LeftClicka/Forge-1.7.10-JNI-SDK","description":"A JNI SDK for interacting with 1.7.10 Forge Minecraft.","stars":1,"forks":0,"primaryLanguage":"C++","license":{"spdxId":"CC0-1.0"},"createdAt":"2025-08-09T13:38:09Z","pushedAt":"2025-08-23T21:31:53Z","archived":false,"owner":{"login":"LeftClicka","name":"LeftClicka","type":"User","url":"https://github.com/LeftClicka","location":"Niamey","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "b9deba3de397a863",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "767d0f074f3482ea",
+"updatedAt": "2026-12-13T22:43:05.912Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-13T22:43:05.912Z"
 }

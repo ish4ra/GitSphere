@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GW.json">JSON</a>
 
-> **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -40,35 +38,35 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><img src="https://github.com/gilgilberto31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gilgilberto31/receitawebDevHoster"><b>gilgilberto31/receitawebDevHoster</b></a></td>
+<td><img src="https://github.com/gilgilberto31.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gilgilberto31/receitawebDevHoster"><b>gilgilberto31/receitawebDevHoster</b></a><br><sub>receita360 web de produção co Dev local</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/augoju.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augoju/BitProYoS"><b>augoju/BitProYoS</b></a></td>
+<td><img src="https://github.com/augoju.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augoju/BitProYoS"><b>augoju/BitProYoS</b></a><br><sub>Bitirme Proje Yönetim Sistemi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/baiojava.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baiojava/baiojava"><b>baiojava/baiojava</b></a></td>
+<td><img src="https://github.com/baiojava.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baiojava/baiojava"><b>baiojava/baiojava</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/baldeinfamara10-droid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baldeinfamara10-droid/Primeiro-projecto-"><b>baldeinfamara10-droid/Primeiro-projecto-</b></a></td>
+<td><img src="https://github.com/baldeinfamara10-droid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baldeinfamara10-droid/Primeiro-projecto-"><b>baldeinfamara10-droid/Primeiro-projecto-</b></a><br><sub>Meu primeiro projecto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/baribucirio-cmyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baribucirio-cmyk/site-clone-do-celular"><b>baribucirio-cmyk/site-clone-do-celular</b></a></td>
+<td><img src="https://github.com/baribucirio-cmyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baribucirio-cmyk/site-clone-do-celular"><b>baribucirio-cmyk/site-clone-do-celular</b></a><br><sub>selular no nuvem</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -82,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/emanuelnanquida779-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emanuelnanquida779-oss/Projetogit"><b>emanuelnanquida779-oss/Projetogit</b></a></td>
+<td><img src="https://github.com/emanuelnanquida779-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emanuelnanquida779-oss/Projetogit"><b>emanuelnanquida779-oss/Projetogit</b></a><br><sub>Projeto em que eu aprendo a utilizar o Git.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -163,7 +161,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 16 attributed candidates are tracked.
-- 11 entries were carried over from the previous dataset and are pending revalidation.
 - 34 multi-repository owners are queued for expansion.
 - **Location discovery:** term 25 of 49 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

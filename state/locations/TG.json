@@ -6,9 +6,9 @@
 "terms": {"count":37,"fingerprint":"37:33623abe"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Togo","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:12:00.167Z","stats":{"splits":24,"leaves":23,"pages":24}},
+"active": {"term":"Togo","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:12:00.167Z","stats":{"splits":25,"leaves":24,"pages":29}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":48,"pages":24,"accounts":137},
+"stats": {"requests":54,"pages":29,"accounts":361},
 "updatedAt": "2026-11-24T11:12:00.167Z"
 }

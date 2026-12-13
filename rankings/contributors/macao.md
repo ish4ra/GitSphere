@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;64k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;64k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MO.json">JSON</a>
 
 </div>
 
@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/mugpeng"><img src="https://avatars.githubusercontent.com/u/52995448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mugpeng"><b>Peng</b></a><br><sub>&#64;mugpeng · 68 followers</sub></td>
+<td align="right"><b>3,045</b></td>
+<td align="right">2,908</td>
+<td align="right">47</td>
+<td align="right">0</td>
+<td align="right">38</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/sfcheung"><img src="https://avatars.githubusercontent.com/u/7019263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sfcheung"><b>Shu Fai Cheung</b></a><br><sub>&#64;sfcheung · 27 followers</sub></td>
 <td align="right"><b>2,873</b></td>
 <td align="right">2,400</td>
 <td align="right">453</td>
 <td align="right">0</td>
 <td align="right">16</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/mugpeng"><img src="https://avatars.githubusercontent.com/u/52995448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mugpeng"><b>Peng</b></a><br><sub>&#64;mugpeng · 68 followers</sub></td>
-<td align="right"><b>2,397</b></td>
-<td align="right">2,256</td>
-<td align="right">49</td>
-<td align="right">0</td>
-<td align="right">38</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/k-macao"><img src="https://avatars.githubusercontent.com/u/248604011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k-macao"><b>know-macao</b></a><br><sub>&#64;k-macao · 4 followers</sub></td>
-<td align="right"><b>2,073</b></td>
-<td align="right">1,501</td>
-<td align="right">470</td>
+<td align="right"><b>2,160</b></td>
+<td align="right">1,572</td>
+<td align="right">487</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -941,8 +941,8 @@
 | 105 | [YANG SHIYUAN](https://github.com/YangSY0628) <sub>&#64;YangSY0628</sub> | **10** | 7 | 0 | 0 | 1 |
 | 106 | [Ruiyang Zhang](https://github.com/Ruiyang-061X) <sub>&#64;Ruiyang-061X</sub> | **9** | 8 | 0 | 0 | 0 |
 | 107 | [Mengyang Liu](https://github.com/liu-mengyang) <sub>&#64;liu-mengyang</sub> | **9** | 6 | 0 | 0 | 0 |
-| 108 | [Dr. Liu-Yinlong](https://github.com/Liu-Yinlong) <sub>&#64;Liu-Yinlong</sub> | **8** | 7 | 0 | 0 | 0 |
-| 109 | [Comus Leong](https://github.com/comus) <sub>&#64;comus</sub> | **8** | 4 | 0 | 0 | 0 |
+| 108 | [Comus Leong](https://github.com/comus) <sub>&#64;comus</sub> | **9** | 5 | 0 | 0 | 0 |
+| 109 | [Dr. Liu-Yinlong](https://github.com/Liu-Yinlong) <sub>&#64;Liu-Yinlong</sub> | **8** | 7 | 0 | 0 | 0 |
 | 110 | [MartinLau](https://github.com/MartinLau7) <sub>&#64;MartinLau7</sub> | **8** | 1 | 0 | 1 | 1 |
 | 111 | [Raywong](https://github.com/raywongstudy) <sub>&#64;raywongstudy</sub> | **7** | 6 | 0 | 0 | 0 |
 | 112 | [YU JUNJIE](https://github.com/YuSekai) <sub>&#64;YuSekai</sub> | **7** | 1 | 3 | 0 | 0 |
@@ -981,14 +981,14 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Elder Ryan](https://github.com/RyanKung) <sub>&#64;RyanKung</sub> | **1,360** | #3 |
-| 🥈 | [know-macao](https://github.com/k-macao) <sub>&#64;k-macao</sub> | **470** | #8 |
-| 🥉 | [Shu Fai Cheung](https://github.com/sfcheung) <sub>&#64;sfcheung</sub> | **453** | #5 |
+| 🥈 | [know-macao](https://github.com/k-macao) <sub>&#64;k-macao</sub> | **487** | #8 |
+| 🥉 | [Shu Fai Cheung](https://github.com/sfcheung) <sub>&#64;sfcheung</sub> | **453** | #6 |
 | 4 | [peterchang](https://github.com/wahengchang) <sub>&#64;wahengchang</sub> | **388** | #12 |
 | 5 | [Simon Iong](https://github.com/simoniong) <sub>&#64;simoniong</sub> | **233** | #9 |
 | 6 | [Bo li (李波)](https://github.com/Boom5426) <sub>&#64;Boom5426</sub> | **60** | #18 |
 | 7 | [Wai Teng Chong](https://github.com/WaiTengChong) <sub>&#64;WaiTengChong</sub> | **56** | #38 |
 | 8 | [hheei](https://github.com/hheei) <sub>&#64;hheei</sub> | **50** | #7 |
-| 9 | [Peng](https://github.com/mugpeng) <sub>&#64;mugpeng</sub> | **49** | #6 |
+| 9 | [Peng](https://github.com/mugpeng) <sub>&#64;mugpeng</sub> | **47** | #5 |
 | 10 | [Ron](https://github.com/zerong7777-boop) <sub>&#64;zerong7777-boop</sub> | **27** | #22 |
 
 </details>
@@ -1023,7 +1023,7 @@
 | 5 | [hheei](https://github.com/hheei) <sub>&#64;hheei</sub> | **59** | #7 |
 | 6 | [Chinge Yang](https://github.com/ygqygq2) <sub>&#64;ygqygq2</sub> | **44** | #16 |
 | 7 | [zayn](https://github.com/DSYZayn) <sub>&#64;DSYZayn</sub> | **41** | #26 |
-| 8 | [Peng](https://github.com/mugpeng) <sub>&#64;mugpeng</sub> | **38** | #6 |
+| 8 | [Peng](https://github.com/mugpeng) <sub>&#64;mugpeng</sub> | **38** | #5 |
 | 9 | [Antonio Cheong](https://github.com/WindoC) <sub>&#64;WindoC</sub> | **37** | #33 |
 | 10 | [comsaint](https://github.com/comsaint) <sub>&#64;comsaint</sub> | **27** | #14 |
 

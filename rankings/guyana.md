@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GY.json">JSON</a>
 
-> **Not yet re-verified.** 44 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -411,28 +409,28 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/NMelville2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NMelville2000/Shein_Data_Cleaning_Assignment"><b>NMelville2000/Shein&#95;Data&#95;Cleaning&#95;Assignment</b></a></td>
+<td><img src="https://github.com/NMelville2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NMelville2000/Shein_Data_Cleaning_Assignment"><b>NMelville2000/Shein&#95;Data&#95;Cleaning&#95;Assignment</b></a><br><sub>Individual Assignment</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/1-2cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1-2cloud/1-2cloud"><b>1-2cloud/1-2cloud</b></a></td>
+<td><img src="https://github.com/1-2cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1-2cloud/1-2cloud"><b>1-2cloud/1-2cloud</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/1mIcxn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mIcxn/AnimeHubGY"><b>1mIcxn/AnimeHubGY</b></a></td>
+<td><img src="https://github.com/1mIcxn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mIcxn/AnimeHubGY"><b>1mIcxn/AnimeHubGY</b></a><br><sub>AnimeHub is a company located in the Berbice, Guyana. Due to increased demand for products AnimeHub decided to procure…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/Aether686.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aether686/Aether686"><b>Aether686/Aether686</b></a></td>
+<td><img src="https://github.com/Aether686.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aether686/Aether686"><b>Aether686/Aether686</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -446,14 +444,14 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/akeemkip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akeemkip/akeemkip"><b>akeemkip/akeemkip</b></a></td>
+<td><img src="https://github.com/akeemkip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akeemkip/akeemkip"><b>akeemkip/akeemkip</b></a><br><sub>My GitHub profile</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/Alisha45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alisha45/Alisha45"><b>Alisha45/Alisha45</b></a></td>
+<td><img src="https://github.com/Alisha45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alisha45/Alisha45"><b>Alisha45/Alisha45</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -481,21 +479,21 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/Arianne96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arianne96/mammal.RILLogging"><b>Arianne96/mammal.RILLogging</b></a></td>
+<td><img src="https://github.com/Arianne96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arianne96/mammal.RILLogging"><b>Arianne96/mammal.RILLogging</b></a><br><sub>This repository contains camera trap data used in the paper &quot;Keep calm and travel on – Exploring logging road use by te…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/Avatarwhyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Avatarwhyte/remote-work-wellbeing-study"><b>Avatarwhyte/remote-work-wellbeing-study</b></a></td>
+<td><img src="https://github.com/Avatarwhyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Avatarwhyte/remote-work-wellbeing-study"><b>Avatarwhyte/remote-work-wellbeing-study</b></a><br><sub>a research project structure for an HR study on remote works impact on employee well-being</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/barryedx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barryedx/TestGitHub"><b>barryedx/TestGitHub</b></a></td>
+<td><img src="https://github.com/barryedx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barryedx/TestGitHub"><b>barryedx/TestGitHub</b></a><br><sub>My First Git Repo!</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -509,14 +507,14 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/bggiles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bggiles/CleaningDataAssignment"><b>bggiles/CleaningDataAssignment</b></a></td>
+<td><img src="https://github.com/bggiles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bggiles/CleaningDataAssignment"><b>bggiles/CleaningDataAssignment</b></a><br><sub>Assignment for Cleaning Data course</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/Candaice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Candaice/coursea-test"><b>Candaice/coursea-test</b></a></td>
+<td><img src="https://github.com/Candaice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Candaice/coursea-test"><b>Candaice/coursea-test</b></a><br><sub>Coursra test repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -530,7 +528,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/citboynick97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/citboynick97/ABOUT-ME"><b>citboynick97/ABOUT-ME</b></a></td>
+<td><img src="https://github.com/citboynick97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/citboynick97/ABOUT-ME"><b>citboynick97/ABOUT-ME</b></a><br><sub>My name is Nick I&#39;m 19 from Guyana. I&#39;m a second year Information Systems student in the University of Guyana. I&#39;m also…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -551,7 +549,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/ClivonIsaacs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClivonIsaacs/Frontend-Bootcamp"><b>ClivonIsaacs/Frontend-Bootcamp</b></a></td>
+<td><img src="https://github.com/ClivonIsaacs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClivonIsaacs/Frontend-Bootcamp"><b>ClivonIsaacs/Frontend-Bootcamp</b></a><br><sub>A fully responsive and modern Frontend Bootcamp landing page built with HTML5, Bootstrap 5, and Bootstrap Icons. This p…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -579,7 +577,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/DarianYaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarianYaw/HelloWorldTest1"><b>DarianYaw/HelloWorldTest1</b></a></td>
+<td><img src="https://github.com/DarianYaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarianYaw/HelloWorldTest1"><b>DarianYaw/HelloWorldTest1</b></a><br><sub>Might Build a Website using claude</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -593,7 +591,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/Dave-Singh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dave-Singh/dave-singh.github.io"><b>Dave-Singh/dave-singh.github.io</b></a></td>
+<td><img src="https://github.com/Dave-Singh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dave-Singh/dave-singh.github.io"><b>Dave-Singh/dave-singh.github.io</b></a><br><sub>Portfolio Website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -621,7 +619,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/DevinNaraine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevinNaraine/hello-world"><b>DevinNaraine/hello-world</b></a></td>
+<td><img src="https://github.com/DevinNaraine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevinNaraine/hello-world"><b>DevinNaraine/hello-world</b></a><br><sub>Testing out GitHub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -635,21 +633,21 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/devsalt-png.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devsalt-png/pilgrimage"><b>devsalt-png/pilgrimage</b></a></td>
+<td><img src="https://github.com/devsalt-png.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devsalt-png/pilgrimage"><b>devsalt-png/pilgrimage</b></a><br><sub>&#91;STC&#93; A 2D adventure RPG in which you journey to meet your god.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/dexterouss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dexterouss/Projects"><b>dexterouss/Projects</b></a></td>
+<td><img src="https://github.com/dexterouss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dexterouss/Projects"><b>dexterouss/Projects</b></a><br><sub>CDAC</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/dezh19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dezh19/prissy-store"><b>dezh19/prissy-store</b></a></td>
+<td><img src="https://github.com/dezh19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dezh19/prissy-store"><b>dezh19/prissy-store</b></a><br><sub>PRISSY — full clothing e-commerce store: React + Vite + Tailwind front end, Express + SQLite API. Accounts, admin dashb…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -670,7 +668,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/El-P93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/El-P93/Hello-world"><b>El-P93/Hello-world</b></a></td>
+<td><img src="https://github.com/El-P93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/El-P93/Hello-world"><b>El-P93/Hello-world</b></a><br><sub>My First Repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -684,7 +682,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/farahiskandar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farahiskandar/datasciencecoursera"><b>farahiskandar/datasciencecoursera</b></a></td>
+<td><img src="https://github.com/farahiskandar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farahiskandar/datasciencecoursera"><b>farahiskandar/datasciencecoursera</b></a><br><sub>Week 4 Assignment</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -698,7 +696,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/Gavin244.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gavin244/gavingibson"><b>Gavin244/gavingibson</b></a></td>
+<td><img src="https://github.com/Gavin244.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gavin244/gavingibson"><b>Gavin244/gavingibson</b></a><br><sub>my project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
@@ -712,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/Gopmyc973.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gopmyc973/Inudaris_Error_Versions"><b>Gopmyc973/Inudaris&#95;Error&#95;Versions</b></a></td>
+<td><img src="https://github.com/Gopmyc973.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gopmyc973/Inudaris_Error_Versions"><b>Gopmyc973/Inudaris&#95;Error&#95;Versions</b></a><br><sub>--This is the error version of Inudaris Project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Lua</td>
@@ -763,8 +761,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 44 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

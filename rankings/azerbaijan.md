@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/pubgrade"><b>kamranbekirovyz/pubgrade</b></a><br><sub>🧤 IDE extension for managing Flutter dependencies</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">6</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/zaurh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zaurh/CoTam"><b>zaurh/CoTam</b></a><br><sub>Messenger app for chatting.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/lamp_setup"><b>martian56/lamp&#95;setup</b></a><br><sub>Set up your LAMP easily.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/book-explorer"><b>martian56/book-explorer</b></a><br><sub>📚 Book Explorer – A sleek React + Tailwind web app for browsing and discovering books using the Open Library API. Sear…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/fuadalizada.com"><b>martian56/fuadalizada.com</b></a><br><sub>My personal portfolio site. Built with React 19, Vite, Tailwind CSS v4, and Motion.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/shahdag"><b>martian56/shahdag</b></a><br><sub>GOAL: Cook up a web browser in 4 hours</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/E0"><b>theahmadov/E0</b></a><br><sub>probability &amp; possibility</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">5</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/epoint-js"><b>martian56/epoint-js</b></a><br><sub>TypeScript client for the epoint.az payment gateway. All 30 endpoints, zero dependencies, runs on Node, Bun, Deno, brow…</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,14 +733,14 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 27 | ████████ | 5.6k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
-| TypeScript | 11 | ███▎ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
+| TypeScript | 10 | ███ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
 | No language detected | 9 | ██▋ | 841 | #16 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
 | Rust | 6 | █▊ | 812 | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
 | C# | 6 | █▊ | 752 | #12 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | Dart | 6 | █▊ | 714 | #13 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
+| Kotlin | 5 | █▌ | 528 | #15 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | Swift | 5 | █▌ | 492 | #28 <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater">Nijat-Hamid/Debloatfy-Android&#95;App&#95;Deblo…</a> |
 | JavaScript | 5 | █▌ | 238 | #48 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
-| Kotlin | 4 | █▏ | 503 | #15 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | C | 4 | █▏ | 225 | #35 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | Astro | 3 | ▉ | 1.7k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
 | Go | 3 | ▉ | 918 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
@@ -750,7 +750,7 @@
 | QML | 1 | ▎ | 165 | #24 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
 | CSS | 1 | ▎ | 63 | #59 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
 | EJS | 1 | ▎ | 52 | #68 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |
-| Shell | 1 | ▎ | 25 | #95 <a href="https://github.com/martian56/lamp_setup">martian56/lamp&#95;setup</a> |
+| Shell | 1 | ▎ | 25 | #96 <a href="https://github.com/martian56/lamp_setup">martian56/lamp&#95;setup</a> |
 
 </details>
 
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- 141 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

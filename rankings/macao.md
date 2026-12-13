@@ -577,150 +577,150 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/awesome-FMCW-LiDAR"><b>DoongLi/awesome-FMCW-LiDAR</b></a><br><sub>A curated list of FMCW-LiDAR papers and resources.</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">6</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/addzram"><b>spiritLHLS/addzram</b></a><br><sub>为linux服务器启用zram设备压缩内存 Enable zram device to compress memory for linux servers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Pandede.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pandede/WPODNet-Pytorch"><b>Pandede/WPODNet-Pytorch</b></a><br><sub>The implementation of ECCV 2018 paper &quot;License Plate Detection and Recognition in Unconstrained Scenarios&quot; in PyTorch</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/wangshanwen001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wangshanwen001/Reservation"><b>wangshanwen001/Reservation</b></a><br><sub>基于SpringBoot的网上订餐系统</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">3</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/addswap"><b>spiritLHLS/addswap</b></a><br><sub>为kvm、openvz虚拟化的linux服务器增加swap分区，请确保在root权限下使用(Add swap partition for Linux server with kvm or openvz, please make sure…</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">6</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/FinalDes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FinalDes/apollo-express-ts-server-boilerplate"><b>FinalDes/apollo-express-ts-server-boilerplate</b></a></td>
 <td align="right"><b>33</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/mhzs"><b>1595901624/mhzs</b></a><br><sub>麻花影视已凉 助手停更</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/LostClue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LostClue/nike_purchase_system"><b>LostClue/nike&#95;purchase&#95;system</b></a><br><sub>A software that can automatic login and purchase the limited distribution products in nike official website</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Awesome-Weight-Space-Programming"><b>Boom5426/Awesome-Weight-Space-Programming</b></a><br><sub>A curated collection of Weight-Space Programming and weight-centric research, covering weight understanding, generation…</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">8</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/investment-masters-handbook"><b>sou350121/investment-masters-handbook</b></a><br><sub>📈 传奇投资人智慧框架 &#124; IF-THEN 决策规则 &#124; LLM 友好 &#124; Legendary Investors&#39; Wisdom for AI &amp; Human</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/liu-mengyang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liu-mengyang/trt-elan"><b>liu-mengyang/trt-elan</b></a><br><sub>该项目实现了图像超分辨率算法ELAN的TensorRT版本。</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/zerong7777-boop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zerong7777-boop/gtcrn-light"><b>zerong7777-boop/gtcrn-light</b></a><br><sub>Operator-level compressed GTCRN with ERB-CRM pipeline preserved and DPGRNN intact, ready for edge deployment.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/StudyRust"><b>1595901624/StudyRust</b></a><br><sub>公众号：《Rust学习日记》Rust 学习日记 源码 ，让你的Rust从0基础小白到大牛</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">9</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ken0225.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ken0225/Reproducible-Research-Reliable-CE-TWC17"><b>ken0225/Reproducible-Research-Reliable-CE-TWC17</b></a><br><sub>Reproducible research on the paper “Reliable Beamspace Channel Estimation for Millimeter-Wave Massive MIMO Systems with…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">9</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/UM_CS_QE"><b>Boom5426/UM&#95;CS&#95;QE</b></a><br><sub>UM CIS PhD Qualifying Examination Resources - A curated collection of study notes, past materials, and preparation guid…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/yuzhang-zhong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuzhang-zhong/mcd-fries-architect"><b>yuzhang-zhong/mcd-fries-architect</b></a><br><sub>🍟 薯条建筑师 FriesCraft：真·物理重力的麦当劳薯条 3D 搭建游戏（麦当劳程序员节创意开发大赛参赛作品）</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/honeygain-one-click-command-installation"><b>spiritLHLS/honeygain-one-click-command-installation</b></a><br><sub>Run the honeygain client as a container on the Linux platform (ways to earn extra)</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">10</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/simmzx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simmzx/SynFrag"><b>simmzx/SynFrag</b></a><br><sub>Synthetic Accessibility via Fragment Assembly Generation</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/JipZeonGit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JipZeonGit/workbuddy-linux"><b>JipZeonGit/workbuddy-linux</b></a> <sub>archived</sub><br><sub>WorkBuddy 的非官方 Linux 自动化移植与安装构建脚本工具</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">22</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ken0225.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ken0225/Multi-RIS-Doppler-Mitigation-Hardware-Impairments"><b>ken0225/Multi-RIS-Doppler-Mitigation-Hardware-Impairments</b></a><br><sub>Simulation code for “PI-Based High-Speed Communications with Multiple RISs: Doppler Mitigation and Hardware Impairments…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">5</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/Prompt-engineering-All-you-need-Cn"><b>sou350121/Prompt-engineering-All-you-need-Cn</b></a><br><sub>提示工程 Prompt-Engineering 的入门、进阶和最近技术文章翻译汇总。(&#42;每三天更)</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/MHFAN"><b>Boom5426/MHFAN</b></a><br><sub>Cell localization and counting: 1) Exponential Distance Transform Maps for Cell Localization; 2) Multi-scale Hypergraph…</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,17 +728,17 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by Python (25 repositories)</summary>
+<summary><b>18 languages</b> — led by Python (24 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 25 | ████████ | 2.7k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
-| No language detected | 22 | ███████ | 4.8k | #3 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
-| Shell | 11 | ███▌ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
-| JavaScript | 8 | ██▌ | 1.2k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
-| HTML | 6 | █▉ | 1.8k | #4 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
-| C++ | 6 | █▉ | 515 | #32 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
-| TypeScript | 4 | █▎ | 381 | #20 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
+| Python | 24 | ████████ | 2.7k | #5 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
+| No language detected | 23 | ███████▋ | 4.8k | #3 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
+| Shell | 11 | ███▋ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
+| JavaScript | 8 | ██▋ | 1.2k | #14 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
+| HTML | 6 | ██ | 1.8k | #4 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
+| C++ | 6 | ██ | 515 | #32 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
+| TypeScript | 4 | █▍ | 381 | #20 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
 | Jupyter Notebook | 3 | █ | 253 | #25 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
 | MATLAB | 3 | █ | 134 | #49 <a href="https://github.com/ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications">ken0225/Framework-of-Robust-Transmissio…</a> |
 | Rust | 2 | ▋ | 862 | #6 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
@@ -749,7 +749,7 @@
 | Kotlin | 1 | ▍ | 71 | #56 <a href="https://github.com/chunyangnet/ComicPlus_Pure">chunyangnet/ComicPlus&#95;Pure</a> |
 | R | 1 | ▍ | 63 | #64 <a href="https://github.com/GangLiLab/genekitr">GangLiLab/genekitr</a> |
 | PHP | 1 | ▍ | 55 | #70 <a href="https://github.com/NetherXiaoYu/CloudTowerIDC">NetherXiaoYu/CloudTowerIDC</a> |
-| C | 1 | ▍ | 28 | #91 <a href="https://github.com/1595901624/StudyRust">1595901624/StudyRust</a> |
+| C | 1 | ▍ | 28 | #92 <a href="https://github.com/1595901624/StudyRust">1595901624/StudyRust</a> |
 
 </details>
 
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
-- 144 multi-repository owners are queued for expansion.
+- 143 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 16 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

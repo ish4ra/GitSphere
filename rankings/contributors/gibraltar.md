@@ -206,21 +206,21 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/nats12"><img src="https://avatars.githubusercontent.com/u/15801768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nats12"><b>Natalie Mclaren</b></a><br><sub>&#64;nats12 · 17 followers</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">22</td>
+<td align="right">6</td>
+<td align="right">21</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/datsimon-design"><img src="https://avatars.githubusercontent.com/u/233260272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datsimon-design"><b>Simon Gendrisch</b></a><br><sub>&#64;datsimon-design · 1 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">48</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/nats12"><img src="https://avatars.githubusercontent.com/u/15801768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nats12"><b>Natalie Mclaren</b></a><br><sub>&#64;nats12 · 17 followers</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">22</td>
-<td align="right">6</td>
-<td align="right">19</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -629,7 +629,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **27** | #3 |
-| 🥈 | [Natalie Mclaren](https://github.com/nats12) <sub>&#64;nats12</sub> | **19** | #22 |
+| 🥈 | [Natalie Mclaren](https://github.com/nats12) <sub>&#64;nats12</sub> | **21** | #21 |
 | 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **7** | #1 |
 | 4 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **2** | #8 |
 | 5 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **1** | #2 |

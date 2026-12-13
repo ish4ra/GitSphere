@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>27</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;216 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HM.json">JSON</a>
 
-> **Not yet re-verified.** 19 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -89,14 +87,14 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/cewmates-1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cewmates-1/GameTrade"><b>cewmates-1/GameTrade</b></a></td>
+<td><img src="https://github.com/cewmates-1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cewmates-1/GameTrade"><b>cewmates-1/GameTrade</b></a><br><sub>A MERN full stack web app repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/CoderRoyale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoderRoyale/CoderRoyale"><b>CoderRoyale/CoderRoyale</b></a></td>
+<td><img src="https://github.com/CoderRoyale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoderRoyale/CoderRoyale"><b>CoderRoyale/CoderRoyale</b></a><br><sub>Read me, read my life, read my story</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -110,7 +108,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/dreamybitchlulu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreamybitchlulu/dreamybitchlulu"><b>dreamybitchlulu/dreamybitchlulu</b></a></td>
+<td><img src="https://github.com/dreamybitchlulu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreamybitchlulu/dreamybitchlulu"><b>dreamybitchlulu/dreamybitchlulu</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -124,35 +122,35 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/GallusOleracea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GallusOleracea/.github"><b>GallusOleracea/.github</b></a></td>
+<td><img src="https://github.com/GallusOleracea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GallusOleracea/.github"><b>GallusOleracea/.github</b></a><br><sub>...</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/hauntenterprises.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hauntenterprises/.github"><b>hauntenterprises/.github</b></a></td>
+<td><img src="https://github.com/hauntenterprises.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hauntenterprises/.github"><b>hauntenterprises/.github</b></a><br><sub>Welcome to Haunt Enterprises.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/Iguana-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iguana-Team/data-related"><b>Iguana-Team/data-related</b></a></td>
+<td><img src="https://github.com/Iguana-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iguana-Team/data-related"><b>Iguana-Team/data-related</b></a><br><sub>ML related part</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/JeremyMcfly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JeremyMcfly/gbgreen"><b>JeremyMcfly/gbgreen</b></a></td>
+<td><img src="https://github.com/JeremyMcfly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JeremyMcfly/gbgreen"><b>JeremyMcfly/gbgreen</b></a><br><sub>gameboy emulator made by a beginner on c++</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/MM-Industries.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MM-Industries/demo-repository"><b>MM-Industries/demo-repository</b></a></td>
+<td><img src="https://github.com/MM-Industries.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MM-Industries/demo-repository"><b>MM-Industries/demo-repository</b></a><br><sub>A code repository designed to show the best GitHub has to offer.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -166,10 +164,10 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/R-Pax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R-Pax/dev"><b>R-Pax/dev</b></a></td>
+<td><img src="https://github.com/R-Pax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R-Pax/dev"><b>R-Pax/dev</b></a><br><sub>Personal configs for all OSs I use when developing software</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>CSS</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -180,14 +178,14 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/shruubsspoons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shruubsspoons/do-not-use-byet-host"><b>shruubsspoons/do-not-use-byet-host</b></a></td>
+<td><img src="https://github.com/shruubsspoons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shruubsspoons/do-not-use-byet-host"><b>shruubsspoons/do-not-use-byet-host</b></a><br><sub>yes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/synclyn-templates.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/synclyn-templates/TypeRaceBot"><b>synclyn-templates/TypeRaceBot</b></a></td>
+<td><img src="https://github.com/synclyn-templates.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/synclyn-templates/TypeRaceBot"><b>synclyn-templates/TypeRaceBot</b></a><br><sub>⌨️A Type Racing Discord Bot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -232,9 +230,9 @@
 | C | 1 | ▊ | 1 | #7 <a href="https://github.com/DuLeGroup/DuLeHTTPD">DuLeGroup/DuLeHTTPD</a> |
 | Java | 1 | ▊ | 1 | #5 <a href="https://github.com/B9JagoNgadpro/PencarianFiltrasi">B9JagoNgadpro/PencarianFiltrasi</a> |
 | R | 1 | ▊ | 1 | #6 <a href="https://github.com/SHOGGOTH-SECTOR/sica-fondt">SHOGGOTH-SECTOR/sica-fondt</a> |
-| CSS | 1 | ▊ | 0 | #21 <a href="https://github.com/R-Pax/dev">R-Pax/dev</a> |
 | JavaScript | 1 | ▊ | 0 | #23 <a href="https://github.com/shruubsspoons/do-not-use-byet-host">shruubsspoons/do-not-use-byet-host</a> |
 | Jupyter Notebook | 1 | ▊ | 0 | #17 <a href="https://github.com/Iguana-Team/data-related">Iguana-Team/data-related</a> |
+| Shell | 1 | ▊ | 0 | #21 <a href="https://github.com/R-Pax/dev">R-Pax/dev</a> |
 
 </details>
 
@@ -244,7 +242,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 27 attributed candidates are tracked.
-- 19 entries were carried over from the previous dataset and are pending revalidation.
 - 28 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

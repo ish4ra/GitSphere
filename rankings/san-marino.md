@@ -6,16 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/san-marino.md">👥<br><sub>Developers</sub><br><sub>🟢 129</sub></a> | <a href="./contributors/san-marino.md">🔥<br><sub>Contributors</sub><br><sub>🟢 58</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 99</sub> | <a href="./developers/san-marino.md">👥<br><sub>Developers</sub><br><sub>🟢 129</sub></a> | <a href="./contributors/san-marino.md">🔥<br><sub>Contributors</sub><br><sub>🟢 58</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;514 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SM.json">JSON</a>
-
-> **Not yet re-verified.** 58 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>99</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;514 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SM.json">JSON</a>
 
 </div>
 
@@ -320,49 +318,49 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/dsii-2016-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsii-2016-unirsm/dsii-2016-archive"><b>dsii-2016-unirsm/dsii-2016-archive</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/dsii-2016-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsii-2016-unirsm/dsii-2016-archive"><b>dsii-2016-unirsm/dsii-2016-archive</b></a> <sub>archived</sub><br><sub>lab archive</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/del-2023-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/del-2023-unirsm/digital-experience-archive"><b>del-2023-unirsm/digital-experience-archive</b></a></td>
+<td><img src="https://github.com/del-2023-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/del-2023-unirsm/digital-experience-archive"><b>del-2023-unirsm/digital-experience-archive</b></a><br><sub>Digital Experience module archive</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/dsii-2018-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsii-2018-unirsm/dsii-2018-unirsm.github.io"><b>dsii-2018-unirsm/dsii-2018-unirsm.github.io</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/dsii-2018-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsii-2018-unirsm/dsii-2018-unirsm.github.io"><b>dsii-2018-unirsm/dsii-2018-unirsm.github.io</b></a> <sub>archived</sub><br><sub>lab website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/dsii-2019-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsii-2019-unirsm/archive"><b>dsii-2019-unirsm/archive</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/dsii-2019-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsii-2019-unirsm/archive"><b>dsii-2019-unirsm/archive</b></a> <sub>archived</sub><br><sub>DSII 2019 &#124; Laboratorio design di sistemi interattivi per informazione (ICAR/13)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/Design-dei-sistemi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Design-dei-sistemi/unirsm-2022"><b>Design-dei-sistemi/unirsm-2022</b></a></td>
+<td><img src="https://github.com/Design-dei-sistemi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Design-dei-sistemi/unirsm-2022"><b>Design-dei-sistemi/unirsm-2022</b></a><br><sub>Repository dei progetti finali degli studenti del corso di Design dei Sistemi 2022 del corso di laurea magistrale in In…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/gennaris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gennaris/myshoprepair"><b>gennaris/myshoprepair</b></a></td>
+<td><img src="https://github.com/gennaris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gennaris/myshoprepair"><b>gennaris/myshoprepair</b></a><br><sub>myShopRepair has a tool which allows you to check and repair your web-shop configuration in seconds.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/lorenzobob0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lorenzobob0/stomp-websockets"><b>lorenzobob0/stomp-websockets</b></a></td>
+<td><img src="https://github.com/lorenzobob0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lorenzobob0/stomp-websockets"><b>lorenzobob0/stomp-websockets</b></a><br><sub>Fork of http://jmesnil.net/stomp-websocket/ for use with webpack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
@@ -376,14 +374,14 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/ACE27rsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ACE27rsm/portfolio_lucia"><b>ACE27rsm/portfolio&#95;lucia</b></a></td>
+<td><img src="https://github.com/ACE27rsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ACE27rsm/portfolio_lucia"><b>ACE27rsm/portfolio&#95;lucia</b></a><br><sub>Portfolio Lucia Zavatta</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/agentadept.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agentadept/poppymail"><b>agentadept/poppymail</b></a></td>
+<td><img src="https://github.com/agentadept.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agentadept/poppymail"><b>agentadept/poppymail</b></a><br><sub>Simple POP3 Authorization Script</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -404,7 +402,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/AlessandroBenti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlessandroBenti/funnel-templates"><b>AlessandroBenti/funnel-templates</b></a></td>
+<td><img src="https://github.com/AlessandroBenti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlessandroBenti/funnel-templates"><b>AlessandroBenti/funnel-templates</b></a><br><sub>Funnel Templates, progetto Bentivoglio Consulting. Template HTML, analisi VOC, materiali strategici per il progetto Fun…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -418,7 +416,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/arpatechnologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpatechnologies/arpatechnologies.github.io"><b>arpatechnologies/arpatechnologies.github.io</b></a></td>
+<td><img src="https://github.com/arpatechnologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpatechnologies/arpatechnologies.github.io"><b>arpatechnologies/arpatechnologies.github.io</b></a><br><sub>MasterFactory 4.0</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -432,42 +430,42 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/chorizoyammee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chorizoyammee/chorizoyammee"><b>chorizoyammee/chorizoyammee</b></a></td>
+<td><img src="https://github.com/chorizoyammee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chorizoyammee/chorizoyammee"><b>chorizoyammee/chorizoyammee</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/clagenna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clagenna/fattaass"><b>clagenna/fattaass</b></a></td>
+<td><img src="https://github.com/clagenna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clagenna/fattaass"><b>clagenna/fattaass</b></a><br><sub>Import e analisi delle fatture dell&#39;azienda dei Servizi RSM</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/davidedusi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidedusi/simpleauth"><b>davidedusi/simpleauth</b></a></td>
+<td><img src="https://github.com/davidedusi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidedusi/simpleauth"><b>davidedusi/simpleauth</b></a><br><sub>A simple authentication project.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/deansoribminster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deansoribminster/deansoribminster"><b>deansoribminster/deansoribminster</b></a></td>
+<td><img src="https://github.com/deansoribminster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deansoribminster/deansoribminster"><b>deansoribminster/deansoribminster</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/dennistiboni-extera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dennistiboni-extera/pimcore-formbuilder-to-db"><b>dennistiboni-extera/pimcore-formbuilder-to-db</b></a></td>
+<td><img src="https://github.com/dennistiboni-extera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dennistiboni-extera/pimcore-formbuilder-to-db"><b>dennistiboni-extera/pimcore-formbuilder-to-db</b></a><br><sub>dachcom-digital/pimcore-formbuilder Addon to save request to object</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/digital-experience-lab-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digital-experience-lab-unirsm/tagtool-sessions-2026-senigallia"><b>digital-experience-lab-unirsm/tagtool-sessions-2026-senigallia</b></a></td>
+<td><img src="https://github.com/digital-experience-lab-unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digital-experience-lab-unirsm/tagtool-sessions-2026-senigallia"><b>digital-experience-lab-unirsm/tagtool-sessions-2026-senigallia</b></a><br><sub>The Edipo sessions - Live drawing digital backgrounds for theatre performance &quot;Edipo Re Tiranno&quot; by Sofocle</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -488,7 +486,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/ellenico77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellenico77/lorextera.github.io"><b>ellenico77/lorextera.github.io</b></a></td>
+<td><img src="https://github.com/ellenico77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellenico77/ellenico77.github.io"><b>ellenico77/ellenico77.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -502,227 +500,220 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/Engstrom46180.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Engstrom46180/golden_section_search"><b>Engstrom46180/golden&#95;section&#95;search</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><img src="https://github.com/evolvableNFT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evolvableNFT/nextai-demo"><b>evolvableNFT/nextai-demo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/exteraAgency.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exteraAgency/nextjs-waste-circle"><b>exteraAgency/nextjs-waste-circle</b></a></td>
+<td align="right">70</td>
+<td><img src="https://github.com/exteraAgency.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exteraAgency/nextjs-waste-circle"><b>exteraAgency/nextjs-waste-circle</b></a><br><sub>waste circle web app</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/FIAMMAORO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FIAMMAORO/PortFolio"><b>FIAMMAORO/PortFolio</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Frikazoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Frikazoid/automidi"><b>Frikazoid/automidi</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
-<td><img src="https://github.com/gioele-santi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gioele-santi/nihon-sanmarino"><b>gioele-santi/nihon-sanmarino</b></a></td>
+<td align="right">73</td>
+<td><img src="https://github.com/gioele-santi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gioele-santi/nihon-sanmarino"><b>gioele-santi/nihon-sanmarino</b></a><br><sub>New version of association website based on Jekyll</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/githubforsample.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/githubforsample/hi"><b>githubforsample/hi</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
-<td><img src="https://github.com/jacquelinaWatson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jacquelinaWatson/Programming-Theory-Repo"><b>jacquelinaWatson/Programming-Theory-Repo</b></a></td>
+<td align="right">75</td>
+<td><img src="https://github.com/jacquelinaWatson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jacquelinaWatson/Programming-Theory-Repo"><b>jacquelinaWatson/Programming-Theory-Repo</b></a><br><sub>Submission 2 for Junior Programmer Pathway</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><img src="https://github.com/Lacroix83.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lacroix83/the-request"><b>Lacroix83/the-request</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">78</td>
+<td align="right">76</td>
 <td><img src="https://github.com/letvarhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/letvarhq/.github"><b>letvarhq/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><img src="https://github.com/lmacchiavelli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lmacchiavelli/assets"><b>lmacchiavelli/assets</b></a></td>
+<td align="right">77</td>
+<td><img src="https://github.com/lmacchiavelli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lmacchiavelli/assets"><b>lmacchiavelli/assets</b></a><br><sub>Static assets and files for external linking Immagini e file stat</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">78</td>
 <td><img src="https://github.com/lucabio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucabio/amabili-storie-demo"><b>lucabio/amabili-storie-demo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
-<td><img src="https://github.com/migastone-rsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/migastone-rsm/migasender.com"><b>migastone-rsm/migasender.com</b></a></td>
+<td align="right">79</td>
+<td><img src="https://github.com/migastone-rsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/migastone-rsm/migasender.com"><b>migastone-rsm/migasender.com</b></a><br><sub>Sito Migasender.com</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">82</td>
-<td><img src="https://github.com/mircotamburini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mircotamburini/mircotamburini"><b>mircotamburini/mircotamburini</b></a></td>
+<td align="right">80</td>
+<td><img src="https://github.com/NeedleCoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NeedleCoin/NeedleCoin"><b>NeedleCoin/NeedleCoin</b></a><br><sub>Updating</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
-<td><img src="https://github.com/NeedleCoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NeedleCoin/NeedleCoin"><b>NeedleCoin/NeedleCoin</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/NiykeeMoore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiykeeMoore/Weather-App"><b>NiykeeMoore/Weather-App</b></a></td>
+<td align="right">81</td>
+<td><img src="https://github.com/NiykeeMoore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiykeeMoore/Weather-App"><b>NiykeeMoore/Weather-App</b></a><br><sub>Single screen application interacting with API to get 5 days forecast in SwiftUI</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><img src="https://github.com/pier-zano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pier-zano/xbrl"><b>pier-zano/xbrl</b></a></td>
+<td align="right">82</td>
+<td><img src="https://github.com/pier-zano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pier-zano/xbrl"><b>pier-zano/xbrl</b></a><br><sub>sito xbrl san marino</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">83</td>
 <td><img src="https://github.com/pigorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pigorg/ai-financial-scanner-demo"><b>pigorg/ai-financial-scanner-demo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><img src="https://github.com/pop-sm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pop-sm/301pay-sdk"><b>pop-sm/301pay-sdk</b></a></td>
+<td align="right">84</td>
+<td><img src="https://github.com/pop-sm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pop-sm/301pay-sdk"><b>pop-sm/301pay-sdk</b></a><br><sub>Unofficial Node.js SDK for Klirway 301Pay APIs.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/Rimini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rimini/Foto"><b>Rimini/Foto</b></a></td>
+<td align="right">85</td>
+<td><img src="https://github.com/Rimini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rimini/Foto"><b>Rimini/Foto</b></a><br><sub>My photos</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/sarpatil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarpatil/template"><b>sarpatil/template</b></a></td>
+<td align="right">86</td>
+<td><img src="https://github.com/sarpatil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarpatil/template"><b>sarpatil/template</b></a><br><sub>Mod template for all our mods.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/SergioBartsovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergioBartsovski/UkrEthnoDumpCRM-Proxy-v2"><b>SergioBartsovski/UkrEthnoDumpCRM-Proxy-v2</b></a></td>
+<td align="right">87</td>
+<td><img src="https://github.com/SergioBartsovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergioBartsovski/UkrEthnoDumpCRM-Proxy-v2"><b>SergioBartsovski/UkrEthnoDumpCRM-Proxy-v2</b></a><br><sub>Scam repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><img src="https://github.com/simooooone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simooooone/border-radius"><b>simooooone/border-radius</b></a></td>
+<td align="right">88</td>
+<td><img src="https://github.com/simooooone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simooooone/border-radius"><b>simooooone/border-radius</b></a><br><sub>CSS border radius visualization webapp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/simorina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simorina/GraphResponsa"><b>simorina/GraphResponsa</b></a></td>
+<td align="right">89</td>
+<td><img src="https://github.com/simorina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simorina/GraphResponsa"><b>simorina/GraphResponsa</b></a><br><sub>Graph RAG assistant for the legislation of the Republic of San Marino. Neo4j knowledge graph (law, article, clause; cit…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">90</td>
 <td><img src="https://github.com/smartecons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smartecons/prova"><b>smartecons/prova</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/stefanoRSM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanoRSM/intro-html"><b>stefanoRSM/intro-html</b></a></td>
+<td align="right">91</td>
+<td><img src="https://github.com/stefanoRSM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanoRSM/intro-html"><b>stefanoRSM/intro-html</b></a><br><sub>A robot powered training repository :robot:</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">92</td>
 <td><img src="https://github.com/stfDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stfDeveloper/equiline"><b>stfDeveloper/equiline</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/tailerilluminator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tailerilluminator/tailerilluminator"><b>tailerilluminator/tailerilluminator</b></a></td>
+<td align="right">93</td>
+<td><img src="https://github.com/tailerilluminator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tailerilluminator/tailerilluminator"><b>tailerilluminator/tailerilluminator</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">94</td>
 <td><img src="https://github.com/thomasrenzini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasrenzini/thomasrenzini"><b>thomasrenzini/thomasrenzini</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Uff182.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Uff182/my-daily-money"><b>Uff182/my-daily-money</b></a></td>
+<td align="right">95</td>
+<td><img src="https://github.com/Uff182.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Uff182/my-daily-money"><b>Uff182/my-daily-money</b></a><br><sub>Automatically exported from code.google.com/p/my-daily-money</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Undefinetiv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Undefinetiv/my-first-repo"><b>Undefinetiv/my-first-repo</b></a></td>
+<td align="right">96</td>
+<td><img src="https://github.com/Undefinetiv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Undefinetiv/my-first-repo"><b>Undefinetiv/my-first-repo</b></a><br><sub>Practice account for learning Git</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">97</td>
 <td><img src="https://github.com/vechainfoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vechainfoundation/wallet-rpc-methods"><b>vechainfoundation/wallet-rpc-methods</b></a> <sub>archived</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/VisualTechnologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisualTechnologies/buyerportal"><b>VisualTechnologies/buyerportal</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/Xiangxiang-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xiangxiang-Li/XiangxiangLi-Website"><b>Xiangxiang-Li/XiangxiangLi-Website</b></a><br><sub>About me</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -730,22 +721,22 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by No language detected (25 repositories)</summary>
+<summary><b>18 languages</b> — led by No language detected (23 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 25 | ████████ | 5 | #21 <a href="https://github.com/GBerardi/ZS-SBSR">GBerardi/ZS-SBSR</a> |
-| JavaScript | 18 | █████▊ | 8 | #16 <a href="https://github.com/dsii-2020-unirsm/archive">dsii-2020-unirsm/archive</a> |
-| HTML | 9 | ██▉ | 0 | #47 <a href="https://github.com/Design-dei-sistemi/unirsm-2022">Design-dei-sistemi/unirsm-2022</a> |
-| PHP | 8 | ██▌ | 45 | #6 <a href="https://github.com/v1rx/userbar-generator">v1rx/userbar-generator</a> |
-| Python | 7 | ██▎ | 100 | #1 <a href="https://github.com/Llandy3d/pytheus">Llandy3d/pytheus</a> |
-| TypeScript | 6 | █▉ | 35 | #7 <a href="https://github.com/solarbeamio/solarbeam-interface">solarbeamio/solarbeam-interface</a> |
-| C++ | 5 | █▋ | 120 | #3 <a href="https://github.com/agustingianni/retools">agustingianni/retools</a> |
-| Java | 5 | █▋ | 5 | #18 <a href="https://github.com/botikasm/lyj-framework">botikasm/lyj-framework</a> |
-| C# | 4 | █▎ | 51 | #4 <a href="https://github.com/mikyll/UnityDOTS-Thesis">mikyll/UnityDOTS-Thesis</a> |
+| No language detected | 23 | ████████ | 5 | #21 <a href="https://github.com/GBerardi/ZS-SBSR">GBerardi/ZS-SBSR</a> |
+| JavaScript | 18 | ██████▎ | 8 | #16 <a href="https://github.com/dsii-2020-unirsm/archive">dsii-2020-unirsm/archive</a> |
+| HTML | 10 | ███▌ | 0 | #47 <a href="https://github.com/Design-dei-sistemi/unirsm-2022">Design-dei-sistemi/unirsm-2022</a> |
+| PHP | 9 | ███▏ | 45 | #6 <a href="https://github.com/v1rx/userbar-generator">v1rx/userbar-generator</a> |
+| Python | 6 | ██▏ | 100 | #1 <a href="https://github.com/Llandy3d/pytheus">Llandy3d/pytheus</a> |
+| TypeScript | 6 | ██▏ | 35 | #7 <a href="https://github.com/solarbeamio/solarbeam-interface">solarbeamio/solarbeam-interface</a> |
+| C++ | 5 | █▊ | 120 | #3 <a href="https://github.com/agustingianni/retools">agustingianni/retools</a> |
+| Java | 5 | █▊ | 5 | #18 <a href="https://github.com/botikasm/lyj-framework">botikasm/lyj-framework</a> |
+| C# | 4 | █▍ | 51 | #4 <a href="https://github.com/mikyll/UnityDOTS-Thesis">mikyll/UnityDOTS-Thesis</a> |
 | CSS | 3 | █ | 1 | #38 <a href="https://github.com/Fantafiga/website">Fantafiga/website</a> |
-| Dart | 2 | ▋ | 96 | #2 <a href="https://github.com/mikyll/ROQuiz">mikyll/ROQuiz</a> |
-| Swift | 2 | ▋ | 36 | #5 <a href="https://github.com/nicorsm/Gradiente">nicorsm/Gradiente</a> |
+| Dart | 2 | ▊ | 96 | #2 <a href="https://github.com/mikyll/ROQuiz">mikyll/ROQuiz</a> |
+| Swift | 2 | ▊ | 36 | #5 <a href="https://github.com/nicorsm/Gradiente">nicorsm/Gradiente</a> |
 | Jupyter Notebook | 1 | ▍ | 4 | #15 <a href="https://github.com/EE615/MonoSample">EE615/MonoSample</a> |
 | Makefile | 1 | ▍ | 3 | #20 <a href="https://github.com/robertgasperoni/PLC_INOUT">robertgasperoni/PLC&#95;INOUT</a> |
 | Objective-C | 1 | ▍ | 2 | #29 <a href="https://github.com/xStaqed/HelloC">xStaqed/HelloC</a> |
@@ -760,8 +751,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 102 attributed candidates are tracked.
-- 58 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 99 attributed candidates are tracked.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

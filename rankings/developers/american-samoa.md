@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../american-samoa.md">⭐<br><sub>Repositories</sub><br><sub>🟡 67</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 29</sub> | <a href="../contributors/american-samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 13</sub></a> |
+| <a href="../american-samoa.md">⭐<br><sub>Repositories</sub><br><sub>🟡 73</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 29</sub> | <a href="../contributors/american-samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 13</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>29</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>29</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AS.json">JSON</a>
 
 </div>
 

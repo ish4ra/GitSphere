@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>468</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>468</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IQ.json">JSON</a>
 
 </div>
 
@@ -60,21 +60,21 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/engsafaaj"><img src="https://avatars.githubusercontent.com/u/51041648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engsafaaj"><b>U تكنو</b></a><br><sub>&#64;engsafaaj</sub></td>
-<td align="right"><b>784</b></td>
+<td align="right"><b>783</b></td>
 <td align="right">61</td>
 <td><sub>Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/tatsumoto-ren"><img src="https://avatars.githubusercontent.com/u/69171671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatsumoto-ren"><b>Ren Tatsumoto</b></a><br><sub>&#64;tatsumoto-ren</sub></td>
-<td align="right"><b>769</b></td>
+<td align="right"><b>779</b></td>
 <td align="right">13</td>
 <td><sub>Baghdad</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/rahman-O"><img src="https://avatars.githubusercontent.com/u/56340698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahman-O"><b>Abdalrahman M.Mohhy</b></a><br><sub>&#64;rahman-O</sub></td>
-<td align="right"><b>666</b></td>
+<td align="right"><b>665</b></td>
 <td align="right">20</td>
 <td><sub>Iraq</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/arikarim"><img src="https://avatars.githubusercontent.com/u/73991906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arikarim"><b>Ari Karim</b></a><br><sub>&#64;arikarim</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">60</td>
 <td><sub>Kurdistan/Iraq</sub></td>
 </tr>
@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/kosratdev"><img src="https://avatars.githubusercontent.com/u/10336475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kosratdev"><b>Kosrat Ahmed</b></a><br><sub>&#64;kosratdev</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">58</td>
-<td><sub>Erbil, Iraq</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/Azad77"><img src="https://avatars.githubusercontent.com/u/31017704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azad77"><b>Dr Azad Rasul</b></a><br><sub>&#64;Azad77</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">55</td>
 <td><sub>Soran, Kurdistan Region, Iraq</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/kosratdev"><img src="https://avatars.githubusercontent.com/u/10336475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kosratdev"><b>Kosrat Ahmed</b></a><br><sub>&#64;kosratdev</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">58</td>
+<td><sub>Erbil, Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>

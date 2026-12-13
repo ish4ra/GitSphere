@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>713</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>713</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BF.json">JSON</a>
 
 </div>
 
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/ninjaparade"><img src="https://avatars.githubusercontent.com/u/228899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ninjaparade"><b>Ninja</b></a><br><sub>&#64;ninjaparade</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">79</td>
 <td><sub>Near you.</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/bsrodrigue"><img src="https://avatars.githubusercontent.com/u/50233108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsrodrigue"><b>Badini Rachid Rodrigue</b></a><br><sub>&#64;bsrodrigue</sub></td>
-<td align="right"><b>97</b></td>
+<td align="right"><b>96</b></td>
 <td align="right">15</td>
 <td><sub>Burkina Faso - Ouagadougou</sub></td>
 </tr>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/MannoBak"><img src="https://avatars.githubusercontent.com/u/142823204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MannoBak"><b>Hermann Bakouan</b></a><br><sub>&#64;MannoBak</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">15</td>
+<td align="right"><b>37</b></td>
+<td align="right">16</td>
 <td><sub>Ouagadougou,BURKINA FASO</sub></td>
 </tr>
 <tr>
@@ -409,24 +409,24 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/Rodhackgang"><img src="https://avatars.githubusercontent.com/u/116571045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rodhackgang"><b>Rodrigue Sama</b></a><br><sub>&#64;Rodhackgang</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">44</td>
+<td><sub>Ouagadougou, Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/Demahrix"><img src="https://avatars.githubusercontent.com/u/28694956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Demahrix"><b>Zougouri Ahmed</b></a><br><sub>&#64;Demahrix</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">14</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/AlassaneSakande"><img src="https://avatars.githubusercontent.com/u/84173235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlassaneSakande"><b>Alassane Sakande</b></a><br><sub>&#64;AlassaneSakande</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">7</td>
 <td><sub>Burkina Faso / Ouagadougou</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/Rodhackgang"><img src="https://avatars.githubusercontent.com/u/116571045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rodhackgang"><b>Rodrigue Sama</b></a><br><sub>&#64;Rodhackgang</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">44</td>
-<td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -743,8 +743,8 @@
 | 109 | [Enokdev](https://github.com/tky0065) <sub>&#64;tky0065</sub> | **5** | 79 | <sub>Burkina Faso</sub> |
 | 110 | [Hamed Sawadogo](https://github.com/HamedSawadogo) <sub>&#64;HamedSawadogo</sub> | **5** | 66 | <sub>Ouagadougou Burkina-Faso</sub> |
 | 111 | [Bationo Jonathan](https://github.com/Jojo-onedev) <sub>&#64;Jojo-onedev</sub> | **5** | 62 | <sub>Burkina Faso</sub> |
-| 112 | [ThierryTe](https://github.com/ThierryTe) <sub>&#64;ThierryTe</sub> | **5** | 40 | <sub>Burkina Faso/Ouagadougou</sub> |
-| 113 | [Jacob Evariste Tapsoba · Artemis](https://github.com/NeoArtemis37) <sub>&#64;NeoArtemis37</sub> | **5** | 39 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 112 | [Jacob Evariste Tapsoba · Artemis](https://github.com/NeoArtemis37) <sub>&#64;NeoArtemis37</sub> | **5** | 39 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 113 | [ThierryTe](https://github.com/ThierryTe) <sub>&#64;ThierryTe</sub> | **5** | 39 | <sub>Burkina Faso/Ouagadougou</sub> |
 | 114 | [mario niki](https://github.com/nikiema-marius) <sub>&#64;nikiema-marius</sub> | **5** | 34 | <sub>Burkina faso</sub> |
 | 115 | [Bere Wendpouiré Cephas Hiram](https://github.com/Cephcode) <sub>&#64;Cephcode</sub> | **5** | 30 | <sub>Burkina Faso</sub> |
 | 116 | [Ouedraogo Issaka](https://github.com/ouedraogoissaka00956) <sub>&#64;ouedraogoissaka00956</sub> | **5** | 20 | <sub>Ouagadougou, Burkina Faso</sub> |
@@ -797,7 +797,7 @@
 | 163 | [DOAMBA Lory Hesdrie](https://github.com/Lory578) <sub>&#64;Lory578</sub> | **4** | 2 | <sub>Burkina Faso</sub> |
 | 164 | [Mohamed Zongo](https://github.com/Mohamed-zongoSA) <sub>&#64;Mohamed-zongoSA</sub> | **4** | 2 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 165 | [martial bambara](https://github.com/bambara-martial) <sub>&#64;bambara-martial</sub> | **4** | 0 | <sub>burkina-faso (Ouagadougou)</sub> |
-| 166 | [Jean Louis DAYAMBA](https://github.com/jealsday) <sub>&#64;jealsday</sub> | **3** | 43 | <sub>Ouagadougou, Kadiogo, Burkina F…</sub> |
+| 166 | [Jean Louis DAYAMBA](https://github.com/jealsday) <sub>&#64;jealsday</sub> | **3** | 44 | <sub>Ouagadougou, Kadiogo, Burkina F…</sub> |
 | 167 | [Wend-Benedo Simeon ZONGO](https://github.com/73Simeon) <sub>&#64;73Simeon</sub> | **3** | 29 | <sub>Wayalghin, Ouagadougou, Burkina…</sub> |
 | 168 | [Relwindé](https://github.com/Relwinde) <sub>&#64;Relwinde</sub> | **3** | 22 | <sub>Burkina Faso</sub> |
 | 169 | [Fredisar&#64;Egocentrique](https://github.com/Fredisar) <sub>&#64;Fredisar</sub> | **3** | 19 | <sub>Burkina Faso</sub> |

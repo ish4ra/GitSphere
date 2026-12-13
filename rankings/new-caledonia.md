@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NC.json">JSON</a>
 
-> **Not yet re-verified.** 41 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -355,346 +353,346 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/hde08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hde08/Aspat_WesternPacific_Popgen"><b>hde08/Aspat&#95;WesternPacific&#95;Popgen</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/ISI-nc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ISI-nc/fragaria-adapter-couchdb"><b>ISI-nc/fragaria-adapter-couchdb</b></a><br><sub>CouchDb implémentation for fragaria</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/leleannec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leleannec/Tutorial"><b>leleannec/Tutorial</b></a><br><sub>Test</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/nwdaudt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nwdaudt/INCT-BAA_EA-Megafauna"><b>nwdaudt/INCT-BAA&#95;EA-Megafauna</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/pijunhuis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pijunhuis/yx-2109b"><b>pijunhuis/yx-2109b</b></a><br><sub>严选商城</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/soanakolokimoana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soanakolokimoana/soanakolokimoana.github.io"><b>soanakolokimoana/soanakolokimoana.github.io</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/SoleneDerville.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SoleneDerville/Krill-distribution-NCC"><b>SoleneDerville/Krill-distribution-NCC</b></a><br><sub>R codes used to generate predicted layers of krill distribution in the Northern California Current. Codes associated wi…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/StefanSpeter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StefanSpeter/motus-Flutter"><b>StefanSpeter/motus-Flutter</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/thomaswithlinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomaswithlinux/maj-auto-linux"><b>thomaswithlinux/maj-auto-linux</b></a><br><sub>Multi-distribution Bash script for automatic package updates, with detailed logs and an e-mail summary.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Traz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Traz/Four"><b>Traz/Four</b></a><br><sub>Exploration : Rails 4, Boostrap 3, ... A small project management step by step.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
-<td><img src="https://github.com/roly97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roly97/statasdmx"><b>roly97/statasdmx</b></a></td>
+<td align="right">58</td>
+<td><img src="https://github.com/roly97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roly97/statasdmx"><b>roly97/statasdmx</b></a><br><sub>Stata module for connecting to PDH.STAT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>Stata</td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><img src="https://github.com/sio-spc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sio-spc/technology-intake-tool"><b>sio-spc/technology-intake-tool</b></a></td>
+<td align="right">59</td>
+<td><img src="https://github.com/sio-spc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sio-spc/technology-intake-tool"><b>sio-spc/technology-intake-tool</b></a><br><sub>A lightweight way to frame new technology requests, identify practical guardrails, and route them to the right level of…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/sln-nc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sln-nc/adeunis-codecs-lib"><b>sln-nc/adeunis-codecs-lib</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
-<td><img src="https://github.com/5048tea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5048tea/5048tea"><b>5048tea/5048tea</b></a></td>
+<td align="right">61</td>
+<td><img src="https://github.com/5048tea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5048tea/5048tea"><b>5048tea/5048tea</b></a><br><sub>Rootbreaker</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/ahyolia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahyolia/PocketStars"><b>ahyolia/PocketStars</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/aldebiruka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aldebiruka/portfolio-tracker-spec"><b>aldebiruka/portfolio-tracker-spec</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Alexandre-JAMROZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexandre-JAMROZ/r313-mvc"><b>Alexandre-JAMROZ/r313-mvc</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/angelkae7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angelkae7/portfolio-angele"><b>angelkae7/portfolio-angele</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
-<td><img src="https://github.com/AviMcCartney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AviMcCartney/password_manager_in_assembly"><b>AviMcCartney/password&#95;manager&#95;in&#95;assembly</b></a></td>
+<td align="right">66</td>
+<td><img src="https://github.com/AviMcCartney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AviMcCartney/password_manager_in_assembly"><b>AviMcCartney/password&#95;manager&#95;in&#95;assembly</b></a><br><sub>Password Manager in assembly done by CATALA Alexandre, VERNANCHET Louis, WOLLMANN Dorian</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Assembly</td>
 </tr>
 <tr>
-<td align="right">66</td>
-<td><img src="https://github.com/BaptisteDlp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BaptisteDlp/FEM-Solver"><b>BaptisteDlp/FEM-Solver</b></a></td>
+<td align="right">67</td>
+<td><img src="https://github.com/BaptisteDlp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BaptisteDlp/FEM-Solver"><b>BaptisteDlp/FEM-Solver</b></a><br><sub>My own basic Finite Element Method Solver for 2D EDPs using P1 Polynoms on Triangular meshes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><img src="https://github.com/beezybits.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beezybits/cheatsheet-css-selectors"><b>beezybits/cheatsheet-css-selectors</b></a></td>
+<td align="right">68</td>
+<td><img src="https://github.com/beezybits.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beezybits/cheatsheet-css-selectors"><b>beezybits/cheatsheet-css-selectors</b></a><br><sub>This is a selection of CSS selectors. I completed this project while undertaking the Codecademy front-end engineer care…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/benfromlafabrik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benfromlafabrik/benfromlafabrik"><b>benfromlafabrik/benfromlafabrik</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/brandon9707.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brandon9707/disco"><b>brandon9707/disco</b></a></td>
+<td align="right">70</td>
+<td><img src="https://github.com/brandon9707.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brandon9707/disco"><b>brandon9707/disco</b></a><br><sub>Discord Python library for people that like to dance https://b1naryth1ef.github.io/disco/</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/CALINFO-NC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CALINFO-NC/jbang"><b>CALINFO-NC/jbang</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/CaruzzoC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CaruzzoC/coronavirus_drug_discovery_proj"><b>CaruzzoC/coronavirus&#95;drug&#95;discovery&#95;proj</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">72</td>
-<td><img src="https://github.com/chervince.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chervince/lily-jane-snake"><b>chervince/lily-jane-snake</b></a></td>
+<td><img src="https://github.com/CaruzzoC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CaruzzoC/coronavirus_drug_discovery_proj"><b>CaruzzoC/coronavirus&#95;drug&#95;discovery&#95;proj</b></a><br><sub>Repo for the coronavirus drug discovery Data Science project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/ColinMillar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColinMillar/FIRE"><b>ColinMillar/FIRE</b></a></td>
+<td><img src="https://github.com/chervince.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chervince/lily-jane-snake"><b>chervince/lily-jane-snake</b></a><br><sub>A gentle, no-fail Snake game for a 5-year-old (Python + Pygame)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/colleyfalasi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/colleyfalasi/githubtest"><b>colleyfalasi/githubtest</b></a></td>
+<td><img src="https://github.com/ColinMillar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColinMillar/FIRE"><b>ColinMillar/FIRE</b></a><br><sub>TUFCES Web</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/colleyfalasi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/colleyfalasi/githubtest"><b>colleyfalasi/githubtest</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/Couldosh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Couldosh/japon"><b>Couldosh/japon</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/cverons.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cverons/cverons"><b>cverons/cverons</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/darwiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwiin/java-soap-fraction-simplification"><b>darwiin/java-soap-fraction-simplification</b></a><br><sub>SOAP Java project to illustrate SOAP WS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/darwiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwiin/latex-classicalcv-en"><b>darwiin/latex-classicalcv-en</b></a><br><sub>Latex classical CV in english</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/darwiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwiin/symfony-short-link"><b>darwiin/symfony-short-link</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">80</td>
-<td><img src="https://github.com/Dev-Aulotte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dev-Aulotte/dotfiles"><b>Dev-Aulotte/dotfiles</b></a></td>
+<td align="right">81</td>
+<td><img src="https://github.com/Dev-Aulotte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dev-Aulotte/dotfiles"><b>Dev-Aulotte/dotfiles</b></a><br><sub>Public personal configuration</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/domcolas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/domcolas/odeva-odoo-modules"><b>domcolas/odeva-odoo-modules</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
-<td><img src="https://github.com/Dougniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dougniel/quarkus-rest-client-oidc-race-condition"><b>Dougniel/quarkus-rest-client-oidc-race-condition</b></a></td>
+<td align="right">83</td>
+<td><img src="https://github.com/Dougniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dougniel/quarkus-rest-client-oidc-race-condition"><b>Dougniel/quarkus-rest-client-oidc-race-condition</b></a><br><sub>Give evidence of a problem in Quarkus when using the OidcClient Reactive ClientFilter : within concurrent calls conditi…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/DroitAuVelo-NC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DroitAuVelo-NC/siteweb"><b>DroitAuVelo-NC/siteweb</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/Eli0uce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eli0uce/bebunk-escape-game"><b>Eli0uce/bebunk-escape-game</b></a></td>
+<td align="right">85</td>
+<td><img src="https://github.com/Eli0uce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eli0uce/bebunk-escape-game"><b>Eli0uce/bebunk-escape-game</b></a><br><sub>Cyber Gardiens Escape Game - Bebunk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><img src="https://github.com/emavinnundesputed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emavinnundesputed/emavinnundesputed"><b>emavinnundesputed/emavinnundesputed</b></a></td>
+<td align="right">86</td>
+<td><img src="https://github.com/emavinnundesputed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emavinnundesputed/emavinnundesputed"><b>emavinnundesputed/emavinnundesputed</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><img src="https://github.com/enumanc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enumanc/docker-centos7-lemp"><b>enumanc/docker-centos7-lemp</b></a></td>
+<td align="right">87</td>
+<td><img src="https://github.com/enumanc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enumanc/docker-centos7-lemp"><b>enumanc/docker-centos7-lemp</b></a><br><sub>DockerFile - NGINX + PHP7-FPM + MARIADB on CentOS7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><img src="https://github.com/eparama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eparama/wired-brain-recipes"><b>eparama/wired-brain-recipes</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">88</td>
-<td><img src="https://github.com/ermspc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ermspc/hello-world"><b>ermspc/hello-world</b></a></td>
+<td><img src="https://github.com/eparama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eparama/wired-brain-recipes"><b>eparama/wired-brain-recipes</b></a><br><sub>A collection of recipes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/f-k-z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f-k-z/kgb-2"><b>f-k-z/kgb-2</b></a></td>
+<td><img src="https://github.com/ermspc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ermspc/hello-world"><b>ermspc/hello-world</b></a><br><sub>Ceci est mon premier dépôt/repository</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/f-k-z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f-k-z/kgb-2"><b>f-k-z/kgb-2</b></a><br><sub>Create a web-based version 2 of KGB (the 1992 Cryo Interactive adventure game for Amiga and PC), built using Canvas and…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/fabricebouye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabricebouye/dvp-collection-extractor-javafx"><b>fabricebouye/dvp-collection-extractor-javafx</b></a></td>
+<td align="right">91</td>
+<td><img src="https://github.com/fabricebouye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fabricebouye/dvp-collection-extractor-javafx"><b>fabricebouye/dvp-collection-extractor-javafx</b></a><br><sub>Code exemple pour article sur les extracteurs en JavaFX pour Développez.com</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/fitnessbg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fitnessbg/crypto-bot"><b>fitnessbg/crypto-bot</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/FrederiqueLesne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FrederiqueLesne/van1"><b>FrederiqueLesne/van1</b></a></td>
+<td align="right">93</td>
+<td><img src="https://github.com/FrederiqueLesne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FrederiqueLesne/van1"><b>FrederiqueLesne/van1</b></a><br><sub>test of van1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/FurnalityNetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FurnalityNetwork/furnalitynetwork.github.io"><b>FurnalityNetwork/furnalitynetwork.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/gchenu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gchenu/react-admin-kit"><b>gchenu/react-admin-kit</b></a></td>
+<td align="right">95</td>
+<td><img src="https://github.com/gchenu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gchenu/react-admin-kit"><b>gchenu/react-admin-kit</b></a><br><sub>React Admin Kit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/GDI-NC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GDI-NC/GDI-Documentation"><b>GDI-NC/GDI-Documentation</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/hde08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hde08/Aspat_WesternPacific_Popgen"><b>hde08/Aspat&#95;WesternPacific&#95;Popgen</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -739,7 +737,7 @@
 | JavaScript | 11 | ███▉ | 73 | #8 <a href="https://github.com/magis-nc/esri-webappbuilder-widget-eDraw">magis-nc/esri-webappbuilder-widget-eDraw</a> |
 | HTML | 10 | ███▌ | 180 | #2 <a href="https://github.com/ellisp/forecastxgb-r-package">ellisp/forecastxgb-r-package</a> |
 | Java | 7 | ██▍ | 4 | #33 <a href="https://github.com/Heywir/annodiffract">Heywir/annodiffract</a> |
-| Shell | 6 | ██▏ | 32 | #9 <a href="https://github.com/pmietlicki/docker-rustdesk-web-client">pmietlicki/docker-rustdesk-web-client</a> |
+| Shell | 6 | ██▏ | 33 | #9 <a href="https://github.com/pmietlicki/docker-rustdesk-web-client">pmietlicki/docker-rustdesk-web-client</a> |
 | R | 5 | █▊ | 164 | #3 <a href="https://github.com/ellisp/forecastHybrid">ellisp/forecastHybrid</a> |
 | TypeScript | 5 | █▊ | 1 | #42 <a href="https://github.com/bpouzet/nc-domain-finder">bpouzet/nc-domain-finder</a> |
 | C++ | 3 | █ | 23 | #13 <a href="https://github.com/loxK/android_device_htc_hero">loxK/android&#95;device&#95;htc&#95;hero</a> |
@@ -752,10 +750,10 @@
 | C | 1 | ▍ | 6 | #23 <a href="https://github.com/Nem0oo/Flipper-zero---Bluetooth-camera-trigger">Nem0oo/Flipper-zero---Bluetooth-camera-…</a> |
 | Go | 1 | ▍ | 4 | #26 <a href="https://github.com/120dev/ElasticSearch-postgres">120dev/ElasticSearch-postgres</a> |
 | Dockerfile | 1 | ▍ | 3 | #30 <a href="https://github.com/xfouloux/docker-jackett">xfouloux/docker-jackett</a> |
-| CSS | 1 | ▍ | 1 | #52 <a href="https://github.com/soanakolokimoana/soanakolokimoana.github.io">soanakolokimoana/soanakolokimoana.githu…</a> |
-| Vue | 1 | ▍ | 1 | #51 <a href="https://github.com/pijunhuis/yx-2109b">pijunhuis/yx-2109b</a> |
-| Assembly | 1 | ▍ | 0 | #65 <a href="https://github.com/AviMcCartney/password_manager_in_assembly">AviMcCartney/password&#95;manager&#95;in&#95;assemb…</a> |
-| Stata | 1 | ▍ | 0 | #57 <a href="https://github.com/roly97/statasdmx">roly97/statasdmx</a> |
+| CSS | 1 | ▍ | 1 | #53 <a href="https://github.com/soanakolokimoana/soanakolokimoana.github.io">soanakolokimoana/soanakolokimoana.githu…</a> |
+| Vue | 1 | ▍ | 1 | #52 <a href="https://github.com/pijunhuis/yx-2109b">pijunhuis/yx-2109b</a> |
+| Assembly | 1 | ▍ | 0 | #66 <a href="https://github.com/AviMcCartney/password_manager_in_assembly">AviMcCartney/password&#95;manager&#95;in&#95;assemb…</a> |
+| Stata | 1 | ▍ | 0 | #58 <a href="https://github.com/roly97/statasdmx">roly97/statasdmx</a> |
 
 </details>
 
@@ -765,7 +763,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 41 entries were carried over from the previous dataset and are pending revalidation.
 - 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

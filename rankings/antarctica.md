@@ -222,13 +222,13 @@
 <td align="right">29</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/containers"><b>home-operations/containers</b></a><br><sub>Community project for building application containers</sub></td>
 <td align="right"><b>447</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/DawVert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DawVert/DawVert"><b>DawVert/DawVert</b></a><br><sub>DawVert - The DAW ConVERTer</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/paulaime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulaime/awesome-privacy"><b>paulaime/awesome-privacy</b></a><br><sub>A curated list of tools and services that respect your privacy.</sub></td>
 <td align="right"><b>418</b></td>
-<td align="right">96</td>
+<td align="right">97</td>
 <td>—</td>
 </tr>
 <tr>
@@ -501,14 +501,14 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/flate"><b>home-operations/flate</b></a><br><sub>Inflate, validate, and diff Flux resources ⇄</sub></td>
-<td align="right"><b>159</b></td>
+<td align="right"><b>161</b></td>
 <td align="right">26</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kopiur"><b>home-operations/kopiur</b></a><br><sub>A Kopia-native Kubernetes backup operator written in Rust</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">15</td>
 <td>Rust</td>
 </tr>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/token-list"><b>pancakeswap/token-list</b></a></td>
 <td align="right"><b>149</b></td>
-<td align="right">363</td>
+<td align="right">364</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/infinity-core"><b>pancakeswap/infinity-core</b></a></td>
 <td align="right"><b>115</b></td>
-<td align="right">122</td>
+<td align="right">121</td>
 <td>Solidity</td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 108 stars; 150 attributed candidates are tracked.
-- 137 multi-repository owners are queued for expansion.
+- 129 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

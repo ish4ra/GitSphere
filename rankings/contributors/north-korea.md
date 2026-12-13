@@ -359,15 +359,6 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/aMiscreant"><img src="https://avatars.githubusercontent.com/u/183762394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aMiscreant"><b>Miscreant</b></a><br><sub>&#64;aMiscreant · 7 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">25</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/Koekenpan333"><img src="https://avatars.githubusercontent.com/u/168471411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koekenpan333"><b>Koekenpan333</b></a><br><sub>&#64;Koekenpan333 · 1 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">12</td>
@@ -376,7 +367,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/theslycat"><img src="https://avatars.githubusercontent.com/u/102894611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theslycat"><b>sly</b></a><br><sub>&#64;theslycat · 3 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">22</td>
@@ -385,11 +376,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/lietcoin"><img src="https://avatars.githubusercontent.com/u/109925821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lietcoin"><b>ltecoin</b></a><br><sub>&#64;lietcoin · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">17</td>
 <td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/aMiscreant"><img src="https://avatars.githubusercontent.com/u/183762394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aMiscreant"><b>Miscreant</b></a><br><sub>&#64;aMiscreant · 7 followers</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">22</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/DynamiccGD"><img src="https://avatars.githubusercontent.com/u/169503049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DynamiccGD"><b>Dynamic</b></a><br><sub>&#64;DynamiccGD · 3 followers</sub></td>
+<td><a href="https://github.com/DynamiccGD"><img src="https://avatars.githubusercontent.com/u/169503049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DynamiccGD"><b>Dynamic</b></a><br><sub>&#64;DynamiccGD · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -761,7 +761,7 @@
 | 5 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **6** | #45 |
 | 6 | [Namit Kaushik](https://github.com/Foxtrot81) <sub>&#64;Foxtrot81</sub> | **5** | #35 |
 | 7 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **3** | #25 |
-| 8 | [ltecoin](https://github.com/lietcoin) <sub>&#64;lietcoin</sub> | **3** | #41 |
+| 8 | [ltecoin](https://github.com/lietcoin) <sub>&#64;lietcoin</sub> | **3** | #40 |
 | 9 | [Z-one Tian](https://github.com/ZuyuanTian) <sub>&#64;ZuyuanTian</sub> | **3** | #42 |
 | 10 | [kaelvanzz](https://github.com/kaelvanzz) <sub>&#64;kaelvanzz</sub> | **2** | #15 |
 
@@ -791,7 +791,7 @@
 | 6 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **3** | #25 |
 | 7 | [dl4194](https://github.com/dl4194) <sub>&#64;dl4194</sub> | **2** | #14 |
 | 8 | [Tsung](https://github.com/tsung-sc) <sub>&#64;tsung-sc</sub> | **2** | #34 |
-| 9 | [Koekenpan333](https://github.com/Koekenpan333) <sub>&#64;Koekenpan333</sub> | **2** | #39 |
+| 9 | [Koekenpan333](https://github.com/Koekenpan333) <sub>&#64;Koekenpan333</sub> | **2** | #38 |
 | 10 | [JOHNXTOPS](https://github.com/johnxedge) <sub>&#64;johnxedge</sub> | **2** | #57 |
 
 </details>

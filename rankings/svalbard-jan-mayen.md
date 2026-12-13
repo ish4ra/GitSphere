@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SJ.json">JSON</a>
 
-> **Not yet re-verified.** 16 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -278,7 +276,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/galdhopiggen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/galdhopiggen/kandlekeel"><b>galdhopiggen/kandlekeel</b></a></td>
+<td><img src="https://github.com/galdhopiggen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/galdhopiggen/kandlekeel"><b>galdhopiggen/kandlekeel</b></a><br><sub>The repository of sublime inspiration</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
@@ -292,147 +290,147 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/Bpascal396-sys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bpascal396-sys/LPPR-Legal-Files"><b>Bpascal396-sys/LPPR-Legal-Files</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/frombillyjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frombillyjoe/frombillyjoe"><b>frombillyjoe/frombillyjoe</b></a></td>
+<td><img src="https://github.com/frombillyjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frombillyjoe/frombillyjoe"><b>frombillyjoe/frombillyjoe</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><img src="https://github.com/JennyJohnsby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JennyJohnsby/Petagram"><b>JennyJohnsby/Petagram</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
+<td align="right">41</td>
+<td><img src="https://github.com/Maya-SV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maya-SV/Maya-SV"><b>Maya-SV/Maya-SV</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">42</td>
-<td><img src="https://github.com/Maya-SV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maya-SV/Maya-SV"><b>Maya-SV/Maya-SV</b></a></td>
+<td><img src="https://github.com/mikkeltoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikkeltoft/ERT-data-from-FoerstehyttePingo"><b>mikkeltoft/ERT-data-from-FoerstehyttePingo</b></a><br><sub>Measured and inverted electrical resistivity tomography data from Førstehytte Pingo, Svalbard</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/mikkeltoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikkeltoft/ERT-data-from-FoerstehyttePingo"><b>mikkeltoft/ERT-data-from-FoerstehyttePingo</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><img src="https://github.com/ngvrnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngvrnd/esp32_rgbw_panel_test"><b>ngvrnd/esp32&#95;rgbw&#95;panel&#95;test</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">45</td>
-<td><img src="https://github.com/nikanoyaboomboom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nikanoyaboomboom/nikanoyaboomboom"><b>nikanoyaboomboom/nikanoyaboomboom</b></a></td>
+<td align="right">44</td>
+<td><img src="https://github.com/nikanoyaboomboom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nikanoyaboomboom/nikanoyaboomboom"><b>nikanoyaboomboom/nikanoyaboomboom</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><img src="https://github.com/PiFader.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PiFader/WIFI-BOOTER"><b>PiFader/WIFI-BOOTER</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">47</td>
-<td><img src="https://github.com/PintCoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PintCoders/lazarus"><b>PintCoders/lazarus</b></a></td>
+<td align="right">46</td>
+<td><img src="https://github.com/PintCoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PintCoders/lazarus"><b>PintCoders/lazarus</b></a><br><sub>Containers purgatory ressurector</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><img src="https://github.com/PodziemnaOrganizacjaWulkaniczna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PodziemnaOrganizacjaWulkaniczna/czylibrusapojebalo"><b>PodziemnaOrganizacjaWulkaniczna/czylibrusapojebalo</b></a></td>
+<td align="right">47</td>
+<td><img src="https://github.com/PodziemnaOrganizacjaWulkaniczna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PodziemnaOrganizacjaWulkaniczna/czylibrusapojebalo"><b>PodziemnaOrganizacjaWulkaniczna/czylibrusapojebalo</b></a><br><sub>https://czylibrusapojebalo.pl/</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><img src="https://github.com/PrinsFrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrinsFrank/core-14-font-metrics"><b>PrinsFrank/core-14-font-metrics</b></a><br><sub>Font metrics for the core 14 PostScript Fonts</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><img src="https://github.com/PrinsFrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrinsFrank/ethicalsoftwarepledge.org"><b>PrinsFrank/ethicalsoftwarepledge.org</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><img src="https://github.com/PrinsFrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrinsFrank/glyph-lists"><b>PrinsFrank/glyph-lists</b></a><br><sub>Pre-parsed glyph lists as enums</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><img src="https://github.com/PrinsFrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrinsFrank/markdown-dom"><b>PrinsFrank/markdown-dom</b></a><br><sub>A minimal library to generate MarkDown DOM elements</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><img src="https://github.com/PrinsFrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrinsFrank/pdfparser-benchmarks"><b>PrinsFrank/pdfparser-benchmarks</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><img src="https://github.com/PrinsFrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrinsFrank/phprig"><b>PrinsFrank/phprig</b></a><br><sub>RIG scoring for PHP codebases</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><img src="https://github.com/PrinsFrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrinsFrank/Reach-Impact-Grade"><b>PrinsFrank/Reach-Impact-Grade</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Rang-du-fond.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rang-du-fond/aura-seeker-api"><b>Rang-du-fond/aura-seeker-api</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
+<td align="right">56</td>
+<td><img src="https://github.com/rxylsharts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rxylsharts/LPPR-Legal-Files"><b>rxylsharts/LPPR-Legal-Files</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
 <td align="right">57</td>
-<td><img src="https://github.com/sexyguylublukust.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sexyguylublukust/sexyguylublukust"><b>sexyguylublukust/sexyguylublukust</b></a></td>
+<td><img src="https://github.com/sexyguylublukust.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sexyguylublukust/sexyguylublukust"><b>sexyguylublukust/sexyguylublukust</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/SvalbardFHS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvalbardFHS/Spirologi"><b>SvalbardFHS/Spirologi</b></a></td>
+<td><img src="https://github.com/SvalbardFHS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvalbardFHS/Spirologi"><b>SvalbardFHS/Spirologi</b></a><br><sub>Nettside for forsker/tekno i Svalbard Folkehøgskole</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/YTHEDOGKING.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YTHEDOGKING/YTHEDOGKING"><b>YTHEDOGKING/YTHEDOGKING</b></a></td>
+<td><img src="https://github.com/YTHEDOGKING.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YTHEDOGKING/YTHEDOGKING"><b>YTHEDOGKING/YTHEDOGKING</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -453,13 +451,13 @@
 | Python | 5 | █▋ | 31 | #6 <a href="https://github.com/sunnyerteit/crackDesignStudy">sunnyerteit/crackDesignStudy</a> |
 | JavaScript | 3 | █ | 4 | #18 <a href="https://github.com/PrinsFrank/Spilled">PrinsFrank/Spilled</a> |
 | Java | 2 | ▋ | 20 | #8 <a href="https://github.com/milkdrinkers/Minecraft-Plugin-Template">milkdrinkers/Minecraft-Plugin-Template</a> |
-| C++ | 2 | ▋ | 0 | #44 <a href="https://github.com/ngvrnd/esp32_rgbw_panel_test">ngvrnd/esp32&#95;rgbw&#95;panel&#95;test</a> |
+| C++ | 2 | ▋ | 0 | #43 <a href="https://github.com/ngvrnd/esp32_rgbw_panel_test">ngvrnd/esp32&#95;rgbw&#95;panel&#95;test</a> |
 | KoLMafia ASH | 1 | ▍ | 54 | #5 <a href="https://github.com/loathers/autoscend">loathers/autoscend</a> |
 | C | 1 | ▍ | 8 | #12 <a href="https://github.com/encrize/fukOS">encrize/fukOS</a> |
 | Dart | 1 | ▍ | 1 | #31 <a href="https://github.com/elden-l0rd/blood-glucose">elden-l0rd/blood-glucose</a> |
-| CSS | 1 | ▍ | 0 | #50 <a href="https://github.com/PrinsFrank/ethicalsoftwarepledge.org">PrinsFrank/ethicalsoftwarepledge.org</a> |
-| Rust | 1 | ▍ | 0 | #56 <a href="https://github.com/Rang-du-fond/aura-seeker-api">Rang-du-fond/aura-seeker-api</a> |
-| Shell | 1 | ▍ | 0 | #47 <a href="https://github.com/PintCoders/lazarus">PintCoders/lazarus</a> |
+| CSS | 1 | ▍ | 0 | #49 <a href="https://github.com/PrinsFrank/ethicalsoftwarepledge.org">PrinsFrank/ethicalsoftwarepledge.org</a> |
+| Rust | 1 | ▍ | 0 | #55 <a href="https://github.com/Rang-du-fond/aura-seeker-api">Rang-du-fond/aura-seeker-api</a> |
+| Shell | 1 | ▍ | 0 | #46 <a href="https://github.com/PintCoders/lazarus">PintCoders/lazarus</a> |
 
 </details>
 
@@ -469,7 +467,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 59 attributed candidates are tracked.
-- 16 entries were carried over from the previous dataset and are pending revalidation.
 - 52 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 05 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

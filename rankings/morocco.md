@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/Zakarialabib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zakarialabib/myStockMaster"><b>Zakarialabib/myStockMaster</b></a><br><sub>Your All-in-One Inventory and ERP Management with Laravel TALLSTACK</sub></td>
+<td align="right"><b>444</b></td>
+<td align="right">169</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/mouadessalim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouadessalim/CookedGrabber"><b>mouadessalim/CookedGrabber</b></a> <sub>archived</sub><br><sub>Discord, Twitter, Instagram, Netflix cookies, token grabber and also password grabber. Grabbing from all web browsers !</sub></td>
 <td align="right"><b>444</b></td>
 <td align="right">1</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/Zakarialabib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zakarialabib/myStockMaster"><b>Zakarialabib/myStockMaster</b></a><br><sub>Your All-in-One Inventory and ERP Management with Laravel TALLSTACK</sub></td>
-<td align="right"><b>443</b></td>
-<td align="right">169</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/salimk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salimk/Rcrawler"><b>salimk/Rcrawler</b></a><br><sub>An R web crawler and scraper</sub></td>
 <td align="right"><b>363</b></td>
-<td align="right">92</td>
+<td align="right">91</td>
 <td>R</td>
 </tr>
 <tr>
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 210 stars; 150 attributed candidates are tracked.
-- 126 multi-repository owners are queued for expansion.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

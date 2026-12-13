@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 53</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 95</sub> | <a href="../contributors/solomon-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 25</sub></a> |
+| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 52</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 95</sub> | <a href="../contributors/solomon-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 25</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>95</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;137 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>95</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;136 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SB.json">JSON</a>
 
 </div>
 
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Killcode-tech"><img src="https://avatars.githubusercontent.com/u/216891356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Killcode-tech"><b>Killcode&#95;DK</b></a><br><sub>&#64;Killcode-tech</sub></td>
-<td align="right"><b>4</b></td>
+<td align="right"><b>3</b></td>
 <td align="right">7</td>
 <td><sub>Solomon islands 🇸🇧</sub></td>
 </tr>

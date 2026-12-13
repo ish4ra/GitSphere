@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>807</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>807</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LB.json">JSON</a>
 
 </div>
 
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/kamicut"><img src="https://avatars.githubusercontent.com/u/719357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamicut"><b>Marc Farra</b></a><br><sub>&#64;kamicut</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">98</td>
 <td><sub>Beirut</sub></td>
 </tr>
@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/EliasTamer"><img src="https://avatars.githubusercontent.com/u/93489117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EliasTamer"><b>Elias Tamer</b></a><br><sub>&#64;EliasTamer</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">51</td>
-<td><sub>Lebanon - Beirut</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/hibabdelk"><img src="https://avatars.githubusercontent.com/u/60704772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hibabdelk"><b>Hiba Abdel Karim</b></a><br><sub>&#64;hibabdelk</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">110</td>
 <td><sub>lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/EliasTamer"><img src="https://avatars.githubusercontent.com/u/93489117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EliasTamer"><b>Elias Tamer</b></a><br><sub>&#64;EliasTamer</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">51</td>
+<td><sub>Lebanon - Beirut</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -1479,7 +1479,7 @@
 | Beirut Lebanon | 8 | ▍ | #7 <a href="https://github.com/mhdhaidarah">&#64;mhdhaidarah</a> |
 | Saida | 5 | ▎ | #5 <a href="https://github.com/anasty17">&#64;anasty17</a> |
 | Lebanon 🇱🇧 | 3 | ▏ | #19 <a href="https://github.com/saeedhalabi">&#64;saeedhalabi</a> |
-| Lebanon - Beirut | 3 | ▏ | #27 <a href="https://github.com/EliasTamer">&#64;EliasTamer</a> |
+| Lebanon - Beirut | 3 | ▏ | #28 <a href="https://github.com/EliasTamer">&#64;EliasTamer</a> |
 | Byblos | 3 | ▏ | #54 <a href="https://github.com/harmanani">&#64;harmanani</a> |
 | Zahle | 3 | ▏ | #88 <a href="https://github.com/Roygebrayel">&#64;Roygebrayel</a> |
 | Lebanon-Beirut | 3 | ▏ | #275 <a href="https://github.com/mohamad-m-jamil">&#64;mohamad-m-jamil</a> |

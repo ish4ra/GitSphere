@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>615</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>615</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LA.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/esticrayon"><img src="https://avatars.githubusercontent.com/u/179394853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esticrayon"><b>. 𝒚𝟑𝒐𝒉𝒘𝒂𝟕 ๑</b></a><br><sub>&#64;esticrayon</sub></td>
-<td align="right"><b>611</b></td>
+<td align="right"><b>609</b></td>
 <td align="right">2</td>
 <td><sub>𝚟𝚒𝚎𝚝&gt;𝚜𝚊𝚏𝚎; 𝚙𝚕𝚜 𝚍𝚘𝚗𝚝 𝚌𝚘𝚙𝚢 𝚖�…</sub></td>
 </tr>
@@ -931,7 +931,7 @@
 | 289 | [Jonhny](https://github.com/ounalomjonhny) <sub>&#64;ounalomjonhny</sub> | **2** | 0 | <sub>Laos</sub> |
 | 290 | [LUE XIONG](https://github.com/Ramikio) <sub>&#64;Ramikio</sub> | **2** | 0 | <sub>Vientiane, Laos</sub> |
 | 291 | [MrVR](https://github.com/vr-techcsl) <sub>&#64;vr-techcsl</sub> | **2** | 0 | <sub>Vientiane, Laos</sub> |
-| 292 | [Kongphet Soutthivongnorlath](https://github.com/Kongphet2492) <sub>&#64;Kongphet2492</sub> | **1** | 48 | <sub>Savannakhet province Lao PDR</sub> |
+| 292 | [Kongphet Soutthivongnorlath](https://github.com/Kongphet2492) <sub>&#64;Kongphet2492</sub> | **1** | 49 | <sub>Savannakhet province Lao PDR</sub> |
 | 293 | [edbr](https://github.com/bruninsedgars) <sub>&#64;bruninsedgars</sub> | **1** | 30 | <sub>Laos</sub> |
 | 294 | [Somphone Xayyalath](https://github.com/somphonee) <sub>&#64;somphonee</sub> | **1** | 27 | <sub>Vientiane,Laos</sub> |
 | 295 | [ThanapawnTony](https://github.com/ThanapawnTony) <sub>&#64;ThanapawnTony</sub> | **1** | 17 | <sub>Pakse, Laos</sub> |
@@ -1023,7 +1023,7 @@
 | 381 | [xayasone](https://github.com/XayasoneSANXAY) <sub>&#64;XayasoneSANXAY</sub> | **1** | 0 | <sub>Laos</sub> |
 | 382 | [Gonzalo Bolisay](https://github.com/yajbolisay) <sub>&#64;yajbolisay</sub> | **1** | 0 | <sub>Vientiane Laos</sub> |
 | 383 | [Eason](https://github.com/heyugtan) <sub>&#64;heyugtan</sub> | **0** | 67 | <sub>Laos</sub> |
-| 384 | [Byte Go⚫️ x 3](https://github.com/ByteDick) <sub>&#64;ByteDick</sub> | **0** | 50 | <sub>Vientiane, Laos</sub> |
+| 384 | [Byte Go⚫️ x 3](https://github.com/ByteDick) <sub>&#64;ByteDick</sub> | **0** | 51 | <sub>Vientiane, Laos</sub> |
 | 385 | [Tikk Wiki](https://github.com/i0712326) <sub>&#64;i0712326</sub> | **0** | 42 | <sub>LAOS</sub> |
 | 386 | [Phouvanh KCSV](https://github.com/PhouvanhKCSV) <sub>&#64;PhouvanhKCSV</sub> | **0** | 38 | <sub>Vientiane, Laos</sub> |
 | 387 | [Kayengxiong TONGSUATONG](https://github.com/kayengxiongTST) <sub>&#64;kayengxiongTST</sub> | **0** | 31 | <sub>Vientiane, Laos</sub> |

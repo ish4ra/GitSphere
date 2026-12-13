@@ -396,8 +396,8 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/javisperez"><img src="https://avatars.githubusercontent.com/u/4766570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javisperez"><b>Javis V. Pérez</b></a><br><sub>&#64;javisperez · 99 followers</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">115</td>
+<td align="right"><b>181</b></td>
+<td align="right">116</td>
 <td align="right">30</td>
 <td align="right">27</td>
 <td align="right">0</td>
@@ -755,15 +755,6 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/itsalb3rt"><img src="https://avatars.githubusercontent.com/u/35310226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsalb3rt"><b>Albert E. Hidalgo Taveras</b></a><br><sub>&#64;itsalb3rt · 155 followers</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">42</td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/julio-ccatb"><img src="https://avatars.githubusercontent.com/u/75903845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julio-ccatb"><b>Julio Cesar Castaño</b></a><br><sub>&#64;julio-ccatb · 4 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">43</td>
@@ -772,10 +763,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
+<td align="right">83</td>
+<td><a href="https://github.com/itsalb3rt"><img src="https://avatars.githubusercontent.com/u/35310226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsalb3rt"><b>Albert E. Hidalgo Taveras</b></a><br><sub>&#64;itsalb3rt · 155 followers</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">39</td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+<tr>
 <td align="right">84</td>
 <td><a href="https://github.com/eatskolnikov"><img src="https://avatars.githubusercontent.com/u/1693000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eatskolnikov"><b>Enmanuel Toribio</b></a><br><sub>&#64;eatskolnikov · 147 followers</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">34</td>
+<td align="right"><b>37</b></td>
+<td align="right">33</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -836,6 +836,15 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/xhit"><img src="https://avatars.githubusercontent.com/u/51337247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xhit"><b>Santiago De la Cruz</b></a><br><sub>&#64;xhit · 36 followers</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">7</td>
+<td align="right">1</td>
+<td align="right">9</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/javierbellodev"><img src="https://avatars.githubusercontent.com/u/44009122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javierbellodev"><b>Javier Bello</b></a><br><sub>&#64;javierbellodev · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">14</td>
@@ -844,22 +853,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Jeisondls"><img src="https://avatars.githubusercontent.com/u/112901441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeisondls"><b>Jeison De los Santos</b></a><br><sub>&#64;Jeisondls · 4 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">7</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/xhit"><img src="https://avatars.githubusercontent.com/u/51337247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xhit"><b>Santiago De la Cruz</b></a><br><sub>&#64;xhit · 36 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">5</td>
-<td align="right">1</td>
-<td align="right">8</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">94</td>

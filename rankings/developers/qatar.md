@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>729</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>729</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/QA.json">JSON</a>
 
 </div>
 
@@ -1047,7 +1047,7 @@
 | 405 | [Ahmed Abayazid Mussaad](https://github.com/AhmedAbayazid) <sub>&#64;AhmedAbayazid</sub> | **4** | 2 | <sub>Doha - Qatar</sub> |
 | 406 | [Mohamed Elhaj](https://github.com/MoBelhaj) <sub>&#64;MoBelhaj</sub> | **4** | 1 | <sub>Qatar</sub> |
 | 407 | [Abdulla Al Naemi](https://github.com/Parkviewvets) <sub>&#64;Parkviewvets</sub> | **4** | 0 | <sub>Doha, Qatar</sub> |
-| 408 | [Moussa Mokhtari](https://github.com/Moussa-M) <sub>&#64;Moussa-M</sub> | **3** | 50 | <sub>Doha, Qatar.</sub> |
+| 408 | [Moussa Mokhtari](https://github.com/Moussa-M) <sub>&#64;Moussa-M</sub> | **3** | 51 | <sub>Doha, Qatar.</sub> |
 | 409 | [Idriss](https://github.com/Idris7umed) <sub>&#64;Idris7umed</sub> | **3** | 43 | <sub>Qatar</sub> |
 | 410 | [Muhammad Hamza Khalid](https://github.com/m-hamzak) <sub>&#64;m-hamzak</sub> | **3** | 43 | <sub>Doha, Qatar</sub> |
 | 411 | [Ahmed Almostafa Omer](https://github.com/almostafa0338) <sub>&#64;almostafa0338</sub> | **3** | 40 | <sub>Qatar, Doha</sub> |
@@ -1177,10 +1177,10 @@
 | 527 | [Shivam Raj](https://github.com/Shivambhatia-debug) <sub>&#64;Shivambhatia-debug</sub> | **1** | 23 | <sub>Qatar</sub> |
 | 528 | [Bittu Kumar](https://github.com/bittukumarrk) <sub>&#64;bittukumarrk</sub> | **1** | 22 | <sub>Qatar doha</sub> |
 | 529 | [Shamim Ahmad](https://github.com/shamimahmed77) <sub>&#64;shamimahmed77</sub> | **1** | 22 | <sub>Doha , Qatar</sub> |
-| 530 | [VijeshMPerumbala](https://github.com/vijeshmperumbala) <sub>&#64;vijeshmperumbala</sub> | **1** | 20 | <sub>Doha, Qatar</sub> |
-| 531 | [Henergyque](https://github.com/Henergyque) <sub>&#64;Henergyque</sub> | **1** | 19 | <sub>Qatar - Doha</sub> |
-| 532 | [Madhav Ganesh](https://github.com/madhavgan) <sub>&#64;madhavgan</sub> | **1** | 19 | <sub>Doha Qatar</sub> |
-| 533 | [Abdulmajid Abdurrahim](https://github.com/emmjaymedia) <sub>&#64;emmjaymedia</sub> | **1** | 18 | <sub>Doha, Qatar</sub> |
+| 530 | [Abdulmajid Abdurrahim](https://github.com/emmjaymedia) <sub>&#64;emmjaymedia</sub> | **1** | 20 | <sub>Doha, Qatar</sub> |
+| 531 | [VijeshMPerumbala](https://github.com/vijeshmperumbala) <sub>&#64;vijeshmperumbala</sub> | **1** | 20 | <sub>Doha, Qatar</sub> |
+| 532 | [Henergyque](https://github.com/Henergyque) <sub>&#64;Henergyque</sub> | **1** | 19 | <sub>Qatar - Doha</sub> |
+| 533 | [Madhav Ganesh](https://github.com/madhavgan) <sub>&#64;madhavgan</sub> | **1** | 19 | <sub>Doha Qatar</sub> |
 | 534 | [Awab Rehman](https://github.com/Xset-Gg) <sub>&#64;Xset-Gg</sub> | **1** | 17 | <sub>Qatar</sub> |
 | 535 | [Odul Kuyulu](https://github.com/odulkuyulu) <sub>&#64;odulkuyulu</sub> | **1** | 15 | <sub>Doha,Qatar</sub> |
 | 536 | [Rameel Khan](https://github.com/rameelkhan) <sub>&#64;rameelkhan</sub> | **1** | 15 | <sub>Qatar</sub> |
@@ -1229,7 +1229,7 @@
 | 579 | [Jonathan-Agbor](https://github.com/Jonathan-Agbor) <sub>&#64;Jonathan-Agbor</sub> | **1** | 1 | <sub>Qatar</sub> |
 | 580 | [Roro](https://github.com/Nadrianbq) <sub>&#64;Nadrianbq</sub> | **1** | 1 | <sub>Doha, Qatar</sub> |
 | 581 | [Jagath Nalaka](https://github.com/jagathbotheju) <sub>&#64;jagathbotheju</sub> | **0** | 131 | <sub>Doha/Qatar</sub> |
-| 582 | [Elwalied Elnour](https://github.com/waliedAfro) <sub>&#64;waliedAfro</sub> | **0** | 49 | <sub>qatar</sub> |
+| 582 | [Elwalied Elnour](https://github.com/waliedAfro) <sub>&#64;waliedAfro</sub> | **0** | 51 | <sub>qatar</sub> |
 | 583 | [Hamid Tlailia](https://github.com/hamid-tlailia) <sub>&#64;hamid-tlailia</sub> | **0** | 45 | <sub>Doha - Qatar</sub> |
 | 584 | [Mohammad Abul Kalam](https://github.com/Abul-kalam800) <sub>&#64;Abul-kalam800</sub> | **0** | 42 | <sub>Doha,Qatar</sub> |
 | 585 | [Omar](https://github.com/0xOmarA) <sub>&#64;0xOmarA</sub> | **0** | 41 | <sub>Doha, Qatar</sub> |

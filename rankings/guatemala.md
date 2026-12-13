@@ -262,465 +262,465 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/siidney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siidney/Cpp-How-To-Program-9E"><b>siidney/Cpp-How-To-Program-9E</b></a> <sub>archived</sub><br><sub>MOVED TO GITLAB</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">31</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/Quetzal-1-CubeSat-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Quetzal-1-CubeSat-Team/quetzal1-flight-software"><b>Quetzal-1-CubeSat-Team/quetzal1-flight-software</b></a><br><sub>Flight software for the Quetzal-1 mission. This repository contains the flight-proven code of the satellite&#39;s Electrica…</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Daniel0110000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Daniel0110000/DeepCodeStudio"><b>Daniel0110000/DeepCodeStudio</b></a><br><sub>Assembly code editor</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/RandolphVI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RandolphVI/Next-Basket-Recommendation"><b>RandolphVI/Next-Basket-Recommendation</b></a><br><sub>About Next Basket Recommendations Based on Neural Network.</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/Ody"><b>josejuanqm/Ody</b></a><br><sub>Random image generator built with Swift</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">2</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/guicho0601.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guicho0601/laravel-form-ajax-validation"><b>guicho0601/laravel-form-ajax-validation</b></a><br><sub>Make ajax validation with Laravel Requests for forms with bootstrap</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">17</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
+<td><img src="https://github.com/wuelnerdotexe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wuelnerdotexe/nvim"><b>wuelnerdotexe/nvim</b></a><br><sub>My personal Neovim setup.</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">3</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/lsamayoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lsamayoa/obs-mac-virtualcam"><b>lsamayoa/obs-mac-virtualcam</b></a><br><sub>OBS Plugin to expose a virtual webcam from obs video output</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">43</td>
 <td><img src="https://github.com/cms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cms/domready"><b>cms/domready</b></a></td>
 <td align="right"><b>40</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">44</td>
 <td><img src="https://github.com/RandolphVI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RandolphVI/Question-Difficulty-Prediction"><b>RandolphVI/Question-Difficulty-Prediction</b></a><br><sub>About Question Difficulty Prediction Based on Neural Network.</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">45</td>
 <td><img src="https://github.com/danalvarez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danalvarez/gr-quetzal1"><b>danalvarez/gr-quetzal1</b></a><br><sub>This repository includes the UHF specifications for Quetzal-1, information on demodulating and decoding beacons from th…</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">46</td>
 <td><img src="https://github.com/ykro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ykro/android-chat-firebase"><b>ykro/android-chat-firebase</b></a></td>
 <td align="right"><b>37</b></td>
 <td align="right">39</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">47</td>
 <td><img src="https://github.com/miguelhuertas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelhuertas/eFacturacionColombia_V2.Firma"><b>miguelhuertas/eFacturacionColombia&#95;V2.Firma</b></a><br><sub>Módulo de Firma en C# .NET para la versión de Validación Previa de la Facturación Electrónica colombiana. También permi…</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">15</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">48</td>
 <td><img src="https://github.com/luisespino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisespino/data-structures"><b>luisespino/data-structures</b></a><br><sub>Examples of Data Structures Programming in Various Programming Languages</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">9</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/krill"><b>josejuanqm/krill</b></a><br><sub>A native Portainer client for iOS, macOS, and Android.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">50</td>
 <td><img src="https://github.com/RandolphVI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RandolphVI/Music-Recommendation-System"><b>RandolphVI/Music-Recommendation-System</b></a><br><sub>KKBox&#39;s Music Recommendation Challenge on Kaggle.</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/vifm-sixel-preview"><b>eylles/vifm-sixel-preview</b></a><br><sub>vifm image previews for sixel capable terminals</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">52</td>
+<td><img src="https://github.com/wuelnerdotexe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wuelnerdotexe/vscode-enfocado"><b>wuelnerdotexe/vscode-enfocado</b></a><br><sub>How themes should be.</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/JPaulMora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JPaulMora/BypassUAC"><b>JPaulMora/BypassUAC</b></a><br><sub>Fully functional Windows UAC bypass for Hak5 USB rubber ducky.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">54</td>
 <td><img src="https://github.com/JPaulMora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JPaulMora/Duck-Decoder"><b>JPaulMora/Duck-Decoder</b></a><br><sub>Python script that decodes inject.bin files for the hak5 USB rubber Duck.</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">55</td>
 <td><img src="https://github.com/robertodevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertodevs/flutter_microanimations"><b>robertodevs/flutter&#95;microanimations</b></a></td>
 <td align="right"><b>29</b></td>
 <td align="right">8</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">56</td>
 <td><img src="https://github.com/PoncheDeFrutas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PoncheDeFrutas/ARQUI1_1S2026"><b>PoncheDeFrutas/ARQUI1&#95;1S2026</b></a></td>
 <td align="right"><b>28</b></td>
 <td align="right">1</td>
 <td>Assembly</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">57</td>
 <td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/shed"><b>eylles/shed</b></a><br><sub>generic session process with init-agnostic user services and graceful session log out written in posix shell</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">58</td>
 <td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/plymouth-preview"><b>eylles/plymouth-preview</b></a><br><sub>A useful utility to preview your current plymouth theme</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Charlisim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charlisim/Palette-iOS"><b>Charlisim/Palette-iOS</b></a><br><sub>Like Android Palette for iOS. Written in Swift</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">2</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">60</td>
 <td><img src="https://github.com/micromasterandroid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micromasterandroid/androidbeginners-Lesson1"><b>micromasterandroid/androidbeginners-Lesson1</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">177</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">61</td>
 <td><img src="https://github.com/LaynezCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaynezCoder/ElectronicStoreToolFX"><b>LaynezCoder/ElectronicStoreToolFX</b></a><br><sub>Management tool for an electronics store JavaFx + MySQL</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">14</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">62</td>
 <td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/pywal-extra"><b>eylles/pywal-extra</b></a><br><sub>templates, one liners and other complements to pywal that don&#39;t merit their own repo</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">63</td>
 <td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/melody"><b>josejuanqm/melody</b></a><br><sub>A declarative UI framework that interprets YAML configuration and Lua scripting into fully native SwiftUI and Jetpack C…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">64</td>
 <td><img src="https://github.com/fel-sat-gob-gt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fel-sat-gob-gt/cat"><b>fel-sat-gob-gt/cat</b></a><br><sub>XSD y catalogos JSON del Régimen FEL</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">29</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">65</td>
 <td><img src="https://github.com/NoTengoBattery.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoTengoBattery/openwrt-custom"><b>NoTengoBattery/openwrt-custom</b></a></td>
 <td align="right"><b>22</b></td>
 <td align="right">5</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">66</td>
 <td><img src="https://github.com/luislopez-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luislopez-dev/.NET-Software-DevOps-Architecture"><b>luislopez-dev/.NET-Software-DevOps-Architecture</b></a> <sub>archived</sub><br><sub>The repository includes a CI pipeline built with GitHub Actions. This workflow automates test execution and verifies th…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">67</td>
 <td><img src="https://github.com/aalonzolu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aalonzolu/opencart-3x-spanish"><b>aalonzolu/opencart-3x-spanish</b></a><br><sub>Idioma español para Opencart 3.x</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">20</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">68</td>
 <td><img src="https://github.com/tian2992.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tian2992/raequel"><b>tian2992/raequel</b></a><br><sub>API para el DRAE</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">69</td>
+<td><img src="https://github.com/Guerra24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Guerra24/NanoUI-win32"><b>Guerra24/NanoUI-win32</b></a> <sub>archived</sub><br><sub>Custom Shell for Win10</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">1</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/silexcorp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silexcorp/Alexander-Playlist"><b>silexcorp/Alexander-Playlist</b></a><br><sub>A media player and playlist based on Flutter</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">15</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">71</td>
 <td><img src="https://github.com/dougbutner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dougbutner/web-4"><b>dougbutner/web-4</b></a><br><sub>A description of the concepts surrounding the upcoming evolution of the internet ⚕️🌐</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">72</td>
 <td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/Silo"><b>josejuanqm/Silo</b></a><br><sub>Very easy to use image loader for swift</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">73</td>
 <td><img src="https://github.com/elmergustavo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elmergustavo/CursosPlatzi"><b>elmergustavo/CursosPlatzi</b></a><br><sub>Guía de resumen de algunos cursos de Platzi</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">7</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">74</td>
 <td><img src="https://github.com/JPaulMora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JPaulMora/VirusSamples"><b>JPaulMora/VirusSamples</b></a><br><sub>Warning: These are REAL, EVIL executables.. download at your own risk, submit your own.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">75</td>
+<td><img src="https://github.com/wuelnerdotexe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wuelnerdotexe/human.vim"><b>wuelnerdotexe/human.vim</b></a><br><sub>Collection of vim default options for humans.</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">2</td>
+<td>Vim Script</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/danihrndzld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danihrndzld/kindlemtp.koplugin"><b>danihrndzld/kindlemtp.koplugin</b></a><br><sub>KOReader plugin: USB file transfer (MTP) on newer Kindles while KOReader runs, without restarting into the stock UI</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">77</td>
 <td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/betterxsecurelock"><b>eylles/betterxsecurelock</b></a><br><sub>xsecurelock looking better than ever and easy to integrate in any setup, includes a dbus proxy</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">78</td>
 <td><img src="https://github.com/robertodevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertodevs/mobile_showcases"><b>robertodevs/mobile&#95;showcases</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">79</td>
 <td><img src="https://github.com/John-Candlebury.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/John-Candlebury/CDDA-Minimods"><b>John-Candlebury/CDDA-Minimods</b></a><br><sub>An archive/compilation of small mods made for Cataclysm DDA.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Johan-Palacios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Johan-Palacios/nvim"><b>Johan-Palacios/nvim</b></a><br><sub>A Neovim Configuration for WSL</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">81</td>
 <td><img src="https://github.com/keviingarciah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keviingarciah/MIA_LAB_1S_2025"><b>keviingarciah/MIA&#95;LAB&#95;1S&#95;2025</b></a><br><sub>Laboratorio de Manejo e Implementación de Archivos. Repositorio para el apoyo de los estudiantes del curso durante el P…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">82</td>
 <td><img src="https://github.com/jonathansamines.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonathansamines/format-link-header"><b>jonathansamines/format-link-header</b></a><br><sub>Format links references object to the Web Linking RFC format</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">83</td>
+<td><img src="https://github.com/Guerra24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Guerra24/firefox-discord"><b>Guerra24/firefox-discord</b></a> <sub>archived</sub><br><sub>Discord Rich Presence for Firefox (Inactive)</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/roboli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roboli/balloon"><b>roboli/balloon</b></a><br><sub>Deflate/Inflate (Flat/Unflat) your Clojure/Script maps</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">85</td>
 <td><img src="https://github.com/robertodevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertodevs/car_app"><b>robertodevs/car&#95;app</b></a><br><sub>Car App from scratch using Flutter.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">10</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">86</td>
 <td><img src="https://github.com/crvb0797.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crvb0797/Validacion-de-formulario"><b>crvb0797/Validacion-de-formulario</b></a><br><sub>Formulario que recibe tu correo electrónico y valida que si sea un correo</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Epivaral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Epivaral/sql-table-to-html"><b>Epivaral/sql-table-to-html</b></a><br><sub>Convert any table or select query to a html &lt;table&gt; format</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">9</td>
 <td>PLSQL</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">88</td>
 <td><img src="https://github.com/robertodevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertodevs/flutterweb_landingpage"><b>robertodevs/flutterweb&#95;landingpage</b></a><br><sub>This is about a demo with Flutter Web with the last release of Flutter 1.9.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">89</td>
 <td><img src="https://github.com/GamerPablito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GamerPablito/HaxeGJClient"><b>GamerPablito/HaxeGJClient</b></a><br><sub>An useful tool to work with GameJolt for FNF Mods and Haxe Games as well!</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
 <td>Haxe</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">90</td>
 <td><img src="https://github.com/CarlosLRamirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CarlosLRamirez/Laboratorios-CCNA"><b>CarlosLRamirez/Laboratorios-CCNA</b></a><br><sub>Repositorio con Laboratorios para prepararase para el examen Cisco CCNA</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">91</td>
 <td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/afreq.sh"><b>eylles/afreq.sh</b></a><br><sub>Automatic CPU speed &amp; power optimizer for Linux, alternative to auto-cpufreq</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">92</td>
 <td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/zram-service"><b>eylles/zram-service</b></a><br><sub>a simple zram setup script - alternative to zram tools</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">93</td>
 <td><img src="https://github.com/gilvardperez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gilvardperez/Ciencia-de-datos"><b>gilvardperez/Ciencia-de-datos</b></a><br><sub>Artículos de ciencia de datos</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">94</td>
 <td><img src="https://github.com/tuxtor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuxtor/devsecops-oci"><b>tuxtor/devsecops-oci</b></a><br><sub>A small demo of DevSecOps at Oracle Cloud Infrastructure</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>HCL</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">95</td>
 <td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/dash-widgets"><b>eylles/dash-widgets</b></a><br><sub>widgets for awesomewm</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">96</td>
 <td><img src="https://github.com/yimmirp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yimmirp/REST-API"><b>yimmirp/REST-API</b></a><br><sub>REST API utilizando Angular, Node y Oracle</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">97</td>
+<td><img src="https://github.com/Guerra24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Guerra24/GameAwaiter"><b>Guerra24/GameAwaiter</b></a> <sub>archived</sub><br><sub>A launcher for miHoYo/HoYoverse games running under Moonlight/Sunshine</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">1</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/RandolphVI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RandolphVI/oftheDevil_Chinese"><b>RandolphVI/oftheDevil&#95;Chinese</b></a><br><sub>Simplified Chinese localization for of the Devil &#124; of the Devil简体中文汉化补丁</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">99</td>
 <td><img src="https://github.com/euqueme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/euqueme/spacer-api"><b>euqueme/spacer-api</b></a><br><sub>Flashcards memorization API that uses the spaced memorization technique and keeps track of the learned concepts.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">100</td>
 <td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/VersaPlayerAirplayExtension"><b>josejuanqm/VersaPlayerAirplayExtension</b></a><br><sub>VersaPlayer Extension to enable airplay functionality</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/llealgt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/llealgt/NALUs"><b>llealgt/NALUs</b></a><br><sub>Neural Arithmetic Logic Units(arXiv:1808.00508)</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">3</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/wal-choose"><b>eylles/wal-choose</b></a><br><sub>pywal background chooser with preview</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">1</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/leoaguilar97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leoaguilar97/so1-course"><b>leoaguilar97/so1-course</b></a></td>
-<td align="right"><b>10</b></td>
-<td align="right">3</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Lesdith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lesdith/SISALUDENT"><b>Lesdith/SISALUDENT</b></a><br><sub>Sistema web para la gestión de pacientes de una clínica de salud dental.</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">3</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/dmenukaomoji"><b>eylles/dmenukaomoji</b></a><br><sub>dmenu picker for kaomojis</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">2</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/adw-gtk2-colorizer"><b>eylles/adw-gtk2-colorizer</b></a><br><sub>colorize the gtk2 adw theme</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/fzfmenu"><b>eylles/fzfmenu</b></a><br><sub>dmenu-like with fzf</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -728,39 +728,39 @@
 ## 🧩 By language
 
 <details>
-<summary><b>29 languages</b> — led by Python (14 repositories)</summary>
+<summary><b>29 languages</b> — led by Python (13 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 14 | ████████ | 3.9k | #3 <a href="https://github.com/JPaulMora/Pyrit">JPaulMora/Pyrit</a> |
-| No language detected | 10 | █████▊ | 703 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
-| Shell | 10 | █████▊ | 185 | #49 <a href="https://github.com/eylles/vifm-sixel-preview">eylles/vifm-sixel-preview</a> |
-| JavaScript | 8 | ████▋ | 824 | #12 <a href="https://github.com/andrescv/jupiter">andrescv/jupiter</a> |
-| Swift | 6 | ███▍ | 2.4k | #2 <a href="https://github.com/josejuanqm/docky">josejuanqm/docky</a> |
-| Dart | 6 | ███▍ | 1.7k | #1 <a href="https://github.com/robertodevs/flutter_ecommerce_template">robertodevs/flutter&#95;ecommerce&#95;template</a> |
-| PHP | 4 | ██▎ | 375 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
-| Java | 4 | ██▎ | 179 | #27 <a href="https://github.com/siidney/Java-How-To-Program-9E">siidney/Java-How-To-Program-9E</a> |
-| Astro | 3 | █▊ | 326 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
-| C# | 3 | █▊ | 183 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
-| C++ | 3 | █▊ | 124 | #35 <a href="https://github.com/Quetzal-1-CubeSat-Team/quetzal1-flight-software">Quetzal-1-CubeSat-Team/quetzal1-flight-…</a> |
-| Jupyter Notebook | 3 | █▊ | 123 | #25 <a href="https://github.com/jinchuika/ai-22">jinchuika/ai-22</a> |
-| Lua | 3 | █▊ | 48 | #71 <a href="https://github.com/danihrndzld/kindlemtp.koplugin">danihrndzld/kindlemtp.koplugin</a> |
-| TypeScript | 2 | █▏ | 763 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
-| Vim Script | 2 | █▏ | 570 | #13 <a href="https://github.com/wuelnerdotexe/vim-enfocado">wuelnerdotexe/vim-enfocado</a> |
-| Objective-C | 2 | █▏ | 532 | #9 <a href="https://github.com/deivuh/DODropletManager-OSX">deivuh/DODropletManager-OSX</a> |
-| CSS | 2 | █▏ | 474 | #11 <a href="https://github.com/Guerra24/Firefox-UWP-Style">Guerra24/Firefox-UWP-Style</a> |
-| HTML | 2 | █▏ | 133 | #24 <a href="https://github.com/victornjp-oss/mangakatana-ripper-zenith">victornjp-oss/mangakatana-ripper-zenith</a> |
-| Go | 2 | █▏ | 112 | #26 <a href="https://github.com/sergioarmgpl/operating-systems-usac-course">sergioarmgpl/operating-systems-usac-cou…</a> |
-| C | 2 | █▏ | 45 | #60 <a href="https://github.com/josejuanqm/melody">josejuanqm/melody</a> |
+| Python | 13 | ████████ | 3.9k | #3 <a href="https://github.com/JPaulMora/Pyrit">JPaulMora/Pyrit</a> |
+| No language detected | 10 | ██████▏ | 703 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
+| JavaScript | 9 | █████▌ | 862 | #12 <a href="https://github.com/andrescv/jupiter">andrescv/jupiter</a> |
+| Shell | 7 | ████▎ | 154 | #51 <a href="https://github.com/eylles/vifm-sixel-preview">eylles/vifm-sixel-preview</a> |
+| Swift | 6 | ███▊ | 2.4k | #2 <a href="https://github.com/josejuanqm/docky">josejuanqm/docky</a> |
+| Dart | 6 | ███▊ | 1.7k | #1 <a href="https://github.com/robertodevs/flutter_ecommerce_template">robertodevs/flutter&#95;ecommerce&#95;template</a> |
+| Java | 5 | ███▏ | 199 | #27 <a href="https://github.com/siidney/Java-How-To-Program-9E">siidney/Java-How-To-Program-9E</a> |
+| C# | 4 | ██▌ | 195 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
+| C++ | 4 | ██▌ | 186 | #35 <a href="https://github.com/siidney/Cpp-How-To-Program-9E">siidney/Cpp-How-To-Program-9E</a> |
+| Lua | 4 | ██▌ | 91 | #41 <a href="https://github.com/wuelnerdotexe/nvim">wuelnerdotexe/nvim</a> |
+| Vim Script | 3 | █▉ | 588 | #13 <a href="https://github.com/wuelnerdotexe/vim-enfocado">wuelnerdotexe/vim-enfocado</a> |
+| PHP | 3 | █▉ | 365 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
+| Astro | 3 | █▉ | 326 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
+| TypeScript | 2 | █▎ | 763 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
+| Objective-C | 2 | █▎ | 532 | #9 <a href="https://github.com/deivuh/DODropletManager-OSX">deivuh/DODropletManager-OSX</a> |
+| CSS | 2 | █▎ | 474 | #11 <a href="https://github.com/Guerra24/Firefox-UWP-Style">Guerra24/Firefox-UWP-Style</a> |
+| HTML | 2 | █▎ | 133 | #24 <a href="https://github.com/victornjp-oss/mangakatana-ripper-zenith">victornjp-oss/mangakatana-ripper-zenith</a> |
+| Go | 2 | █▎ | 112 | #26 <a href="https://github.com/sergioarmgpl/operating-systems-usac-course">sergioarmgpl/operating-systems-usac-cou…</a> |
+| Jupyter Notebook | 2 | █▎ | 112 | #25 <a href="https://github.com/jinchuika/ai-22">jinchuika/ai-22</a> |
+| C | 2 | █▎ | 45 | #63 <a href="https://github.com/josejuanqm/melody">josejuanqm/melody</a> |
 | Rust | 1 | ▋ | 471 | #10 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
-| Kotlin | 1 | ▋ | 53 | #36 <a href="https://github.com/Daniel0110000/DeepCodeStudio">Daniel0110000/DeepCodeStudio</a> |
-| Pascal | 1 | ▋ | 35 | #46 <a href="https://github.com/luisespino/data-structures">luisespino/data-structures</a> |
-| Assembly | 1 | ▋ | 28 | #53 <a href="https://github.com/PoncheDeFrutas/ARQUI1_1S2026">PoncheDeFrutas/ARQUI1&#95;1S2026</a> |
-| Clojure | 1 | ▋ | 16 | #78 <a href="https://github.com/roboli/balloon">roboli/balloon</a> |
-| PLSQL | 1 | ▋ | 14 | #81 <a href="https://github.com/Epivaral/sql-table-to-html">Epivaral/sql-table-to-html</a> |
-| Haxe | 1 | ▋ | 13 | #83 <a href="https://github.com/GamerPablito/HaxeGJClient">GamerPablito/HaxeGJClient</a> |
-| HCL | 1 | ▋ | 13 | #88 <a href="https://github.com/tuxtor/devsecops-oci">tuxtor/devsecops-oci</a> |
-| Ruby | 1 | ▋ | 12 | #92 <a href="https://github.com/euqueme/spacer-api">euqueme/spacer-api</a> |
+| Kotlin | 1 | ▋ | 53 | #37 <a href="https://github.com/Daniel0110000/DeepCodeStudio">Daniel0110000/DeepCodeStudio</a> |
+| Pascal | 1 | ▋ | 35 | #48 <a href="https://github.com/luisespino/data-structures">luisespino/data-structures</a> |
+| Assembly | 1 | ▋ | 28 | #56 <a href="https://github.com/PoncheDeFrutas/ARQUI1_1S2026">PoncheDeFrutas/ARQUI1&#95;1S2026</a> |
+| Clojure | 1 | ▋ | 16 | #84 <a href="https://github.com/roboli/balloon">roboli/balloon</a> |
+| PLSQL | 1 | ▋ | 14 | #87 <a href="https://github.com/Epivaral/sql-table-to-html">Epivaral/sql-table-to-html</a> |
+| Haxe | 1 | ▋ | 13 | #89 <a href="https://github.com/GamerPablito/HaxeGJClient">GamerPablito/HaxeGJClient</a> |
+| HCL | 1 | ▋ | 13 | #94 <a href="https://github.com/tuxtor/devsecops-oci">tuxtor/devsecops-oci</a> |
+| Ruby | 1 | ▋ | 12 | #99 <a href="https://github.com/euqueme/spacer-api">euqueme/spacer-api</a> |
 
 </details>
 
@@ -769,8 +769,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 10 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 11 stars; 150 attributed candidates are tracked.
+- 140 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

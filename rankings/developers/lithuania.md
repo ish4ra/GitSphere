@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/TheNeovimmer"><img src="https://avatars.githubusercontent.com/u/163532480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheNeovimmer"><b>TheNeovimmer</b></a><br><sub>&#64;TheNeovimmer</sub></td>
-<td align="right"><b>289</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">115</td>
 <td><sub>Lithuania</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/simison"><img src="https://avatars.githubusercontent.com/u/87168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simison"><b>Mikael Korpela</b></a><br><sub>&#64;simison</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>223</b></td>
 <td align="right">124</td>
 <td><sub>Lithuania</sub></td>
 </tr>
@@ -744,16 +744,16 @@
 | 110 | [Erikas](https://github.com/erkexzcx) <sub>&#64;erkexzcx</sub> | **66** | 30 | <sub>Lithuania, Vilnius</sub> |
 | 111 | [Evaldas L.](https://github.com/piratuks) <sub>&#64;piratuks</sub> | **66** | 0 | <sub>Klaipėda</sub> |
 | 112 | [Artūras Šlajus](https://github.com/arturaz) <sub>&#64;arturaz</sub> | **65** | 127 | <sub>Lithuania</sub> |
-| 113 | [Ömer Fadıl USTA](https://github.com/usta) <sub>&#64;usta</sub> | **65** | 38 | <sub>Lithuania</sub> |
-| 114 | [Andrey Lebedev](https://github.com/kedder) <sub>&#64;kedder</sub> | **65** | 33 | <sub>Vilnius, Lithuania</sub> |
-| 115 | [Mofesola Banjo](https://github.com/mofesolapaul) <sub>&#64;mofesolapaul</sub> | **65** | 32 | <sub>Lithuania</sub> |
-| 116 | [Saulius Grigaliunas](https://github.com/saulius) <sub>&#64;saulius</sub> | **64** | 85 | <sub>Vilnius, Lithuania</sub> |
-| 117 | [Yevhenii Holubovych](https://github.com/Riksev) <sub>&#64;Riksev</sub> | **64** | 45 | <sub>Lithuania, Vilnius</sub> |
-| 118 | [Linas Valiukas](https://github.com/pypt) <sub>&#64;pypt</sub> | **64** | 42 | <sub>Vilnius, Lithuania</sub> |
-| 119 | [Kristijonas Bukavickas](https://github.com/Rencikas) <sub>&#64;Rencikas</sub> | **64** | 17 | <sub>Klaipėda, Lithuania</sub> |
-| 120 | [Mantas](https://github.com/palaima) <sub>&#64;palaima</sub> | **64** | 14 | <sub>Lithuania</sub> |
-| 121 | [Aleks Fedorov](https://github.com/FedorovAlexander) <sub>&#64;FedorovAlexander</sub> | **64** | 0 | <sub>Vilnius</sub> |
-| 122 | [Julius Vitkauskas](https://github.com/jvitkauskas) <sub>&#64;jvitkauskas</sub> | **63** | 107 | <sub>Lithuania</sub> |
+| 113 | [Julius Vitkauskas](https://github.com/jvitkauskas) <sub>&#64;jvitkauskas</sub> | **65** | 107 | <sub>Lithuania</sub> |
+| 114 | [Ömer Fadıl USTA](https://github.com/usta) <sub>&#64;usta</sub> | **65** | 38 | <sub>Lithuania</sub> |
+| 115 | [Andrey Lebedev](https://github.com/kedder) <sub>&#64;kedder</sub> | **65** | 33 | <sub>Vilnius, Lithuania</sub> |
+| 116 | [Mofesola Banjo](https://github.com/mofesolapaul) <sub>&#64;mofesolapaul</sub> | **65** | 32 | <sub>Lithuania</sub> |
+| 117 | [Saulius Grigaliunas](https://github.com/saulius) <sub>&#64;saulius</sub> | **64** | 85 | <sub>Vilnius, Lithuania</sub> |
+| 118 | [Yevhenii Holubovych](https://github.com/Riksev) <sub>&#64;Riksev</sub> | **64** | 45 | <sub>Lithuania, Vilnius</sub> |
+| 119 | [Linas Valiukas](https://github.com/pypt) <sub>&#64;pypt</sub> | **64** | 42 | <sub>Vilnius, Lithuania</sub> |
+| 120 | [Kristijonas Bukavickas](https://github.com/Rencikas) <sub>&#64;Rencikas</sub> | **64** | 17 | <sub>Klaipėda, Lithuania</sub> |
+| 121 | [Mantas](https://github.com/palaima) <sub>&#64;palaima</sub> | **64** | 14 | <sub>Lithuania</sub> |
+| 122 | [Aleks Fedorov](https://github.com/FedorovAlexander) <sub>&#64;FedorovAlexander</sub> | **64** | 0 | <sub>Vilnius</sub> |
 | 123 | [Aurimas Gasiulis](https://github.com/aurimasg) <sub>&#64;aurimasg</sub> | **63** | 3 | <sub>Vilnius, Lithuania</sub> |
 | 124 | [Saulius Menkevičius](https://github.com/razzmatazz) <sub>&#64;razzmatazz</sub> | **62** | 60 | <sub>Vilnius, Lithuania</sub> |
 | 125 | [Tomas Čerkasas](https://github.com/toinbis) <sub>&#64;toinbis</sub> | **62** | 11 | <sub>Vilnius, Lithuania</sub> |

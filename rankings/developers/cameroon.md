@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>759</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>759</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CM.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/chojuninengu"><img src="https://avatars.githubusercontent.com/u/180976849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chojuninengu"><b>JU-NINE NGU CHO</b></a><br><sub>&#64;chojuninengu</sub></td>
-<td align="right"><b>706</b></td>
+<td align="right"><b>697</b></td>
 <td align="right">133</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/patrick-thadeus01"><img src="https://avatars.githubusercontent.com/u/140690836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patrick-thadeus01"><b>Ichu Thadeus N.</b></a><br><sub>&#64;patrick-thadeus01</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">38</td>
-<td><sub>Douala Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/Kanjo-Elkamira-Ndi"><img src="https://avatars.githubusercontent.com/u/97769140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kanjo-Elkamira-Ndi"><b>Alchemy Codes</b></a><br><sub>&#64;Kanjo-Elkamira-Ndi</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">60</td>
 <td><sub>Yaoundé Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/patrick-thadeus01"><img src="https://avatars.githubusercontent.com/u/140690836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patrick-thadeus01"><b>Ichu Thadeus N.</b></a><br><sub>&#64;patrick-thadeus01</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">38</td>
+<td><sub>Douala Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/lele-maxwell"><img src="https://avatars.githubusercontent.com/u/180977993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lele-maxwell"><b>Lele Maxwell</b></a><br><sub>&#64;lele-maxwell</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>154</b></td>
 <td align="right">82</td>
 <td><sub>Cmeroon,Bangante</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/CarlTeclancing"><img src="https://avatars.githubusercontent.com/u/89694441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlTeclancing"><b>Yuven Carlson D</b></a><br><sub>&#64;CarlTeclancing</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">180</td>
 <td><sub>Yaounde cameroon</sub></td>
 </tr>
@@ -1047,7 +1047,7 @@
 | 405 | [rouftom](https://github.com/rouftom) <sub>&#64;rouftom</sub> | **11** | 0 | <sub>Douala, Cameroon</sub> |
 | 406 | [George](https://github.com/cvrlnolan) <sub>&#64;cvrlnolan</sub> | **10** | 0 | <sub>Douala, Cameroon</sub> |
 | 407 | [leonel Yimga](https://github.com/Leoneldev532) <sub>&#64;Leoneldev532</sub> | **6** | 0 | <sub>Cameroun</sub> |
-| 408 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **5** | 112 | <sub>Cameroon</sub> |
+| 408 | [gasmyr](https://github.com/syntrydy) <sub>&#64;syntrydy</sub> | **5** | 113 | <sub>Cameroon</sub> |
 | 409 | [NOUMBA](https://github.com/Noumba) <sub>&#64;Noumba</sub> | **5** | 31 | <sub>Yaounde Cameroon</sub> |
 | 410 | [VANA ZOKOM ELIE](https://github.com/goodbuzzer) <sub>&#64;goodbuzzer</sub> | **5** | 13 | <sub>Cameroon</sub> |
 | 411 | [Kian Harrison](https://github.com/kianharrison) <sub>&#64;kianharrison</sub> | **5** | 2 | <sub>Cameroon</sub> |
@@ -1431,7 +1431,7 @@
 | Yaoundé | 28 | ██▊ | #9 <a href="https://github.com/sangafabrice">&#64;sangafabrice</a> |
 | Bamenda | 20 | ██ | #11 <a href="https://github.com/donaldte">&#64;donaldte</a> |
 | Yaounde Cameroon | 17 | █▋ | #24 <a href="https://github.com/Clovremix">&#64;Clovremix</a> |
-| Douala Cameroon | 16 | █▋ | #19 <a href="https://github.com/patrick-thadeus01">&#64;patrick-thadeus01</a> |
+| Douala Cameroon | 16 | █▋ | #20 <a href="https://github.com/patrick-thadeus01">&#64;patrick-thadeus01</a> |
 | Buea Cameroon | 8 | ▊ | #214 <a href="https://github.com/alicendeh">&#64;alicendeh</a> |
 | Bamenda Cameroon | 6 | ▋ | #70 <a href="https://github.com/fais2017">&#64;fais2017</a> |
 | Douala-Cameroon | 6 | ▋ | #78 <a href="https://github.com/DipandaAser">&#64;DipandaAser</a> |
@@ -1439,7 +1439,7 @@
 | Yaoundé - Cameroon | 5 | ▌ | #79 <a href="https://github.com/na2axl">&#64;na2axl</a> |
 | West | 4 | ▍ | #16 <a href="https://github.com/revbukola">&#64;revbukola</a> |
 | Buea-Cameroon | 4 | ▍ | #163 <a href="https://github.com/yaya-mamoudou">&#64;yaya-mamoudou</a> |
-| Yaoundé Cameroon | 3 | ▎ | #20 <a href="https://github.com/Kanjo-Elkamira-Ndi">&#64;Kanjo-Elkamira-Ndi</a> |
+| Yaoundé Cameroon | 3 | ▎ | #19 <a href="https://github.com/Kanjo-Elkamira-Ndi">&#64;Kanjo-Elkamira-Ndi</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

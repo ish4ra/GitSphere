@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
 
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/caritechsolutions"><img src="https://avatars.githubusercontent.com/u/20524583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caritechsolutions"><b>caritechsolutions</b></a><br><sub>&#64;caritechsolutions · 3 followers</sub></td>
-<td align="right"><b>416</b></td>
-<td align="right">315</td>
+<td align="right"><b>349</b></td>
+<td align="right">248</td>
 <td align="right">90</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/d-alleyne"><img src="https://avatars.githubusercontent.com/u/31164683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d-alleyne"><b>Damien Alleyne</b></a><br><sub>&#64;d-alleyne · 4 followers</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">163</td>
+<td align="right"><b>179</b></td>
+<td align="right">167</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -188,15 +188,6 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/cgoodridge"><img src="https://avatars.githubusercontent.com/u/15166856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cgoodridge"><b>cgoodridge</b></a><br><sub>&#64;cgoodridge · 11 followers</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">96</td>
-<td align="right">36</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/baebranch"><img src="https://avatars.githubusercontent.com/u/66740223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baebranch"><b>Brian Branch</b></a><br><sub>&#64;baebranch · 2 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">94</td>
@@ -205,7 +196,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/kernrocke"><img src="https://avatars.githubusercontent.com/u/44078438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kernrocke"><b>Kern Rocke</b></a><br><sub>&#64;kernrocke · 9 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">101</td>
@@ -214,11 +205,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/AdamVWood"><img src="https://avatars.githubusercontent.com/u/79604223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdamVWood"><b>Adam Wood</b></a><br><sub>&#64;AdamVWood · 0 followers</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">95</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/cgoodridge"><img src="https://avatars.githubusercontent.com/u/15166856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cgoodridge"><b>cgoodridge</b></a><br><sub>&#64;cgoodridge · 11 followers</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">73</td>
+<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -903,11 +903,11 @@
 | 🥉 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **49** | #10 |
 | 4 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **41** | #7 |
 | 5 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **36** | #17 |
-| 6 | [cgoodridge](https://github.com/cgoodridge) <sub>&#64;cgoodridge</sub> | **36** | #19 |
-| 7 | [NexusPlatform](https://github.com/BobbyCave246) <sub>&#64;BobbyCave246</sub> | **36** | #23 |
-| 8 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **27** | #25 |
-| 9 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **26** | #9 |
-| 10 | [Ian Hambleton](https://github.com/ianhambleton) <sub>&#64;ianhambleton</sub> | **24** | #1 |
+| 6 | [NexusPlatform](https://github.com/BobbyCave246) <sub>&#64;BobbyCave246</sub> | **36** | #23 |
+| 7 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **27** | #25 |
+| 8 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **26** | #9 |
+| 9 | [Ian Hambleton](https://github.com/ianhambleton) <sub>&#64;ianhambleton</sub> | **24** | #1 |
+| 10 | [cgoodridge](https://github.com/cgoodridge) <sub>&#64;cgoodridge</sub> | **24** | #22 |
 
 </details>
 
@@ -942,7 +942,7 @@
 | 6 | [Matt Hamilton](https://github.com/hammertoe) <sub>&#64;hammertoe</sub> | **15** | #3 |
 | 7 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **15** | #7 |
 | 8 | [Shankar Ramharack](https://github.com/sramharack) <sub>&#64;sramharack</sub> | **11** | #15 |
-| 9 | [Brian Branch](https://github.com/baebranch) <sub>&#64;baebranch</sub> | **4** | #20 |
+| 9 | [Brian Branch](https://github.com/baebranch) <sub>&#64;baebranch</sub> | **4** | #19 |
 | 10 | [Loki Clarke](https://github.com/badtothebone430) <sub>&#64;badtothebone430</sub> | **2** | #35 |
 
 </details>

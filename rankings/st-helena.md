@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;40 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SH.json">JSON</a>
 
-> **Not yet re-verified.** 10 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -61,21 +59,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/flamesongjasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flamesongjasper/flamesongjasper"><b>flamesongjasper/flamesongjasper</b></a></td>
+<td><img src="https://github.com/flamesongjasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flamesongjasper/flamesongjasper"><b>flamesongjasper/flamesongjasper</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/helldragonsoftly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/helldragonsoftly/helldragonsoftly"><b>helldragonsoftly/helldragonsoftly</b></a></td>
+<td><img src="https://github.com/helldragonsoftly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/helldragonsoftly/helldragonsoftly"><b>helldragonsoftly/helldragonsoftly</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/hendrik-j-roux-nl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hendrik-j-roux-nl/visualstudiocode"><b>hendrik-j-roux-nl/visualstudiocode</b></a></td>
+<td><img src="https://github.com/hendrik-j-roux-nl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hendrik-j-roux-nl/visualstudiocode"><b>hendrik-j-roux-nl/visualstudiocode</b></a><br><sub>Gitbook record of my travels with Visual Studio Code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -89,14 +87,14 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/kennyoverrun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kennyoverrun/kennyoverrun"><b>kennyoverrun/kennyoverrun</b></a></td>
+<td><img src="https://github.com/kennyoverrun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kennyoverrun/kennyoverrun"><b>kennyoverrun/kennyoverrun</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/megacrafthoney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/megacrafthoney/megacrafthoney"><b>megacrafthoney/megacrafthoney</b></a></td>
+<td><img src="https://github.com/megacrafthoney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/megacrafthoney/megacrafthoney"><b>megacrafthoney/megacrafthoney</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -117,14 +115,14 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/shyguynicknameter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shyguynicknameter/shyguynicknameter"><b>shyguynicknameter/shyguynicknameter</b></a></td>
+<td><img src="https://github.com/shyguynicknameter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shyguynicknameter/shyguynicknameter"><b>shyguynicknameter/shyguynicknameter</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/termitvirgintanks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/termitvirgintanks/termitvirgintanks"><b>termitvirgintanks/termitvirgintanks</b></a></td>
+<td><img src="https://github.com/termitvirgintanks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/termitvirgintanks/termitvirgintanks"><b>termitvirgintanks/termitvirgintanks</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -152,7 +150,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 15 attributed candidates are tracked.
-- 10 entries were carried over from the previous dataset and are pending revalidation.
 - 29 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

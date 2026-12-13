@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>556</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>556</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AQ.json">JSON</a>
 
 </div>
 
@@ -1093,8 +1093,8 @@
 | 451 | [s1](https://github.com/sfhq) <sub>&#64;sfhq</sub> | **1** | 0 | <sub>Antarctica</sub> |
 | 452 | [xzzz10](https://github.com/xzzz10) <sub>&#64;xzzz10</sub> | **1** | 0 | <sub>Antarctica</sub> |
 | 453 | [Neoxn3il](https://github.com/X3NOSIZ) <sub>&#64;X3NOSIZ</sub> | **0** | 227 | <sub>Antarctica</sub> |
-| 454 | [Juiyang Kuan](https://github.com/d3vw) <sub>&#64;d3vw</sub> | **0** | 106 | <sub>Antarctica(with the penguin)</sub> |
-| 455 | [Artem Tarasov](https://github.com/ARTEM-x92) <sub>&#64;ARTEM-x92</sub> | **0** | 97 | <sub>Antarctica</sub> |
+| 454 | [Juiyang Kuan](https://github.com/d3vw) <sub>&#64;d3vw</sub> | **0** | 108 | <sub>Antarctica(with the penguin)</sub> |
+| 455 | [Artem Tarasov](https://github.com/ARTEM-x92) <sub>&#64;ARTEM-x92</sub> | **0** | 100 | <sub>Antarctica</sub> |
 | 456 | [abcdefghijklmnopqrstuval](https://github.com/abcdefghijklmnopqrstuval) <sub>&#64;abcdefghijklmnopqrstuval</sub> | **0** | 34 | <sub>Villa Las Estrellas, Antarctica</sub> |
 | 457 | [hq46n8ba5e](https://github.com/BH2WFR) <sub>&#64;BH2WFR</sub> | **0** | 26 | <sub>Antarctica</sub> |
 | 458 | [Daniel](https://github.com/danielhan1) <sub>&#64;danielhan1</sub> | **0** | 26 | <sub>Antarctica</sub> |

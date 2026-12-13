@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/BakangMonei"><img src="https://avatars.githubusercontent.com/u/78691569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BakangMonei"><b>Monei Bakang</b></a><br><sub>&#64;BakangMonei · 33 followers</sub></td>
-<td align="right"><b>1,293</b></td>
-<td align="right">1,283</td>
+<td align="right"><b>1,268</b></td>
+<td align="right">1,256</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

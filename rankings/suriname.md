@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;791 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SR.json">JSON</a>
 
-> **Not yet re-verified.** 28 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -530,38 +528,38 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/healthease-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/healthease-team/healthease"><b>healthease-team/healthease</b></a></td>
+<td><img src="https://github.com/healthease-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/healthease-team/healthease"><b>healthease-team/healthease</b></a><br><sub>💉A healthcare and online pharmacy 💊web app built for Suriname. Customers can browse products, place prescription-base…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/Kingmailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kingmailer/kingmailer-smtp"><b>Kingmailer/kingmailer-smtp</b></a></td>
+<td><img src="https://github.com/Adventurekid14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adventurekid14/system_monitor.widget"><b>Adventurekid14/system&#95;monitor.widget</b></a><br><sub>A sleek, live system monitor widget for Übersicht — displays CPU, GPU, RAM, battery, CPU temperature and network speed…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/Kingmailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kingmailer/kingmailer-smtp"><b>Kingmailer/kingmailer-smtp</b></a><br><sub>KingSMTP SMTP plugin for WordPress</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/99syukhi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/99syukhi/snapbloom"><b>99syukhi/snapbloom</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/addiellucena94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/addiellucena94/addevnv"><b>addiellucena94/addevnv</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Astro</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/Adventurekid14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adventurekid14/system_monitor.widget"><b>Adventurekid14/system&#95;monitor.widget</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -572,7 +570,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/aiboi-systems.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiboi-systems/pomodoro-xs"><b>aiboi-systems/pomodoro-xs</b></a></td>
+<td><img src="https://github.com/aiboi-systems.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiboi-systems/pomodoro-xs"><b>aiboi-systems/pomodoro-xs</b></a><br><sub>Pomodoro Timer built with MS Access and VBA. Supports Projects, Tasks and Notes.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -600,7 +598,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/bambinafatlo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bambinafatlo/bambinafatlo"><b>bambinafatlo/bambinafatlo</b></a></td>
+<td><img src="https://github.com/bambinafatlo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bambinafatlo/bambinafatlo"><b>bambinafatlo/bambinafatlo</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -621,108 +619,108 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/BeVeeVee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BeVeeVee/renpy-chess-engine"><b>BeVeeVee/renpy-chess-engine</b></a></td>
+<td><img src="https://github.com/BeVeeVee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BeVeeVee/renpy-chess-engine"><b>BeVeeVee/renpy-chess-engine</b></a><br><sub>An attempt at creating a chess engine in Ren&#39;Py</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Ren&#39;Py</td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/bitqueenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitqueenco/bitqueenco.github.io"><b>bitqueenco/bitqueenco.github.io</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><img src="https://github.com/bitspleasetechnologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitspleasetechnologies/internal-documentation"><b>bitspleasetechnologies/internal-documentation</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">88</td>
+<td><img src="https://github.com/bosspalladium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bosspalladium/bosspalladium"><b>bosspalladium/bosspalladium</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">89</td>
-<td><img src="https://github.com/bosspalladium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bosspalladium/bosspalladium"><b>bosspalladium/bosspalladium</b></a></td>
+<td><img src="https://github.com/broamaproicecream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/broamaproicecream/broamaproicecream"><b>broamaproicecream/broamaproicecream</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/broamaproicecream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/broamaproicecream/broamaproicecream"><b>broamaproicecream/broamaproicecream</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/chervinarno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chervinarno/js-for-react-jonas"><b>chervinarno/js-for-react-jonas</b></a></td>
+<td><img src="https://github.com/chervinarno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chervinarno/js-for-react-jonas"><b>chervinarno/js-for-react-jonas</b></a><br><sub>Notes on Jonas&#39; Ultimate React Course (Review of JS)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/chesedwolfjager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chesedwolfjager/QES"><b>chesedwolfjager/QES</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">92</td>
+<td><img src="https://github.com/CRE8IVRVLTN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CRE8IVRVLTN/CR8VRVLTN"><b>CRE8IVRVLTN/CR8VRVLTN</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">93</td>
-<td><img src="https://github.com/CRE8IVRVLTN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CRE8IVRVLTN/CR8VRVLTN"><b>CRE8IVRVLTN/CR8VRVLTN</b></a></td>
+<td><img src="https://github.com/Crowd1-Paul-Suriname.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Crowd1-Paul-Suriname/live_change"><b>Crowd1-Paul-Suriname/live&#95;change</b></a><br><sub>Get angry for your poverty</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/Crowd1-Paul-Suriname.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Crowd1-Paul-Suriname/live_change"><b>Crowd1-Paul-Suriname/live&#95;change</b></a></td>
+<td><img src="https://github.com/cwijders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwijders/cwijders"><b>cwijders/cwijders</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/cwijders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cwijders/cwijders"><b>cwijders/cwijders</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><img src="https://github.com/cyber-gin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyber-gin/adventofcode2023"><b>cyber-gin/adventofcode2023</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/DarwinFontSuarez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DarwinFontSuarez/zapatos"><b>DarwinFontSuarez/zapatos</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/dcramere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dcramere/voeding"><b>dcramere/voeding</b></a></td>
+<td align="right">97</td>
+<td><img src="https://github.com/dcramere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dcramere/voeding"><b>dcramere/voeding</b></a><br><sub>DCRAMERE Voeding — calorieën, macro&#39;s en menu op maat</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/denzllll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denzllll/music-player"><b>denzllll/music-player</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">100</td>
-<td><img src="https://github.com/dmoed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmoed/portfolio"><b>dmoed/portfolio</b></a></td>
+<td align="right">99</td>
+<td><img src="https://github.com/dmoed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmoed/portfolio"><b>dmoed/portfolio</b></a><br><sub>Developer Portfolio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/doctorneon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doctorneon/djangocrm"><b>doctorneon/djangocrm</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -736,11 +734,11 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 27 | ████████ | 38 | #7 <a href="https://github.com/CreativeYudai/yudai-h-twitter-threads">CreativeYudai/yudai-h-twitter-threads</a> |
 | JavaScript | 14 | ████▏ | 127 | #3 <a href="https://github.com/extensionsapp/translatte">extensionsapp/translatte</a> |
+| Python | 8 | ██▍ | 37 | #6 <a href="https://github.com/lheijst/weewx-rtldavis">lheijst/weewx-rtldavis</a> |
 | TypeScript | 8 | ██▍ | 23 | #9 <a href="https://github.com/nerkarso/directus-extensions">nerkarso/directus-extensions</a> |
-| Python | 7 | ██▏ | 37 | #6 <a href="https://github.com/lheijst/weewx-rtldavis">lheijst/weewx-rtldavis</a> |
 | Java | 7 | ██▏ | 10 | #27 <a href="https://github.com/Alleyanto/VerkeersSimulatieUnasat">Alleyanto/VerkeersSimulatieUnasat</a> |
 | PHP | 6 | █▊ | 39 | #5 <a href="https://github.com/divengine/div">divengine/div</a> |
-| HTML | 6 | █▊ | 11 | #15 <a href="https://github.com/dcruz1990/django-misclientes">dcruz1990/django-misclientes</a> |
+| HTML | 5 | █▌ | 11 | #15 <a href="https://github.com/dcruz1990/django-misclientes">dcruz1990/django-misclientes</a> |
 | C# | 4 | █▏ | 7 | #19 <a href="https://github.com/SynoSoftware/TinyTorrent2">SynoSoftware/TinyTorrent2</a> |
 | C++ | 3 | ▉ | 191 | #2 <a href="https://github.com/kareldonk/QuantumGate">kareldonk/QuantumGate</a> |
 | Shell | 2 | ▋ | 16 | #10 <a href="https://github.com/Fuseteam/systemd-service-files">Fuseteam/systemd-service-files</a> |
@@ -754,7 +752,7 @@
 | VBScript | 1 | ▎ | 4 | #17 <a href="https://github.com/eSaniello/MT4-Batch-Backtester">eSaniello/MT4-Batch-Backtester</a> |
 | Pascal | 1 | ▎ | 1 | #62 <a href="https://github.com/mkoendjbiharie/studadminC-">mkoendjbiharie/studadminC-</a> |
 | PowerShell | 1 | ▎ | 1 | #50 <a href="https://github.com/DustinVII/context-menu-edits">DustinVII/context-menu-edits</a> |
-| Astro | 1 | ▎ | 0 | #76 <a href="https://github.com/addiellucena94/addevnv">addiellucena94/addevnv</a> |
+| Astro | 1 | ▎ | 0 | #77 <a href="https://github.com/addiellucena94/addevnv">addiellucena94/addevnv</a> |
 | Ren&#39;Py | 1 | ▎ | 0 | #86 <a href="https://github.com/BeVeeVee/renpy-chess-engine">BeVeeVee/renpy-chess-engine</a> |
 
 </details>
@@ -764,10 +762,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 148 attributed candidates are tracked.
-- 28 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 147 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 20 of 33 in round 1.
+- **Location discovery:** term 23 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

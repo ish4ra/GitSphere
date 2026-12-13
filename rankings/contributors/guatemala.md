@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/eylles"><img src="https://avatars.githubusercontent.com/u/33670677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eylles"><b>eylles</b></a><br><sub>&#64;eylles · 72 followers</sub></td>
-<td align="right"><b>1,079</b></td>
-<td align="right">1,044</td>
-<td align="right">20</td>
+<td align="right"><b>1,165</b></td>
+<td align="right">1,132</td>
+<td align="right">19</td>
 <td align="right">0</td>
-<td align="right">9</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -171,7 +171,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/JPaulMora"><img src="https://avatars.githubusercontent.com/u/8335656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JPaulMora"><b>John Mora</b></a><br><sub>&#64;JPaulMora · 213 followers</sub></td>
-<td align="right"><b>240</b></td>
+<td align="right"><b>242</b></td>
 <td align="right">226</td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -368,9 +368,9 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/XaviAlvarado18"><img src="https://avatars.githubusercontent.com/u/77702824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XaviAlvarado18"><b>Javier Alvarado</b></a><br><sub>&#64;XaviAlvarado18 · 159 followers</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">46</td>
+<td><a href="https://github.com/XaviAlvarado18"><img src="https://avatars.githubusercontent.com/u/77702824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XaviAlvarado18"><b>Javier Alvarado</b></a><br><sub>&#64;XaviAlvarado18 · 157 followers</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">44</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -467,15 +467,6 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/Alvaro-SP"><img src="https://avatars.githubusercontent.com/u/82612644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alvaro-SP"><b>Alvaro Socop</b></a><br><sub>&#64;Alvaro-SP · 122 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">28</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/intelguasoft"><img src="https://avatars.githubusercontent.com/u/6666627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/intelguasoft"><b>Henry Díaz</b></a><br><sub>&#64;intelguasoft · 51 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">27</td>
@@ -484,11 +475,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/robertodevs"><img src="https://avatars.githubusercontent.com/u/48741699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertodevs"><b>Roberto Juarez</b></a><br><sub>&#64;robertodevs · 305 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">22</td>
 <td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/Alvaro-SP"><img src="https://avatars.githubusercontent.com/u/82612644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alvaro-SP"><b>Alvaro Socop</b></a><br><sub>&#64;Alvaro-SP · 119 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">26</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -857,7 +857,7 @@
 | 🥈 | [Oliver Schrenk](https://github.com/oschrenk) <sub>&#64;oschrenk</sub> | **44** | #1 |
 | 🥉 | [Adrián Catalán](https://github.com/ykro) <sub>&#64;ykro</sub> | **39** | #2 |
 | 4 | [Sebastian Oliva](https://github.com/tian2992) <sub>&#64;tian2992</sub> | **24** | #18 |
-| 5 | [eylles](https://github.com/eylles) <sub>&#64;eylles</sub> | **9** | #4 |
+| 5 | [eylles](https://github.com/eylles) <sub>&#64;eylles</sub> | **8** | #4 |
 | 6 | [Douglas Butner 🜛 Gudasol](https://github.com/dougbutner) <sub>&#64;dougbutner</sub> | **6** | #10 |
 | 7 | [Lili](https://github.com/Guerra24) <sub>&#64;Guerra24</sub> | **6** | #14 |
 | 8 | [Daniel Alfredo Rayo Roldán](https://github.com/DanielRasho) <sub>&#64;DanielRasho</sub> | **3** | #13 |

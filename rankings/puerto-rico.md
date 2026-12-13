@@ -605,122 +605,122 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/pkpkpk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pkpkpk/fress"><b>pkpkpk/fress</b></a><br><sub>fressian for clojure(script)</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">5</td>
+<td>Clojure</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/abw333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abw333/dominoes"><b>abw333/dominoes</b></a><br><sub>A Python library for the game of dominoes, with an accompanying CLI and AI players.</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/danysantiago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danysantiago/hilt-install-binding"><b>danysantiago/hilt-install-binding</b></a></td>
 <td align="right"><b>58</b></td>
 <td align="right">5</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/vscode-sysmon"><b>darkoperator/vscode-sysmon</b></a><br><sub>Visual Studio Code Microsoft Sysinternal Sysmon configuration file extension.</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/ymercad0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ymercad0/Sudoku-GUI"><b>ymercad0/Sudoku-GUI</b></a><br><sub>Simple Sudoku Game built on Pygame as a backtracking algorithm visualizer. Credits to TechWithTim for the idea.</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/ADAudit"><b>darkoperator/ADAudit</b></a><br><sub>Windows PowerShell module to help in the auditing of Active Directory environments.</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
+<td><img src="https://github.com/ooovenenoso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ooovenenoso/CHOCO-DUCKY-Software-Installation-with-Chocolatey"><b>ooovenenoso/CHOCO-DUCKY-Software-Installation-with-Chocolatey</b></a><br><sub>Automate software installation on Windows using Ducky Scripts with Chocolatey. These scripts leverage Ducky Script lang…</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/n6617x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n6617x/EasyInstallerV2"><b>n6617x/EasyInstallerV2</b></a><br><sub>EasyInstallerV2</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">38</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/scar"><b>EsotericSoftware/scar</b></a><br><sub>Java-based utilities for building and packaging Java applications</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">6</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/FrenzyExists.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FrenzyExists/Nord-dotfiles-i3"><b>FrenzyExists/Nord-dotfiles-i3</b></a><br><sub>I&#39;ve... A S C E N D E D</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/rebelinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebelinux/Veeam.Diagrammer"><b>rebelinux/Veeam.Diagrammer</b></a> <sub>archived</sub><br><sub>Veeam Diagrammer: A #powershell module to automatically generate Veeam Backup &amp; Replication resource topology diagrams…</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">7</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/mattvv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattvv/angular-optimizely"><b>mattvv/angular-optimizely</b></a><br><sub>A/B Testing in Angular with Optmizely</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/doqmeat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doqmeat/doqmeat.com"><b>doqmeat/doqmeat.com</b></a><br><sub>repository of my personal website</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/oliuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliuz/teamwork"><b>oliuz/teamwork</b></a><br><sub>User to Team associations with invitation system for the Laravel Framework</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">10</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/jgmdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgmdev/puente"><b>jgmdev/puente</b></a><br><sub>PHP + jQuery :heart: = Puente, a library that serves as a bridge/proxy between both :revolving&#95;hearts:.</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/powermate"><b>EsotericSoftware/powermate</b></a><br><sub>Control Windows volume using a Griffin PowerMate</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/SysmonLinux.Util"><b>darkoperator/SysmonLinux.Util</b></a><br><sub>PowerShell Module for parsing logs generated by Sysinternals Sysmon for Linux</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">4</td>
 <td>PowerShell</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Jaxelr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jaxelr/VueSimpleTemplate"><b>Jaxelr/VueSimpleTemplate</b></a> <sub>archived</sub><br><sub>A minimal dotnet template for Vuejs 3.X using Single File Component.</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">6</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/spine-editor"><b>EsotericSoftware/spine-editor</b></a><br><sub>Issue tracking for the Spine editor.</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">2</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Cuperino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cuperino/LEGO-EV3-Image-Scanner"><b>Cuperino/LEGO-EV3-Image-Scanner</b></a><br><sub>Image scanner built using a LEGO Mindstorms EV3 Education set and an extra wheel. Includes source and build instruction…</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">3</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -735,7 +735,7 @@
 | Python | 15 | ████████ | 6.4k | #5 <a href="https://github.com/darkoperator/dnsrecon">darkoperator/dnsrecon</a> |
 | Java | 13 | ██████▉ | 5.6k | #7 <a href="https://github.com/EsotericSoftware/kryonet">EsotericSoftware/kryonet</a> |
 | JavaScript | 13 | ██████▉ | 1.9k | #21 <a href="https://github.com/EsotericSoftware/spine-scripts">EsotericSoftware/spine-scripts</a> |
-| No language detected | 11 | █████▉ | 4.1k | #6 <a href="https://github.com/WalterInSH/risk-management-note">WalterInSH/risk-management-note</a> |
+| No language detected | 10 | █████▍ | 4.1k | #6 <a href="https://github.com/WalterInSH/risk-management-note">WalterInSH/risk-management-note</a> |
 | PowerShell | 9 | ████▊ | 2.4k | #9 <a href="https://github.com/darkoperator/Posh-SSH">darkoperator/Posh-SSH</a> |
 | Shell | 7 | ███▊ | 2.9k | #10 <a href="https://github.com/jgmdev/ddos-deflate">jgmdev/ddos-deflate</a> |
 | HTML | 4 | ██▏ | 6.9k | #1 <a href="https://github.com/EsotericSoftware/kryo">EsotericSoftware/kryo</a> |
@@ -745,6 +745,7 @@
 | TypeScript | 2 | █▏ | 4.9k | #3 <a href="https://github.com/sodiray/radash">sodiray/radash</a> |
 | Lua | 2 | █▏ | 4.2k | #4 <a href="https://github.com/josean-dev/dev-environment-files">josean-dev/dev-environment-files</a> |
 | CoffeeScript | 2 | █▏ | 782 | #12 <a href="https://github.com/elving/swag">elving/swag</a> |
+| Clojure | 2 | █▏ | 145 | #68 <a href="https://github.com/pkpkpk/cljs-node-io">pkpkpk/cljs-node-io</a> |
 | C++ | 1 | ▌ | 5.4k | #2 <a href="https://github.com/EsotericSoftware/spine-runtimes">EsotericSoftware/spine-runtimes</a> |
 | QML | 1 | ▌ | 628 | #13 <a href="https://github.com/Cuperino/QPrompt-Teleprompter">Cuperino/QPrompt-Teleprompter</a> |
 | Objective-C | 1 | ▌ | 533 | #19 <a href="https://github.com/gcollazo/mongodbapp">gcollazo/mongodbapp</a> |
@@ -752,10 +753,9 @@
 | Jupyter Notebook | 1 | ▌ | 156 | #47 <a href="https://github.com/vermouth1992/drl-portfolio-management">vermouth1992/drl-portfolio-management</a> |
 | C | 1 | ▌ | 144 | #51 <a href="https://github.com/EsotericSoftware/clippy">EsotericSoftware/clippy</a> |
 | CSS | 1 | ▌ | 140 | #53 <a href="https://github.com/FrenzyExists/dotfiles">FrenzyExists/dotfiles</a> |
-| Clojure | 1 | ▌ | 82 | #68 <a href="https://github.com/pkpkpk/cljs-node-io">pkpkpk/cljs-node-io</a> |
 | Haxe | 1 | ▌ | 73 | #71 <a href="https://github.com/jegoyalu/jarisplayer">jegoyalu/jarisplayer</a> |
-| Kotlin | 1 | ▌ | 58 | #85 <a href="https://github.com/danysantiago/hilt-install-binding">danysantiago/hilt-install-binding</a> |
-| C# | 1 | ▌ | 35 | #98 <a href="https://github.com/Jaxelr/VueSimpleTemplate">Jaxelr/VueSimpleTemplate</a> |
+| Kotlin | 1 | ▌ | 58 | #86 <a href="https://github.com/danysantiago/hilt-install-binding">danysantiago/hilt-install-binding</a> |
+| C# | 1 | ▌ | 48 | #91 <a href="https://github.com/n6617x/EasyInstallerV2">n6617x/EasyInstallerV2</a> |
 
 </details>
 
@@ -764,8 +764,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 32 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 36 stars; 150 attributed candidates are tracked.
+- 138 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>500</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>500</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AD.json">JSON</a>
 
 </div>
 
@@ -248,23 +248,23 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/fr0zn"><img src="https://avatars.githubusercontent.com/u/8972753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fr0zn"><b>Ferran Celades</b></a><br><sub>&#64;fr0zn</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">65</td>
-<td><sub>Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/alexenc"><img src="https://avatars.githubusercontent.com/u/80543940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexenc"><b>Alex Encinas</b></a><br><sub>&#64;alexenc</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">37</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/bfcapell"><img src="https://avatars.githubusercontent.com/u/64509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bfcapell"><b>Bernat Foj Capell</b></a><br><sub>&#64;bfcapell</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">16</td>
+<td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/fr0zn"><img src="https://avatars.githubusercontent.com/u/8972753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fr0zn"><b>Ferran Celades</b></a><br><sub>&#64;fr0zn</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">65</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/sergiorodenas"><img src="https://avatars.githubusercontent.com/u/2689890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiorodenas"><b>Sergio Ródenas</b></a><br><sub>&#64;sergiorodenas</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">25</td>
-<td><sub>Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/RemyMachado"><img src="https://avatars.githubusercontent.com/u/30229752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RemyMachado"><b>Rémy Machado</b></a><br><sub>&#64;RemyMachado</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">8</td>
 <td><sub>Andorra la Vella, Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
+<td><a href="https://github.com/sergiorodenas"><img src="https://avatars.githubusercontent.com/u/2689890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiorodenas"><b>Sergio Ródenas</b></a><br><sub>&#64;sergiorodenas</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">25</td>
+<td><sub>Andorra</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -759,7 +759,7 @@
 | 125 | [Alexandre Quintana](https://github.com/kuentin22) <sub>&#64;kuentin22</sub> | **4** | 4 | <sub>Andorra</sub> |
 | 126 | [Kemo](https://github.com/squirrells) <sub>&#64;squirrells</sub> | **4** | 1 | <sub>Andorre</sub> |
 | 127 | [Elies R](https://github.com/Rokem89) <sub>&#64;Rokem89</sub> | **4** | 0 | <sub>Andorra</sub> |
-| 128 | [Peter Nicolai Alexis Kyaw](https://github.com/al-the-bear) <sub>&#64;al-the-bear</sub> | **3** | 84 | <sub>Escaldes-Engordany</sub> |
+| 128 | [Peter Nicolai Alexis Kyaw](https://github.com/al-the-bear) <sub>&#64;al-the-bear</sub> | **3** | 87 | <sub>Escaldes-Engordany</sub> |
 | 129 | [Guillaume](https://github.com/GuillaumeDgr) <sub>&#64;GuillaumeDgr</sub> | **3** | 30 | <sub>Andorra</sub> |
 | 130 | [Denis](https://github.com/kolyden) <sub>&#64;kolyden</sub> | **3** | 16 | <sub>Andorra</sub> |
 | 131 | [Franco Lobos](https://github.com/Franco-Lobos) <sub>&#64;Franco-Lobos</sub> | **3** | 13 | <sub>Andorra</sub> |
@@ -1170,7 +1170,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 500 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 20 of 23 in round 1.
+- **Location discovery:** term 23 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

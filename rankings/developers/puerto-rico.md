@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>762</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>762</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PR.json">JSON</a>
 
 </div>
 
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/FrenzyExists"><img src="https://avatars.githubusercontent.com/u/47986470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrenzyExists"><b>Detective Pikachu</b></a><br><sub>&#64;FrenzyExists</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>199</b></td>
 <td align="right">115</td>
 <td><sub>Aguadilla, Puerto Rico</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/Jaxelr"><img src="https://avatars.githubusercontent.com/u/5913008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jaxelr"><b>Jaxel Rojas Lopez</b></a><br><sub>&#64;Jaxelr</sub></td>
-<td align="right"><b>59</b></td>
+<td align="right"><b>58</b></td>
 <td align="right">147</td>
 <td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
@@ -423,23 +423,23 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/Keinta15"><img src="https://avatars.githubusercontent.com/u/40346724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keinta15"><b>Mika</b></a><br><sub>&#64;Keinta15</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">36</td>
-<td><sub>Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/ElDominio"><img src="https://avatars.githubusercontent.com/u/5685108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElDominio"><b>AlphaX</b></a><br><sub>&#64;ElDominio</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">27</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/drosadocastro-bit"><img src="https://avatars.githubusercontent.com/u/249345879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drosadocastro-bit"><b>Danny Rosado Castro (Drakus)</b></a><br><sub>&#64;drosadocastro-bit</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">21</td>
+<td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/Keinta15"><img src="https://avatars.githubusercontent.com/u/40346724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keinta15"><b>Mika</b></a><br><sub>&#64;Keinta15</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">36</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
@@ -1228,7 +1228,7 @@
 | 578 | [Alma Brunet](https://github.com/almab) <sub>&#64;almab</sub> | **1** | 1 | <sub>puerto rico</sub> |
 | 579 | [Juan A. Guzman](https://github.com/J-Guzman-ai) <sub>&#64;J-Guzman-ai</sub> | **1** | 1 | <sub>Puerto Rico</sub> |
 | 580 | [Absolem Lee](https://github.com/absolemlee) <sub>&#64;absolemlee</sub> | **0** | 92 | <sub>Puerto Rico</sub> |
-| 581 | [Spatialgineers](https://github.com/Spatialgineers) <sub>&#64;Spatialgineers</sub> | **0** | 75 | <sub>Puerto Rico</sub> |
+| 581 | [Spatialgineers](https://github.com/Spatialgineers) <sub>&#64;Spatialgineers</sub> | **0** | 73 | <sub>Puerto Rico</sub> |
 | 582 | [Artemisoftnian](https://github.com/artemisoftnian) <sub>&#64;artemisoftnian</sub> | **0** | 59 | <sub>Puerto Rico</sub> |
 | 583 | [Jose Irizarry](https://github.com/crm114) <sub>&#64;crm114</sub> | **0** | 52 | <sub>Puerto Rico</sub> |
 | 584 | [Gonzalo Mena - Menatech](https://github.com/gmena83) <sub>&#64;gmena83</sub> | **0** | 50 | <sub>San Juan, Puerto Rico</sub> |

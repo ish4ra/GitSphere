@@ -612,115 +612,115 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/developersdo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developersdo/learning"><b>developersdo/learning</b></a><br><sub>Lista de recursos de aprendizaje recomendados por la comunidad de devs.do</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">39</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/lrojas94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lrojas94/react-timeslot-calendar"><b>lrojas94/react-timeslot-calendar</b></a><br><sub>A calendar component which allows users to select and reserve available timeslots so that they can setup a meeting and/…</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">32</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/avbdr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avbdr/php-bootstrap-form"><b>avbdr/php-bootstrap-form</b></a><br><sub>Continuation of php-form-builder-class (PFBC) development as a fork. Docs (http://smarttechdo.com/~avb/pfbc/)</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">34</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/itsalb3rt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsalb3rt/savycart-app"><b>itsalb3rt/savycart-app</b></a><br><sub>Track personal purchases, No more paper and pencil to go to the supermarket 🏬</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">14</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/DannyFeliz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DannyFeliz/Datos-Rep-Dom"><b>DannyFeliz/Datos-Rep-Dom</b></a><br><sub>Provincias, Municipios y Sectores de República Dominicana en formato JSON y SQL</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/GlitchyPSIX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GlitchyPSIX/VEGASRPC"><b>GlitchyPSIX/VEGASRPC</b></a><br><sub>Discord Rich Presence for VEGAS Pro</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/robertlluberes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlluberes/SisVentas"><b>robertlluberes/SisVentas</b></a><br><sub>Learning project: C# Windows Forms sales and inventory system using layered architecture, ADO.NET and SQL Server.</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">27</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/rmariuzzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmariuzzo/github-banner"><b>rmariuzzo/github-banner</b></a><br><sub>⚡️ Generate a GitHub banner for your repo!</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/edgarnadal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edgarnadal/vue-tidyroutes"><b>edgarnadal/vue-tidyroutes</b></a><br><sub>Tidy routes definitions across your entire project</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/eduardoejp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eduardoejp/clj-orient"><b>eduardoejp/clj-orient</b></a><br><sub>Wrapper for the OrientDB Native APIs. It supports version 1.1 of the APIs.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">14</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/xenomuta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenomuta/caraweb"><b>xenomuta/caraweb</b></a><br><sub>Face Detection With HTML5&#39;s WebSockets, WebRTC&#39;s getUserMedia() and OpenCV on Node.js</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/wm3ndez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wm3ndez/realestate"><b>wm3ndez/realestate</b></a><br><sub>Very basic realestate app, built on Django</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">22</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/jesusantguerrero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesusantguerrero/sunday"><b>jesusantguerrero/sunday</b></a><br><sub>monday clone with laravel 8, jetstream, inertia and vue</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">16</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/rmariuzzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmariuzzo/dom-navigator"><b>rmariuzzo/dom-navigator</b></a><br><sub>⚓️ JS library that allow keyboard navigation through DOM elements (←↑→↓).</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/alanhamlett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alanhamlett/flask-static-compress"><b>alanhamlett/flask-static-compress</b></a><br><sub>Auto-detects your static files for minification, combination, and versioning. Like Django-Compressor for Flask.</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/jctaveras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jctaveras/heroku-deploy"><b>jctaveras/heroku-deploy</b></a><br><sub>A simple action to build, push and deploy your dockerized app to your Heroku Application</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">38</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/LeomarisReyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeomarisReyes/FoodAppSample"><b>LeomarisReyes/FoodAppSample</b></a></td>
-<td align="right"><b>41</b></td>
-<td align="right">18</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/xvicmanx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xvicmanx/react-crud-table"><b>xvicmanx/react-crud-table</b></a><br><sub>A table that includes all the CRUD operations.</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">18</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,25 +728,25 @@
 ## 🧩 By language
 
 <details>
-<summary><b>25 languages</b> — led by C# (30 repositories)</summary>
+<summary><b>25 languages</b> — led by C# (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| C# | 30 | ████████ | 4.5k | #6 <a href="https://github.com/juliourena/SharpNoPSExec">juliourena/SharpNoPSExec</a> |
-| JavaScript | 18 | ████▊ | 3.8k | #2 <a href="https://github.com/adonismendozaperez/33-js-conceptos">adonismendozaperez/33-js-conceptos</a> |
-| Python | 10 | ██▋ | 4.1k | #1 <a href="https://github.com/KevRojo/Dulus">KevRojo/Dulus</a> |
-| TypeScript | 9 | ██▍ | 2.0k | #4 <a href="https://github.com/crewdevio/Trex">crewdevio/Trex</a> |
+| C# | 29 | ████████ | 4.5k | #6 <a href="https://github.com/juliourena/SharpNoPSExec">juliourena/SharpNoPSExec</a> |
+| JavaScript | 18 | █████ | 3.9k | #2 <a href="https://github.com/adonismendozaperez/33-js-conceptos">adonismendozaperez/33-js-conceptos</a> |
+| Python | 10 | ██▊ | 4.1k | #1 <a href="https://github.com/KevRojo/Dulus">KevRojo/Dulus</a> |
+| TypeScript | 9 | ██▌ | 2.0k | #4 <a href="https://github.com/crewdevio/Trex">crewdevio/Trex</a> |
 | Vue | 5 | █▍ | 1.0k | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
-| Go | 3 | ▊ | 911 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |
-| PHP | 3 | ▊ | 736 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
+| Go | 3 | ▉ | 911 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |
+| PHP | 3 | ▉ | 736 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
 | Shell | 2 | ▌ | 672 | #12 <a href="https://github.com/edwin170/downr1n">edwin170/downr1n</a> |
 | HTML | 2 | ▌ | 423 | #11 <a href="https://github.com/sgermosen/DocumentosUniversitarios">sgermosen/DocumentosUniversitarios</a> |
 | Lua | 2 | ▌ | 302 | #31 <a href="https://github.com/piXelicidio/locas-ants">piXelicidio/locas-ants</a> |
+| No language detected | 2 | ▌ | 199 | #37 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
 | C++ | 2 | ▌ | 188 | #52 <a href="https://github.com/lab-cosmo/sphericart">lab-cosmo/sphericart</a> |
 | PowerShell | 1 | ▎ | 183 | #28 <a href="https://github.com/juliourena/plaintext">juliourena/plaintext</a> |
 | Objective-C | 1 | ▎ | 162 | #32 <a href="https://github.com/gbaldera/ShoppingCartExample">gbaldera/ShoppingCartExample</a> |
 | Batchfile | 1 | ▎ | 149 | #33 <a href="https://github.com/juliourena/CursoIntroHacking">juliourena/CursoIntroHacking</a> |
-| No language detected | 1 | ▎ | 137 | #37 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
 | Dart | 1 | ▎ | 125 | #41 <a href="https://github.com/Gr3gorywolf/Yamata-launcher">Gr3gorywolf/Yamata-launcher</a> |
 | Dockerfile | 1 | ▎ | 111 | #44 <a href="https://github.com/iterativo-git/dockerdoo">iterativo-git/dockerdoo</a> |
 | Java | 1 | ▎ | 99 | #54 <a href="https://github.com/sgermosen/Spacegame">sgermosen/Spacegame</a> |
@@ -756,7 +756,7 @@
 | Kotlin | 1 | ▎ | 74 | #71 <a href="https://github.com/Animetailapp/AniTail">Animetailapp/AniTail</a> |
 | Assembly | 1 | ▎ | 72 | #73 <a href="https://github.com/sgermosen/PocketDex">sgermosen/PocketDex</a> |
 | MAXScript | 1 | ▎ | 65 | #82 <a href="https://github.com/piXelicidio/pxMaxScript">piXelicidio/pxMaxScript</a> |
-| Clojure | 1 | ▎ | 48 | #92 <a href="https://github.com/eduardoejp/clj-orient">eduardoejp/clj-orient</a> |
+| Clojure | 1 | ▎ | 48 | #94 <a href="https://github.com/eduardoejp/clj-orient">eduardoejp/clj-orient</a> |
 
 </details>
 
@@ -766,7 +766,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 41 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 141 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

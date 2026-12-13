@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KN.json">JSON</a>
 
-> **Not yet re-verified.** 32 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -355,28 +353,28 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/Aloapollo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aloapollo/Aloapollo"><b>Aloapollo/Aloapollo</b></a></td>
+<td><img src="https://github.com/Aloapollo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aloapollo/Aloapollo"><b>Aloapollo/Aloapollo</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/bankcoin-capital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bankcoin-capital/contracts"><b>bankcoin-capital/contracts</b></a></td>
+<td><img src="https://github.com/bankcoin-capital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bankcoin-capital/contracts"><b>bankcoin-capital/contracts</b></a><br><sub>Bankcoin kStable contracts — 38-currency stablecoin family on Base and Arbitrum. BUSL-1.1.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/bankcoincapital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bankcoincapital/assets"><b>bankcoincapital/assets</b></a></td>
+<td><img src="https://github.com/bankcoincapital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bankcoincapital/assets"><b>bankcoincapital/assets</b></a><br><sub>Assets</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/boesequeenie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boesequeenie/boesequeenie"><b>boesequeenie/boesequeenie</b></a></td>
+<td><img src="https://github.com/boesequeenie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boesequeenie/boesequeenie"><b>boesequeenie/boesequeenie</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -425,7 +423,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/cryptodeposit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptodeposit/crypto-deposit-contracts"><b>cryptodeposit/crypto-deposit-contracts</b></a></td>
+<td><img src="https://github.com/cryptodeposit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptodeposit/crypto-deposit-contracts"><b>cryptodeposit/crypto-deposit-contracts</b></a><br><sub>FATF / Travel Rule Compliant ERC20 Deposit Smart Contracts</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
@@ -446,7 +444,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/dimonvordamiones.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimonvordamiones/dimonvordamiones"><b>dimonvordamiones/dimonvordamiones</b></a></td>
+<td><img src="https://github.com/dimonvordamiones.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimonvordamiones/dimonvordamiones"><b>dimonvordamiones/dimonvordamiones</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -460,14 +458,14 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/dparis164.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dparis164/hello_test"><b>dparis164/hello&#95;test</b></a></td>
+<td><img src="https://github.com/dparis164.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dparis164/hello_test"><b>dparis164/hello&#95;test</b></a><br><sub>Test project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/EvolutionOfGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EvolutionOfGaming/EOG-Beta-Bug-Reporting"><b>EvolutionOfGaming/EOG-Beta-Bug-Reporting</b></a></td>
+<td><img src="https://github.com/EvolutionOfGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EvolutionOfGaming/EOG-Beta-Bug-Reporting"><b>EvolutionOfGaming/EOG-Beta-Bug-Reporting</b></a><br><sub>Find known bugs and report new bugs here for https://beta.evolutionofgaming.io</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -481,7 +479,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/gildercoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gildercoin/spec"><b>gildercoin/spec</b></a></td>
+<td><img src="https://github.com/gildercoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gildercoin/spec"><b>gildercoin/spec</b></a><br><sub>Specification</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -502,14 +500,14 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/JL-Scorpion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JL-Scorpion/Pascal-Lessonn"><b>JL-Scorpion/Pascal-Lessonn</b></a></td>
+<td><img src="https://github.com/JL-Scorpion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JL-Scorpion/Pascal-Lessonn"><b>JL-Scorpion/Pascal-Lessonn</b></a><br><sub>Pascal code from class</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/kemare2012.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kemare2012/antibiotics_use"><b>kemare2012/antibiotics&#95;use</b></a></td>
+<td><img src="https://github.com/kemare2012.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kemare2012/antibiotics_use"><b>kemare2012/antibiotics&#95;use</b></a><br><sub>Reproduced from OWID</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -530,49 +528,49 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/ll1301.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ll1301/t"><b>ll1301/t</b></a></td>
+<td><img src="https://github.com/ll1301.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ll1301/t"><b>ll1301/t</b></a><br><sub>.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/lubberayescobar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lubberayescobar/lubberayescobar"><b>lubberayescobar/lubberayescobar</b></a></td>
+<td><img src="https://github.com/lubberayescobar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lubberayescobar/lubberayescobar"><b>lubberayescobar/lubberayescobar</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/mercedesbenzley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mercedesbenzley/mercedesbenzley"><b>mercedesbenzley/mercedesbenzley</b></a></td>
+<td><img src="https://github.com/mercedesbenzley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mercedesbenzley/mercedesbenzley"><b>mercedesbenzley/mercedesbenzley</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/nnaajones.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nnaajones/datasciencecoursera-repo"><b>nnaajones/datasciencecoursera-repo</b></a></td>
+<td><img src="https://github.com/nnaajones.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nnaajones/datasciencecoursera-repo"><b>nnaajones/datasciencecoursera-repo</b></a><br><sub>course project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/notryhardfirsglad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/notryhardfirsglad/notryhardfirsglad"><b>notryhardfirsglad/notryhardfirsglad</b></a></td>
+<td><img src="https://github.com/notryhardfirsglad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/notryhardfirsglad/notryhardfirsglad"><b>notryhardfirsglad/notryhardfirsglad</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/quotexvc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quotexvc/Quotex"><b>quotexvc/Quotex</b></a></td>
+<td><img src="https://github.com/quotexvc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quotexvc/Quotex"><b>quotexvc/Quotex</b></a><br><sub>Quotex is an innovative platform with up to 98% return on every investment! Login / Register and get $10,000 in a quote…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/shadriandancingman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadriandancingman/shadriandancingman"><b>shadriandancingman/shadriandancingman</b></a></td>
+<td><img src="https://github.com/shadriandancingman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadriandancingman/shadriandancingman"><b>shadriandancingman/shadriandancingman</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -586,14 +584,14 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/SusuChief.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SusuChief/susumi-telegram-bot"><b>SusuChief/susumi-telegram-bot</b></a></td>
+<td><img src="https://github.com/SusuChief.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SusuChief/susumi-telegram-bot"><b>SusuChief/susumi-telegram-bot</b></a><br><sub>The Susumi Telegram BOT for Launchpad</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/TechwithD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TechwithD/cloud-playground"><b>TechwithD/cloud-playground</b></a></td>
+<td><img src="https://github.com/TechwithD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TechwithD/cloud-playground"><b>TechwithD/cloud-playground</b></a><br><sub>Hands-on AWS + Python projects documenting my cloud learning journey</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -607,14 +605,14 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/VeniGroup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VeniGroup/KPNcontracts"><b>VeniGroup/KPNcontracts</b></a></td>
+<td><img src="https://github.com/VeniGroup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VeniGroup/KPNcontracts"><b>VeniGroup/KPNcontracts</b></a><br><sub>KPN smart contracts v1.0 source files</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/Viridia-Research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Viridia-Research/.github"><b>Viridia-Research/.github</b></a></td>
+<td><img src="https://github.com/Viridia-Research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Viridia-Research/.github"><b>Viridia-Research/.github</b></a><br><sub>Community health files and public organization profile</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -661,7 +659,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 86 attributed candidates are tracked.
-- 32 entries were carried over from the previous dataset and are pending revalidation.
 - 51 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

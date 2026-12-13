@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>281</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>281</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GY.json">JSON</a>
 
 </div>
 
@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/xbze3"><img src="https://avatars.githubusercontent.com/u/155508437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xbze3"><b>Ezra Minty</b></a><br><sub>&#64;xbze3</sub></td>
-<td align="right"><b>230</b></td>
-<td align="right">24</td>
-<td><sub>Guyana</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/mysourheart"><img src="https://avatars.githubusercontent.com/u/270855049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mysourheart"><b>(⸝⸝•⩊•⸝⸝)⠀𝒮our⠀ノ⠀𑂘ilas⠀+</b></a><br><sub>&#64;mysourheart</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">3</td>
 <td><sub>꒰ঌ . mcyt area, phighting area, or wandering w/…</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/xbze3"><img src="https://avatars.githubusercontent.com/u/155508437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xbze3"><b>Ezra Minty</b></a><br><sub>&#64;xbze3</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">24</td>
+<td><sub>Guyana</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>

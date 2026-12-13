@@ -44,15 +44,6 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/atick-faisal"><img src="https://avatars.githubusercontent.com/u/38709932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atick-faisal"><b>Atick Faisal</b></a><br><sub>&#64;atick-faisal · 87 followers</sub></td>
-<td align="right"><b>1,208</b></td>
-<td align="right">914</td>
-<td align="right">46</td>
-<td align="right">223</td>
-<td align="right">16</td>
-</tr>
-<tr>
-<td align="right">4</td>
 <td><a href="https://github.com/Engineersticity"><img src="https://avatars.githubusercontent.com/u/37952208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Engineersticity"><b>Erastus Kirui</b></a><br><sub>&#64;Engineersticity · 3 followers</sub></td>
 <td align="right"><b>1,139</b></td>
 <td align="right">163</td>
@@ -61,7 +52,7 @@
 <td align="right">178</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">4</td>
 <td><a href="https://github.com/ranamrameez"><img src="https://avatars.githubusercontent.com/u/30427743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ranamrameez"><b>Rana Muhammad Rameez</b></a><br><sub>&#64;ranamrameez · 3 followers</sub></td>
 <td align="right"><b>1,038</b></td>
 <td align="right">981</td>
@@ -70,7 +61,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">5</td>
 <td><a href="https://github.com/abdulwaarith0"><img src="https://avatars.githubusercontent.com/u/90446405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulwaarith0"><b>Abdulwaarith</b></a><br><sub>&#64;abdulwaarith0 · 63 followers</sub></td>
 <td align="right"><b>878</b></td>
 <td align="right">734</td>
@@ -79,7 +70,7 @@
 <td align="right">43</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/muhammadqazi"><img src="https://avatars.githubusercontent.com/u/86423826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammadqazi"><b>Muhammad Qazi</b></a><br><sub>&#64;muhammadqazi · 60 followers</sub></td>
 <td align="right"><b>759</b></td>
 <td align="right">694</td>
@@ -88,7 +79,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/andrewheiss"><img src="https://avatars.githubusercontent.com/u/73663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewheiss"><b>Andrew Heiss</b></a><br><sub>&#64;andrewheiss · 1,234 followers</sub></td>
 <td align="right"><b>743</b></td>
 <td align="right">673</td>
@@ -97,13 +88,22 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/shafiiiq"><img src="https://avatars.githubusercontent.com/u/139889911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shafiiiq"><b>Muhammed Shafeek</b></a><br><sub>&#64;shafiiiq · 4 followers</sub></td>
 <td align="right"><b>714</b></td>
 <td align="right">714</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/atick-faisal"><img src="https://avatars.githubusercontent.com/u/38709932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atick-faisal"><b>Atick Faisal</b></a><br><sub>&#64;atick-faisal · 87 followers</sub></td>
+<td align="right"><b>682</b></td>
+<td align="right">409</td>
+<td align="right">38</td>
+<td align="right">213</td>
+<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -629,19 +629,19 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/IamYeasinArafat"><img src="https://avatars.githubusercontent.com/u/142069632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IamYeasinArafat"><b>Yeasin Arafat Rafio</b></a><br><sub>&#64;IamYeasinArafat · 3 followers</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">45</td>
-<td align="right">0</td>
+<td><a href="https://github.com/jagathbotheju"><img src="https://avatars.githubusercontent.com/u/25564609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jagathbotheju"><b>Jagath Nalaka</b></a><br><sub>&#64;jagathbotheju · 0 followers</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">37</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/jagathbotheju"><img src="https://avatars.githubusercontent.com/u/25564609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jagathbotheju"><b>Jagath Nalaka</b></a><br><sub>&#64;jagathbotheju · 0 followers</sub></td>
+<td><a href="https://github.com/IamYeasinArafat"><img src="https://avatars.githubusercontent.com/u/142069632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IamYeasinArafat"><b>Yeasin Arafat Rafio</b></a><br><sub>&#64;IamYeasinArafat · 3 followers</sub></td>
 <td align="right"><b>54</b></td>
-<td align="right">36</td>
-<td align="right">11</td>
+<td align="right">45</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -971,16 +971,16 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Erastus Kirui](https://github.com/Engineersticity) <sub>&#64;Engineersticity</sub> | **737** | #4 |
+| 🥇 | [Erastus Kirui](https://github.com/Engineersticity) <sub>&#64;Engineersticity</sub> | **737** | #3 |
 | 🥈 | [Tamer](https://github.com/Tamoura) <sub>&#64;Tamoura</sub> | **590** | #2 |
 | 🥉 | [M.F.M Fazrin](https://github.com/nirzaf) <sub>&#64;nirzaf</sub> | **528** | #1 |
 | 4 | [Abdalle Ali](https://github.com/Abdalestar) <sub>&#64;Abdalestar</sub> | **236** | #16 |
 | 5 | [Hamid Tlailia](https://github.com/hamid-tlailia) <sub>&#64;hamid-tlailia</sub> | **104** | #13 |
-| 6 | [Abdulwaarith](https://github.com/abdulwaarith0) <sub>&#64;abdulwaarith0</sub> | **88** | #6 |
+| 6 | [Abdulwaarith](https://github.com/abdulwaarith0) <sub>&#64;abdulwaarith0</sub> | **88** | #5 |
 | 7 | [Akash G Krishnan](https://github.com/akashgk) <sub>&#64;akashgk</sub> | **62** | #23 |
-| 8 | [Muhammad Qazi](https://github.com/muhammadqazi) <sub>&#64;muhammadqazi</sub> | **60** | #7 |
-| 9 | [Rana Muhammad Rameez](https://github.com/ranamrameez) <sub>&#64;ranamrameez</sub> | **52** | #5 |
-| 10 | [Atick Faisal](https://github.com/atick-faisal) <sub>&#64;atick-faisal</sub> | **46** | #3 |
+| 8 | [Muhammad Qazi](https://github.com/muhammadqazi) <sub>&#64;muhammadqazi</sub> | **60** | #6 |
+| 9 | [Rana Muhammad Rameez](https://github.com/ranamrameez) <sub>&#64;ranamrameez</sub> | **52** | #4 |
+| 10 | [Atick Faisal](https://github.com/atick-faisal) <sub>&#64;atick-faisal</sub> | **38** | #9 |
 
 </details>
 
@@ -989,13 +989,13 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Atick Faisal](https://github.com/atick-faisal) <sub>&#64;atick-faisal</sub> | **223** | #3 |
-| 🥈 | [Erastus Kirui](https://github.com/Engineersticity) <sub>&#64;Engineersticity</sub> | **57** | #4 |
+| 🥇 | [Atick Faisal](https://github.com/atick-faisal) <sub>&#64;atick-faisal</sub> | **213** | #9 |
+| 🥈 | [Erastus Kirui](https://github.com/Engineersticity) <sub>&#64;Engineersticity</sub> | **57** | #3 |
 | 🥉 | [Idriss](https://github.com/Idris7umed) <sub>&#64;Idris7umed</sub> | **12** | #49 |
 | 4 | [ABHISHEK PATHAK](https://github.com/myofficework000) <sub>&#64;myofficework000</sub> | **4** | #32 |
 | 5 | [Muhammed Shafeeh](https://github.com/shafeehhecker) <sub>&#64;shafeehhecker</sub> | **3** | #10 |
 | 6 | [M.F.M Fazrin](https://github.com/nirzaf) <sub>&#64;nirzaf</sub> | **2** | #1 |
-| 7 | [Abdulwaarith](https://github.com/abdulwaarith0) <sub>&#64;abdulwaarith0</sub> | **1** | #6 |
+| 7 | [Abdulwaarith](https://github.com/abdulwaarith0) <sub>&#64;abdulwaarith0</sub> | **1** | #5 |
 | 8 | [Danil Shaymurzin](https://github.com/murka) <sub>&#64;murka</sub> | **1** | #53 |
 | 9 | [Ilham Syahid S](https://github.com/ilhamsyahids) <sub>&#64;ilhamsyahids</sub> | **1** | #81 |
 | 10 | [Ezekiel Oladejo](https://github.com/iamwebwiz) <sub>&#64;iamwebwiz</sub> | **1** | #86 |
@@ -1008,10 +1008,10 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [M.F.M Fazrin](https://github.com/nirzaf) <sub>&#64;nirzaf</sub> | **398** | #1 |
-| 🥈 | [Erastus Kirui](https://github.com/Engineersticity) <sub>&#64;Engineersticity</sub> | **178** | #4 |
-| 🥉 | [Abdulwaarith](https://github.com/abdulwaarith0) <sub>&#64;abdulwaarith0</sub> | **43** | #6 |
-| 4 | [Andrew Heiss](https://github.com/andrewheiss) <sub>&#64;andrewheiss</sub> | **17** | #8 |
-| 5 | [Atick Faisal](https://github.com/atick-faisal) <sub>&#64;atick-faisal</sub> | **16** | #3 |
+| 🥈 | [Erastus Kirui](https://github.com/Engineersticity) <sub>&#64;Engineersticity</sub> | **178** | #3 |
+| 🥉 | [Abdulwaarith](https://github.com/abdulwaarith0) <sub>&#64;abdulwaarith0</sub> | **43** | #5 |
+| 4 | [Andrew Heiss](https://github.com/andrewheiss) <sub>&#64;andrewheiss</sub> | **17** | #7 |
+| 5 | [Atick Faisal](https://github.com/atick-faisal) <sub>&#64;atick-faisal</sub> | **16** | #9 |
 | 6 | [Md Rakibul Islam Rocky](https://github.com/rakibulrocky14) <sub>&#64;rakibulrocky14</sub> | **9** | #25 |
 | 7 | [Mohammed Al-Jefairi](https://github.com/maljefairi) <sub>&#64;maljefairi</sub> | **7** | #87 |
 | 8 | [Hamam AI](https://github.com/qtrcipher) <sub>&#64;qtrcipher</sub> | **6** | #14 |

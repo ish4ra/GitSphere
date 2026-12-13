@@ -5,7 +5,7 @@
 "country": {"code":"ZA","name":"South Africa","slug":"south-africa"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":338,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":127,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":144,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":338,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":144,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOS1HAYA","name":"loop-engineering","nameWithOwner":"cobusgreyling/loop-engineering","url":"https://github.com/cobusgreyling/loop-engineering","description":"Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani…","stars":11913,"forks":1591,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-06-09T06:28:20Z","pushedAt":"2026-12-13T02:29:20Z","archived":false,"owner":{"login":"cobusgreyling","name":"Cobus Greyling","type":"User","url":"https://github.com/cobusgreyling","location":"South Africa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxOTQ0MTU2","name":"lunr.js","nameWithOwner":"olivernn/lunr.js","url":"https://github.com/olivernn/lunr.js","description":"A bit like Solr, but much smaller and not as bright","stars":9197,"forks":555,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2011-06-23T20:53:57Z","pushedAt":"2024-07-31T11:57:09Z","archived":false,"owner":{"login":"olivernn","name":"Oliver Nightingale","type":"User","url":"https://github.com/olivernn","location":"Cape Town","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk5Njk5MzE5OA==","name":"The-Big-List-of-Hacked-Malware-Web-Sites","nameWithOwner":"mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites","url":"https://github.com/mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites","description":"This repository contains a list of all web sites I come across that are either hacked with or purposefully hosting malware, ransomware, viruses or trojans.","stars":338,"forks":99,"primaryLanguage":"Shell","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-07-12T10:02:58Z","pushedAt":"2023-10-16T19:49:31Z","archived":false,"owner":{"login":"mitchellkrogza","name":"Mitchell Krog","type":"User","url":"https://github.com/mitchellkrogza","location":"South Africa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzMDk1NzczMjc=","name":"solargraph-rails","nameWithOwner":"iftheshoefritz/solargraph-rails","url":"https://github.com/iftheshoefritz/solargraph-rails","description":"Solargraph plugin to add awareness of Rails-specific code","stars":338,"forks":33,"primaryLanguage":"Ruby","license":{"spdxId":"MIT"},"createdAt":"2020-11-03T04:52:16Z","pushedAt":"2026-11-25T16:15:58Z","archived":false,"owner":{"login":"iftheshoefritz","name":"Fritz Meissner","type":"User","url":"https://github.com/iftheshoefritz","location":"Cape Town, South Africa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "93202262cdd33b33",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "c3756ab532e5b684",
+"updatedAt": "2026-12-13T22:43:05.912Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-13T22:43:05.912Z"
 }

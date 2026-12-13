@@ -15,8 +15,6 @@
 
 <sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>24</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KI.json">JSON</a>
 
-> **Not yet re-verified.** 17 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 ## ⭐ Top Repositories
@@ -75,7 +73,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd231"><b>Aj-Kazza/wdd231</b></a></td>
+<td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd231"><b>Aj-Kazza/wdd231</b></a><br><sub>wdd231 homework stuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -110,21 +108,21 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/jojoramarsexypanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jojoramarsexypanda/jojoramarsexypanda"><b>jojoramarsexypanda/jojoramarsexypanda</b></a></td>
+<td><img src="https://github.com/jojoramarsexypanda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jojoramarsexypanda/jojoramarsexypanda"><b>jojoramarsexypanda/jojoramarsexypanda</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/lagerredzilla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lagerredzilla/lagerredzilla"><b>lagerredzilla/lagerredzilla</b></a></td>
+<td><img src="https://github.com/lagerredzilla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lagerredzilla/lagerredzilla"><b>lagerredzilla/lagerredzilla</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/lepatriinukast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lepatriinukast/kandlekeel"><b>lepatriinukast/kandlekeel</b></a></td>
+<td><img src="https://github.com/lepatriinukast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lepatriinukast/kandlekeel"><b>lepatriinukast/kandlekeel</b></a><br><sub>The repository of sublime inspiration</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -138,14 +136,14 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/mhms-developer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhms-developer/hello-world"><b>mhms-developer/hello-world</b></a></td>
+<td><img src="https://github.com/mhms-developer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhms-developer/hello-world"><b>mhms-developer/hello-world</b></a><br><sub>just to learn about it</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/MoteNakau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoteNakau/mhms-dental-screening"><b>MoteNakau/mhms-dental-screening</b></a></td>
+<td><img src="https://github.com/MoteNakau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoteNakau/mhms-dental-screening"><b>MoteNakau/mhms-dental-screening</b></a><br><sub>MHMS Oral Screening v1 Implementation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -166,28 +164,28 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/arduino-esp-progects"><b>Sahur-PTU/arduino-esp-progects</b></a></td>
+<td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/arduino-esp"><b>Sahur-PTU/arduino-esp</b></a><br><sub>тут будут публиковаться небольше DIY проекты на arduino и esp контроллерах</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/tornadoluckysun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornadoluckysun/tornadoluckysun"><b>tornadoluckysun/tornadoluckysun</b></a></td>
+<td><img src="https://github.com/tornadoluckysun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornadoluckysun/tornadoluckysun"><b>tornadoluckysun/tornadoluckysun</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/wreiher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wreiher/zsh-setup"><b>wreiher/zsh-setup</b></a></td>
+<td><img src="https://github.com/wreiher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wreiher/zsh-setup"><b>wreiher/zsh-setup</b></a><br><sub>ZSH Setup</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/XxFulecoxX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XxFulecoxX/UnicaScr"><b>XxFulecoxX/UnicaScr</b></a></td>
+<td><img src="https://github.com/XxFulecoxX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XxFulecoxX/UnicaScr"><b>XxFulecoxX/UnicaScr</b></a><br><sub>Screensaver of bunch of Unica logos, at least</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -221,7 +219,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 24 attributed candidates are tracked.
-- 17 entries were carried over from the previous dataset and are pending revalidation.
 - 29 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 30 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
