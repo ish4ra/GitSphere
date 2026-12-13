@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **36** | 05 Dec 2026 | <a href="../../data/developers/SH.json">JSON</a> |
+| 🟢 Published | **37** | 05 Dec 2026 | <a href="../../data/developers/SH.json">JSON</a> |
 
 </div>
 
@@ -247,27 +247,34 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/densefoliage"><img src="https://avatars.githubusercontent.com/u/27927861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/densefoliage"><b>densefoliage</b></a><br><sub>&#64;densefoliage</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Edinburgh of the Seven Seas</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/Esukamou"><img src="https://avatars.githubusercontent.com/u/167861882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Esukamou"><b>Euskamou</b></a><br><sub>&#64;Esukamou</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Helena</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/nandiiinhooo1"><img src="https://avatars.githubusercontent.com/u/245282131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nandiiinhooo1"><b>Henrique Cunha</b></a><br><sub>&#64;nandiiinhooo1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>www.google.com/maps/place/Santa+Helena,+Contage…</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/sloptrack"><img src="https://avatars.githubusercontent.com/u/244866513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sloptrack"><b>sloptrack</b></a><br><sub>&#64;sloptrack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Tristan da Cunha</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Syldarine"><img src="https://avatars.githubusercontent.com/u/49360772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syldarine"><b>Syl</b></a><br><sub>&#64;Syldarine</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -279,10 +286,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
-- Organizations are excluded. 36 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 20 of 22 in round 1.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
+- Organizations are excluded. 37 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **119** | 22 Nov 2026 | <a href="../../data/contributors/SI.json">JSON</a> |
+| 🟡 Provisional | **119** | 23 Nov 2026 | <a href="../../data/contributors/SI.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/tfourj"><img src="https://avatars.githubusercontent.com/u/48729601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfourj"><b>Taj Tkalec</b></a><br><sub>&#64;tfourj · 51 followers</sub></td>
+<td><a href="https://github.com/tfourj"><img src="https://avatars.githubusercontent.com/u/48729601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfourj"><b>Taj Tkalec</b></a><br><sub>&#64;tfourj · 53 followers</sub></td>
 <td align="right"><b>2,500</b></td>
 <td align="right">2,321</td>
 <td align="right">148</td>
@@ -313,7 +313,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/anderlli0053"><img src="https://avatars.githubusercontent.com/u/22171451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anderlli0053"><b>Andrew Poženel</b></a><br><sub>&#64;anderlli0053 · 58 followers</sub></td>
+<td><a href="https://github.com/anderlli0053"><img src="https://avatars.githubusercontent.com/u/22171451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anderlli0053"><b>Andrew Poženel</b></a><br><sub>&#64;anderlli0053 · 59 followers</sub></td>
 <td align="right"><b>437</b></td>
 <td align="right">178</td>
 <td align="right">45</td>
@@ -871,7 +871,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/matkuki"><img src="https://avatars.githubusercontent.com/u/10289651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matkuki"><b>Matic Kukovec</b></a><br><sub>&#64;matkuki · 25 followers</sub></td>
+<td><a href="https://github.com/matkuki"><img src="https://avatars.githubusercontent.com/u/10289651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matkuki"><b>Matic Kukovec</b></a><br><sub>&#64;matkuki · 24 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">5</td>
 <td align="right">0</td>
@@ -1101,7 +1101,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 554 discovered developers (398 awaiting measurement).
+- **Measured:** 156 of 732 discovered developers (576 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 220 in round 1.

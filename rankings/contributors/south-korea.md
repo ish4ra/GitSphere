@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **151** | 22 Nov 2026 | <a href="../../data/contributors/KR.json">JSON</a> |
+| 🟡 Provisional | **151** | 23 Nov 2026 | <a href="../../data/contributors/KR.json">JSON</a> |
 
 </div>
 
@@ -187,12 +187,12 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/junhoyeo"><img src="https://avatars.githubusercontent.com/u/32605822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/junhoyeo"><b>Junho Yeo</b></a><br><sub>&#64;junhoyeo · 1,691 followers</sub></td>
-<td align="right"><b>6,277</b></td>
-<td align="right">4,789</td>
-<td align="right">876</td>
-<td align="right">331</td>
-<td align="right">246</td>
+<td><a href="https://github.com/junhoyeo"><img src="https://avatars.githubusercontent.com/u/32605822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/junhoyeo"><b>Junho Yeo</b></a><br><sub>&#64;junhoyeo · 1,687 followers</sub></td>
+<td align="right"><b>6,287</b></td>
+<td align="right">4,754</td>
+<td align="right">919</td>
+<td align="right">337</td>
+<td align="right">245</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -439,7 +439,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/revfactory"><img src="https://avatars.githubusercontent.com/u/2889542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revfactory"><b>Minho Hwang</b></a><br><sub>&#64;revfactory · 1,105 followers</sub></td>
+<td><a href="https://github.com/revfactory"><img src="https://avatars.githubusercontent.com/u/2889542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revfactory"><b>Minho Hwang</b></a><br><sub>&#64;revfactory · 1,104 followers</sub></td>
 <td align="right"><b>1,494</b></td>
 <td align="right">1,296</td>
 <td align="right">90</td>
@@ -583,21 +583,21 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/cometkim"><img src="https://avatars.githubusercontent.com/u/9696352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cometkim"><b>Hyeseong Kim</b></a><br><sub>&#64;cometkim · 883 followers</sub></td>
-<td align="right"><b>657</b></td>
-<td align="right">501</td>
-<td align="right">80</td>
-<td align="right">11</td>
-<td align="right">31</td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/ParkYoungWoong"><img src="https://avatars.githubusercontent.com/u/16679082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ParkYoungWoong"><b>HEROPY</b></a><br><sub>&#64;ParkYoungWoong · 995 followers</sub></td>
 <td align="right"><b>637</b></td>
 <td align="right">591</td>
 <td align="right">4</td>
 <td align="right">3</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/cometkim"><img src="https://avatars.githubusercontent.com/u/9696352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cometkim"><b>Hyeseong Kim</b></a><br><sub>&#64;cometkim · 884 followers</sub></td>
+<td align="right"><b>627</b></td>
+<td align="right">478</td>
+<td align="right">78</td>
+<td align="right">10</td>
+<td align="right">29</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1204,7 +1204,7 @@
 </tr>
 <tr>
 <td align="right">132</td>
-<td><a href="https://github.com/eunmin"><img src="https://avatars.githubusercontent.com/u/1837478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eunmin"><b>Eunmin Kim</b></a><br><sub>&#64;eunmin · 128 followers</sub></td>
+<td><a href="https://github.com/eunmin"><img src="https://avatars.githubusercontent.com/u/1837478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eunmin"><b>Eunmin Kim</b></a><br><sub>&#64;eunmin · 129 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">53</td>
 <td align="right">0</td>
@@ -1389,7 +1389,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 154 of 1,581 discovered developers (1,427 awaiting measurement).
+- **Measured:** 154 of 1,584 discovered developers (1,430 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

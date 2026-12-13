@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **77** | 10 Dec 2026 | <a href="../data/CX.json">JSON</a> |
 
-> **Not yet re-verified.** 71 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 67 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -67,9 +67,9 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/ElectronicWave.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElectronicWave/Elemental"><b>ElectronicWave/Elemental</b></a></td>
-<td align="right"><b>11</b></td>
-<td align="right">1</td>
+<td><img src="https://github.com/ElectronicWave.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElectronicWave/Elemental"><b>ElectronicWave/Elemental</b></a><br><sub>Elemental is a Modern Minecraft Launcher SDK⚛</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -81,14 +81,14 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/SleekCC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SleekCC/leaked-builds"><b>SleekCC/leaked-builds</b></a></td>
+<td><img src="https://github.com/SleekCC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SleekCC/leaked-builds"><b>SleekCC/leaked-builds</b></a><br><sub>Leaked sleek versions</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/noramp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noramp/noramp-kit"><b>noramp/noramp-kit</b></a></td>
+<td><img src="https://github.com/noramp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noramp/noramp-kit"><b>noramp/noramp-kit</b></a><br><sub>🏎️ The fastest checkout experience in Web3 ⚡</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>CSS</td>
@@ -571,7 +571,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 77 attributed candidates are tracked.
-- 71 entries were carried over from the previous dataset and are pending revalidation.
+- 67 entries were carried over from the previous dataset and are pending revalidation.
 - 77 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 12 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

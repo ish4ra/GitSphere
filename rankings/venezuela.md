@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/VE.json">JSON</a> |
 
-> **Not yet re-verified.** 19 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 6 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -494,234 +494,234 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/zhanglichao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhanglichao/end2end_rgbt_tracking"><b>zhanglichao/end2end&#95;rgbt&#95;tracking</b></a><br><sub>Multi-modal fusion for end-to-end RGB-T tracking (Winner of VOT-RGBT2019)</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/mois3x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mois3x/sweet-alert-rails-confirm"><b>mois3x/sweet-alert-rails-confirm</b></a><br><sub>A Rails confirm replacement with SweetAlert</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">48</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/jaimeirazabal1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaimeirazabal1/microservicios-base-nestjs"><b>jaimeirazabal1/microservicios-base-nestjs</b></a><br><sub>microservicios base nestjs</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">53</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/AlexR1712.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexR1712/messenger-to-telegram"><b>AlexR1712/messenger-to-telegram</b></a> <sub>archived</sub><br><sub>Connect your Facebook Messenger Account to your Telegram Messenger and Erase the Messenger App</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/JellyBitz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JellyBitz/vSRO-ServerAddon"><b>JellyBitz/vSRO-ServerAddon</b></a> <sub>archived</sub><br><sub>Customize Silkroad Online server files (v1.188) through DLL injection.</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">36</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/danielzespitia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danielzespitia/curso_programacion_basica"><b>danielzespitia/curso&#95;programacion&#95;basica</b></a><br><sub>Bienvenido/a al repositorio del Curso de Programación. Aquí encontrarás todos los materiales, ejemplos, ejercicios y re…</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">18</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/EdinsonRequena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdinsonRequena/computer-sicence-topics"><b>EdinsonRequena/computer-sicence-topics</b></a><br><sub>Este repositorio esta basado principalmente en el contenido de mis dos carreras universitarias y en las carreras de mac…</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">12</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/libredesarrollo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libredesarrollo/android"><b>libredesarrollo/android</b></a></td>
 <td align="right"><b>28</b></td>
 <td align="right">108</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/LuisAlejandro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuisAlejandro/movie-box"><b>LuisAlejandro/movie-box</b></a><br><sub>📺 Get your last watched movies and shows (+more) report from trakt.tv in a GitHub Gist.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/map0logo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/map0logo/intro_python_viz"><b>map0logo/intro&#95;python&#95;viz</b></a><br><sub>Introduction to Python Visualization</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">6</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/rich-97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rich-97/snake-game-p5"><b>rich-97/snake-game-p5</b></a><br><sub>The Snake Game made with p5.js :snake::video&#95;game:.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/bl4tcz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bl4tcz/administrator"><b>bl4tcz/administrator</b></a><br><sub>Full-stack admin panel boilerplate in TypeScript: React 18 + Node.js/Express + MySQL. JWT auth, users, roles &amp; permissi…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/R3mmurd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/R3mmurd/DeSiGNAR"><b>R3mmurd/DeSiGNAR</b></a><br><sub>Data Structures General Library</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/jacksonpf1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jacksonpf1/pawn-shop-app"><b>jacksonpf1/pawn-shop-app</b></a> <sub>archived</sub><br><sub>A fullstack CRUD app to keep and manage records of pawns, jewelry purchases and money loans for a pawn shop, created wi…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/fcoagz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoagz/conmebol"><b>fcoagz/conmebol</b></a><br><sub>La API de CONMEBOL proporciona datos sobre resultados, clasificaciones y próximos partidos de CONMEBOL para la Copa Mun…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/NitBravoA92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NitBravoA92/portfolio-setup-and-mobile-first"><b>NitBravoA92/portfolio-setup-and-mobile-first</b></a><br><sub>This project consists of the design of a Personal Portfolio using HTML, CSS and Javascript, applying the Mobile first a…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">82</td>
-<td><img src="https://github.com/jesusgraterol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesusgraterol/binance-futures-dataset-builder"><b>jesusgraterol/binance-futures-dataset-builder</b></a></td>
+<td align="right">84</td>
+<td><img src="https://github.com/jesusgraterol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesusgraterol/binance-futures-dataset-builder"><b>jesusgraterol/binance-futures-dataset-builder</b></a><br><sub>The dataset builder script extracts the most relevant market data straight from Binance&#39;s API and builds a series of da…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
-<td><img src="https://github.com/Astharmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Astharmin/Machine_Learnig_RO"><b>Astharmin/Machine&#95;Learnig&#95;RO</b></a></td>
+<td align="right">85</td>
+<td><img src="https://github.com/Astharmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Astharmin/Machine_Learnig_RO"><b>Astharmin/Machine&#95;Learnig&#95;RO</b></a><br><sub>Un trabajo con angular para hacer un endpoint y se pueda trabajar lo hecho en una api de otro repositorio</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/AvilaPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvilaPro/avilapro.github.io"><b>AvilaPro/avilapro.github.io</b></a></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/fredkrudger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fredkrudger/inventario"><b>fredkrudger/inventario</b></a></td>
+<td align="right">86</td>
+<td><img src="https://github.com/fredkrudger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fredkrudger/inventario"><b>fredkrudger/inventario</b></a><br><sub>Inventario De Productos Desarrollado con : PHP + Bootstrap + jQuery + MySql</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">15</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><img src="https://github.com/davidhdz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidhdz/generador-de-certificados"><b>davidhdz/generador-de-certificados</b></a></td>
+<td align="right">87</td>
+<td><img src="https://github.com/davidhdz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidhdz/generador-de-certificados"><b>davidhdz/generador-de-certificados</b></a><br><sub>Generador en masa de certificados en pdf</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><img src="https://github.com/MoralesMortales.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoralesMortales/MoralesMortales"><b>MoralesMortales/MoralesMortales</b></a></td>
+<td align="right">88</td>
+<td><img src="https://github.com/AvilaPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvilaPro/avilapro.github.io"><b>AvilaPro/avilapro.github.io</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/MoralesMortales.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoralesMortales/MoralesMortales"><b>MoralesMortales/MoralesMortales</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/ahn-nath.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahn-nath/Critter-Chronologer"><b>ahn-nath/Critter-Chronologer</b></a></td>
+<td align="right">90</td>
+<td><img src="https://github.com/ahn-nath.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahn-nath/Critter-Chronologer"><b>ahn-nath/Critter-Chronologer</b></a><br><sub>Designed and implemented the data model for Critter Chronologer, a Software as a Service application that provides a sc…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/jlcarrascof.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jlcarrascof/todo-list-project"><b>jlcarrascof/todo-list-project</b></a></td>
+<td align="right">91</td>
+<td><img src="https://github.com/jlcarrascof.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jlcarrascof/todo-list-project"><b>jlcarrascof/todo-list-project</b></a><br><sub>&quot;To-do list&quot; is a tool that helps to organize your day. It simply lists the things that you need to do and allows you t…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/jestevez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jestevez/springboot-i18n-database"><b>jestevez/springboot-i18n-database</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><img src="https://github.com/EymerLopez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EymerLopez/Base-de-Datos-Territorial-de-Costa-Rica"><b>EymerLopez/Base-de-Datos-Territorial-de-Costa-Rica</b></a></td>
+<td align="right">93</td>
+<td><img src="https://github.com/EymerLopez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EymerLopez/Base-de-Datos-Territorial-de-Costa-Rica"><b>EymerLopez/Base-de-Datos-Territorial-de-Costa-Rica</b></a><br><sub>Base de Datos MySQL con la división territorial de Costa Rica</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/KellbisJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KellbisJ/MoviesKS"><b>KellbisJ/MoviesKS</b></a></td>
+<td align="right">94</td>
+<td><img src="https://github.com/KellbisJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KellbisJ/MoviesKS"><b>KellbisJ/MoviesKS</b></a><br><sub>MoviesKS!!!</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ernestomedinam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ernestomedinam/todo-list-4geeks"><b>ernestomedinam/todo-list-4geeks</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/FranyerRangel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FranyerRangel/piedra-papel-tijera"><b>FranyerRangel/piedra-papel-tijera</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/dbriceno10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbriceno10/portfolio"><b>dbriceno10/portfolio</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/jmpm259.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmpm259/laravel-adminkit"><b>jmpm259/laravel-adminkit</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/christianAlterInfo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christianAlterInfo/WirelessIPCamera"><b>christianAlterInfo/WirelessIPCamera</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Wirtboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wirtboy/microHMI"><b>Wirtboy/microHMI</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/akrista.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akrista/fillapost"><b>akrista/fillapost</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/DevJoaquin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevJoaquin/HabboAPI"><b>DevJoaquin/HabboAPI</b></a></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -731,8 +731,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 19 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
+- 6 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

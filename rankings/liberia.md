@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LR.json">JSON</a> |
 
-> **Not yet re-verified.** 93 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 87 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -74,42 +74,42 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/maxwelldorliea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxwelldorliea/github"><b>maxwelldorliea/github</b></a></td>
+<td><img src="https://github.com/1989shack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1989shack/SDomDiscover"><b>1989shack/SDomDiscover</b></a><br><sub>A easy-to-use python tool to perform dns recon</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">117</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/maxwelldorliea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxwelldorliea/github"><b>maxwelldorliea/github</b></a><br><sub>This Is A Script That Makes Pushing To Github Easy</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">9</td>
-<td><img src="https://github.com/1989shack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1989shack/SDomDiscover"><b>1989shack/SDomDiscover</b></a></td>
-<td align="right"><b>8</b></td>
-<td align="right">120</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">10</td>
-<td><img src="https://github.com/forumhouse-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/forumhouse-oss/laravel-cache-redis-extended"><b>forumhouse-oss/laravel-cache-redis-extended</b></a></td>
+<td><img src="https://github.com/forumhouse-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/forumhouse-oss/laravel-cache-redis-extended"><b>forumhouse-oss/laravel-cache-redis-extended</b></a><br><sub>Extended Redis cache functionality for Laravel. True cache tags!</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/mdsomah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdsomah/nir-statistic-webapp"><b>mdsomah/nir-statistic-webapp</b></a></td>
+<td><img src="https://github.com/mdsomah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdsomah/nir-statistic-webapp"><b>mdsomah/nir-statistic-webapp</b></a><br><sub>A Realtime Statistic WebApp to collect both Biometric Enrollment and Geospatial Data.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/RA9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RA9/tan-compose"><b>RA9/tan-compose</b></a></td>
+<td><img src="https://github.com/RA9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RA9/tan-compose"><b>RA9/tan-compose</b></a><br><sub>A tiny web component library with extensible components.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/timtjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timtjoe/tokenizer"><b>timtjoe/tokenizer</b></a></td>
+<td><img src="https://github.com/timtjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timtjoe/tokenizer"><b>timtjoe/tokenizer</b></a><br><sub>Tokenizer for Scheme, implemented in C</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>C</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 93 entries were carried over from the previous dataset and are pending revalidation.
+- 87 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 42 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

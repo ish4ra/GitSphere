@@ -73,8 +73,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/FongMi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FongMi/TV"><b>FongMi/TV</b></a></td>
-<td align="right"><b>11,066</b></td>
-<td align="right">3,179</td>
+<td align="right"><b>11,078</b></td>
+<td align="right">3,185</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/hoochanlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoochanlon/hamuleite"><b>hoochanlon/hamuleite</b></a><br><sub>🌊深度整合全球顶尖学术、金融与教育资源：学术板块汇聚 JSTOR、Taylor &amp; Francis、剑桥大学出版社等权威平台的论文，并接入 Z-Library 影子图书馆的海量电子书；教育板块收录香港、新加坡从小学到高中以及大学学科教科…</sub></td>
-<td align="right"><b>10,200</b></td>
+<td align="right"><b>10,206</b></td>
 <td align="right">1,922</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -107,17 +107,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/jadore801120.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jadore801120/attention-is-all-you-need-pytorch"><b>jadore801120/attention-is-all-you-need-pytorch</b></a><br><sub>A PyTorch implementation of the Transformer model in &quot;Attention is All You Need&quot;.</sub></td>
-<td align="right"><b>9,837</b></td>
-<td align="right">2,095</td>
-<td>Python</td>
+<td><img src="https://github.com/hoochanlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoochanlon/fq-book"><b>hoochanlon/fq-book</b></a><br><sub>📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明</sub></td>
+<td align="right"><b>9,883</b></td>
+<td align="right">1,922</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/hoochanlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoochanlon/fq-book"><b>hoochanlon/fq-book</b></a><br><sub>📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明</sub></td>
-<td align="right"><b>9,793</b></td>
-<td align="right">1,911</td>
-<td>Shell</td>
+<td><img src="https://github.com/jadore801120.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jadore801120/attention-is-all-you-need-pytorch"><b>jadore801120/attention-is-all-you-need-pytorch</b></a><br><sub>A PyTorch implementation of the Transformer model in &quot;Attention is All You Need&quot;.</sub></td>
+<td align="right"><b>9,839</b></td>
+<td align="right">2,096</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -143,8 +143,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/eternnoir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eternnoir/pyTelegramBotAPI"><b>eternnoir/pyTelegramBotAPI</b></a><br><sub>Python Telegram bot api.</sub></td>
-<td align="right"><b>8,805</b></td>
-<td align="right">2,145</td>
+<td align="right"><b>8,803</b></td>
+<td align="right">2,146</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -157,15 +157,15 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/FongMi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FongMi/Release"><b>FongMi/Release</b></a></td>
-<td align="right"><b>7,951</b></td>
-<td align="right">1,040</td>
+<td align="right"><b>7,984</b></td>
+<td align="right">1,043</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/memochou1993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/memochou1993/gpt-ai-assistant"><b>memochou1993/gpt-ai-assistant</b></a><br><sub>OpenAI + LINE + Vercel = GPT AI Assistant</sub></td>
 <td align="right"><b>7,732</b></td>
-<td align="right">9,446</td>
+<td align="right">9,445</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,822 stars; 150 attributed candidates are tracked.
-- 144 multi-repository owners are queued for expansion.
+- 135 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **134** | 22 Nov 2026 | <a href="../../data/contributors/MU.json">JSON</a> |
+| 🟡 Provisional | **134** | 23 Nov 2026 | <a href="../../data/contributors/MU.json">JSON</a> |
 
 </div>
 
@@ -52,21 +52,21 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ · 725 followers</sub></td>
+<td align="right"><b>1,663</b></td>
+<td align="right">1,392</td>
+<td align="right">230</td>
+<td align="right">8</td>
+<td align="right">19</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/sleepinzombie"><img src="https://avatars.githubusercontent.com/u/39788411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sleepinzombie"><b>Divesh Heeramun</b></a><br><sub>&#64;sleepinzombie · 10 followers</sub></td>
 <td align="right"><b>1,563</b></td>
 <td align="right">1,106</td>
 <td align="right">365</td>
 <td align="right">39</td>
 <td align="right">39</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ · 726 followers</sub></td>
-<td align="right"><b>1,542</b></td>
-<td align="right">1,286</td>
-<td align="right">217</td>
-<td align="right">7</td>
-<td align="right">18</td>
 </tr>
 <tr>
 <td align="right">6</td>

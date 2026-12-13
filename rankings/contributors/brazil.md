@@ -43,12 +43,12 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/ocefpaf"><img src="https://avatars.githubusercontent.com/u/950575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ocefpaf"><b>Filipe</b></a><br><sub>&#64;ocefpaf · 728 followers</sub></td>
-<td align="right"><b>8,353</b></td>
-<td align="right">7,247</td>
-<td align="right">417</td>
-<td align="right">610</td>
-<td align="right">59</td>
+<td><a href="https://github.com/ocefpaf"><img src="https://avatars.githubusercontent.com/u/950575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ocefpaf"><b>Filipe</b></a><br><sub>&#64;ocefpaf · 731 followers</sub></td>
+<td align="right"><b>8,229</b></td>
+<td align="right">7,170</td>
+<td align="right">391</td>
+<td align="right">589</td>
+<td align="right">60</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -70,12 +70,12 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/suissa"><img src="https://avatars.githubusercontent.com/u/75607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suissa"><b>suissAI</b></a><br><sub>&#64;suissa · 2,556 followers</sub></td>
-<td align="right"><b>7,111</b></td>
-<td align="right">5,422</td>
-<td align="right">881</td>
-<td align="right">3</td>
-<td align="right">720</td>
+<td><a href="https://github.com/suissa"><img src="https://avatars.githubusercontent.com/u/75607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suissa"><b>suissAI</b></a><br><sub>&#64;suissa · 2,557 followers</sub></td>
+<td align="right"><b>7,354</b></td>
+<td align="right">5,530</td>
+<td align="right">989</td>
+<td align="right">2</td>
+<td align="right">749</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/VictorTaelin"><img src="https://avatars.githubusercontent.com/u/13090166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VictorTaelin"><b>Victor Taelin</b></a><br><sub>&#64;VictorTaelin · 7,098 followers</sub></td>
+<td><a href="https://github.com/VictorTaelin"><img src="https://avatars.githubusercontent.com/u/13090166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VictorTaelin"><b>Victor Taelin</b></a><br><sub>&#64;VictorTaelin · 7,109 followers</sub></td>
 <td align="right"><b>2,028</b></td>
 <td align="right">2,002</td>
 <td align="right">2</td>
@@ -655,7 +655,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/salespaulo"><img src="https://avatars.githubusercontent.com/u/55711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salespaulo"><b>Paulo R. A. Sales</b></a><br><sub>&#64;salespaulo · 124 followers</sub></td>
+<td><a href="https://github.com/salespaulo"><img src="https://avatars.githubusercontent.com/u/55711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salespaulo"><b>Paulo R. A. Sales</b></a><br><sub>&#64;salespaulo · 123 followers</sub></td>
 <td align="right"><b>414</b></td>
 <td align="right">373</td>
 <td align="right">17</td>
@@ -772,7 +772,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/tgmarinho"><img src="https://avatars.githubusercontent.com/u/380327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tgmarinho"><b>Thiago Marinho</b></a><br><sub>&#64;tgmarinho · 1,104 followers</sub></td>
+<td><a href="https://github.com/tgmarinho"><img src="https://avatars.githubusercontent.com/u/380327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tgmarinho"><b>Thiago Marinho</b></a><br><sub>&#64;tgmarinho · 1,105 followers</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">163</td>
 <td align="right">40</td>
@@ -1537,7 +1537,7 @@
 </tr>
 <tr>
 <td align="right">169</td>
-<td><a href="https://github.com/marcelopspereira"><img src="https://avatars.githubusercontent.com/u/1228114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelopspereira"><b>Marcelo Pereira da Silva</b></a><br><sub>&#64;marcelopspereira · 125 followers</sub></td>
+<td><a href="https://github.com/marcelopspereira"><img src="https://avatars.githubusercontent.com/u/1228114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelopspereira"><b>Marcelo Pereira da Silva</b></a><br><sub>&#64;marcelopspereira · 124 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td align="right">0</td>

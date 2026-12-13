@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Elkhan2003"><img src="https://avatars.githubusercontent.com/u/98739225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elkhan2003"><b>Elkhan Sharshenbekov</b></a><br><sub>&#64;Elkhan2003</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">18</td>
 <td><sub>Karakol, Kyrgyzstan</sub></td>
 </tr>

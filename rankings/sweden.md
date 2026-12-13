@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/wader.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wader/fq"><b>wader/fq</b></a><br><sub>fq - jq for binary formats. Tool, language and decoders for working with binary formats.</sub></td>
-<td align="right"><b>10,659</b></td>
+<td align="right"><b>10,660</b></td>
 <td align="right">266</td>
 <td>Go</td>
 </tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/davidjerleke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidjerleke/embla-carousel"><b>davidjerleke/embla-carousel</b></a><br><sub>A lightweight carousel library with fluid motion and great swipe precision.</sub></td>
-<td align="right"><b>8,550</b></td>
+<td align="right"><b>8,552</b></td>
 <td align="right">281</td>
 <td>TypeScript</td>
 </tr>
@@ -332,8 +332,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/ufrisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ufrisk/pcileech"><b>ufrisk/pcileech</b></a><br><sub>Direct Memory Access (DMA) Attack Software</sub></td>
-<td align="right"><b>8,035</b></td>
-<td align="right">1,015</td>
+<td align="right"><b>8,039</b></td>
+<td align="right">1,014</td>
 <td>C</td>
 </tr>
 <tr>
@@ -367,7 +367,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/ubuwaits.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ubuwaits/beautiful-web-type"><b>ubuwaits/beautiful-web-type</b></a><br><sub>In-depth guide to the best open-source typefaces: https://www.beautifulwebtype.com</sub></td>
-<td align="right"><b>7,352</b></td>
+<td align="right"><b>7,353</b></td>
 <td align="right">271</td>
 <td>TypeScript</td>
 </tr>
@@ -381,14 +381,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/ptomasroos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ptomasroos/react-native-scrollable-tab-view"><b>ptomasroos/react-native-scrollable-tab-view</b></a><br><sub>Tabbed navigation that you can swipe between, each tab can have its own ScrollView and maintain its own scroll position…</sub></td>
-<td align="right"><b>6,939</b></td>
-<td align="right">2,232</td>
+<td align="right"><b>6,940</b></td>
+<td align="right">2,231</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/vandadnp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vandadnp/flutter-tips-and-tricks"><b>vandadnp/flutter-tips-and-tricks</b></a><br><sub>A Collection of Flutter and Dart Tips and Tricks</sub></td>
-<td align="right"><b>6,783</b></td>
+<td align="right"><b>6,782</b></td>
 <td align="right">1,098</td>
 <td>Dart</td>
 </tr>
@@ -402,8 +402,8 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/pardeike.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pardeike/Harmony"><b>pardeike/Harmony</b></a><br><sub>A library for patching, replacing and decorating .NET and Mono methods during runtime</sub></td>
-<td align="right"><b>6,764</b></td>
-<td align="right">589</td>
+<td align="right"><b>6,765</b></td>
+<td align="right">588</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -613,7 +613,7 @@
 <td align="right">85</td>
 <td><img src="https://github.com/ufrisk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ufrisk/MemProcFS"><b>ufrisk/MemProcFS</b></a><br><sub>MemProcFS is an easy and convenient way of analyzing physical memory via API or by viewing the physical memory as files…</sub></td>
 <td align="right"><b>4,453</b></td>
-<td align="right">526</td>
+<td align="right">525</td>
 <td>C</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,997 stars; 150 attributed candidates are tracked.
-- 137 multi-repository owners are queued for expansion.
+- 126 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

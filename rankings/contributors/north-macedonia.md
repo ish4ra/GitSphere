@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **121** | 22 Nov 2026 | <a href="../../data/contributors/MK.json">JSON</a> |
+| 🟡 Provisional | **121** | 23 Nov 2026 | <a href="../../data/contributors/MK.json">JSON</a> |
 
 </div>
 
@@ -62,11 +62,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ZoranPandovski"><img src="https://avatars.githubusercontent.com/u/7192539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZoranPandovski"><b>Zoran Pandovski</b></a><br><sub>&#64;ZoranPandovski · 607 followers</sub></td>
-<td align="right"><b>1,511</b></td>
-<td align="right">971</td>
-<td align="right">204</td>
-<td align="right">332</td>
-<td align="right">2</td>
+<td align="right"><b>1,546</b></td>
+<td align="right">977</td>
+<td align="right">219</td>
+<td align="right">344</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/gavro081"><img src="https://avatars.githubusercontent.com/u/108941027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gavro081"><b>Filip Gavrilovski</b></a><br><sub>&#64;gavro081 · 28 followers</sub></td>
+<td><a href="https://github.com/gavro081"><img src="https://avatars.githubusercontent.com/u/108941027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gavro081"><b>Filip Gavrilovski</b></a><br><sub>&#64;gavro081 · 29 followers</sub></td>
 <td align="right"><b>756</b></td>
 <td align="right">715</td>
 <td align="right">20</td>
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/HalidOdat"><img src="https://avatars.githubusercontent.com/u/8566042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HalidOdat"><b>Haled Odat</b></a><br><sub>&#64;HalidOdat · 27 followers</sub></td>
+<td><a href="https://github.com/HalidOdat"><img src="https://avatars.githubusercontent.com/u/8566042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HalidOdat"><b>Haled Odat</b></a><br><sub>&#64;HalidOdat · 28 followers</sub></td>
 <td align="right"><b>697</b></td>
 <td align="right">607</td>
 <td align="right">42</td>
@@ -376,7 +376,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/aysunsuleymanii"><img src="https://avatars.githubusercontent.com/u/129193517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aysunsuleymanii"><b>Aysun Suleymani</b></a><br><sub>&#64;aysunsuleymanii · 3 followers</sub></td>
+<td><a href="https://github.com/aysunsuleymanii"><img src="https://avatars.githubusercontent.com/u/129193517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aysunsuleymanii"><b>Aysun Suleymani</b></a><br><sub>&#64;aysunsuleymanii · 4 followers</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">154</td>
 <td align="right">0</td>

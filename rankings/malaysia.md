@@ -24,15 +24,15 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/LunaTV"><b>MoonTechLab/LunaTV</b></a><br><sub>本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源</sub></td>
-<td align="right"><b>11,096</b></td>
-<td align="right">9,340</td>
+<td align="right"><b>11,098</b></td>
+<td align="right">9,339</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/huseinzol05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huseinzol05/Stock-Prediction-Models"><b>huseinzol05/Stock-Prediction-Models</b></a> <sub>archived</sub><br><sub>Gathers machine learning and deep learning models for Stock forecasting including trading bots and simulations</sub></td>
-<td align="right"><b>9,525</b></td>
-<td align="right">3,046</td>
+<td align="right"><b>9,527</b></td>
+<td align="right">3,043</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -172,7 +172,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene-TV"><b>MoonTechLab/Selene-TV</b></a><br><sub>以 MoonTV v100 版本 / Helios 为后端的 Android TV 客户端，针对遥控器设备优化</sub></td>
 <td align="right"><b>1,196</b></td>
-<td align="right">160</td>
+<td align="right">158</td>
 <td>—</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 269 stars; 150 attributed candidates are tracked.
-- 150 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

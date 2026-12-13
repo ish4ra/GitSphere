@@ -45,22 +45,22 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/train-llm-from-scratch"><b>FareedKhan-dev/train-llm-from-scratch</b></a><br><sub>A straightforward method for training your LLM, from downloading data to generating text.</sub></td>
-<td align="right"><b>13,425</b></td>
+<td align="right"><b>13,428</b></td>
 <td align="right">1,858</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c"><b>FareedKhan-dev/kimi-k3-in-c</b></a><br><sub>A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framew…</sub></td>
-<td align="right"><b>13,190</b></td>
-<td align="right">2,052</td>
+<td align="right"><b>13,277</b></td>
+<td align="right">2,065</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Turnitout-Humanizer"><b>AhmadHassan-BTed/Turnitout-Humanizer</b></a><br><sub>FREE FOREVER, NO LIMITS 100% Programmatic, Zero-AI Plagiarism Remover &amp; Similarity Evader. Bypass Turnitin, iThenticate…</sub></td>
-<td align="right"><b>13,060</b></td>
-<td align="right">376</td>
+<td align="right"><b>13,077</b></td>
+<td align="right">377</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -73,21 +73,21 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Jantt"><b>AhmadHassan-BTed/Jantt</b></a><br><sub>Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencie…</sub></td>
-<td align="right"><b>6,233</b></td>
-<td align="right">30</td>
+<td align="right"><b>6,229</b></td>
+<td align="right">31</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/NaSuno-SongHumanizer"><b>AhmadHassan-BTed/NaSuno-SongHumanizer</b></a><br><sub>AI audio watermark removal &amp; forensic anti-attribution toolkit. Neutralizes Suno, Udio, and neural fingerprints with IS…</sub></td>
-<td align="right"><b>5,930</b></td>
+<td align="right"><b>5,926</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/OpenHeart"><b>AhmadHassan-BTed/OpenHeart</b></a><br><sub>Succinct Compositional Program Graph (SCPG) static analysis engine &amp; 14-diagram UML generator in Rust.</sub></td>
-<td align="right"><b>5,894</b></td>
+<td align="right"><b>5,890</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/SilentSniffer"><b>AhmadHassan-BTed/SilentSniffer</b></a><br><sub>A professional, high-fidelity de-anonymization and vulnerability diagnostic framework. Features a zero-coupling modular…</sub></td>
-<td align="right"><b>5,822</b></td>
+<td align="right"><b>5,818</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
@@ -507,7 +507,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/production-grade-agentic-system"><b>FareedKhan-dev/production-grade-agentic-system</b></a><br><sub>Core 7 layers of production grade agentic system</sub></td>
-<td align="right"><b>1,030</b></td>
+<td align="right"><b>1,032</b></td>
 <td align="right">243</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 577 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

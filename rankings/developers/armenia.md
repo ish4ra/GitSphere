@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/alkhachatryan"><img src="https://avatars.githubusercontent.com/u/22774727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alkhachatryan"><b>Alexey</b></a><br><sub>&#64;alkhachatryan</sub></td>
-<td align="right"><b>1,172</b></td>
+<td align="right"><b>1,171</b></td>
 <td align="right">37</td>
 <td><sub>Erevan</sub></td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/MohammedRashad"><img src="https://avatars.githubusercontent.com/u/13450068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedRashad"><b>Rashad</b></a><br><sub>&#64;MohammedRashad</sub></td>
-<td align="right"><b>661</b></td>
+<td align="right"><b>660</b></td>
 <td align="right">55</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
@@ -388,8 +388,8 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/risenxxx"><img src="https://avatars.githubusercontent.com/u/35740512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/risenxxx"><b>Evgenii Zakharov</b></a><br><sub>&#64;risenxxx</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">57</td>
+<td align="right"><b>127</b></td>
+<td align="right">56</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
@@ -2480,23 +2480,23 @@
 </tr>
 <tr>
 <td align="right">352</td>
+<td><a href="https://github.com/oxcl"><img src="https://avatars.githubusercontent.com/u/109025334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oxcl"><b>Azad Hashemi</b></a><br><sub>&#64;oxcl</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">47</td>
+<td><sub>Yerevan, Armenia</sub></td>
+</tr>
+<tr>
+<td align="right">353</td>
 <td><a href="https://github.com/Hitomilras"><img src="https://avatars.githubusercontent.com/u/30040189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hitomilras"><b>Aleksey Rastegaev</b></a><br><sub>&#64;Hitomilras</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">19</td>
 <td><sub>Armenia, Erevan</sub></td>
 </tr>
 <tr>
-<td align="right">353</td>
+<td align="right">354</td>
 <td><a href="https://github.com/mehrnamian"><img src="https://avatars.githubusercontent.com/u/90087691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mehrnamian"><b>Mehran</b></a><br><sub>&#64;mehrnamian</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
-<td><sub>Yerevan, Armenia</sub></td>
-</tr>
-<tr>
-<td align="right">354</td>
-<td><a href="https://github.com/oxcl"><img src="https://avatars.githubusercontent.com/u/109025334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oxcl"><b>Azad Hashemi</b></a><br><sub>&#64;oxcl</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>

@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/hubertdomagalaa"><img src="https://avatars.githubusercontent.com/u/141171501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hubertdomagalaa"><b>HD</b></a><br><sub>&#64;hubertdomagalaa</sub></td>
-<td align="right"><b>9</b></td>
+<td align="right"><b>10</b></td>
 <td align="right">31</td>
 <td><sub>Belize</sub></td>
 </tr>

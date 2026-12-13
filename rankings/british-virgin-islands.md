@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/VG.json">JSON</a> |
 
-> **Not yet re-verified.** 83 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 72 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -151,70 +151,70 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/0xHashstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xHashstack/whitepaper"><b>0xHashstack/whitepaper</b></a></td>
+<td><img src="https://github.com/0xHashstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xHashstack/whitepaper"><b>0xHashstack/whitepaper</b></a><br><sub>This repository hosts various papers Hashstack will release as its development progresses.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/flare-research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flare-research/flare-ai-consensus"><b>flare-research/flare-ai-consensus</b></a></td>
+<td><img src="https://github.com/flare-research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flare-research/flare-ai-consensus"><b>flare-research/flare-ai-consensus</b></a><br><sub>Flare AI Kit template for Consensus Learning ☀️</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/pow-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pow-co/pow.co"><b>pow-co/pow.co</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">7</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/AltEstate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AltEstate/altestate"><b>AltEstate/altestate</b></a></td>
+<td><img src="https://github.com/AltEstate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AltEstate/altestate"><b>AltEstate/altestate</b></a><br><sub>DApps Customization Kit</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>HTML</td>
 </tr>
 <tr>
+<td align="right">22</td>
+<td><img src="https://github.com/pow-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pow-co/pow.co"><b>pow-co/pow.co</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
+<tr>
 <td align="right">23</td>
-<td><img src="https://github.com/a3mc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a3mc/lead-inspector"><b>a3mc/lead-inspector</b></a></td>
+<td><img src="https://github.com/unytco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unytco/smart_agreement_library"><b>unytco/smart&#95;agreement&#95;library</b></a><br><sub>Collections of RAVE&#39;s</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">2</td>
+<td>Rhai</td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><img src="https://github.com/a3mc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a3mc/lead-inspector"><b>a3mc/lead-inspector</b></a><br><sub>Solana Validator Leader Slot Inspector</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">24</td>
-<td><img src="https://github.com/unytco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unytco/smart_agreement_library"><b>unytco/smart&#95;agreement&#95;library</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">2</td>
-<td>Rhai</td>
-</tr>
-<tr>
 <td align="right">25</td>
-<td><img src="https://github.com/TrustDNS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TrustDNS/dns-servers"><b>TrustDNS/dns-servers</b></a></td>
+<td><img src="https://github.com/TrustDNS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TrustDNS/dns-servers"><b>TrustDNS/dns-servers</b></a><br><sub>The list of DNS servers used by Trust DNS apps</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/libbetanet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libbetanet/libbetanet"><b>libbetanet/libbetanet</b></a></td>
+<td><img src="https://github.com/libbetanet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libbetanet/libbetanet"><b>libbetanet/libbetanet</b></a><br><sub>Library for using the Betanet protocol. Join our dev server; https://discord.gg/S4pYp77Vgz</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/kgen-protocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kgen-protocol/smartcontracts"><b>kgen-protocol/smartcontracts</b></a></td>
+<td><img src="https://github.com/kgen-protocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kgen-protocol/smartcontracts"><b>kgen-protocol/smartcontracts</b></a><br><sub>All smartcontracts used within KGeN</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Move</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/temtum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/temtum/temtumd"><b>temtum/temtumd</b></a></td>
+<td><img src="https://github.com/temtum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/temtum/temtumd"><b>temtum/temtumd</b></a><br><sub>Temtum node daemon</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 114 attributed candidates are tracked.
-- 83 entries were carried over from the previous dataset and are pending revalidation.
+- 72 entries were carried over from the previous dataset and are pending revalidation.
 - 112 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 19 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

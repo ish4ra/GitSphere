@@ -5,7 +5,7 @@
 "country": {"code":"CR","name":"Costa Rica","slug":"costa-rica"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":81,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":58,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":81,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":58,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQVKpiQ","name":"taches-cc-resources","nameWithOwner":"glittercowboy/taches-cc-resources","url":"https://github.com/glittercowboy/taches-cc-resources","description":"A collection of my favorite custom Claude Code resources to make life easier.","stars":1987,"forks":393,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-11-13T18:02:17Z","pushedAt":"2026-04-01T15:10:58Z","archived":false,"owner":{"login":"glittercowboy","name":"TÂCHES","type":"User","url":"https://github.com/glittercowboy","location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOL6BE7A","name":"Alpaca","nameWithOwner":"Jeffser/Alpaca","url":"https://github.com/Jeffser/Alpaca","description":"🦙 Local and online AI hub","stars":1676,"forks":152,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2024-05-11T02:18:24Z","pushedAt":"2026-10-02T22:18:33Z","archived":false,"owner":{"login":"Jeffser","name":"Jeffry Samuel","type":"User","url":"https://github.com/Jeffser","location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNjQ3Njk4OTg=","name":"attack-to-elk","nameWithOwner":"michaelhidalgo/attack-to-elk","url":"https://github.com/michaelhidalgo/attack-to-elk","description":"This program exports MITRE ATT&CK framework in ELK dashboard","stars":81,"forks":36,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2019-01-09T02:18:35Z","pushedAt":"2022-12-08T01:31:43Z","archived":false,"owner":{"login":"michaelhidalgo","name":"Michael Hidalgo","type":"User","url":"https://github.com/michaelhidalgo","location":"San José, Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNzYzNzg2MTk=","name":"NVDA-IBMTTS-Driver","nameWithOwner":"davidacm/NVDA-IBMTTS-Driver","url":"https://github.com/davidacm/NVDA-IBMTTS-Driver","description":"This project is aimed at developing and maintaining the NVDA IBMTTS driver. IBMTTS is a synthesizer similar to Eloquence. Please send your ideas and contributi…","stars":81,"forks":31,"primaryLanguage":"Python","license":{"spdxId":"GPL-2.0"},"createdAt":"2019-03-18T22:21:08Z","pushedAt":"2026-08-25T22:38:21Z","archived":false,"owner":{"login":"davidacm","name":"David CM","type":"User","url":"https://github.com/davidacm","location":"Costa Rica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"}
 ],
-"contentHash": "6b9ffcce9e333043",
-"updatedAt": "2026-12-13T04:28:55.038Z",
+"contentHash": "76903893032d8108",
+"updatedAt": "2026-12-13T05:12:14.652Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T04:28:55.038Z"
+"generatedAt": "2026-12-13T05:12:14.652Z"
 }

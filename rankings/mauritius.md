@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MU.json">JSON</a> |
 
-> **Not yet re-verified.** 22 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -438,14 +436,14 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/reeazr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reeazr/codeigniter-breadcrumb"><b>reeazr/codeigniter-breadcrumb</b></a></td>
+<td><img src="https://github.com/reeazr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reeazr/codeigniter-breadcrumb"><b>reeazr/codeigniter-breadcrumb</b></a><br><sub>A small library to generate breadcrumbs for codeigniter 3</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">16</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/acktarbadulla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acktarbadulla/PteroControl"><b>acktarbadulla/PteroControl</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/acktarbadulla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acktarbadulla/PteroControl"><b>acktarbadulla/PteroControl</b></a> <sub>archived</sub><br><sub>PteroControl is a bot designed to make administrating servers running on Pterodactyl more convenient by allowing admins…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
@@ -459,7 +457,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/fz3hra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fz3hra/flutter_create_qr_code"><b>fz3hra/flutter&#95;create&#95;qr&#95;code</b></a></td>
+<td><img src="https://github.com/fz3hra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fz3hra/flutter_create_qr_code"><b>fz3hra/flutter&#95;create&#95;qr&#95;code</b></a><br><sub>This application allows a user to enter website url, email addressses or wifi passwords to generate QR codes to be shar…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>Dart</td>
@@ -480,14 +478,14 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/ishwon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ishwon/opensuse-tex-beamer-tpl"><b>ishwon/opensuse-tex-beamer-tpl</b></a></td>
+<td><img src="https://github.com/ishwon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ishwon/opensuse-tex-beamer-tpl"><b>ishwon/opensuse-tex-beamer-tpl</b></a><br><sub>A LaTeX beamer template for openSUSE</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>TeX</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/kervin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kervin/sublime-svn"><b>kervin/sublime-svn</b></a></td>
+<td><img src="https://github.com/kervin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kervin/sublime-svn"><b>kervin/sublime-svn</b></a><br><sub>SVN support for sublime text</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -515,7 +513,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/puchka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puchka/BetaX-Community"><b>puchka/BetaX-Community</b></a></td>
+<td><img src="https://github.com/puchka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puchka/BetaX-Community"><b>puchka/BetaX-Community</b></a><br><sub>This repository contains the scripts and the results we got when using way points to generate the path followed by buse…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>HTML</td>
@@ -529,14 +527,14 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/cbillowes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cbillowes/gatsby-remark-interactive-gifs"><b>cbillowes/gatsby-remark-interactive-gifs</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/cbillowes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cbillowes/gatsby-remark-interactive-gifs"><b>cbillowes/gatsby-remark-interactive-gifs</b></a> <sub>archived</sub><br><sub>A Gatsby plugin to add interactive animated gifs to markdown files.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/sjdvda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sjdvda/myt-usage-checker"><b>sjdvda/myt-usage-checker</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/sjdvda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sjdvda/myt-usage-checker"><b>sjdvda/myt-usage-checker</b></a> <sub>archived</sub><br><sub>my.t Usage Checker</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -557,21 +555,21 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/saijun97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saijun97/erp"><b>saijun97/erp</b></a></td>
+<td><img src="https://github.com/saijun97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saijun97/erp"><b>saijun97/erp</b></a><br><sub>Multi-Cloud-based ERP System</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/wkhayrattee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wkhayrattee/training-phpextensions"><b>wkhayrattee/training-phpextensions</b></a></td>
+<td><img src="https://github.com/wkhayrattee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wkhayrattee/training-phpextensions"><b>wkhayrattee/training-phpextensions</b></a><br><sub>My learning experience with creating PHP Extensions, mentored by Sara Golemon</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/ziyaadramdianee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ziyaadramdianee/ISO-IEC-27001-2022"><b>ziyaadramdianee/ISO-IEC-27001-2022</b></a></td>
+<td><img src="https://github.com/ziyaadramdianee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ziyaadramdianee/ISO-IEC-27001-2022"><b>ziyaadramdianee/ISO-IEC-27001-2022</b></a><br><sub>Mapping ISO/IEC 27001:2022 Annex A controls into an actionable checklist for easier implementation, gap analysis, and a…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>—</td>
@@ -592,7 +590,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/Matthieu-MG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matthieu-MG/Water-Simple-Gerstner-Waves-Simulation"><b>Matthieu-MG/Water-Simple-Gerstner-Waves-Simulation</b></a></td>
+<td><img src="https://github.com/Matthieu-MG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matthieu-MG/Water-Simple-Gerstner-Waves-Simulation"><b>Matthieu-MG/Water-Simple-Gerstner-Waves-Simulation</b></a><br><sub>A simple wave simulation (No FFT) in C++ and OpenGL</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>C++</td>
@@ -606,31 +604,31 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/reeantencamah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reeantencamah/PHP_Recommender-System"><b>reeantencamah/PHP&#95;Recommender-System</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><img src="https://github.com/damevin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damevin/nuxt-module-hotjar"><b>damevin/nuxt-module-hotjar</b></a><br><sub>Add Hotjar to your Nuxt application</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Dilane-Kamga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dilane-Kamga/brvm-mcp-server"><b>Dilane-Kamga/brvm-mcp-server</b></a><br><sub>MCP server for BRVM market data (West Africa&#39;s regional stock exchange): quotes, indices, BOC volumes, Sikafinance indi…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/mcflyhalf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcflyhalf/nipo"><b>mcflyhalf/nipo</b></a><br><sub>A classroom (or any other room) attendance tracker that does not use facial recognition</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/reeantencamah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reeantencamah/PHP_Recommender-System"><b>reeantencamah/PHP&#95;Recommender-System</b></a><br><sub>PHP, JavaScript, CSS, Bootstrap,Collaborative filtering method, Euclidean Distance Formula</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">2</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -641,7 +639,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/adarshasnah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adarshasnah/mongoose-rest-query"><b>adarshasnah/mongoose-rest-query</b></a></td>
+<td><img src="https://github.com/adarshasnah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adarshasnah/mongoose-rest-query"><b>adarshasnah/mongoose-rest-query</b></a><br><sub>Restify your mongoose model</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
@@ -655,28 +653,28 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/latur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/latur/dH"><b>latur/dH</b></a></td>
+<td><img src="https://github.com/latur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/latur/dH"><b>latur/dH</b></a><br><sub>Браузерная игра с использованием Socket.IO</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/Nehal-Bhautoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nehal-Bhautoo/Flutter-Voice-Control-App"><b>Nehal-Bhautoo/Flutter-Voice-Control-App</b></a></td>
+<td><img src="https://github.com/Nehal-Bhautoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nehal-Bhautoo/Flutter-Voice-Control-App"><b>Nehal-Bhautoo/Flutter-Voice-Control-App</b></a><br><sub>Flutter Application</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/chatquill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chatquill/prompt-fixer"><b>chatquill/prompt-fixer</b></a></td>
+<td><img src="https://github.com/chatquill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chatquill/prompt-fixer"><b>chatquill/prompt-fixer</b></a><br><sub>Turns rough prompts into precise ones Claude Code can run in one pass.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/city028.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/city028/AD9833"><b>city028/AD9833</b></a></td>
+<td><img src="https://github.com/city028.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/city028/AD9833"><b>city028/AD9833</b></a><br><sub>Using the AD9833 with a Raspberry Pi</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>C++</td>
@@ -711,7 +709,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/noelsj007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noelsj007/Disaster_management_website"><b>noelsj007/Disaster&#95;management&#95;website</b></a></td>
+<td><img src="https://github.com/noelsj007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noelsj007/Disaster_management_website"><b>noelsj007/Disaster&#95;management&#95;website</b></a><br><sub>Django disaster management system with AI fairness detection</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -732,7 +730,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
-- 22 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

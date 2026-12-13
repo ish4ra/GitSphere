@@ -5,9 +5,9 @@
 "country": {"code":"NR","name":"Nauru","slug":"nauru"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":14,"ownerExpansionBacklog":16,"candidates":14,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":21,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":13,"ownerExpansionBacklog":16,"candidates":14,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":21,"unresolved":0},"exhaustive":false},
 "repositories": [
-  {"rank":1,"id":null,"name":"lucky-zsh-theme","nameWithOwner":"Melonbwead/lucky-zsh-theme","url":"https://github.com/Melonbwead/lucky-zsh-theme","description":null,"stars":11,"forks":1,"primaryLanguage":"Shell","license":null,"createdAt":"2023-07-13T14:19:02Z","pushedAt":"2023-07-14T12:53:57Z","archived":false,"owner":{"login":"Melonbwead","name":"Melon","type":"User","url":"https://github.com/Melonbwead","location":"Verse","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-02","pendingRevalidation":true},
+  {"rank":1,"id":"R_kgDOJ7KrVA","name":"lucky-zsh-theme","nameWithOwner":"Melonbwead/lucky-zsh-theme","url":"https://github.com/Melonbwead/lucky-zsh-theme","description":null,"stars":11,"forks":1,"primaryLanguage":"Shell","license":null,"createdAt":"2023-07-13T14:19:02Z","pushedAt":"2023-07-14T12:53:57Z","archived":false,"owner":{"login":"Melonbwead","name":"Melon","type":"User","url":"https://github.com/Melonbwead","location":"Verse","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":null,"name":"nauru","nameWithOwner":"nauru-jp/nauru","url":"https://github.com/nauru-jp/nauru","description":null,"stars":2,"forks":1,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2022-12-01T11:51:50Z","pushedAt":"2022-12-01T11:52:48Z","archived":false,"owner":{"login":"nauru-jp","name":"Nauru Japan","type":"Organization","url":"https://github.com/nauru-jp","location":"Nauru","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-02","pendingRevalidation":true},
   {"rank":3,"id":null,"name":"ensonfun.github.io","nameWithOwner":"ensonfun/ensonfun.github.io","url":"https://github.com/ensonfun/ensonfun.github.io","description":null,"stars":2,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2023-05-22T08:29:19Z","pushedAt":"2026-04-26T07:12:03Z","archived":false,"owner":{"login":"ensonfun","name":"ensonfun","type":"User","url":"https://github.com/ensonfun","location":"Verse","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-02","pendingRevalidation":true},
   {"rank":4,"id":null,"name":"rust-mysql","nameWithOwner":"nutsi/rust-mysql","url":"https://github.com/nutsi/rust-mysql","description":null,"stars":1,"forks":2,"primaryLanguage":"Rust","license":null,"createdAt":"2013-11-08T09:24:18Z","pushedAt":"2013-11-28T08:58:55Z","archived":false,"owner":{"login":"nutsi","name":null,"type":"User","url":"https://github.com/nutsi","location":"Yaren","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-02","pendingRevalidation":true},
@@ -22,8 +22,8 @@
   {"rank":13,"id":null,"name":"Soundness","nameWithOwner":"SatiaLee/Soundness","url":"https://github.com/SatiaLee/Soundness","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2025-03-21T06:53:09Z","pushedAt":"2025-03-21T06:53:09Z","archived":false,"owner":{"login":"SatiaLee","name":"SatiaLee","type":"User","url":"https://github.com/SatiaLee","location":"Nauru","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-11-02","pendingRevalidation":true},
   {"rank":14,"id":null,"name":"power-assert","nameWithOwner":"therealsocke/power-assert","url":"https://github.com/therealsocke/power-assert","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2023-12-18T23:20:29Z","pushedAt":"2023-12-18T23:20:30Z","archived":false,"owner":{"login":"therealsocke","name":"therealsocke","type":"User","url":"https://github.com/therealsocke","location":"Yaren","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-11-02","pendingRevalidation":true}
 ],
-"contentHash": "d6503f977767b104",
-"updatedAt": "2026-12-13T04:28:55.038Z",
-"verifiedOn": null,
-"generatedAt": "2026-12-13T04:28:55.038Z"
+"contentHash": "6f7e9f426630a8de",
+"updatedAt": "2026-12-13T05:12:14.652Z",
+"verifiedOn": "2026-12-13",
+"generatedAt": "2026-12-13T05:12:14.652Z"
 }

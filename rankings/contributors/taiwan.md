@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **145** | 22 Nov 2026 | <a href="../../data/contributors/TW.json">JSON</a> |
+| 🟡 Provisional | **145** | 23 Nov 2026 | <a href="../../data/contributors/TW.json">JSON</a> |
 
 </div>
 
@@ -79,21 +79,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/peter279k"><img src="https://avatars.githubusercontent.com/u/9021747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peter279k"><b>Chun-Sheng, Li</b></a><br><sub>&#64;peter279k · 2,323 followers</sub></td>
-<td align="right"><b>12,684</b></td>
-<td align="right">12,581</td>
-<td align="right">45</td>
-<td align="right">4</td>
-<td align="right">25</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/thc1006"><img src="https://avatars.githubusercontent.com/u/84045975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thc1006"><b>秀吉</b></a><br><sub>&#64;thc1006 · 339 followers</sub></td>
 <td align="right"><b>10,919</b></td>
 <td align="right">7,569</td>
 <td align="right">2,208</td>
 <td align="right">183</td>
 <td align="right">869</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/peter279k"><img src="https://avatars.githubusercontent.com/u/9021747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peter279k"><b>Chun-Sheng, Li</b></a><br><sub>&#64;peter279k · 2,325 followers</sub></td>
+<td align="right"><b>10,370</b></td>
+<td align="right">10,264</td>
+<td align="right">46</td>
+<td align="right">4</td>
+<td align="right">26</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -232,7 +232,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/appleboy"><b>Bo-Yi Wu</b></a><br><sub>&#64;appleboy · 7,587 followers</sub></td>
+<td><a href="https://github.com/appleboy"><img src="https://avatars.githubusercontent.com/u/21979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/appleboy"><b>Bo-Yi Wu</b></a><br><sub>&#64;appleboy · 7,588 followers</sub></td>
 <td align="right"><b>3,687</b></td>
 <td align="right">2,865</td>
 <td align="right">671</td>
@@ -790,7 +790,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/kaochenlong"><img src="https://avatars.githubusercontent.com/u/33090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaochenlong"><b>Eddie Kao 高見龍</b></a><br><sub>&#64;kaochenlong · 1,687 followers</sub></td>
+<td><a href="https://github.com/kaochenlong"><img src="https://avatars.githubusercontent.com/u/33090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaochenlong"><b>Eddie Kao 高見龍</b></a><br><sub>&#64;kaochenlong · 1,688 followers</sub></td>
 <td align="right"><b>347</b></td>
 <td align="right">315</td>
 <td align="right">3</td>
@@ -1060,7 +1060,7 @@
 </tr>
 <tr>
 <td align="right">116</td>
-<td><a href="https://github.com/strategist922"><img src="https://avatars.githubusercontent.com/u/2128570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strategist922"><b>James Chang</b></a><br><sub>&#64;strategist922 · 920 followers</sub></td>
+<td><a href="https://github.com/strategist922"><img src="https://avatars.githubusercontent.com/u/2128570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strategist922"><b>James Chang</b></a><br><sub>&#64;strategist922 · 919 followers</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1335,7 +1335,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 1,431 discovered developers (1,278 awaiting measurement).
+- **Measured:** 153 of 1,428 discovered developers (1,275 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 57 in round 1.

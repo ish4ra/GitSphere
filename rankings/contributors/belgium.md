@@ -18,19 +18,19 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>22 Nov 2025</b> to <b>22 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/NielsRogge"><img src="https://avatars.githubusercontent.com/u/48327001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NielsRogge"><b>NielsRogge</b></a><br><sub>&#64;NielsRogge · 4,773 followers</sub></td>
-<td align="right"><b>14,137</b></td>
-<td align="right">3,018</td>
-<td align="right">1,229</td>
+<td><a href="https://github.com/NielsRogge"><img src="https://avatars.githubusercontent.com/u/48327001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NielsRogge"><b>NielsRogge</b></a><br><sub>&#64;NielsRogge · 4,774 followers</sub></td>
+<td align="right"><b>14,844</b></td>
+<td align="right">3,382</td>
+<td align="right">1,581</td>
 <td align="right">10</td>
-<td align="right">9,848</td>
+<td align="right">9,834</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/dsebastien"><img src="https://avatars.githubusercontent.com/u/89887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dsebastien"><b>Sebastien Dubois</b></a><br><sub>&#64;dsebastien · 251 followers</sub></td>
+<td><a href="https://github.com/dsebastien"><img src="https://avatars.githubusercontent.com/u/89887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dsebastien"><b>Sebastien Dubois</b></a><br><sub>&#64;dsebastien · 252 followers</sub></td>
 <td align="right"><b>9,654</b></td>
 <td align="right">7,251</td>
 <td align="right">439</td>
@@ -1078,10 +1078,10 @@
 </tr>
 <tr>
 <td align="right">118</td>
-<td><a href="https://github.com/radu-matei"><img src="https://avatars.githubusercontent.com/u/13103165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radu-matei"><b>Radu Matei</b></a><br><sub>&#64;radu-matei · 635 followers</sub></td>
-<td align="right"><b>220</b></td>
+<td><a href="https://github.com/radu-matei"><img src="https://avatars.githubusercontent.com/u/13103165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radu-matei"><b>Radu Matei</b></a><br><sub>&#64;radu-matei · 634 followers</sub></td>
+<td align="right"><b>221</b></td>
 <td align="right">128</td>
-<td align="right">16</td>
+<td align="right">15</td>
 <td align="right">50</td>
 <td align="right">9</td>
 </tr>
@@ -1623,7 +1623,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 1,311 discovered developers (1,123 awaiting measurement).
+- **Measured:** 188 of 1,323 discovered developers (1,135 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 151 in round 1.

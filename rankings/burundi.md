@@ -14,9 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | — | <a href="../data/BI.json">JSON</a> |
+| 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/BI.json">JSON</a> |
 
-> **Not yet re-verified.** 100 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 82 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -25,126 +25,126 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><img src="https://github.com/srugano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srugano/kivy_watsapp"><b>srugano/kivy&#95;watsapp</b></a></td>
+<td><img src="https://github.com/srugano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srugano/kivy_watsapp"><b>srugano/kivy&#95;watsapp</b></a><br><sub>A WhatsApp like clone using Python: XMPP app as a Kivy application using this tutorial from Dusty&#39;s Diverse Domain</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">2</td>
+<td><img src="https://github.com/Ijwi-ry-Ikirundi-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ijwi-ry-Ikirundi-AI/burundi-geo-data"><b>Ijwi-ry-Ikirundi-AI/burundi-geo-data</b></a><br><sub>Données JSON de la nouvelle subdivision administrative du Burundi : 5 provinces, communes, zones et collines/quartiers.</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">3</td>
 <td><img src="https://github.com/INGANZAMARUMPU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/INGANZAMARUMPU/ZKTeco-API"><b>INGANZAMARUMPU/ZKTeco-API</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
-<td><img src="https://github.com/Ace7260.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ace7260/vente_tickets"><b>Ace7260/vente&#95;tickets</b></a></td>
+<td align="right">4</td>
+<td><img src="https://github.com/Ace7260.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ace7260/vente_tickets"><b>Ace7260/vente&#95;tickets</b></a><br><sub>Project de vente en ligne des tickets de jeux : Football, Basketball,HandBall,etc.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">4</td>
-<td><img src="https://github.com/Ijwi-ry-Ikirundi-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ijwi-ry-Ikirundi-AI/burundi-geo-data"><b>Ijwi-ry-Ikirundi-AI/burundi-geo-data</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">5</td>
-<td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/loaderboard"><b>joffreynk/loaderboard</b></a></td>
+<td><img src="https://github.com/joffreynk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joffreynk/loaderboard"><b>joffreynk/loaderboard</b></a><br><sub>loader board project</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/ndikumanaisaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndikumanaisaie/To-do-list"><b>ndikumanaisaie/To-do-list</b></a></td>
+<td><img src="https://github.com/ndikumanaisaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndikumanaisaie/To-do-list"><b>ndikumanaisaie/To-do-list</b></a><br><sub>&quot;To-do list&quot; is a tool that helps to organize your day. It lists the things that you need to do and allows you to mark…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/muco-rolle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muco-rolle/mucotresor.com"><b>muco-rolle/mucotresor.com</b></a></td>
+<td><img src="https://github.com/muco-rolle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muco-rolle/mucotresor.com"><b>muco-rolle/mucotresor.com</b></a><br><sub>My personal website including my blog</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/Guy-Gustave.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Guy-Gustave/cap-twitter"><b>Guy-Gustave/cap-twitter</b></a></td>
+<td><img src="https://github.com/Guy-Gustave.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Guy-Gustave/cap-twitter"><b>Guy-Gustave/cap-twitter</b></a><br><sub>Rails&#39; capstone project the will of this project was making a page that works the same as Twitter social media, but to…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/gatarelib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gatarelib/UI_UX-Kits"><b>gatarelib/UI&#95;UX-Kits</b></a></td>
+<td><img src="https://github.com/gatarelib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gatarelib/UI_UX-Kits"><b>gatarelib/UI&#95;UX-Kits</b></a><br><sub>A Variety of UI Kits for designers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/Luckson-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Luckson-dev/python-from-zero-to-hero"><b>Luckson-dev/python-from-zero-to-hero</b></a></td>
+<td><img src="https://github.com/Luckson-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Luckson-dev/python-from-zero-to-hero"><b>Luckson-dev/python-from-zero-to-hero</b></a><br><sub>🐍 Python from zero to Hero , Ce projet est un parcours structuré pour apprendre la programmation avec Python, depuis z…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/WCanirinka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WCanirinka/RPG-Game"><b>WCanirinka/RPG-Game</b></a></td>
+<td><img src="https://github.com/WCanirinka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WCanirinka/RPG-Game"><b>WCanirinka/RPG-Game</b></a><br><sub>RPG-Game built with Phaser 3</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
+<td><img src="https://github.com/Janeirohurley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Janeirohurley/umuragizi"><b>Janeirohurley/umuragizi</b></a><br><sub>Flutter livestock management app: animals, feeding, health records, reminders and farm costs.</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/sagintel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sagintel/treda"><b>sagintel/treda</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><img src="https://github.com/kalculata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalculata/how-to-deploy"><b>kalculata/how-to-deploy</b></a></td>
+<td align="right">14</td>
+<td><img src="https://github.com/kalculata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalculata/how-to-deploy"><b>kalculata/how-to-deploy</b></a><br><sub>This repository seeks to simplify the deployment process by offering clear and detailed guides for various technologies…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">14</td>
-<td><img src="https://github.com/TonyBimenyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TonyBimenyi/MFASMC-Containmemnt-Control"><b>TonyBimenyi/MFASMC-Containmemnt-Control</b></a></td>
+<td align="right">15</td>
+<td><img src="https://github.com/TonyBimenyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TonyBimenyi/MFASMC-Containmemnt-Control"><b>TonyBimenyi/MFASMC-Containmemnt-Control</b></a><br><sub>This repository contains Python simulations for Model-Free Adaptive Sliding Mode Control (MFASMC) applied to containmen…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">15</td>
-<td><img src="https://github.com/mercyplaisir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mercyplaisir/tradeapp"><b>mercyplaisir/tradeapp</b></a></td>
+<td align="right">16</td>
+<td><img src="https://github.com/mercyplaisir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mercyplaisir/tradeapp"><b>mercyplaisir/tradeapp</b></a><br><sub>Binance trading robot</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">16</td>
-<td><img src="https://github.com/abrahamuller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abrahamuller/Mini-Player-Music"><b>abrahamuller/Mini-Player-Music</b></a></td>
+<td align="right">17</td>
+<td><img src="https://github.com/abrahamuller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abrahamuller/Mini-Player-Music"><b>abrahamuller/Mini-Player-Music</b></a><br><sub>Mini-Player-Music In Javascript</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><img src="https://github.com/Janeirohurley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Janeirohurley/umuragizi"><b>Janeirohurley/umuragizi</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">18</td>
-<td><img src="https://github.com/ntzwilly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntzwilly/capstone-html-css-javascript"><b>ntzwilly/capstone-html-css-javascript</b></a></td>
+<td><img src="https://github.com/ntzwilly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntzwilly/capstone-html-css-javascript"><b>ntzwilly/capstone-html-css-javascript</b></a><br><sub>In this project, I build a website for a fictional company by following a given design. The languages used are JavaScri…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>CSS</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 100 entries were carried over from the previous dataset and are pending revalidation.
+- 82 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

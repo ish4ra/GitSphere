@@ -31,15 +31,15 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/memreduct"><b>henrypp/memreduct</b></a><br><sub>Lightweight real-time memory management application to monitor and clean system memory on your computer.</sub></td>
-<td align="right"><b>11,553</b></td>
-<td align="right">654</td>
+<td align="right"><b>11,572</b></td>
+<td align="right">656</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/simplewall"><b>henrypp/simplewall</b></a><br><sub>Simple tool to configure Windows Filtering Platform (WFP) which can configure network activity on your computer.</sub></td>
-<td align="right"><b>9,468</b></td>
-<td align="right">683</td>
+<td align="right"><b>9,472</b></td>
+<td align="right">682</td>
 <td>C</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/chrlauncher"><b>henrypp/chrlauncher</b></a><br><sub>Small and very fast portable launcher and updater for Chromium.</sub></td>
 <td align="right"><b>1,067</b></td>
-<td align="right">89</td>
+<td align="right">88</td>
 <td>C</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 186 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

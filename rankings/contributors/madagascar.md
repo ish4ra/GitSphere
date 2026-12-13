@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **144** | 22 Nov 2026 | <a href="../../data/contributors/MG.json">JSON</a> |
+| 🟡 Provisional | **144** | 23 Nov 2026 | <a href="../../data/contributors/MG.json">JSON</a> |
 
 </div>
 
@@ -34,11 +34,11 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsirysndr"><b>Tsiry Sandratraina</b></a><br><sub>&#64;tsirysndr · 614 followers</sub></td>
-<td align="right"><b>8,217</b></td>
-<td align="right">7,917</td>
-<td align="right">172</td>
-<td align="right">18</td>
+<td><a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsirysndr"><b>Tsiry Sandratraina</b></a><br><sub>&#64;tsirysndr · 615 followers</sub></td>
+<td align="right"><b>8,442</b></td>
+<td align="right">8,140</td>
+<td align="right">169</td>
+<td align="right">20</td>
 <td align="right">3</td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/NajoroRabiaza"><img src="https://avatars.githubusercontent.com/u/152031478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NajoroRabiaza"><b>Amboara RAJAONARILALA</b></a><br><sub>&#64;NajoroRabiaza · 194 followers</sub></td>
+<td><a href="https://github.com/NajoroRabiaza"><img src="https://avatars.githubusercontent.com/u/152031478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NajoroRabiaza"><b>Amboara RAJAONARILALA</b></a><br><sub>&#64;NajoroRabiaza · 198 followers</sub></td>
 <td align="right"><b>784</b></td>
 <td align="right">745</td>
 <td align="right">19</td>
@@ -754,7 +754,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/rmanantsoa"><img src="https://avatars.githubusercontent.com/u/18415884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmanantsoa"><b>Tianamanantsoa</b></a><br><sub>&#64;rmanantsoa · 131 followers</sub></td>
+<td><a href="https://github.com/rmanantsoa"><img src="https://avatars.githubusercontent.com/u/18415884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmanantsoa"><b>Tianamanantsoa</b></a><br><sub>&#64;rmanantsoa · 130 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">58</td>
 <td align="right">0</td>

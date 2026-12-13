@@ -87,8 +87,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/imsnif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imsnif/bandwhich"><b>imsnif/bandwhich</b></a><br><sub>Terminal bandwidth utilization tool</sub></td>
-<td align="right"><b>12,278</b></td>
-<td align="right">355</td>
+<td align="right"><b>12,272</b></td>
+<td align="right">356</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -101,14 +101,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/mikepenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikepenz/MaterialDrawer"><b>mikepenz/MaterialDrawer</b></a><br><sub>The flexible, easy to use, all in one drawer library for your Android project. Now brand new with material 2 design.</sub></td>
-<td align="right"><b>11,646</b></td>
+<td align="right"><b>11,647</b></td>
 <td align="right">2,007</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/timolins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timolins/react-hot-toast"><b>timolins/react-hot-toast</b></a><br><sub>Smoking Hot React Notifications 🔥</sub></td>
-<td align="right"><b>10,997</b></td>
+<td align="right"><b>10,998</b></td>
 <td align="right">380</td>
 <td>TypeScript</td>
 </tr>
@@ -171,15 +171,15 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Arthur-Ficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arthur-Ficial/apfel"><b>Arthur-Ficial/apfel</b></a><br><sub>The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat — all on-device via Apple Int…</sub></td>
-<td align="right"><b>6,657</b></td>
+<td align="right"><b>6,660</b></td>
 <td align="right">255</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/gsantner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsantner/markor"><b>gsantner/markor</b></a><br><sub>Text editor - Notes, ToDo &amp; Filemanager (for Android) - Markdown, todo.txt, plaintext, math, ..</sub></td>
-<td align="right"><b>6,568</b></td>
-<td align="right">581</td>
+<td align="right"><b>6,574</b></td>
+<td align="right">582</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -298,7 +298,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/mikepenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikepenz/AboutLibraries"><b>mikepenz/AboutLibraries</b></a><br><sub>AboutLibraries automatically collects all dependencies and licenses of any gradle project (Kotlin MultiPlatform), and p…</sub></td>
 <td align="right"><b>4,529</b></td>
-<td align="right">619</td>
+<td align="right">620</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2,036 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

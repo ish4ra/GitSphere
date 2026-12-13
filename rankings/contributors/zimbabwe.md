@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **105** | 22 Nov 2026 | <a href="../../data/contributors/ZW.json">JSON</a> |
+| 🟡 Provisional | **105** | 23 Nov 2026 | <a href="../../data/contributors/ZW.json">JSON</a> |
 
 </div>
 
@@ -44,8 +44,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/mrfr8nk"><img src="https://avatars.githubusercontent.com/u/206129473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrfr8nk"><b>𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡</b></a><br><sub>&#64;mrfr8nk · 623 followers</sub></td>
-<td align="right"><b>4,196</b></td>
-<td align="right">4,153</td>
+<td align="right"><b>4,378</b></td>
+<td align="right">4,326</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -88,12 +88,12 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sehmaluva"><b>Malvin T. Machingura</b></a><br><sub>&#64;sehmaluva · 1,294 followers</sub></td>
-<td align="right"><b>945</b></td>
-<td align="right">587</td>
-<td align="right">74</td>
-<td align="right">212</td>
-<td align="right">53</td>
+<td><a href="https://github.com/sehmaluva"><img src="https://avatars.githubusercontent.com/u/136622726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sehmaluva"><b>Malvin T. Machingura</b></a><br><sub>&#64;sehmaluva · 1,304 followers</sub></td>
+<td align="right"><b>866</b></td>
+<td align="right">536</td>
+<td align="right">71</td>
+<td align="right">192</td>
+<td align="right">50</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -115,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/kculz"><img src="https://avatars.githubusercontent.com/u/52626263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kculz"><b>Kudzai Munyama</b></a><br><sub>&#64;kculz · 196 followers</sub></td>
+<td><a href="https://github.com/kculz"><img src="https://avatars.githubusercontent.com/u/52626263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kculz"><b>Kudzai Munyama</b></a><br><sub>&#64;kculz · 208 followers</sub></td>
 <td align="right"><b>448</b></td>
 <td align="right">434</td>
 <td align="right">0</td>
@@ -313,7 +313,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/nelsonnzou-crypt"><img src="https://avatars.githubusercontent.com/u/259183177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelsonnzou-crypt"><b>Tapiwanashe Nelson Nzou</b></a><br><sub>&#64;nelsonnzou-crypt · 593 followers</sub></td>
+<td><a href="https://github.com/nelsonnzou-crypt"><img src="https://avatars.githubusercontent.com/u/259183177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelsonnzou-crypt"><b>Tapiwanashe Nelson Nzou</b></a><br><sub>&#64;nelsonnzou-crypt · 594 followers</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">112</td>
 <td align="right">0</td>

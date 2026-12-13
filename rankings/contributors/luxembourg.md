@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **120** | 22 Nov 2026 | <a href="../../data/contributors/LU.json">JSON</a> |
+| 🟡 Provisional | **120** | 23 Nov 2026 | <a href="../../data/contributors/LU.json">JSON</a> |
 
 </div>
 
@@ -152,11 +152,11 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qdm12"><b>Quentin McGaw</b></a><br><sub>&#64;qdm12 · 860 followers</sub></td>
-<td align="right"><b>927</b></td>
-<td align="right">764</td>
+<td align="right"><b>1,000</b></td>
+<td align="right">818</td>
 <td align="right">22</td>
-<td align="right">117</td>
-<td align="right">17</td>
+<td align="right">130</td>
+<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">16</td>

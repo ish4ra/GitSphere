@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **136** | 22 Nov 2026 | <a href="../../data/contributors/MO.json">JSON</a> |
+| 🟡 Provisional | **136** | 23 Nov 2026 | <a href="../../data/contributors/MO.json">JSON</a> |
 
 </div>
 
@@ -1177,7 +1177,7 @@
 </tr>
 <tr>
 <td align="right">129</td>
-<td><a href="https://github.com/marcoleong"><img src="https://avatars.githubusercontent.com/u/119320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcoleong"><b>Marco Leong</b></a><br><sub>&#64;marcoleong · 51 followers</sub></td>
+<td><a href="https://github.com/marcoleong"><img src="https://avatars.githubusercontent.com/u/119320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcoleong"><b>Marco Leong</b></a><br><sub>&#64;marcoleong · 50 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

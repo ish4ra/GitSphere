@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **116** | 22 Nov 2026 | <a href="../../data/contributors/HN.json">JSON</a> |
+| 🟡 Provisional | **116** | 23 Nov 2026 | <a href="../../data/contributors/HN.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/andragon31"><img src="https://avatars.githubusercontent.com/u/16513381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andragon31"><b>Andragon</b></a><br><sub>&#64;andragon31 · 4 followers</sub></td>
+<td><a href="https://github.com/andragon31"><img src="https://avatars.githubusercontent.com/u/16513381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andragon31"><b>Andragon</b></a><br><sub>&#64;andragon31 · 5 followers</sub></td>
 <td align="right"><b>732</b></td>
 <td align="right">706</td>
 <td align="right">18</td>
@@ -206,9 +206,9 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Turupawn"><img src="https://avatars.githubusercontent.com/u/707484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Turupawn"><b>Ahmed Castro</b></a><br><sub>&#64;Turupawn · 321 followers</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">143</td>
-<td align="right">82</td>
+<td align="right"><b>264</b></td>
+<td align="right">162</td>
+<td align="right">77</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MV.json">JSON</a> |
 
-> **Not yet re-verified.** 68 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 35 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -26,8 +26,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/seerr-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seerr-team/seerr"><b>seerr-team/seerr</b></a><br><sub>Open-source media request and discovery manager for Jellyfin, Plex, and Emby.</sub></td>
-<td align="right"><b>13,502</b></td>
-<td align="right">1,182</td>
+<td align="right"><b>13,511</b></td>
+<td align="right">1,183</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -179,238 +179,238 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/siyamex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siyamex/Free-domain"><b>siyamex/Free-domain</b></a><br><sub>d3v.pro Free Domain For Everyone</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">6</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/dunkerbunker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dunkerbunker/Ecom-flutter"><b>dunkerbunker/Ecom-flutter</b></a><br><sub>E-Commerce app created in Flutter to learn the learn flutter in detail. All backend is done using mongoDB and mongoose.…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/DhivehiAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DhivehiAI/TTS-Demos"><b>DhivehiAI/TTS-Demos</b></a><br><sub>Demo code for the pre-trained TTS system</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/subbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subbe/waveapp"><b>subbe/waveapp</b></a><br><sub>A wrapper to use the WaveApp&#39;s graphql api in your laravel apps.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">8</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/judiciarymv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judiciarymv/dhivehi-data"><b>judiciarymv/dhivehi-data</b></a><br><sub>Collection of data used to populate databases</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/mismaah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mismaah/dhivehi_nlp"><b>mismaah/dhivehi&#95;nlp</b></a><br><sub>Natural language processing tools for the Dhivehi language.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
+<td><img src="https://github.com/seerr-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seerr-team/seerr-web"><b>seerr-team/seerr-web</b></a><br><sub>Website for Seerr</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/Maxsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maxsy/emoji-deets"><b>Maxsy/emoji-deets</b></a><br><sub>A package to get details about a given emojii 🪡</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><img src="https://github.com/fauzaanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fauzaanu/telegram-bot-starter"><b>fauzaanu/telegram-bot-starter</b></a><br><sub>Telegram Bot starter using python-telegram-bot</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">49</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Dharisd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dharisd/DhivehiML"><b>Dharisd/DhivehiML</b></a><br><sub>Curating and organizing public Machine learning resources related to Dhivehi</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Vumacc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vumacc/Terminal-Portfolio"><b>Vumacc/Terminal-Portfolio</b></a><br><sub>A terminal-styled portfolio built purely with HTML, CSS, and Javascript</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">34</td>
 <td><img src="https://github.com/roris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roris/mqueue"><b>roris/mqueue</b></a><br><sub>An experimental project to get POSIX message queues for windows.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">33</td>
-<td><img src="https://github.com/dash8x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dash8x/Thaana-Dataset"><b>dash8x/Thaana-Dataset</b></a></td>
-<td align="right"><b>11</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/shihaamabr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihaamabr/bml-cli"><b>shihaamabr/bml-cli</b></a></td>
-<td align="right"><b>10</b></td>
-<td align="right">6</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">35</td>
-<td><img src="https://github.com/nahil1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nahil1/pam-bluetooth"><b>nahil1/pam-bluetooth</b></a></td>
-<td align="right"><b>10</b></td>
-<td align="right">3</td>
+<td><img src="https://github.com/nahil1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nahil1/pam-bluetooth"><b>nahil1/pam-bluetooth</b></a><br><sub>Simple, low effort Linux PAM module for authentication using a connected bluetooth device.</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">4</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/shihaamabr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihaamabr/bml-cli"><b>shihaamabr/bml-cli</b></a><br><sub>Bank of Maldives CLI Client Written in bash</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">7</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/dash8x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dash8x/Thaana-Dataset"><b>dash8x/Thaana-Dataset</b></a><br><sub>A dataset of handwritten and computer generated Thaana glyphs</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/umarey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umarey/BML-Connect-Claude-Code-skill"><b>umarey/BML-Connect-Claude-Code-skill</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">37</td>
-<td><img src="https://github.com/poisonshell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poisonshell/MimicBento"><b>poisonshell/MimicBento</b></a></td>
+<td align="right">39</td>
+<td><img src="https://github.com/poisonshell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poisonshell/MimicBento"><b>poisonshell/MimicBento</b></a><br><sub>Portfolio engine inspired by bento.me</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><img src="https://github.com/Ifah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ifah/HTML5-tutorials"><b>Ifah/HTML5-tutorials</b></a></td>
+<td align="right">40</td>
+<td><img src="https://github.com/Ifah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ifah/HTML5-tutorials"><b>Ifah/HTML5-tutorials</b></a><br><sub>source code of the thenewboston Official HTML5 Tutorials</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">14</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><img src="https://github.com/ajaaibu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajaaibu/thaanaKeyboard"><b>ajaaibu/thaanaKeyboard</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><img src="https://github.com/n4ff4h.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n4ff4h/tasbeeh_counter"><b>n4ff4h/tasbeeh&#95;counter</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">3</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/boring-dragon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boring-dragon/bml-console"><b>boring-dragon/bml-console</b></a> <sub>archived</sub></td>
+<td align="right">42</td>
+<td><img src="https://github.com/boring-dragon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boring-dragon/bml-console"><b>boring-dragon/bml-console</b></a> <sub>archived</sub><br><sub>BML as a console application.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">42</td>
-<td><img src="https://github.com/aboobakurusuheyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aboobakurusuheyl/CallLogApp"><b>aboobakurusuheyl/CallLogApp</b></a></td>
+<td align="right">43</td>
+<td><img src="https://github.com/72sevenzy2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/72sevenzy2/Grouter"><b>72sevenzy2/Grouter</b></a><br><sub>A minimal, performance-focused and zero-dependency http-framework with built-in html templating, custom built middlewar…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>Go</td>
 </tr>
 <tr>
-<td align="right">43</td>
-<td><img src="https://github.com/andho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andho/podman-proxy"><b>andho/podman-proxy</b></a></td>
+<td align="right">44</td>
+<td><img src="https://github.com/andho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andho/podman-proxy"><b>andho/podman-proxy</b></a><br><sub>A super simple dynamic proxy for podman based development</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><img src="https://github.com/dhivehi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhivehi/maps"><b>dhivehi/maps</b></a></td>
+<td align="right">45</td>
+<td><img src="https://github.com/dhivehi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhivehi/maps"><b>dhivehi/maps</b></a><br><sub>Dhivehi Maps</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">45</td>
-<td><img src="https://github.com/Javaabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Javaabu/javaabu-thaana-plugin"><b>Javaabu/javaabu-thaana-plugin</b></a></td>
+<td align="right">46</td>
+<td><img src="https://github.com/n4ff4h.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n4ff4h/tasbeeh_counter"><b>n4ff4h/tasbeeh&#95;counter</b></a><br><sub>Simple tasbeeh counter app made with Flutter.</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">3</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/Javaabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Javaabu/javaabu-thaana-plugin"><b>Javaabu/javaabu-thaana-plugin</b></a><br><sub>WordPress Plugin to convert any RTL supported theme to Thaana</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">46</td>
-<td><img src="https://github.com/oreofreakshake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oreofreakshake/thaana"><b>oreofreakshake/thaana</b></a></td>
+<td align="right">48</td>
+<td><img src="https://github.com/oreofreakshake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oreofreakshake/thaana"><b>oreofreakshake/thaana</b></a><br><sub>Shadcn registry for dhivehi components</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
-<td><img src="https://github.com/infosecjunky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecjunky/FreePBX-2.10.0---Elastix-2.2.0---Remote-Code-Execution"><b>infosecjunky/FreePBX-2.10.0---Elastix-2.2.0---Remote-Code-Execution</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">9</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/inash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inash/phearman"><b>inash/phearman</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>PHP</td>
-</tr>
-<tr>
 <td align="right">49</td>
-<td><img src="https://github.com/mbting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbting/basfoiy"><b>mbting/basfoiy</b></a></td>
+<td><img src="https://github.com/infosecjunky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecjunky/FreePBX-2.10.0---Elastix-2.2.0---Remote-Code-Execution"><b>infosecjunky/FreePBX-2.10.0---Elastix-2.2.0---Remote-Code-Execution</b></a><br><sub>Modified version of the original one for HackTheBox Beep</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>PHP</td>
+<td align="right">8</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/thoaif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thoaif/mv-bank-receipt-ocr"><b>thoaif/mv-bank-receipt-ocr</b></a></td>
+<td><img src="https://github.com/inash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inash/phearman"><b>inash/phearman</b></a><br><sub>PHP library for Gearman</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
-<td>Python</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/baraveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baraveli/thaana-lorem"><b>baraveli/thaana-lorem</b></a></td>
+<td><img src="https://github.com/mbting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbting/basfoiy"><b>mbting/basfoiy</b></a><br><sub>dhivehi english dictionary</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/D3CRYPT360.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D3CRYPT360/valoStatus"><b>D3CRYPT360/valoStatus</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/ibnnajjaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibnnajjaar/mib-global-pay"><b>ibnnajjaar/mib-global-pay</b></a></td>
+<td><img src="https://github.com/baraveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baraveli/thaana-lorem"><b>baraveli/thaana-lorem</b></a><br><sub>Thaana Lorem ipsum generator written in php</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
+<td align="right">53</td>
+<td><img src="https://github.com/D3CRYPT360.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D3CRYPT360/valoStatus"><b>D3CRYPT360/valoStatus</b></a><br><sub>Valorant server status checker which does not require API key</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">54</td>
-<td><img src="https://github.com/WovenCoast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WovenCoast/prayertimes-db"><b>WovenCoast/prayertimes-db</b></a></td>
+<td><img src="https://github.com/ibnnajjaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibnnajjaar/mib-global-pay"><b>ibnnajjaar/mib-global-pay</b></a><br><sub>Framework-agnostic MIB Global Pay integration in PHP</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/WovenCoast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WovenCoast/prayertimes-db"><b>WovenCoast/prayertimes-db</b></a><br><sub>Database of prayertimes for Maldives</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
-<td><img src="https://github.com/siyamex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siyamex/Free-domain"><b>siyamex/Free-domain</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">6</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">56</td>
-<td><img src="https://github.com/aliaafee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliaafee/dhivehi-reader"><b>aliaafee/dhivehi-reader</b></a></td>
+<td><img src="https://github.com/aliaafee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliaafee/dhivehi-reader"><b>aliaafee/dhivehi-reader</b></a><br><sub>Read dhivehi websites.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
@@ -424,94 +424,94 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/TheRealFaruhaan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheRealFaruhaan/crundi"><b>TheRealFaruhaan/crundi</b></a></td>
+<td><img src="https://github.com/TheRealFaruhaan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheRealFaruhaan/crundi"><b>TheRealFaruhaan/crundi</b></a><br><sub>Self-hosted remote workbench for your projects — agent terminals, files, git, kanban, mindmap and scheduling, reachable…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
-<td>JavaScript</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/xahy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xahy/ThaanaEditText"><b>xahy/ThaanaEditText</b></a></td>
+<td><img src="https://github.com/xahy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xahy/ThaanaEditText"><b>xahy/ThaanaEditText</b></a><br><sub>Thaana text editor in swift language for UITextField</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/72sevenzy2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/72sevenzy2/Grouter"><b>72sevenzy2/Grouter</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/Abaans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abaans/agent-spine"><b>Abaans/agent-spine</b></a></td>
+<td><img src="https://github.com/Abaans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abaans/agent-spine"><b>Abaans/agent-spine</b></a><br><sub>A SPINE for coding agents — one AGENTS.md contract, portable SKILL.md skills, human/agent write boundaries, typed markd…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><img src="https://github.com/DaniAsh551.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DaniAsh551/huriha"><b>DaniAsh551/huriha</b></a></td>
+<td align="right">61</td>
+<td><img src="https://github.com/DaniAsh551.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DaniAsh551/huriha"><b>DaniAsh551/huriha</b></a><br><sub>Huriha: The Polyglot Web Server</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">63</td>
-<td><img src="https://github.com/polosate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polosate/algorithms"><b>polosate/algorithms</b></a></td>
+<td align="right">62</td>
+<td><img src="https://github.com/polosate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polosate/algorithms"><b>polosate/algorithms</b></a><br><sub>Data structures and algorithms</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><img src="https://github.com/rtidhonbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rtidhonbe/rtidhonbe"><b>rtidhonbe/rtidhonbe</b></a></td>
+<td align="right">63</td>
+<td><img src="https://github.com/rtidhonbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rtidhonbe/rtidhonbe"><b>rtidhonbe/rtidhonbe</b></a><br><sub>free open source software for filing Right to Information requests in the Maldives through the ICOM Mahoali portal.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
-<td><img src="https://github.com/xihuny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xihuny/flutter_thaana"><b>xihuny/flutter&#95;thaana</b></a></td>
+<td align="right">64</td>
+<td><img src="https://github.com/xihuny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xihuny/flutter_thaana"><b>xihuny/flutter&#95;thaana</b></a><br><sub>Initial commit</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><img src="https://github.com/agent306.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agent306/nfc_io"><b>agent306/nfc&#95;io</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><img src="https://github.com/lonum1rus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lonum1rus/Raajje-AdList"><b>lonum1rus/Raajje-AdList</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/manxoom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manxoom/Ecommerce"><b>manxoom/Ecommerce</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/mohamedshuaau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedshuaau/cloudways-api"><b>mohamedshuaau/cloudways-api</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/mafuth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mafuth/Flixx"><b>mafuth/Flixx</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>CSS</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/seerr-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seerr-team/dns-caching"><b>seerr-team/dns-caching</b></a><br><sub>NPM package to cache DNS lookups in Node.js</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -732,8 +732,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 68 entries were carried over from the previous dataset and are pending revalidation.
-- 150 multi-repository owners are queued for expansion.
+- 35 entries were carried over from the previous dataset and are pending revalidation.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 13 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -122,21 +122,21 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/bolshchikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolshchikov/js-must-watch"><b>bolshchikov/js-must-watch</b></a><br><sub>Must-watch videos about javascript</sub></td>
-<td align="right"><b>13,663</b></td>
+<td align="right"><b>13,664</b></td>
 <td align="right">869</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/elie222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elie222/inbox-zero"><b>elie222/inbox-zero</b></a><br><sub>The world&#39;s best AI personal assistant for email. Open source app to help you reach inbox zero fast.</sub></td>
-<td align="right"><b>13,324</b></td>
-<td align="right">1,735</td>
+<td align="right"><b>13,365</b></td>
+<td align="right">1,740</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/jacobgil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jacobgil/pytorch-grad-cam"><b>jacobgil/pytorch-grad-cam</b></a><br><sub>Advanced AI Explainability for computer vision. Support for CNNs, Vision Transformers, Classification, Object detection…</sub></td>
-<td align="right"><b>13,028</b></td>
+<td align="right"><b>13,030</b></td>
 <td align="right">1,715</td>
 <td>Python</td>
 </tr>
@@ -156,37 +156,37 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/elie222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elie222/rakazo"><b>elie222/rakazo</b></a><br><sub>Open-source Grok Bot alternative. Choose your own model and sandbox.</sub></td>
+<td align="right"><b>11,752</b></td>
+<td align="right">2,137</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/hmemcpy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmemcpy/milewski-ctfp-pdf"><b>hmemcpy/milewski-ctfp-pdf</b></a><br><sub>Bartosz Milewski&#39;s &#39;Category Theory for Programmers&#39; unofficial PDF and LaTeX source</sub></td>
-<td align="right"><b>11,731</b></td>
+<td align="right"><b>11,734</b></td>
 <td align="right">648</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><img src="https://github.com/yairm210.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yairm210/Unciv"><b>yairm210/Unciv</b></a><br><sub>Open-source Android/Desktop remake of Civ V</sub></td>
-<td align="right"><b>11,722</b></td>
-<td align="right">2,102</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">22</td>
-<td><img src="https://github.com/elie222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elie222/rakazo"><b>elie222/rakazo</b></a><br><sub>Open-source Grok Bot alternative. Choose your own model and sandbox.</sub></td>
-<td align="right"><b>11,684</b></td>
-<td align="right">2,120</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/yairm210.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yairm210/Unciv"><b>yairm210/Unciv</b></a><br><sub>Open-source Android/Desktop remake of Civ V</sub></td>
+<td align="right"><b>11,729</b></td>
+<td align="right">2,101</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/LTX-Video"><b>Lightricks/LTX-Video</b></a><br><sub>Official repository for LTX-Video</sub></td>
-<td align="right"><b>11,673</b></td>
-<td align="right">1,290</td>
+<td align="right"><b>11,682</b></td>
+<td align="right">1,293</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/LTX-2"><b>Lightricks/LTX-2</b></a><br><sub>Official Python inference and LoRA trainer package for the LTX-2 audio–video generative model.</sub></td>
-<td align="right"><b>10,611</b></td>
-<td align="right">1,706</td>
+<td align="right"><b>10,623</b></td>
+<td align="right">1,710</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,431 stars; 150 attributed candidates are tracked.
-- 140 multi-repository owners are queued for expansion.
+- 133 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

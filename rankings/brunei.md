@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/BN.json">JSON</a> |
 
-> **Not yet re-verified.** 95 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 86 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -60,42 +60,42 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/izdiwho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/izdiwho/mybibd"><b>izdiwho/mybibd</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/izdiwho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/izdiwho/mybibd"><b>izdiwho/mybibd</b></a> <sub>archived</sub><br><sub>Laravel Web App that interacts with BIBD&#39;s Mobile API. Also, first OSS project, let&#39;s see where this goes.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/nz-is.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nz-is/LiDAR-Obstacle-Detection"><b>nz-is/LiDAR-Obstacle-Detection</b></a></td>
+<td><img src="https://github.com/nz-is.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nz-is/LiDAR-Obstacle-Detection"><b>nz-is/LiDAR-Obstacle-Detection</b></a><br><sub>LiDAR obstacle detection using Voxel Grids, RANSAC, Euclidean Clustering with Kd-Tree in C++ using PCL.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/Wollabebes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wollabebes/ST7789-Display-Pico-RP2040"><b>Wollabebes/ST7789-Display-Pico-RP2040</b></a></td>
+<td><img src="https://github.com/Wollabebes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wollabebes/ST7789-Display-Pico-RP2040"><b>Wollabebes/ST7789-Display-Pico-RP2040</b></a><br><sub>ST7789 Library for Raspberry Pico (for cheap display)</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/syahnur197.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syahnur197/MVC-OnlineShop"><b>syahnur197/MVC-OnlineShop</b></a></td>
+<td><img src="https://github.com/syahnur197.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syahnur197/MVC-OnlineShop"><b>syahnur197/MVC-OnlineShop</b></a><br><sub>An Online Shop Built Using Codeigniter PHP Framework, JQuery, Bootstrap 4</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/NPCMS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NPCMS/ElementalExplorers"><b>NPCMS/ElementalExplorers</b></a></td>
+<td><img src="https://github.com/NPCMS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NPCMS/ElementalExplorers"><b>NPCMS/ElementalExplorers</b></a><br><sub>Repository for the Games project at the University of Bristol</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/anwari-fikri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anwari-fikri/habitica-clone"><b>anwari-fikri/habitica-clone</b></a></td>
+<td><img src="https://github.com/anwari-fikri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anwari-fikri/habitica-clone"><b>anwari-fikri/habitica-clone</b></a><br><sub>habitica.com clone created using ReactJS</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -109,14 +109,14 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/Bruneiverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bruneiverse/bruneimap"><b>Bruneiverse/bruneimap</b></a></td>
+<td><img src="https://github.com/Bruneiverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bruneiverse/bruneimap"><b>Bruneiverse/bruneimap</b></a><br><sub>Plot Brunei maps in R</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>R</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/BenitzCoding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenitzCoding/Pynex"><b>BenitzCoding/Pynex</b></a></td>
+<td><img src="https://github.com/BenitzCoding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenitzCoding/Pynex"><b>BenitzCoding/Pynex</b></a><br><sub>An Operating Environment made in Python with some tools and Linux like interface.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 148 attributed candidates are tracked.
-- 95 entries were carried over from the previous dataset and are pending revalidation.
+- 86 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

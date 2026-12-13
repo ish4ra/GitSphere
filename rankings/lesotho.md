@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LS.json">JSON</a> |
 
-> **Not yet re-verified.** 98 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 94 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -39,29 +39,29 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><img src="https://github.com/letele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/letele/playing-cards"><b>letele/playing-cards</b></a></td>
+<td><img src="https://github.com/letele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/letele/playing-cards"><b>letele/playing-cards</b></a><br><sub>SVG playing cards</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/nkalait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nkalait/mamela-audiobook-player-open"><b>nkalait/mamela-audiobook-player-open</b></a></td>
+<td><img src="https://github.com/nkalait.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nkalait/mamela-audiobook-player-open"><b>nkalait/mamela-audiobook-player-open</b></a><br><sub>Audio book player that works just right on Linux, Mac, and Window</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/ntholi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntholi/fivedays-prototype"><b>ntholi/fivedays-prototype</b></a></td>
+<td><img src="https://github.com/ntholi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntholi/fivedays-prototype"><b>ntholi/fivedays-prototype</b></a><br><sub>AI-powered app that assists teachers with creating and grading assessments, integrated with Google Classroom and utiliz…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/LomNtetha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LomNtetha/fraudDetection"><b>LomNtetha/fraudDetection</b></a></td>
-<td align="right"><b>6</b></td>
+<td><img src="https://github.com/LomNtetha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LomNtetha/fraudDetection"><b>LomNtetha/fraudDetection</b></a><br><sub>This is a fraud Detection and Sales analysis system , that detects fraud for insurance and analyzing policy sales</sub></td>
+<td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 98 entries were carried over from the previous dataset and are pending revalidation.
+- 94 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 16 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

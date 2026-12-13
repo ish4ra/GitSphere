@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **136** | 22 Nov 2026 | <a href="../../data/contributors/ZA.json">JSON</a> |
+| 🟡 Provisional | **136** | 23 Nov 2026 | <a href="../../data/contributors/ZA.json">JSON</a> |
 
 </div>
 
@@ -70,21 +70,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/mattleibow"><img src="https://avatars.githubusercontent.com/u/1096616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattleibow"><b>Matthew Leibowitz</b></a><br><sub>&#64;mattleibow · 1,114 followers</sub></td>
+<td align="right"><b>4,561</b></td>
+<td align="right">2,119</td>
+<td align="right">1,952</td>
+<td align="right">140</td>
+<td align="right">281</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/Raphasha27"><img src="https://avatars.githubusercontent.com/u/220842167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raphasha27"><b>Koketso Raphasha</b></a><br><sub>&#64;Raphasha27 · 1,020 followers</sub></td>
 <td align="right"><b>4,247</b></td>
 <td align="right">3,549</td>
 <td align="right">354</td>
 <td align="right">277</td>
 <td align="right">20</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/mattleibow"><img src="https://avatars.githubusercontent.com/u/1096616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattleibow"><b>Matthew Leibowitz</b></a><br><sub>&#64;mattleibow · 1,114 followers</sub></td>
-<td align="right"><b>4,021</b></td>
-<td align="right">1,774</td>
-<td align="right">1,797</td>
-<td align="right">138</td>
-<td align="right">260</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -277,7 +277,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/cobusgreyling"><img src="https://avatars.githubusercontent.com/u/7868717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cobusgreyling"><b>Cobus Greyling</b></a><br><sub>&#64;cobusgreyling · 535 followers</sub></td>
+<td><a href="https://github.com/cobusgreyling"><img src="https://avatars.githubusercontent.com/u/7868717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cobusgreyling"><b>Cobus Greyling</b></a><br><sub>&#64;cobusgreyling · 536 followers</sub></td>
 <td align="right"><b>1,262</b></td>
 <td align="right">743</td>
 <td align="right">166</td>
@@ -304,7 +304,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/iarxii"><img src="https://avatars.githubusercontent.com/u/78591599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iarxii"><b>Thabang Mposula</b></a><br><sub>&#64;iarxii · 113 followers</sub></td>
+<td><a href="https://github.com/iarxii"><img src="https://avatars.githubusercontent.com/u/78591599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iarxii"><b>Thabang Mposula</b></a><br><sub>&#64;iarxii · 124 followers</sub></td>
 <td align="right"><b>1,145</b></td>
 <td align="right">1,094</td>
 <td align="right">0</td>
@@ -385,7 +385,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/geofmureithi"><img src="https://avatars.githubusercontent.com/u/95377562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geofmureithi"><b>Njuguna Mureithi</b></a><br><sub>&#64;geofmureithi · 349 followers</sub></td>
+<td><a href="https://github.com/geofmureithi"><img src="https://avatars.githubusercontent.com/u/95377562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geofmureithi"><b>Njuguna Mureithi</b></a><br><sub>&#64;geofmureithi · 350 followers</sub></td>
 <td align="right"><b>753</b></td>
 <td align="right">370</td>
 <td align="right">277</td>
@@ -718,7 +718,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/telmon95"><img src="https://avatars.githubusercontent.com/u/104770094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/telmon95"><b>Telmon Maluleka</b></a><br><sub>&#64;telmon95 · 122 followers</sub></td>
+<td><a href="https://github.com/telmon95"><img src="https://avatars.githubusercontent.com/u/104770094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/telmon95"><b>Telmon Maluleka</b></a><br><sub>&#64;telmon95 · 125 followers</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">73</td>
 <td align="right">5</td>
@@ -817,21 +817,21 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/schalkventer"><img src="https://avatars.githubusercontent.com/u/14258328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schalkventer"><b>Schalk Venter</b></a><br><sub>&#64;schalkventer · 1,178 followers</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">58</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/Philani56"><img src="https://avatars.githubusercontent.com/u/101722952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Philani56"><b>Nhlakanipho Philani Khumalo</b></a><br><sub>&#64;Philani56 · 200 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">55</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/schalkventer"><img src="https://avatars.githubusercontent.com/u/14258328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schalkventer"><b>Schalk Venter</b></a><br><sub>&#64;schalkventer · 1,174 followers</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">58</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -916,7 +916,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/thabo11-hub"><img src="https://avatars.githubusercontent.com/u/61136673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thabo11-hub"><b>Thabo</b></a><br><sub>&#64;thabo11-hub · 134 followers</sub></td>
+<td><a href="https://github.com/thabo11-hub"><img src="https://avatars.githubusercontent.com/u/61136673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thabo11-hub"><b>Thabo</b></a><br><sub>&#64;thabo11-hub · 130 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">12</td>
 <td align="right">5</td>
@@ -1105,7 +1105,7 @@
 </tr>
 <tr>
 <td align="right">121</td>
-<td><a href="https://github.com/Riyaazct"><img src="https://avatars.githubusercontent.com/u/94745207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Riyaazct"><b>Riyaaz Singh</b></a><br><sub>&#64;Riyaazct · 128 followers</sub></td>
+<td><a href="https://github.com/Riyaazct"><img src="https://avatars.githubusercontent.com/u/94745207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Riyaazct"><b>Riyaaz Singh</b></a><br><sub>&#64;Riyaazct · 127 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
 <td align="right">1</td>
@@ -1254,7 +1254,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 768 discovered developers (613 awaiting measurement).
+- **Measured:** 155 of 774 discovered developers (619 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

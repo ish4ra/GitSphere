@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/miroslavpopovic"><img src="https://avatars.githubusercontent.com/u/1155797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroslavpopovic"><b>Miroslav Popovic</b></a><br><sub>&#64;miroslavpopovic</sub></td>
 <td align="right"><b>127</b></td>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><sub>Banja Luka</sub></td>
 </tr>
 <tr>

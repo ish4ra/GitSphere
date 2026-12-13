@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 12 Dec 2026 | <a href="../data/AW.json">JSON</a> |
 
-> **Not yet re-verified.** 97 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 90 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -46,49 +46,49 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/willem4130.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/willem4130/claude-code-skills"><b>willem4130/claude-code-skills</b></a></td>
+<td><img src="https://github.com/willem4130.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/willem4130/claude-code-skills"><b>willem4130/claude-code-skills</b></a><br><sub>Development playground and collection of custom skills for Claude Code - extending Claude with modular, reusable workfl…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/waterkip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waterkip/connectiq-sdk-docker"><b>waterkip/connectiq-sdk-docker</b></a></td>
+<td><img src="https://github.com/waterkip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waterkip/connectiq-sdk-docker"><b>waterkip/connectiq-sdk-docker</b></a><br><sub>Containerized ConnectIQ Development Environment for Linux &#91;free&#93;</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/JunTechWebSolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JunTechWebSolutions/JWSAruba"><b>JunTechWebSolutions/JWSAruba</b></a></td>
+<td><img src="https://github.com/JunTechWebSolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JunTechWebSolutions/JWSAruba"><b>JunTechWebSolutions/JWSAruba</b></a><br><sub>Hi! I’m Juny Engelhart, an experienced Website designer and SEO expert &#64;AWSAruba</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/awsaruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awsaruba/awsaruba"><b>awsaruba/awsaruba</b></a></td>
+<td><img src="https://github.com/awsaruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awsaruba/awsaruba"><b>awsaruba/awsaruba</b></a><br><sub>Website Design and SEO Experts</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/ihate-work.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ihate-work/beancount-fava-starter"><b>ihate-work/beancount-fava-starter</b></a></td>
+<td><img src="https://github.com/ihate-work.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ihate-work/beancount-fava-starter"><b>ihate-work/beancount-fava-starter</b></a><br><sub>A starter template of beancount + fava + plugins</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/TNW-PhD-Newsletters"><b>EstherPlomp/TNW-PhD-Newsletters</b></a></td>
+<td><img src="https://github.com/EstherPlomp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EstherPlomp/TNW-PhD-Newsletters"><b>EstherPlomp/TNW-PhD-Newsletters</b></a><br><sub>Overview of the newsletters sent to the PhD candidates of TNW</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/AmazingWebSolutionsAruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmazingWebSolutionsAruba/AmazingWebSolutionsAruba.github.io"><b>AmazingWebSolutionsAruba/AmazingWebSolutionsAruba.github.io</b></a></td>
+<td><img src="https://github.com/AmazingWebSolutionsAruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmazingWebSolutionsAruba/AmazingWebSolutionsAruba.github.io"><b>AmazingWebSolutionsAruba/AmazingWebSolutionsAruba.github.io</b></a><br><sub>⟨AWS Web Design &amp; SEO Services in Aruba⟩</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 100 attributed candidates are tracked.
-- 97 entries were carried over from the previous dataset and are pending revalidation.
+- 90 entries were carried over from the previous dataset and are pending revalidation.
 - 103 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 11 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

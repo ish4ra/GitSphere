@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **11** | 06 Dec 2026 | <a href="../../data/developers/TF.json">JSON</a> |
+| 🟡 Provisional | **16** | 07 Dec 2026 | <a href="../../data/developers/TF.json">JSON</a> |
 
 </div>
 
@@ -30,72 +30,107 @@
 </tr>
 <tr>
 <td align="right">2</td>
+<td><a href="https://github.com/xlfrog"><img src="https://avatars.githubusercontent.com/u/148295792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xlfrog"><b>Fang Xuli</b></a><br><sub>&#64;xlfrog</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">21</td>
+<td><sub>Kerguelen Islands</sub></td>
+</tr>
+<tr>
+<td align="right">3</td>
 <td><a href="https://github.com/Zzl-0"><img src="https://avatars.githubusercontent.com/u/74591947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zzl-0"><b>Zzl&#95;like</b></a><br><sub>&#64;Zzl-0</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td><sub>31076 ,Breitenberg Tunnel ,Port Alannaberg ,Con…</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">4</td>
 <td><a href="https://github.com/JiKanium"><img src="https://avatars.githubusercontent.com/u/71602176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JiKanium"><b>Léo</b></a><br><sub>&#64;JiKanium</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Terre Adélie</sub></td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/Berlinlight"><img src="https://avatars.githubusercontent.com/u/278204929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Berlinlight"><b>Dmitry</b></a><br><sub>&#64;Berlinlight</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>French southern territories</sub></td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/vaskppp"><img src="https://avatars.githubusercontent.com/u/145784619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vaskppp"><b>vaskppp</b></a><br><sub>&#64;vaskppp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>French Southern Territories</sub></td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/mubokoxbrutalking"><img src="https://avatars.githubusercontent.com/u/183318503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mubokoxbrutalking"><b>mubokoxbrutalking</b></a><br><sub>&#64;mubokoxbrutalking</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>French Southern Territories (TF)</sub></td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/chewkekofmeister"><img src="https://avatars.githubusercontent.com/u/182382244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chewkekofmeister"><b>chewkekofmeister</b></a><br><sub>&#64;chewkekofmeister</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>French Southern Territories (TF)</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/Le-Nedelec"><img src="https://avatars.githubusercontent.com/u/55637727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Le-Nedelec"><b>Le Nedelec Alexandre</b></a><br><sub>&#64;Le-Nedelec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>French southern territories</sub></td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/akirabitamihka"><img src="https://avatars.githubusercontent.com/u/182706038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akirabitamihka"><b>akirabitamihka</b></a><br><sub>&#64;akirabitamihka</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Franse Gebieden in de zuidelijke Indische Oceaa…</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
+<td><a href="https://github.com/ralvjelen-ulvearlig"><img src="https://avatars.githubusercontent.com/u/347039640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ralvjelen-ulvearlig"><b>Ralvjelen Ulvearlig</b></a><br><sub>&#64;ralvjelen-ulvearlig</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Kerguelen Islands</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/woodoosniper"><img src="https://avatars.githubusercontent.com/u/182679492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/woodoosniper"><b>woodoosniper</b></a><br><sub>&#64;woodoosniper</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>French Southern Territories (TF)</sub></td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">13</td>
 <td><a href="https://github.com/digglator"><img src="https://avatars.githubusercontent.com/u/11992128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digglator"><b>Jean-Baptiste</b></a><br><sub>&#64;digglator</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
+<td><sub>Kerguelen Islands</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/crittogracco"><img src="https://avatars.githubusercontent.com/u/67313469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crittogracco"><b>Critto Gracco</b></a><br><sub>&#64;crittogracco</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Kerguelen Islands</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/martn-k"><img src="https://avatars.githubusercontent.com/u/75672238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martn-k"><b>Martin</b></a><br><sub>&#64;martn-k</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Kerguelen</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/VlaandreScralet"><img src="https://avatars.githubusercontent.com/u/126777347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VlaandreScralet"><b>VlaandreScralet</b></a><br><sub>&#64;VlaandreScralet</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
 <td><sub>Kerguelen Islands</sub></td>
 </tr>
 </tbody>
@@ -106,8 +141,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 11 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 21 of 27 in round 1.
+- Organizations are excluded. 16 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 24 of 27 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

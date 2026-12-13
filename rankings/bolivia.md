@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BO.json">JSON</a> |
 
-> **Not yet re-verified.** 64 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 52 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -277,42 +277,42 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/vecalciskay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vecalciskay/javabits"><b>vecalciskay/javabits</b></a></td>
+<td><img src="https://github.com/vecalciskay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vecalciskay/javabits"><b>vecalciskay/javabits</b></a><br><sub>Algunos programas en Java con fines académicos</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">14</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/jhordyess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jhordyess/vanilla-tailwindcss-boilerplate"><b>jhordyess/vanilla-tailwindcss-boilerplate</b></a></td>
-<td align="right"><b>11</b></td>
-<td align="right">5</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/hrnn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hrnn/wiki"><b>hrnn/wiki</b></a></td>
+<td><img src="https://github.com/hrnn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hrnn/wiki"><b>hrnn/wiki</b></a><br><sub>My personal wiki</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">39</td>
+<td><img src="https://github.com/jhordyess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jhordyess/vanilla-tailwindcss-boilerplate"><b>jhordyess/vanilla-tailwindcss-boilerplate</b></a><br><sub>Simple boilerplate for using Vanilla JS and Tailwind CSS, powered by Vite.</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">5</td>
+<td>HTML</td>
+</tr>
+<tr>
 <td align="right">40</td>
-<td><img src="https://github.com/devferx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devferx/parallax-moon-light"><b>devferx/parallax-moon-light</b></a></td>
+<td><img src="https://github.com/devferx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devferx/parallax-moon-light"><b>devferx/parallax-moon-light</b></a><br><sub>Parallax Scrolling Website with Vanilla JS</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/kapit4n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kapit4n/react-seller"><b>kapit4n/react-seller</b></a></td>
+<td><img src="https://github.com/kapit4n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kapit4n/react-seller"><b>kapit4n/react-seller</b></a><br><sub>Web environment to register products, sell products, and handler the stock of the products. ReactJS</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/Feliverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Feliverse/Feliverse"><b>Feliverse/Feliverse</b></a></td>
+<td><img src="https://github.com/Feliverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Feliverse/Feliverse"><b>Feliverse/Feliverse</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -326,35 +326,35 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/rexcanedo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rexcanedo/ASP.net-core-6-Crud-razorpage-modal-template"><b>rexcanedo/ASP.net-core-6-Crud-razorpage-modal-template</b></a></td>
+<td><img src="https://github.com/rexcanedo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rexcanedo/ASP.net-core-6-Crud-razorpage-modal-template"><b>rexcanedo/ASP.net-core-6-Crud-razorpage-modal-template</b></a><br><sub>This project contains a initial template file for create crud modal operations with Asp.net core 6 razor pages</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/CrisBelDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrisBelDev/ejercicios-Juez-Pato"><b>CrisBelDev/ejercicios-Juez-Pato</b></a></td>
-<td align="right"><b>7</b></td>
+<td><img src="https://github.com/cartory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cartory/program2"><b>cartory/program2</b></a><br><sub>Ejercicios de recursión de programación 2</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">3</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/CrisBelDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrisBelDev/ejercicios-Juez-Pato"><b>CrisBelDev/ejercicios-Juez-Pato</b></a><br><sub>Ejercicios de la plataforma JVUMSA - JUEZ PATITO</sub></td>
+<td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">46</td>
-<td><img src="https://github.com/cartory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cartory/program2"><b>cartory/program2</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">4</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">47</td>
-<td><img src="https://github.com/CarlaMamaniChavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CarlaMamaniChavez/CarlaMamaniChavez"><b>CarlaMamaniChavez/CarlaMamaniChavez</b></a></td>
+<td><img src="https://github.com/CarlaMamaniChavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CarlaMamaniChavez/CarlaMamaniChavez"><b>CarlaMamaniChavez/CarlaMamaniChavez</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/reynaldocruz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reynaldocruz/Bootcamp-SenderoVerde"><b>reynaldocruz/Bootcamp-SenderoVerde</b></a></td>
+<td><img src="https://github.com/reynaldocruz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reynaldocruz/Bootcamp-SenderoVerde"><b>reynaldocruz/Bootcamp-SenderoVerde</b></a><br><sub>Semantic Segmentation for deforestation in Bolivia.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 64 entries were carried over from the previous dataset and are pending revalidation.
+- 52 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

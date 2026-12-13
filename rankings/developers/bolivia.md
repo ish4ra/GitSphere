@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/CrisBelDev"><img src="https://avatars.githubusercontent.com/u/126825548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisBelDev"><b>Cristian Abel</b></a><br><sub>&#64;CrisBelDev</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">62</td>
 <td><sub>La Paz, Bolivia</sub></td>
 </tr>
@@ -179,13 +179,13 @@
 <td align="right">23</td>
 <td><a href="https://github.com/CarlaMamaniChavez"><img src="https://avatars.githubusercontent.com/u/66276312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlaMamaniChavez"><b>Carla Vanesa Mamani Chavez</b></a><br><sub>&#64;CarlaMamaniChavez</sub></td>
 <td align="right"><b>129</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><sub>La Paz, Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/alvarosiles11"><img src="https://avatars.githubusercontent.com/u/61075383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarosiles11"><b>Alvaro Siles Estrada</b></a><br><sub>&#64;alvarosiles11</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">42</td>
 <td><sub>Bolivia</sub></td>
 </tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/vecalciskay"><img src="https://avatars.githubusercontent.com/u/173696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vecalciskay"><b>Vladimir</b></a><br><sub>&#64;vecalciskay</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>66</b></td>
 <td align="right">30</td>
 <td><sub>Bolivia</sub></td>
 </tr>
@@ -366,31 +366,31 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/jhordyess"><img src="https://avatars.githubusercontent.com/u/65508346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhordyess"><b>Jhordy Gavinchu</b></a><br><sub>&#64;jhordyess</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">69</td>
+<td><sub>La Paz, Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/profjcp"><img src="https://avatars.githubusercontent.com/u/128756539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/profjcp"><b>Juan Carlos Peinado Pereira</b></a><br><sub>&#64;profjcp</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">17</td>
 <td><sub>Santa Cruz, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/stanlee321"><img src="https://avatars.githubusercontent.com/u/7696948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stanlee321"><b>Stanley Salvatierra</b></a><br><sub>&#64;stanlee321</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">441</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/samuelloza"><img src="https://avatars.githubusercontent.com/u/4775012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelloza"><b>Samuel Loza Ramirez</b></a><br><sub>&#64;samuelloza</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">192</td>
 <td><sub>Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/jhordyess"><img src="https://avatars.githubusercontent.com/u/65508346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhordyess"><b>Jhordy Gavinchu</b></a><br><sub>&#64;jhordyess</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">69</td>
-<td><sub>La Paz, Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>

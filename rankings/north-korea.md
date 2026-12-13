@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/KP.json">JSON</a> |
 
-> **Not yet re-verified.** 77 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 70 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -151,84 +151,84 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/APT37.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APT37/kumono"><b>APT37/kumono</b></a> <sub>archived</sub><br><sub>Media ripper for coomer and kemono</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">6</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/PookiePepelsss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PookiePepelsss/Vanta-Manager"><b>PookiePepelsss/Vanta-Manager</b></a><br><sub>The best open-source program that allows you to easily manage you&#39;re roblox accounts</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/norksec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norksec/usbwatchdog"><b>norksec/usbwatchdog</b></a><br><sub>usbWatchdog - monitor changes to your usb ports, and if anything is plugged in or removed, wipe RAM and shut down.</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/tsung-sc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsung-sc/JDPurchaser"><b>tsung-sc/JDPurchaser</b></a><br><sub>京东抢购GO语言实现版本，抢购效率比Python原版本要高上数倍（目前还在开发中，获取最新版请查看dev分支）</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">23</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/sunyuchentrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunyuchentrx/xiaov2bclient"><b>sunyuchentrx/xiaov2bclient</b></a><br><sub>xiaov2b 配套的客户端源码碎片</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">24</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/Duzopy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duzopy/VRChat-Crasher"><b>Duzopy/VRChat-Crasher</b></a><br><sub>VRChat Crasher</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td>ShaderLab</td>
 </tr>
 <tr>
-<td align="right">24</td>
-<td><img src="https://github.com/DespairParadise.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DespairParadise/DCP-BuildScript"><b>DespairParadise/DCP-BuildScript</b></a></td>
+<td align="right">25</td>
+<td><img src="https://github.com/DespairParadise.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DespairParadise/DCP-BuildScript"><b>DespairParadise/DCP-BuildScript</b></a><br><sub>Repo and Instruction to build Despair Codec Pack</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Inno Setup</td>
 </tr>
 <tr>
-<td align="right">25</td>
-<td><img src="https://github.com/andrewlee1807.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewlee1807/tcns-with-nas"><b>andrewlee1807/tcns-with-nas</b></a></td>
+<td align="right">26</td>
+<td><img src="https://github.com/andrewlee1807.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewlee1807/tcns-with-nas"><b>andrewlee1807/tcns-with-nas</b></a><br><sub>Optimizing TCN-based forecasting model for energy consump-tion with NAS</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><img src="https://github.com/brendan-lee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brendan-lee/SMT"><b>brendan-lee/SMT</b></a></td>
+<td align="right">27</td>
+<td><img src="https://github.com/brendan-lee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brendan-lee/SMT"><b>brendan-lee/SMT</b></a><br><sub>杀马特导航</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">27</td>
-<td><img src="https://github.com/satt-hri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satt-hri/vscode-plugin-cf-formatter"><b>satt-hri/vscode-plugin-cf-formatter</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">28</td>
-<td><img src="https://github.com/georgeglaskin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/georgeglaskin/Better-DDos-Archive"><b>georgeglaskin/Better-DDos-Archive</b></a></td>
+<td><img src="https://github.com/georgeglaskin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/georgeglaskin/Better-DDos-Archive"><b>georgeglaskin/Better-DDos-Archive</b></a><br><sub>bbos archive by juan</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/M0cKuPC0dE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M0cKuPC0dE/OracleDatabaseChangeNotification"><b>M0cKuPC0dE/OracleDatabaseChangeNotification</b></a></td>
+<td><img src="https://github.com/kjirawong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kjirawong/OracleDatabaseChangeNotification"><b>kjirawong/OracleDatabaseChangeNotification</b></a><br><sub>Oracle Database Change Notification JDBC Style Example</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/aMiscreant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aMiscreant/OrangePi-Zero-3"><b>aMiscreant/OrangePi-Zero-3</b></a></td>
+<td><img src="https://github.com/aMiscreant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aMiscreant/OrangePi-Zero-3"><b>aMiscreant/OrangePi-Zero-3</b></a><br><sub>Orange Pi Zero 3, including peripherals like TFT screens, sensors, and other essential hardware. It provides a collecti…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -731,8 +731,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 77 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
+- 70 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

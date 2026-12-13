@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **34** | 05 Dec 2026 | <a href="../../data/developers/TC.json">JSON</a> |
+| 🟡 Provisional | **35** | 05 Dec 2026 | <a href="../../data/developers/TC.json">JSON</a> |
 
 </div>
 
@@ -233,27 +233,34 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/EduardoLinares"><img src="https://avatars.githubusercontent.com/u/19656963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EduardoLinares"><b>Eduardo Linares</b></a><br><sub>&#64;EduardoLinares</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Providenciales</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/highwavestour"><img src="https://avatars.githubusercontent.com/u/296995902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/highwavestour"><b>High Wave Tours</b></a><br><sub>&#64;highwavestour</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Turks and Caicos Islands</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/mikayyannah2025-wq"><img src="https://avatars.githubusercontent.com/u/239624974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikayyannah2025-wq"><b>Michael Paral</b></a><br><sub>&#64;mikayyannah2025-wq</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Turks &amp; Caicos Islands</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/villatropidero-rental"><img src="https://avatars.githubusercontent.com/u/304621348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/villatropidero-rental"><b>villatropidero</b></a><br><sub>&#64;villatropidero-rental</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Turks and Caicos Islands</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/visittci"><img src="https://avatars.githubusercontent.com/u/18722230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visittci"><b>Visit Turks and Caicos Islands</b></a><br><sub>&#64;visittci</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -267,8 +274,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 34 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 21 of 29 in round 1.
+- Organizations are excluded. 35 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 24 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **127** | 22 Nov 2026 | <a href="../../data/contributors/SK.json">JSON</a> |
+| 🟡 Provisional | **127** | 23 Nov 2026 | <a href="../../data/contributors/SK.json">JSON</a> |
 
 </div>
 
@@ -395,11 +395,11 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/filiphric"><img src="https://avatars.githubusercontent.com/u/23213553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filiphric"><b>Filip Hric</b></a><br><sub>&#64;filiphric · 720 followers</sub></td>
-<td align="right"><b>403</b></td>
-<td align="right">314</td>
+<td align="right"><b>395</b></td>
+<td align="right">304</td>
 <td align="right">42</td>
 <td align="right">1</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -412,7 +412,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Kixunil"><img src="https://avatars.githubusercontent.com/u/1178779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kixunil"><b>Martin Habovštiak</b></a><br><sub>&#64;Kixunil · 399 followers</sub></td>
+<td><a href="https://github.com/Kixunil"><img src="https://avatars.githubusercontent.com/u/1178779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kixunil"><b>Martin Habovštiak</b></a><br><sub>&#64;Kixunil · 398 followers</sub></td>
 <td align="right"><b>368</b></td>
 <td align="right">105</td>
 <td align="right">49</td>
@@ -673,7 +673,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/ostrolucky"><img src="https://avatars.githubusercontent.com/u/496233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ostrolucky"><b>Gabriel Ostrolucký</b></a><br><sub>&#64;ostrolucky · 123 followers</sub></td>
+<td><a href="https://github.com/ostrolucky"><img src="https://avatars.githubusercontent.com/u/496233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ostrolucky"><b>Gabriel Ostrolucký</b></a><br><sub>&#64;ostrolucky · 124 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">49</td>
 <td align="right">11</td>
@@ -1173,7 +1173,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 610 discovered developers (454 awaiting measurement).
+- **Measured:** 156 of 787 discovered developers (631 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

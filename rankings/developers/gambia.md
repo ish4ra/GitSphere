@@ -212,24 +212,24 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Mamadou8bah"><img src="https://avatars.githubusercontent.com/u/167534888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamadou8bah"><b>Mamadou Bah</b></a><br><sub>&#64;Mamadou8bah</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">29</td>
-<td><sub>Lamin Kerewan, Western Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/Baboucar"><img src="https://avatars.githubusercontent.com/u/20600766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baboucar"><b>Baboucarr</b></a><br><sub>&#64;Baboucar</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">11</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Sjallow"><img src="https://avatars.githubusercontent.com/u/34775682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sjallow"><b>Sering jallow</b></a><br><sub>&#64;Sjallow</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">50</td>
 <td><sub>The Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/Mamadou8bah"><img src="https://avatars.githubusercontent.com/u/167534888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamadou8bah"><b>Mamadou Bah</b></a><br><sub>&#64;Mamadou8bah</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">29</td>
+<td><sub>Lamin Kerewan, Western Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1374,45 +1374,45 @@
 </tr>
 <tr>
 <td align="right">194</td>
-<td><a href="https://github.com/YunusaBah"><img src="https://avatars.githubusercontent.com/u/268981761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YunusaBah"><b>Yunusa Bah</b></a><br><sub>&#64;YunusaBah</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
-<td><sub>Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">195</td>
 <td><a href="https://github.com/kTron-beep"><img src="https://avatars.githubusercontent.com/u/244265345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kTron-beep"><b>Abubacarr Keita</b></a><br><sub>&#64;kTron-beep</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">196</td>
+<td align="right">195</td>
 <td><a href="https://github.com/Laminkinteh746"><img src="https://avatars.githubusercontent.com/u/79214444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Laminkinteh746"><b>Lamin kinteh</b></a><br><sub>&#64;Laminkinteh746</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Gambia, west coast region</sub></td>
 </tr>
 <tr>
-<td align="right">197</td>
+<td align="right">196</td>
 <td><a href="https://github.com/mamfatou-drammeh"><img src="https://avatars.githubusercontent.com/u/108836585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamfatou-drammeh"><b>mamfatou</b></a><br><sub>&#64;mamfatou-drammeh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">198</td>
+<td align="right">197</td>
 <td><a href="https://github.com/njieisatoume-cell"><img src="https://avatars.githubusercontent.com/u/226708201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njieisatoume-cell"><b>Aisha Njie</b></a><br><sub>&#64;njieisatoume-cell</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">199</td>
+<td align="right">198</td>
 <td><a href="https://github.com/rRustafarean"><img src="https://avatars.githubusercontent.com/u/127100358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rRustafarean"><b>Bubacarr M Jallow</b></a><br><sub>&#64;rRustafarean</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>The Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">199</td>
+<td><a href="https://github.com/YunusaBah"><img src="https://avatars.githubusercontent.com/u/268981761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YunusaBah"><b>Yunusa Bah</b></a><br><sub>&#64;YunusaBah</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">9</td>
+<td><sub>Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">200</td>

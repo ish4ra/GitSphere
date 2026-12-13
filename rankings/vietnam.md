@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/tuhdo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuhdo/os01"><b>tuhdo/os01</b></a><br><sub>Bootstrap yourself to write an OS from scratch. A book for self-learner.</sub></td>
-<td align="right"><b>13,807</b></td>
+<td align="right"><b>13,809</b></td>
 <td align="right">798</td>
 <td>TeX</td>
 </tr>
@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/lzhoang2801.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lzhoang2801/OpCore-Simplify"><b>lzhoang2801/OpCore-Simplify</b></a><br><sub>A tool designed to simplify the creation of OpenCore EFI</sub></td>
-<td align="right"><b>7,900</b></td>
-<td align="right">761</td>
+<td align="right"><b>7,910</b></td>
+<td align="right">762</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -95,14 +95,14 @@
 <td align="right">11</td>
 <td><img src="https://github.com/trungdq88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday"><b>trungdq88/Awesome-Black-Friday-Cyber-Monday</b></a><br><sub>Awesome apps, software, and SaaS deals on Black Friday.</sub></td>
 <td align="right"><b>7,716</b></td>
-<td align="right">2,256</td>
+<td align="right">2,257</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/hathach.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hathach/tinyusb"><b>hathach/tinyusb</b></a><br><sub>An open source cross-platform USB stack for embedded system</sub></td>
-<td align="right"><b>7,330</b></td>
-<td align="right">1,600</td>
+<td align="right"><b>7,331</b></td>
+<td align="right">1,602</td>
 <td>C</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 922 stars; 150 attributed candidates are tracked.
-- 145 multi-repository owners are queued for expansion.
+- 140 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

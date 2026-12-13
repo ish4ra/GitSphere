@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **150** | 22 Nov 2026 | <a href="../../data/contributors/RO.json">JSON</a> |
+| 🟡 Provisional | **150** | 23 Nov 2026 | <a href="../../data/contributors/RO.json">JSON</a> |
 
 </div>
 
@@ -43,16 +43,16 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/victorrentea"><img src="https://avatars.githubusercontent.com/u/12481094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victorrentea"><b>Victor Rentea</b></a><br><sub>&#64;victorrentea · 1,514 followers</sub></td>
-<td align="right"><b>12,482</b></td>
-<td align="right">12,256</td>
-<td align="right">79</td>
+<td><a href="https://github.com/victorrentea"><img src="https://avatars.githubusercontent.com/u/12481094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victorrentea"><b>Victor Rentea</b></a><br><sub>&#64;victorrentea · 1,515 followers</sub></td>
+<td align="right"><b>13,308</b></td>
+<td align="right">13,074</td>
+<td align="right">83</td>
 <td align="right">4</td>
-<td align="right">102</td>
+<td align="right">104</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/hmlendea"><img src="https://avatars.githubusercontent.com/u/10261133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmlendea"><b>Horațiu Mlendea</b></a><br><sub>&#64;hmlendea · 53 followers</sub></td>
+<td><a href="https://github.com/hmlendea"><img src="https://avatars.githubusercontent.com/u/10261133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmlendea"><b>Horațiu Mlendea</b></a><br><sub>&#64;hmlendea · 54 followers</sub></td>
 <td align="right"><b>11,107</b></td>
 <td align="right">8,267</td>
 <td align="right">2,786</td>
@@ -160,7 +160,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/paul-nechifor"><img src="https://avatars.githubusercontent.com/u/1262969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paul-nechifor"><b>Paul Nechifor</b></a><br><sub>&#64;paul-nechifor · 68 followers</sub></td>
+<td><a href="https://github.com/paul-nechifor"><img src="https://avatars.githubusercontent.com/u/1262969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paul-nechifor"><b>Paul Nechifor</b></a><br><sub>&#64;paul-nechifor · 70 followers</sub></td>
 <td align="right"><b>2,473</b></td>
 <td align="right">1,179</td>
 <td align="right">471</td>
@@ -250,7 +250,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/NevermindNilas"><img src="https://avatars.githubusercontent.com/u/128264457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NevermindNilas"><b>Nilas</b></a><br><sub>&#64;NevermindNilas · 47 followers</sub></td>
+<td><a href="https://github.com/NevermindNilas"><img src="https://avatars.githubusercontent.com/u/128264457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NevermindNilas"><b>Nilas</b></a><br><sub>&#64;NevermindNilas · 48 followers</sub></td>
 <td align="right"><b>1,517</b></td>
 <td align="right">1,388</td>
 <td align="right">78</td>
@@ -395,10 +395,10 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/Bogdanp"><img src="https://avatars.githubusercontent.com/u/43347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bogdanp"><b>Bogdan Popa</b></a><br><sub>&#64;Bogdanp · 881 followers</sub></td>
-<td align="right"><b>805</b></td>
-<td align="right">757</td>
+<td align="right"><b>765</b></td>
+<td align="right">718</td>
 <td align="right">16</td>
-<td align="right">19</td>
+<td align="right">18</td>
 <td align="right">7</td>
 </tr>
 <tr>
@@ -493,7 +493,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/andiradulescu"><img src="https://avatars.githubusercontent.com/u/76900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andiradulescu"><b>Andrei Radulescu</b></a><br><sub>&#64;andiradulescu · 123 followers</sub></td>
+<td><a href="https://github.com/andiradulescu"><img src="https://avatars.githubusercontent.com/u/76900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andiradulescu"><b>Andrei Radulescu</b></a><br><sub>&#64;andiradulescu · 124 followers</sub></td>
 <td align="right"><b>520</b></td>
 <td align="right">330</td>
 <td align="right">122</td>
@@ -1380,7 +1380,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 158 of 891 discovered developers (733 awaiting measurement).
+- **Measured:** 158 of 1,071 discovered developers (913 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

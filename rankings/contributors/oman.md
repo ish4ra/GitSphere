@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **119** | 22 Nov 2026 | <a href="../../data/contributors/OM.json">JSON</a> |
+| 🟡 Provisional | **119** | 23 Nov 2026 | <a href="../../data/contributors/OM.json">JSON</a> |
 
 </div>
 
@@ -439,15 +439,6 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/Aslemammad"><img src="https://avatars.githubusercontent.com/u/37929992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aslemammad"><b>Mohammad Bagher Abiyat</b></a><br><sub>&#64;Aslemammad · 894 followers</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">56</td>
-<td align="right">8</td>
-<td align="right">50</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/mokrosi"><img src="https://avatars.githubusercontent.com/u/169141571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mokrosi"><b>Mohammed Al kharusi</b></a><br><sub>&#64;mokrosi · 10 followers</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">101</td>
@@ -456,12 +447,21 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/smartboy223"><img src="https://avatars.githubusercontent.com/u/111272391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smartboy223"><b>smartboy223</b></a><br><sub>&#64;smartboy223 · 0 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">89</td>
 <td align="right">1</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/Aslemammad"><img src="https://avatars.githubusercontent.com/u/37929992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aslemammad"><b>Mohammad Bagher Abiyat</b></a><br><sub>&#64;Aslemammad · 894 followers</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">46</td>
+<td align="right">7</td>
+<td align="right">46</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -745,7 +745,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/uiamirali"><img src="https://avatars.githubusercontent.com/u/121941324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uiamirali"><b>Amirali Jalalvand</b></a><br><sub>&#64;uiamirali · 279 followers</sub></td>
+<td><a href="https://github.com/uiamirali"><img src="https://avatars.githubusercontent.com/u/121941324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uiamirali"><b>Amirali Jalalvand</b></a><br><sub>&#64;uiamirali · 277 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">21</td>
 <td align="right">0</td>

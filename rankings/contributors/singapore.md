@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **148** | 22 Nov 2026 | <a href="../../data/contributors/SG.json">JSON</a> |
+| 🟡 Provisional | **148** | 23 Nov 2026 | <a href="../../data/contributors/SG.json">JSON</a> |
 
 </div>
 
@@ -62,11 +62,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/fengmk2"><img src="https://avatars.githubusercontent.com/u/156269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fengmk2"><b>MK (fengmk2)</b></a><br><sub>&#64;fengmk2 · 8,426 followers</sub></td>
-<td align="right"><b>7,756</b></td>
-<td align="right">2,061</td>
-<td align="right">3,638</td>
-<td align="right">1,773</td>
-<td align="right">180</td>
+<td align="right"><b>8,525</b></td>
+<td align="right">2,300</td>
+<td align="right">4,052</td>
+<td align="right">1,884</td>
+<td align="right">185</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/hyfdev"><img src="https://avatars.githubusercontent.com/u/49502170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hyfdev"><b>Yunfei He</b></a><br><sub>&#64;hyfdev · 1,184 followers</sub></td>
+<td><a href="https://github.com/hyfdev"><img src="https://avatars.githubusercontent.com/u/49502170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hyfdev"><b>Yunfei He</b></a><br><sub>&#64;hyfdev · 1,180 followers</sub></td>
 <td align="right"><b>4,326</b></td>
 <td align="right">2,130</td>
 <td align="right">945</td>
@@ -169,7 +169,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/shiqimei"><img src="https://avatars.githubusercontent.com/u/32427260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiqimei"><b>Shiqi Mei</b></a><br><sub>&#64;shiqimei · 271 followers</sub></td>
+<td><a href="https://github.com/shiqimei"><img src="https://avatars.githubusercontent.com/u/32427260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiqimei"><b>Shiqi Mei</b></a><br><sub>&#64;shiqimei · 270 followers</sub></td>
 <td align="right"><b>2,865</b></td>
 <td align="right">2,813</td>
 <td align="right">38</td>
@@ -268,7 +268,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/bunnie"><img src="https://avatars.githubusercontent.com/u/1168375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bunnie"><b>bunnie</b></a><br><sub>&#64;bunnie · 1,601 followers</sub></td>
+<td><a href="https://github.com/bunnie"><img src="https://avatars.githubusercontent.com/u/1168375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bunnie"><b>bunnie</b></a><br><sub>&#64;bunnie · 1,603 followers</sub></td>
 <td align="right"><b>1,911</b></td>
 <td align="right">1,682</td>
 <td align="right">184</td>
@@ -448,7 +448,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/ivanleomk"><img src="https://avatars.githubusercontent.com/u/45760326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanleomk"><b>Ivan Leo</b></a><br><sub>&#64;ivanleomk · 225 followers</sub></td>
+<td><a href="https://github.com/ivanleomk"><img src="https://avatars.githubusercontent.com/u/45760326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanleomk"><b>Ivan Leo</b></a><br><sub>&#64;ivanleomk · 228 followers</sub></td>
 <td align="right"><b>869</b></td>
 <td align="right">670</td>
 <td align="right">143</td>
@@ -593,9 +593,9 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/happydog-intj"><img src="https://avatars.githubusercontent.com/u/212984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/happydog-intj"><b>happy dog</b></a><br><sub>&#64;happydog-intj · 4,011 followers</sub></td>
-<td align="right"><b>553</b></td>
-<td align="right">477</td>
-<td align="right">21</td>
+<td align="right"><b>595</b></td>
+<td align="right">518</td>
+<td align="right">22</td>
 <td align="right">1</td>
 <td align="right">11</td>
 </tr>
@@ -682,7 +682,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/encryptedtouhid"><img src="https://avatars.githubusercontent.com/u/10276184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encryptedtouhid"><b>Khaled</b></a><br><sub>&#64;encryptedtouhid · 181 followers</sub></td>
+<td><a href="https://github.com/encryptedtouhid"><img src="https://avatars.githubusercontent.com/u/10276184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encryptedtouhid"><b>Khaled</b></a><br><sub>&#64;encryptedtouhid · 180 followers</sub></td>
 <td align="right"><b>438</b></td>
 <td align="right">338</td>
 <td align="right">64</td>
@@ -808,7 +808,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/sourcepirate"><img src="https://avatars.githubusercontent.com/u/5940286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sourcepirate"><b>Sathya Narrayanan</b></a><br><sub>&#64;sourcepirate · 126 followers</sub></td>
+<td><a href="https://github.com/sourcepirate"><img src="https://avatars.githubusercontent.com/u/5940286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sourcepirate"><b>Sathya Narrayanan</b></a><br><sub>&#64;sourcepirate · 125 followers</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">220</td>
 <td align="right">30</td>
@@ -826,7 +826,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/darryl1975"><img src="https://avatars.githubusercontent.com/u/8895749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darryl1975"><b>darryl1975</b></a><br><sub>&#64;darryl1975 · 224 followers</sub></td>
+<td><a href="https://github.com/darryl1975"><img src="https://avatars.githubusercontent.com/u/8895749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darryl1975"><b>darryl1975</b></a><br><sub>&#64;darryl1975 · 226 followers</sub></td>
 <td align="right"><b>277</b></td>
 <td align="right">246</td>
 <td align="right">2</td>
@@ -1362,7 +1362,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 1,366 discovered developers (1,209 awaiting measurement).
+- **Measured:** 157 of 1,359 discovered developers (1,202 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 109 in round 1.

@@ -143,8 +143,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/0xk1h0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xk1h0/ChatGPT_DAN"><b>0xk1h0/ChatGPT&#95;DAN</b></a><br><sub>ChatGPT DAN, Jailbreaks prompt</sub></td>
-<td align="right"><b>13,569</b></td>
-<td align="right">1,394</td>
+<td align="right"><b>13,581</b></td>
+<td align="right">1,395</td>
 <td>—</td>
 </tr>
 <tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/gurugio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gurugio/lowlevelprogramming-university"><b>gurugio/lowlevelprogramming-university</b></a> <sub>archived</sub><br><sub>How to be low-level programmer</sub></td>
-<td align="right"><b>12,763</b></td>
+<td align="right"><b>12,761</b></td>
 <td align="right">889</td>
 <td>—</td>
 </tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/toss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toss/es-toolkit"><b>toss/es-toolkit</b></a><br><sub>A modern JavaScript utility library that&#39;s 2-3 times faster and up to 97% smaller, a major upgrade to lodash.</sub></td>
-<td align="right"><b>11,409</b></td>
+<td align="right"><b>11,414</b></td>
 <td align="right">650</td>
 <td>TypeScript</td>
 </tr>
@@ -213,8 +213,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/revfactory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/revfactory/harness"><b>revfactory/harness</b></a><br><sub>A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.</sub></td>
-<td align="right"><b>9,455</b></td>
-<td align="right">1,354</td>
+<td align="right"><b>9,458</b></td>
+<td align="right">1,353</td>
 <td>—</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,043 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- 136 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

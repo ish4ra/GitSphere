@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ilyamiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilyamiro/serpantinum"><b>ilyamiro/serpantinum</b></a><br><sub>A shell for wayland compositors</sub></td>
-<td align="right"><b>7,990</b></td>
-<td align="right">399</td>
+<td align="right"><b>7,995</b></td>
+<td align="right">400</td>
 <td>QML</td>
 </tr>
 <tr>
@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/andreasbm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreasbm/web-skills"><b>andreasbm/web-skills</b></a><br><sub>A visual overview of useful skills to learn as a web developer</sub></td>
-<td align="right"><b>7,690</b></td>
+<td align="right"><b>7,692</b></td>
 <td align="right">732</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,788 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- 145 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

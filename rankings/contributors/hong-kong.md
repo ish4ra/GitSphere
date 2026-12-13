@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **157** | 22 Nov 2026 | <a href="../../data/contributors/HK.json">JSON</a> |
+| 🟡 Provisional | **157** | 23 Nov 2026 | <a href="../../data/contributors/HK.json">JSON</a> |
 
 </div>
 
@@ -79,7 +79,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/raphaelmansuy"><img src="https://avatars.githubusercontent.com/u/1003084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelmansuy"><b>Raphael MANSUY</b></a><br><sub>&#64;raphaelmansuy · 332 followers</sub></td>
+<td><a href="https://github.com/raphaelmansuy"><img src="https://avatars.githubusercontent.com/u/1003084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelmansuy"><b>Raphael MANSUY</b></a><br><sub>&#64;raphaelmansuy · 331 followers</sub></td>
 <td align="right"><b>3,585</b></td>
 <td align="right">3,139</td>
 <td align="right">350</td>
@@ -97,6 +97,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/Akagi201"><img src="https://avatars.githubusercontent.com/u/1207959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akagi201"><b>Bob Liu</b></a><br><sub>&#64;Akagi201 · 886 followers</sub></td>
+<td align="right"><b>2,894</b></td>
+<td align="right">2,838</td>
+<td align="right">33</td>
+<td align="right">2</td>
+<td align="right">19</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/wonglok"><img src="https://avatars.githubusercontent.com/u/4082826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wonglok"><b>Wong Lok</b></a><br><sub>&#64;wonglok · 124 followers</sub></td>
 <td align="right"><b>2,858</b></td>
 <td align="right">2,835</td>
@@ -105,7 +114,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/johnsoncodehk"><img src="https://avatars.githubusercontent.com/u/16279759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsoncodehk"><b>Johnson Chu</b></a><br><sub>&#64;johnsoncodehk · 1,739 followers</sub></td>
 <td align="right"><b>2,697</b></td>
 <td align="right">2,297</td>
@@ -114,7 +123,7 @@
 <td align="right">44</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/makerjackie"><img src="https://avatars.githubusercontent.com/u/18050469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makerjackie"><b>MakerJackie</b></a><br><sub>&#64;makerjackie · 287 followers</sub></td>
 <td align="right"><b>2,594</b></td>
 <td align="right">2,492</td>
@@ -123,7 +132,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/UmmItKin"><img src="https://avatars.githubusercontent.com/u/128139875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UmmItKin"><b>Leon LAM</b></a><br><sub>&#64;UmmItKin · 129 followers</sub></td>
 <td align="right"><b>2,576</b></td>
 <td align="right">2,461</td>
@@ -132,22 +141,13 @@
 <td align="right">25</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Banyc"><img src="https://avatars.githubusercontent.com/u/36535895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Banyc"><b>IchHabeKeineNamen</b></a><br><sub>&#64;Banyc · 134 followers</sub></td>
 <td align="right"><b>2,509</b></td>
 <td align="right">2,488</td>
 <td align="right">3</td>
 <td align="right">1</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/Akagi201"><img src="https://avatars.githubusercontent.com/u/1207959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akagi201"><b>Bob Liu</b></a><br><sub>&#64;Akagi201 · 886 followers</sub></td>
-<td align="right"><b>2,354</b></td>
-<td align="right">2,297</td>
-<td align="right">34</td>
-<td align="right">2</td>
-<td align="right">19</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -187,7 +187,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/mr-kelly"><img src="https://avatars.githubusercontent.com/u/520852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mr-kelly"><b>Kelly Peilin Chan</b></a><br><sub>&#64;mr-kelly · 454 followers</sub></td>
+<td><a href="https://github.com/mr-kelly"><img src="https://avatars.githubusercontent.com/u/520852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mr-kelly"><b>Kelly Peilin Chan</b></a><br><sub>&#64;mr-kelly · 453 followers</sub></td>
 <td align="right"><b>1,911</b></td>
 <td align="right">1,422</td>
 <td align="right">448</td>
@@ -313,7 +313,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann · 9,825 followers</sub></td>
+<td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann · 9,826 followers</sub></td>
 <td align="right"><b>1,219</b></td>
 <td align="right">1,122</td>
 <td align="right">42</td>
@@ -691,7 +691,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/yujincheng08"><img src="https://avatars.githubusercontent.com/u/5022927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yujincheng08"><b>LoveSy</b></a><br><sub>&#64;yujincheng08 · 5,846 followers</sub></td>
+<td><a href="https://github.com/yujincheng08"><img src="https://avatars.githubusercontent.com/u/5022927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yujincheng08"><b>LoveSy</b></a><br><sub>&#64;yujincheng08 · 5,848 followers</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">224</td>
 <td align="right">42</td>
@@ -1443,7 +1443,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 171 of 1,361 discovered developers (1,190 awaiting measurement).
+- **Measured:** 171 of 1,352 discovered developers (1,181 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

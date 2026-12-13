@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BB.json">JSON</a> |
 
-> **Not yet re-verified.** 91 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 83 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -88,21 +88,21 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/bajedev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bajedev/basic-react-navigation-sidebar"><b>bajedev/basic-react-navigation-sidebar</b></a></td>
+<td><img src="https://github.com/bajedev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bajedev/basic-react-navigation-sidebar"><b>bajedev/basic-react-navigation-sidebar</b></a><br><sub>Just a basic example for side bar navigation</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/jnthnclrk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jnthnclrk/Affiliate-URLs"><b>jnthnclrk/Affiliate-URLs</b></a></td>
+<td><img src="https://github.com/jnthnclrk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jnthnclrk/Affiliate-URLs"><b>jnthnclrk/Affiliate-URLs</b></a><br><sub>Affilate URLs is a complete URL management system for WordPress that allows you create, manage, and track outbound link…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/FundCount.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FundCount/ts-rx-rest"><b>FundCount/ts-rx-rest</b></a></td>
+<td><img src="https://github.com/FundCount.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FundCount/ts-rx-rest"><b>FundCount/ts-rx-rest</b></a><br><sub>RxJs Http client for Typescript</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -116,29 +116,29 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/fibini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fibini/Wbpack-To-Do-List"><b>fibini/Wbpack-To-Do-List</b></a></td>
+<td><img src="https://github.com/fibini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fibini/Wbpack-To-Do-List"><b>fibini/Wbpack-To-Do-List</b></a><br><sub>A website for keeping track of chores you have to do,you can add /remove and even edit the chores built mostly using ja…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/barcode-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barcode-network/react-calendar-test"><b>barcode-network/react-calendar-test</b></a></td>
+<td><img src="https://github.com/barcode-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barcode-network/react-calendar-test"><b>barcode-network/react-calendar-test</b></a><br><sub>Tutorial for fetching events from a remote SQL database and displaying on react-big-calendar</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/paulmiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulmiu/dotfiles"><b>paulmiu/dotfiles</b></a></td>
+<td><img src="https://github.com/paulmiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulmiu/dotfiles"><b>paulmiu/dotfiles</b></a><br><sub>Dotfiles repo with the very basic config files, I need on every system.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/intricate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intricate/paseto-haskell"><b>intricate/paseto-haskell</b></a></td>
-<td align="right"><b>5</b></td>
+<td><img src="https://github.com/intricate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intricate/paseto-haskell"><b>intricate/paseto-haskell</b></a><br><sub>A Haskell implementation of PASETO (Platform-Agnostic Security Tokens).</sub></td>
+<td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Haskell</td>
 </tr>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 91 entries were carried over from the previous dataset and are pending revalidation.
+- 83 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 20 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/marcoleong"><img src="https://avatars.githubusercontent.com/u/119320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcoleong"><b>Marco Leong</b></a><br><sub>&#64;marcoleong</sub></td>
-<td align="right"><b>51</b></td>
+<td align="right"><b>50</b></td>
 <td align="right">73</td>
 <td><sub>Macau</sub></td>
 </tr>

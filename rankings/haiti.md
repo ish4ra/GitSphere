@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/HT.json">JSON</a> |
 
-> **Not yet re-verified.** 90 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 83 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -95,7 +95,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/desorgui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desorgui/portfolio"><b>desorgui/portfolio</b></a></td>
+<td><img src="https://github.com/desorgui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desorgui/portfolio"><b>desorgui/portfolio</b></a><br><sub>This project was done as part of my curriculum at microverse, it is a portfolio implementer to sell yourself on the int…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>CSS</td>
@@ -109,28 +109,28 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/Gardimy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gardimy/Mobile-first"><b>Gardimy/Mobile-first</b></a></td>
+<td><img src="https://github.com/Gardimy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gardimy/Mobile-first"><b>Gardimy/Mobile-first</b></a><br><sub>This is a starter exercise to create a portfolio website that can be used by multiple devices by listing the portfolio…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/KodekoStudios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KodekoStudios/trackerx"><b>KodekoStudios/trackerx</b></a></td>
+<td><img src="https://github.com/KodekoStudios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KodekoStudios/trackerx"><b>KodekoStudios/trackerx</b></a><br><sub>TrackerX is a compact, efficient, and fully offline command-line tool for recording and analyzing any type of quantitat…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/Lemayzeur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lemayzeur/moncashify_sdk"><b>Lemayzeur/moncashify&#95;sdk</b></a></td>
+<td><img src="https://github.com/Lemayzeur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lemayzeur/moncashify_sdk"><b>Lemayzeur/moncashify&#95;sdk</b></a><br><sub>Python SDK to make API requests and handle API responses from the MonCash API</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/certilremy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/certilremy/moncash_ruby"><b>certilremy/moncash&#95;ruby</b></a></td>
+<td><img src="https://github.com/certilremy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/certilremy/moncash_ruby"><b>certilremy/moncash&#95;ruby</b></a><br><sub>Simple ruby wrapper to perform and retrieve payment to moncash api with ruby</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
@@ -138,7 +138,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/DybyTechX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DybyTechX/MEGALODON-MD"><b>DybyTechX/MEGALODON-MD</b></a></td>
-<td align="right"><b>5</b></td>
+<td align="right"><b>6</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 90 entries were carried over from the previous dataset and are pending revalidation.
+- 83 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

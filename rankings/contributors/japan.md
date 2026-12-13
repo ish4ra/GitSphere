@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **167** | 22 Nov 2026 | <a href="../../data/contributors/JP.json">JSON</a> |
+| 🟡 Provisional | **167** | 23 Nov 2026 | <a href="../../data/contributors/JP.json">JSON</a> |
 
 </div>
 
@@ -1277,8 +1277,8 @@
 <tr>
 <td align="right">140</td>
 <td><a href="https://github.com/junkiyoshi"><img src="https://avatars.githubusercontent.com/u/16998543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/junkiyoshi"><b>NAKAUCHI Kiyoshi</b></a><br><sub>&#64;junkiyoshi · 680 followers</sub></td>
-<td align="right"><b>370</b></td>
-<td align="right">368</td>
+<td align="right"><b>369</b></td>
+<td align="right">367</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/aboul3la.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aboul3la/Sublist3r"><b>aboul3la/Sublist3r</b></a><br><sub>Fast subdomains enumeration tool for penetration testers</sub></td>
-<td align="right"><b>11,107</b></td>
+<td align="right"><b>11,108</b></td>
 <td align="right">2,206</td>
 <td>Python</td>
 </tr>
@@ -52,15 +52,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/moudey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moudey/Shell"><b>moudey/Shell</b></a><br><sub>Powerful context menu manager for Windows File Explorer</sub></td>
-<td align="right"><b>7,030</b></td>
+<td align="right"><b>7,031</b></td>
 <td align="right">283</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AhmadIbrahiim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadIbrahiim/Website-downloader"><b>AhmadIbrahiim/Website-downloader</b></a><br><sub>💡 Download the complete source code of any website (including all assets). &#91; Javascripts, Stylesheets, Images &#93; using…</sub></td>
-<td align="right"><b>6,686</b></td>
-<td align="right">1,483</td>
+<td align="right"><b>6,692</b></td>
+<td align="right">1,484</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 578 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

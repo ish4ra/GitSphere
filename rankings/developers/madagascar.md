@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/tsirysndr"><img src="https://avatars.githubusercontent.com/u/15877106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsirysndr"><b>Tsiry Sandratraina</b></a><br><sub>&#64;tsirysndr</sub></td>
-<td align="right"><b>614</b></td>
+<td align="right"><b>615</b></td>
 <td align="right">352</td>
 <td><sub>Antananarivo / Madagascar</sub></td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/NajoroRabiaza"><img src="https://avatars.githubusercontent.com/u/152031478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NajoroRabiaza"><b>Amboara RAJAONARILALA</b></a><br><sub>&#64;NajoroRabiaza</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">30</td>
 <td><sub>Antananarivo - MADAGASCAR</sub></td>
 </tr>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/rmanantsoa"><img src="https://avatars.githubusercontent.com/u/18415884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmanantsoa"><b>Tianamanantsoa</b></a><br><sub>&#64;rmanantsoa</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">59</td>
 <td><sub>101 Antananarivo, Madagascar</sub></td>
 </tr>

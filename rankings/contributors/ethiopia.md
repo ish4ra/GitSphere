@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/TadesseAsrie"><img src="https://avatars.githubusercontent.com/u/223765537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TadesseAsrie"><b>Tadesse Asrie</b></a><br><sub>&#64;TadesseAsrie · 677 followers</sub></td>
+<td><a href="https://github.com/TadesseAsrie"><img src="https://avatars.githubusercontent.com/u/223765537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TadesseAsrie"><b>Tadesse Asrie</b></a><br><sub>&#64;TadesseAsrie · 681 followers</sub></td>
 <td align="right"><b>1,537</b></td>
 <td align="right">1,057</td>
 <td align="right">424</td>
@@ -305,8 +305,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/dagmawibabi"><img src="https://avatars.githubusercontent.com/u/44819176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagmawibabi"><b>Dagmawi Babi</b></a><br><sub>&#64;dagmawibabi · 794 followers</sub></td>
-<td align="right"><b>486</b></td>
-<td align="right">439</td>
+<td align="right"><b>479</b></td>
+<td align="right">431</td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/banadawit"><img src="https://avatars.githubusercontent.com/u/129886937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banadawit"><b>Bana Dawit</b></a><br><sub>&#64;banadawit · 220 followers</sub></td>
+<td><a href="https://github.com/banadawit"><img src="https://avatars.githubusercontent.com/u/129886937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banadawit"><b>Bana Dawit</b></a><br><sub>&#64;banadawit · 221 followers</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">217</td>
 <td align="right">81</td>
@@ -412,7 +412,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/melaku2402"><img src="https://avatars.githubusercontent.com/u/200127809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melaku2402"><b>Melaku Adane</b></a><br><sub>&#64;melaku2402 · 631 followers</sub></td>
+<td><a href="https://github.com/melaku2402"><img src="https://avatars.githubusercontent.com/u/200127809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melaku2402"><b>Melaku Adane</b></a><br><sub>&#64;melaku2402 · 632 followers</sub></td>
 <td align="right"><b>269</b></td>
 <td align="right">234</td>
 <td align="right">21</td>
@@ -421,7 +421,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/Anom-a"><img src="https://avatars.githubusercontent.com/u/113196912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anom-a"><b>Anom Abebe</b></a><br><sub>&#64;Anom-a · 129 followers</sub></td>
+<td><a href="https://github.com/Anom-a"><img src="https://avatars.githubusercontent.com/u/113196912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anom-a"><b>Anom Abebe</b></a><br><sub>&#64;Anom-a · 126 followers</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">220</td>
 <td align="right">10</td>
@@ -439,7 +439,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/bayisagit"><img src="https://avatars.githubusercontent.com/u/162313260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayisagit"><b>Bayisa Daba</b></a><br><sub>&#64;bayisagit · 1,120 followers</sub></td>
+<td><a href="https://github.com/bayisagit"><img src="https://avatars.githubusercontent.com/u/162313260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayisagit"><b>Bayisa Daba</b></a><br><sub>&#64;bayisagit · 1,119 followers</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">223</td>
 <td align="right">0</td>
@@ -709,7 +709,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/gelftheshot"><img src="https://avatars.githubusercontent.com/u/113858444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gelftheshot"><b>Lihon Gebre</b></a><br><sub>&#64;gelftheshot · 279 followers</sub></td>
+<td><a href="https://github.com/gelftheshot"><img src="https://avatars.githubusercontent.com/u/113858444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gelftheshot"><b>Lihon Gebre</b></a><br><sub>&#64;gelftheshot · 278 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">74</td>
 <td align="right">0</td>
@@ -817,7 +817,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/Yidnekachew-cmd"><img src="https://avatars.githubusercontent.com/u/104775335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yidnekachew-cmd"><b>Yidne Kassahun</b></a><br><sub>&#64;Yidnekachew-cmd · 331 followers</sub></td>
+<td><a href="https://github.com/Yidnekachew-cmd"><img src="https://avatars.githubusercontent.com/u/104775335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yidnekachew-cmd"><b>Yidne Kassahun</b></a><br><sub>&#64;Yidnekachew-cmd · 333 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">38</td>
 <td align="right">0</td>
@@ -1015,7 +1015,7 @@
 </tr>
 <tr>
 <td align="right">111</td>
-<td><a href="https://github.com/eyobiabebe"><img src="https://avatars.githubusercontent.com/u/130441555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eyobiabebe"><b>Eyobi Abebe</b></a><br><sub>&#64;eyobiabebe · 503 followers</sub></td>
+<td><a href="https://github.com/eyobiabebe"><img src="https://avatars.githubusercontent.com/u/130441555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eyobiabebe"><b>Eyobi Abebe</b></a><br><sub>&#64;eyobiabebe · 512 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">12</td>
 <td align="right">0</td>
@@ -1281,7 +1281,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 178 of 739 discovered developers (561 awaiting measurement).
+- **Measured:** 178 of 740 discovered developers (562 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

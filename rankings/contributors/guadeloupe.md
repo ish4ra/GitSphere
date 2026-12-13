@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **69** | 22 Nov 2026 | <a href="../../data/contributors/GP.json">JSON</a> |
+| 🟡 Provisional | **69** | 23 Nov 2026 | <a href="../../data/contributors/GP.json">JSON</a> |
 
 </div>
 
@@ -170,7 +170,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Sylv1Vip"><img src="https://avatars.githubusercontent.com/u/198288305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sylv1Vip"><b>Sylv1Vip</b></a><br><sub>&#64;Sylv1Vip · 0 followers</sub></td>
-<td align="right"><b>88</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/EC.json">JSON</a> |
 
-> **Not yet re-verified.** 1 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -662,66 +660,66 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/Jaywrkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jaywrkr/SparkAR"><b>Jaywrkr/SparkAR</b></a><br><sub>Information about SparkAR</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/DentallApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DentallApp/back-end"><b>DentallApp/back-end</b></a><br><sub>A web application that manages appointment scheduling, reminders and cancellation of appointments</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">23</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/alexarevalo9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexarevalo9/ticktick-mcp-server"><b>alexarevalo9/ticktick-mcp-server</b></a><br><sub>A Model Context Protocol (MCP) server designed to integrate with the TickTick task management platform, enabling intell…</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">20</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/123-code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/123-code/Apple-Neural-Engine"><b>123-code/Apple-Neural-Engine</b></a><br><sub>replicating the apple neural engine on a tang nano 20k FPGA</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/santiyounger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/santiyounger/Wasp-Obsidian-Theme"><b>santiyounger/Wasp-Obsidian-Theme</b></a><br><sub>Obsidian.md Theme</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">11</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/sphinx.nvim"><b>stsewd/sphinx.nvim</b></a><br><sub>Sphinx integrations for Neovim</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/dmtgtk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmtgtk/repub"><b>dmtgtk/repub</b></a><br><sub>Simple HTML to ePub converter.</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">3</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/Davichobits.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davichobits/Challenge-31-social-media-dashboard-with-theme-switcher"><b>Davichobits/Challenge-31-social-media-dashboard-with-theme-switcher</b></a><br><sub>Social media dashboard with theme switcher using React and Tailwind</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">100</td>
 <td><img src="https://github.com/monster555.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monster555/flutter_elastic_list_view"><b>monster555/flutter&#95;elastic&#95;list&#95;view</b></a><br><sub>A Flutter package providing elastic scrolling effect in ListView.builder with enhanced functionality and customization.</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">9</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/elkuku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elkuku/EasyCreator"><b>elkuku/EasyCreator</b></a> <sub>archived</sub><br><sub>EasyCreator helps creating extensions for the Joomla! CMS</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">20</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Alcatraz2033.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alcatraz2033/Phone-dox"><b>Alcatraz2033/Phone-dox</b></a><br><sub>Doxea información pública de un número de teléfono</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">11</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/vasanza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasanza/MSI-VHDL"><b>vasanza/MSI-VHDL</b></a></td>
-<td align="right"><b>23</b></td>
-<td align="right">3</td>
-<td>VHDL</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/cromewar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cromewar/DAO-Full-Stack"><b>cromewar/DAO-Full-Stack</b></a><br><sub>A full Stack DAO using the standards of the industry and building a fully functional frontend.</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">23</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/karlavdelgadof.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlavdelgadof/ToDo-list-app"><b>karlavdelgadof/ToDo-list-app</b></a><br><sub>A simple HTML list of To Do tasks built using webpack, JS ES6 and CSS. This app allows users to add and delete tasks to…</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Danii2020.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Danii2020/whisper-python-assistant"><b>Danii2020/whisper-python-assistant</b></a><br><sub>This is the repository for the Whisper Python virtual assistant series of videos</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">5</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/devrchancay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devrchancay/gatsby-starter-tailpress"><b>devrchancay/gatsby-starter-tailpress</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -731,8 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
-- 1 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 68 stars; 150 attributed candidates are tracked.
 - 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

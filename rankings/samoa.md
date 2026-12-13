@@ -14,9 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | — | <a href="../data/WS.json">JSON</a> |
+| 🟡 Provisional | **38** | 13 Dec 2026 | <a href="../data/WS.json">JSON</a> |
 
-> **Not yet re-verified.** 38 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 35 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -25,21 +25,21 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><img src="https://github.com/sita-samoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sita-samoa/sita-membership"><b>sita-samoa/sita-membership</b></a></td>
+<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/Reactor70"><b>njustup70/Reactor70</b></a><br><sub>南京理工大学 ROBOCON-Up70 机器人队 嵌入式电控框架仓库 REACTOR70框架</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">14</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">2</td>
+<td><img src="https://github.com/sita-samoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sita-samoa/sita-membership"><b>sita-samoa/sita-membership</b></a><br><sub>VILT (Vue.js, Inertia.js, Laravel, Tailwind CSS) repo for SITA Membership Database</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">2</td>
-<td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/Reactor70"><b>njustup70/Reactor70</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">8</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">3</td>
-<td><img src="https://github.com/SamoaCodeHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamoaCodeHub/website"><b>SamoaCodeHub/website</b></a></td>
+<td><img src="https://github.com/SamoaCodeHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamoaCodeHub/website"><b>SamoaCodeHub/website</b></a><br><sub>Samoa Code Hub Website built with Svelte-Kit by local developers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td>Svelte</td>
@@ -298,7 +298,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 38 attributed candidates are tracked.
-- 38 entries were carried over from the previous dataset and are pending revalidation.
+- 35 entries were carried over from the previous dataset and are pending revalidation.
 - 38 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 41 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

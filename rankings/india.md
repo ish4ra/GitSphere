@@ -395,8 +395,8 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/AkashSingh3031.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkashSingh3031/The-Complete-FAANG-Preparation"><b>AkashSingh3031/The-Complete-FAANG-Preparation</b></a><br><sub>Dive into this repository, a comprehensive resource covering Data Structures, Algorithms, 450 DSA by Love Babbar, Striv…</sub></td>
-<td align="right"><b>12,354</b></td>
-<td align="right">2,642</td>
+<td align="right"><b>12,355</b></td>
+<td align="right">2,643</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -409,8 +409,8 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/iam-veeramalla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iam-veeramalla/aws-devops-zero-to-hero"><b>iam-veeramalla/aws-devops-zero-to-hero</b></a><br><sub>AWS zero to hero repo for devops engineers to learn AWS in 30 Days. This repo includes projects, presentations, intervi…</sub></td>
-<td align="right"><b>11,788</b></td>
-<td align="right">15,923</td>
+<td align="right"><b>11,792</b></td>
+<td align="right">15,929</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/MathewSachin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MathewSachin/Captura"><b>MathewSachin/Captura</b></a><br><sub>Capture Screen, Audio, Cursor, Mouse Clicks and Keystrokes</sub></td>
-<td align="right"><b>10,909</b></td>
+<td align="right"><b>10,911</b></td>
 <td align="right">1,975</td>
 <td>C#</td>
 </tr>
@@ -458,22 +458,22 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/Kuberwastaken.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kuberwastaken/claurst"><b>Kuberwastaken/claurst</b></a><br><sub>Agentic Coding for Builders who Ship</sub></td>
-<td align="right"><b>10,365</b></td>
-<td align="right">7,613</td>
+<td align="right"><b>10,366</b></td>
+<td align="right">7,612</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/ParthJadhav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParthJadhav/Tkinter-Designer"><b>ParthJadhav/Tkinter-Designer</b></a><br><sub>An easy and fast way to create a Python GUI 🐍</sub></td>
-<td align="right"><b>10,254</b></td>
-<td align="right">924</td>
+<td align="right"><b>10,256</b></td>
+<td align="right">925</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/iam-veeramalla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iam-veeramalla/Jenkins-Zero-To-Hero"><b>iam-veeramalla/Jenkins-Zero-To-Hero</b></a><br><sub>Install Jenkins, configure Docker as slave, set up cicd, deploy applications to k8s using Argo CD in GitOps way.</sub></td>
-<td align="right"><b>10,173</b></td>
-<td align="right">19,904</td>
+<td align="right"><b>10,174</b></td>
+<td align="right">19,910</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -500,8 +500,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/blueedgetechno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blueedgetechno/win11React"><b>blueedgetechno/win11React</b></a> <sub>archived</sub><br><sub>Windows 11 in React 💻🌈⚡</sub></td>
-<td align="right"><b>9,649</b></td>
-<td align="right">1,277</td>
+<td align="right"><b>9,650</b></td>
+<td align="right">1,278</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -549,8 +549,8 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/subhra74.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/subhra74/xdm"><b>subhra74/xdm</b></a><br><sub>Fast, reliable download accelerator and video downloader since 2013</sub></td>
-<td align="right"><b>9,142</b></td>
-<td align="right">1,248</td>
+<td align="right"><b>9,161</b></td>
+<td align="right">1,249</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -605,8 +605,8 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/hiteshchoudhary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary/chai-backend"><b>hiteshchoudhary/chai-backend</b></a><br><sub>A video series on chai aur code youtube channel</sub></td>
-<td align="right"><b>8,511</b></td>
-<td align="right">1,255</td>
+<td align="right"><b>8,514</b></td>
+<td align="right">1,254</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -619,7 +619,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/ParthJadhav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParthJadhav/app-store-screenshots"><b>ParthJadhav/app-store-screenshots</b></a><br><sub>end to end app store screenshot creation using AI</sub></td>
-<td align="right"><b>8,250</b></td>
+<td align="right"><b>8,266</b></td>
 <td align="right">584</td>
 <td>TypeScript</td>
 </tr>
@@ -689,8 +689,8 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/iam-veeramalla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iam-veeramalla/Docker-Zero-to-Hero"><b>iam-veeramalla/Docker-Zero-to-Hero</b></a><br><sub>Repo to learn Docker with examples. Contributions are most welcome.</sub></td>
-<td align="right"><b>7,586</b></td>
-<td align="right">14,740</td>
+<td align="right"><b>7,588</b></td>
+<td align="right">14,749</td>
 <td>—</td>
 </tr>
 <tr>
@@ -704,7 +704,7 @@
 <td align="right">98</td>
 <td><img src="https://github.com/KathanP19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KathanP19/HowToHunt"><b>KathanP19/HowToHunt</b></a><br><sub>Collection of methodology and test case for various web vulnerabilities.</sub></td>
 <td align="right"><b>7,403</b></td>
-<td align="right">1,987</td>
+<td align="right">1,988</td>
 <td>—</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7,343 stars; 150 attributed candidates are tracked.
-- 131 multi-repository owners are queued for expansion.
+- 116 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 184 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

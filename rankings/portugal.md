@@ -31,22 +31,22 @@
 <tr>
 <td align="right">2</td>
 <td><img src="https://github.com/filp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filp/whoops"><b>filp/whoops</b></a><br><sub>PHP errors for cool kids</sub></td>
-<td align="right"><b>13,229</b></td>
+<td align="right"><b>13,228</b></td>
 <td align="right">601</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/english-words"><b>dwyl/english-words</b></a><br><sub>:memo: A text file containing 479k English words for all your dictionary/word-based projects e.g: auto-completion / aut…</sub></td>
-<td align="right"><b>12,367</b></td>
+<td align="right"><b>12,368</b></td>
 <td align="right">2,010</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/mxssl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxssl/sre-interview-prep-guide"><b>mxssl/sre-interview-prep-guide</b></a><br><sub>Site Reliability Engineer Interview Preparation Guide</sub></td>
-<td align="right"><b>9,288</b></td>
-<td align="right">2,349</td>
+<td align="right"><b>9,290</b></td>
+<td align="right">2,348</td>
 <td>—</td>
 </tr>
 <tr>
@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/3d-force-graph"><b>vasturiano/3d-force-graph</b></a><br><sub>3D force-directed graph component using ThreeJS/WebGL</sub></td>
-<td align="right"><b>6,649</b></td>
-<td align="right">1,043</td>
+<td align="right"><b>6,650</b></td>
+<td align="right">1,042</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/franciscoBSalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franciscoBSalgueiro/en-croissant"><b>franciscoBSalgueiro/en-croissant</b></a><br><sub>The Ultimate Chess Toolkit</sub></td>
 <td align="right"><b>2,117</b></td>
-<td align="right">394</td>
+<td align="right">396</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -500,8 +500,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/marmottajr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmottajr/habblaud"><b>marmottajr/habblaud</b></a></td>
-<td align="right"><b>1,713</b></td>
-<td align="right">441</td>
+<td align="right"><b>1,729</b></td>
+<td align="right">442</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -618,17 +618,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/marmelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmelo/tech-companies-in-portugal"><b>marmelo/tech-companies-in-portugal</b></a><br><sub>:portugal: List of technology companies in Portugal.</sub></td>
+<td align="right"><b>1,533</b></td>
+<td align="right">218</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/sandroasp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandroasp/Microsoft-Integration-and-Azure-Stencils-Pack-for-Visio"><b>sandroasp/Microsoft-Integration-and-Azure-Stencils-Pack-for-Visio</b></a><br><sub>Microsoft Integration, Azure, Power Platform, Office 365 and much more Stencils Pack it’s a Visio package that contains…</sub></td>
 <td align="right"><b>1,532</b></td>
 <td align="right">439</td>
 <td>PowerShell</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/marmelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmelo/tech-companies-in-portugal"><b>marmelo/tech-companies-in-portugal</b></a><br><sub>:portugal: List of technology companies in Portugal.</sub></td>
-<td align="right"><b>1,532</b></td>
-<td align="right">218</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -697,7 +697,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/lavary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lavary/crunz"><b>lavary/crunz</b></a><br><sub>A PHP-based job scheduler</sub></td>
 <td align="right"><b>1,411</b></td>
-<td align="right">134</td>
+<td align="right">133</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -717,7 +717,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Suzie1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes"><b>Suzie1/ComfyUI&#95;Comfyroll&#95;CustomNodes</b></a><br><sub>Custom nodes for SDXL and SD1.5 including Multi-ControlNet, LoRA, Aspect Ratio, Process Switches, and many more nodes.</sub></td>
-<td align="right"><b>1,359</b></td>
+<td align="right"><b>1,358</b></td>
 <td align="right">181</td>
 <td>Python</td>
 </tr>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,359 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 1,358 stars; 150 attributed candidates are tracked.
+- 143 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

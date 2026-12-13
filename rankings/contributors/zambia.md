@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **126** | 22 Nov 2026 | <a href="../../data/contributors/ZM.json">JSON</a> |
+| 🟡 Provisional | **126** | 23 Nov 2026 | <a href="../../data/contributors/ZM.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElijahMwambazi"><b>Elijahhhh</b></a><br><sub>&#64;ElijahMwambazi · 124 followers</sub></td>
+<td><a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElijahMwambazi"><b>Elijahhhh</b></a><br><sub>&#64;ElijahMwambazi · 125 followers</sub></td>
 <td align="right"><b>769</b></td>
 <td align="right">691</td>
 <td align="right">46</td>
@@ -547,7 +547,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/kondwani0099"><img src="https://avatars.githubusercontent.com/u/101860589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kondwani0099"><b>Kondwani Nyirenda</b></a><br><sub>&#64;kondwani0099 · 60 followers</sub></td>
+<td><a href="https://github.com/kondwani0099"><img src="https://avatars.githubusercontent.com/u/101860589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kondwani0099"><b>Kondwani Nyirenda</b></a><br><sub>&#64;kondwani0099 · 61 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">61</td>
 <td align="right">4</td>
@@ -556,7 +556,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/Mutalenic"><img src="https://avatars.githubusercontent.com/u/19844175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mutalenic"><b>Nicholas Mutale</b></a><br><sub>&#64;Mutalenic · 75 followers</sub></td>
+<td><a href="https://github.com/Mutalenic"><img src="https://avatars.githubusercontent.com/u/19844175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mutalenic"><b>Nicholas Mutale</b></a><br><sub>&#64;Mutalenic · 74 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">55</td>
 <td align="right">12</td>
@@ -790,15 +790,6 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/malgamves"><img src="https://avatars.githubusercontent.com/u/25641936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malgamves"><b>Daniel Madalitso Phiri</b></a><br><sub>&#64;malgamves · 437 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">17</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/Cathbert-Busiku"><img src="https://avatars.githubusercontent.com/u/59375364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cathbert-Busiku"><b>Cathbert Busiku</b></a><br><sub>&#64;Cathbert-Busiku · 2 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">20</td>
@@ -807,7 +798,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Andycapn"><img src="https://avatars.githubusercontent.com/u/36347783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andycapn"><b>Andrew Ndhlovu</b></a><br><sub>&#64;Andycapn · 4 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">14</td>
@@ -816,7 +807,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/RedcodeInk"><img src="https://avatars.githubusercontent.com/u/79358571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedcodeInk"><b>Jae</b></a><br><sub>&#64;RedcodeInk · 1 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">14</td>
@@ -825,7 +816,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/jabu325"><img src="https://avatars.githubusercontent.com/u/84607394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jabu325"><b>jabulani sinkala</b></a><br><sub>&#64;jabu325 · 6 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">15</td>
@@ -834,10 +825,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Basezambia"><img src="https://avatars.githubusercontent.com/u/187172505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Basezambia"><b>Base Zambia</b></a><br><sub>&#64;Basezambia · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">2</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/malgamves"><img src="https://avatars.githubusercontent.com/u/25641936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malgamves"><b>Daniel Madalitso Phiri</b></a><br><sub>&#64;malgamves · 437 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">14</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -493,7 +493,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/Ebed-meleck"><img src="https://avatars.githubusercontent.com/u/63899331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ebed-meleck"><b>Ebed meleck</b></a><br><sub>&#64;Ebed-meleck · 8 followers</sub></td>
+<td><a href="https://github.com/Ebed-meleck"><img src="https://avatars.githubusercontent.com/u/63899331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ebed-meleck"><b>Ebed meleck</b></a><br><sub>&#64;Ebed-meleck · 9 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">79</td>
 <td align="right">1</td>
@@ -511,7 +511,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/marcellintacite"><img src="https://avatars.githubusercontent.com/u/71480535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcellintacite"><b>Aksanti Bahiga</b></a><br><sub>&#64;marcellintacite · 121 followers</sub></td>
+<td><a href="https://github.com/marcellintacite"><img src="https://avatars.githubusercontent.com/u/71480535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcellintacite"><b>Aksanti Bahiga</b></a><br><sub>&#64;marcellintacite · 123 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">95</td>
 <td align="right">12</td>
@@ -835,7 +835,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/GloireIrenge"><img src="https://avatars.githubusercontent.com/u/37586807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GloireIrenge"><b>Gloire Mufungizi</b></a><br><sub>&#64;GloireIrenge · 37 followers</sub></td>
+<td><a href="https://github.com/GloireIrenge"><img src="https://avatars.githubusercontent.com/u/37586807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GloireIrenge"><b>Gloire Mufungizi</b></a><br><sub>&#64;GloireIrenge · 36 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">33</td>
 <td align="right">1</td>
@@ -862,7 +862,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Jomagene"><img src="https://avatars.githubusercontent.com/u/138574423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jomagene"><b>MAGENE Sem Joel</b></a><br><sub>&#64;Jomagene · 128 followers</sub></td>
+<td><a href="https://github.com/Jomagene"><img src="https://avatars.githubusercontent.com/u/138574423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jomagene"><b>MAGENE Sem Joel</b></a><br><sub>&#64;Jomagene · 127 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">31</td>
 <td align="right">1</td>

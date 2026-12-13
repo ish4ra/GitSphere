@@ -601,7 +601,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/glemaitre"><img src="https://avatars.githubusercontent.com/u/7454015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glemaitre"><b>Guillaume Lemaitre</b></a><br><sub>&#64;glemaitre · 940 followers</sub></td>
+<td><a href="https://github.com/glemaitre"><img src="https://avatars.githubusercontent.com/u/7454015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glemaitre"><b>Guillaume Lemaitre</b></a><br><sub>&#64;glemaitre · 942 followers</sub></td>
 <td align="right"><b>1,890</b></td>
 <td align="right">1,127</td>
 <td align="right">409</td>
@@ -736,7 +736,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/beaufortfrancois"><img src="https://avatars.githubusercontent.com/u/634478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beaufortfrancois"><b>François Beaufort</b></a><br><sub>&#64;beaufortfrancois · 1,832 followers</sub></td>
+<td><a href="https://github.com/beaufortfrancois"><img src="https://avatars.githubusercontent.com/u/634478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beaufortfrancois"><b>François Beaufort</b></a><br><sub>&#64;beaufortfrancois · 1,833 followers</sub></td>
 <td align="right"><b>1,265</b></td>
 <td align="right">689</td>
 <td align="right">253</td>
@@ -1051,7 +1051,7 @@
 </tr>
 <tr>
 <td align="right">115</td>
-<td><a href="https://github.com/RaitoBezarius"><img src="https://avatars.githubusercontent.com/u/314564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaitoBezarius"><b>Ryan Lahfa</b></a><br><sub>&#64;RaitoBezarius · 486 followers</sub></td>
+<td><a href="https://github.com/RaitoBezarius"><img src="https://avatars.githubusercontent.com/u/314564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaitoBezarius"><b>Ryan Lahfa</b></a><br><sub>&#64;RaitoBezarius · 488 followers</sub></td>
 <td align="right"><b>431</b></td>
 <td align="right">196</td>
 <td align="right">87</td>
@@ -1204,7 +1204,7 @@
 </tr>
 <tr>
 <td align="right">132</td>
-<td><a href="https://github.com/manekinekko"><img src="https://avatars.githubusercontent.com/u/1699357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manekinekko"><b>Wassim Chegham</b></a><br><sub>&#64;manekinekko · 1,597 followers</sub></td>
+<td><a href="https://github.com/manekinekko"><img src="https://avatars.githubusercontent.com/u/1699357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manekinekko"><b>Wassim Chegham</b></a><br><sub>&#64;manekinekko · 1,598 followers</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">69</td>
 <td align="right">52</td>
@@ -1551,7 +1551,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 177 of 1,743 discovered developers (1,566 awaiting measurement).
+- **Measured:** 177 of 1,746 discovered developers (1,569 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 195 in round 1.

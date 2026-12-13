@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **62** | 10 Dec 2026 | <a href="../data/AX.json">JSON</a> |
 
-> **Not yet re-verified.** 51 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 48 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -102,22 +102,22 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/eMakerStudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eMakerStudio/e-rechnung-rechnungsmanager"><b>eMakerStudio/e-rechnung-rechnungsmanager</b></a></td>
-<td align="right"><b>10</b></td>
+<td><img src="https://github.com/eMakerStudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eMakerStudio/e-rechnung-rechnungsmanager"><b>eMakerStudio/e-rechnung-rechnungsmanager</b></a><br><sub>PHP Programm zur Erstellung und Verwaltung von Rechnungen im PDF und e-Rechnung (JSON) Fomat</sub></td>
+<td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/JerryMalmstrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JerryMalmstrom/no-bullshit-drifting"><b>JerryMalmstrom/no-bullshit-drifting</b></a></td>
+<td><img src="https://github.com/JerryMalmstrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JerryMalmstrom/no-bullshit-drifting"><b>JerryMalmstrom/no-bullshit-drifting</b></a><br><sub>Small car game developed in Godot with resources from www.kenney.nl</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/tvntvn13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tvntvn13/wolt-calculator"><b>tvntvn13/wolt-calculator</b></a></td>
-<td align="right"><b>5</b></td>
+<td><img src="https://github.com/tvntvn13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tvntvn13/wolt-calculator"><b>tvntvn13/wolt-calculator</b></a><br><sub>Delivery fee calculator app made with React and TypeScript</sub></td>
+<td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
@@ -466,7 +466,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 62 attributed candidates are tracked.
-- 51 entries were carried over from the previous dataset and are pending revalidation.
+- 48 entries were carried over from the previous dataset and are pending revalidation.
 - 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 22 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

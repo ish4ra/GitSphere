@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/OmarSalhab"><img src="https://avatars.githubusercontent.com/u/79935424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarSalhab"><b>Omar Marouf</b></a><br><sub>&#64;OmarSalhab</sub></td>
-<td align="right"><b>366</b></td>
+<td align="right"><b>367</b></td>
 <td align="right">30</td>
 <td><sub>Jordan</sub></td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Hamza-Abdulrahman"><img src="https://avatars.githubusercontent.com/u/75262372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamza-Abdulrahman"><b>Hamza Abdulrahman</b></a><br><sub>&#64;Hamza-Abdulrahman</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>297</b></td>
 <td align="right">5</td>
 <td><sub>Jordan,Amman</sub></td>
 </tr>
@@ -212,30 +212,30 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/Aseelkhanfar19"><img src="https://avatars.githubusercontent.com/u/57755284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aseelkhanfar19"><b>ASEEL</b></a><br><sub>&#64;Aseelkhanfar19</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">9</td>
+<td><sub>Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/AbdulTheActivePiecer"><img src="https://avatars.githubusercontent.com/u/106555838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulTheActivePiecer"><b>Abdul</b></a><br><sub>&#64;AbdulTheActivePiecer</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">4</td>
+<td><sub>Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/zAbuQasem"><img src="https://avatars.githubusercontent.com/u/74984708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zAbuQasem"><b>Zeyad AbuLaban</b></a><br><sub>&#64;zAbuQasem</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">30</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><a href="https://github.com/AbdulTheActivePiecer"><img src="https://avatars.githubusercontent.com/u/106555838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulTheActivePiecer"><b>Abdul</b></a><br><sub>&#64;AbdulTheActivePiecer</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">4</td>
-<td><sub>Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/z3by"><img src="https://avatars.githubusercontent.com/u/36268825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z3by"><b>Ahmad Mostafa</b></a><br><sub>&#64;z3by</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">13</td>
-<td><sub>Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/Aseelkhanfar19"><img src="https://avatars.githubusercontent.com/u/57755284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aseelkhanfar19"><b>ASEEL</b></a><br><sub>&#64;Aseelkhanfar19</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">9</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>

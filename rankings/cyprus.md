@@ -38,29 +38,29 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/cognitive-load"><b>zakirullin/cognitive-load</b></a><br><sub>🧠 Cognitive load is what matters</sub></td>
-<td align="right"><b>12,565</b></td>
+<td align="right"><b>12,566</b></td>
 <td align="right">310</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifugo"><b>centrifugal/centrifugo</b></a><br><sub>Scalable real-time messaging server in a language-agnostic way. Self-hosted alternative to Pubnub, Pusher, Ably, socket…</sub></td>
-<td align="right"><b>11,089</b></td>
-<td align="right">771</td>
+<td align="right"><b>11,091</b></td>
+<td align="right">772</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/pikvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pikvm/pikvm"><b>pikvm/pikvm</b></a><br><sub>Open and inexpensive DIY IP-KVM based on Raspberry Pi</sub></td>
-<td align="right"><b>10,620</b></td>
+<td align="right"><b>10,624</b></td>
 <td align="right">586</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gosom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gosom/google-maps-scraper"><b>gosom/google-maps-scraper</b></a><br><sub>Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or J…</sub></td>
-<td align="right"><b>8,751</b></td>
-<td align="right">1,397</td>
+<td align="right"><b>8,760</b></td>
+<td align="right">1,400</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -150,8 +150,8 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifuge"><b>centrifugal/centrifuge</b></a><br><sub>Real-time messaging library for Go. The simplest way to add feature-rich and scalable WebSocket support to your applica…</sub></td>
-<td align="right"><b>1,508</b></td>
-<td align="right">127</td>
+<td align="right"><b>1,510</b></td>
+<td align="right">128</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 328 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- 144 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

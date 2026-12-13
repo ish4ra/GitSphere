@@ -14,9 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | — | <a href="../data/CC.json">JSON</a> |
+| 🟡 Provisional | **7** | 13 Dec 2026 | <a href="../data/CC.json">JSON</a> |
 
-> **Not yet re-verified.** 7 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 6 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><img src="https://github.com/rohwid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohwid/auto-nvidia-cuda-driver"><b>rohwid/auto-nvidia-cuda-driver</b></a></td>
+<td><img src="https://github.com/rohwid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohwid/auto-nvidia-cuda-driver"><b>rohwid/auto-nvidia-cuda-driver</b></a><br><sub>Installation script to install Nvidia driver and CUDA automatically in Ubuntu</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>Shell</td>
@@ -81,7 +81,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 7 attributed candidates are tracked.
-- 7 entries were carried over from the previous dataset and are pending revalidation.
+- 6 entries were carried over from the previous dataset and are pending revalidation.
 - 8 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 11 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

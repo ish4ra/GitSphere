@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **124** | 22 Nov 2026 | <a href="../../data/contributors/SL.json">JSON</a> |
+| 🟡 Provisional | **124** | 24 Nov 2026 | <a href="../../data/contributors/SL.json">JSON</a> |
 
 </div>
 
@@ -70,6 +70,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/lshariprasad"><img src="https://avatars.githubusercontent.com/u/169222607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lshariprasad"><b>HARI PRASAD L S</b></a><br><sub>&#64;lshariprasad · 1,815 followers</sub></td>
+<td align="right"><b>1,046</b></td>
+<td align="right">895</td>
+<td align="right">95</td>
+<td align="right">3</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/bnjox"><img src="https://avatars.githubusercontent.com/u/61359802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bnjox"><b>Ben</b></a><br><sub>&#64;bnjox · 64 followers</sub></td>
 <td align="right"><b>968</b></td>
 <td align="right">880</td>
@@ -78,7 +87,7 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/ElktrumElk"><img src="https://avatars.githubusercontent.com/u/131537619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElktrumElk"><b>Elktrum Elk</b></a><br><sub>&#64;ElktrumElk · 2 followers</sub></td>
 <td align="right"><b>945</b></td>
 <td align="right">875</td>
@@ -87,22 +96,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/stElmitchay"><img src="https://avatars.githubusercontent.com/u/106969604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stElmitchay"><b>Mitch</b></a><br><sub>&#64;stElmitchay · 42 followers</sub></td>
 <td align="right"><b>869</b></td>
 <td align="right">810</td>
 <td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/lshariprasad"><img src="https://avatars.githubusercontent.com/u/169222607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lshariprasad"><b>HARI PRASAD L S</b></a><br><sub>&#64;lshariprasad · 1,801 followers</sub></td>
-<td align="right"><b>830</b></td>
-<td align="right">729</td>
-<td align="right">46</td>
-<td align="right">3</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1146,10 +1146,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 154 of 820 discovered developers (666 awaiting measurement).
+- **Measured:** 154 of 821 discovered developers (667 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 12 of 69 in round 1.
+- **Location discovery:** term 15 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

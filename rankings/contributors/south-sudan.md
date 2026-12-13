@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **93** | 22 Nov 2026 | <a href="../../data/contributors/SS.json">JSON</a> |
+| 🟡 Provisional | **93** | 23 Nov 2026 | <a href="../../data/contributors/SS.json">JSON</a> |
 
 </div>
 
@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/felixuxx"><img src="https://avatars.githubusercontent.com/u/187205883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixuxx"><b>...</b></a><br><sub>&#64;felixuxx · 13 followers</sub></td>
+<td><a href="https://github.com/felixuxx"><img src="https://avatars.githubusercontent.com/u/187205883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixuxx"><b>...</b></a><br><sub>&#64;felixuxx · 14 followers</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">256</td>
 <td align="right">2</td>
@@ -286,20 +286,20 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/samccone"><img src="https://avatars.githubusercontent.com/u/883126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samccone"><b>Sam Saccone</b></a><br><sub>&#64;samccone · 2,265 followers</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">36</td>
+<td align="right">19</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/Moses-com"><img src="https://avatars.githubusercontent.com/u/210231108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moses-com"><b>Moses Malou Majok</b></a><br><sub>&#64;Moses-com · 1 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">45</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/samccone"><img src="https://avatars.githubusercontent.com/u/883126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samccone"><b>Sam Saccone</b></a><br><sub>&#64;samccone · 2,265 followers</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">35</td>
-<td align="right">11</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -727,7 +727,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/riakizo"><img src="https://avatars.githubusercontent.com/u/111291699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riakizo"><b>Riak Isaac</b></a><br><sub>&#64;riakizo · 33 followers</sub></td>
+<td><a href="https://github.com/riakizo"><img src="https://avatars.githubusercontent.com/u/111291699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riakizo"><b>Riak Isaac</b></a><br><sub>&#64;riakizo · 34 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -870,7 +870,7 @@
 - **Measured:** 155 of 373 discovered developers (218 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 16 of 47 in round 1.
+- **Location discovery:** term 19 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

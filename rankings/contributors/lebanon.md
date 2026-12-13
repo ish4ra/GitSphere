@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **107** | 22 Nov 2026 | <a href="../../data/contributors/LB.json">JSON</a> |
+| 🟡 Provisional | **107** | 23 Nov 2026 | <a href="../../data/contributors/LB.json">JSON</a> |
 
 </div>
 
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Ghamza-Jd"><img src="https://avatars.githubusercontent.com/u/26389705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghamza-Jd"><b>Hamza Jadid</b></a><br><sub>&#64;Ghamza-Jd · 58 followers</sub></td>
+<td><a href="https://github.com/Ghamza-Jd"><img src="https://avatars.githubusercontent.com/u/26389705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghamza-Jd"><b>Hamza Jadid</b></a><br><sub>&#64;Ghamza-Jd · 59 followers</sub></td>
 <td align="right"><b>342</b></td>
 <td align="right">275</td>
 <td align="right">50</td>
@@ -466,9 +466,9 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/Danyseifedine"><img src="https://avatars.githubusercontent.com/u/137558448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danyseifedine"><b>Dany Seifeddine</b></a><br><sub>&#64;Danyseifedine · 1,164 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">24</td>
+<td><a href="https://github.com/Danyseifedine"><img src="https://avatars.githubusercontent.com/u/137558448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danyseifedine"><b>Dany Seifeddine</b></a><br><sub>&#64;Danyseifedine · 1,163 followers</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">26</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

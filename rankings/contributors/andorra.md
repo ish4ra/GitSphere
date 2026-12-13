@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **124** | 22 Nov 2026 | <a href="../../data/contributors/AD.json">JSON</a> |
+| 🟡 Provisional | **124** | 23 Nov 2026 | <a href="../../data/contributors/AD.json">JSON</a> |
 
 </div>
 
@@ -53,11 +53,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/niwinz"><img src="https://avatars.githubusercontent.com/u/843689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niwinz"><b>Andrey Antukh</b></a><br><sub>&#64;niwinz · 894 followers</sub></td>
-<td align="right"><b>3,128</b></td>
-<td align="right">2,013</td>
+<td align="right"><b>3,225</b></td>
+<td align="right">2,080</td>
 <td align="right">563</td>
-<td align="right">189</td>
-<td align="right">357</td>
+<td align="right">187</td>
+<td align="right">390</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -304,7 +304,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/damarnez"><img src="https://avatars.githubusercontent.com/u/1387222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damarnez"><b>Dani Martin Jimenez</b></a><br><sub>&#64;damarnez · 106 followers</sub></td>
+<td><a href="https://github.com/damarnez"><img src="https://avatars.githubusercontent.com/u/1387222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damarnez"><b>Dani Martin Jimenez</b></a><br><sub>&#64;damarnez · 108 followers</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">95</td>
 <td align="right">8</td>
@@ -386,8 +386,8 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/psychedel"><img src="https://avatars.githubusercontent.com/u/13717891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/psychedel"><b>Anatol Myshkin</b></a><br><sub>&#64;psychedel · 14 followers</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">81</td>
+<td align="right"><b>105</b></td>
+<td align="right">83</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

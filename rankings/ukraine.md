@@ -108,15 +108,15 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/platformio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platformio/platformio-core"><b>platformio/platformio-core</b></a><br><sub>Your Gateway to Embedded Software Development Excellence :alien:</sub></td>
-<td align="right"><b>9,681</b></td>
-<td align="right">926</td>
+<td align="right"><b>9,686</b></td>
+<td align="right">927</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/vitalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitalik/django-ninja"><b>vitalik/django-ninja</b></a><br><sub>💨 Fast, Async-ready, Openapi, type hints based framework for building APIs</sub></td>
 <td align="right"><b>9,262</b></td>
-<td align="right">630</td>
+<td align="right">629</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/olton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olton/metroui"><b>olton/metroui</b></a><br><sub>A progressive front-end framework for creating high-performance responsive reactive web applications!</sub></td>
-<td align="right"><b>7,089</b></td>
+<td align="right"><b>7,090</b></td>
 <td align="right">1,910</td>
 <td>JavaScript</td>
 </tr>
@@ -164,8 +164,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/mishakorzik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishakorzik/AllHackingTools"><b>mishakorzik/AllHackingTools</b></a><br><sub>All-in-One Hacking Tools For Hackers! And more hacking tools! For termux.</sub></td>
-<td align="right"><b>6,654</b></td>
-<td align="right">1,073</td>
+<td align="right"><b>6,662</b></td>
+<td align="right">1,075</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2,144 stars; 150 attributed candidates are tracked.
-- 145 multi-repository owners are queued for expansion.
+- 139 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

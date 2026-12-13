@@ -444,8 +444,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/DustinBrett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DustinBrett/daedalOS"><b>DustinBrett/daedalOS</b></a><br><sub>Desktop environment in the browser</sub></td>
-<td align="right"><b>13,132</b></td>
-<td align="right">1,209</td>
+<td align="right"><b>13,133</b></td>
+<td align="right">1,210</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/chenyuntc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chenyuntc/pytorch-book"><b>chenyuntc/pytorch-book</b></a><br><sub>PyTorch tutorials and fun projects including neural talk, neural style, poem writing, anime generation (《深度学习框架PyTorch：…</sub></td>
 <td align="right"><b>12,849</b></td>
-<td align="right">3,697</td>
+<td align="right">3,695</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -480,7 +480,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/elebumm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elebumm/RedditVideoMakerBot"><b>elebumm/RedditVideoMakerBot</b></a><br><sub>Create Reddit Videos with just✨ one command ✨</sub></td>
 <td align="right"><b>12,574</b></td>
-<td align="right">2,852</td>
+<td align="right">2,853</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -500,8 +500,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/adambard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adambard/learnxinyminutes-docs"><b>adambard/learnxinyminutes-docs</b></a><br><sub>Code documentation written as code! How novel and totally my idea!</sub></td>
-<td align="right"><b>12,394</b></td>
-<td align="right">3,717</td>
+<td align="right"><b>12,395</b></td>
+<td align="right">3,719</td>
 <td>Markdown</td>
 </tr>
 <tr>
@@ -542,7 +542,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/developit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developit/mitt"><b>developit/mitt</b></a><br><sub>🥊 Tiny 200 byte functional event emitter / pubsub.</sub></td>
-<td align="right"><b>11,906</b></td>
+<td align="right"><b>11,907</b></td>
 <td align="right">496</td>
 <td>TypeScript</td>
 </tr>
@@ -556,7 +556,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/logaretm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/logaretm/vee-validate"><b>logaretm/vee-validate</b></a><br><sub>✅ Painless Vue forms</sub></td>
-<td align="right"><b>11,251</b></td>
+<td align="right"><b>11,250</b></td>
 <td align="right">1,296</td>
 <td>TypeScript</td>
 </tr>
@@ -570,7 +570,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/dgryski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgryski/go-perfbook"><b>dgryski/go-perfbook</b></a><br><sub>Thoughts on Go performance optimization</sub></td>
-<td align="right"><b>10,894</b></td>
+<td align="right"><b>10,895</b></td>
 <td align="right">597</td>
 <td>—</td>
 </tr>
@@ -675,7 +675,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/developit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developit/htm"><b>developit/htm</b></a><br><sub>Hyperscript Tagged Markup: JSX alternative using standard tagged templates, with compiler support.</sub></td>
-<td align="right"><b>9,049</b></td>
+<td align="right"><b>9,048</b></td>
 <td align="right">181</td>
 <td>JavaScript</td>
 </tr>
@@ -703,14 +703,14 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/lmcinnes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lmcinnes/umap"><b>lmcinnes/umap</b></a><br><sub>Uniform Manifold Approximation and Projection</sub></td>
-<td align="right"><b>8,352</b></td>
-<td align="right">904</td>
+<td align="right"><b>8,354</b></td>
+<td align="right">906</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/developit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developit/microbundle"><b>developit/microbundle</b></a><br><sub>📦 Zero-configuration bundler for tiny modules.</sub></td>
-<td align="right"><b>8,299</b></td>
+<td align="right"><b>8,294</b></td>
 <td align="right">360</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 8,188 stars; 150 attributed candidates are tracked.
-- 130 multi-repository owners are queued for expansion.
+- 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 102 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

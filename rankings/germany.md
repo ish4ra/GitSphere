@@ -598,7 +598,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/guipsamora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guipsamora/pandas_exercises"><b>guipsamora/pandas&#95;exercises</b></a><br><sub>Practice your pandas skills!</sub></td>
-<td align="right"><b>13,406</b></td>
+<td align="right"><b>13,407</b></td>
 <td align="right">9,080</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -661,8 +661,8 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/elkowar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elkowar/eww"><b>elkowar/eww</b></a><br><sub>ElKowars wacky widgets</sub></td>
-<td align="right"><b>12,793</b></td>
-<td align="right">543</td>
+<td align="right"><b>12,796</b></td>
+<td align="right">544</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -675,8 +675,8 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/FelixKratz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FelixKratz/SketchyBar"><b>FelixKratz/SketchyBar</b></a><br><sub>A highly customizable macOS status bar replacement</sub></td>
-<td align="right"><b>12,679</b></td>
-<td align="right">210</td>
+<td align="right"><b>12,681</b></td>
+<td align="right">209</td>
 <td>C</td>
 </tr>
 <tr>
@@ -696,21 +696,21 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/JStumpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JStumpp/awesome-android"><b>JStumpp/awesome-android</b></a><br><sub>A curated list of awesome Android packages and resources.</sub></td>
-<td align="right"><b>12,530</b></td>
+<td align="right"><b>12,534</b></td>
 <td align="right">1,811</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/orhun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orhun/git-cliff"><b>orhun/git-cliff</b></a><br><sub>A highly customizable Changelog Generator that follows Conventional Commit specifications ⛰️</sub></td>
-<td align="right"><b>12,471</b></td>
-<td align="right">359</td>
+<td align="right"><b>12,472</b></td>
+<td align="right">361</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/Vinzent03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vinzent03/obsidian-git"><b>Vinzent03/obsidian-git</b></a><br><sub>Integrate Git version control with automatic commit-and-sync and other advanced features in Obsidian.md</sub></td>
-<td align="right"><b>12,406</b></td>
+<td align="right"><b>12,409</b></td>
 <td align="right">687</td>
 <td>TypeScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 12,306 stars; 150 attributed candidates are tracked.
-- 121 multi-repository owners are queued for expansion.
+- 114 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 137 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

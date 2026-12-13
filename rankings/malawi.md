@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/MW.json">JSON</a> |
 
-> **Not yet re-verified.** 40 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 28 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -165,7 +165,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/RedsonNgwira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedsonNgwira/sonder"><b>RedsonNgwira/sonder</b></a></td>
+<td><img src="https://github.com/RedsonNgwira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedsonNgwira/sonder"><b>RedsonNgwira/sonder</b></a><br><sub>Self-hosted social simulation engine. Describe a scene. AI agents with real personalities spawn inside it and start liv…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -200,7 +200,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/melodykellys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melodykellys/melodykellys"><b>melodykellys/melodykellys</b></a></td>
+<td><img src="https://github.com/melodykellys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melodykellys/melodykellys"><b>melodykellys/melodykellys</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>—</td>
@@ -214,28 +214,28 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/GiftXXVI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GiftXXVI/Introductory-Resources"><b>GiftXXVI/Introductory-Resources</b></a></td>
+<td><img src="https://github.com/GiftXXVI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GiftXXVI/Introductory-Resources"><b>GiftXXVI/Introductory-Resources</b></a><br><sub>For those who seek an introduction to Python and SQL for Web Development</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/Forgata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Forgata/voiceprint"><b>Forgata/voiceprint</b></a><br><sub>Real-Time voice activity detection and speaker verification. The simplified voice recognition</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/flashton2003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flashton2003/parse_kraken2_report"><b>flashton2003/parse&#95;kraken2&#95;report</b></a><br><sub>Taxonomically informed parsing of kraken2 report output.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">30</td>
-<td><img src="https://github.com/inno-waluza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inno-waluza/OllamaChat"><b>inno-waluza/OllamaChat</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">31</td>
-<td><img src="https://github.com/stanulilic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stanulilic/markdown-editor"><b>stanulilic/markdown-editor</b></a></td>
+<td><img src="https://github.com/stanulilic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stanulilic/markdown-editor"><b>stanulilic/markdown-editor</b></a><br><sub>A markdown editor made with React.js https://stanulilic.github.io/markdown-editor</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
@@ -252,7 +252,7 @@
 <td><img src="https://github.com/TgkCapture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TgkCapture/RepoMaster"><b>TgkCapture/RepoMaster</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -270,16 +270,16 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/Forgata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Forgata/voiceprint"><b>Forgata/voiceprint</b></a></td>
+<td><img src="https://github.com/nbolok-code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nbolok-code/Python-Backend-Api"><b>nbolok-code/Python-Backend-Api</b></a><br><sub>A minimal, single-file FastAPI backend with complete CRUD operations. Perfect for prototypes, demos, and learning.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
-<td>TypeScript</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/nbolok-code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nbolok-code/Python-Backend-Api"><b>nbolok-code/Python-Backend-Api</b></a></td>
+<td><img src="https://github.com/inno-waluza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inno-waluza/OllamaChat"><b>inno-waluza/OllamaChat</b></a><br><sub>OllamaChat: A user-friendly GUI to interact with llama2 and llama2-uncensored AI models. Host them locally with Python…</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">2</td>
+<td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/Cod3ddy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cod3ddy/sanja"><b>Cod3ddy/sanja</b></a></td>
+<td><img src="https://github.com/Cod3ddy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cod3ddy/sanja"><b>Cod3ddy/sanja</b></a><br><sub>Sanja - A light weight Go package for formatting and normalizing international phone numbers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
@@ -312,14 +312,14 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/VincentBanda010.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VincentBanda010/Giants-construction-company"><b>VincentBanda010/Giants-construction-company</b></a></td>
+<td><img src="https://github.com/VincentBanda010.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VincentBanda010/Giants-construction-company"><b>VincentBanda010/Giants-construction-company</b></a><br><sub>Giants web project</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/zikani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zikani/simple_antivirus"><b>zikani/simple&#95;antivirus</b></a></td>
+<td><img src="https://github.com/zikani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zikani/simple_antivirus"><b>zikani/simple&#95;antivirus</b></a><br><sub>Modern Python desktop antivirus and threat monitoring suite with real-time protection and malware analytics.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 40 entries were carried over from the previous dataset and are pending revalidation.
+- 28 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

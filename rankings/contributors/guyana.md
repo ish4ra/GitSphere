@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **82** | 22 Nov 2026 | <a href="../../data/contributors/GY.json">JSON</a> |
+| 🟡 Provisional | **82** | 23 Nov 2026 | <a href="../../data/contributors/GY.json">JSON</a> |
 
 </div>
 
@@ -98,10 +98,10 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/codedbychavez"><img src="https://avatars.githubusercontent.com/u/74829200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codedbychavez"><b>Chavez Harris</b></a><br><sub>&#64;codedbychavez · 36 followers</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">186</td>
+<td align="right"><b>245</b></td>
+<td align="right">193</td>
 <td align="right">48</td>
-<td align="right">2</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/pt-of-forsaken"><img src="https://avatars.githubusercontent.com/u/230443973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pt-of-forsaken"><b>(=^&#95;^=)</b></a><br><sub>&#64;pt-of-forsaken · 115 followers</sub></td>
+<td><a href="https://github.com/pt-of-forsaken"><img src="https://avatars.githubusercontent.com/u/230443973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pt-of-forsaken"><b>(=^&#95;^=)</b></a><br><sub>&#64;pt-of-forsaken · 123 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">99</td>
 <td align="right">0</td>
@@ -169,7 +169,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Knucklesfangirl"><img src="https://avatars.githubusercontent.com/u/195807884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Knucklesfangirl"><b>𝘚𝘵𝘳𝘢𝘸𝘣𝘦𝘳𝘳𝘺 𝘔𝘦𝘵𝘢𝘭 (𐰁.ᐟ)</b></a><br><sub>&#64;Knucklesfangirl · 124 followers</sub></td>
+<td><a href="https://github.com/Knucklesfangirl"><img src="https://avatars.githubusercontent.com/u/195807884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Knucklesfangirl"><b>𝘚𝘵𝘳𝘢𝘸𝘣𝘦𝘳𝘳𝘺 𝘔𝘦𝘵𝘢𝘭 (𐰁.ᐟ)</b></a><br><sub>&#64;Knucklesfangirl · 125 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">79</td>
 <td align="right">0</td>

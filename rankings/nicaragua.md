@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/NI.json">JSON</a> |
 
-> **Not yet re-verified.** 29 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 12 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -291,17 +291,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/MintFerret.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MintFerret/pulp-offline"><b>MintFerret/pulp-offline</b></a></td>
+<td><img src="https://github.com/MintFerret.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MintFerret/pulp-offline"><b>MintFerret/pulp-offline</b></a><br><sub>An web editor for projects made with Pulp for offline use</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/donmanueldev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donmanueldev/ninja.nvim"><b>donmanueldev/ninja.nvim</b></a></td>
+<td><img src="https://github.com/donmanueldev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donmanueldev/ninja.nvim"><b>donmanueldev/ninja.nvim</b></a><br><sub>:rocket:</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
-<td>Vim Script</td>
+<td>Lua</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -326,21 +326,21 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/nadirss14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadirss14/url-repo"><b>nadirss14/url-repo</b></a></td>
+<td><img src="https://github.com/nadirss14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadirss14/url-repo"><b>nadirss14/url-repo</b></a><br><sub>Lista diferentes URLs de sitios que nos ayudan en el desarrollo</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/marcosjom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcosjom/lib-nixtla-audio"><b>marcosjom/lib-nixtla-audio</b></a></td>
+<td><img src="https://github.com/marcosjom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcosjom/lib-nixtla-audio"><b>marcosjom/lib-nixtla-audio</b></a><br><sub>C library for AVFAudio, OpenAL and OpenSL abstraction. Play and capture audio on iOS, Android, BB10, Windows, Linux, Ma…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/DavidGDA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidGDA/code-fu-readme-badge"><b>DavidGDA/code-fu-readme-badge</b></a></td>
+<td><img src="https://github.com/DavidGDA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidGDA/code-fu-readme-badge"><b>DavidGDA/code-fu-readme-badge</b></a><br><sub>Aplicación que crea insignias personalizadas para el staff de Code-Fu</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
@@ -354,7 +354,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/eveevans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eveevans/simple_credomatic_paycon"><b>eveevans/simple&#95;credomatic&#95;paycon</b></a></td>
+<td><img src="https://github.com/eveevans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eveevans/simple_credomatic_paycon"><b>eveevans/simple&#95;credomatic&#95;paycon</b></a><br><sub>Ruby Gem wrapper for Credomatic Paycon</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Ruby</td>
@@ -382,77 +382,77 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/Magik23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Magik23/NotF11"><b>Magik23/NotF11</b></a><br><sub>Any browser tab, toolbar-free. Turn it into a clean, resizable window.</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/staFF6773.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staFF6773/TeachingFeeling_v4.0.6"><b>staFF6773/TeachingFeeling&#95;v4.0.6</b></a><br><sub>Repository to manage the versions of my English translation of TeachingFeeling v4.0.6</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
-<td><img src="https://github.com/jlmatus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jlmatus/Xamarin-Forms-HealthKit-steps"><b>jlmatus/Xamarin-Forms-HealthKit-steps</b></a></td>
+<td align="right">54</td>
+<td><img src="https://github.com/jlmatus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jlmatus/Xamarin-Forms-HealthKit-steps"><b>jlmatus/Xamarin-Forms-HealthKit-steps</b></a><br><sub>Xamarin Forms mini example to read steps from Health Kit.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Engveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Engveloper/MRP-System-Production-III"><b>Engveloper/MRP-System-Production-III</b></a><br><sub>Material requirements planning System made with C# using WPF .NetCore. Production III Project UNI 2021</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/rjamador.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rjamador/GymCheck"><b>rjamador/GymCheck</b></a><br><sub>Aquí se viene la mejor aplicación de móviles producida por Allan Silva, Marcelo Rivera y Roberto Amador.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
+<td><img src="https://github.com/davidquintr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidquintr/portfolio"><b>davidquintr/portfolio</b></a> <sub>archived</sub><br><sub>A new portfolio as main.</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/DavidSantana872.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidSantana872/PETG_Filament_Extruder_Using_Plastic_Bottles"><b>DavidSantana872/PETG&#95;Filament&#95;Extruder&#95;Using&#95;Plastic&#95;Bottles</b></a><br><sub>This repository describes a project involving the creation of a PETG filament extruder using recycled plastic bottles.…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><img src="https://github.com/JohnHernCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnHernCode/tnw-responsive-web"><b>JohnHernCode/tnw-responsive-web</b></a><br><sub>A clone of The Next Web for Microverse using Flexbox and Grid CSS and HTML5.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><img src="https://github.com/Luis-Palacios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Luis-Palacios/django-project-template"><b>Luis-Palacios/django-project-template</b></a><br><sub>A django base project template including bower and gulp initial configurations</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
-<td><img src="https://github.com/davidquintr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidquintr/portfolio"><b>davidquintr/portfolio</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/Magik23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Magik23/NotF11"><b>Magik23/NotF11</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">61</td>
-<td><img src="https://github.com/joseNic23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joseNic23/Practicas_Unicam"><b>joseNic23/Practicas&#95;Unicam</b></a></td>
+<td><img src="https://github.com/joseNic23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joseNic23/Practicas_Unicam"><b>joseNic23/Practicas&#95;Unicam</b></a><br><sub>En este repositorio voy a subir archivos de python</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/NT5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NT5/Sinusbot-Scripts"><b>NT5/Sinusbot-Scripts</b></a></td>
+<td><img src="https://github.com/NT5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NT5/Sinusbot-Scripts"><b>NT5/Sinusbot-Scripts</b></a><br><sub>Script bundle for SinusBot, contains Youtube Search, Lyrics, LastFM Scrobbling and Osu! player statistics.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
@@ -473,101 +473,101 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/KICKFURY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KICKFURY/KICKFURY"><b>KICKFURY/KICKFURY</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/neydroid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neydroid/sphinx-passwords"><b>neydroid/sphinx-passwords</b></a></td>
+<td><img src="https://github.com/neydroid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neydroid/sphinx-passwords"><b>neydroid/sphinx-passwords</b></a><br><sub>A command line, random password/key generator implemented with Rust</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Allymora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allymora/Red_neuronal_convolucional"><b>Allymora/Red&#95;neuronal&#95;convolucional</b></a><br><sub>Red Neuronal convolucional entrenada con un set de datos que reconoce y clasifica objetos plásticos y de cartón</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/AlvisonHunterArnuero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlvisonHunterArnuero/EinstiegPythonProgrammierung-"><b>AlvisonHunterArnuero/EinstiegPythonProgrammierung-</b></a><br><sub>Mein einstieg mit die erstaunliches Python programmierung</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/arbh89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arbh89/DropDownListChosen"><b>arbh89/DropDownListChosen</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">70</td>
-<td><img src="https://github.com/hbodan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hbodan/Primera-guia-ejercicios-cpp"><b>hbodan/Primera-guia-ejercicios-cpp</b></a></td>
+<td align="right">69</td>
+<td><img src="https://github.com/hbodan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hbodan/Primera-guia-ejercicios-cpp"><b>hbodan/Primera-guia-ejercicios-cpp</b></a><br><sub>Este repositorio contiene la Guía de 12 ejercicios de C/C++ (Universidad Americana)</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/pacisauctor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pacisauctor/geojson-nicaragua"><b>pacisauctor/geojson-nicaragua</b></a></td>
+<td align="right">70</td>
+<td><img src="https://github.com/pacisauctor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pacisauctor/geojson-nicaragua"><b>pacisauctor/geojson-nicaragua</b></a><br><sub>Los GeoJSON de todos los departamentos de Nicaragua</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/Web50xni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Web50xni/Grupo-D-Web50x.ni-Y25C1"><b>Web50xni/Grupo-D-Web50x.ni-Y25C1</b></a></td>
+<td align="right">71</td>
+<td><img src="https://github.com/Web50xni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Web50xni/Grupo-D-Web50x.ni-Y25C1"><b>Web50xni/Grupo-D-Web50x.ni-Y25C1</b></a><br><sub>Repositorio para todos los ejemplos del Grupo D de Web50x.ni del ciclo Y25C1.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/jdanieln.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jdanieln/unhsjm-plantilla-proyecto-grado"><b>jdanieln/unhsjm-plantilla-proyecto-grado</b></a><br><sub>Repositorio base para la gestión de código y documentación automatizada (LaTeX) de las Formas de Culminación de Estudio…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/chrux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrux/gitlab-bitbutcket-cicd"><b>chrux/gitlab-bitbutcket-cicd</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Engel-167.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Engel-167/Opengl-virtual-tour-with-Raylib"><b>Engel-167/Opengl-virtual-tour-with-Raylib</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/mdelaossa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdelaossa/fitbot"><b>mdelaossa/fitbot</b></a><br><sub>IRC bot with fitness-related modules based on the Cinch ruby framework</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/omenocal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omenocal/TelegramJovoHelloWorld"><b>omenocal/TelegramJovoHelloWorld</b></a><br><sub>Sample Template to create Telegram bots with the Jovo Framework.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/dnnyhr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dnnyhr/Piko-Aplicacion-para-el-aprendizaje-de-idiomas-"><b>dnnyhr/Piko-Aplicacion-para-el-aprendizaje-de-idiomas-</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/KICKFURY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KICKFURY/KICKFURY"><b>KICKFURY/KICKFURY</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
-- 29 entries were carried over from the previous dataset and are pending revalidation.
+- 12 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

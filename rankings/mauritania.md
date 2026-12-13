@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MR.json">JSON</a> |
 
-> **Not yet re-verified.** 92 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 86 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -81,24 +81,24 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/SmellyArmure.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmellyArmure/pandas_exercices_guipsamora"><b>SmellyArmure/pandas&#95;exercices&#95;guipsamora</b></a></td>
-<td align="right"><b>9</b></td>
+<td><img src="https://github.com/LhacenMed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LhacenMed/Sona"><b>LhacenMed/Sona</b></a><br><sub>Offline music player for Android. Fast library, playlists, synced lyrics and a full player with colours from your album…</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">1</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/SmellyArmure.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmellyArmure/pandas_exercices_guipsamora"><b>SmellyArmure/pandas&#95;exercices&#95;guipsamora</b></a><br><sub>Pandas exercices in 11 notebooks by Guipsamora</sub></td>
+<td align="right"><b>10</b></td>
 <td align="right">6</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">10</td>
-<td><img src="https://github.com/babasahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/babasahi/MarocPC"><b>babasahi/MarocPC</b></a></td>
+<td align="right">11</td>
+<td><img src="https://github.com/babasahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/babasahi/MarocPC"><b>babasahi/MarocPC</b></a><br><sub>E-Commerce website for computer store, built using HTML, CSS, JavaScript and PHP</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><img src="https://github.com/LhacenMed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LhacenMed/Sona"><b>LhacenMed/Sona</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -109,9 +109,9 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/Mauritania-Programmers-Community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mauritania-Programmers-Community/demo-repository"><b>Mauritania-Programmers-Community/demo-repository</b></a></td>
+<td><img src="https://github.com/Mauritania-Programmers-Community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mauritania-Programmers-Community/demo-repository"><b>Mauritania-Programmers-Community/demo-repository</b></a><br><sub>A code repository designed to show the best GitHub has to offer.</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">13</td>
+<td align="right">15</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 92 entries were carried over from the previous dataset and are pending revalidation.
+- 86 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

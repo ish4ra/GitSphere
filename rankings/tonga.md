@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **45** | 11 Dec 2026 | <a href="../data/TO.json">JSON</a> |
 
-> **Not yet re-verified.** 42 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 40 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -46,14 +46,14 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/12john123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/12john123/Deep-generative-adversarial-reinforcement-learning-for-semi-supervised-segmentation-in-medical-image"><b>12john123/Deep-generative-adversarial-reinforcement-learning-for-semi-supervised-segmentation-in-medical-image</b></a></td>
+<td><img src="https://github.com/12john123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/12john123/Deep-generative-adversarial-reinforcement-learning-for-semi-supervised-segmentation-in-medical-image"><b>12john123/Deep-generative-adversarial-reinforcement-learning-for-semi-supervised-segmentation-in-medical-image</b></a><br><sub>Deep generative adversarial reinforcement learning for semi-supervised segmentation in medical image</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspay-monitor"><b>Tonspay/Tonspay-monitor</b></a></td>
+<td><img src="https://github.com/Tonspay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tonspay/Tonspay-monitor"><b>Tonspay/Tonspay-monitor</b></a><br><sub>The transaction monitor system of tonspay</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
@@ -347,9 +347,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 45 attributed candidates are tracked.
-- 42 entries were carried over from the previous dataset and are pending revalidation.
+- 40 entries were carried over from the previous dataset and are pending revalidation.
 - 70 multi-repository owners are queued for expansion.
-- **Location discovery:** term 19 of 29 in round 1.
+- **Location discovery:** term 22 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

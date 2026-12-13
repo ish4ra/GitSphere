@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/GU.json">JSON</a> |
 
-> **Not yet re-verified.** 99 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 97 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -32,14 +32,14 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><img src="https://github.com/Disav0wed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Disav0wed/BuildVariantMapsDemo"><b>Disav0wed/BuildVariantMapsDemo</b></a></td>
+<td><img src="https://github.com/Disav0wed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Disav0wed/BuildVariantMapsDemo"><b>Disav0wed/BuildVariantMapsDemo</b></a><br><sub>Implementation of Huawei &amp; Google Maps on single codebase by using build variants.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><img src="https://github.com/jasonsalas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasonsalas/TrendingTimeForAndroidWear"><b>jasonsalas/TrendingTimeForAndroidWear</b></a></td>
+<td><img src="https://github.com/jasonsalas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasonsalas/TrendingTimeForAndroidWear"><b>jasonsalas/TrendingTimeForAndroidWear</b></a><br><sub>An Android Wear watch face displaying the latest Twitter trending topics - right on your wrist!</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td>Java</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 102 attributed candidates are tracked.
-- 99 entries were carried over from the previous dataset and are pending revalidation.
+- 97 entries were carried over from the previous dataset and are pending revalidation.
 - 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 22 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

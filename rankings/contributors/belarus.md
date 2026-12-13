@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **92** | 22 Nov 2026 | <a href="../../data/contributors/BY.json">JSON</a> |
+| 🟡 Provisional | **92** | 23 Nov 2026 | <a href="../../data/contributors/BY.json">JSON</a> |
 
 </div>
 
@@ -34,6 +34,15 @@
 </tr>
 <tr>
 <td align="right">2</td>
+<td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar · 1,796 followers</sub></td>
+<td align="right"><b>3,645</b></td>
+<td align="right">3,541</td>
+<td align="right">70</td>
+<td align="right">10</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">3</td>
 <td><a href="https://github.com/kirich1409"><img src="https://avatars.githubusercontent.com/u/2403657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirich1409"><b>Kirill Rozov</b></a><br><sub>&#64;kirich1409 · 479 followers</sub></td>
 <td align="right"><b>3,346</b></td>
 <td align="right">1,618</td>
@@ -42,7 +51,7 @@
 <td align="right">828</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">4</td>
 <td><a href="https://github.com/ermig1979"><img src="https://avatars.githubusercontent.com/u/11633100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ermig1979"><b>Ihar Yermalayeu</b></a><br><sub>&#64;ermig1979 · 256 followers</sub></td>
 <td align="right"><b>3,140</b></td>
 <td align="right">2,221</td>
@@ -51,22 +60,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/Nice3point"><img src="https://avatars.githubusercontent.com/u/20504884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nice3point"><b>Roman</b></a><br><sub>&#64;Nice3point · 654 followers</sub></td>
 <td align="right"><b>2,475</b></td>
 <td align="right">1,623</td>
 <td align="right">798</td>
 <td align="right">3</td>
 <td align="right">46</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar · 1,795 followers</sub></td>
-<td align="right"><b>2,342</b></td>
-<td align="right">2,244</td>
-<td align="right">65</td>
-<td align="right">10</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -251,8 +251,8 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/YauhenKavalchuk"><img src="https://avatars.githubusercontent.com/u/13219936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YauhenKavalchuk"><b>Yauhen Kavalchuk</b></a><br><sub>&#64;YauhenKavalchuk · 1,931 followers</sub></td>
-<td align="right"><b>249</b></td>
-<td align="right">248</td>
+<td align="right"><b>250</b></td>
+<td align="right">249</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -858,7 +858,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 188 of 650 discovered developers (462 awaiting measurement).
+- **Measured:** 188 of 651 discovered developers (463 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 159 in round 1.

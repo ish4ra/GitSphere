@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Joshk21758"><img src="https://avatars.githubusercontent.com/u/147214909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joshk21758"><b>Mwansa kunda</b></a><br><sub>&#64;Joshk21758</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">11</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElijahMwambazi"><b>Elijahhhh</b></a><br><sub>&#64;ElijahMwambazi</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>125</b></td>
 <td align="right">26</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Mutalenic"><img src="https://avatars.githubusercontent.com/u/19844175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mutalenic"><b>Nicholas Mutale</b></a><br><sub>&#64;Mutalenic</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">84</td>
 <td><sub>Livingstone, Zambia</sub></td>
 </tr>
@@ -387,17 +387,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/kondwani0099"><img src="https://avatars.githubusercontent.com/u/101860589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kondwani0099"><b>Kondwani Nyirenda</b></a><br><sub>&#64;kondwani0099</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">104</td>
+<td><sub>Lusaka Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/daryllukas"><img src="https://avatars.githubusercontent.com/u/1014489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daryllukas"><b>Daryl Lukas</b></a><br><sub>&#64;daryllukas</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">39</td>
 <td><sub>Lusaka, Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/kondwani0099"><img src="https://avatars.githubusercontent.com/u/101860589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kondwani0099"><b>Kondwani Nyirenda</b></a><br><sub>&#64;kondwani0099</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">104</td>
-<td><sub>Lusaka Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

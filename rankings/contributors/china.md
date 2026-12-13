@@ -18,19 +18,19 @@
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>22 Nov 2025</b> to <b>22 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/felixonmars"><img src="https://avatars.githubusercontent.com/u/1006477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixonmars"><b>Felix Yan</b></a><br><sub>&#64;felixonmars · 3,418 followers</sub></td>
-<td align="right"><b>222,739</b></td>
-<td align="right">221,128</td>
-<td align="right">1,518</td>
-<td align="right">5</td>
-<td align="right">15</td>
+<td><a href="https://github.com/felixonmars"><img src="https://avatars.githubusercontent.com/u/1006477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixonmars"><b>Felix Yan</b></a><br><sub>&#64;felixonmars · 3,421 followers</sub></td>
+<td align="right"><b>231,618</b></td>
+<td align="right">229,894</td>
+<td align="right">1,634</td>
+<td align="right">4</td>
+<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,165 followers</sub></td>
+<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,166 followers</sub></td>
 <td align="right"><b>7,264</b></td>
 <td align="right">5,462</td>
 <td align="right">1,301</td>
@@ -295,7 +295,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/yuanjie-ai"><img src="https://avatars.githubusercontent.com/u/20265321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuanjie-ai"><b>Betterme</b></a><br><sub>&#64;yuanjie-ai · 125 followers</sub></td>
+<td><a href="https://github.com/yuanjie-ai"><img src="https://avatars.githubusercontent.com/u/20265321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuanjie-ai"><b>Betterme</b></a><br><sub>&#64;yuanjie-ai · 126 followers</sub></td>
 <td align="right"><b>1,761</b></td>
 <td align="right">1,722</td>
 <td align="right">8</td>
@@ -448,9 +448,9 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/wanghaisheng"><img src="https://avatars.githubusercontent.com/u/2363295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wanghaisheng"><b>HysonBerg?</b></a><br><sub>&#64;wanghaisheng · 739 followers</sub></td>
-<td align="right"><b>744</b></td>
-<td align="right">646</td>
+<td><a href="https://github.com/wanghaisheng"><img src="https://avatars.githubusercontent.com/u/2363295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wanghaisheng"><b>HysonBerg?</b></a><br><sub>&#64;wanghaisheng · 740 followers</sub></td>
+<td align="right"><b>740</b></td>
+<td align="right">642</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">8</td>
@@ -511,7 +511,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/hondrytravis"><img src="https://avatars.githubusercontent.com/u/24218012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hondrytravis"><b>travis</b></a><br><sub>&#64;hondrytravis · 127 followers</sub></td>
+<td><a href="https://github.com/hondrytravis"><img src="https://avatars.githubusercontent.com/u/24218012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hondrytravis"><b>travis</b></a><br><sub>&#64;hondrytravis · 126 followers</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">335</td>
 <td align="right">0</td>
@@ -538,7 +538,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/wuwx"><img src="https://avatars.githubusercontent.com/u/4401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wuwx"><b>Wu Weixin</b></a><br><sub>&#64;wuwx · 131 followers</sub></td>
+<td><a href="https://github.com/wuwx"><img src="https://avatars.githubusercontent.com/u/4401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wuwx"><b>Wu Weixin</b></a><br><sub>&#64;wuwx · 130 followers</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">281</td>
 <td align="right">9</td>
@@ -682,7 +682,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/i5ting"><img src="https://avatars.githubusercontent.com/u/3118295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i5ting"><b>狼叔</b></a><br><sub>&#64;i5ting · 9,204 followers</sub></td>
+<td><a href="https://github.com/i5ting"><img src="https://avatars.githubusercontent.com/u/3118295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i5ting"><b>狼叔</b></a><br><sub>&#64;i5ting · 9,207 followers</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">145</td>
 <td align="right">0</td>
@@ -1357,7 +1357,7 @@
 </tr>
 <tr>
 <td align="right">149</td>
-<td><a href="https://github.com/xiamuguizhi"><img src="https://avatars.githubusercontent.com/u/19650297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiamuguizhi"><b>夏目贵志</b></a><br><sub>&#64;xiamuguizhi · 130 followers</sub></td>
+<td><a href="https://github.com/xiamuguizhi"><img src="https://avatars.githubusercontent.com/u/19650297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiamuguizhi"><b>夏目贵志</b></a><br><sub>&#64;xiamuguizhi · 129 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -1443,7 +1443,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 2,165 discovered developers (1,980 awaiting measurement).
+- **Measured:** 185 of 2,166 discovered developers (1,981 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 195 in round 1.

@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/Abdenasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdenasser/neohtop"><b>Abdenasser/neohtop</b></a><br><sub>💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri &amp; Svelte)</sub></td>
-<td align="right"><b>9,624</b></td>
+<td align="right"><b>9,628</b></td>
 <td align="right">324</td>
 <td>Svelte</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 210 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

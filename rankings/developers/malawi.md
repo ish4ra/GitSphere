@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/nbolok-code"><img src="https://avatars.githubusercontent.com/u/251292855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbolok-code"><b>Nathan Bolokonya</b></a><br><sub>&#64;nbolok-code</sub></td>
-<td align="right"><b>223</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">10</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/amusukwa"><img src="https://avatars.githubusercontent.com/u/30260269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amusukwa"><b>Alice</b></a><br><sub>&#64;amusukwa</sub></td>
 <td align="right"><b>122</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
@@ -310,24 +310,24 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/zikani"><img src="https://avatars.githubusercontent.com/u/46520540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zikani"><b>Zikani singini</b></a><br><sub>&#64;zikani</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">20</td>
+<td><sub>Malawi, Mzuzu</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/tsotsi116"><img src="https://avatars.githubusercontent.com/u/6791464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsotsi116"><b>Joshua Khondowe</b></a><br><sub>&#64;tsotsi116</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">24</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Nyamso"><img src="https://avatars.githubusercontent.com/u/105172957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nyamso"><b>Rehema Msosa</b></a><br><sub>&#64;Nyamso</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">24</td>
 <td><sub>Blantyre. Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/zikani"><img src="https://avatars.githubusercontent.com/u/46520540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zikani"><b>Zikani singini</b></a><br><sub>&#64;zikani</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">20</td>
-<td><sub>Malawi, Mzuzu</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/inno-waluza"><img src="https://avatars.githubusercontent.com/u/86979309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inno-waluza"><b>Innocent Waluza</b></a><br><sub>&#64;inno-waluza</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>66</b></td>
 <td align="right">8</td>
 <td><sub>Blantrye, Malawi</sub></td>
 </tr>

@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/tomasklaen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasklaen/uosc"><b>tomasklaen/uosc</b></a><br><sub>Feature-rich minimalist proximity-based UI for MPV player.</sub></td>
-<td align="right"><b>3,564</b></td>
+<td align="right"><b>3,565</b></td>
 <td align="right">120</td>
 <td>Lua</td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/NightMean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NightMean/OlliteRT"><b>NightMean/OlliteRT</b></a><br><sub>Turn your Android phone into an OpenAI-compatible LLM inference server - Fully local, private and Open Source</sub></td>
-<td align="right"><b>677</b></td>
+<td align="right"><b>679</b></td>
 <td align="right">106</td>
 <td>Kotlin</td>
 </tr>
@@ -389,7 +389,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/scholtzm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scholtzm/awesome-steam"><b>scholtzm/awesome-steam</b></a><br><sub>😎 A curated list of packages and resources regarding Steam development</sub></td>
 <td align="right"><b>576</b></td>
-<td align="right">56</td>
+<td align="right">55</td>
 <td>—</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 349 stars; 150 attributed candidates are tracked.
-- 150 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

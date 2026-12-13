@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/AO.json">JSON</a> |
 
-> **Not yet re-verified.** 70 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 54 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -235,21 +235,21 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/YuriDomingos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YuriDomingos/Projecto-Comercio-Eletronico"><b>YuriDomingos/Projecto-Comercio-Eletronico</b></a></td>
+<td align="right"><b>12</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/luteroelavoco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luteroelavoco/rocketfy"><b>luteroelavoco/rocketfy</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
-<td><img src="https://github.com/YuriDomingos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YuriDomingos/Projecto-Comercio-Eletronico"><b>YuriDomingos/Projecto-Comercio-Eletronico</b></a></td>
-<td align="right"><b>11</b></td>
-<td align="right">2</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">33</td>
-<td><img src="https://github.com/JoseCage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoseCage/free-internet-places-angola"><b>JoseCage/free-internet-places-angola</b></a></td>
+<td><img src="https://github.com/JoseCage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoseCage/free-internet-places-angola"><b>JoseCage/free-internet-places-angola</b></a><br><sub>The list with all places with free internet access in Angola</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
@@ -270,14 +270,14 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/EufranioDiogo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EufranioDiogo/Download-Organizer"><b>EufranioDiogo/Download-Organizer</b></a></td>
+<td><img src="https://github.com/EufranioDiogo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EufranioDiogo/Download-Organizer"><b>EufranioDiogo/Download-Organizer</b></a><br><sub>Download Organizer organize the files that arrives at your downloads folders to the right places where they need stay.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/tavaresevaristo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavaresevaristo/react-auto-form"><b>tavaresevaristo/react-auto-form</b></a></td>
+<td><img src="https://github.com/tavaresevaristo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavaresevaristo/react-auto-form"><b>tavaresevaristo/react-auto-form</b></a><br><sub>in this project, using react.js and typeScript, I developed a form. for this I used the react-hook-form libraries and f…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -291,35 +291,35 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/Orlandoj77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orlandoj77/Portifolio--Clone-"><b>Orlandoj77/Portifolio--Clone-</b></a></td>
+<td><img src="https://github.com/Orlandoj77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orlandoj77/Portifolio--Clone-"><b>Orlandoj77/Portifolio--Clone-</b></a><br><sub>Criando Portefólio com js html css</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/efeeseao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/efeeseao/netlix-react-clone"><b>efeeseao/netlix-react-clone</b></a></td>
+<td><img src="https://github.com/efeeseao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/efeeseao/netlix-react-clone"><b>efeeseao/netlix-react-clone</b></a><br><sub>Clone da plataforma de Streaming Netflix</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/jsilva23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsilva23/password-generator-app"><b>jsilva23/password-generator-app</b></a></td>
+<td><img src="https://github.com/jsilva23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsilva23/password-generator-app"><b>jsilva23/password-generator-app</b></a><br><sub>Online tool to generate secure random passwords</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/westjoao12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/westjoao12/Gerenciador_QRCode"><b>westjoao12/Gerenciador&#95;QRCode</b></a></td>
+<td><img src="https://github.com/westjoao12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/westjoao12/Gerenciador_QRCode"><b>westjoao12/Gerenciador&#95;QRCode</b></a><br><sub>💫Create and scan your QR code. Made with C#, WinForms + Bunifu UI</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/delfinasilva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/delfinasilva/qr-code"><b>delfinasilva/qr-code</b></a></td>
+<td><img src="https://github.com/delfinasilva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/delfinasilva/qr-code"><b>delfinasilva/qr-code</b></a><br><sub>Primeiro desafio do Projecto Frontend Mentor</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>HTML</td>
@@ -333,7 +333,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/overlineink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/overlineink/WorldTradeCenter"><b>overlineink/WorldTradeCenter</b></a></td>
+<td><img src="https://github.com/overlineink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/overlineink/WorldTradeCenter"><b>overlineink/WorldTradeCenter</b></a><br><sub>An &#64;nrwl 🦄🌊 workspace to show Typescript capabilities for two sides, both frontend as backend using &#64;nestjs 😻 and &#64;a…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 149 attributed candidates are tracked.
-- 70 entries were carried over from the previous dataset and are pending revalidation.
+- 54 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

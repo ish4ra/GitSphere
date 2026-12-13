@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **133** | 22 Nov 2026 | <a href="../../data/contributors/UA.json">JSON</a> |
+| 🟡 Provisional | **133** | 23 Nov 2026 | <a href="../../data/contributors/UA.json">JSON</a> |
 
 </div>
 
@@ -727,11 +727,11 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/ivankravets"><img src="https://avatars.githubusercontent.com/u/1760209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivankravets"><b>Ivan Kravets</b></a><br><sub>&#64;ivankravets · 824 followers</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">190</td>
-<td align="right">2</td>
-<td align="right">0</td>
+<td><a href="https://github.com/ivankravets"><img src="https://avatars.githubusercontent.com/u/1760209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivankravets"><b>Ivan Kravets</b></a><br><sub>&#64;ivankravets · 827 followers</sub></td>
+<td align="right"><b>201</b></td>
+<td align="right">191</td>
+<td align="right">4</td>
+<td align="right">1</td>
 <td align="right">4</td>
 </tr>
 <tr>
@@ -817,7 +817,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/RusinovAnton"><img src="https://avatars.githubusercontent.com/u/13165540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RusinovAnton"><b>Anton Rusinov</b></a><br><sub>&#64;RusinovAnton · 122 followers</sub></td>
+<td><a href="https://github.com/RusinovAnton"><img src="https://avatars.githubusercontent.com/u/13165540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RusinovAnton"><b>Anton Rusinov</b></a><br><sub>&#64;RusinovAnton · 123 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">109</td>
 <td align="right">4</td>
@@ -853,6 +853,15 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/akella"><img src="https://avatars.githubusercontent.com/u/76031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akella"><b>Yuri Artiukh</b></a><br><sub>&#64;akella · 2,717 followers</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">101</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/UniBreakfast"><img src="https://avatars.githubusercontent.com/u/19654456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UniBreakfast"><b>Mykhailo &quot;Ninin&quot; Velykoselskyi</b></a><br><sub>&#64;UniBreakfast · 362 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">86</td>
@@ -861,7 +870,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/SourcingDenis"><img src="https://avatars.githubusercontent.com/u/24542687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SourcingDenis"><b>Denys Dinkevych</b></a><br><sub>&#64;SourcingDenis · 257 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">67</td>
@@ -870,21 +879,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/rasendubi"><img src="https://avatars.githubusercontent.com/u/1366419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rasendubi"><b>Oleksii Shmalko</b></a><br><sub>&#64;rasendubi · 142 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">76</td>
 <td align="right">6</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/akella"><img src="https://avatars.githubusercontent.com/u/76031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akella"><b>Yuri Artiukh</b></a><br><sub>&#64;akella · 2,717 followers</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">71</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1227,7 +1227,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 146 of 1,347 discovered developers (1,201 awaiting measurement).
+- **Measured:** 146 of 1,339 discovered developers (1,193 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 2.

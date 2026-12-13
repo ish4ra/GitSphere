@@ -14,9 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | — | <a href="../data/PW.json">JSON</a> |
+| 🟡 Provisional | **17** | 13 Dec 2026 | <a href="../data/PW.json">JSON</a> |
 
-> **Not yet re-verified.** 16 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 13 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><img src="https://github.com/tekinged.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tekinged/missing"><b>tekinged/missing</b></a></td>
+<td><img src="https://github.com/tekinged.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tekinged/missing"><b>tekinged/missing</b></a><br><sub>The repository where the tekinged.com committee tracks and defines missing words. Anyone can join!</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/MinAndMaxNumberChallenge"><b>jbalbalosa/MinAndMaxNumberChallenge</b></a></td>
+<td><img src="https://github.com/jbalbalosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbalbalosa/MinAndMaxNumberChallenge"><b>jbalbalosa/MinAndMaxNumberChallenge</b></a><br><sub>Java 17 Masterclass: Start Coding in 2024</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
@@ -135,6 +135,13 @@
 <td align="right">0</td>
 <td>—</td>
 </tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/satosheetcorp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satosheetcorp/satosheet"><b>satosheetcorp/satosheet</b></a><br><sub>satosheet</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 
@@ -143,10 +150,10 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 16 attributed candidates are tracked.
-- 16 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 17 attributed candidates are tracked.
+- 13 entries were carried over from the previous dataset and are pending revalidation.
 - 16 multi-repository owners are queued for expansion.
-- **Location discovery:** term 21 of 40 in round 1.
+- **Location discovery:** term 24 of 40 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

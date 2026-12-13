@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/GA.json">JSON</a> |
 
-> **Not yet re-verified.** 99 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 92 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -32,7 +32,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><img src="https://github.com/Crazynotdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Crazynotdev/TERRA-XMD"><b>Crazynotdev/TERRA-XMD</b></a></td>
+<td><img src="https://github.com/Crazynotdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Crazynotdev/TERRA-XMD"><b>Crazynotdev/TERRA-XMD</b></a><br><sub>MULTI DEVICE WHATSAPP BOT 💫</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
@@ -46,35 +46,35 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/aristideman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aristideman/MobileTransactionAPI"><b>aristideman/MobileTransactionAPI</b></a></td>
+<td><img src="https://github.com/maestrodimateo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maestrodimateo/simple-rabbitmq"><b>maestrodimateo/simple-rabbitmq</b></a><br><sub>A simple, dev-friendly Laravel wrapper for RabbitMQ.</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><img src="https://github.com/aristideman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aristideman/MobileTransactionAPI"><b>aristideman/MobileTransactionAPI</b></a><br><sub>API de transaction mobile money</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><img src="https://github.com/bangaromaric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangaromaric/spring-ai"><b>bangaromaric/spring-ai</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">6</td>
-<td><img src="https://github.com/Ggboykxz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ggboykxz/APEX"><b>Ggboykxz/APEX</b></a></td>
+<td align="right">7</td>
+<td><img src="https://github.com/Ggboykxz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ggboykxz/APEX"><b>Ggboykxz/APEX</b></a><br><sub>Production-grade terminal AI coding agent with 85+ models support, multi-agent system, and rich terminal UI. Built in G…</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">7</td>
-<td><img src="https://github.com/maestrodimateo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maestrodimateo/simple-rabbitmq"><b>maestrodimateo/simple-rabbitmq</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
 <td align="right">8</td>
-<td><img src="https://github.com/mendoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mendoc/smsforwarder"><b>mendoc/smsforwarder</b></a></td>
+<td><img src="https://github.com/mendoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mendoc/smsforwarder"><b>mendoc/smsforwarder</b></a><br><sub>SMS Forwarder est une application mobile permettant de transférer les SMS reçus d’un téléphone vers une autre destinati…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Java</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 99 entries were carried over from the previous dataset and are pending revalidation.
+- 92 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 45 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

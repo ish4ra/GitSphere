@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **142** | 22 Nov 2026 | <a href="../../data/contributors/RS.json">JSON</a> |
+| 🟡 Provisional | **142** | 23 Nov 2026 | <a href="../../data/contributors/RS.json">JSON</a> |
 
 </div>
 
@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/nemanjan00"><img src="https://avatars.githubusercontent.com/u/448151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nemanjan00"><b>Nemanja Nedeljković</b></a><br><sub>&#64;nemanjan00 · 121 followers</sub></td>
+<td><a href="https://github.com/nemanjan00"><img src="https://avatars.githubusercontent.com/u/448151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nemanjan00"><b>Nemanja Nedeljković</b></a><br><sub>&#64;nemanjan00 · 122 followers</sub></td>
 <td align="right"><b>2,558</b></td>
 <td align="right">2,469</td>
 <td align="right">44</td>
@@ -259,15 +259,6 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/ClusterM"><img src="https://avatars.githubusercontent.com/u/4236181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ClusterM"><b>Alexey Cluster</b></a><br><sub>&#64;ClusterM · 1,904 followers</sub></td>
-<td align="right"><b>975</b></td>
-<td align="right">903</td>
-<td align="right">39</td>
-<td align="right">4</td>
-<td align="right">12</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/deseven"><img src="https://avatars.githubusercontent.com/u/1761803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deseven"><b>Ivan Novohatski</b></a><br><sub>&#64;deseven · 48 followers</sub></td>
 <td align="right"><b>969</b></td>
 <td align="right">868</td>
@@ -276,7 +267,7 @@
 <td align="right">19</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/zeljkoX"><img src="https://avatars.githubusercontent.com/u/2046481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeljkoX"><b>Zeljko</b></a><br><sub>&#64;zeljkoX · 31 followers</sub></td>
 <td align="right"><b>900</b></td>
 <td align="right">348</td>
@@ -285,7 +276,7 @@
 <td align="right">55</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/SemyonSinchenko"><img src="https://avatars.githubusercontent.com/u/29755009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SemyonSinchenko"><b>Sem</b></a><br><sub>&#64;SemyonSinchenko · 215 followers</sub></td>
 <td align="right"><b>849</b></td>
 <td align="right">518</td>
@@ -294,7 +285,7 @@
 <td align="right">81</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/inem"><img src="https://avatars.githubusercontent.com/u/9665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inem"><b>Ivan Nemytchenko</b></a><br><sub>&#64;inem · 238 followers</sub></td>
 <td align="right"><b>835</b></td>
 <td align="right">488</td>
@@ -303,7 +294,7 @@
 <td align="right">142</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/zmij"><img src="https://avatars.githubusercontent.com/u/2694027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zmij"><b>Sergei Fedorov</b></a><br><sub>&#64;zmij · 112 followers</sub></td>
 <td align="right"><b>828</b></td>
 <td align="right">181</td>
@@ -312,7 +303,7 @@
 <td align="right">222</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/kerryjanes"><img src="https://avatars.githubusercontent.com/u/217045730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kerryjanes"><b>Kerry</b></a><br><sub>&#64;kerryjanes · 1,119 followers</sub></td>
 <td align="right"><b>802</b></td>
 <td align="right">683</td>
@@ -321,7 +312,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/L4ki"><img src="https://avatars.githubusercontent.com/u/45247573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/L4ki"><b>L4ki</b></a><br><sub>&#64;L4ki · 202 followers</sub></td>
 <td align="right"><b>780</b></td>
 <td align="right">778</td>
@@ -330,13 +321,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/orange-dot"><img src="https://avatars.githubusercontent.com/u/5901144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orange-dot"><b>Bojan Janjatović</b></a><br><sub>&#64;orange-dot · 101 followers</sub></td>
 <td align="right"><b>769</b></td>
 <td align="right">538</td>
 <td align="right">135</td>
 <td align="right">1</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/ClusterM"><img src="https://avatars.githubusercontent.com/u/4236181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ClusterM"><b>Alexey Cluster</b></a><br><sub>&#64;ClusterM · 1,904 followers</sub></td>
+<td align="right"><b>758</b></td>
+<td align="right">682</td>
+<td align="right">42</td>
+<td align="right">4</td>
+<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -890,8 +890,8 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/stevdza-san"><img src="https://avatars.githubusercontent.com/u/14994036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevdza-san"><b>Stefan Jovanovic</b></a><br><sub>&#64;stevdza-san · 3,158 followers</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">70</td>
+<td align="right"><b>79</b></td>
+<td align="right">71</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">1</td>
@@ -1308,7 +1308,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 378 discovered developers (222 awaiting measurement).
+- **Measured:** 156 of 388 discovered developers (232 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 148 in round 2.

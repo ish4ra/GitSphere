@@ -52,7 +52,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/muco-rolle"><img src="https://avatars.githubusercontent.com/u/43722815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muco-rolle"><b>Trésor Muco</b></a><br><sub>&#64;muco-rolle</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">151</td>
 <td><sub>Bujumbura, Burundi</sub></td>
 </tr>
@@ -499,59 +499,59 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/francisdanzo"><img src="https://avatars.githubusercontent.com/u/173243953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisdanzo"><b>Francis Ndayubaha</b></a><br><sub>&#64;francisdanzo</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">18</td>
+<td><sub>Bujumbura, Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/Matogota97"><img src="https://avatars.githubusercontent.com/u/70760266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matogota97"><b>MATOGOTA Hermes</b></a><br><sub>&#64;Matogota97</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">11</td>
 <td><sub>Bujumbura,Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/mugar"><img src="https://avatars.githubusercontent.com/u/6993793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mugar"><b>mugabo armand</b></a><br><sub>&#64;mugar</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/muslimbarut"><img src="https://avatars.githubusercontent.com/u/243406723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muslimbarut"><b>Muslim Barut</b></a><br><sub>&#64;muslimbarut</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td><sub>Burundi 🇧🇮</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/sagintel"><img src="https://avatars.githubusercontent.com/u/70371441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagintel"><b>sagintel</b></a><br><sub>&#64;sagintel</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">126</td>
 <td><sub>Bujumbura</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/NiBienvenu"><img src="https://avatars.githubusercontent.com/u/106779334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiBienvenu"><b>Bienvenu Nicimpaye</b></a><br><sub>&#64;NiBienvenu</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">47</td>
 <td><sub>Bujumbura</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Desire1990"><img src="https://avatars.githubusercontent.com/u/55079306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Desire1990"><b>Desos&#95;Wajos</b></a><br><sub>&#64;Desire1990</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">37</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/TuyisengeEdgar"><img src="https://avatars.githubusercontent.com/u/103114755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TuyisengeEdgar"><b>Tuyisenge Edgar</b></a><br><sub>&#64;TuyisengeEdgar</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">25</td>
 <td><sub>BURUNDI</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/francisdanzo"><img src="https://avatars.githubusercontent.com/u/173243953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisdanzo"><b>Francis Ndayubaha</b></a><br><sub>&#64;francisdanzo</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">18</td>
-<td><sub>Bujumbura, Burundi</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -851,7 +851,7 @@
 <td align="right">119</td>
 <td><a href="https://github.com/abdillah14"><img src="https://avatars.githubusercontent.com/u/71752125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdillah14"><b>Abdillah Ally</b></a><br><sub>&#64;abdillah14</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><sub>Bujumbura,BURUNDI</sub></td>
 </tr>
 <tr>

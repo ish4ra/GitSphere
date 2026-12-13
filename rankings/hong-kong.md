@@ -185,8 +185,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/guoyww.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guoyww/AnimateDiff"><b>guoyww/AnimateDiff</b></a><br><sub>Official implementation of AnimateDiff.</sub></td>
-<td align="right"><b>12,310</b></td>
-<td align="right">1,116</td>
+<td align="right"><b>12,307</b></td>
+<td align="right">1,117</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -199,8 +199,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/yujincheng08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yujincheng08/BiliRoaming"><b>yujincheng08/BiliRoaming</b></a> <sub>archived</sub><br><sub>哔哩漫游，解除B站客户端番剧区域限制的Xposed模块，并且提供其他小功能。An Xposed module that unblocks bangumi area limit of BILIBILI with miscellaneous…</sub></td>
-<td align="right"><b>11,509</b></td>
-<td align="right">775</td>
+<td align="right"><b>11,507</b></td>
+<td align="right">776</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/roboticcam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roboticcam/machine-learning-notes"><b>roboticcam/machine-learning-notes</b></a><br><sub>My continuously updated Machine Learning, Probabilistic Models and Deep Learning notes and demos (2000+ slides) 我不间断更新的…</sub></td>
-<td align="right"><b>10,394</b></td>
+<td align="right"><b>10,393</b></td>
 <td align="right">1,817</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/simeydotme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simeydotme/pokemon-cards-css"><b>simeydotme/pokemon-cards-css</b></a><br><sub>A collection of advanced CSS styles to create realistic-looking effects for the faces of Pokemon cards.</sub></td>
-<td align="right"><b>8,575</b></td>
+<td align="right"><b>8,579</b></td>
 <td align="right">818</td>
 <td>CSS</td>
 </tr>
@@ -297,7 +297,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/gotson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gotson/komga"><b>gotson/komga</b></a><br><sub>Media server for comics/mangas/BDs/magazines/eBooks with API, OPDS, Kobo Sync and KOReader Sync support</sub></td>
-<td align="right"><b>6,917</b></td>
+<td align="right"><b>6,923</b></td>
 <td align="right">448</td>
 <td>Kotlin</td>
 </tr>
@@ -311,8 +311,8 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/shuakami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shuakami/qq-chat-exporter"><b>shuakami/qq-chat-exporter</b></a><br><sub>🚀 QQ聊天记录、表情包导出工具 &#124; 自动化提取图片/文字/图片消息，支持TXT/JSON导出，高效备份，支持NT QQ</sub></td>
-<td align="right"><b>6,488</b></td>
-<td align="right">393</td>
+<td align="right"><b>6,500</b></td>
+<td align="right">394</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2,651 stars; 149 attributed candidates are tracked.
-- 141 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 2,651 stars; 150 attributed candidates are tracked.
+- 135 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

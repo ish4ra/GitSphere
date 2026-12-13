@@ -14,9 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **8** | — | <a href="../data/TF.json">JSON</a> |
+| 🟡 Provisional | **9** | 13 Dec 2026 | <a href="../data/TF.json">JSON</a> |
 
-> **Not yet re-verified.** 8 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 6 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><img src="https://github.com/litmus-ritten.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/litmus-ritten/slurpy"><b>litmus-ritten/slurpy</b></a></td>
+<td><img src="https://github.com/litmus-ritten.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/litmus-ritten/slurpy"><b>litmus-ritten/slurpy</b></a><br><sub>An unofficial Python API for the Tlon app on Urbit</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -39,7 +39,7 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><img src="https://github.com/digglator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digglator/test"><b>digglator/test</b></a></td>
+<td><img src="https://github.com/digglator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digglator/test"><b>digglator/test</b></a><br><sub>test</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -67,13 +67,20 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><img src="https://github.com/ralvjelen-ulvearlig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ralvjelen-ulvearlig/asteroid"><b>ralvjelen-ulvearlig/asteroid</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><img src="https://github.com/woodoosniper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/woodoosniper/woodoosniper"><b>woodoosniper/woodoosniper</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><img src="https://github.com/Zzl-0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zzl-0/oj-Study-frontend"><b>Zzl-0/oj-Study-frontend</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -87,10 +94,10 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 8 attributed candidates are tracked.
-- 8 entries were carried over from the previous dataset and are pending revalidation.
-- 9 multi-repository owners are queued for expansion.
-- **Location discovery:** term 21 of 27 in round 1.
+- **Cutoff:** the last listed repository has 0 stars; 9 attributed candidates are tracked.
+- 6 entries were carried over from the previous dataset and are pending revalidation.
+- 10 multi-repository owners are queued for expansion.
+- **Location discovery:** term 24 of 27 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

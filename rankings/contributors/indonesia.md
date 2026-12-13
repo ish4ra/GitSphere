@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **157** | 22 Nov 2026 | <a href="../../data/contributors/ID.json">JSON</a> |
+| 🟡 Provisional | **157** | 23 Nov 2026 | <a href="../../data/contributors/ID.json">JSON</a> |
 
 </div>
 
@@ -295,6 +295,15 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/KOSASIH"><img src="https://avatars.githubusercontent.com/u/4611581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KOSASIH"><b>KOSASIH</b></a><br><sub>&#64;KOSASIH · 3,200 followers</sub></td>
+<td align="right"><b>1,494</b></td>
+<td align="right">1,441</td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">29</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/mzf11125"><img src="https://avatars.githubusercontent.com/u/77999453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mzf11125"><b>M Zidan Fatonie</b></a><br><sub>&#64;mzf11125 · 112 followers</sub></td>
 <td align="right"><b>1,492</b></td>
 <td align="right">1,275</td>
@@ -303,7 +312,7 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/meysam81"><img src="https://avatars.githubusercontent.com/u/30233243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meysam81"><b>Meysam</b></a><br><sub>&#64;meysam81 · 241 followers</sub></td>
 <td align="right"><b>1,461</b></td>
 <td align="right">839</td>
@@ -312,22 +321,13 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">33</td>
-<td><a href="https://github.com/naranyala"><img src="https://avatars.githubusercontent.com/u/25216912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naranyala"><b>naranyala</b></a><br><sub>&#64;naranyala · 126 followers</sub></td>
+<td align="right">34</td>
+<td><a href="https://github.com/naranyala"><img src="https://avatars.githubusercontent.com/u/25216912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naranyala"><b>naranyala</b></a><br><sub>&#64;naranyala · 125 followers</sub></td>
 <td align="right"><b>1,451</b></td>
 <td align="right">1,344</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/KOSASIH"><img src="https://avatars.githubusercontent.com/u/4611581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KOSASIH"><b>KOSASIH</b></a><br><sub>&#64;KOSASIH · 3,200 followers</sub></td>
-<td align="right"><b>1,443</b></td>
-<td align="right">1,375</td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">29</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -1096,7 +1096,7 @@
 </tr>
 <tr>
 <td align="right">120</td>
-<td><a href="https://github.com/ridwanzal"><img src="https://avatars.githubusercontent.com/u/12895481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ridwanzal"><b>M. Ridwan Zalbina</b></a><br><sub>&#64;ridwanzal · 126 followers</sub></td>
+<td><a href="https://github.com/ridwanzal"><img src="https://avatars.githubusercontent.com/u/12895481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ridwanzal"><b>M. Ridwan Zalbina</b></a><br><sub>&#64;ridwanzal · 125 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">47</td>
 <td align="right">3</td>
@@ -1141,7 +1141,7 @@
 </tr>
 <tr>
 <td align="right">125</td>
-<td><a href="https://github.com/vishnoe115"><img src="https://avatars.githubusercontent.com/u/54537571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vishnoe115"><b>Wiszky</b></a><br><sub>&#64;vishnoe115 · 124 followers</sub></td>
+<td><a href="https://github.com/vishnoe115"><img src="https://avatars.githubusercontent.com/u/54537571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vishnoe115"><b>Wiszky</b></a><br><sub>&#64;vishnoe115 · 123 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">15</td>
 <td align="right">0</td>
@@ -1204,7 +1204,7 @@
 </tr>
 <tr>
 <td align="right">132</td>
-<td><a href="https://github.com/za"><img src="https://avatars.githubusercontent.com/u/409455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/za"><b>za</b></a><br><sub>&#64;za · 120 followers</sub></td>
+<td><a href="https://github.com/za"><img src="https://avatars.githubusercontent.com/u/409455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/za"><b>za</b></a><br><sub>&#64;za · 119 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">3</td>
 <td align="right">21</td>

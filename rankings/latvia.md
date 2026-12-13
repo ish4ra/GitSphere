@@ -66,8 +66,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DesktopEditors"><b>ONLYOFFICE/DesktopEditors</b></a><br><sub>Open-source office suite pack that comprises all the tools you need to work with documents, spreadsheets, presentations…</sub></td>
-<td align="right"><b>5,914</b></td>
-<td align="right">596</td>
+<td align="right"><b>5,921</b></td>
+<td align="right">597</td>
 <td>—</td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/web-apps"><b>ONLYOFFICE/web-apps</b></a><br><sub>The frontend for ONLYOFFICE Document Server which builds the program interface</sub></td>
 <td align="right"><b>389</b></td>
-<td align="right">443</td>
+<td align="right">442</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -480,7 +480,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/sdkjs"><b>ONLYOFFICE/sdkjs</b></a><br><sub>JavaScript SDK which is a part of ONLYOFFICE Document Server and ONLYOFFICE Desktop Editors</sub></td>
 <td align="right"><b>352</b></td>
-<td align="right">335</td>
+<td align="right">334</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/desktop-apps"><b>ONLYOFFICE/desktop-apps</b></a><br><sub>The frontend for ONLYOFFICE Desktop Editors which builds the program interface</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>297</b></td>
 <td align="right">107</td>
 <td>C++</td>
 </tr>
@@ -669,7 +669,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/onlyoffice.github.io"><b>ONLYOFFICE/onlyoffice.github.io</b></a><br><sub>ONLYOFFICE plugins. Code, resources, and styling for the Plugin Marketplace and Plugins Manager.</sub></td>
 <td align="right"><b>271</b></td>
-<td align="right">514</td>
+<td align="right">517</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 253 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

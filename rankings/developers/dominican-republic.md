@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/crystalduran"><img src="https://avatars.githubusercontent.com/u/109189597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crystalduran"><b>Crystal D</b></a><br><sub>&#64;crystalduran</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">26</td>
 <td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>

@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Abdur-rahmaanJ"><img src="https://avatars.githubusercontent.com/u/22630684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdur-rahmaanJ"><b>Abdur-Rahmaan Janhangeer</b></a><br><sub>&#64;Abdur-rahmaanJ</sub></td>
-<td align="right"><b>726</b></td>
+<td align="right"><b>725</b></td>
 <td align="right">455</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Nehal-Bhautoo"><img src="https://avatars.githubusercontent.com/u/66138528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nehal-Bhautoo"><b>Nehal Bhautoo</b></a><br><sub>&#64;Nehal-Bhautoo</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">18</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/wkhayrattee"><img src="https://avatars.githubusercontent.com/u/7369626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wkhayrattee"><b>Wasseem Khayrattee</b></a><br><sub>&#64;wkhayrattee</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>110</b></td>
 <td align="right">17</td>
 <td><sub>Mauritius</sub></td>
 </tr>

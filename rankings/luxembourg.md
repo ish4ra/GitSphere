@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/jesse"><b>jesse-ai/jesse</b></a><br><sub>An advanced trading bot written in Python</sub></td>
-<td align="right"><b>8,896</b></td>
+<td align="right"><b>8,901</b></td>
 <td align="right">1,299</td>
 <td>Python</td>
 </tr>
@@ -620,7 +620,7 @@
 <td align="right">86</td>
 <td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/example-strategies"><b>jesse-ai/example-strategies</b></a><br><sub>Example trading strategies to get you started with Jesse</sub></td>
 <td align="right"><b>183</b></td>
-<td align="right">60</td>
+<td align="right">59</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

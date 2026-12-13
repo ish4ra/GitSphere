@@ -14,7 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 11 Dec 2026 | <a href="../data/GS.json">JSON</a> |
+| 🟡 Provisional | **5** | 11 Dec 2026 | <a href="../data/GS.json">JSON</a> |
 
 > **Not yet re-verified.** 1 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
@@ -39,6 +39,20 @@
 </tr>
 <tr>
 <td align="right">3</td>
+<td><img src="https://github.com/jailctf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jailctf/pyjail-collection"><b>jailctf/pyjail-collection</b></a><br><sub>in preparation for the pyjail club</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td><img src="https://github.com/jailctf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jailctf/how2python"><b>jailctf/how2python</b></a><br><sub>Repository to keep track of python memory corruption bugs that can be used to potentially bypass audit hooks</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><img src="https://github.com/60928375092815.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/60928375092815/Mainstay_interest"><b>60928375092815/Mainstay&#95;interest</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -52,7 +66,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 3 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 5 attributed candidates are tracked.
 - 1 entries were carried over from the previous dataset and are pending revalidation.
 - 15 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 12 Dec 2026.

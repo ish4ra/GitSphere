@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 06 Dec 2026 | <a href="../../data/developers/PW.json">JSON</a> |
+| 🟡 Provisional | **17** | 06 Dec 2026 | <a href="../../data/developers/PW.json">JSON</a> |
 
 </div>
 
@@ -128,6 +128,13 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/palaulanguage"><img src="https://avatars.githubusercontent.com/u/156394713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/palaulanguage"><b>Palau Language Commission</b></a><br><sub>&#64;palaulanguage</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>PCC Building, Koror</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/theLobsterRevolution"><img src="https://avatars.githubusercontent.com/u/76770386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theLobsterRevolution"><b>theLobsterRevolution</b></a><br><sub>&#64;theLobsterRevolution</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -141,8 +148,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 16 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 21 of 40 in round 1.
+- Organizations are excluded. 17 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 24 of 40 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

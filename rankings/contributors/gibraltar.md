@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 22 Nov 2026 | <a href="../../data/contributors/GI.json">JSON</a> |
+| 🟡 Provisional | **65** | 23 Nov 2026 | <a href="../../data/contributors/GI.json">JSON</a> |
 
 </div>
 
@@ -89,11 +89,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/heaventree"><img src="https://avatars.githubusercontent.com/u/37344972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heaventree"><b>Heaventree Digital</b></a><br><sub>&#64;heaventree · 1 followers</sub></td>
-<td align="right"><b>292</b></td>
-<td align="right">167</td>
-<td align="right">69</td>
+<td align="right"><b>318</b></td>
+<td align="right">181</td>
+<td align="right">80</td>
 <td align="right">2</td>
-<td align="right">5</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">9</td>

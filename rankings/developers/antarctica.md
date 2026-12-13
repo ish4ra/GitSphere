@@ -87,7 +87,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/KrLite"><img src="https://avatars.githubusercontent.com/u/68179735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrLite"><b>KrLite</b></a><br><sub>&#64;KrLite</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">25</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -1346,16 +1346,16 @@
 </tr>
 <tr>
 <td align="right">190</td>
-<td><a href="https://github.com/SpeedOfMagic"><img src="https://avatars.githubusercontent.com/u/29106126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpeedOfMagic"><b>Daniil Vasilev</b></a><br><sub>&#64;SpeedOfMagic</sub></td>
+<td><a href="https://github.com/AK9099080"><img src="https://avatars.githubusercontent.com/u/135547200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AK9099080"><b>AK9099080</b></a><br><sub>&#64;AK9099080</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">27</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">191</td>
-<td><a href="https://github.com/AK9099080"><img src="https://avatars.githubusercontent.com/u/135547200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AK9099080"><b>AK9099080</b></a><br><sub>&#64;AK9099080</sub></td>
+<td><a href="https://github.com/SpeedOfMagic"><img src="https://avatars.githubusercontent.com/u/29106126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpeedOfMagic"><b>Daniil Vasilev</b></a><br><sub>&#64;SpeedOfMagic</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

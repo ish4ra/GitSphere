@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/lorant-one"><img src="https://avatars.githubusercontent.com/u/34750239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lorant-one"><b>Lorant</b></a><br><sub>&#64;lorant-one</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">2</td>
 <td><sub>Bp</sub></td>
 </tr>
@@ -205,24 +205,24 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/ryaustin"><img src="https://avatars.githubusercontent.com/u/4359874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryaustin"><b>Ryan</b></a><br><sub>&#64;ryaustin</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">35</td>
-<td><sub>Bahamas</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/yemix"><img src="https://avatars.githubusercontent.com/u/37916923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yemix"><b>yemix</b></a><br><sub>&#64;yemix</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/amci1203"><img src="https://avatars.githubusercontent.com/u/17077820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amci1203"><b>Allen A. McIntosh II</b></a><br><sub>&#64;amci1203</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">55</td>
 <td><sub>Nassau, The Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/ryaustin"><img src="https://avatars.githubusercontent.com/u/4359874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryaustin"><b>Ryan</b></a><br><sub>&#64;ryaustin</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">35</td>
+<td><sub>Bahamas</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **120** | 22 Nov 2026 | <a href="../../data/contributors/SO.json">JSON</a> |
+| 🟡 Provisional | **120** | 23 Nov 2026 | <a href="../../data/contributors/SO.json">JSON</a> |
 
 </div>
 
@@ -44,10 +44,10 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/omartood"><img src="https://avatars.githubusercontent.com/u/129175570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omartood"><b>Omar Tood</b></a><br><sub>&#64;omartood · 608 followers</sub></td>
-<td align="right"><b>920</b></td>
-<td align="right">526</td>
+<td align="right"><b>1,138</b></td>
+<td align="right">627</td>
 <td align="right">12</td>
-<td align="right">352</td>
+<td align="right">469</td>
 <td align="right">16</td>
 </tr>
 <tr>
@@ -448,7 +448,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/najiibmohamed11"><img src="https://avatars.githubusercontent.com/u/114617596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/najiibmohamed11"><b>Abdinajib</b></a><br><sub>&#64;najiibmohamed11 · 60 followers</sub></td>
+<td><a href="https://github.com/najiibmohamed11"><img src="https://avatars.githubusercontent.com/u/114617596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/najiibmohamed11"><b>Abdinajib</b></a><br><sub>&#64;najiibmohamed11 · 61 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">44</td>
 <td align="right">0</td>
@@ -556,7 +556,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/Abdullahi-abdiaziz"><img src="https://avatars.githubusercontent.com/u/91767628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdullahi-abdiaziz"><b>eng kawte</b></a><br><sub>&#64;Abdullahi-abdiaziz · 37 followers</sub></td>
+<td><a href="https://github.com/Abdullahi-abdiaziz"><img src="https://avatars.githubusercontent.com/u/91767628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdullahi-abdiaziz"><b>eng kawte</b></a><br><sub>&#64;Abdullahi-abdiaziz · 36 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">23</td>
 <td align="right">0</td>
@@ -718,7 +718,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/aydaruusmouse"><img src="https://avatars.githubusercontent.com/u/36329670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aydaruusmouse"><b>Aidarous Mouse</b></a><br><sub>&#64;aydaruusmouse · 9 followers</sub></td>
+<td><a href="https://github.com/aydaruusmouse"><img src="https://avatars.githubusercontent.com/u/36329670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aydaruusmouse"><b>Aidarous Mouse</b></a><br><sub>&#64;aydaruusmouse · 8 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">8</td>
 <td align="right">0</td>
@@ -1110,7 +1110,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 154 of 405 discovered developers (251 awaiting measurement).
+- **Measured:** 154 of 486 discovered developers (332 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 99 in round 1.

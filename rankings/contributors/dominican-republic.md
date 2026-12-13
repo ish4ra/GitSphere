@@ -943,7 +943,7 @@
 </tr>
 <tr>
 <td align="right">103</td>
-<td><a href="https://github.com/crystalduran"><img src="https://avatars.githubusercontent.com/u/109189597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crystalduran"><b>Crystal D</b></a><br><sub>&#64;crystalduran · 196 followers</sub></td>
+<td><a href="https://github.com/crystalduran"><img src="https://avatars.githubusercontent.com/u/109189597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crystalduran"><b>Crystal D</b></a><br><sub>&#64;crystalduran · 195 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">8</td>
 <td align="right">0</td>

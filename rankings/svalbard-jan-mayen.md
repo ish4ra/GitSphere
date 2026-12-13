@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **32** | 10 Dec 2026 | <a href="../data/SJ.json">JSON</a> |
 
-> **Not yet re-verified.** 26 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 25 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -67,8 +67,8 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/encrize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/encrize/fukOS"><b>encrize/fukOS</b></a></td>
-<td align="right"><b>7</b></td>
+<td><img src="https://github.com/encrize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/encrize/fukOS"><b>encrize/fukOS</b></a><br><sub>fukOS is a hobby 32-bit i686 operating system written in C. Boots via Limine/Multiboot2. Own framebuffer console, xHCI/…</sub></td>
+<td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
@@ -256,7 +256,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 32 attributed candidates are tracked.
-- 26 entries were carried over from the previous dataset and are pending revalidation.
+- 25 entries were carried over from the previous dataset and are pending revalidation.
 - 53 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 05 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

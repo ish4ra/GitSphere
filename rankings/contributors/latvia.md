@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **116** | 22 Nov 2026 | <a href="../../data/contributors/LV.json">JSON</a> |
+| 🟡 Provisional | **116** | 23 Nov 2026 | <a href="../../data/contributors/LV.json">JSON</a> |
 
 </div>
 
@@ -160,7 +160,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/abdulhakim-altunkaya"><img src="https://avatars.githubusercontent.com/u/83095824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulhakim-altunkaya"><b>Abdulhakim</b></a><br><sub>&#64;abdulhakim-altunkaya · 127 followers</sub></td>
+<td><a href="https://github.com/abdulhakim-altunkaya"><img src="https://avatars.githubusercontent.com/u/83095824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulhakim-altunkaya"><b>Abdulhakim</b></a><br><sub>&#64;abdulhakim-altunkaya · 130 followers</sub></td>
 <td align="right"><b>578</b></td>
 <td align="right">576</td>
 <td align="right">0</td>
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/aivars"><img src="https://avatars.githubusercontent.com/u/774359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivars"><b>Aivars</b></a><br><sub>&#64;aivars · 477 followers</sub></td>
+<td><a href="https://github.com/aivars"><img src="https://avatars.githubusercontent.com/u/774359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivars"><b>Aivars</b></a><br><sub>&#64;aivars · 478 followers</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">113</td>
 <td align="right">7</td>
@@ -943,7 +943,7 @@
 </tr>
 <tr>
 <td align="right">103</td>
-<td><a href="https://github.com/lauris"><img src="https://avatars.githubusercontent.com/u/625264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauris"><b>Lauris Dzilums</b></a><br><sub>&#64;lauris · 187 followers</sub></td>
+<td><a href="https://github.com/lauris"><img src="https://avatars.githubusercontent.com/u/625264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauris"><b>Lauris Dzilums</b></a><br><sub>&#64;lauris · 186 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td align="right">0</td>

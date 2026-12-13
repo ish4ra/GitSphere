@@ -70,12 +70,12 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/larshp"><img src="https://avatars.githubusercontent.com/u/5888506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larshp"><b>Lars Hvam</b></a><br><sub>&#64;larshp · 1,023 followers</sub></td>
-<td align="right"><b>4,847</b></td>
-<td align="right">2,458</td>
-<td align="right">1,563</td>
-<td align="right">696</td>
-<td align="right">101</td>
+<td><a href="https://github.com/larshp"><img src="https://avatars.githubusercontent.com/u/5888506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larshp"><b>Lars Hvam</b></a><br><sub>&#64;larshp · 1,025 followers</sub></td>
+<td align="right"><b>5,721</b></td>
+<td align="right">2,783</td>
+<td align="right">1,703</td>
+<td align="right">1,113</td>
+<td align="right">92</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -97,7 +97,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/MarkEdmondson1234"><img src="https://avatars.githubusercontent.com/u/3155884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarkEdmondson1234"><b>Mark Edmondson</b></a><br><sub>&#64;MarkEdmondson1234 · 926 followers</sub></td>
+<td><a href="https://github.com/MarkEdmondson1234"><img src="https://avatars.githubusercontent.com/u/3155884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarkEdmondson1234"><b>Mark Edmondson</b></a><br><sub>&#64;MarkEdmondson1234 · 927 followers</sub></td>
 <td align="right"><b>4,447</b></td>
 <td align="right">4,320</td>
 <td align="right">60</td>
@@ -412,6 +412,15 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/watson"><img src="https://avatars.githubusercontent.com/u/10602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/watson"><b>Thomas Watson</b></a><br><sub>&#64;watson · 1,979 followers</sub></td>
+<td align="right"><b>1,636</b></td>
+<td align="right">950</td>
+<td align="right">552</td>
+<td align="right">125</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/cederdorff"><img src="https://avatars.githubusercontent.com/u/6738394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cederdorff"><b>RACE - Rasmus Cederdorff</b></a><br><sub>&#64;cederdorff · 101 followers</sub></td>
 <td align="right"><b>1,594</b></td>
 <td align="right">1,544</td>
@@ -420,7 +429,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/ErikEJ"><img src="https://avatars.githubusercontent.com/u/4169187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErikEJ"><b>Erik Ejlskov Jensen</b></a><br><sub>&#64;ErikEJ · 1,648 followers</sub></td>
 <td align="right"><b>1,587</b></td>
 <td align="right">530</td>
@@ -429,7 +438,7 @@
 <td align="right">444</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/larsch"><img src="https://avatars.githubusercontent.com/u/15712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larsch"><b>Lars Christensen</b></a><br><sub>&#64;larsch · 52 followers</sub></td>
 <td align="right"><b>1,584</b></td>
 <td align="right">1,537</td>
@@ -438,22 +447,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/casperstorm"><img src="https://avatars.githubusercontent.com/u/2248455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/casperstorm"><b>Casper Rogild Storm</b></a><br><sub>&#64;casperstorm · 259 followers</sub></td>
 <td align="right"><b>1,567</b></td>
 <td align="right">995</td>
 <td align="right">144</td>
 <td align="right">407</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/watson"><img src="https://avatars.githubusercontent.com/u/10602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/watson"><b>Thomas Watson</b></a><br><sub>&#64;watson · 1,979 followers</sub></td>
-<td align="right"><b>1,547</b></td>
-<td align="right">865</td>
-<td align="right">544</td>
-<td align="right">130</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -1132,7 +1132,7 @@
 </tr>
 <tr>
 <td align="right">124</td>
-<td><a href="https://github.com/Brianmanden"><img src="https://avatars.githubusercontent.com/u/657246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brianmanden"><b>Brian Juul Andersen</b></a><br><sub>&#64;Brianmanden · 122 followers</sub></td>
+<td><a href="https://github.com/Brianmanden"><img src="https://avatars.githubusercontent.com/u/657246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brianmanden"><b>Brian Juul Andersen</b></a><br><sub>&#64;Brianmanden · 123 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">99</td>
 <td align="right">4</td>
@@ -1614,7 +1614,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 183 of 1,310 discovered developers (1,127 awaiting measurement).
+- **Measured:** 183 of 1,312 discovered developers (1,129 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

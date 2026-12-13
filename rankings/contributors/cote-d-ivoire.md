@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/codescooper"><img src="https://avatars.githubusercontent.com/u/63173572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codescooper"><b>Code Scooper</b></a><br><sub>&#64;codescooper · 18 followers</sub></td>
+<td><a href="https://github.com/codescooper"><img src="https://avatars.githubusercontent.com/u/63173572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codescooper"><b>Code Scooper</b></a><br><sub>&#64;codescooper · 19 followers</sub></td>
 <td align="right"><b>1,127</b></td>
 <td align="right">941</td>
 <td align="right">132</td>
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Langageneo"><img src="https://avatars.githubusercontent.com/u/215563629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Langageneo"><b>Parfait Guiri</b></a><br><sub>&#64;Langageneo · 397 followers</sub></td>
+<td><a href="https://github.com/Langageneo"><img src="https://avatars.githubusercontent.com/u/215563629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Langageneo"><b>Parfait Guiri</b></a><br><sub>&#64;Langageneo · 406 followers</sub></td>
 <td align="right"><b>554</b></td>
 <td align="right">532</td>
 <td align="right">0</td>
@@ -277,7 +277,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/JeanStephDev"><img src="https://avatars.githubusercontent.com/u/204237544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeanStephDev"><b>JEAN-STEPH DEV</b></a><br><sub>&#64;JeanStephDev · 27 followers</sub></td>
+<td><a href="https://github.com/JeanStephDev"><img src="https://avatars.githubusercontent.com/u/204237544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeanStephDev"><b>JEAN-STEPH DEV</b></a><br><sub>&#64;JeanStephDev · 26 followers</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">275</td>
 <td align="right">1</td>
@@ -403,7 +403,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/houssenedao"><img src="https://avatars.githubusercontent.com/u/16049399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/houssenedao"><b>Houssene Dao</b></a><br><sub>&#64;houssenedao · 249 followers</sub></td>
+<td><a href="https://github.com/houssenedao"><img src="https://avatars.githubusercontent.com/u/16049399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/houssenedao"><b>Houssene Dao</b></a><br><sub>&#64;houssenedao · 247 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">79</td>
 <td align="right">72</td>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **149** | 22 Nov 2026 | <a href="../../data/contributors/CH.json">JSON</a> |
+| 🟡 Provisional | **149** | 23 Nov 2026 | <a href="../../data/contributors/CH.json">JSON</a> |
 
 </div>
 
@@ -187,7 +187,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/alan-agius4"><img src="https://avatars.githubusercontent.com/u/17563226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alan-agius4"><b>Alan Agius</b></a><br><sub>&#64;alan-agius4 · 690 followers</sub></td>
+<td><a href="https://github.com/alan-agius4"><img src="https://avatars.githubusercontent.com/u/17563226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alan-agius4"><b>Alan Agius</b></a><br><sub>&#64;alan-agius4 · 691 followers</sub></td>
 <td align="right"><b>4,574</b></td>
 <td align="right">1,287</td>
 <td align="right">1,146</td>
@@ -250,12 +250,12 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/cclauss"><img src="https://avatars.githubusercontent.com/u/3709715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cclauss"><b>Christian Clauss</b></a><br><sub>&#64;cclauss · 5,535 followers</sub></td>
-<td align="right"><b>3,052</b></td>
-<td align="right">1,194</td>
-<td align="right">652</td>
-<td align="right">1,023</td>
-<td align="right">81</td>
+<td><a href="https://github.com/cclauss"><img src="https://avatars.githubusercontent.com/u/3709715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cclauss"><b>Christian Clauss</b></a><br><sub>&#64;cclauss · 5,552 followers</sub></td>
+<td align="right"><b>2,980</b></td>
+<td align="right">1,167</td>
+<td align="right">610</td>
+<td align="right">1,028</td>
+<td align="right">73</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -268,7 +268,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/pschatzmann"><img src="https://avatars.githubusercontent.com/u/2078916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pschatzmann"><b>Phil Schatzmann</b></a><br><sub>&#64;pschatzmann · 967 followers</sub></td>
+<td><a href="https://github.com/pschatzmann"><img src="https://avatars.githubusercontent.com/u/2078916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pschatzmann"><b>Phil Schatzmann</b></a><br><sub>&#64;pschatzmann · 968 followers</sub></td>
 <td align="right"><b>2,876</b></td>
 <td align="right">2,624</td>
 <td align="right">24</td>
@@ -314,10 +314,10 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/mafintosh"><img src="https://avatars.githubusercontent.com/u/376661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mafintosh"><b>Mathias Buus</b></a><br><sub>&#64;mafintosh · 6,396 followers</sub></td>
-<td align="right"><b>2,442</b></td>
-<td align="right">1,559</td>
-<td align="right">402</td>
-<td align="right">470</td>
+<td align="right"><b>2,479</b></td>
+<td align="right">1,560</td>
+<td align="right">421</td>
+<td align="right">487</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -385,7 +385,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/gschmutz"><img src="https://avatars.githubusercontent.com/u/3357942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gschmutz"><b>Guido Schmutz</b></a><br><sub>&#64;gschmutz · 125 followers</sub></td>
+<td><a href="https://github.com/gschmutz"><img src="https://avatars.githubusercontent.com/u/3357942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gschmutz"><b>Guido Schmutz</b></a><br><sub>&#64;gschmutz · 124 followers</sub></td>
 <td align="right"><b>1,993</b></td>
 <td align="right">1,830</td>
 <td align="right">53</td>
@@ -574,7 +574,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/ReneNyffenegger"><img src="https://avatars.githubusercontent.com/u/1092660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReneNyffenegger"><b>Rene Nyffenegger</b></a><br><sub>&#64;ReneNyffenegger · 301 followers</sub></td>
+<td><a href="https://github.com/ReneNyffenegger"><img src="https://avatars.githubusercontent.com/u/1092660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReneNyffenegger"><b>Rene Nyffenegger</b></a><br><sub>&#64;ReneNyffenegger · 302 followers</sub></td>
 <td align="right"><b>1,056</b></td>
 <td align="right">1,012</td>
 <td align="right">10</td>
@@ -1096,7 +1096,7 @@
 </tr>
 <tr>
 <td align="right">120</td>
-<td><a href="https://github.com/wichtounet"><img src="https://avatars.githubusercontent.com/u/196746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wichtounet"><b>Baptiste Wicht</b></a><br><sub>&#64;wichtounet · 637 followers</sub></td>
+<td><a href="https://github.com/wichtounet"><img src="https://avatars.githubusercontent.com/u/196746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wichtounet"><b>Baptiste Wicht</b></a><br><sub>&#64;wichtounet · 636 followers</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">171</td>
 <td align="right">1</td>
@@ -1168,7 +1168,7 @@
 </tr>
 <tr>
 <td align="right">128</td>
-<td><a href="https://github.com/mallibone"><img src="https://avatars.githubusercontent.com/u/642823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mallibone"><b>Mark Allibone</b></a><br><sub>&#64;mallibone · 128 followers</sub></td>
+<td><a href="https://github.com/mallibone"><img src="https://avatars.githubusercontent.com/u/642823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mallibone"><b>Mark Allibone</b></a><br><sub>&#64;mallibone · 127 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">93</td>
 <td align="right">7</td>

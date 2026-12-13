@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **15** | 12 Dec 2026 | <a href="../data/BQ.json">JSON</a> |
 
-> **Not yet re-verified.** 13 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -39,14 +39,14 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><img src="https://github.com/misterdallas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misterdallas/TAK-Server-Rocky-Script"><b>misterdallas/TAK-Server-Rocky-Script</b></a></td>
-<td align="right"><b>8</b></td>
+<td><img src="https://github.com/misterdallas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misterdallas/TAK-Server-Rocky-Script"><b>misterdallas/TAK-Server-Rocky-Script</b></a><br><sub>A script to get a basic TAK Server up and running in Rocky Linux.</sub></td>
+<td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/more-adventofcode"><b>debruijn/more-adventofcode</b></a></td>
+<td><img src="https://github.com/debruijn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debruijn/more-adventofcode"><b>debruijn/more-adventofcode</b></a><br><sub>More solutions to the Advent of Code challenges</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -137,7 +137,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 15 attributed candidates are tracked.
-- 13 entries were carried over from the previous dataset and are pending revalidation.
+- 11 entries were carried over from the previous dataset and are pending revalidation.
 - 29 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/CU.json">JSON</a> |
 
-> **Not yet re-verified.** 40 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -438,203 +436,203 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/Spheres-cu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spheres-cu/picta-fdm"><b>Spheres-cu/picta-fdm</b></a><br><sub>Provides support for downloading videos from www.picta.cu and Youtube it is a Add-on for Free download Manager</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/cccaballero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cccaballero/manolo_bot"><b>cccaballero/manolo&#95;bot</b></a><br><sub>AI-powered Telegram Chat Bot and Library</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
-<td><img src="https://github.com/devfastproject.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devfastproject/JsonFlux"><b>devfastproject/JsonFlux</b></a></td>
+<td align="right">62</td>
+<td><img src="https://github.com/devfastproject.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devfastproject/JsonFlux"><b>devfastproject/JsonFlux</b></a><br><sub>A database on your own server in real time that allows you to save all the data of your apps in one place in a very eff…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><img src="https://github.com/guillezdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guillezdev/next-boilerplate"><b>guillezdev/next-boilerplate</b></a></td>
+<td align="right">63</td>
+<td><img src="https://github.com/guillezdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guillezdev/next-boilerplate"><b>guillezdev/next-boilerplate</b></a><br><sub>A minimal starter template for Next.js 15 with built-in internationalization support using next-intl. Designed for SSG…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
-<td><img src="https://github.com/Spheres-cu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spheres-cu/picta-fdm"><b>Spheres-cu/picta-fdm</b></a></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">64</td>
-<td><img src="https://github.com/JavierMarrero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JavierMarrero/jlibgraph"><b>JavierMarrero/jlibgraph</b></a></td>
+<td><img src="https://github.com/JavierMarrero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JavierMarrero/jlibgraph"><b>JavierMarrero/jlibgraph</b></a><br><sub>Comprehensive library for Graph theory and algorithms in Java</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/alejandrogiubel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alejandrogiubel/transfermovil"><b>alejandrogiubel/transfermovil</b></a></td>
+<td><img src="https://github.com/alejandrogiubel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alejandrogiubel/transfermovil"><b>alejandrogiubel/transfermovil</b></a><br><sub>A Flutter package to use Transfermóvil online payment method.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/JalexCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JalexCode/VisualesUCLV-Desktop"><b>JalexCode/VisualesUCLV-Desktop</b></a></td>
+<td><img src="https://github.com/cujaeredsocial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cujaeredsocial/cujae-tree-library"><b>cujaeredsocial/cujae-tree-library</b></a><br><sub>Librería de implementaciones de árboles binarios y generales</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/JalexCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JalexCode/VisualesUCLV-Desktop"><b>JalexCode/VisualesUCLV-Desktop</b></a><br><sub>VisualesUCLV-Desktop is a desktop application for the Windows platform that allows the user to access the content of th…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><img src="https://github.com/josem-nex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josem-nex/blockchain101-matcom"><b>josem-nex/blockchain101-matcom</b></a></td>
+<td align="right">68</td>
+<td><img src="https://github.com/josem-nex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josem-nex/blockchain101-matcom"><b>josem-nex/blockchain101-matcom</b></a><br><sub>Tasks and solutions carried out during the optional Blockchain 101 course from the MATCOM, UH (&#64;matcom).</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/lesclaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lesclaz/selibrary"><b>lesclaz/selibrary</b></a> <sub>archived</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/brianpl990227.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianpl990227/dotnetgroup"><b>brianpl990227/dotnetgroup</b></a></td>
+<td align="right">70</td>
+<td><img src="https://github.com/brianpl990227.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianpl990227/dotnetgroup"><b>brianpl990227/dotnetgroup</b></a><br><sub>Proyecto para aprender :)</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">70</td>
-<td><img src="https://github.com/lenx443.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lenx443/netXenium"><b>lenx443/netXenium</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">2</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">71</td>
-<td><img src="https://github.com/aprezcuba24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aprezcuba24/CULabsjQueryBundle"><b>aprezcuba24/CULabsjQueryBundle</b></a></td>
+<td><img src="https://github.com/aprezcuba24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aprezcuba24/CULabsjQueryBundle"><b>aprezcuba24/CULabsjQueryBundle</b></a><br><sub>Bundle para Symfony2. Contiene fundamentalmente widget jQuery.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/saulin18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saulin18/Fitness-Club-Page"><b>saulin18/Fitness-Club-Page</b></a></td>
+<td><img src="https://github.com/saulin18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saulin18/Fitness-Club-Page"><b>saulin18/Fitness-Club-Page</b></a><br><sub>A modern fitness club landing page built with React, TypeScript, and shadcn/ui.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/pedrydev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedrydev/react-fluent"><b>pedrydev/react-fluent</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/sunecko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunecko/dotnet-fastendpoint-example"><b>sunecko/dotnet-fastendpoint-example</b></a></td>
+<td><img src="https://github.com/noakmilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noakmilo/KiwiDX"><b>noakmilo/KiwiDX</b></a><br><sub>A new way to drive KiwiSDR Network without a web browser.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
+<td align="right">74</td>
+<td><img src="https://github.com/pedrydev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedrydev/react-fluent"><b>pedrydev/react-fluent</b></a><br><sub>React + Fluent design starter kit</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
 <td align="right">75</td>
-<td><img src="https://github.com/YnievesDotNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YnievesDotNet/FourStream"><b>YnievesDotNet/FourStream</b></a></td>
+<td><img src="https://github.com/sunecko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunecko/dotnet-fastendpoint-example"><b>sunecko/dotnet-fastendpoint-example</b></a><br><sub>Web Api example using FastEndpoint, Dotnet 9.0, Swagger, Mapperly, FluentValidation.</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/YnievesDotNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YnievesDotNet/FourStream"><b>YnievesDotNet/FourStream</b></a><br><sub>A Websocket Server &amp; Client Interface for Laravel 5.1.x based in Hoa Project</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/chrisciokler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisciokler/aiwpa"><b>chrisciokler/aiwpa</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><img src="https://github.com/DaryllLorenzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DaryllLorenzo/Asteroid"><b>DaryllLorenzo/Asteroid</b></a></td>
+<td align="right">78</td>
+<td><img src="https://github.com/DaryllLorenzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DaryllLorenzo/Asteroid"><b>DaryllLorenzo/Asteroid</b></a><br><sub>Desktop application for Tropos and i&#42; modeling. Create interactive diagrams with actors, goals, dependencies, and resou…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><img src="https://github.com/rogerdv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogerdv/protoa"><b>rogerdv/protoa</b></a></td>
+<td align="right">79</td>
+<td><img src="https://github.com/lenx443.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lenx443/netXenium"><b>lenx443/netXenium</b></a><br><sub>Netxenium — Framework y lenguaje de scripting open source, ligero y escrito en C, orientado a hacking y automatización…</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/rogerdv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogerdv/protoa"><b>rogerdv/protoa</b></a><br><sub>Realtime Combat Prototype A (godot4)</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><img src="https://github.com/rogertm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogertm/twenty-em"><b>rogertm/twenty-em</b></a> <sub>archived</sub></td>
+<td align="right">81</td>
+<td><img src="https://github.com/rogertm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogertm/twenty-em"><b>rogertm/twenty-em</b></a> <sub>archived</sub><br><sub>WordPress Framework</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">80</td>
-<td><img src="https://github.com/noakmilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noakmilo/KiwiDX"><b>noakmilo/KiwiDX</b></a></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/Tnoob-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tnoob-dev/snake"><b>Tnoob-dev/snake</b></a></td>
+<td align="right">82</td>
+<td><img src="https://github.com/Tnoob-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tnoob-dev/snake"><b>Tnoob-dev/snake</b></a><br><sub>Trying to copy cat command from UNIX Systems, but now named snake xD</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/garciaguimeras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garciaguimeras/Nauta.Net"><b>garciaguimeras/Nauta.Net</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">83</td>
-<td><img src="https://github.com/Armando284.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Armando284/nodejs-vs-go-sorting-algorithms"><b>Armando284/nodejs-vs-go-sorting-algorithms</b></a></td>
+<td align="right">84</td>
+<td><img src="https://github.com/Armando284.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Armando284/nodejs-vs-go-sorting-algorithms"><b>Armando284/nodejs-vs-go-sorting-algorithms</b></a><br><sub>A test of speed for sorting algorithms bubble sort and merge sort in Node js and Go</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/thercstk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thercstk/filefish"><b>thercstk/filefish</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><img src="https://github.com/Luifegames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Luifegames/Chipojo-Language"><b>Luifegames/Chipojo-Language</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">86</td>
-<td><img src="https://github.com/luislicea1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luislicea1/skeleton-generator"><b>luislicea1/skeleton-generator</b></a></td>
+<td><img src="https://github.com/luislicea1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luislicea1/skeleton-generator"><b>luislicea1/skeleton-generator</b></a><br><sub>generate skeleton from image</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/mybess00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mybess00/one-look"><b>mybess00/one-look</b></a></td>
+<td><img src="https://github.com/mybess00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mybess00/one-look"><b>mybess00/one-look</b></a><br><sub>One Look it is a link unifier that emerges as an open source and self-hosted alternative to tools like Linktree, Contac…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/STaTbS21D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/STaTbS21D/Book_of_the_Dead_Sources"><b>STaTbS21D/Book&#95;of&#95;the&#95;Dead&#95;Sources</b></a></td>
+<td><img src="https://github.com/STaTbS21D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/STaTbS21D/Book_of_the_Dead_Sources"><b>STaTbS21D/Book&#95;of&#95;the&#95;Dead&#95;Sources</b></a><br><sub>Synoptic Edition of Book of the Dead Spell Sources from the 21st Dynasty</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>—</td>
@@ -655,70 +653,70 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/gorvet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gorvet/eltoqueapi"><b>gorvet/eltoqueapi</b></a></td>
+<td><img src="https://github.com/gorvet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gorvet/eltoqueapi"><b>gorvet/eltoqueapi</b></a><br><sub># An API service to check the value of the currency in the Cuban informal market using the information collected at htt…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/joserafael0160.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joserafael0160/Il-Gusto-Giusto"><b>joserafael0160/Il-Gusto-Giusto</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/LuisE-dex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuisE-dex/Blog-Card"><b>LuisE-dex/Blog-Card</b></a></td>
+<td><img src="https://github.com/LuisE-dex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuisE-dex/Blog-Card"><b>LuisE-dex/Blog-Card</b></a><br><sub>Frontend Mentor Challenge Solution using HTML and CSS with FlexBox and MediaQueries</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/T0N1-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/T0N1-Dev/react-tech-slider"><b>T0N1-Dev/react-tech-slider</b></a></td>
+<td align="right">93</td>
+<td><img src="https://github.com/T0N1-Dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/T0N1-Dev/react-tech-slider"><b>T0N1-Dev/react-tech-slider</b></a><br><sub>Un componente React básico y reutilizable para mostrar una lista deslizante de iconos con animación continua. Ideal par…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/YarielZC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YarielZC/ylink"><b>YarielZC/ylink</b></a></td>
+<td align="right">94</td>
+<td><img src="https://github.com/YarielZC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YarielZC/ylink"><b>YarielZC/ylink</b></a><br><sub>URL Shortener built with Python, FastAPI, and MongoDB. A simple and efficient API to create and manage short links.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/egmaleta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egmaleta/lucide-qwik"><b>egmaleta/lucide-qwik</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">6</td>
-<td>JavaScript</td>
+<td align="right">95</td>
+<td><img src="https://github.com/yllada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yllada/vpn-manager"><b>yllada/vpn-manager</b></a><br><sub>Modern GTK4 VPN Manager for Linux</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>Go</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/xcaim04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xcaim04/wildfire-detector"><b>xcaim04/wildfire-detector</b></a></td>
+<td align="right">96</td>
+<td><img src="https://github.com/xcaim04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xcaim04/wildfire-detector"><b>xcaim04/wildfire-detector</b></a><br><sub>Final project in numerical mathematics</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">97</td>
+<td><img src="https://github.com/cvillanueva94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cvillanueva94/mpd-generator"><b>cvillanueva94/mpd-generator</b></a><br><sub>MPD manifest generator for video streaming using Dashjs</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">3</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">98</td>
-<td><img src="https://github.com/cvillanueva94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cvillanueva94/mpd-generator"><b>cvillanueva94/mpd-generator</b></a></td>
+<td><img src="https://github.com/egmaleta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egmaleta/lucide-qwik"><b>egmaleta/lucide-qwik</b></a><br><sub>Lucide icon library package for Qwik applications</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/ScorpionXII.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ScorpionXII/isomap3d"><b>ScorpionXII/isomap3d</b></a></td>
+<td><img src="https://github.com/ScorpionXII.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ScorpionXII/isomap3d"><b>ScorpionXII/isomap3d</b></a><br><sub>Isometric Maps 3D Framework based on Away3D Flash Engine for web based games or city models</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>ActionScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/cujaeredsocial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cujaeredsocial/cujae-tree-library"><b>cujaeredsocial/cujae-tree-library</b></a></td>
+<td><img src="https://github.com/drt2856.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drt2856/general-project-example"><b>drt2856/general-project-example</b></a><br><sub>This is a simple general proyect of Spring Boot with PostgresSql, Tomcat Server, Spring Sequrity, JWT etc.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Java</td>
@@ -731,8 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 6 stars; 148 attributed candidates are tracked.
-- 40 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 6 stars; 145 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 90 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

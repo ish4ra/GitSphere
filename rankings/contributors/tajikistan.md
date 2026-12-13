@@ -79,7 +79,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/bezhan2009"><img src="https://avatars.githubusercontent.com/u/157696306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bezhan2009"><b>Karimov Bezhan</b></a><br><sub>&#64;bezhan2009 · 26 followers</sub></td>
+<td><a href="https://github.com/bezhan2009"><img src="https://avatars.githubusercontent.com/u/157696306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bezhan2009"><b>Karimov Bezhan</b></a><br><sub>&#64;bezhan2009 · 27 followers</sub></td>
 <td align="right"><b>733</b></td>
 <td align="right">727</td>
 <td align="right">0</td>
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/komilovsg"><img src="https://avatars.githubusercontent.com/u/130964745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/komilovsg"><b>Shakhron Komilov</b></a><br><sub>&#64;komilovsg · 11 followers</sub></td>
+<td><a href="https://github.com/komilovsg"><img src="https://avatars.githubusercontent.com/u/130964745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/komilovsg"><b>Shakhron Komilov</b></a><br><sub>&#64;komilovsg · 12 followers</sub></td>
 <td align="right"><b>717</b></td>
 <td align="right">611</td>
 <td align="right">68</td>
@@ -475,7 +475,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/KhairiddinSakhiev"><img src="https://avatars.githubusercontent.com/u/93430063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhairiddinSakhiev"><b>Khairiddin Sakhiev</b></a><br><sub>&#64;KhairiddinSakhiev · 45 followers</sub></td>
+<td><a href="https://github.com/KhairiddinSakhiev"><img src="https://avatars.githubusercontent.com/u/93430063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhairiddinSakhiev"><b>Khairiddin Sakhiev</b></a><br><sub>&#64;KhairiddinSakhiev · 44 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">34</td>
 <td align="right">5</td>
@@ -547,7 +547,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/Bakhtovarkhuja"><img src="https://avatars.githubusercontent.com/u/199922331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bakhtovarkhuja"><b>Bakhtovarkhuja/Shodmonov</b></a><br><sub>&#64;Bakhtovarkhuja · 9 followers</sub></td>
+<td><a href="https://github.com/Bakhtovarkhuja"><img src="https://avatars.githubusercontent.com/u/199922331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bakhtovarkhuja"><b>Bakhtovarkhuja/Shodmonov</b></a><br><sub>&#64;Bakhtovarkhuja · 10 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">24</td>
 <td align="right">10</td>
@@ -601,7 +601,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/usmonzodasomon"><img src="https://avatars.githubusercontent.com/u/135830386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/usmonzodasomon"><b>Somon Usmonzoda</b></a><br><sub>&#64;usmonzodasomon · 24 followers</sub></td>
+<td><a href="https://github.com/usmonzodasomon"><img src="https://avatars.githubusercontent.com/u/135830386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/usmonzodasomon"><b>Somon Usmonzoda</b></a><br><sub>&#64;usmonzodasomon · 25 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">26</td>
 <td align="right">0</td>
@@ -808,7 +808,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/ogabek0201"><img src="https://avatars.githubusercontent.com/u/76640273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ogabek0201"><b>Barotov Ogabek</b></a><br><sub>&#64;ogabek0201 · 25 followers</sub></td>
+<td><a href="https://github.com/ogabek0201"><img src="https://avatars.githubusercontent.com/u/76640273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ogabek0201"><b>Огабек Баротов</b></a><br><sub>&#64;ogabek0201 · 25 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td align="right">5</td>
@@ -1092,7 +1092,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 399 discovered developers (246 awaiting measurement).
+- **Measured:** 153 of 452 discovered developers (299 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 97 in round 1.

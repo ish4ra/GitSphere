@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **74** | 22 Nov 2026 | <a href="../../data/contributors/KY.json">JSON</a> |
+| 🟡 Provisional | **74** | 23 Nov 2026 | <a href="../../data/contributors/KY.json">JSON</a> |
 
 </div>
 
@@ -53,10 +53,10 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/0xpanicError"><img src="https://avatars.githubusercontent.com/u/107622640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xpanicError"><b>Yash Saraswat</b></a><br><sub>&#64;0xpanicError · 84 followers</sub></td>
-<td align="right"><b>735</b></td>
+<td align="right"><b>739</b></td>
 <td align="right">620</td>
-<td align="right">75</td>
-<td align="right">37</td>
+<td align="right">77</td>
+<td align="right">39</td>
 <td align="right">0</td>
 </tr>
 <tr>

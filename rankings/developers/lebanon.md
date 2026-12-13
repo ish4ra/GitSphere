@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Danyseifedine"><img src="https://avatars.githubusercontent.com/u/137558448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danyseifedine"><b>Dany Seifeddine</b></a><br><sub>&#64;Danyseifedine</sub></td>
-<td align="right"><b>1,164</b></td>
+<td align="right"><b>1,163</b></td>
 <td align="right">43</td>
 <td><sub>lebanon</sub></td>
 </tr>
@@ -310,16 +310,16 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/tahataha005"><img src="https://avatars.githubusercontent.com/u/112478911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tahataha005"><b>Taha Taha</b></a><br><sub>&#64;tahataha005</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">49</td>
+<td><a href="https://github.com/Ghamza-Jd"><img src="https://avatars.githubusercontent.com/u/26389705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghamza-Jd"><b>Hamza Jadid</b></a><br><sub>&#64;Ghamza-Jd</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">36</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/Ghamza-Jd"><img src="https://avatars.githubusercontent.com/u/26389705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghamza-Jd"><b>Hamza Jadid</b></a><br><sub>&#64;Ghamza-Jd</sub></td>
+<td><a href="https://github.com/tahataha005"><img src="https://avatars.githubusercontent.com/u/112478911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tahataha005"><b>Taha Taha</b></a><br><sub>&#64;tahataha005</sub></td>
 <td align="right"><b>58</b></td>
-<td align="right">36</td>
+<td align="right">49</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>

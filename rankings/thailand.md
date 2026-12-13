@@ -45,8 +45,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/danyuchn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danyuchn/asd-ste100-skill"><b>danyuchn/asd-ste100-skill</b></a><br><sub>ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing E…</sub></td>
-<td align="right"><b>7,381</b></td>
-<td align="right">426</td>
+<td align="right"><b>7,411</b></td>
+<td align="right">429</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -277,13 +277,13 @@
 <td align="right">37</td>
 <td><img src="https://github.com/megahertz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/megahertz/electron-log"><b>megahertz/electron-log</b></a><br><sub>Simple logging module Electron/Node.js/NW.js application. No dependencies. No complicated configuration.</sub></td>
 <td align="right"><b>1,481</b></td>
-<td align="right">136</td>
+<td align="right">135</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Ttanasart-pt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ttanasart-pt/Pixel-Composer"><b>Ttanasart-pt/Pixel-Composer</b></a><br><sub>Node base VFX editor for pixel art.</sub></td>
-<td align="right"><b>1,470</b></td>
+<td align="right"><b>1,474</b></td>
 <td align="right">99</td>
 <td>Game Maker Language</td>
 </tr>
@@ -291,7 +291,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/sahilm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sahilm/fuzzy"><b>sahilm/fuzzy</b></a><br><sub>Go library that provides fuzzy string matching optimized for filenames and code symbols in the style of Sublime Text, V…</sub></td>
 <td align="right"><b>1,456</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -402,8 +402,8 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/xan105.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xan105/Achievement-Watcher"><b>xan105/Achievement-Watcher</b></a> <sub>archived</sub><br><sub>A sexy achievement file parser with real-time notification, automatic screenshot and playtime tracking. View every achi…</sub></td>
-<td align="right"><b>989</b></td>
-<td align="right">100</td>
+<td align="right"><b>988</b></td>
+<td align="right">101</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 547 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

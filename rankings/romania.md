@@ -74,13 +74,13 @@
 <td align="right">8</td>
 <td><img src="https://github.com/serbanghita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serbanghita/Mobile-Detect"><b>serbanghita/Mobile-Detect</b></a><br><sub>Mobile&#95;Detect is a lightweight PHP class for detecting mobile devices (including tablets). It uses the User-Agent strin…</sub></td>
 <td align="right"><b>10,679</b></td>
-<td align="right">2,579</td>
+<td align="right">2,578</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ionuttbara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionuttbara/windows-defender-remover"><b>ionuttbara/windows-defender-remover</b></a><br><sub>A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11.</sub></td>
-<td align="right"><b>8,850</b></td>
+<td align="right"><b>8,855</b></td>
 <td align="right">553</td>
 <td>Batchfile</td>
 </tr>
@@ -416,8 +416,8 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/tiberiuzuld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiberiuzuld/angular-gridster2"><b>tiberiuzuld/angular-gridster2</b></a><br><sub>Angular gridster 2</sub></td>
-<td align="right"><b>1,351</b></td>
-<td align="right">385</td>
+<td align="right"><b>1,352</b></td>
+<td align="right">386</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -641,7 +641,7 @@
 <td align="right">89</td>
 <td><img src="https://github.com/imbaniac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbaniac/awesome-blockchain"><b>imbaniac/awesome-blockchain</b></a><br><sub>Curated list of blockchain services and exchanges 🔥🏦🔥🏦🔥🏦🔥</sub></td>
 <td align="right"><b>894</b></td>
-<td align="right">170</td>
+<td align="right">171</td>
 <td>—</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 782 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 143 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

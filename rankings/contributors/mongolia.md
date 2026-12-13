@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **116** | 22 Nov 2026 | <a href="../../data/contributors/MN.json">JSON</a> |
+| 🟡 Provisional | **116** | 23 Nov 2026 | <a href="../../data/contributors/MN.json">JSON</a> |
 
 </div>
 
@@ -521,8 +521,8 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/0Orchlon"><img src="https://avatars.githubusercontent.com/u/171538596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0Orchlon"><b>Orchlon</b></a><br><sub>&#64;0Orchlon · 1 followers</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">66</td>
+<td align="right"><b>69</b></td>
+<td align="right">64</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>

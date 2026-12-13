@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/TD.json">JSON</a> |
 
-> **Not yet re-verified.** 94 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 84 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -67,42 +67,42 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/ChatImproVR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChatImproVR/chatimprovr"><b>ChatImproVR/chatimprovr</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/ChatImproVR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChatImproVR/chatimprovr"><b>ChatImproVR/chatimprovr</b></a> <sub>archived</sub><br><sub>A Virtual World Platform for the future</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/malachieborohoul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malachieborohoul/mbschool"><b>malachieborohoul/mbschool</b></a></td>
+<td><img src="https://github.com/malachieborohoul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malachieborohoul/mbschool"><b>malachieborohoul/mbschool</b></a><br><sub>MbSchool is an E-Learning mobile app developed with Flutter and Node JS REST api</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/leScythekill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leScythekill/samp-anti-airbreak"><b>leScythekill/samp-anti-airbreak</b></a></td>
+<td><img src="https://github.com/leScythekill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leScythekill/samp-anti-airbreak"><b>leScythekill/samp-anti-airbreak</b></a><br><sub>Simple SA-MP library that uses PawnRakNet to detect airbreak cheats</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Pawn</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/KrunkerKA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KrunkerKA/KrunkerHack"><b>KrunkerKA/KrunkerHack</b></a></td>
-<td align="right"><b>6</b></td>
+<td><img src="https://github.com/KrunkerKA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KrunkerKA/KrunkerHack"><b>KrunkerKA/KrunkerHack</b></a><br><sub>Krunker.io hacks + a great HUD setup!</sub></td>
+<td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/AliMoussa10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliMoussa10/cylabacademy-ex-picoCTF"><b>AliMoussa10/cylabacademy-ex-picoCTF</b></a></td>
+<td><img src="https://github.com/AliMoussa10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliMoussa10/cylabacademy-ex-picoCTF"><b>AliMoussa10/cylabacademy-ex-picoCTF</b></a><br><sub>Welcome to my cylabacademy writeups collection. This repository contains step-by-step solutions for cylabacademy practi…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/Floppinqq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Floppinqq/floppaHack-src-git"><b>Floppinqq/floppaHack-src-git</b></a></td>
+<td><img src="https://github.com/Floppinqq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Floppinqq/floppaHack-src-git"><b>Floppinqq/floppaHack-src-git</b></a><br><sub>floppaHack-b1.1</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">8</td>
 <td>Java</td>
@@ -116,14 +116,14 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/ProdigyMathGameHacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ProdigyMathGameHacking/old-prodigypnp-website"><b>ProdigyMathGameHacking/old-prodigypnp-website</b></a></td>
+<td><img src="https://github.com/ProdigyMathGameHacking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ProdigyMathGameHacking/old-prodigypnp-website"><b>ProdigyMathGameHacking/old-prodigypnp-website</b></a><br><sub>The previous ProdigyPNP website.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/sulzokeboulin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sulzokeboulin/contrib-pool-3-781"><b>sulzokeboulin/contrib-pool-3-781</b></a></td>
+<td><img src="https://github.com/sulzokeboulin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sulzokeboulin/contrib-pool-3-781"><b>sulzokeboulin/contrib-pool-3-781</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -571,157 +571,157 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/dunpagedormen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dunpagedormen/dunpagedormen"><b>dunpagedormen/dunpagedormen</b></a></td>
+<td><img src="https://github.com/drkebfene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drkebfene/ACC-CANVAX-UNICEF-"><b>drkebfene/ACC-CANVAX-UNICEF-</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/dunpagedormen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dunpagedormen/dunpagedormen"><b>dunpagedormen/dunpagedormen</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/ENASTIC-GROUPE-4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ENASTIC-GROUPE-4/gestion-hotel"><b>ENASTIC-GROUPE-4/gestion-hotel</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Eng-ahmat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-ahmat/Learning-repo"><b>Eng-ahmat/Learning-repo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/ericbaouro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericbaouro/web_page"><b>ericbaouro/web&#95;page</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/faissalizedine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faissalizedine/faissalizedine"><b>faissalizedine/faissalizedine</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/fmarazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fmarazi/Skill-Gap-Analyzer---Data-Science-Project"><b>fmarazi/Skill-Gap-Analyzer---Data-Science-Project</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/forlamydreams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/forlamydreams/forlamydreams"><b>forlamydreams/forlamydreams</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/foye-jr1046.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foye-jr1046/foye-jr1046"><b>foye-jr1046/foye-jr1046</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/gabdibegabhingonne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabdibegabhingonne/Gabdib-GAB-HINGONNE"><b>gabdibegabhingonne/Gabdib-GAB-HINGONNE</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Geeks-IT-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Geeks-IT-Team/detection-face"><b>Geeks-IT-Team/detection-face</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Ghisdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ghisdev/alx-system_engineering-devops"><b>Ghisdev/alx-system&#95;engineering-devops</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/gloire4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gloire4/sgt-neobank"><b>gloire4/sgt-neobank</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/goofy-ahh-ringtone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goofy-ahh-ringtone/goofy-ahh-ringtone"><b>goofy-ahh-ringtone/goofy-ahh-ringtone</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/HamzaHassaneHisseine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HamzaHassaneHisseine/Base-de-donn-es-Global-Business"><b>HamzaHassaneHisseine/Base-de-donn-es-Global-Business</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/harundjibrin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harundjibrin/CertSys"><b>harundjibrin/CertSys</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Hazel-Tech4Chad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hazel-Tech4Chad/tecte"><b>Hazel-Tech4Chad/tecte</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/IDontAName.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDontAName/werewolf"><b>IDontAName/werewolf</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/instaforum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/instaforum/foruminsta"><b>instaforum/foruminsta</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/issahassan5555.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/issahassan5555/issahassan5555"><b>issahassan5555/issahassan5555</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/jibaleysolution.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jibaleysolution/ui-kit"><b>jibaleysolution/ui-kit</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/JimsForensics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JimsForensics/demo-memory-wannacry"><b>JimsForensics/demo-memory-wannacry</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/jose-osilveira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jose-osilveira/PawLink"><b>jose-osilveira/PawLink</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -732,9 +732,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 94 entries were carried over from the previous dataset and are pending revalidation.
+- 84 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 18 of 74 in round 1.
+- **Location discovery:** term 21 of 74 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

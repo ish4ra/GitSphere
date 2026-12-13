@@ -101,14 +101,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/mrexodia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrexodia/ida-pro-mcp"><b>mrexodia/ida-pro-mcp</b></a><br><sub>AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.</sub></td>
-<td align="right"><b>13,735</b></td>
-<td align="right">1,697</td>
+<td align="right"><b>13,743</b></td>
+<td align="right">1,700</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/piotrwitek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piotrwitek/react-redux-typescript-guide"><b>piotrwitek/react-redux-typescript-guide</b></a><br><sub>The complete guide to static typing in &quot;React &amp; Redux&quot; apps using TypeScript</sub></td>
-<td align="right"><b>13,247</b></td>
+<td align="right"><b>13,246</b></td>
 <td align="right">1,095</td>
 <td>TypeScript</td>
 </tr>
@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/piotrplenik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piotrplenik/clean-code-php"><b>piotrplenik/clean-code-php</b></a><br><sub>:bathtub: Clean Code concepts adapted for PHP</sub></td>
-<td align="right"><b>12,452</b></td>
+<td align="right"><b>12,451</b></td>
 <td align="right">2,219</td>
 <td>PHP</td>
 </tr>
@@ -136,8 +136,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/szimek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szimek/signature_pad"><b>szimek/signature&#95;pad</b></a><br><sub>HTML5 canvas based smooth signature drawing</sub></td>
-<td align="right"><b>12,083</b></td>
-<td align="right">2,160</td>
+<td align="right"><b>12,084</b></td>
+<td align="right">2,159</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/software-mansion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/software-mansion/react-native-reanimated"><b>software-mansion/react-native-reanimated</b></a><br><sub>React Native&#39;s Animated library reimplemented</sub></td>
-<td align="right"><b>11,140</b></td>
+<td align="right"><b>11,142</b></td>
 <td align="right">1,580</td>
 <td>TypeScript</td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/tporadowski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tporadowski/redis"><b>tporadowski/redis</b></a><br><sub>Native port of Redis for Windows. Redis is an in-memory database that persists on disk. The data model is key-value, bu…</sub></td>
-<td align="right"><b>10,293</b></td>
+<td align="right"><b>10,292</b></td>
 <td align="right">1,163</td>
 <td>C</td>
 </tr>
@@ -193,7 +193,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/juliocesarfort.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juliocesarfort/public-pentesting-reports"><b>juliocesarfort/public-pentesting-reports</b></a><br><sub>A list of public penetration test reports published by several consulting firms and academic security groups.</sub></td>
 <td align="right"><b>9,863</b></td>
-<td align="right">2,192</td>
+<td align="right">2,193</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/koral--.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koral--/android-gif-drawable"><b>koral--/android-gif-drawable</b></a><br><sub>Views and Drawable for displaying animated GIFs on Android</sub></td>
-<td align="right"><b>9,641</b></td>
+<td align="right"><b>9,642</b></td>
 <td align="right">1,784</td>
 <td>Java</td>
 </tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/vi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vi/websocat"><b>vi/websocat</b></a><br><sub>Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions</sub></td>
-<td align="right"><b>8,773</b></td>
+<td align="right"><b>8,775</b></td>
 <td align="right">337</td>
 <td>Rust</td>
 </tr>
@@ -284,7 +284,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/software-mansion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/software-mansion/react-native-svg"><b>software-mansion/react-native-svg</b></a><br><sub>SVG library for React Native, React Native Web, and plain React web projects.</sub></td>
 <td align="right"><b>8,015</b></td>
-<td align="right">1,241</td>
+<td align="right">1,243</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -346,22 +346,22 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/piotrkulpinski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piotrkulpinski/open-source-alternatives"><b>piotrkulpinski/open-source-alternatives</b></a><br><sub>Curated list of open source alternatives to proprietary software.</sub></td>
-<td align="right"><b>6,971</b></td>
-<td align="right">348</td>
+<td align="right"><b>6,973</b></td>
+<td align="right">349</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/pawelsalawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pawelsalawa/letos"><b>pawelsalawa/letos</b></a><br><sub>A free, open source, multi-platform SQLite database manager.</sub></td>
-<td align="right"><b>6,850</b></td>
-<td align="right">669</td>
+<td align="right"><b>6,851</b></td>
+<td align="right">670</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/software-mansion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/software-mansion/react-native-gesture-handler"><b>software-mansion/react-native-gesture-handler</b></a><br><sub>Declarative API exposing platform native touch and gesture system to React Native.</sub></td>
 <td align="right"><b>6,813</b></td>
-<td align="right">1,097</td>
+<td align="right">1,100</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,533 stars; 150 attributed candidates are tracked.
-- 145 multi-repository owners are queued for expansion.
+- 127 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

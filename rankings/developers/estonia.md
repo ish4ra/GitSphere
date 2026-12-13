@@ -500,7 +500,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/andrii-bodnar"><img src="https://avatars.githubusercontent.com/u/29282228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrii-bodnar"><b>Andrii Bodnar</b></a><br><sub>&#64;andrii-bodnar</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">43</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -534,17 +534,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/yigitsadic"><img src="https://avatars.githubusercontent.com/u/727840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yigitsadic"><b>Yiğit Sadıç</b></a><br><sub>&#64;yigitsadic</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">43</td>
+<td><sub>Tallinn</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/azdanov"><img src="https://avatars.githubusercontent.com/u/6123841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azdanov"><b>Anton Ždanov</b></a><br><sub>&#64;azdanov</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">32</td>
 <td><sub>Tallinn, Estonia</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/yigitsadic"><img src="https://avatars.githubusercontent.com/u/727840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yigitsadic"><b>Yiğit Sadıç</b></a><br><sub>&#64;yigitsadic</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">43</td>
-<td><sub>Tallinn</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -2531,7 +2531,7 @@
 <td align="right">359</td>
 <td><a href="https://github.com/dknight"><img src="https://avatars.githubusercontent.com/u/74401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dknight"><b>Dmitri Smirnov</b></a><br><sub>&#64;dknight</sub></td>
 <td align="right"><b>28</b></td>
-<td align="right">0</td>
+<td align="right">52</td>
 <td><sub>Estonia, Tallinn</sub></td>
 </tr>
 <tr>

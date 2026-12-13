@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/sufeidechabei"><img src="https://avatars.githubusercontent.com/u/26901984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sufeidechabei"><b>Hao Zhang</b></a><br><sub>&#64;sufeidechabei</sub></td>
 <td align="right"><b>124</b></td>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><sub>刚果</sub></td>
 </tr>
 <tr>
@@ -492,17 +492,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/SnackeyesD"><img src="https://avatars.githubusercontent.com/u/155698693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SnackeyesD"><b>SAYI Gloire</b></a><br><sub>&#64;SnackeyesD</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">12</td>
+<td><sub>Brazzaville, Congo</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/gabybriel"><img src="https://avatars.githubusercontent.com/u/112625853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabybriel"><b>Gaby Briel</b></a><br><sub>&#64;gabybriel</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">11</td>
 <td><sub>Pointe-Noire Congo Brazzaville</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/SnackeyesD"><img src="https://avatars.githubusercontent.com/u/155698693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SnackeyesD"><b>SAYI Gloire</b></a><br><sub>&#64;SnackeyesD</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">11</td>
-<td><sub>Brazzaville, Congo</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

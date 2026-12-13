@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Langageneo"><img src="https://avatars.githubusercontent.com/u/215563629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Langageneo"><b>Parfait Guiri</b></a><br><sub>&#64;Langageneo</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>406</b></td>
 <td align="right">48</td>
 <td><sub>Abidjan Côte d&#39;Ivoire</sub></td>
 </tr>
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/houssenedao"><img src="https://avatars.githubusercontent.com/u/16049399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/houssenedao"><b>Houssene Dao</b></a><br><sub>&#64;houssenedao</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">68</td>
 <td><sub>Côte d&#39;ivoire, Abidjan</sub></td>
 </tr>
@@ -352,31 +352,31 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/JeanStephDev"><img src="https://avatars.githubusercontent.com/u/204237544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeanStephDev"><b>JEAN-STEPH DEV</b></a><br><sub>&#64;JeanStephDev</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">34</td>
-<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/sylvestreseni"><img src="https://avatars.githubusercontent.com/u/10410330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sylvestreseni"><b>sylvestreseni</b></a><br><sub>&#64;sylvestreseni</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">6</td>
 <td><sub>Côte d&#39;Ivoire, Abidjan , Cocody</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/mansasidibe"><img src="https://avatars.githubusercontent.com/u/87320382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mansasidibe"><b>Arouna SIDIBE</b></a><br><sub>&#64;mansasidibe</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">49</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/adrielzimbril"><img src="https://avatars.githubusercontent.com/u/109924237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrielzimbril"><b>Adriel Zimbril</b></a><br><sub>&#64;adrielzimbril</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">37</td>
 <td><sub>Abidjan, Ivory Coast</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/JeanStephDev"><img src="https://avatars.githubusercontent.com/u/204237544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeanStephDev"><b>JEAN-STEPH DEV</b></a><br><sub>&#64;JeanStephDev</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">34</td>
+<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -513,24 +513,24 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/codescooper"><img src="https://avatars.githubusercontent.com/u/63173572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codescooper"><b>Code Scooper</b></a><br><sub>&#64;codescooper</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">45</td>
+<td><sub>Abidjan, Côte d&#39;ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/Oguidan"><img src="https://avatars.githubusercontent.com/u/59688498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oguidan"><b>Michael Oguidan</b></a><br><sub>&#64;Oguidan</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">30</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/saintjose"><img src="https://avatars.githubusercontent.com/u/17194901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saintjose"><b>José Amani</b></a><br><sub>&#64;saintjose</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">4</td>
 <td><sub>Côte d&#39;ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/codescooper"><img src="https://avatars.githubusercontent.com/u/63173572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codescooper"><b>Code Scooper</b></a><br><sub>&#64;codescooper</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">45</td>
-<td><sub>Abidjan, Côte d&#39;ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -1129,178 +1129,178 @@
 </tr>
 <tr>
 <td align="right">159</td>
-<td><a href="https://github.com/fidelewa"><img src="https://avatars.githubusercontent.com/u/21201297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fidelewa"><b>fiderlet</b></a><br><sub>&#64;fidelewa</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">14</td>
-<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">160</td>
 <td><a href="https://github.com/RodrigueAk47"><img src="https://avatars.githubusercontent.com/u/64306575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodrigueAk47"><b>Rodrigue Assohou</b></a><br><sub>&#64;RodrigueAk47</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">12</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">161</td>
+<td align="right">160</td>
 <td><a href="https://github.com/SouleymaneTieba"><img src="https://avatars.githubusercontent.com/u/115400784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouleymaneTieba"><b>Souleymane Tieba</b></a><br><sub>&#64;SouleymaneTieba</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">12</td>
 <td><sub>Ivory coast</sub></td>
 </tr>
 <tr>
-<td align="right">162</td>
+<td align="right">161</td>
 <td><a href="https://github.com/dagbokady"><img src="https://avatars.githubusercontent.com/u/250537549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagbokady"><b>Dagbo Kady</b></a><br><sub>&#64;dagbokady</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">11</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">163</td>
+<td align="right">162</td>
 <td><a href="https://github.com/XpertizeOfficiel"><img src="https://avatars.githubusercontent.com/u/84018462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XpertizeOfficiel"><b>Xpertize</b></a><br><sub>&#64;XpertizeOfficiel</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td><sub>Abidjan Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">164</td>
+<td align="right">163</td>
 <td><a href="https://github.com/Ko0ler"><img src="https://avatars.githubusercontent.com/u/83928228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ko0ler"><b>Mohamed OUEDRAOGO</b></a><br><sub>&#64;Ko0ler</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td><sub>Abidjan, Ivory Coast</sub></td>
 </tr>
 <tr>
-<td align="right">165</td>
+<td align="right">164</td>
 <td><a href="https://github.com/alexkanga"><img src="https://avatars.githubusercontent.com/u/60439051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexkanga"><b>Alexandre Kanga</b></a><br><sub>&#64;alexkanga</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">78</td>
 <td><sub>Ivory Coast</sub></td>
 </tr>
 <tr>
-<td align="right">166</td>
+<td align="right">165</td>
 <td><a href="https://github.com/DanielShofela"><img src="https://avatars.githubusercontent.com/u/156681860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielShofela"><b>Student</b></a><br><sub>&#64;DanielShofela</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">66</td>
 <td><sub>abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">167</td>
+<td align="right">166</td>
 <td><a href="https://github.com/ShiroTeky"><img src="https://avatars.githubusercontent.com/u/4098013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShiroTeky"><b>Hubert Tecleky</b></a><br><sub>&#64;ShiroTeky</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">58</td>
 <td><sub>Ivory Coast</sub></td>
 </tr>
 <tr>
-<td align="right">168</td>
+<td align="right">167</td>
 <td><a href="https://github.com/abeudev"><img src="https://avatars.githubusercontent.com/u/23178535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abeudev"><b>ABEU KPIDI FREDERIC</b></a><br><sub>&#64;abeudev</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">50</td>
 <td><sub>Ivory Coast</sub></td>
 </tr>
 <tr>
-<td align="right">169</td>
+<td align="right">168</td>
 <td><a href="https://github.com/Frejuste26"><img src="https://avatars.githubusercontent.com/u/147668225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frejuste26"><b>Frejuste Dev</b></a><br><sub>&#64;Frejuste26</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">47</td>
 <td><sub>Abidjan Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">170</td>
+<td align="right">169</td>
 <td><a href="https://github.com/mmddevs"><img src="https://avatars.githubusercontent.com/u/204372489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmddevs"><b>MMD.Dev</b></a><br><sub>&#64;mmddevs</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">38</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">171</td>
+<td align="right">170</td>
 <td><a href="https://github.com/suprac0de"><img src="https://avatars.githubusercontent.com/u/60094006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suprac0de"><b>David BONGOUADE</b></a><br><sub>&#64;suprac0de</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">34</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">172</td>
+<td align="right">171</td>
 <td><a href="https://github.com/jordyNdri"><img src="https://avatars.githubusercontent.com/u/53052083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jordyNdri"><b>Jordy Ndri</b></a><br><sub>&#64;jordyNdri</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">29</td>
 <td><sub>Ivory Coast</sub></td>
 </tr>
 <tr>
-<td align="right">173</td>
+<td align="right">172</td>
 <td><a href="https://github.com/mmct13"><img src="https://avatars.githubusercontent.com/u/82033905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmct13"><b>Marshall Christ-Trésor</b></a><br><sub>&#64;mmct13</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">29</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">174</td>
+<td align="right">173</td>
 <td><a href="https://github.com/aives81"><img src="https://avatars.githubusercontent.com/u/51080283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aives81"><b>Dago Yves Roland DEBO</b></a><br><sub>&#64;aives81</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">25</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">175</td>
+<td align="right">174</td>
 <td><a href="https://github.com/ly2ly"><img src="https://avatars.githubusercontent.com/u/7696009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ly2ly"><b>Richmond FIKO</b></a><br><sub>&#64;ly2ly</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">23</td>
 <td><sub>Cote d&#39;Ivoire (Ivory Coast)</sub></td>
 </tr>
 <tr>
-<td align="right">176</td>
+<td align="right">175</td>
 <td><a href="https://github.com/travyyx"><img src="https://avatars.githubusercontent.com/u/163590820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/travyyx"><b>Travislicious.</b></a><br><sub>&#64;travyyx</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">23</td>
 <td><sub>Ivory Coast</sub></td>
 </tr>
 <tr>
-<td align="right">177</td>
+<td align="right">176</td>
 <td><a href="https://github.com/23cyy"><img src="https://avatars.githubusercontent.com/u/113162556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/23cyy"><b>Cyrille N&#39;DAH</b></a><br><sub>&#64;23cyy</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">22</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">178</td>
+<td align="right">177</td>
 <td><a href="https://github.com/Jordanadopo"><img src="https://avatars.githubusercontent.com/u/45541442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jordanadopo"><b>Jordan Adopo</b></a><br><sub>&#64;Jordanadopo</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">21</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">179</td>
+<td align="right">178</td>
 <td><a href="https://github.com/AdamLonewolf"><img src="https://avatars.githubusercontent.com/u/79613939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdamLonewolf"><b>Adam Coulibaly</b></a><br><sub>&#64;AdamLonewolf</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">20</td>
 <td><sub>Côte d&#39;ivoire, Abidjan</sub></td>
 </tr>
 <tr>
-<td align="right">180</td>
+<td align="right">179</td>
 <td><a href="https://github.com/stphdenis"><img src="https://avatars.githubusercontent.com/u/234334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stphdenis"><b>sdenis</b></a><br><sub>&#64;stphdenis</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">20</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">181</td>
+<td align="right">180</td>
 <td><a href="https://github.com/zampou-code"><img src="https://avatars.githubusercontent.com/u/61590753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zampou-code"><b>Zi Code</b></a><br><sub>&#64;zampou-code</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">20</td>
 <td><sub>Abidjan, Ivory Coast</sub></td>
 </tr>
 <tr>
-<td align="right">182</td>
+<td align="right">181</td>
 <td><a href="https://github.com/nbesoro"><img src="https://avatars.githubusercontent.com/u/146833607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbesoro"><b>Nbe Soro</b></a><br><sub>&#64;nbesoro</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">18</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">183</td>
+<td align="right">182</td>
 <td><a href="https://github.com/0x77chris"><img src="https://avatars.githubusercontent.com/u/193618895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x77chris"><b>chris</b></a><br><sub>&#64;0x77chris</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">14</td>
 <td><sub>Ivory Coast</sub></td>
+</tr>
+<tr>
+<td align="right">183</td>
+<td><a href="https://github.com/fidelewa"><img src="https://avatars.githubusercontent.com/u/21201297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fidelewa"><b>fiderlet</b></a><br><sub>&#64;fidelewa</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">14</td>
+<td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">184</td>
@@ -1880,7 +1880,7 @@
 <td align="right">266</td>
 <td><a href="https://github.com/angyK-dev"><img src="https://avatars.githubusercontent.com/u/6215471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angyK-dev"><b>Ange Kouakou</b></a><br><sub>&#64;angyK-dev</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">49</td>
+<td align="right">51</td>
 <td><sub>Abidjan - Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>

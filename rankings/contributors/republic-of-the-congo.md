@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **120** | 22 Nov 2026 | <a href="../../data/contributors/CG.json">JSON</a> |
+| 🟡 Provisional | **120** | 23 Nov 2026 | <a href="../../data/contributors/CG.json">JSON</a> |
 
 </div>
 
@@ -349,6 +349,15 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/OrionWambert"><img src="https://avatars.githubusercontent.com/u/31405783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OrionWambert"><b>Orion WAMBERT</b></a><br><sub>&#64;OrionWambert · 22 followers</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">76</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/azizcoder3"><img src="https://avatars.githubusercontent.com/u/209327877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azizcoder3"><b>Aziz Coder 3.0</b></a><br><sub>&#64;azizcoder3 · 0 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">81</td>
@@ -357,22 +366,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/EDIBAKS"><img src="https://avatars.githubusercontent.com/u/116803889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EDIBAKS"><b>BAKALUBA EDWARD</b></a><br><sub>&#64;EDIBAKS · 0 followers</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">87</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/OrionWambert"><img src="https://avatars.githubusercontent.com/u/31405783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OrionWambert"><b>Orion WAMBERT</b></a><br><sub>&#64;OrionWambert · 22 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">74</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">40</td>

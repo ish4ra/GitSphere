@@ -172,7 +172,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/raulmur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raulmur/ORB_SLAM2"><b>raulmur/ORB&#95;SLAM2</b></a><br><sub>Real-Time SLAM for Monocular, Stereo and RGB-D Cameras, with Loop Detection and Relocalization Capabilities</sub></td>
 <td align="right"><b>10,287</b></td>
-<td align="right">4,732</td>
+<td align="right">4,731</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/six2dez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/six2dez/reconftw"><b>six2dez/reconftw</b></a><br><sub>reconFTW is a tool designed to perform automated recon on a target domain by running the best set of tools to perform s…</sub></td>
-<td align="right"><b>8,458</b></td>
-<td align="right">1,279</td>
+<td align="right"><b>8,460</b></td>
+<td align="right">1,280</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Juanpe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Juanpe/About-SwiftUI"><b>Juanpe/About-SwiftUI</b></a><br><sub>Gathering all info published, both by Apple and by others, about new framework SwiftUI.</sub></td>
-<td align="right"><b>7,083</b></td>
+<td align="right"><b>7,084</b></td>
 <td align="right">673</td>
 <td>Swift</td>
 </tr>
@@ -270,7 +270,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/gpbl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gpbl/react-day-picker"><b>gpbl/react-day-picker</b></a><br><sub>DayPicker is a customizable date picker component for React. Add date pickers, calendars, and date inputs to your web a…</sub></td>
 <td align="right"><b>6,867</b></td>
-<td align="right">788</td>
+<td align="right">789</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/GrenderG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrenderG/Toasty"><b>GrenderG/Toasty</b></a><br><sub>The usual Toast, but with steroids 💪</sub></td>
-<td align="right"><b>6,558</b></td>
+<td align="right"><b>6,557</b></td>
 <td align="right">799</td>
 <td>Java</td>
 </tr>
@@ -304,7 +304,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/pheralb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pheralb/svgl"><b>pheralb/svgl</b></a><br><sub>🧩 A beautiful library with SVG logos. Built with Sveltekit &amp; Tailwind CSS.</sub></td>
-<td align="right"><b>6,435</b></td>
+<td align="right"><b>6,437</b></td>
 <td align="right">904</td>
 <td>TypeScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,201 stars; 150 attributed candidates are tracked.
-- 141 multi-repository owners are queued for expansion.
+- 129 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

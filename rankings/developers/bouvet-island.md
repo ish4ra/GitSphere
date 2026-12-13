@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/PythonshellDebugwindow"><img src="https://avatars.githubusercontent.com/u/65022661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PythonshellDebugwindow"><b>PythonshellDebugwindow</b></a><br><sub>&#64;PythonshellDebugwindow</sub></td>
-<td align="right"><b>13</b></td>
+<td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td><sub>Bouvet Island</sub></td>
 </tr>

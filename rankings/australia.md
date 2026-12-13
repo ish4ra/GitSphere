@@ -241,14 +241,14 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/TheCherno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheCherno/Hazel"><b>TheCherno/Hazel</b></a><br><sub>Hazel Engine</sub></td>
-<td align="right"><b>13,151</b></td>
+<td align="right"><b>13,152</b></td>
 <td align="right">1,554</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/abraunegg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abraunegg/onedrive"><b>abraunegg/onedrive</b></a><br><sub>OneDrive Client for Linux</sub></td>
-<td align="right"><b>13,073</b></td>
+<td align="right"><b>13,075</b></td>
 <td align="right">922</td>
 <td>D</td>
 </tr>
@@ -262,7 +262,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/atomiks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atomiks/tippyjs"><b>atomiks/tippyjs</b></a> <sub>archived</sub><br><sub>Tooltip, popover, dropdown, and menu library</sub></td>
-<td align="right"><b>12,221</b></td>
+<td align="right"><b>12,222</b></td>
 <td align="right">540</td>
 <td>JavaScript</td>
 </tr>
@@ -276,14 +276,14 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/betaflight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/betaflight/betaflight"><b>betaflight/betaflight</b></a><br><sub>Open Source Flight Controller Firmware</sub></td>
-<td align="right"><b>11,892</b></td>
-<td align="right">4,211</td>
+<td align="right"><b>11,893</b></td>
+<td align="right">4,213</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/jhy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jhy/jsoup"><b>jhy/jsoup</b></a><br><sub>jsoup: the Java HTML parser, built for HTML editing, cleaning, scraping, and XSS safety.</sub></td>
-<td align="right"><b>11,427</b></td>
+<td align="right"><b>11,428</b></td>
 <td align="right">2,348</td>
 <td>Java</td>
 </tr>
@@ -297,8 +297,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/stenzek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stenzek/duckstation"><b>stenzek/duckstation</b></a><br><sub>Fast PlayStation 1 emulator for x86-64/AArch32/AArch64/RV64</sub></td>
-<td align="right"><b>11,148</b></td>
-<td align="right">1,004</td>
+<td align="right"><b>11,151</b></td>
+<td align="right">1,005</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -332,8 +332,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/joho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joho/godotenv"><b>joho/godotenv</b></a><br><sub>A Go port of Ruby&#39;s dotenv library (Loads environment variables from .env files)</sub></td>
-<td align="right"><b>10,695</b></td>
-<td align="right">472</td>
+<td align="right"><b>10,696</b></td>
+<td align="right">474</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -367,8 +367,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/yonaskolb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yonaskolb/XcodeGen"><b>yonaskolb/XcodeGen</b></a><br><sub>A Swift command line tool for generating your Xcode project</sub></td>
-<td align="right"><b>9,025</b></td>
-<td align="right">917</td>
+<td align="right"><b>9,028</b></td>
+<td align="right">918</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -430,7 +430,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/a1studmuffin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a1studmuffin/SpaceshipGenerator"><b>a1studmuffin/SpaceshipGenerator</b></a><br><sub>A Blender script to procedurally generate 3D spaceships</sub></td>
-<td align="right"><b>7,875</b></td>
+<td align="right"><b>7,876</b></td>
 <td align="right">451</td>
 <td>Python</td>
 </tr>
@@ -459,7 +459,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/sammchardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sammchardy/python-binance"><b>sammchardy/python-binance</b></a><br><sub>Binance Exchange API python implementation for automated trading</sub></td>
 <td align="right"><b>7,229</b></td>
-<td align="right">2,262</td>
+<td align="right">2,261</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -487,7 +487,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/sj26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sj26/mailcatcher"><b>sj26/mailcatcher</b></a><br><sub>Catches mail and serves it through a dream.</sub></td>
 <td align="right"><b>6,784</b></td>
-<td align="right">604</td>
+<td align="right">603</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -513,17 +513,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/wuyoscar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wuyoscar/GPT-Image2-Skill"><b>wuyoscar/GPT-Image2-Skill</b></a><br><sub>GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing</sub></td>
+<td align="right"><b>6,338</b></td>
+<td align="right">503</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/dragen1860.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dragen1860/TensorFlow-2.x-Tutorials"><b>dragen1860/TensorFlow-2.x-Tutorials</b></a><br><sub>TensorFlow 2.x version&#39;s Tutorials and Examples, including CNN, RNN, GAN, Auto-Encoders, FasterRCNN, GPT, BERT examples…</sub></td>
 <td align="right"><b>6,337</b></td>
 <td align="right">2,169</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/wuyoscar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wuyoscar/GPT-Image2-Skill"><b>wuyoscar/GPT-Image2-Skill</b></a><br><sub>GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing</sub></td>
-<td align="right"><b>6,335</b></td>
-<td align="right">503</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -675,8 +675,8 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/joho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joho/awesome-code-review"><b>joho/awesome-code-review</b></a><br><sub>An &quot;Awesome&quot; list of code review resources - articles, papers, tools, etc</sub></td>
-<td align="right"><b>5,213</b></td>
-<td align="right">423</td>
+<td align="right"><b>5,214</b></td>
+<td align="right">424</td>
 <td>—</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4,950 stars; 150 attributed candidates are tracked.
-- 134 multi-repository owners are queued for expansion.
+- 116 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

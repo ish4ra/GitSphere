@@ -196,7 +196,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/andrii-bodnar"><img src="https://avatars.githubusercontent.com/u/29282228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrii-bodnar"><b>Andrii Bodnar</b></a><br><sub>&#64;andrii-bodnar · 131 followers</sub></td>
+<td><a href="https://github.com/andrii-bodnar"><img src="https://avatars.githubusercontent.com/u/29282228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrii-bodnar"><b>Andrii Bodnar</b></a><br><sub>&#64;andrii-bodnar · 130 followers</sub></td>
 <td align="right"><b>2,153</b></td>
 <td align="right">695</td>
 <td align="right">396</td>
@@ -691,15 +691,6 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/vvscode"><img src="https://avatars.githubusercontent.com/u/6904368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vvscode"><b>Vasiliy Vanchuk</b></a><br><sub>&#64;vvscode · 501 followers</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">60</td>
-<td align="right">18</td>
-<td align="right">75</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/hellwolf"><img src="https://avatars.githubusercontent.com/u/186660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellwolf"><b>Miao ZhiCheng</b></a><br><sub>&#64;hellwolf · 148 followers</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">52</td>
@@ -708,7 +699,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/srcnalt"><img src="https://avatars.githubusercontent.com/u/3163281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srcnalt"><b>Sercan (Sarge) Altundas</b></a><br><sub>&#64;srcnalt · 242 followers</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">127</td>
@@ -717,7 +708,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/elvintaghizade14"><img src="https://avatars.githubusercontent.com/u/38504175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elvintaghizade14"><b>Elvin Taghizade</b></a><br><sub>&#64;elvintaghizade14 · 166 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">145</td>
@@ -726,7 +717,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/SiiMeR"><img src="https://avatars.githubusercontent.com/u/16091040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiiMeR"><b>Siim Raudsepp</b></a><br><sub>&#64;SiiMeR · 43 followers</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">143</td>
@@ -735,7 +726,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/rebane2001"><img src="https://avatars.githubusercontent.com/u/6316541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebane2001"><b>Lyra Rebane</b></a><br><sub>&#64;rebane2001 · 893 followers</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">133</td>
@@ -744,7 +735,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/aivarannamaa"><img src="https://avatars.githubusercontent.com/u/1802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivarannamaa"><b>Aivar Annamaa</b></a><br><sub>&#64;aivarannamaa · 255 followers</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">141</td>
@@ -753,7 +744,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/mroman42"><img src="https://avatars.githubusercontent.com/u/5337877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mroman42"><b>Mario Román</b></a><br><sub>&#64;mroman42 · 224 followers</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">138</td>
@@ -762,7 +753,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/kuttim"><img src="https://avatars.githubusercontent.com/u/41844956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuttim"><b>Mikk</b></a><br><sub>&#64;kuttim · 113 followers</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">109</td>
@@ -771,7 +762,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/350d"><img src="https://avatars.githubusercontent.com/u/429208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/350d"><b>Vladimir Sobolev</b></a><br><sub>&#64;350d · 53 followers</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">78</td>
@@ -780,7 +771,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/CombatBoy123"><img src="https://avatars.githubusercontent.com/u/102254099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CombatBoy123"><b>Kristen</b></a><br><sub>&#64;CombatBoy123 · 1 followers</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">99</td>
@@ -789,13 +780,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Avamander"><img src="https://avatars.githubusercontent.com/u/5392141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Avamander"><b>Avamander</b></a><br><sub>&#64;Avamander · 87 followers</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">49</td>
 <td align="right">42</td>
 <td align="right">0</td>
 <td align="right">17</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/vvscode"><img src="https://avatars.githubusercontent.com/u/6904368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vvscode"><b>Vasiliy Vanchuk</b></a><br><sub>&#64;vvscode · 501 followers</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">29</td>
+<td align="right">11</td>
+<td align="right">72</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">87</td>

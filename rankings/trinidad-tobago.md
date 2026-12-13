@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/TT.json">JSON</a> |
 
-> **Not yet re-verified.** 42 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 28 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -431,42 +431,42 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/Spartanlasergun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spartanlasergun/calendar_widget"><b>Spartanlasergun/calendar&#95;widget</b></a></td>
+<td><img src="https://github.com/Spartanlasergun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spartanlasergun/calendar_widget"><b>Spartanlasergun/calendar&#95;widget</b></a><br><sub>Calendar widget for use with python tkinter</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/martial-plains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martial-plains/rust-macios"><b>martial-plains/rust-macios</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/martial-plains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martial-plains/rust-macios"><b>martial-plains/rust-macios</b></a> <sub>archived</sub><br><sub>Rust bindings to frameworks made by Apple</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/aaronbesson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aaronbesson/MyOutfitAI-Chrome-Externsion"><b>aaronbesson/MyOutfitAI-Chrome-Externsion</b></a></td>
+<td><img src="https://github.com/aaronbesson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aaronbesson/MyOutfitAI-Chrome-Externsion"><b>aaronbesson/MyOutfitAI-Chrome-Externsion</b></a> <sub>archived</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/nisegami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nisegami/grand-order-reroller"><b>nisegami/grand-order-reroller</b></a></td>
+<td><img src="https://github.com/nisegami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nisegami/grand-order-reroller"><b>nisegami/grand-order-reroller</b></a><br><sub>Automated rerolls for Fate/Grand Order</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/Valuehorizon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Valuehorizon/valuehorizon-forex"><b>Valuehorizon/valuehorizon-forex</b></a></td>
+<td><img src="https://github.com/Valuehorizon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Valuehorizon/valuehorizon-forex"><b>Valuehorizon/valuehorizon-forex</b></a><br><sub>A Django-based Foreign Exchange data toolkit. Part of the Valuehorizon application ecosystem.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/snorkpete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snorkpete/everycent"><b>snorkpete/everycent</b></a></td>
+<td><img src="https://github.com/snorkpete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snorkpete/everycent"><b>snorkpete/everycent</b></a><br><sub>EveryCent - a Zero Based Budget Manager</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -480,49 +480,49 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/GerardRagbir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GerardRagbir/Python-Notebooks"><b>GerardRagbir/Python-Notebooks</b></a></td>
+<td><img src="https://github.com/GerardRagbir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GerardRagbir/Python-Notebooks"><b>GerardRagbir/Python-Notebooks</b></a><br><sub>Some Jupyter notebooks I created to act as Python lecture guides for different topics. It may be revised over time as I…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/renniemaharaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/renniemaharaj/google-gemini-pool"><b>renniemaharaj/google-gemini-pool</b></a></td>
+<td><img src="https://github.com/renniemaharaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/renniemaharaj/google-gemini-pool"><b>renniemaharaj/google-gemini-pool</b></a><br><sub>This package provides a concurrent-safe API key pooling mechanism for managing multiple Google Gemini AI API keys effic…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/Virtana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Virtana/accurate-aprilgroup-tracking"><b>Virtana/accurate-aprilgroup-tracking</b></a></td>
+<td><img src="https://github.com/Virtana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Virtana/accurate-aprilgroup-tracking"><b>Virtana/accurate-aprilgroup-tracking</b></a><br><sub>Using AprilTags to estimate the pose of a DodecaPen. Optical flow and dense pose alignment algorithms are used to impro…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/DionMS8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DionMS8/Fitness-Website"><b>DionMS8/Fitness-Website</b></a></td>
+<td><img src="https://github.com/DionMS8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DionMS8/Fitness-Website"><b>DionMS8/Fitness-Website</b></a><br><sub>A website for a personal gym trainer to communicate and share information such as workout plans, diet plans, session bo…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/VirusLauncher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VirusLauncher/customizable-discordjs-pagination"><b>VirusLauncher/customizable-discordjs-pagination</b></a></td>
+<td><img src="https://github.com/VirusLauncher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VirusLauncher/customizable-discordjs-pagination"><b>VirusLauncher/customizable-discordjs-pagination</b></a><br><sub>A Fully Customizable Embed Pagination for DiscordJS V13 and V14</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/damain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damain/jsanimate"><b>damain/jsanimate</b></a></td>
+<td><img src="https://github.com/damain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damain/jsanimate"><b>damain/jsanimate</b></a><br><sub>Programmatic animations from javascript</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/GrandeMan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrandeMan/CropDate"><b>GrandeMan/CropDate</b></a></td>
+<td><img src="https://github.com/GrandeMan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrandeMan/CropDate"><b>GrandeMan/CropDate</b></a><br><sub>CropDate is a concept for an agriculture app that provides updates on wholesale crop prices in Trinidad and Tobago.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 42 entries were carried over from the previous dataset and are pending revalidation.
+- 28 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 46 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

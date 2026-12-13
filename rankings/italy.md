@@ -115,28 +115,28 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/skypjack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skypjack/entt"><b>skypjack/entt</b></a><br><sub>Gaming meets modern C++ - a fast and reliable entity component system (ECS) and much more</sub></td>
-<td align="right"><b>13,322</b></td>
+<td align="right"><b>13,327</b></td>
 <td align="right">1,128</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/89luca89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/89luca89/distrobox"><b>89luca89/distrobox</b></a><br><sub>Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freed…</sub></td>
-<td align="right"><b>13,166</b></td>
-<td align="right">562</td>
+<td align="right"><b>13,169</b></td>
+<td align="right">563</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/drakkan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drakkan/sftpgo"><b>drakkan/sftpgo</b></a><br><sub>Full-featured and highly configurable SFTP, HTTP/S, FTP/S and WebDAV server - S3, Google Cloud Storage, Azure Blob</sub></td>
-<td align="right"><b>12,932</b></td>
+<td align="right"><b>12,938</b></td>
 <td align="right">1,002</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/cubiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cubiq/iscroll"><b>cubiq/iscroll</b></a> <sub>archived</sub><br><sub>Smooth scrolling for the web</sub></td>
-<td align="right"><b>12,776</b></td>
+<td align="right"><b>12,775</b></td>
 <td align="right">3,693</td>
 <td>JavaScript</td>
 </tr>
@@ -150,8 +150,8 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/edoardottt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edoardottt/awesome-hacker-search-engines"><b>edoardottt/awesome-hacker-search-engines</b></a><br><sub>A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team op…</sub></td>
-<td align="right"><b>11,617</b></td>
-<td align="right">1,162</td>
+<td align="right"><b>11,620</b></td>
+<td align="right">1,163</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -164,8 +164,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/giampaolo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giampaolo/psutil"><b>giampaolo/psutil</b></a><br><sub>Cross-platform lib for process and system monitoring in Python</sub></td>
-<td align="right"><b>11,353</b></td>
-<td align="right">1,545</td>
+<td align="right"><b>11,356</b></td>
+<td align="right">1,546</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -178,15 +178,15 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/niedev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niedev/RTranslator"><b>niedev/RTranslator</b></a><br><sub>Open source real-time translation app for Android that runs locally</sub></td>
-<td align="right"><b>10,785</b></td>
+<td align="right"><b>10,791</b></td>
 <td align="right">981</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/francescopace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francescopace/espectre"><b>francescopace/espectre</b></a><br><sub>Wi-Fi motion sensing platform for ESP32. C++ SDK, ESPHome, Native, and Matter frontends, browser tools, and a CLI for t…</sub></td>
-<td align="right"><b>9,970</b></td>
-<td align="right">749</td>
+<td align="right"><b>9,980</b></td>
+<td align="right">748</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -214,7 +214,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/miniMAC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miniMAC/magic"><b>miniMAC/magic</b></a><br><sub>CSS3 Animations with special effects</sub></td>
 <td align="right"><b>8,595</b></td>
-<td align="right">1,161</td>
+<td align="right">1,162</td>
 <td>SCSS</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/peazip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peazip/PeaZip"><b>peazip/PeaZip</b></a><br><sub>Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, co…</sub></td>
-<td align="right"><b>8,278</b></td>
+<td align="right"><b>8,279</b></td>
 <td align="right">437</td>
 <td>Pascal</td>
 </tr>
@@ -248,14 +248,14 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/lballabio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lballabio/QuantLib"><b>lballabio/QuantLib</b></a><br><sub>The QuantLib C++ library</sub></td>
-<td align="right"><b>7,893</b></td>
+<td align="right"><b>7,898</b></td>
 <td align="right">2,425</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/verlok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/verlok/vanilla-lazyload"><b>verlok/vanilla-lazyload</b></a><br><sub>LazyLoad is a lightweight, flexible script that speeds up your website by deferring the loading of your below-the-fold…</sub></td>
-<td align="right"><b>7,846</b></td>
+<td align="right"><b>7,847</b></td>
 <td align="right">666</td>
 <td>JavaScript</td>
 </tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Lymphatus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lymphatus/caesium-image-compressor"><b>Lymphatus/caesium-image-compressor</b></a><br><sub>Caesium is an image compression software that helps you store, send and share digital pictures, supporting JPG, PNG, We…</sub></td>
-<td align="right"><b>6,551</b></td>
+<td align="right"><b>6,553</b></td>
 <td align="right">377</td>
 <td>C++</td>
 </tr>
@@ -297,14 +297,14 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/rebelot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebelot/kanagawa.nvim"><b>rebelot/kanagawa.nvim</b></a><br><sub>NeoVim dark colorscheme inspired by the colors of the famous painting by Katsushika Hokusai.</sub></td>
-<td align="right"><b>6,470</b></td>
+<td align="right"><b>6,474</b></td>
 <td align="right">235</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/cubiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cubiq/ComfyUI_IPAdapter_plus"><b>cubiq/ComfyUI&#95;IPAdapter&#95;plus</b></a></td>
-<td align="right"><b>6,206</b></td>
+<td align="right"><b>6,208</b></td>
 <td align="right">494</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,211 stars; 150 attributed candidates are tracked.
-- 141 multi-repository owners are queued for expansion.
+- 122 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

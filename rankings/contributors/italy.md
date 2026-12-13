@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **161** | 22 Nov 2026 | <a href="../../data/contributors/IT.json">JSON</a> |
+| 🟡 Provisional | **161** | 23 Nov 2026 | <a href="../../data/contributors/IT.json">JSON</a> |
 
 </div>
 
@@ -106,15 +106,6 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/remorses"><img src="https://avatars.githubusercontent.com/u/31321188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/remorses"><b>Tommy D. Rossi</b></a><br><sub>&#64;remorses · 1,191 followers</sub></td>
-<td align="right"><b>9,923</b></td>
-<td align="right">9,520</td>
-<td align="right">217</td>
-<td align="right">11</td>
-<td align="right">97</td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/Francesco149"><img src="https://avatars.githubusercontent.com/u/973793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Francesco149"><b>StudioHeadpats</b></a><br><sub>&#64;Francesco149 · 513 followers</sub></td>
 <td align="right"><b>9,255</b></td>
 <td align="right">9,190</td>
@@ -123,13 +114,22 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><a href="https://github.com/oscerd"><img src="https://avatars.githubusercontent.com/u/5106647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscerd"><b>Andrea Cosentino</b></a><br><sub>&#64;oscerd · 342 followers</sub></td>
 <td align="right"><b>9,041</b></td>
 <td align="right">2,287</td>
 <td align="right">2,161</td>
 <td align="right">4,273</td>
 <td align="right">229</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/remorses"><img src="https://avatars.githubusercontent.com/u/31321188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/remorses"><b>Tommy D. Rossi</b></a><br><sub>&#64;remorses · 1,191 followers</sub></td>
+<td align="right"><b>8,476</b></td>
+<td align="right">8,107</td>
+<td align="right">197</td>
+<td align="right">9</td>
+<td align="right">91</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/mcollina"><img src="https://avatars.githubusercontent.com/u/52195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcollina"><b>Matteo Collina</b></a><br><sub>&#64;mcollina · 11,510 followers</sub></td>
+<td><a href="https://github.com/mcollina"><img src="https://avatars.githubusercontent.com/u/52195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcollina"><b>Matteo Collina</b></a><br><sub>&#64;mcollina · 11,512 followers</sub></td>
 <td align="right"><b>6,630</b></td>
 <td align="right">2,564</td>
 <td align="right">1,505</td>
@@ -619,7 +619,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/Eomm"><img src="https://avatars.githubusercontent.com/u/11404065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eomm"><b>Manuel Spigolon</b></a><br><sub>&#64;Eomm · 467 followers</sub></td>
+<td><a href="https://github.com/Eomm"><img src="https://avatars.githubusercontent.com/u/11404065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eomm"><b>Manuel Spigolon</b></a><br><sub>&#64;Eomm · 468 followers</sub></td>
 <td align="right"><b>1,022</b></td>
 <td align="right">470</td>
 <td align="right">136</td>
@@ -1168,7 +1168,7 @@
 </tr>
 <tr>
 <td align="right">128</td>
-<td><a href="https://github.com/wbigger"><img src="https://avatars.githubusercontent.com/u/3594326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wbigger"><b>Claudio Capobianco</b></a><br><sub>&#64;wbigger · 123 followers</sub></td>
+<td><a href="https://github.com/wbigger"><img src="https://avatars.githubusercontent.com/u/3594326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wbigger"><b>Claudio Capobianco</b></a><br><sub>&#64;wbigger · 124 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">96</td>
 <td align="right">3</td>

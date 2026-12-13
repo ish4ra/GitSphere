@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LA.json">JSON</a> |
 
-> **Not yet re-verified.** 96 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 86 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -53,49 +53,49 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/tinbotu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinbotu/sub"><b>tinbotu/sub</b></a></td>
+<td><img src="https://github.com/tinbotu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinbotu/sub"><b>tinbotu/sub</b></a><br><sub>mainculture</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/vongkeo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vongkeo/devla_youtube_tutorial"><b>vongkeo/devla&#95;youtube&#95;tutorial</b></a></td>
-<td align="right"><b>10</b></td>
-<td align="right">4</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><img src="https://github.com/Jackk-Doe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jackk-Doe/Basic_AUTH_with_Flutter_FastAPI"><b>Jackk-Doe/Basic&#95;AUTH&#95;with&#95;Flutter&#95;FastAPI</b></a></td>
+<td><img src="https://github.com/Jackk-Doe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jackk-Doe/Basic_AUTH_with_Flutter_FastAPI"><b>Jackk-Doe/Basic&#95;AUTH&#95;with&#95;Flutter&#95;FastAPI</b></a><br><sub>Basic SignIn / SignUp Auth with Flutter (client) &amp; FastAPI (server) + Sqlite</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">8</td>
-<td><img src="https://github.com/LaoitdevOpen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaoitdevOpen/dart-emv-code"><b>LaoitdevOpen/dart-emv-code</b></a></td>
+<td align="right">7</td>
+<td><img src="https://github.com/LaoitdevOpen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaoitdevOpen/dart-emv-code"><b>LaoitdevOpen/dart-emv-code</b></a><br><sub>EMV QR Code Encoder/Decoder for Dart.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">9</td>
-<td><img src="https://github.com/vilasone455.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vilasone455/vscode-context-mcp"><b>vilasone455/vscode-context-mcp</b></a></td>
+<td align="right">8</td>
+<td><img src="https://github.com/vilasone455.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vilasone455/vscode-context-mcp"><b>vilasone455/vscode-context-mcp</b></a><br><sub>MCP Server to Connect with VS Code IDE</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
+<td align="right">9</td>
+<td><img src="https://github.com/vongkeo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vongkeo/devla_youtube_tutorial"><b>vongkeo/devla&#95;youtube&#95;tutorial</b></a><br><sub>App tutorial source code</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">4</td>
+<td>Dart</td>
+</tr>
+<tr>
 <td align="right">10</td>
-<td><img src="https://github.com/Phoudthavisack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Phoudthavisack/nodejs-hack-wifi"><b>Phoudthavisack/nodejs-hack-wifi</b></a></td>
+<td><img src="https://github.com/Phoudthavisack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Phoudthavisack/nodejs-hack-wifi"><b>Phoudthavisack/nodejs-hack-wifi</b></a><br><sub>With our Git repository, you will learn how to use Node.js to create a Wi-Fi hacking tool that can be used to break int…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/SaiHtetWaiYan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaiHtetWaiYan/admin-dashboard"><b>SaiHtetWaiYan/admin-dashboard</b></a></td>
+<td><img src="https://github.com/SaiHtetWaiYan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaiHtetWaiYan/admin-dashboard"><b>SaiHtetWaiYan/admin-dashboard</b></a><br><sub>👨💻 Admin Dashboard built with Laravel, Inertia js, Vue and Tailwind CSS.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>PHP</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/chanthavong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chanthavong/Vestimate-App-ui"><b>chanthavong/Vestimate-App-ui</b></a></td>
+<td><img src="https://github.com/jan-jao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jan-jao/Vestimate-App-ui"><b>jan-jao/Vestimate-App-ui</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>Dart</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 96 entries were carried over from the previous dataset and are pending revalidation.
+- 86 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 22 Nov 2026 | <a href="../../data/contributors/TL.json">JSON</a> |
+| 🟡 Provisional | **65** | 24 Nov 2026 | <a href="../../data/contributors/TL.json">JSON</a> |
 
 </div>
 
@@ -142,19 +142,19 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/hugomonizdorego"><img src="https://avatars.githubusercontent.com/u/34202898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugomonizdorego"><b>Hugo Moniz do Rego</b></a><br><sub>&#64;hugomonizdorego · 0 followers</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">82</td>
-<td align="right">32</td>
+<td><a href="https://github.com/Celio-err"><img src="https://avatars.githubusercontent.com/u/239068681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Celio-err"><b>Celio Sousa Silva</b></a><br><sub>&#64;Celio-err · 3 followers</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">149</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Celio-err"><img src="https://avatars.githubusercontent.com/u/239068681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Celio-err"><b>Celio Sousa Silva</b></a><br><sub>&#64;Celio-err · 3 followers</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">115</td>
-<td align="right">0</td>
+<td><a href="https://github.com/hugomonizdorego"><img src="https://avatars.githubusercontent.com/u/34202898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugomonizdorego"><b>Hugo Moniz do Rego</b></a><br><sub>&#64;hugomonizdorego · 0 followers</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">82</td>
+<td align="right">32</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -618,7 +618,7 @@
 - **Measured:** 153 of 216 discovered developers (63 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 19 of 49 in round 1.
+- **Location discovery:** term 22 of 49 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

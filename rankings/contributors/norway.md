@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **156** | 22 Nov 2026 | <a href="../../data/contributors/NO.json">JSON</a> |
+| 🟡 Provisional | **156** | 23 Nov 2026 | <a href="../../data/contributors/NO.json">JSON</a> |
 
 </div>
 
@@ -115,6 +115,15 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/xyproto"><img src="https://avatars.githubusercontent.com/u/52813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xyproto"><b>Alexander F. Rødseth</b></a><br><sub>&#64;xyproto · 674 followers</sub></td>
+<td align="right"><b>6,623</b></td>
+<td align="right">6,574</td>
+<td align="right">11</td>
+<td align="right">4</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/isene"><img src="https://avatars.githubusercontent.com/u/390340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isene"><b>Geir Isene</b></a><br><sub>&#64;isene · 209 followers</sub></td>
 <td align="right"><b>6,249</b></td>
 <td align="right">6,152</td>
@@ -123,22 +132,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/pbsds"><img src="https://avatars.githubusercontent.com/u/140964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pbsds"><b>Peder Bergebakken Sundt</b></a><br><sub>&#64;pbsds · 163 followers</sub></td>
 <td align="right"><b>6,091</b></td>
 <td align="right">5,494</td>
 <td align="right">213</td>
 <td align="right">357</td>
 <td align="right">20</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/xyproto"><img src="https://avatars.githubusercontent.com/u/52813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xyproto"><b>Alexander F. Rødseth</b></a><br><sub>&#64;xyproto · 674 followers</sub></td>
-<td align="right"><b>5,617</b></td>
-<td align="right">5,570</td>
-<td align="right">11</td>
-<td align="right">3</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1303,7 +1303,7 @@
 </tr>
 <tr>
 <td align="right">143</td>
-<td><a href="https://github.com/erhantezer"><img src="https://avatars.githubusercontent.com/u/98261211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erhantezer"><b>Erhan TEZER</b></a><br><sub>&#64;erhantezer · 121 followers</sub></td>
+<td><a href="https://github.com/erhantezer"><img src="https://avatars.githubusercontent.com/u/98261211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erhantezer"><b>Erhan TEZER</b></a><br><sub>&#64;erhantezer · 124 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">20</td>
 <td align="right">0</td>

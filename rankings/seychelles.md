@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/SC.json">JSON</a> |
 
-> **Not yet re-verified.** 93 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 88 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -74,35 +74,35 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/messor-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/messor-network/messor-opencart"><b>messor-network/messor-opencart</b></a></td>
+<td><img src="https://github.com/messor-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/messor-network/messor-opencart"><b>messor-network/messor-opencart</b></a><br><sub>Messor p2p IPS OpenCart Plugin</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/ocornu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocornu/webmonkey"><b>ocornu/webmonkey</b></a></td>
+<td><img src="https://github.com/ocornu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocornu/webmonkey"><b>ocornu/webmonkey</b></a><br><sub>Webmonkey (aka Greasemonkey+) is a fork of the popular Greasemonkey extension for Firefox.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/ndexnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexnetwork/nDEXMarket"><b>ndexnetwork/nDEXMarket</b></a></td>
+<td><img src="https://github.com/ndexnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndexnetwork/nDEXMarket"><b>ndexnetwork/nDEXMarket</b></a><br><sub>Development repository for nDEX main platform.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/myriadsocial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myriadsocial/myriad-web"><b>myriadsocial/myriad-web</b></a></td>
+<td><img src="https://github.com/myriadsocial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myriadsocial/myriad-web"><b>myriadsocial/myriad-web</b></a><br><sub>Myriad Web App</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">22</td>
+<td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/konstantin1722.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/konstantin1722/Ashen-Of-Empire"><b>konstantin1722/Ashen-Of-Empire</b></a></td>
+<td><img src="https://github.com/konstantin1722.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/konstantin1722/Ashen-Of-Empire"><b>konstantin1722/Ashen-Of-Empire</b></a><br><sub>platformer, side-scrolling, metroidvania, sci-fi survival, strategy, role-playing game, post-apocalyptic world, dystopi…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,9 +732,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 93 entries were carried over from the previous dataset and are pending revalidation.
+- 88 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 19 of 39 in round 1.
+- **Location discovery:** term 22 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

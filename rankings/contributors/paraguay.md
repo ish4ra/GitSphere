@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **117** | 22 Nov 2026 | <a href="../../data/contributors/PY.json">JSON</a> |
+| 🟡 Provisional | **117** | 23 Nov 2026 | <a href="../../data/contributors/PY.json">JSON</a> |
 
 </div>
 
@@ -511,15 +511,6 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/biagiola"><img src="https://avatars.githubusercontent.com/u/41311088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biagiola"><b>David Biagiola</b></a><br><sub>&#64;biagiola · 584 followers</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">54</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/ramirezsebas"><img src="https://avatars.githubusercontent.com/u/61977214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramirezsebas"><b>Matias Sebastian Ramirez Brizuela</b></a><br><sub>&#64;ramirezsebas · 127 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">43</td>
@@ -528,7 +519,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/metakeule"><img src="https://avatars.githubusercontent.com/u/180603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/metakeule"><b>metakeule</b></a><br><sub>&#64;metakeule · 109 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">58</td>
@@ -537,7 +528,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/moios"><img src="https://avatars.githubusercontent.com/u/10282810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moios"><b>Moisés AT</b></a><br><sub>&#64;moios · 79 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">43</td>
@@ -546,11 +537,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/alejandrafrancog"><img src="https://avatars.githubusercontent.com/u/118094313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejandrafrancog"><b>Alejandra Mariángel Franco González</b></a><br><sub>&#64;alejandrafrancog · 0 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">42</td>
 <td align="right">14</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/biagiola"><img src="https://avatars.githubusercontent.com/u/41311088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biagiola"><b>David Biagiola</b></a><br><sub>&#64;biagiola · 593 followers</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">51</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1083,7 +1083,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 435 discovered developers (278 awaiting measurement).
+- **Measured:** 157 of 584 discovered developers (427 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 113 in round 1.

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **171** | 22 Nov 2026 | <a href="../../data/contributors/DE.json">JSON</a> |
+| 🟡 Provisional | **171** | 23 Nov 2026 | <a href="../../data/contributors/DE.json">JSON</a> |
 
 </div>
 
@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/milahu"><img src="https://avatars.githubusercontent.com/u/12958815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milahu"><b>milahu</b></a><br><sub>&#64;milahu · 160 followers</sub></td>
+<td><a href="https://github.com/milahu"><img src="https://avatars.githubusercontent.com/u/12958815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milahu"><b>milahu</b></a><br><sub>&#64;milahu · 161 followers</sub></td>
 <td align="right"><b>14,543</b></td>
 <td align="right">14,182</td>
 <td align="right">57</td>
@@ -169,21 +169,21 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/xhochy"><img src="https://avatars.githubusercontent.com/u/70274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xhochy"><b>Uwe L. Korn</b></a><br><sub>&#64;xhochy · 652 followers</sub></td>
-<td align="right"><b>5,520</b></td>
-<td align="right">3,754</td>
-<td align="right">439</td>
-<td align="right">1,197</td>
-<td align="right">33</td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/Apollon77"><img src="https://avatars.githubusercontent.com/u/11976694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Apollon77"><b>Ingo Fischer</b></a><br><sub>&#64;Apollon77 · 351 followers</sub></td>
 <td align="right"><b>5,509</b></td>
 <td align="right">2,272</td>
 <td align="right">1,656</td>
 <td align="right">1,369</td>
 <td align="right">183</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/xhochy"><img src="https://avatars.githubusercontent.com/u/70274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xhochy"><b>Uwe L. Korn</b></a><br><sub>&#64;xhochy · 651 followers</sub></td>
+<td align="right"><b>5,372</b></td>
+<td align="right">3,661</td>
+<td align="right">420</td>
+<td align="right">1,162</td>
+<td align="right">32</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -241,7 +241,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/orhun"><img src="https://avatars.githubusercontent.com/u/24392180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orhun"><b>Orhun Parmaksız</b></a><br><sub>&#64;orhun · 5,588 followers</sub></td>
+<td><a href="https://github.com/orhun"><img src="https://avatars.githubusercontent.com/u/24392180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orhun"><b>Orhun Parmaksız</b></a><br><sub>&#64;orhun · 5,594 followers</sub></td>
 <td align="right"><b>4,382</b></td>
 <td align="right">2,849</td>
 <td align="right">271</td>
@@ -331,7 +331,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/jaysonsantos"><img src="https://avatars.githubusercontent.com/u/51510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaysonsantos"><b>Jayson Reis</b></a><br><sub>&#64;jaysonsantos · 126 followers</sub></td>
+<td><a href="https://github.com/jaysonsantos"><img src="https://avatars.githubusercontent.com/u/51510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaysonsantos"><b>Jayson Reis</b></a><br><sub>&#64;jaysonsantos · 127 followers</sub></td>
 <td align="right"><b>3,098</b></td>
 <td align="right">1,798</td>
 <td align="right">708</td>
@@ -619,7 +619,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/kyr0"><img src="https://avatars.githubusercontent.com/u/454817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyr0"><b>Aron Homberg</b></a><br><sub>&#64;kyr0 · 123 followers</sub></td>
+<td><a href="https://github.com/kyr0"><img src="https://avatars.githubusercontent.com/u/454817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyr0"><b>Aron Homberg</b></a><br><sub>&#64;kyr0 · 125 followers</sub></td>
 <td align="right"><b>1,689</b></td>
 <td align="right">1,536</td>
 <td align="right">22</td>
@@ -862,7 +862,7 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/juliangruber"><img src="https://avatars.githubusercontent.com/u/10247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliangruber"><b>Julian Gruber</b></a><br><sub>&#64;juliangruber · 1,754 followers</sub></td>
+<td><a href="https://github.com/juliangruber"><img src="https://avatars.githubusercontent.com/u/10247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliangruber"><b>Julian Gruber</b></a><br><sub>&#64;juliangruber · 1,752 followers</sub></td>
 <td align="right"><b>943</b></td>
 <td align="right">439</td>
 <td align="right">150</td>
@@ -925,7 +925,7 @@
 </tr>
 <tr>
 <td align="right">101</td>
-<td><a href="https://github.com/anaisbetts"><img src="https://avatars.githubusercontent.com/u/1396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anaisbetts"><b>Ani Betts</b></a><br><sub>&#64;anaisbetts · 2,466 followers</sub></td>
+<td><a href="https://github.com/anaisbetts"><img src="https://avatars.githubusercontent.com/u/1396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anaisbetts"><b>Ani Betts</b></a><br><sub>&#64;anaisbetts · 2,465 followers</sub></td>
 <td align="right"><b>685</b></td>
 <td align="right">532</td>
 <td align="right">100</td>
@@ -1276,7 +1276,7 @@
 </tr>
 <tr>
 <td align="right">140</td>
-<td><a href="https://github.com/philipplackner"><img src="https://avatars.githubusercontent.com/u/53933333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philipplackner"><b>Philipp Lackner</b></a><br><sub>&#64;philipplackner · 13,391 followers</sub></td>
+<td><a href="https://github.com/philipplackner"><img src="https://avatars.githubusercontent.com/u/53933333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philipplackner"><b>Philipp Lackner</b></a><br><sub>&#64;philipplackner · 13,392 followers</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">117</td>
 <td align="right">6</td>
@@ -1474,7 +1474,7 @@
 </tr>
 <tr>
 <td align="right">162</td>
-<td><a href="https://github.com/aakarsh"><img src="https://avatars.githubusercontent.com/u/75083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aakarsh"><b>Aakarsh Nair</b></a><br><sub>&#64;aakarsh · 127 followers</sub></td>
+<td><a href="https://github.com/aakarsh"><img src="https://avatars.githubusercontent.com/u/75083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aakarsh"><b>Aakarsh Nair</b></a><br><sub>&#64;aakarsh · 129 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1569,7 +1569,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 174 of 1,956 discovered developers (1,782 awaiting measurement).
+- **Measured:** 174 of 1,957 discovered developers (1,783 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 137 in round 1.

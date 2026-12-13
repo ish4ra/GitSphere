@@ -646,80 +646,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/PlugaruT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlugaruT/wingpanel-monitor"><b>PlugaruT/wingpanel-monitor</b></a><br><sub>System Monitor Indicator for Wingpanel</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">10</td>
+<td>Vala</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/nyku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nyku/ezmetrics"><b>nyku/ezmetrics</b></a><br><sub>Simple, lightweight and fast metrics aggregation for Rails.</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">2</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/discordmium"><b>face-hh/discordmium</b></a><br><sub>Discordmium brings the Chromium browser instance in Discord, of course limited to the Discord API. - Made for Documatic…</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">16</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/egor-n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egor-n/gunnner"><b>egor-n/gunnner</b></a><br><sub>A handy Dribbble client for Android.</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Borutsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Borutsky/neumorphism-android"><b>Borutsky/neumorphism-android</b></a><br><sub>Neumorphic components for Android</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">11</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Aragas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aragas/Bannerlord.MBOptionScreen"><b>Aragas/Bannerlord.MBOptionScreen</b></a><br><sub>Mod Configuration Menu. A Module for easy Setting integration. Documentation available.</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">18</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/vfarafonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarafonov/idea-intent-sender-plugin"><b>vfarafonov/idea-intent-sender-plugin</b></a><br><sub>Idea/AndroidStudio plugin for common operation that typically performed via adb shell</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Smekalisty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smekalisty/JustWebRTC"><b>Smekalisty/JustWebRTC</b></a><br><sub>WebRTC without signaling server for Android</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">6</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/mxm-mrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxm-mrz/backend_failure_lab"><b>mxm-mrz/backend&#95;failure&#95;lab</b></a><br><sub>Learn backend engineering through real production failure cases.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/texpert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/texpert/shrine-lambda"><b>texpert/shrine-lambda</b></a> <sub>archived</sub><br><sub>AWS Lambda integration for Shrine File Attachment toolkit for Ruby applications</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/jadenpeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jadenpeek/ProcessX"><b>jadenpeek/ProcessX</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">5</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/kron4eg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kron4eg/django-localize"><b>kron4eg/django-localize</b></a><br><sub>localize URLs (and reverse URLs) (app is no more maintable, please use django-localeurl)</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/evisoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evisoft/council"><b>evisoft/council</b></a></td>
-<td align="right"><b>17</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Ernest96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ernest96/Network_Programming_Course"><b>Ernest96/Network&#95;Programming&#95;Course</b></a><br><sub>Network Programming Course code examples</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">0</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -729,7 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 17 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 19 stars; 148 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

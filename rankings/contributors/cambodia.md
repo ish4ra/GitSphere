@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **144** | 22 Nov 2026 | <a href="../../data/contributors/KH.json">JSON</a> |
+| 🟡 Provisional | **144** | 23 Nov 2026 | <a href="../../data/contributors/KH.json">JSON</a> |
 
 </div>
 
@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/tochratana"><img src="https://avatars.githubusercontent.com/u/159990218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tochratana"><b>Toch Ratana</b></a><br><sub>&#64;tochratana · 103 followers</sub></td>
+<td><a href="https://github.com/tochratana"><img src="https://avatars.githubusercontent.com/u/159990218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tochratana"><b>Toch Ratana</b></a><br><sub>&#64;tochratana · 110 followers</sub></td>
 <td align="right"><b>943</b></td>
 <td align="right">898</td>
 <td align="right">7</td>
@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/PisethMao"><img src="https://avatars.githubusercontent.com/u/126128991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PisethMao"><b>PisethMao</b></a><br><sub>&#64;PisethMao · 228 followers</sub></td>
+<td><a href="https://github.com/PisethMao"><img src="https://avatars.githubusercontent.com/u/126128991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PisethMao"><b>PisethMao</b></a><br><sub>&#64;PisethMao · 236 followers</sub></td>
 <td align="right"><b>755</b></td>
 <td align="right">619</td>
 <td align="right">76</td>
@@ -304,7 +304,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/samchanpanha"><img src="https://avatars.githubusercontent.com/u/35171053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samchanpanha"><b>samchanpanha</b></a><br><sub>&#64;samchanpanha · 123 followers</sub></td>
+<td><a href="https://github.com/samchanpanha"><img src="https://avatars.githubusercontent.com/u/35171053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samchanpanha"><b>samchanpanha</b></a><br><sub>&#64;samchanpanha · 122 followers</sub></td>
 <td align="right"><b>329</b></td>
 <td align="right">285</td>
 <td align="right">23</td>
@@ -592,7 +592,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/phathsopheakmeangkuol2007-netizen"><img src="https://avatars.githubusercontent.com/u/234181718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phathsopheakmeangkuol2007-netizen"><b>Phath Sopheakmeangkuol</b></a><br><sub>&#64;phathsopheakmeangkuol2007-netizen · 102 followers</sub></td>
+<td><a href="https://github.com/phathsopheakmeangkuol2007-netizen"><img src="https://avatars.githubusercontent.com/u/234181718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phathsopheakmeangkuol2007-netizen"><b>Phath Sopheakmeangkuol</b></a><br><sub>&#64;phathsopheakmeangkuol2007-netizen · 100 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">93</td>
 <td align="right">0</td>
@@ -880,7 +880,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/tolaouen"><img src="https://avatars.githubusercontent.com/u/176265619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tolaouen"><b>Tola Ouen</b></a><br><sub>&#64;tolaouen · 0 followers</sub></td>
+<td><a href="https://github.com/tolaouen"><img src="https://avatars.githubusercontent.com/u/176265619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tolaouen"><b>Tola Ouen</b></a><br><sub>&#64;tolaouen · 1 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">22</td>
 <td align="right">20</td>
@@ -1326,7 +1326,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 434 discovered developers (249 awaiting measurement).
+- **Measured:** 185 of 435 discovered developers (250 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 174 in round 2.

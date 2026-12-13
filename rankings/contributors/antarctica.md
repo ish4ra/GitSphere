@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **149** | 22 Nov 2026 | <a href="../../data/contributors/AQ.json">JSON</a> |
+| 🟡 Provisional | **149** | 23 Nov 2026 | <a href="../../data/contributors/AQ.json">JSON</a> |
 
 </div>
 
@@ -178,7 +178,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/KrLite"><img src="https://avatars.githubusercontent.com/u/68179735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrLite"><b>KrLite</b></a><br><sub>&#64;KrLite · 126 followers</sub></td>
+<td><a href="https://github.com/KrLite"><img src="https://avatars.githubusercontent.com/u/68179735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrLite"><b>KrLite</b></a><br><sub>&#64;KrLite · 124 followers</sub></td>
 <td align="right"><b>487</b></td>
 <td align="right">471</td>
 <td align="right">8</td>
@@ -198,10 +198,10 @@
 <td align="right">20</td>
 <td><a href="https://github.com/bestruirui"><img src="https://avatars.githubusercontent.com/u/89796393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestruirui"><b>BESTRUI</b></a><br><sub>&#64;bestruirui · 128 followers</sub></td>
 <td align="right"><b>453</b></td>
-<td align="right">425</td>
-<td align="right">5</td>
+<td align="right">424</td>
+<td align="right">4</td>
 <td align="right">3</td>
-<td align="right">6</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -313,15 +313,6 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Washi1337"><img src="https://avatars.githubusercontent.com/u/3613449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Washi1337"><b>Washi</b></a><br><sub>&#64;Washi1337 · 623 followers</sub></td>
-<td align="right"><b>307</b></td>
-<td align="right">263</td>
-<td align="right">23</td>
-<td align="right">17</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/George-102"><img src="https://avatars.githubusercontent.com/u/182461099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/George-102"><b>Christopher Chang</b></a><br><sub>&#64;George-102 · 7 followers</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">285</td>
@@ -330,7 +321,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/vysciera"><img src="https://avatars.githubusercontent.com/u/77761679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vysciera"><b>jam</b></a><br><sub>&#64;vysciera · 14 followers</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">270</td>
@@ -339,7 +330,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/kyriosaa"><img src="https://avatars.githubusercontent.com/u/91522809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyriosaa"><b>Kin</b></a><br><sub>&#64;kyriosaa · 28 followers</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">254</td>
@@ -348,13 +339,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/jh2n-sc"><img src="https://avatars.githubusercontent.com/u/103512826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jh2n-sc"><b>Tokii</b></a><br><sub>&#64;jh2n-sc · 1 followers</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">271</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/Washi1337"><img src="https://avatars.githubusercontent.com/u/3613449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Washi1337"><b>Washi</b></a><br><sub>&#64;Washi1337 · 623 followers</sub></td>
+<td align="right"><b>284</b></td>
+<td align="right">240</td>
+<td align="right">22</td>
+<td align="right">19</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">38</td>

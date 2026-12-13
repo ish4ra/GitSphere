@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **134** | 22 Nov 2026 | <a href="../../data/contributors/SN.json">JSON</a> |
+| 🟡 Provisional | **134** | 23 Nov 2026 | <a href="../../data/contributors/SN.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/utachicodes"><img src="https://avatars.githubusercontent.com/u/147827751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utachicodes"><b>Abdoullah Ndao</b></a><br><sub>&#64;utachicodes · 21 followers</sub></td>
+<td><a href="https://github.com/utachicodes"><img src="https://avatars.githubusercontent.com/u/147827751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utachicodes"><b>Abdoullah Ndao</b></a><br><sub>&#64;utachicodes · 25 followers</sub></td>
 <td align="right"><b>3,000</b></td>
 <td align="right">2,683</td>
 <td align="right">261</td>
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/seydinalimamoulayeyade"><img src="https://avatars.githubusercontent.com/u/109959995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seydinalimamoulayeyade"><b>Seydina Limamou Laye Yade</b></a><br><sub>&#64;seydinalimamoulayeyade · 11 followers</sub></td>
+<td><a href="https://github.com/seydinalimamoulayeyade"><img src="https://avatars.githubusercontent.com/u/109959995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seydinalimamoulayeyade"><b>Seydina Limamou Laye Yade</b></a><br><sub>&#64;seydinalimamoulayeyade · 12 followers</sub></td>
 <td align="right"><b>829</b></td>
 <td align="right">710</td>
 <td align="right">77</td>
@@ -367,7 +367,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/LaudeDignus"><img src="https://avatars.githubusercontent.com/u/155691665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaudeDignus"><b>Mouhamed Wade</b></a><br><sub>&#64;LaudeDignus · 19 followers</sub></td>
+<td><a href="https://github.com/LaudeDignus"><img src="https://avatars.githubusercontent.com/u/155691665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaudeDignus"><b>Mouhamed Wade</b></a><br><sub>&#64;LaudeDignus · 20 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">116</td>
 <td align="right">8</td>
@@ -484,7 +484,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/niemet0502"><img src="https://avatars.githubusercontent.com/u/62050249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niemet0502"><b>Marius Vincent NIEMET</b></a><br><sub>&#64;niemet0502 · 42 followers</sub></td>
+<td><a href="https://github.com/niemet0502"><img src="https://avatars.githubusercontent.com/u/62050249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niemet0502"><b>Marius Vincent NIEMET</b></a><br><sub>&#64;niemet0502 · 43 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">88</td>
 <td align="right">14</td>
@@ -502,7 +502,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/saloum45"><img src="https://avatars.githubusercontent.com/u/64892800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saloum45"><b>Salem DEV</b></a><br><sub>&#64;saloum45 · 23 followers</sub></td>
+<td><a href="https://github.com/saloum45"><img src="https://avatars.githubusercontent.com/u/64892800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saloum45"><b>Salem DEV</b></a><br><sub>&#64;saloum45 · 22 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">98</td>
 <td align="right">0</td>
@@ -520,7 +520,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/jmndao"><img src="https://avatars.githubusercontent.com/u/73023478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmndao"><b>Jonathan Musa NDAO</b></a><br><sub>&#64;jmndao · 21 followers</sub></td>
+<td><a href="https://github.com/jmndao"><img src="https://avatars.githubusercontent.com/u/73023478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmndao"><b>Jonathan Musa NDAO</b></a><br><sub>&#64;jmndao · 20 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">58</td>
 <td align="right">20</td>
@@ -637,7 +637,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/thiareMohamed"><img src="https://avatars.githubusercontent.com/u/92308305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thiareMohamed"><b>THIARE</b></a><br><sub>&#64;thiareMohamed · 44 followers</sub></td>
+<td><a href="https://github.com/thiareMohamed"><img src="https://avatars.githubusercontent.com/u/92308305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thiareMohamed"><b>THIARE</b></a><br><sub>&#64;thiareMohamed · 45 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">44</td>
 <td align="right">12</td>
@@ -1006,7 +1006,7 @@
 </tr>
 <tr>
 <td align="right">110</td>
-<td><a href="https://github.com/lamine2000"><img src="https://avatars.githubusercontent.com/u/51838776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lamine2000"><b>Lamine Gueye</b></a><br><sub>&#64;lamine2000 · 39 followers</sub></td>
+<td><a href="https://github.com/lamine2000"><img src="https://avatars.githubusercontent.com/u/51838776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lamine2000"><b>Lamine Gueye</b></a><br><sub>&#64;lamine2000 · 40 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td align="right">3</td>
@@ -1168,7 +1168,7 @@
 </tr>
 <tr>
 <td align="right">128</td>
-<td><a href="https://github.com/Muhirwakyeyune"><img src="https://avatars.githubusercontent.com/u/106862929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhirwakyeyune"><b>Muhirwa Salomon</b></a><br><sub>&#64;Muhirwakyeyune · 28 followers</sub></td>
+<td><a href="https://github.com/Muhirwakyeyune"><img src="https://avatars.githubusercontent.com/u/106862929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhirwakyeyune"><b>Muhirwa Salomon</b></a><br><sub>&#64;Muhirwakyeyune · 29 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -1236,7 +1236,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 416 discovered developers (260 awaiting measurement).
+- **Measured:** 156 of 447 discovered developers (291 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 124 in round 1.

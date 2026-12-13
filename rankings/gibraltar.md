@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GI.json">JSON</a> |
 
-> **Not yet re-verified.** 59 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 49 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -263,119 +263,119 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/TokenMarketNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenMarketNet/ethereum-smart-contract-transaction-demo"><b>TokenMarketNet/ethereum-smart-contract-transaction-demo</b></a><br><sub>This demo app demostrates how to deploy an Ethereum smart contract and then call this contract functions from a web use…</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">39</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/VladimirHumeniuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VladimirHumeniuk/equalizecss"><b>VladimirHumeniuk/equalizecss</b></a><br><sub>Css framework with grid based on flexboxes</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">6</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/carribus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carribus/continuum-engine"><b>carribus/continuum-engine</b></a><br><sub>A Javascript engine to power incremental and idle games</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/quedexnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quedexnet/java-market-maker"><b>quedexnet/java-market-maker</b></a><br><sub>Simple Market Making bot for Quedex Bitcoin Derivatives Exchange.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">22</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/llmora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/llmora/eepeep"><b>llmora/eepeep</b></a><br><sub>Easily dump EEPROMs using an Arduino</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Industrial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Industrial/reflex"><b>Industrial/reflex</b></a> <sub>archived</sub><br><sub>React Framework for Deno and Oak</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/FortKnoxster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FortKnoxster/fortknoxster-crypto-web"><b>FortKnoxster/fortknoxster-crypto-web</b></a><br><sub>Cross-browser cryptographic library implementing the Web Cryptography API.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/STKtoken.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/STKtoken/STK-smart-contracts"><b>STKtoken/STK-smart-contracts</b></a><br><sub>Payment Channel Smart Contracts</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
-<td><img src="https://github.com/ArconaEcosystem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArconaEcosystem/arcona-system"><b>ArconaEcosystem/arcona-system</b></a></td>
+<td align="right">43</td>
+<td><img src="https://github.com/ArconaEcosystem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArconaEcosystem/arcona-system"><b>ArconaEcosystem/arcona-system</b></a><br><sub>A Blockchain Powered Ecosystem merging together real and virtual worlds worldwide creating augmented reality layer The…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
-<td><img src="https://github.com/pmozdzynski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pmozdzynski/cert-chain-validator"><b>pmozdzynski/cert-chain-validator</b></a></td>
+<td align="right">44</td>
+<td><img src="https://github.com/pmozdzynski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pmozdzynski/cert-chain-validator"><b>pmozdzynski/cert-chain-validator</b></a><br><sub>This repository contains few simple command-line tools written in Go to validate certificates and certificate chains.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><img src="https://github.com/nats12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nats12/react-native-navigation-demo"><b>nats12/react-native-navigation-demo</b></a></td>
+<td align="right">45</td>
+<td><img src="https://github.com/nats12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nats12/react-native-navigation-demo"><b>nats12/react-native-navigation-demo</b></a><br><sub>Short demo showcasing the uses of react native navigation 🗺</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
-<td><img src="https://github.com/ileghlam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ileghlam/findOrCreate"><b>ileghlam/findOrCreate</b></a></td>
+<td align="right">46</td>
+<td><img src="https://github.com/ileghlam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ileghlam/findOrCreate"><b>ileghlam/findOrCreate</b></a><br><sub>Useful plugin &quot;findOrCreate&quot; for Mongoose, which was coded in ES6.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
-<td><img src="https://github.com/checkmobi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/checkmobi/checkmobi_android"><b>checkmobi/checkmobi&#95;android</b></a> <sub>archived</sub></td>
+<td align="right">47</td>
+<td><img src="https://github.com/dlicudi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dlicudi/cockpitdecks-configs"><b>dlicudi/cockpitdecks-configs</b></a><br><sub>A collection of aircraft configs for cockpitdecks</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/checkmobi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/checkmobi/checkmobi_android"><b>checkmobi/checkmobi&#95;android</b></a> <sub>archived</sub><br><sub>The CheckMobi SDK for Android</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">49</td>
 <td><img src="https://github.com/AtlantisGawrGura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AtlantisGawrGura/Quantumult-X-Files"><b>AtlantisGawrGura/Quantumult-X-Files</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><img src="https://github.com/dlicudi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dlicudi/cockpitdecks-configs"><b>dlicudi/cockpitdecks-configs</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/GeonNetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeonNetwork/geon-ethereum"><b>GeonNetwork/geon-ethereum</b></a></td>
+<td align="right">50</td>
+<td><img src="https://github.com/GeonNetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeonNetwork/geon-ethereum"><b>GeonNetwork/geon-ethereum</b></a><br><sub>Geon implementation for an Ethereum blockchain.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
-<td><img src="https://github.com/grantmk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grantmk/Penny-Play-Android-Streaming-Music"><b>grantmk/Penny-Play-Android-Streaming-Music</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">6</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">51</td>
-<td><img src="https://github.com/padreputativo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/padreputativo/Godot-Lazy-Import"><b>padreputativo/Godot-Lazy-Import</b></a></td>
+<td><img src="https://github.com/padreputativo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/padreputativo/Godot-Lazy-Import"><b>padreputativo/Godot-Lazy-Import</b></a><br><sub>Are you too much lazy to follow the importing assets workflow? I am too!</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>GDScript</td>
@@ -731,8 +731,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 59 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
+- 49 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/SL.json">JSON</a> |
 
-> **Not yet re-verified.** 94 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 89 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -60,14 +60,14 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/eponkratova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eponkratova/data_envelopment_analysis"><b>eponkratova/data&#95;envelopment&#95;analysis</b></a></td>
-<td align="right"><b>12</b></td>
-<td align="right">9</td>
+<td><img src="https://github.com/eponkratova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eponkratova/data_envelopment_analysis"><b>eponkratova/data&#95;envelopment&#95;analysis</b></a><br><sub>An experiment with the methodology using Python for analysis and d3js for visualization</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">10</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/mmsesay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmsesay/todo-list"><b>mmsesay/todo-list</b></a></td>
+<td><img src="https://github.com/mmsesay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmsesay/todo-list"><b>mmsesay/todo-list</b></a><br><sub>This is a simple todo list web page which is be built using webpack and served by a webpack dev server.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -81,14 +81,14 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/IshmaelKargbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IshmaelKargbo/mordan-react"><b>IshmaelKargbo/mordan-react</b></a></td>
+<td><img src="https://github.com/IshmaelKargbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IshmaelKargbo/mordan-react"><b>IshmaelKargbo/mordan-react</b></a><br><sub>Mordan React in this project I demonstrate some of the most important tools that will make you design and build a prote…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/mkk2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkk2026/agentreg"><b>mkk2026/agentreg</b></a></td>
+<td><img src="https://github.com/mkk2026.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkk2026/agentreg"><b>mkk2026/agentreg</b></a><br><sub>DNS for AI agents: a self-hosted registry to register, discover, and health-check MCP agents. One Go binary.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Go</td>
@@ -732,9 +732,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 94 entries were carried over from the previous dataset and are pending revalidation.
+- 89 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 12 of 69 in round 1.
+- **Location discovery:** term 15 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -367,7 +367,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/hernandoabella"><img src="https://avatars.githubusercontent.com/u/24196857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hernandoabella"><b>Hernando Abella</b></a><br><sub>&#64;hernandoabella · 132 followers</sub></td>
+<td><a href="https://github.com/hernandoabella"><img src="https://avatars.githubusercontent.com/u/24196857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hernandoabella"><b>Hernando Abella</b></a><br><sub>&#64;hernandoabella · 130 followers</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">410</td>
 <td align="right">0</td>
@@ -484,7 +484,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/oscarmmi"><img src="https://avatars.githubusercontent.com/u/23621801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscarmmi"><b>Oscar Muñoz</b></a><br><sub>&#64;oscarmmi · 117 followers</sub></td>
+<td><a href="https://github.com/oscarmmi"><img src="https://avatars.githubusercontent.com/u/23621801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscarmmi"><b>Oscar Muñoz</b></a><br><sub>&#64;oscarmmi · 123 followers</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">193</td>
 <td align="right">23</td>
@@ -628,21 +628,21 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/gndx"><img src="https://avatars.githubusercontent.com/u/10554486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gndx"><b>Oscar Barajas Tavares</b></a><br><sub>&#64;gndx · 3,274 followers</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">147</td>
+<td align="right">18</td>
+<td align="right">1</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/juliandavidmr"><img src="https://avatars.githubusercontent.com/u/4544102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliandavidmr"><b>Julian David</b></a><br><sub>&#64;juliandavidmr · 193 followers</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">144</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">17</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/gndx"><img src="https://avatars.githubusercontent.com/u/10554486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gndx"><b>Oscar Barajas Tavares</b></a><br><sub>&#64;gndx · 3,274 followers</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">144</td>
-<td align="right">17</td>
-<td align="right">1</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -1078,7 +1078,7 @@
 </tr>
 <tr>
 <td align="right">118</td>
-<td><a href="https://github.com/HX-AQuintero"><img src="https://avatars.githubusercontent.com/u/93171512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HX-AQuintero"><b>Alejandro Quintero Mejía</b></a><br><sub>&#64;HX-AQuintero · 123 followers</sub></td>
+<td><a href="https://github.com/HX-AQuintero"><img src="https://avatars.githubusercontent.com/u/93171512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HX-AQuintero"><b>Alejandro Quintero Mejía</b></a><br><sub>&#64;HX-AQuintero · 124 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">25</td>
 <td align="right">0</td>
@@ -1497,7 +1497,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 184 of 973 discovered developers (789 awaiting measurement).
+- **Measured:** 184 of 978 discovered developers (794 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 119 in round 1.

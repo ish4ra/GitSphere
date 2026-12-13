@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **124** | 22 Nov 2026 | <a href="../../data/contributors/TN.json">JSON</a> |
+| 🟡 Provisional | **124** | 23 Nov 2026 | <a href="../../data/contributors/TN.json">JSON</a> |
 
 </div>
 
@@ -115,15 +115,6 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/AzizBenIsmail"><img src="https://avatars.githubusercontent.com/u/61393700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzizBenIsmail"><b>Mohamed Aziz Ben Ismail</b></a><br><sub>&#64;AzizBenIsmail · 570 followers</sub></td>
-<td align="right"><b>1,527</b></td>
-<td align="right">1,494</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/MohamedRejeb"><img src="https://avatars.githubusercontent.com/u/41842296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedRejeb"><b>Mohamed Rejeb</b></a><br><sub>&#64;MohamedRejeb · 931 followers</sub></td>
 <td align="right"><b>1,302</b></td>
 <td align="right">1,034</td>
@@ -132,13 +123,22 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/yosrikhiari"><img src="https://avatars.githubusercontent.com/u/148056014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yosrikhiari"><b>Yosri Khiari</b></a><br><sub>&#64;yosrikhiari · 230 followers</sub></td>
 <td align="right"><b>1,287</b></td>
 <td align="right">1,154</td>
 <td align="right">94</td>
 <td align="right">1</td>
 <td align="right">34</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/AzizBenIsmail"><img src="https://avatars.githubusercontent.com/u/61393700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzizBenIsmail"><b>Mohamed Aziz Ben Ismail</b></a><br><sub>&#64;AzizBenIsmail · 571 followers</sub></td>
+<td align="right"><b>1,284</b></td>
+<td align="right">1,251</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/Hadil-Ben-Abdallah"><img src="https://avatars.githubusercontent.com/u/92185663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hadil-Ben-Abdallah"><b>Hadil Ben Abdallah</b></a><br><sub>&#64;Hadil-Ben-Abdallah · 129 followers</sub></td>
+<td><a href="https://github.com/Hadil-Ben-Abdallah"><img src="https://avatars.githubusercontent.com/u/92185663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hadil-Ben-Abdallah"><b>Hadil Ben Abdallah</b></a><br><sub>&#64;Hadil-Ben-Abdallah · 130 followers</sub></td>
 <td align="right"><b>534</b></td>
 <td align="right">526</td>
 <td align="right">0</td>
@@ -394,9 +394,9 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/ahmnouira"><img src="https://avatars.githubusercontent.com/u/31603793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmnouira"><b>Ahmed Nouira</b></a><br><sub>&#64;ahmnouira · 1,253 followers</sub></td>
-<td align="right"><b>207</b></td>
-<td align="right">186</td>
+<td><a href="https://github.com/ahmnouira"><img src="https://avatars.githubusercontent.com/u/31603793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmnouira"><b>Ahmed Nouira</b></a><br><sub>&#64;ahmnouira · 1,257 followers</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">192</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -457,7 +457,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/iheblhbib"><img src="https://avatars.githubusercontent.com/u/44964235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iheblhbib"><b>Iheb Elhabib</b></a><br><sub>&#64;iheblhbib · 127 followers</sub></td>
+<td><a href="https://github.com/iheblhbib"><img src="https://avatars.githubusercontent.com/u/44964235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iheblhbib"><b>Iheb Elhabib</b></a><br><sub>&#64;iheblhbib · 126 followers</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">166</td>
 <td align="right">6</td>
@@ -484,7 +484,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/mn-youssef"><img src="https://avatars.githubusercontent.com/u/30174428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mn-youssef"><b>mansouri youssef</b></a><br><sub>&#64;mn-youssef · 639 followers</sub></td>
+<td><a href="https://github.com/mn-youssef"><img src="https://avatars.githubusercontent.com/u/30174428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mn-youssef"><b>mansouri youssef</b></a><br><sub>&#64;mn-youssef · 640 followers</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">112</td>
 <td align="right">34</td>
@@ -1146,7 +1146,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 150 of 556 discovered developers (406 awaiting measurement).
+- **Measured:** 150 of 742 discovered developers (592 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

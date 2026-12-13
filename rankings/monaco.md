@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MC.json">JSON</a> |
 
-> **Not yet re-verified.** 84 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 74 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -137,31 +137,31 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/RelevanceDigital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RelevanceDigital/wp-bs-starter-theme"><b>RelevanceDigital/wp-bs-starter-theme</b></a></td>
+<td><img src="https://github.com/RelevanceDigital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RelevanceDigital/wp-bs-starter-theme"><b>RelevanceDigital/wp-bs-starter-theme</b></a><br><sub>A Bootstrap 5 WordPress Starter Theme</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/RouquinBlanc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RouquinBlanc/ArduinOregon"><b>RouquinBlanc/ArduinOregon</b></a></td>
+<td><img src="https://github.com/RouquinBlanc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RouquinBlanc/ArduinOregon"><b>RouquinBlanc/ArduinOregon</b></a><br><sub>Get data from sensors, and emulate an Oregon module via Arduino</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/kiminmonaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiminmonaco/ClaudeBar"><b>kiminmonaco/ClaudeBar</b></a></td>
-<td align="right"><b>8</b></td>
-<td align="right">2</td>
-<td>Swift</td>
+<td><img src="https://github.com/aplatoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aplatoff/10e15"><b>aplatoff/10e15</b></a><br><sub>One Quadrillion Checkboxes</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/aplatoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aplatoff/10e15"><b>aplatoff/10e15</b></a></td>
+<td><img src="https://github.com/kiminmonaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kiminmonaco/ClaudeBar"><b>kiminmonaco/ClaudeBar</b></a><br><sub>🔍 Monitor AI coding assistant usage with ClaudeBar, a macOS menu bar app that helps you track quotas for Claude, Codex…</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
+<td align="right">2</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -172,35 +172,35 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/bait-archived.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bait-archived/ExploitsX"><b>bait-archived/ExploitsX</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/bait-archived.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bait-archived/ExploitsX"><b>bait-archived/ExploitsX</b></a> <sub>archived</sub><br><sub>ExploitsX is a top-of-the-line constantly updated exploit fixer focused on patching bugs, lag glitches, and crash glitc…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/co-stig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/co-stig/jira-vba"><b>co-stig/jira-vba</b></a></td>
+<td><img src="https://github.com/co-stig.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/co-stig/jira-vba"><b>co-stig/jira-vba</b></a><br><sub>Simple VBA API for Atlassian Jira</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Visual Basic</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/monacocoin-net.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monacocoin-net/monoeci-core-OLD"><b>monacocoin-net/monoeci-core-OLD</b></a></td>
+<td><img src="https://github.com/monacocoin-net.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monacocoin-net/monoeci-core-OLD"><b>monacocoin-net/monoeci-core-OLD</b></a><br><sub>New version (MonacoCoin Projet ) XMCC</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">7</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/NicoBocq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NicoBocq/cvite"><b>NicoBocq/cvite</b></a></td>
+<td><img src="https://github.com/NicoBocq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NicoBocq/cvite"><b>NicoBocq/cvite</b></a><br><sub>&#91;WIP&#93; Resume builder made with Vue3, Tailwind, Headless UI and PdfMake</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/SettingsGPT-4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SettingsGPT-4/my-ai-snapchat-jailbreak"><b>SettingsGPT-4/my-ai-snapchat-jailbreak</b></a></td>
+<td><img src="https://github.com/SettingsGPT-4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SettingsGPT-4/my-ai-snapchat-jailbreak"><b>SettingsGPT-4/my-ai-snapchat-jailbreak</b></a><br><sub>Here are prompts to jailbreak the new Snapchat’s AI Bot.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 84 entries were carried over from the previous dataset and are pending revalidation.
+- 74 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

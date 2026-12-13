@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **133** | 22 Nov 2026 | <a href="../../data/contributors/VN.json">JSON</a> |
+| 🟡 Provisional | **133** | 23 Nov 2026 | <a href="../../data/contributors/VN.json">JSON</a> |
 
 </div>
 
@@ -97,10 +97,10 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/dopaemon"><img src="https://avatars.githubusercontent.com/u/43093213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dopaemon"><b>Trần Nguyễn Tuấn Anh</b></a><br><sub>&#64;dopaemon · 1,179 followers</sub></td>
-<td align="right"><b>4,707</b></td>
-<td align="right">4,372</td>
-<td align="right">70</td>
+<td><a href="https://github.com/dopaemon"><img src="https://avatars.githubusercontent.com/u/43093213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dopaemon"><b>Trần Nguyễn Tuấn Anh</b></a><br><sub>&#64;dopaemon · 1,178 followers</sub></td>
+<td align="right"><b>4,738</b></td>
+<td align="right">4,402</td>
+<td align="right">71</td>
 <td align="right">26</td>
 <td align="right">186</td>
 </tr>
@@ -421,6 +421,15 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/tuananh"><img src="https://avatars.githubusercontent.com/u/627278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuananh"><b>Tuan Anh Tran</b></a><br><sub>&#64;tuananh · 607 followers</sub></td>
+<td align="right"><b>629</b></td>
+<td align="right">586</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/Tynab"><img src="https://avatars.githubusercontent.com/u/99815308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tynab"><b>Yami</b></a><br><sub>&#64;Tynab · 996 followers</sub></td>
 <td align="right"><b>622</b></td>
 <td align="right">465</td>
@@ -429,7 +438,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/anhtuank7c"><img src="https://avatars.githubusercontent.com/u/3163410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anhtuank7c"><b>Tuan Nguyen</b></a><br><sub>&#64;anhtuank7c · 204 followers</sub></td>
 <td align="right"><b>511</b></td>
 <td align="right">446</td>
@@ -438,7 +447,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/monokaijs"><img src="https://avatars.githubusercontent.com/u/42785824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monokaijs"><b>Nguyễn Anh Nhân</b></a><br><sub>&#64;monokaijs · 336 followers</sub></td>
 <td align="right"><b>505</b></td>
 <td align="right">441</td>
@@ -447,7 +456,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/giautm"><img src="https://avatars.githubusercontent.com/u/12751435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giautm"><b>Giau Tran Minh</b></a><br><sub>&#64;giautm · 146 followers</sub></td>
 <td align="right"><b>488</b></td>
 <td align="right">203</td>
@@ -456,7 +465,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/tamnguyenvan"><img src="https://avatars.githubusercontent.com/u/16330538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamnguyenvan"><b>Tam Nguyen</b></a><br><sub>&#64;tamnguyenvan · 42 followers</sub></td>
 <td align="right"><b>465</b></td>
 <td align="right">391</td>
@@ -465,22 +474,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/khanhtc1202"><img src="https://avatars.githubusercontent.com/u/32532742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khanhtc1202"><b>Khanh Tran</b></a><br><sub>&#64;khanhtc1202 · 182 followers</sub></td>
 <td align="right"><b>459</b></td>
 <td align="right">126</td>
 <td align="right">76</td>
 <td align="right">248</td>
 <td align="right">6</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/tuananh"><img src="https://avatars.githubusercontent.com/u/627278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuananh"><b>Tuan Anh Tran</b></a><br><sub>&#64;tuananh · 607 followers</sub></td>
-<td align="right"><b>453</b></td>
-<td align="right">411</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -1227,7 +1227,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 1,355 discovered developers (1,210 awaiting measurement).
+- **Measured:** 145 of 1,346 discovered developers (1,201 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 170 in round 1.

@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/gutogalego"><img src="https://avatars.githubusercontent.com/u/31139680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gutogalego"><b>Augusto Miranda Galego</b></a><br><sub>&#64;gutogalego</sub></td>
-<td align="right"><b>1,173</b></td>
+<td align="right"><b>1,175</b></td>
 <td align="right">30</td>
 <td><sub>CET</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/magnumripper"><img src="https://avatars.githubusercontent.com/u/1268598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/magnumripper"><b>magnum</b></a><br><sub>&#64;magnumripper</sub></td>
-<td align="right"><b>869</b></td>
+<td align="right"><b>870</b></td>
 <td align="right">36</td>
 <td><sub>CET</sub></td>
 </tr>
@@ -59,7 +59,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/deniscerri"><img src="https://avatars.githubusercontent.com/u/64997243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deniscerri"><b>Denis Çerri</b></a><br><sub>&#64;deniscerri</sub></td>
-<td align="right"><b>752</b></td>
+<td align="right"><b>753</b></td>
 <td align="right">28</td>
 <td><sub>Albania</sub></td>
 </tr>
@@ -185,7 +185,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/nikolliervin"><img src="https://avatars.githubusercontent.com/u/45341025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikolliervin"><b>undefined</b></a><br><sub>&#64;nikolliervin</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">29</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
@@ -3378,7 +3378,7 @@
 <td align="right">480</td>
 <td><a href="https://github.com/6kristian"><img src="https://avatars.githubusercontent.com/u/47350598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6kristian"><b>Kristian Frroku</b></a><br><sub>&#64;6kristian</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><sub>Tirana,Albania</sub></td>
 </tr>
 <tr>

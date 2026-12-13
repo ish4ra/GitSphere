@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **127** | 22 Nov 2026 | <a href="../../data/contributors/SA.json">JSON</a> |
+| 🟡 Provisional | **127** | 23 Nov 2026 | <a href="../../data/contributors/SA.json">JSON</a> |
 
 </div>
 
@@ -133,15 +133,6 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/zaidalyafeai"><img src="https://avatars.githubusercontent.com/u/15667714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaidalyafeai"><b>Zaid Alyafeai</b></a><br><sub>&#64;zaidalyafeai · 642 followers</sub></td>
-<td align="right"><b>769</b></td>
-<td align="right">520</td>
-<td align="right">7</td>
-<td align="right">234</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/shakiliitju"><img src="https://avatars.githubusercontent.com/u/84621547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakiliitju"><b>Md. Shakil Hossain</b></a><br><sub>&#64;shakiliitju · 1,382 followers</sub></td>
 <td align="right"><b>741</b></td>
 <td align="right">708</td>
@@ -150,7 +141,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/MagedSaeed"><img src="https://avatars.githubusercontent.com/u/18549783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MagedSaeed"><b>Maged Saeed</b></a><br><sub>&#64;MagedSaeed · 201 followers</sub></td>
 <td align="right"><b>682</b></td>
 <td align="right">664</td>
@@ -159,7 +150,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/sja-thedude"><img src="https://avatars.githubusercontent.com/u/70269507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sja-thedude"><b>Syeda Juveria Afreen</b></a><br><sub>&#64;sja-thedude · 182 followers</sub></td>
 <td align="right"><b>667</b></td>
 <td align="right">350</td>
@@ -168,7 +159,7 @@
 <td align="right">300</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/timofeymukha"><img src="https://avatars.githubusercontent.com/u/7013791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timofeymukha"><b>Timofey Mukha</b></a><br><sub>&#64;timofeymukha · 124 followers</sub></td>
 <td align="right"><b>645</b></td>
 <td align="right">256</td>
@@ -177,7 +168,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/devmsh"><img src="https://avatars.githubusercontent.com/u/9499808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devmsh"><b>Mohammed S Shurrab</b></a><br><sub>&#64;devmsh · 229 followers</sub></td>
 <td align="right"><b>638</b></td>
 <td align="right">632</td>
@@ -186,7 +177,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/AYMENJD"><img src="https://avatars.githubusercontent.com/u/53928879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AYMENJD"><b>AYMEN</b></a><br><sub>&#64;AYMENJD · 100 followers</sub></td>
 <td align="right"><b>590</b></td>
 <td align="right">568</td>
@@ -195,12 +186,21 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/xlmnxp"><img src="https://avatars.githubusercontent.com/u/20779154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xlmnxp"><b>Salem Yaslem</b></a><br><sub>&#64;xlmnxp · 165 followers</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">542</td>
 <td align="right">15</td>
 <td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/zaidalyafeai"><img src="https://avatars.githubusercontent.com/u/15667714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaidalyafeai"><b>Zaid Alyafeai</b></a><br><sub>&#64;zaidalyafeai · 642 followers</sub></td>
+<td align="right"><b>531</b></td>
+<td align="right">375</td>
+<td align="right">7</td>
+<td align="right">141</td>
 <td align="right">4</td>
 </tr>
 <tr>
@@ -439,7 +439,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/Ahmed525-12"><img src="https://avatars.githubusercontent.com/u/70807060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed525-12"><b>Ahmed Sayed</b></a><br><sub>&#64;Ahmed525-12 · 124 followers</sub></td>
+<td><a href="https://github.com/Ahmed525-12"><img src="https://avatars.githubusercontent.com/u/70807060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed525-12"><b>Ahmed Sayed</b></a><br><sub>&#64;Ahmed525-12 · 125 followers</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">53</td>
 <td align="right">2</td>
@@ -1173,7 +1173,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 569 discovered developers (412 awaiting measurement).
+- **Measured:** 157 of 755 discovered developers (598 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 141 in round 1.

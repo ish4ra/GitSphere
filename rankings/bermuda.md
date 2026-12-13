@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BM.json">JSON</a> |
 
-> **Not yet re-verified.** 72 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 61 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -221,49 +221,49 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/damionw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damionw/webserve"><b>damionw/webserve</b></a></td>
+<td><img src="https://github.com/damionw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damionw/webserve"><b>damionw/webserve</b></a><br><sub>Bash webservice framework</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/AddinX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AddinX/AddinX.Ribbon"><b>AddinX/AddinX.Ribbon</b></a></td>
+<td><img src="https://github.com/AddinX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AddinX/AddinX.Ribbon"><b>AddinX/AddinX.Ribbon</b></a><br><sub>Fluent ribbon builder for add-ins</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/DaedalusLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DaedalusLabs/Fuente"><b>DaedalusLabs/Fuente</b></a></td>
+<td><img src="https://github.com/DaedalusLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DaedalusLabs/Fuente"><b>DaedalusLabs/Fuente</b></a><br><sub>The Source for Everything</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/amypeniston.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amypeniston/game-of-life"><b>amypeniston/game-of-life</b></a></td>
-<td align="right"><b>10</b></td>
+<td><img src="https://github.com/ttrpgtools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttrpgtools/nimblesheet"><b>ttrpgtools/nimblesheet</b></a><br><sub>A character sheet / lightweight encounter manager for Nimble 2 TTRPG.</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">5</td>
+<td>Svelte</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/amypeniston.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amypeniston/game-of-life"><b>amypeniston/game-of-life</b></a><br><sub>A command line interface to generate universes. Based on Conway&#39;s Game of Life and implemented in Python.</sub></td>
+<td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">33</td>
-<td><img src="https://github.com/ttrpgtools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttrpgtools/nimblesheet"><b>ttrpgtools/nimblesheet</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">4</td>
-<td>Svelte</td>
-</tr>
-<tr>
 <td align="right">34</td>
-<td><img src="https://github.com/brianerdelyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianerdelyi/ChessPGN"><b>brianerdelyi/ChessPGN</b></a></td>
+<td><img src="https://github.com/brianerdelyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianerdelyi/ChessPGN"><b>brianerdelyi/ChessPGN</b></a><br><sub>Collection of select chess games in PGN format</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/resolutionlife.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/resolutionlife/terraform-provider-looker"><b>resolutionlife/terraform-provider-looker</b></a></td>
+<td><img src="https://github.com/resolutionlife.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/resolutionlife/terraform-provider-looker"><b>resolutionlife/terraform-provider-looker</b></a><br><sub>Terraform Provider for Looker</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Go</td>
@@ -277,21 +277,21 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/aryrk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aryrk/Project-Diva-X-vita-60-FPS-Patch"><b>aryrk/Project-Diva-X-vita-60-FPS-Patch</b></a></td>
+<td><img src="https://github.com/aryrk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aryrk/Project-Diva-X-vita-60-FPS-Patch"><b>aryrk/Project-Diva-X-vita-60-FPS-Patch</b></a><br><sub>Patching Hatsune Miku: Project Diva X from PSVita to 60fps</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/DiamondGo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiamondGo/chloe"><b>DiamondGo/chloe</b></a></td>
+<td><img src="https://github.com/DiamondGo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiamondGo/chloe"><b>DiamondGo/chloe</b></a><br><sub>A telegram chatbot backended by ChatGPT. Build your personal assistant easily.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/Vaibhav-S-Gowda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vaibhav-S-Gowda/Serpent-Stack"><b>Vaibhav-S-Gowda/Serpent-Stack</b></a></td>
+<td><img src="https://github.com/Vaibhav-S-Gowda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vaibhav-S-Gowda/Serpent-Stack"><b>Vaibhav-S-Gowda/Serpent-Stack</b></a><br><sub>(snake = Python, stack = full learning stack) -&gt; FastAPI &amp; Machine Learning — a complete learning journey.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 72 entries were carried over from the previous dataset and are pending revalidation.
+- 61 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 21 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

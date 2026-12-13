@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **106** | 22 Nov 2026 | <a href="../../data/contributors/PR.json">JSON</a> |
+| 🟡 Provisional | **106** | 23 Nov 2026 | <a href="../../data/contributors/PR.json">JSON</a> |
 
 </div>
 
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/shawntabrizi"><img src="https://avatars.githubusercontent.com/u/1860335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawntabrizi"><b>Shawn Tabrizi</b></a><br><sub>&#64;shawntabrizi · 1,110 followers</sub></td>
-<td align="right"><b>3,040</b></td>
-<td align="right">2,825</td>
+<td align="right"><b>3,041</b></td>
+<td align="right">2,826</td>
 <td align="right">116</td>
 <td align="right">61</td>
 <td align="right">15</td>
@@ -79,20 +79,20 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/darkoperator"><img src="https://avatars.githubusercontent.com/u/521246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkoperator"><b>Carlos Perez</b></a><br><sub>&#64;darkoperator · 2,207 followers</sub></td>
+<td align="right"><b>1,693</b></td>
+<td align="right">1,682</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/juaniquillo"><img src="https://avatars.githubusercontent.com/u/93321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juaniquillo"><b>Victor Sanchez</b></a><br><sub>&#64;juaniquillo · 66 followers</sub></td>
 <td align="right"><b>1,575</b></td>
 <td align="right">1,346</td>
 <td align="right">200</td>
 <td align="right">4</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/darkoperator"><img src="https://avatars.githubusercontent.com/u/521246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkoperator"><b>Carlos Perez</b></a><br><sub>&#64;darkoperator · 2,207 followers</sub></td>
-<td align="right"><b>1,550</b></td>
-<td align="right">1,539</td>
-<td align="right">1</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/drosadocastro-bit"><img src="https://avatars.githubusercontent.com/u/249345879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drosadocastro-bit"><b>Danny Rosado Castro (Drakus)</b></a><br><sub>&#64;drosadocastro-bit · 46 followers</sub></td>
+<td><a href="https://github.com/drosadocastro-bit"><img src="https://avatars.githubusercontent.com/u/249345879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drosadocastro-bit"><b>Danny Rosado Castro (Drakus)</b></a><br><sub>&#64;drosadocastro-bit · 45 followers</sub></td>
 <td align="right"><b>1,261</b></td>
 <td align="right">1,115</td>
 <td align="right">106</td>
@@ -984,7 +984,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 420 discovered developers (261 awaiting measurement).
+- **Measured:** 159 of 579 discovered developers (420 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 84 in round 1.

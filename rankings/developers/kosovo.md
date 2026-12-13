@@ -374,7 +374,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/kushtrimh"><img src="https://avatars.githubusercontent.com/u/10431227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kushtrimh"><b>Kushtrim Hajrizi</b></a><br><sub>&#64;kushtrimh</sub></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>25</b></td>
 <td align="right">26</td>
 <td><sub>Kosovo</sub></td>
 </tr>

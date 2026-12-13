@@ -80,7 +80,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/aivars"><img src="https://avatars.githubusercontent.com/u/774359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivars"><b>Aivars</b></a><br><sub>&#64;aivars</sub></td>
-<td align="right"><b>477</b></td>
+<td align="right"><b>478</b></td>
 <td align="right">45</td>
 <td><sub>Latvia</sub></td>
 </tr>
@@ -192,7 +192,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/lauris"><img src="https://avatars.githubusercontent.com/u/625264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauris"><b>Lauris Dzilums</b></a><br><sub>&#64;lauris</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>186</b></td>
 <td align="right">35</td>
 <td><sub>Latvia</sub></td>
 </tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/abdulhakim-altunkaya"><img src="https://avatars.githubusercontent.com/u/83095824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulhakim-altunkaya"><b>Abdulhakim</b></a><br><sub>&#64;abdulhakim-altunkaya</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">116</td>
 <td><sub>Riga</sub></td>
 </tr>
@@ -522,7 +522,7 @@
 <td align="right">72</td>
 <td><a href="https://github.com/Druvis-Timma"><img src="https://avatars.githubusercontent.com/u/59503032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Druvis-Timma"><b>Druvis Timma</b></a><br><sub>&#64;Druvis-Timma</sub></td>
 <td align="right"><b>75</b></td>
-<td align="right">0</td>
+<td align="right">2</td>
 <td><sub>Riga</sub></td>
 </tr>
 <tr>

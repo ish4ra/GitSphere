@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **53** | 13 Dec 2026 | <a href="../data/LC.json">JSON</a> |
 
-> **Not yet re-verified.** 52 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 48 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -32,28 +32,28 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><img src="https://github.com/OB-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OB-lab/James_et_al._2021-MBE"><b>OB-lab/James&#95;et&#95;al.&#95;2021-MBE</b></a></td>
+<td><img src="https://github.com/OB-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OB-lab/James_et_al._2021-MBE"><b>OB-lab/James&#95;et&#95;al.&#95;2021-MBE</b></a><br><sub>Code and data for: James ME et al. (2021) Highly replicated evolution of parapatric ecotypes. Molecular Biology and Evo…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>R</td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><img src="https://github.com/bythos14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bythos14/SceShaccCgExt"><b>bythos14/SceShaccCgExt</b></a></td>
-<td align="right"><b>8</b></td>
+<td><img src="https://github.com/bythos14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bythos14/SceShaccCgExt"><b>bythos14/SceShaccCgExt</b></a><br><sub>Extension library for SceShaccCg</sub></td>
+<td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/uqleiguo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uqleiguo/NN-DBIM"><b>uqleiguo/NN-DBIM</b></a></td>
-<td align="right"><b>7</b></td>
+<td><img src="https://github.com/uqleiguo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uqleiguo/NN-DBIM"><b>uqleiguo/NN-DBIM</b></a><br><sub>This repository includes the codes that implements NN-DBIM proposed in the two papers, &quot;Medical Microwave Imaging Using…</sub></td>
+<td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/YapengLang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YapengLang/cogent3-ete3"><b>YapengLang/cogent3-ete3</b></a></td>
+<td><img src="https://github.com/YapengLang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YapengLang/cogent3-ete3"><b>YapengLang/cogent3-ete3</b></a><br><sub>A plugin for converting a cogent3 tree to ete3 tree object</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -403,7 +403,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 53 attributed candidates are tracked.
-- 52 entries were carried over from the previous dataset and are pending revalidation.
+- 48 entries were carried over from the previous dataset and are pending revalidation.
 - 115 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 30 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

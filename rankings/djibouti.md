@@ -14,9 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | — | <a href="../data/DJ.json">JSON</a> |
+| 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/DJ.json">JSON</a> |
 
-> **Not yet re-verified.** 100 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 97 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -25,21 +25,21 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><img src="https://github.com/moustapha-aden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moustapha-aden/sakinah"><b>moustapha-aden/sakinah</b></a></td>
+<td><img src="https://github.com/moustapha-aden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moustapha-aden/sakinah"><b>moustapha-aden/sakinah</b></a><br><sub>Sakīnah est Une application mobile dédiée aux invocations et adkâr islamiques, conçue pour faciliter l&#39;accès aux invoca…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">2</td>
-<td><img src="https://github.com/inamkhosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inamkhosa/csharpdiameterstack"><b>inamkhosa/csharpdiameterstack</b></a></td>
+<td><img src="https://github.com/inamkhosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inamkhosa/csharpdiameterstack"><b>inamkhosa/csharpdiameterstack</b></a><br><sub>Diameter Protocol Stack Implemented in C#. Supports Diameter Base RFC 6733 and RFC 4006). This implementation contains…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><img src="https://github.com/nabolitains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nabolitains/plasma"><b>nabolitains/plasma</b></a></td>
+<td><img src="https://github.com/nabolitains.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nabolitains/plasma"><b>nabolitains/plasma</b></a><br><sub>🧬 Living computational cells that evolve in your browser. Where bugs become features through natural selection.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 100 entries were carried over from the previous dataset and are pending revalidation.
+- 97 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 22 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

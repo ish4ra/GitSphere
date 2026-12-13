@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **148** | 22 Nov 2026 | <a href="../../data/contributors/MY.json">JSON</a> |
+| 🟡 Provisional | **148** | 23 Nov 2026 | <a href="../../data/contributors/MY.json">JSON</a> |
 
 </div>
 
@@ -97,6 +97,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/crynobone"><img src="https://avatars.githubusercontent.com/u/172966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crynobone"><b>Mior Muhammad Zaki</b></a><br><sub>&#64;crynobone · 1,793 followers</sub></td>
+<td align="right"><b>1,794</b></td>
+<td align="right">1,308</td>
+<td align="right">397</td>
+<td align="right">80</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/bluwy"><img src="https://avatars.githubusercontent.com/u/34116392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bluwy"><b>Bjorn Lu</b></a><br><sub>&#64;bluwy · 1,673 followers</sub></td>
 <td align="right"><b>1,729</b></td>
 <td align="right">817</td>
@@ -105,22 +114,13 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/drshahizan"><img src="https://avatars.githubusercontent.com/u/81284918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drshahizan"><b>Mohd Shahizan Othman</b></a><br><sub>&#64;drshahizan · 1,371 followers</sub></td>
 <td align="right"><b>1,680</b></td>
 <td align="right">1,676</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/crynobone"><img src="https://avatars.githubusercontent.com/u/172966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crynobone"><b>Mior Muhammad Zaki</b></a><br><sub>&#64;crynobone · 1,794 followers</sub></td>
-<td align="right"><b>1,651</b></td>
-<td align="right">1,202</td>
-<td align="right">359</td>
-<td align="right">81</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -763,7 +763,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/kimmohito"><img src="https://avatars.githubusercontent.com/u/61388555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimmohito"><b>Kim Mohito</b></a><br><sub>&#64;kimmohito · 126 followers</sub></td>
+<td><a href="https://github.com/kimmohito"><img src="https://avatars.githubusercontent.com/u/61388555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimmohito"><b>Kim Mohito</b></a><br><sub>&#64;kimmohito · 124 followers</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">112</td>
 <td align="right">0</td>
@@ -1042,7 +1042,7 @@
 </tr>
 <tr>
 <td align="right">114</td>
-<td><a href="https://github.com/khursani8"><img src="https://avatars.githubusercontent.com/u/5404903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khursani8"><b>Sani</b></a><br><sub>&#64;khursani8 · 123 followers</sub></td>
+<td><a href="https://github.com/khursani8"><img src="https://avatars.githubusercontent.com/u/5404903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khursani8"><b>Sani</b></a><br><sub>&#64;khursani8 · 122 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">15</td>
 <td align="right">0</td>
@@ -1362,7 +1362,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 903 discovered developers (738 awaiting measurement).
+- **Measured:** 165 of 906 discovered developers (741 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

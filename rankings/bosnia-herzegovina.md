@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/adnanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanh/webhook"><b>adnanh/webhook</b></a><br><sub>webhook is a lightweight incoming webhook server to run shell commands</sub></td>
-<td align="right"><b>12,265</b></td>
-<td align="right">888</td>
+<td align="right"><b>12,266</b></td>
+<td align="right">889</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -667,59 +667,59 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/BranislavLazic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BranislavLazic/spring-thymeleaf-pagination"><b>BranislavLazic/spring-thymeleaf-pagination</b></a><br><sub>Spring Boot application that demonstrates pagination with Thymeleaf template engine</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">37</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/zoran-petrovic-87.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zoran-petrovic-87/WebApiBoilerplate"><b>zoran-petrovic-87/WebApiBoilerplate</b></a><br><sub>Boilerplate project for ASP.NET Core WebAPI: user registration and authentication, localization, logging, sending email…</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">14</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/awsbosnia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awsbosnia/devops-aws-mentorship-program"><b>awsbosnia/devops-aws-mentorship-program</b></a><br><sub>Repository used for AWS Community Bosnia DevOps Mentorship program</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">26</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/edinSahbaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edinSahbaz/clean-api-template"><b>edinSahbaz/clean-api-template</b></a><br><sub>Template for Asp.Net Core Web API with CLEAN architecture and CQRS Pattern.</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">26</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/amarsahinovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amarsahinovic/django-zurb-foundation"><b>amarsahinovic/django-zurb-foundation</b></a><br><sub>Django Zurb Foundation 5 package</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">20</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/emchooo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emchooo/mailness"><b>emchooo/mailness</b></a><br><sub>Mailness - self hosted email marketing platform</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">23</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Admer456.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Admer456/halflife-adm"><b>Admer456/halflife-adm</b></a> <sub>archived</sub><br><sub>Half-Life: Advanced Development Mod</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/hernad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hernad/easyrec"><b>hernad/easyrec</b></a> <sub>archived</sub><br><sub>easyrec</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">31</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Seekiii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Seekiii/nv_loadingscreen"><b>Seekiii/nv&#95;loadingscreen</b></a><br><sub>The FiveM Loading Screen Script is designed to enhance the player&#39;s experience while waiting to join the server. This s…</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">18</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 44 stars; 150 attributed candidates are tracked.
-- 150 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 54 stars; 150 attributed candidates are tracked.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

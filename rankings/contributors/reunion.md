@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **102** | 22 Nov 2026 | <a href="../../data/contributors/RE.json">JSON</a> |
+| 🟡 Provisional | **102** | 23 Nov 2026 | <a href="../../data/contributors/RE.json">JSON</a> |
 
 </div>
 
@@ -682,15 +682,6 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/777-fr"><img src="https://avatars.githubusercontent.com/u/230962457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/777-fr"><b>Raphaël BAPTISTE</b></a><br><sub>&#64;777-fr · 0 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/MaximeRougemont"><img src="https://avatars.githubusercontent.com/u/187209422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaximeRougemont"><b>DAMOUR ROUGEMONT Maxime</b></a><br><sub>&#64;MaximeRougemont · 3 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">12</td>
@@ -699,7 +690,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/dinaraj"><img src="https://avatars.githubusercontent.com/u/7304885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dinaraj"><b>Dina Rajaonson</b></a><br><sub>&#64;dinaraj · 1 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">10</td>
@@ -708,7 +699,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Arro38"><img src="https://avatars.githubusercontent.com/u/115499486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arro38"><b>Etienne VAYTILINGOM</b></a><br><sub>&#64;Arro38 · 6 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">9</td>
@@ -717,7 +708,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/DaphneAntilope"><img src="https://avatars.githubusercontent.com/u/176290580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaphneAntilope"><b>Daphné ANTILOPE</b></a><br><sub>&#64;DaphneAntilope · 1 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">8</td>
@@ -726,7 +717,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/suntzu974"><img src="https://avatars.githubusercontent.com/u/4113262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suntzu974"><b>Jeannick GRONDIN</b></a><br><sub>&#64;suntzu974 · 1 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
@@ -735,7 +726,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/RPSebb"><img src="https://avatars.githubusercontent.com/u/26611434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RPSebb"><b>RPSebb</b></a><br><sub>&#64;RPSebb · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
@@ -744,7 +735,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Konker974"><img src="https://avatars.githubusercontent.com/u/6527209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Konker974"><b>PIGNOLET Alexandre</b></a><br><sub>&#64;Konker974 · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
@@ -753,7 +744,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Alpaga-Kun"><img src="https://avatars.githubusercontent.com/u/102417356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alpaga-Kun"><b>Alpaga-Kun</b></a><br><sub>&#64;Alpaga-Kun · 1 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
@@ -762,7 +753,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/NotaSurgele"><img src="https://avatars.githubusercontent.com/u/69953258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NotaSurgele"><b>Alexis Picard</b></a><br><sub>&#64;NotaSurgele · 14 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -771,7 +762,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/cha-hine"><img src="https://avatars.githubusercontent.com/u/40750353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cha-hine"><b>Chahine B</b></a><br><sub>&#64;cha-hine · 1 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
@@ -780,7 +771,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/benjamin-si"><img src="https://avatars.githubusercontent.com/u/25032221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benjamin-si"><b>Benjamin.S</b></a><br><sub>&#64;benjamin-si · 2 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
@@ -789,10 +780,19 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/courdier"><img src="https://avatars.githubusercontent.com/u/12625316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/courdier"><b>courdier</b></a><br><sub>&#64;courdier · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/777-fr"><img src="https://avatars.githubusercontent.com/u/230962457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/777-fr"><b>Raphaël BAPTISTE</b></a><br><sub>&#64;777-fr · 0 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -951,7 +951,7 @@
 - **Measured:** 158 of 435 discovered developers (277 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 16 of 24 in round 1.
+- **Location discovery:** term 19 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

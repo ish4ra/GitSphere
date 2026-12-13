@@ -187,8 +187,8 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey · 86 followers</sub></td>
-<td align="right"><b>83</b></td>
+<td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey · 96 followers</sub></td>
+<td align="right"><b>77</b></td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>

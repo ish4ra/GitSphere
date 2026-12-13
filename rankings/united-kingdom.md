@@ -486,8 +486,8 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/dastergon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dastergon/awesome-sre"><b>dastergon/awesome-sre</b></a><br><sub>A curated list of Site Reliability and Production Engineering resources.</sub></td>
-<td align="right"><b>13,820</b></td>
-<td align="right">1,855</td>
+<td align="right"><b>13,824</b></td>
+<td align="right">1,857</td>
 <td>—</td>
 </tr>
 <tr>
@@ -542,7 +542,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/p8952.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/p8952/bocker"><b>p8952/bocker</b></a><br><sub>Docker implemented in around 100 lines of bash</sub></td>
-<td align="right"><b>12,722</b></td>
+<td align="right"><b>12,723</b></td>
 <td align="right">747</td>
 <td>Shell</td>
 </tr>
@@ -562,17 +562,17 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/markmead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markmead/hyperui"><b>markmead/hyperui</b></a><br><sub>Free Tailwind CSS v4 components for your next project, designed to enhance your web development with the latest feature…</sub></td>
+<td align="right"><b>12,295</b></td>
+<td align="right">527</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/BrowserSync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrowserSync/browser-sync"><b>BrowserSync/browser-sync</b></a><br><sub>Keep multiple browsers &amp; devices in sync when building websites. https://browsersync.io</sub></td>
 <td align="right"><b>12,294</b></td>
 <td align="right">743</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/markmead.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markmead/hyperui"><b>markmead/hyperui</b></a><br><sub>Free Tailwind CSS v4 components for your next project, designed to enhance your web development with the latest feature…</sub></td>
-<td align="right"><b>12,292</b></td>
-<td align="right">527</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -584,7 +584,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/rtyley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rtyley/bfg-repo-cleaner"><b>rtyley/bfg-repo-cleaner</b></a><br><sub>Removes large or troublesome blobs like git-filter-branch does, but faster. And written in Scala</sub></td>
-<td align="right"><b>12,232</b></td>
+<td align="right"><b>12,233</b></td>
 <td align="right">584</td>
 <td>Scala</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 10,026 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 140 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 192 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

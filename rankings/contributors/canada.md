@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/atgreen"><img src="https://avatars.githubusercontent.com/u/89993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atgreen"><b>Anthony Green</b></a><br><sub>&#64;atgreen · 406 followers</sub></td>
+<td><a href="https://github.com/atgreen"><img src="https://avatars.githubusercontent.com/u/89993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atgreen"><b>Anthony Green</b></a><br><sub>&#64;atgreen · 409 followers</sub></td>
 <td align="right"><b>21,512</b></td>
 <td align="right">19,197</td>
 <td align="right">1,908</td>
@@ -232,11 +232,11 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/ingydotnet"><img src="https://avatars.githubusercontent.com/u/21826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ingydotnet"><b>Ingy döt Net</b></a><br><sub>&#64;ingydotnet · 1,025 followers</sub></td>
-<td align="right"><b>4,562</b></td>
-<td align="right">4,208</td>
-<td align="right">141</td>
-<td align="right">122</td>
+<td><a href="https://github.com/ingydotnet"><img src="https://avatars.githubusercontent.com/u/21826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ingydotnet"><b>Ingy döt Net</b></a><br><sub>&#64;ingydotnet · 1,023 followers</sub></td>
+<td align="right"><b>4,777</b></td>
+<td align="right">4,406</td>
+<td align="right">142</td>
+<td align="right">137</td>
 <td align="right">56</td>
 </tr>
 <tr>
@@ -313,12 +313,12 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/jsoref"><img src="https://avatars.githubusercontent.com/u/2119212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsoref"><b>Josh Soref</b></a><br><sub>&#64;jsoref · 817 followers</sub></td>
-<td align="right"><b>3,531</b></td>
-<td align="right">2,481</td>
-<td align="right">409</td>
-<td align="right">127</td>
-<td align="right">273</td>
+<td><a href="https://github.com/jsoref"><img src="https://avatars.githubusercontent.com/u/2119212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsoref"><b>Josh Soref</b></a><br><sub>&#64;jsoref · 819 followers</sub></td>
+<td align="right"><b>3,750</b></td>
+<td align="right">2,741</td>
+<td align="right">385</td>
+<td align="right">132</td>
+<td align="right">257</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -826,7 +826,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/developit"><img src="https://avatars.githubusercontent.com/u/105127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developit"><b>Jason Miller</b></a><br><sub>&#64;developit · 13,318 followers</sub></td>
+<td><a href="https://github.com/developit"><img src="https://avatars.githubusercontent.com/u/105127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developit"><b>Jason Miller</b></a><br><sub>&#64;developit · 13,312 followers</sub></td>
 <td align="right"><b>547</b></td>
 <td align="right">405</td>
 <td align="right">106</td>
@@ -1231,7 +1231,7 @@
 </tr>
 <tr>
 <td align="right">135</td>
-<td><a href="https://github.com/GunterMueller"><img src="https://avatars.githubusercontent.com/u/22136680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GunterMueller"><b>Gunter Mueller</b></a><br><sub>&#64;GunterMueller · 1,063 followers</sub></td>
+<td><a href="https://github.com/GunterMueller"><img src="https://avatars.githubusercontent.com/u/22136680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GunterMueller"><b>Gunter Mueller</b></a><br><sub>&#64;GunterMueller · 1,064 followers</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">25</td>
 <td align="right">0</td>
@@ -1366,7 +1366,7 @@
 </tr>
 <tr>
 <td align="right">150</td>
-<td><a href="https://github.com/freekrai"><img src="https://avatars.githubusercontent.com/u/21484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freekrai"><b>Roger Stringer</b></a><br><sub>&#64;freekrai · 127 followers</sub></td>
+<td><a href="https://github.com/freekrai"><img src="https://avatars.githubusercontent.com/u/21484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freekrai"><b>Roger Stringer</b></a><br><sub>&#64;freekrai · 128 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">49</td>
 <td align="right">0</td>
@@ -1632,7 +1632,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 1,836 discovered developers (1,651 awaiting measurement).
+- **Measured:** 185 of 1,838 discovered developers (1,653 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 102 in round 2.

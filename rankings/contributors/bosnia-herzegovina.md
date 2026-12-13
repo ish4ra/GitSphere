@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **146** | 22 Nov 2026 | <a href="../../data/contributors/BA.json">JSON</a> |
+| 🟡 Provisional | **146** | 23 Nov 2026 | <a href="../../data/contributors/BA.json">JSON</a> |
 
 </div>
 
@@ -295,6 +295,15 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/borisdj"><img src="https://avatars.githubusercontent.com/u/1279604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borisdj"><b>Boris Djurdjevic</b></a><br><sub>&#64;borisdj · 129 followers</sub></td>
+<td align="right"><b>315</b></td>
+<td align="right">314</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/Aldin-SXR"><img src="https://avatars.githubusercontent.com/u/24822460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aldin-SXR"><b>Aldin Kovačević</b></a><br><sub>&#64;Aldin-SXR · 146 followers</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">290</td>
@@ -303,7 +312,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Hasan-Smajlovic"><img src="https://avatars.githubusercontent.com/u/52383978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hasan-Smajlovic"><b>Hasan Smajlović</b></a><br><sub>&#64;Hasan-Smajlovic · 5 followers</sub></td>
 <td align="right"><b>289</b></td>
 <td align="right">136</td>
@@ -312,22 +321,13 @@
 <td align="right">42</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/bambooch"><img src="https://avatars.githubusercontent.com/u/22875244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bambooch"><b>Amar Čerim</b></a><br><sub>&#64;bambooch · 51 followers</sub></td>
 <td align="right"><b>276</b></td>
 <td align="right">268</td>
 <td align="right">0</td>
 <td align="right">3</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/borisdj"><img src="https://avatars.githubusercontent.com/u/1279604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borisdj"><b>Boris Djurdjevic</b></a><br><sub>&#64;borisdj · 129 followers</sub></td>
-<td align="right"><b>272</b></td>
-<td align="right">271</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -916,20 +916,20 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/adnanh"><img src="https://avatars.githubusercontent.com/u/82367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adnanh"><b>Adnan Hajdarević</b></a><br><sub>&#64;adnanh · 231 followers</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">13</td>
-<td align="right">1</td>
-<td align="right">3</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">101</td>
 <td><a href="https://github.com/Aske21"><img src="https://avatars.githubusercontent.com/u/47534735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aske21"><b>Asim Veledarević</b></a><br><sub>&#64;Aske21 · 41 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">101</td>
+<td><a href="https://github.com/adnanh"><img src="https://avatars.githubusercontent.com/u/82367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adnanh"><b>Adnan Hajdarević</b></a><br><sub>&#64;adnanh · 231 followers</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">12</td>
+<td align="right">1</td>
+<td align="right">3</td>
 <td align="right">0</td>
 </tr>
 <tr>

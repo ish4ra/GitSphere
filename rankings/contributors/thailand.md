@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **140** | 22 Nov 2026 | <a href="../../data/contributors/TH.json">JSON</a> |
+| 🟡 Provisional | **140** | 23 Nov 2026 | <a href="../../data/contributors/TH.json">JSON</a> |
 
 </div>
 
@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/PunGrumpy"><img src="https://avatars.githubusercontent.com/u/108584943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PunGrumpy"><b>Noppakorn Kaewsalabnil</b></a><br><sub>&#64;PunGrumpy · 115 followers</sub></td>
+<td><a href="https://github.com/PunGrumpy"><img src="https://avatars.githubusercontent.com/u/108584943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PunGrumpy"><b>Noppakorn Kaewsalabnil</b></a><br><sub>&#64;PunGrumpy · 113 followers</sub></td>
 <td align="right"><b>4,667</b></td>
 <td align="right">3,179</td>
 <td align="right">1,326</td>
@@ -134,11 +134,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtinth"><b>Thai Pangsakulyanont</b></a><br><sub>&#64;dtinth · 2,162 followers</sub></td>
-<td align="right"><b>3,767</b></td>
-<td align="right">3,357</td>
-<td align="right">177</td>
-<td align="right">62</td>
-<td align="right">88</td>
+<td align="right"><b>3,739</b></td>
+<td align="right">3,315</td>
+<td align="right">186</td>
+<td align="right">60</td>
+<td align="right">96</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -241,15 +241,6 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/up1"><img src="https://avatars.githubusercontent.com/u/25113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/up1"><b>Somkiat Puisungnoen</b></a><br><sub>&#64;up1 · 958 followers</sub></td>
-<td align="right"><b>1,729</b></td>
-<td align="right">1,623</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/AnuchitO"><img src="https://avatars.githubusercontent.com/u/3372362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnuchitO"><b>Anuchit Prasertsang</b></a><br><sub>&#64;AnuchitO · 187 followers</sub></td>
 <td align="right"><b>1,726</b></td>
 <td align="right">1,685</td>
@@ -258,12 +249,21 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/kahnwong"><img src="https://avatars.githubusercontent.com/u/22489525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kahnwong"><b>Karn Wong</b></a><br><sub>&#64;kahnwong · 120 followers</sub></td>
 <td align="right"><b>1,710</b></td>
 <td align="right">1,662</td>
 <td align="right">23</td>
 <td align="right">2</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/up1"><img src="https://avatars.githubusercontent.com/u/25113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/up1"><b>Somkiat Puisungnoen</b></a><br><sub>&#64;up1 · 958 followers</sub></td>
+<td align="right"><b>1,605</b></td>
+<td align="right">1,499</td>
+<td align="right">5</td>
+<td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -385,7 +385,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/PoomSmart"><img src="https://avatars.githubusercontent.com/u/3608783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoomSmart"><b>Thatchapon Unprasert</b></a><br><sub>&#64;PoomSmart · 1,323 followers</sub></td>
+<td><a href="https://github.com/PoomSmart"><img src="https://avatars.githubusercontent.com/u/3608783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoomSmart"><b>Thatchapon Unprasert</b></a><br><sub>&#64;PoomSmart · 1,326 followers</sub></td>
 <td align="right"><b>803</b></td>
 <td align="right">752</td>
 <td align="right">17</td>
@@ -799,7 +799,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/kerlos"><img src="https://avatars.githubusercontent.com/u/5328474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kerlos"><b>Vatunyoo Suwannapisit</b></a><br><sub>&#64;kerlos · 88 followers</sub></td>
+<td><a href="https://github.com/kerlos"><img src="https://avatars.githubusercontent.com/u/5328474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kerlos"><b>Vatunyoo Suwannapisit</b></a><br><sub>&#64;kerlos · 90 followers</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">185</td>
 <td align="right">9</td>
@@ -1290,7 +1290,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 866 discovered developers (713 awaiting measurement).
+- **Measured:** 153 of 1,005 discovered developers (852 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

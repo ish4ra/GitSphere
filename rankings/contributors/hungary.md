@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **156** | 22 Nov 2026 | <a href="../../data/contributors/HU.json">JSON</a> |
+| 🟡 Provisional | **156** | 23 Nov 2026 | <a href="../../data/contributors/HU.json">JSON</a> |
 
 </div>
 
@@ -385,6 +385,15 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/JuhaszZoltan"><img src="https://avatars.githubusercontent.com/u/37460092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuhaszZoltan"><b>Juhász Zoltán</b></a><br><sub>&#64;JuhaszZoltan · 209 followers</sub></td>
+<td align="right"><b>555</b></td>
+<td align="right">452</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/brainrake"><img src="https://avatars.githubusercontent.com/u/302429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brainrake"><b>Márton Boros</b></a><br><sub>&#64;brainrake · 52 followers</sub></td>
 <td align="right"><b>509</b></td>
 <td align="right">158</td>
@@ -393,7 +402,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/siposm"><img src="https://avatars.githubusercontent.com/u/17532331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siposm"><b>Sipos Miklos</b></a><br><sub>&#64;siposm · 123 followers</sub></td>
 <td align="right"><b>486</b></td>
 <td align="right">466</td>
@@ -402,22 +411,13 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/kocsismate"><img src="https://avatars.githubusercontent.com/u/6057627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kocsismate"><b>Máté Kocsis</b></a><br><sub>&#64;kocsismate · 267 followers</sub></td>
 <td align="right"><b>459</b></td>
 <td align="right">273</td>
 <td align="right">68</td>
 <td align="right">108</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/JuhaszZoltan"><img src="https://avatars.githubusercontent.com/u/37460092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuhaszZoltan"><b>Juhász Zoltán</b></a><br><sub>&#64;JuhaszZoltan · 209 followers</sub></td>
-<td align="right"><b>444</b></td>
-<td align="right">347</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -745,7 +745,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/lalyos"><img src="https://avatars.githubusercontent.com/u/464122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lalyos"><b>Lajos Papp</b></a><br><sub>&#64;lalyos · 123 followers</sub></td>
+<td><a href="https://github.com/lalyos"><img src="https://avatars.githubusercontent.com/u/464122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lalyos"><b>Lajos Papp</b></a><br><sub>&#64;lalyos · 122 followers</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">145</td>
 <td align="right">10</td>
@@ -763,7 +763,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/Gargaj"><img src="https://avatars.githubusercontent.com/u/1702533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gargaj"><b>Gargaj</b></a><br><sub>&#64;Gargaj · 318 followers</sub></td>
+<td><a href="https://github.com/Gargaj"><img src="https://avatars.githubusercontent.com/u/1702533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gargaj"><b>Gargaj</b></a><br><sub>&#64;Gargaj · 317 followers</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">155</td>
 <td align="right">9</td>
@@ -916,7 +916,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/dr34mhacks"><img src="https://avatars.githubusercontent.com/u/135737668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dr34mhacks"><b>Siddharth Joshi</b></a><br><sub>&#64;dr34mhacks · 117 followers</sub></td>
+<td><a href="https://github.com/dr34mhacks"><img src="https://avatars.githubusercontent.com/u/135737668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dr34mhacks"><b>Siddharth Joshi</b></a><br><sub>&#64;dr34mhacks · 122 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">62</td>
 <td align="right">0</td>
@@ -952,7 +952,7 @@
 </tr>
 <tr>
 <td align="right">104</td>
-<td><a href="https://github.com/Denilson-Semedo"><img src="https://avatars.githubusercontent.com/u/55548914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denilson-Semedo"><b>Denilson Tavares</b></a><br><sub>&#64;Denilson-Semedo · 128 followers</sub></td>
+<td><a href="https://github.com/Denilson-Semedo"><img src="https://avatars.githubusercontent.com/u/55548914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denilson-Semedo"><b>Denilson Tavares</b></a><br><sub>&#64;Denilson-Semedo · 130 followers</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">39</td>
 <td align="right">20</td>
@@ -1434,7 +1434,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 919 discovered developers (749 awaiting measurement).
+- **Measured:** 170 of 926 discovered developers (756 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

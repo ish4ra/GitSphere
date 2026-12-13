@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/KICKFURY"><img src="https://avatars.githubusercontent.com/u/92235575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KICKFURY"><b>Byron José Guzmán Duarte</b></a><br><sub>&#64;KICKFURY</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">15</td>
 <td><sub>Matagalpa - Nicaragua</sub></td>
 </tr>
@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/davidquintr"><img src="https://avatars.githubusercontent.com/u/93105948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidquintr"><b>David Quintanilla</b></a><br><sub>&#64;davidquintr</sub></td>
-<td align="right"><b>59</b></td>
+<td align="right"><b>60</b></td>
 <td align="right">28</td>
 <td><sub>Nicaragua</sub></td>
 </tr>

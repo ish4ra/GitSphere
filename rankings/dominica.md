@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **63** | 13 Dec 2026 | <a href="../data/DM.json">JSON</a> |
 
-> **Not yet re-verified.** 62 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 57 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -32,35 +32,35 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><img src="https://github.com/AdrielMinyety.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrielMinyety/Login-PHP-MySQL"><b>AdrielMinyety/Login-PHP-MySQL</b></a></td>
+<td><img src="https://github.com/Clatasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clatasha/Clatasha-HUD"><b>Clatasha/Clatasha-HUD</b></a><br><sub>Clatasha HUD is a OBS Studio Plugin that Creates a Status indication HUD that only you can see while streaming or recor…</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">3</td>
+<td><img src="https://github.com/AdrielMinyety.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrielMinyety/Login-PHP-MySQL"><b>AdrielMinyety/Login-PHP-MySQL</b></a><br><sub>Mini sistema de gestión de usuario: iniciar sesión, cerrar sesión y registrar.// user manage system: login, logout and…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">3</td>
-<td><img src="https://github.com/Clatasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clatasha/Clatasha-HUD"><b>Clatasha/Clatasha-HUD</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">4</td>
-<td><img src="https://github.com/xeno3dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeno3dev/atlas"><b>xeno3dev/atlas</b></a></td>
+<td><img src="https://github.com/xeno3dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeno3dev/atlas"><b>xeno3dev/atlas</b></a><br><sub>CLI Project Switcher/Manager</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/jaimonorle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaimonorle/formBuilder-ConditionalLogic"><b>jaimonorle/formBuilder-ConditionalLogic</b></a></td>
+<td><img src="https://github.com/jaimonorle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaimonorle/formBuilder-ConditionalLogic"><b>jaimonorle/formBuilder-ConditionalLogic</b></a><br><sub>Conditional Logic plugin &amp; renderer helpers for kevinchappell/formBuilder (with Visual Editor)</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/lazarusvc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lazarusvc/vouchcast_mvc5"><b>lazarusvc/vouchcast&#95;mvc5</b></a></td>
+<td><img src="https://github.com/lazarusvc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lazarusvc/vouchcast_mvc5"><b>lazarusvc/vouchcast&#95;mvc5</b></a><br><sub>VOUCHCAST // Self-Hosted ERP/Accounting Software based on ASP.NET (MVC5) web technology</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -473,7 +473,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 63 attributed candidates are tracked.
-- 62 entries were carried over from the previous dataset and are pending revalidation.
+- 57 entries were carried over from the previous dataset and are pending revalidation.
 - 64 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/encrize"><img src="https://avatars.githubusercontent.com/u/100948491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encrize"><b>encrize</b></a><br><sub>&#64;encrize · 13 followers</sub></td>
+<td><a href="https://github.com/encrize"><img src="https://avatars.githubusercontent.com/u/100948491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/encrize"><b>encrize</b></a><br><sub>&#64;encrize · 14 followers</sub></td>
 <td align="right"><b>546</b></td>
 <td align="right">487</td>
 <td align="right">10</td>

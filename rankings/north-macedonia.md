@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MK.json">JSON</a> |
 
-> **Not yet re-verified.** 43 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 30 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -424,59 +424,59 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/fpoposki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fpoposki/Mechanical-Engineering-Based-Code-Python"><b>fpoposki/Mechanical-Engineering-Based-Code-Python</b></a></td>
+<td><img src="https://github.com/bokic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bokic/ezp2019"><b>bokic/ezp2019</b></a><br><sub>A Linux-based driver and command-line utility for the EZP2019 High-Speed USB Programmer. This project provides an open-…</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">2</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/fpoposki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fpoposki/Mechanical-Engineering-Based-Code-Python"><b>fpoposki/Mechanical-Engineering-Based-Code-Python</b></a><br><sub>Collection of code for mechanical engineering problems</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
-<td><img src="https://github.com/BitolaHacklab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitolaHacklab/Hanako"><b>BitolaHacklab/Hanako</b></a></td>
+<td align="right">60</td>
+<td><img src="https://github.com/BitolaHacklab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BitolaHacklab/Hanako"><b>BitolaHacklab/Hanako</b></a><br><sub>:tropical&#95;fish: Real time multiplayer game server :tropical&#95;fish:</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/pecop2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pecop2/iptv_multicast_udp_proxy_streaming"><b>pecop2/iptv&#95;multicast&#95;udp&#95;proxy&#95;streaming</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
-<td><img src="https://github.com/MarkoKermi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarkoKermi/Portfolio-Website"><b>MarkoKermi/Portfolio-Website</b></a></td>
+<td align="right">62</td>
+<td><img src="https://github.com/MarkoKermi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarkoKermi/Portfolio-Website"><b>MarkoKermi/Portfolio-Website</b></a><br><sub>Building a portfolio</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><img src="https://github.com/spasenovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spasenovski/justRouter"><b>spasenovski/justRouter</b></a></td>
+<td align="right">63</td>
+<td><img src="https://github.com/spasenovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spasenovski/justRouter"><b>spasenovski/justRouter</b></a><br><sub>Lightweight non regex based routing library for PHP</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">63</td>
-<td><img src="https://github.com/NikolovskiRatko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NikolovskiRatko/starter-architecture"><b>NikolovskiRatko/starter-architecture</b></a></td>
+<td align="right">64</td>
+<td><img src="https://github.com/NikolovskiRatko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NikolovskiRatko/starter-architecture"><b>NikolovskiRatko/starter-architecture</b></a><br><sub>Starter Architecture is a custom web application software project that follows a well defined and standardized technolo…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><img src="https://github.com/TaulantSela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaulantSela/claude-semaphore"><b>TaulantSela/claude-semaphore</b></a></td>
+<td align="right">65</td>
+<td><img src="https://github.com/TaulantSela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaulantSela/claude-semaphore"><b>TaulantSela/claude-semaphore</b></a><br><sub>🔴🟠🟢 System tray traffic light for Claude Code — see at a glance if Claude needs your input, is working, or finished.…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><img src="https://github.com/bokic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bokic/ezp2019"><b>bokic/ezp2019</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>C</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -487,28 +487,28 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/TamaraDimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TamaraDimov/Catalog-of-my-things"><b>TamaraDimov/Catalog-of-my-things</b></a></td>
+<td><img src="https://github.com/TamaraDimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TamaraDimov/Catalog-of-my-things"><b>TamaraDimov/Catalog-of-my-things</b></a><br><sub>Catalog of my things it&#39;s group project, a console app that will help you to keep a record of different types of things…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/HalidOdat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HalidOdat/gate"><b>HalidOdat/gate</b></a></td>
+<td><img src="https://github.com/HalidOdat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HalidOdat/gate"><b>HalidOdat/gate</b></a><br><sub>Logic gate circuit simulator</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/limepixl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limepixl/pathtracer"><b>limepixl/pathtracer</b></a></td>
+<td><img src="https://github.com/limepixl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limepixl/pathtracer"><b>limepixl/pathtracer</b></a><br><sub>A work in progress unidirectional pathtracer implementing light transport techniques, for the purpose of rendering comp…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/STEK1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/STEK1337/MessengerPro"><b>STEK1337/MessengerPro</b></a></td>
+<td><img src="https://github.com/STEK1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/STEK1337/MessengerPro"><b>STEK1337/MessengerPro</b></a><br><sub>A mod that enhances Facebook Messenger with loads of powerful features!</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
-- 43 entries were carried over from the previous dataset and are pending revalidation.
+- 30 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -86,17 +86,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/damarnez"><img src="https://avatars.githubusercontent.com/u/1387222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damarnez"><b>Dani Martin Jimenez</b></a><br><sub>&#64;damarnez</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">89</td>
+<td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/imnotquasar"><img src="https://avatars.githubusercontent.com/u/91174081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imnotquasar"><b>ImNotQuasar</b></a><br><sub>&#64;imnotquasar</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">6</td>
 <td><sub>Andorra, Principality of Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/damarnez"><img src="https://avatars.githubusercontent.com/u/1387222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damarnez"><b>Dani Martin Jimenez</b></a><br><sub>&#64;damarnez</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">89</td>
-<td><sub>Andorra</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -438,7 +438,7 @@
 <td align="right">60</td>
 <td><a href="https://github.com/psychedel"><img src="https://avatars.githubusercontent.com/u/13717891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/psychedel"><b>Anatol Myshkin</b></a><br><sub>&#64;psychedel</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">169</td>
+<td align="right">171</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

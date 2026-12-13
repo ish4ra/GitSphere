@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 12 Dec 2026 | <a href="../data/BT.json">JSON</a> |
 
-> **Not yet re-verified.** 95 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 86 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -60,63 +60,63 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/cybertronbaka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cybertronbaka/loki"><b>cybertronbaka/loki</b></a></td>
+<td><img src="https://github.com/cybertronbaka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cybertronbaka/loki"><b>cybertronbaka/loki</b></a><br><sub>A CLI tool for managing Dart &amp; Flutter projects.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/devdgna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devdgna/didcomm-mediator-artillery"><b>devdgna/didcomm-mediator-artillery</b></a></td>
+<td><img src="https://github.com/devdgna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devdgna/didcomm-mediator-artillery"><b>devdgna/didcomm-mediator-artillery</b></a><br><sub>Load testing framework for DIDComm mediators using Artillery and Credo-TS. Simulates real wallet agents performing DID…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/kashgurung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kashgurung/drukyul-themes"><b>kashgurung/drukyul-themes</b></a></td>
+<td><img src="https://github.com/tshewang-rinzin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tshewang-rinzin/turbo-nestjs-boilerplate"><b>tshewang-rinzin/turbo-nestjs-boilerplate</b></a><br><sub>This is a fork of Awesome NestJS Boilerplate to support TypeORM with MySQL.</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/kashgurung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kashgurung/drukyul-themes"><b>kashgurung/drukyul-themes</b></a><br><sub>Drukyul Themes - an extension for favorite IDE</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">9</td>
-<td><img src="https://github.com/sangay-yonten.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sangay-yonten/OpenAI-Codex"><b>sangay-yonten/OpenAI-Codex</b></a></td>
+<td align="right">10</td>
+<td><img src="https://github.com/sangay-yonten.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sangay-yonten/OpenAI-Codex"><b>sangay-yonten/OpenAI-Codex</b></a><br><sub>Built and deployed my own free ChatGPT AI application that will help you code.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/jigmetnamgyal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jigmetnamgyal/astrocredence"><b>jigmetnamgyal/astrocredence</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">11</td>
-<td><img src="https://github.com/PemaRekdenDorjee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PemaRekdenDorjee/ci_admin"><b>PemaRekdenDorjee/ci&#95;admin</b></a></td>
+<td align="right">12</td>
+<td><img src="https://github.com/PemaRekdenDorjee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PemaRekdenDorjee/ci_admin"><b>PemaRekdenDorjee/ci&#95;admin</b></a><br><sub>CodeIgniter 4 Admin</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><img src="https://github.com/nitish-rk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nitish-rk/esbuild-plugin-compressor"><b>nitish-rk/esbuild-plugin-compressor</b></a></td>
+<td align="right">13</td>
+<td><img src="https://github.com/nitish-rk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nitish-rk/esbuild-plugin-compressor"><b>nitish-rk/esbuild-plugin-compressor</b></a><br><sub>Esbuild plugin for compressing files. Supports gzip and brotli</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><img src="https://github.com/tshewang-rinzin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tshewang-rinzin/turbo-nestjs-boilerplate"><b>tshewang-rinzin/turbo-nestjs-boilerplate</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">14</td>
-<td><img src="https://github.com/lakikishorsubba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakikishorsubba/rails_api"><b>lakikishorsubba/rails&#95;api</b></a></td>
+<td><img src="https://github.com/lakikishorsubba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakikishorsubba/rails_api"><b>lakikishorsubba/rails&#95;api</b></a><br><sub>This project have all the basic Rails --api and Postman.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 95 entries were carried over from the previous dataset and are pending revalidation.
+- 86 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 17 of 38 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

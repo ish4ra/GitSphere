@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/KTanAug21"><img src="https://avatars.githubusercontent.com/u/33826441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KTanAug21"><b>Kathryn Tan</b></a><br><sub>&#64;KTanAug21</sub></td>
-<td align="right"><b>27</b></td>
+<td align="right"><b>26</b></td>
 <td align="right">19</td>
 <td><sub>Bahrain</sub></td>
 </tr>
@@ -870,73 +870,73 @@
 </tr>
 <tr>
 <td align="right">122</td>
-<td><a href="https://github.com/jiludkumar-therealone"><img src="https://avatars.githubusercontent.com/u/231299238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiludkumar-therealone"><b>Jilu Dileep Kumar</b></a><br><sub>&#64;jiludkumar-therealone</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">10</td>
-<td><sub>Manama, Bahrain</sub></td>
-</tr>
-<tr>
-<td align="right">123</td>
 <td><a href="https://github.com/s-sadiq"><img src="https://avatars.githubusercontent.com/u/3797475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s-sadiq"><b>Sayed Sadiq</b></a><br><sub>&#64;s-sadiq</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">124</td>
+<td align="right">123</td>
 <td><a href="https://github.com/kentprince13"><img src="https://avatars.githubusercontent.com/u/32670872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kentprince13"><b>Abdullahi Adewale Olaniyan</b></a><br><sub>&#64;kentprince13</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">61</td>
 <td><sub>Manama Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">125</td>
+<td align="right">124</td>
 <td><a href="https://github.com/SalmanMurtazaMinhas"><img src="https://avatars.githubusercontent.com/u/139884020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalmanMurtazaMinhas"><b>Salman Murtaza</b></a><br><sub>&#64;SalmanMurtazaMinhas</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">53</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">126</td>
+<td align="right">125</td>
 <td><a href="https://github.com/elyas-code"><img src="https://avatars.githubusercontent.com/u/73772366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elyas-code"><b>Elyas Rahimi</b></a><br><sub>&#64;elyas-code</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">26</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">127</td>
+<td align="right">126</td>
 <td><a href="https://github.com/sreyasaju"><img src="https://avatars.githubusercontent.com/u/68282466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sreyasaju"><b>Sreya Saju</b></a><br><sub>&#64;sreyasaju</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">20</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">128</td>
+<td align="right">127</td>
 <td><a href="https://github.com/Manaf-10"><img src="https://avatars.githubusercontent.com/u/214849486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manaf-10"><b>Manaf</b></a><br><sub>&#64;Manaf-10</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">17</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">129</td>
+<td align="right">128</td>
 <td><a href="https://github.com/PayTabsLLC"><img src="https://avatars.githubusercontent.com/u/4089840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PayTabsLLC"><b>PayTabs</b></a><br><sub>&#64;PayTabsLLC</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">14</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">130</td>
+<td align="right">129</td>
 <td><a href="https://github.com/pinjeff"><img src="https://avatars.githubusercontent.com/u/80398773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinjeff"><b>Jaffar Ashoor</b></a><br><sub>&#64;pinjeff</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">13</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">131</td>
+<td align="right">130</td>
 <td><a href="https://github.com/baburkin"><img src="https://avatars.githubusercontent.com/u/3738053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baburkin"><b>Dmitry Baburkin</b></a><br><sub>&#64;baburkin</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">10</td>
 <td><sub>Bahrain</sub></td>
+</tr>
+<tr>
+<td align="right">131</td>
+<td><a href="https://github.com/jiludkumar-therealone"><img src="https://avatars.githubusercontent.com/u/231299238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiludkumar-therealone"><b>Jilu Dileep Kumar</b></a><br><sub>&#64;jiludkumar-therealone</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">10</td>
+<td><sub>Manama, Bahrain</sub></td>
 </tr>
 <tr>
 <td align="right">132</td>

@@ -80,8 +80,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/kmaasrud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmaasrud/awesome-obsidian"><b>kmaasrud/awesome-obsidian</b></a><br><sub>🕶️ Awesome stuff for Obsidian</sub></td>
-<td align="right"><b>9,594</b></td>
-<td align="right">432</td>
+<td align="right"><b>9,595</b></td>
+<td align="right">434</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -115,7 +115,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/erikgrinaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erikgrinaker/toydb"><b>erikgrinaker/toydb</b></a><br><sub>Distributed SQL database in Rust, written as an educational project</sub></td>
-<td align="right"><b>7,314</b></td>
+<td align="right"><b>7,315</b></td>
 <td align="right">620</td>
 <td>Rust</td>
 </tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/karlstav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlstav/cava"><b>karlstav/cava</b></a><br><sub>Cross-platform Audio Visualizer</sub></td>
-<td align="right"><b>6,593</b></td>
+<td align="right"><b>6,594</b></td>
 <td align="right">304</td>
 <td>C</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,743 stars; 150 attributed candidates are tracked.
-- 145 multi-repository owners are queued for expansion.
+- 136 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

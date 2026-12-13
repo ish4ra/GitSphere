@@ -108,7 +108,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ahmedmani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedmani/pairipfix"><b>ahmedmani/pairipfix</b></a><br><sub>A simple LSPosed module to bypass signature checks for apks installed from outside google play</sub></td>
-<td align="right"><b>739</b></td>
+<td align="right"><b>741</b></td>
 <td align="right">56</td>
 <td>Java</td>
 </tr>
@@ -207,7 +207,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/TFAGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TFAGaming/DiscordJS-V14-Bot-Template"><b>TFAGaming/DiscordJS-V14-Bot-Template</b></a> <sub>archived</sub><br><sub>A Discord bot with commands, components and events handler based on the latest discord.js v14 and fully written in Java…</sub></td>
 <td align="right"><b>407</b></td>
-<td align="right">202</td>
+<td align="right">200</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -247,24 +247,24 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
+<td align="right"><b>374</b></td>
+<td align="right">90</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/Website-Cloner"><b>X-SLAYER/Website-Cloner</b></a><br><sub>It allows you to download a website from the Internet to a local directory, building recursively all directories, getti…</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">100</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/chniter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chniter/bstreeview"><b>chniter/bstreeview</b></a><br><sub>Bootstrap Treeview, A very simple plugin to build a basic and elegant Treeview with bootstrap 4. See the demo:</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">51</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
-<td align="right"><b>367</b></td>
-<td align="right">89</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">36</td>

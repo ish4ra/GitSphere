@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/SN.json">JSON</a> |
 
-> **Not yet re-verified.** 57 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 22 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -26,8 +26,8 @@
 <tr>
 <td align="right">1</td>
 <td><img src="https://github.com/iib0011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iib0011/omni-tools"><b>iib0011/omni-tools</b></a><br><sub>Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utili…</sub></td>
-<td align="right"><b>10,886</b></td>
-<td align="right">792</td>
+<td align="right"><b>10,895</b></td>
+<td align="right">794</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/niemet0502.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niemet0502/Tefnout"><b>niemet0502/Tefnout</b></a></td>
+<td><img src="https://github.com/niemet0502.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niemet0502/Tefnout"><b>niemet0502/Tefnout</b></a><br><sub>An e-learning platform built with laravel for the backend and react for the frontend</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -340,56 +340,56 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/BachirTra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BachirTra/DocMind-AI"><b>BachirTra/DocMind-AI</b></a></td>
+<td><img src="https://github.com/BachirTra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BachirTra/DocMind-AI"><b>BachirTra/DocMind-AI</b></a><br><sub>DocMind AI is an intelligent document analysis and processing system that leverages advanced NLP and machine learning t…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/scicasoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scicasoft/virtual_keyboard"><b>scicasoft/virtual&#95;keyboard</b></a></td>
+<td><img src="https://github.com/scicasoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scicasoft/virtual_keyboard"><b>scicasoft/virtual&#95;keyboard</b></a><br><sub>An Ruby On Rails Virtual Keyboard Interface based on Mottie/Keyboard.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/elhazsow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhazsow/InSAR_SBAS_Dakar"><b>elhazsow/InSAR&#95;SBAS&#95;Dakar</b></a></td>
+<td><img src="https://github.com/elhazsow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhazsow/InSAR_SBAS_Dakar"><b>elhazsow/InSAR&#95;SBAS&#95;Dakar</b></a><br><sub>Monitoring ground movement with SBAS InSAR technique.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/mlniang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mlniang/spring-zabbix-api-client"><b>mlniang/spring-zabbix-api-client</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/sosthene14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosthene14/footballdataset"><b>sosthene14/footballdataset</b></a></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/mlniang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mlniang/spring-zabbix-api-client"><b>mlniang/spring-zabbix-api-client</b></a> <sub>archived</sub><br><sub>Usage of Zabbix 4 API From Spring</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">50</td>
-<td><img src="https://github.com/maimounadiallo4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maimounadiallo4/StackArchitect"><b>maimounadiallo4/StackArchitect</b></a></td>
+<td align="right">51</td>
+<td><img src="https://github.com/maimounadiallo4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maimounadiallo4/StackArchitect"><b>maimounadiallo4/StackArchitect</b></a><br><sub>Stack Architect is a guided, step-by-step tech stack builder that turns what you&#39;re building into a clean, structured a…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
-<td><img src="https://github.com/sosthene14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosthene14/footballdataset"><b>sosthene14/footballdataset</b></a></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">52</td>
-<td><img src="https://github.com/EIC95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EIC95/ScriptSheets"><b>EIC95/ScriptSheets</b></a></td>
+<td><img src="https://github.com/EIC95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EIC95/ScriptSheets"><b>EIC95/ScriptSheets</b></a><br><sub>An open-source project that provides a structured collection of notes and cheat sheets for various programming language…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/xarala221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xarala221/django-phonebook"><b>xarala221/django-phonebook</b></a></td>
+<td><img src="https://github.com/xarala221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xarala221/django-phonebook"><b>xarala221/django-phonebook</b></a><br><sub>This application is for my django tutorials on https://ousseynoudiop.com</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>Python</td>
@@ -403,14 +403,14 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/NdeneSENE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NdeneSENE/Blog-with-NuxtJs"><b>NdeneSENE/Blog-with-NuxtJs</b></a></td>
+<td><img src="https://github.com/NdeneSENE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NdeneSENE/Blog-with-NuxtJs"><b>NdeneSENE/Blog-with-NuxtJs</b></a><br><sub>CRUD Blog with nuxt JS and fake API JSON SERVER</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/EpsilonCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EpsilonCoder/LaravelApi"><b>EpsilonCoder/LaravelApi</b></a></td>
+<td><img src="https://github.com/EpsilonCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EpsilonCoder/LaravelApi"><b>EpsilonCoder/LaravelApi</b></a><br><sub>Laravel étant un framework « à tout faire » celui-ci nous permet bien évidemment de créer également des API. ... Une AP…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>PHP</td>
@@ -424,52 +424,52 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/isyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isyll/wave"><b>isyll/wave</b></a></td>
+<td><img src="https://github.com/isyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isyll/wave"><b>isyll/wave</b></a><br><sub>Clone de l&#39;application Wave réalisé avec Flutter.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/csof3cen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/csof3cen/internet_connectivity_checker"><b>csof3cen/internet&#95;connectivity&#95;checker</b></a></td>
+<td><img src="https://github.com/aliou27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliou27/c-router"><b>aliou27/c-router</b></a></td>
+<td align="right"><b>7</b></td>
+<td align="right">1</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/csof3cen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/csof3cen/internet_connectivity_checker"><b>csof3cen/internet&#95;connectivity&#95;checker</b></a><br><sub>The flutter package that helps you easily manage widgets dynamically based on the device&#39;s internet access.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">60</td>
-<td><img src="https://github.com/thiere18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thiere18/fastapi-boilerplate"><b>thiere18/fastapi-boilerplate</b></a></td>
+<td align="right">61</td>
+<td><img src="https://github.com/thiere18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thiere18/fastapi-boilerplate"><b>thiere18/fastapi-boilerplate</b></a><br><sub>A Fastapi boilerplate setup for postgresql, alembic and docker with user authentication</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/seexumar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seexumar/CONCOURS_SN"><b>seexumar/CONCOURS&#95;SN</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><img src="https://github.com/mmbaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmbaye/Modou-Lectures-Series"><b>mmbaye/Modou-Lectures-Series</b></a></td>
+<td align="right">63</td>
+<td><img src="https://github.com/mmbaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmbaye/Modou-Lectures-Series"><b>mmbaye/Modou-Lectures-Series</b></a><br><sub>in progress of building lectures series on the use of geospatial and computer vision deep learning for solving real wor…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/bayethiernodiop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bayethiernodiop/sendy_starter_notebook"><b>bayethiernodiop/sendy&#95;starter&#95;notebook</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/Danyspb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Danyspb/Funanime"><b>Danyspb/Funanime</b></a> <sub>archived</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -480,7 +480,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/jmndao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmndao/mongoose-ai"><b>jmndao/mongoose-ai</b></a></td>
+<td><img src="https://github.com/jmndao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmndao/mongoose-ai"><b>jmndao/mongoose-ai</b></a><br><sub>AI-powered Mongoose plugin for intelligent document processing</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -508,45 +508,45 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/BambaSpoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BambaSpoid/Web-Scraping-Python"><b>BambaSpoid/Web-Scraping-Python</b></a></td>
+<td><img src="https://github.com/BambaSpoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BambaSpoid/Web-Scraping-Python"><b>BambaSpoid/Web-Scraping-Python</b></a><br><sub>Scrape and explore the weather forecast for the week, and display the result as a dataframe with Pandas.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/Danyspb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Danyspb/Funanime"><b>Danyspb/Funanime</b></a> <sub>archived</sub><br><sub>An app made with react native and Consumet GogoAnime Api for watching anime Sub and Dub</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/gaye-lamine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gaye-lamine/waslpay-sdk"><b>gaye-lamine/waslpay-sdk</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Olakouns.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Olakouns/taskmanagerserver"><b>Olakouns/taskmanagerserver</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">73</td>
-<td><img src="https://github.com/dabrahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dabrahim/ibraloop.dev"><b>dabrahim/ibraloop.dev</b></a></td>
+<td align="right">74</td>
+<td><img src="https://github.com/dabrahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dabrahim/ibraloop.dev"><b>dabrahim/ibraloop.dev</b></a><br><sub>My personal blog</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/GasanaElysee12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GasanaElysee12/Physics-Informed-Neural-Networks-PINN-"><b>GasanaElysee12/Physics-Informed-Neural-Networks-PINN-</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/lmtlibass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lmtlibass/gestion_patients"><b>lmtlibass/gestion&#95;patients</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -578,7 +578,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/diina-gh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diina-gh/react-blog"><b>diina-gh/react-blog</b></a></td>
+<td><img src="https://github.com/diina-gh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diina-gh/react-blog"><b>diina-gh/react-blog</b></a><br><sub>A simple blog project built with React.js, Redux, RTK Query, React Router, and Tailwind CSS. The project uses JSON Serv…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
@@ -634,7 +634,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/mousdieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mousdieng/road-intersection"><b>mousdieng/road-intersection</b></a></td>
+<td><img src="https://github.com/mousdieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mousdieng/road-intersection"><b>mousdieng/road-intersection</b></a><br><sub>This project simulates traffic control at a road intersection in a city. The primary objective is to manage the flow of…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Rust</td>
@@ -648,7 +648,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/utachicodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/utachicodes/PyShotter"><b>utachicodes/PyShotter</b></a></td>
+<td><img src="https://github.com/utachicodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/utachicodes/PyShotter"><b>utachicodes/PyShotter</b></a><br><sub>A python library for smart, annotated, and shareable screenshots.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -704,21 +704,21 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/lmtlibass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lmtlibass/gestion_patients"><b>lmtlibass/gestion&#95;patients</b></a><br><sub>Ce projet est réalisé dans le cadre du cour de technologie web, enseigné par monsieur faty à l&#39;université assane seck d…</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/pape-medoune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pape-medoune/wareef"><b>pape-medoune/wareef</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Ritchy1Flyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ritchy1Flyer/Tontines_project"><b>Ritchy1Flyer/Tontines&#95;project</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/sissokho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sissokho/laravel-dev-joke"><b>sissokho/laravel-dev-joke</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Ritchy1Flyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ritchy1Flyer/Tontines_project"><b>Ritchy1Flyer/Tontines&#95;project</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -731,9 +731,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 4 stars; 149 attributed candidates are tracked.
-- 57 entries were carried over from the previous dataset and are pending revalidation.
-- 150 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
+- 22 entries were carried over from the previous dataset and are pending revalidation.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

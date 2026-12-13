@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GN.json">JSON</a> |
 
-> **Not yet re-verified.** 95 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 91 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -60,28 +60,28 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/moudjames23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moudjames23/paycard4j"><b>moudjames23/paycard4j</b></a></td>
+<td><img src="https://github.com/moudjames23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moudjames23/paycard4j"><b>moudjames23/paycard4j</b></a><br><sub>Paycard4j est une bibliothèque Java conçue pour faciliter l&#39;intégration de l&#39;API de paiement Paycard dans des applicati…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/seriadiallo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seriadiallo/python_tkinter_mysql"><b>seriadiallo/python&#95;tkinter&#95;mysql</b></a></td>
+<td><img src="https://github.com/seriadiallo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seriadiallo/python_tkinter_mysql"><b>seriadiallo/python&#95;tkinter&#95;mysql</b></a><br><sub>Un projet de gestion d&#39;un stock avec python mysql</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/aradradev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aradradev/abdulsportfolio"><b>aradradev/abdulsportfolio</b></a></td>
+<td><img src="https://github.com/aradradev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aradradev/abdulsportfolio"><b>aradradev/abdulsportfolio</b></a><br><sub>My portfolio website that show my technical Skills. Technologies used: HTML - CSS - JavaScript</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/SouleymaneSy7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SouleymaneSy7/fyrre-magazine-website"><b>SouleymaneSy7/fyrre-magazine-website</b></a></td>
+<td><img src="https://github.com/SouleymaneSy7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SouleymaneSy7/fyrre-magazine-website"><b>SouleymaneSy7/fyrre-magazine-website</b></a><br><sub>A fully shipped magazine platform built with Next.js 16 App Router, MDX, TypeScript &amp; Tailwind CSS 4 — featuring a comp…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 95 entries were carried over from the previous dataset and are pending revalidation.
+- 91 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 76 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

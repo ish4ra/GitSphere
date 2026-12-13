@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GY.json">JSON</a> |
 
-> **Not yet re-verified.** 90 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 83 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -95,49 +95,49 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/Alien-nick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alien-nick/UtilityTracker"><b>Alien-nick/UtilityTracker</b></a></td>
+<td><img src="https://github.com/Alien-nick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alien-nick/UtilityTracker"><b>Alien-nick/UtilityTracker</b></a><br><sub>This project is to keep track on GPL/GTT Irregularities.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/aG00Dtime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aG00Dtime/Jellyfin.Plugin.UserRating"><b>aG00Dtime/Jellyfin.Plugin.UserRating</b></a></td>
-<td align="right"><b>8</b></td>
+<td><img src="https://github.com/aG00Dtime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aG00Dtime/Jellyfin.Plugin.UserRating"><b>aG00Dtime/Jellyfin.Plugin.UserRating</b></a><br><sub>A Jellyfin plugin that enables user ratings for movies, TV shows, and episodes. Features a dedicated Viewer Ratings pag…</sub></td>
+<td align="right"><b>10</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/zer0bytz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5"><b>zer0bytz/Beelink-SER5-Pro-MacOS15.5</b></a></td>
+<td><img src="https://github.com/zer0bytz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5"><b>zer0bytz/Beelink-SER5-Pro-MacOS15.5</b></a><br><sub>A complete Hackintosh guide for Beelink SER5 Pro (Ryzen 7 5850U) running macOS Sequoia 15.5. Includes EFI, Wi-Fi &amp; Blue…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/ktappdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktappdev/pi-windsurf"><b>ktappdev/pi-windsurf</b></a></td>
+<td><img src="https://github.com/ktappdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktappdev/pi-windsurf"><b>ktappdev/pi-windsurf</b></a><br><sub>Windsurf/Cognition models in Pi — Claude, GPT, Gemini, Kimi, DeepSeek, SWE. Your Windsurf subscription.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/vorsocom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vorsocom/mugen"><b>vorsocom/mugen</b></a></td>
+<td><img src="https://github.com/vorsocom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vorsocom/mugen"><b>vorsocom/mugen</b></a><br><sub>Python Framework for Multi-Channel AI Assistants and Agent Applications</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/Vidyaratha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vidyaratha/RFC_draftFOSSpolicy"><b>Vidyaratha/RFC&#95;draftFOSSpolicy</b></a></td>
+<td><img src="https://github.com/Vidyaratha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vidyaratha/RFC_draftFOSSpolicy"><b>Vidyaratha/RFC&#95;draftFOSSpolicy</b></a><br><sub>Request for Comments : Draft policy on the use of Free and Open Source Software within the public sector in Guyana</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/xbze3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xbze3/financegy"><b>xbze3/financegy</b></a></td>
+<td><img src="https://github.com/xbze3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xbze3/financegy"><b>xbze3/financegy</b></a><br><sub>The unofficial Python library for accessing financial data from the Guyana Stock Exchange (GSE).</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 90 entries were carried over from the previous dataset and are pending revalidation.
+- 83 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

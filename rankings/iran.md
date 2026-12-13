@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><img src="https://github.com/rzashakeri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rzashakeri/beautify-github-profile"><b>rzashakeri/beautify-github-profile</b></a><br><sub>This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to…</sub></td>
 <td align="right"><b>12,646</b></td>
-<td align="right">691</td>
+<td align="right">690</td>
 <td>—</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 351 stars; 150 attributed candidates are tracked.
-- 149 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

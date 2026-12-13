@@ -255,8 +255,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/jrouwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jrouwe/JoltPhysics"><b>jrouwe/JoltPhysics</b></a><br><sub>A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR app…</sub></td>
-<td align="right"><b>13,080</b></td>
-<td align="right">1,159</td>
+<td align="right"><b>13,086</b></td>
+<td align="right">1,145</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -283,7 +283,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/webpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webpro/awesome-dotfiles"><b>webpro/awesome-dotfiles</b></a><br><sub>A curated list of dotfiles resources.</sub></td>
-<td align="right"><b>10,972</b></td>
+<td align="right"><b>10,973</b></td>
 <td align="right">378</td>
 <td>—</td>
 </tr>
@@ -304,8 +304,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/KenneyNL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KenneyNL/Adobe-Alternatives"><b>KenneyNL/Adobe-Alternatives</b></a><br><sub>A list of alternatives for Adobe software</sub></td>
-<td align="right"><b>10,072</b></td>
-<td align="right">419</td>
+<td align="right"><b>10,076</b></td>
+<td align="right">421</td>
 <td>—</td>
 </tr>
 <tr>
@@ -325,8 +325,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/JerBouma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JerBouma/FinanceDatabase"><b>JerBouma/FinanceDatabase</b></a><br><sub>This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices, Currencies, Cryptocurrencies and Mone…</sub></td>
-<td align="right"><b>9,718</b></td>
-<td align="right">1,016</td>
+<td align="right"><b>9,721</b></td>
+<td align="right">1,015</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/Rob--W.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rob--W/cors-anywhere"><b>Rob--W/cors-anywhere</b></a><br><sub>CORS Anywhere is a NodeJS reverse proxy which adds CORS headers to the proxied request.</sub></td>
 <td align="right"><b>9,365</b></td>
-<td align="right">6,457</td>
+<td align="right">6,456</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -367,8 +367,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/frenck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frenck/awesome-home-assistant"><b>frenck/awesome-home-assistant</b></a><br><sub>A curated list of amazingly awesome Home Assistant resources.</sub></td>
-<td align="right"><b>8,769</b></td>
-<td align="right">457</td>
+<td align="right"><b>8,771</b></td>
+<td align="right">458</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/ChrisAnd1998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChrisAnd1998/TaskbarX"><b>ChrisAnd1998/TaskbarX</b></a> <sub>archived</sub><br><sub>Center Windows taskbar icons with a variety of animations and options.</sub></td>
 <td align="right"><b>7,953</b></td>
-<td align="right">490</td>
+<td align="right">491</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
@@ -423,7 +423,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/timvisee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timvisee/ffsend"><b>timvisee/ffsend</b></a><br><sub>:mailbox&#95;with&#95;mail: Easily and securely share files from the command line. A fully featured Firefox Send client.</sub></td>
-<td align="right"><b>7,434</b></td>
+<td align="right"><b>7,435</b></td>
 <td align="right">207</td>
 <td>Rust</td>
 </tr>
@@ -452,7 +452,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/doxygen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doxygen/doxygen"><b>doxygen/doxygen</b></a><br><sub>Official doxygen git repository</sub></td>
 <td align="right"><b>6,641</b></td>
-<td align="right">1,385</td>
+<td align="right">1,386</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -563,8 +563,8 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/JerBouma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JerBouma/FinanceToolkit"><b>JerBouma/FinanceToolkit</b></a><br><sub>Transparent and Efficient Financial Analysis</sub></td>
-<td align="right"><b>5,621</b></td>
-<td align="right">663</td>
+<td align="right"><b>5,623</b></td>
+<td align="right">662</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4,427 stars; 150 attributed candidates are tracked.
-- 133 multi-repository owners are queued for expansion.
+- 119 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

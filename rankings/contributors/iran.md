@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **150** | 22 Nov 2026 | <a href="../../data/contributors/IR.json">JSON</a> |
+| 🟡 Provisional | **150** | 23 Nov 2026 | <a href="../../data/contributors/IR.json">JSON</a> |
 
 </div>
 
@@ -1060,7 +1060,7 @@
 </tr>
 <tr>
 <td align="right">116</td>
-<td><a href="https://github.com/modos"><img src="https://avatars.githubusercontent.com/u/15985332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/modos"><b>Mohammed Hossein Mazandaranian</b></a><br><sub>&#64;modos · 125 followers</sub></td>
+<td><a href="https://github.com/modos"><img src="https://avatars.githubusercontent.com/u/15985332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/modos"><b>Mohammed Hossein Mazandaranian</b></a><br><sub>&#64;modos · 126 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td align="right">6</td>
@@ -1267,7 +1267,7 @@
 </tr>
 <tr>
 <td align="right">139</td>
-<td><a href="https://github.com/ghaseminya"><img src="https://avatars.githubusercontent.com/u/937340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghaseminya"><b>j2eedev</b></a><br><sub>&#64;ghaseminya · 678 followers</sub></td>
+<td><a href="https://github.com/ghaseminya"><img src="https://avatars.githubusercontent.com/u/937340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghaseminya"><b>j2eedev</b></a><br><sub>&#64;ghaseminya · 677 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td align="right">0</td>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **132** | 22 Nov 2026 | <a href="../../data/contributors/IS.json">JSON</a> |
+| 🟡 Provisional | **132** | 23 Nov 2026 | <a href="../../data/contributors/IS.json">JSON</a> |
 
 </div>
 
@@ -178,12 +178,12 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/koddsson"><img src="https://avatars.githubusercontent.com/u/318208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koddsson"><b>Kristján Oddsson</b></a><br><sub>&#64;koddsson · 483 followers</sub></td>
-<td align="right"><b>1,022</b></td>
-<td align="right">556</td>
-<td align="right">226</td>
-<td align="right">33</td>
-<td align="right">199</td>
+<td><a href="https://github.com/koddsson"><img src="https://avatars.githubusercontent.com/u/318208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koddsson"><b>Kristján Oddsson</b></a><br><sub>&#64;koddsson · 484 followers</sub></td>
+<td align="right"><b>1,006</b></td>
+<td align="right">541</td>
+<td align="right">240</td>
+<td align="right">27</td>
+<td align="right">191</td>
 </tr>
 <tr>
 <td align="right">19</td>

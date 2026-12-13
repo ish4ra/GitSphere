@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/NE.json">JSON</a> |
 
-> **Not yet re-verified.** 49 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 43 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -88,16 +88,16 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/ibkhall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibkhall/v-phone-field"><b>ibkhall/v-phone-field</b></a><br><sub>Vuetify phone input field</sub></td>
+<td><img src="https://github.com/mangayomi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mangayomi/mangayomi-sync"><b>mangayomi/mangayomi-sync</b></a> <sub>archived</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">0</td>
+<td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/mangayomi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mangayomi/mangayomi-sync"><b>mangayomi/mangayomi-sync</b></a> <sub>archived</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">3</td>
+<td><img src="https://github.com/ibkhall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibkhall/v-phone-field"><b>ibkhall/v-phone-field</b></a><br><sub>Vuetify phone input field</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -109,45 +109,45 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/Mahamadou-Nouridine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahamadou-Nouridine/capstone-1"><b>Mahamadou-Nouridine/capstone-1</b></a></td>
+<td><img src="https://github.com/Mahamadou-Nouridine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahamadou-Nouridine/capstone-1"><b>Mahamadou-Nouridine/capstone-1</b></a><br><sub>A website that shows some informations of the coming paralympic games</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/F3T1W.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/F3T1W/EldenTracker"><b>F3T1W/EldenTracker</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/F3T1W.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/F3T1W/EldenTracker"><b>F3T1W/EldenTracker</b></a> <sub>archived</sub><br><sub>Simple, Offline, Free interactive Elden Ring map</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/FadelMamar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FadelMamar/wildetect"><b>FadelMamar/wildetect</b></a></td>
+<td><img src="https://github.com/FadelMamar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FadelMamar/wildetect"><b>FadelMamar/wildetect</b></a><br><sub>WildDetect is a powerful wildlife detection and census system for aerial imagery. It helps conservationists, researcher…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/DortGen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DortGen/DortGen-Old"><b>DortGen/DortGen-Old</b></a></td>
+<td><img src="https://github.com/DortGen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DortGen/DortGen-Old"><b>DortGen/DortGen-Old</b></a><br><sub>I am recoding DortGen, so have fun looking around at this XD</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/sn115426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sn115426/nclient"><b>sn115426/nclient</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><img src="https://github.com/HamaBarhamou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HamaBarhamou/alx-low_level_programming"><b>HamaBarhamou/alx-low&#95;level&#95;programming</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">7</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/sn115426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sn115426/nclient"><b>sn115426/nclient</b></a><br><sub>SRC of nclient from kmatias</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">3</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 49 entries were carried over from the previous dataset and are pending revalidation.
+- 43 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

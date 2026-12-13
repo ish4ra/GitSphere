@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/RE.json">JSON</a> |
 
-> **Not yet re-verified.** 85 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 74 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -130,28 +130,28 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/SquirrelMobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SquirrelMobile/pdfview"><b>SquirrelMobile/pdfview</b></a></td>
+<td><img src="https://github.com/SquirrelMobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SquirrelMobile/pdfview"><b>SquirrelMobile/pdfview</b></a><br><sub>A module to display a PDF in a view on Android</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/jeromejaglale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeromejaglale/spring4-tutorial"><b>jeromejaglale/spring4-tutorial</b></a></td>
+<td><img src="https://github.com/jeromejaglale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeromejaglale/spring4-tutorial"><b>jeromejaglale/spring4-tutorial</b></a><br><sub>Source code for my Spring 4 tutorial</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">32</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/elmarco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elmarco/coolkey"><b>elmarco/coolkey</b></a></td>
+<td><img src="https://github.com/elmarco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elmarco/coolkey"><b>elmarco/coolkey</b></a><br><sub>Coolkey from fedora project</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/theo-futol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theo-futol/xAdminV2"><b>theo-futol/xAdminV2</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/theo-futol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theo-futol/xAdminV2"><b>theo-futol/xAdminV2</b></a> <sub>archived</sub><br><sub>Admin menu RUI V2 opti 0.01ms.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Lua</td>
@@ -165,7 +165,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/ludochane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ludochane/docker-atlas-hbase-solr-zookeeper"><b>ludochane/docker-atlas-hbase-solr-zookeeper</b></a></td>
+<td><img src="https://github.com/ludochane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ludochane/docker-atlas-hbase-solr-zookeeper"><b>ludochane/docker-atlas-hbase-solr-zookeeper</b></a><br><sub>Docker containers for Apache Atlas, HBase, Solr and Zookeeper</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>—</td>
@@ -179,28 +179,28 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/frozar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frozar/gdrive-tree"><b>frozar/gdrive-tree</b></a></td>
+<td><img src="https://github.com/frozar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frozar/gdrive-tree"><b>frozar/gdrive-tree</b></a><br><sub>Tree structure interface for Google Drive</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/neil-the-nice-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neil-the-nice-dev/Crypto-data-downloader"><b>neil-the-nice-dev/Crypto-data-downloader</b></a></td>
+<td><img src="https://github.com/neil-the-nice-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neil-the-nice-dev/Crypto-data-downloader"><b>neil-the-nice-dev/Crypto-data-downloader</b></a><br><sub>This repository contains a Python script that allows users to fetch historical OHLCV (Open, High, Low, Close, Volume) d…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/AntoinePetit95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntoinePetit95/qgis_style_files_extractor"><b>AntoinePetit95/qgis&#95;style&#95;files&#95;extractor</b></a></td>
+<td><img src="https://github.com/AntoinePetit95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntoinePetit95/qgis_style_files_extractor"><b>AntoinePetit95/qgis&#95;style&#95;files&#95;extractor</b></a><br><sub>Small package designed to extract style information from QGis style files (.qml) to dictionaries usable in matplotlib o…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/N3ur0sis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/N3ur0sis/JumpBall"><b>N3ur0sis/JumpBall</b></a></td>
+<td><img src="https://github.com/N3ur0sis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/N3ur0sis/JumpBall"><b>N3ur0sis/JumpBall</b></a><br><sub>Android Arcade Game made with Unity</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>ShaderLab</td>
@@ -732,9 +732,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 85 entries were carried over from the previous dataset and are pending revalidation.
+- 74 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 16 of 24 in round 1.
+- **Location discovery:** term 19 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

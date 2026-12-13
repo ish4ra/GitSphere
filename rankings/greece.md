@@ -45,14 +45,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/terminals-are-sexy"><b>k4m4/terminals-are-sexy</b></a><br><sub>💥 A curated list of Terminal frameworks, plugins &amp; resources for CLI lovers.</sub></td>
-<td align="right"><b>13,167</b></td>
-<td align="right">663</td>
+<td align="right"><b>13,166</b></td>
+<td align="right">664</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/lipis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lipis/flag-icons"><b>lipis/flag-icons</b></a><br><sub>:flags: A curated collection of all country flags in SVG — plus the CSS for easier integration</sub></td>
-<td align="right"><b>12,586</b></td>
+<td align="right"><b>12,589</b></td>
 <td align="right">1,949</td>
 <td>HTML</td>
 </tr>
@@ -66,7 +66,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/k4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4m4/movies-for-hackers"><b>k4m4/movies-for-hackers</b></a><br><sub>🎬 A curated list of movies every hacker &amp; cyberpunk must watch.</sub></td>
-<td align="right"><b>12,040</b></td>
+<td align="right"><b>12,041</b></td>
 <td align="right">928</td>
 <td>Shell</td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/dspinellis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dspinellis/unix-history-repo"><b>dspinellis/unix-history-repo</b></a><br><sub>Continuous Unix commit history from 1970 until today</sub></td>
-<td align="right"><b>7,334</b></td>
+<td align="right"><b>7,335</b></td>
 <td align="right">506</td>
 <td>Assembly</td>
 </tr>
@@ -102,7 +102,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/S1ckB0y1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet"><b>S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet</b></a><br><sub>A cheat sheet that contains common enumeration and attack methods for Windows Active Directory.</sub></td>
 <td align="right"><b>6,827</b></td>
-<td align="right">1,331</td>
+<td align="right">1,332</td>
 <td>—</td>
 </tr>
 <tr>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/S1ckB0y1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S1ckB0y1337/Cobalt-Strike-CheatSheet"><b>S1ckB0y1337/Cobalt-Strike-CheatSheet</b></a><br><sub>Some notes and examples for cobalt strike&#39;s functionality</sub></td>
-<td align="right"><b>1,141</b></td>
+<td align="right"><b>1,140</b></td>
 <td align="right">137</td>
 <td>—</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 695 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- 144 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

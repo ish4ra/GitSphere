@@ -100,38 +100,38 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/awsaruba"><img src="https://avatars.githubusercontent.com/u/146963965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awsaruba"><b>⟨Amazing Web Solutions Aruba⟩</b></a><br><sub>&#64;awsaruba</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">2</td>
+<td><sub>Oranjestad,Aruba</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/ivanfeli"><img src="https://avatars.githubusercontent.com/u/1448157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanfeli"><b>Ivan Feliciano</b></a><br><sub>&#64;ivanfeli</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Aruba</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/voedito"><img src="https://avatars.githubusercontent.com/u/1949793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voedito"><b>Voedito</b></a><br><sub>&#64;voedito</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Aruba</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/blonkm"><img src="https://avatars.githubusercontent.com/u/9397116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blonkm"><b>Michiel van der Blonk</b></a><br><sub>&#64;blonkm</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">20</td>
 <td><sub>Oranjestad, Aruba</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/XBrewyn"><img src="https://avatars.githubusercontent.com/u/42366713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XBrewyn"><b>Brewyn Frederick Espinal Mercado</b></a><br><sub>&#64;XBrewyn</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">7</td>
 <td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/awsaruba"><img src="https://avatars.githubusercontent.com/u/146963965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awsaruba"><b>⟨Amazing Web Solutions Aruba⟩</b></a><br><sub>&#64;awsaruba</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">2</td>
-<td><sub>Oranjestad,Aruba</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>

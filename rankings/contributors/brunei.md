@@ -71,11 +71,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Qoyyuum"><img src="https://avatars.githubusercontent.com/u/971309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qoyyuum"><b>Abdul Qoyyuum</b></a><br><sub>&#64;Qoyyuum · 53 followers</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">250</td>
-<td align="right">36</td>
+<td align="right"><b>349</b></td>
+<td align="right">257</td>
+<td align="right">37</td>
 <td align="right">4</td>
-<td align="right">26</td>
+<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -187,15 +187,6 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/thewheat"><img src="https://avatars.githubusercontent.com/u/892961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thewheat"><b>Timothy Lim</b></a><br><sub>&#64;thewheat · 47 followers</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">39</td>
-<td align="right">44</td>
-<td align="right">3</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/princealip211-sketch"><img src="https://avatars.githubusercontent.com/u/295095883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/princealip211-sketch"><b>Prince Alip Robin Clinton (Mohamad Alip Bin Abdullah)</b></a><br><sub>&#64;princealip211-sketch · 0 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">2</td>
@@ -204,12 +195,21 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/yajragit06"><img src="https://avatars.githubusercontent.com/u/5855858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yajragit06"><b>Arjay Bernardo</b></a><br><sub>&#64;yajragit06 · 2 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">57</td>
 <td align="right">22</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/thewheat"><img src="https://avatars.githubusercontent.com/u/892961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thewheat"><b>Timothy Lim</b></a><br><sub>&#64;thewheat · 47 followers</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">34</td>
+<td align="right">42</td>
+<td align="right">3</td>
 <td align="right">0</td>
 </tr>
 <tr>

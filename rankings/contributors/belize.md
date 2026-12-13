@@ -35,8 +35,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/andreshungbz"><img src="https://avatars.githubusercontent.com/u/115679125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreshungbz"><b>Andres Hung</b></a><br><sub>&#64;andreshungbz · 16 followers</sub></td>
-<td align="right"><b>1,520</b></td>
-<td align="right">1,467</td>
+<td align="right"><b>1,516</b></td>
+<td align="right">1,464</td>
 <td align="right">12</td>
 <td align="right">3</td>
 <td align="right">8</td>
@@ -421,7 +421,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/hubertdomagalaa"><img src="https://avatars.githubusercontent.com/u/141171501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hubertdomagalaa"><b>HD</b></a><br><sub>&#64;hubertdomagalaa · 9 followers</sub></td>
+<td><a href="https://github.com/hubertdomagalaa"><img src="https://avatars.githubusercontent.com/u/141171501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hubertdomagalaa"><b>HD</b></a><br><sub>&#64;hubertdomagalaa · 10 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">17</td>
 <td align="right">0</td>

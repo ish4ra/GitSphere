@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **157** | 22 Nov 2026 | <a href="../../data/contributors/IL.json">JSON</a> |
+| 🟡 Provisional | **157** | 23 Nov 2026 | <a href="../../data/contributors/IL.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/elie222"><img src="https://avatars.githubusercontent.com/u/3090527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elie222"><b>Elie Steinbock</b></a><br><sub>&#64;elie222 · 3,170 followers</sub></td>
+<td><a href="https://github.com/elie222"><img src="https://avatars.githubusercontent.com/u/3090527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elie222"><b>Elie Steinbock</b></a><br><sub>&#64;elie222 · 3,171 followers</sub></td>
 <td align="right"><b>14,763</b></td>
 <td align="right">8,081</td>
 <td align="right">6,512</td>
@@ -106,21 +106,21 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/szabgab"><img src="https://avatars.githubusercontent.com/u/48833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szabgab"><b>Gábor Szabó</b></a><br><sub>&#64;szabgab · 736 followers</sub></td>
+<td align="right"><b>5,307</b></td>
+<td align="right">4,795</td>
+<td align="right">217</td>
+<td align="right">12</td>
+<td align="right">190</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/gkorland"><img src="https://avatars.githubusercontent.com/u/753206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gkorland"><b>Guy Korland</b></a><br><sub>&#64;gkorland · 286 followers</sub></td>
 <td align="right"><b>5,115</b></td>
 <td align="right">2,591</td>
 <td align="right">815</td>
 <td align="right">1,013</td>
 <td align="right">670</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/szabgab"><img src="https://avatars.githubusercontent.com/u/48833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szabgab"><b>Gábor Szabó</b></a><br><sub>&#64;szabgab · 736 followers</sub></td>
-<td align="right"><b>5,052</b></td>
-<td align="right">4,545</td>
-<td align="right">213</td>
-<td align="right">12</td>
-<td align="right">188</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/tamirdresher"><img src="https://avatars.githubusercontent.com/u/342800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamirdresher"><b>Tamir Dresher</b></a><br><sub>&#64;tamirdresher · 123 followers</sub></td>
+<td><a href="https://github.com/tamirdresher"><img src="https://avatars.githubusercontent.com/u/342800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamirdresher"><b>Tamir Dresher</b></a><br><sub>&#64;tamirdresher · 124 followers</sub></td>
 <td align="right"><b>4,734</b></td>
 <td align="right">940</td>
 <td align="right">668</td>
@@ -934,7 +934,7 @@
 </tr>
 <tr>
 <td align="right">102</td>
-<td><a href="https://github.com/benjamingr"><img src="https://avatars.githubusercontent.com/u/1315533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benjamingr"><b>Benjamin Gruenbaum</b></a><br><sub>&#64;benjamingr · 1,132 followers</sub></td>
+<td><a href="https://github.com/benjamingr"><img src="https://avatars.githubusercontent.com/u/1315533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benjamingr"><b>Benjamin Gruenbaum</b></a><br><sub>&#64;benjamingr · 1,068 followers</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">57</td>
 <td align="right">28</td>
@@ -1443,7 +1443,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 166 of 1,200 discovered developers (1,034 awaiting measurement).
+- **Measured:** 166 of 1,210 discovered developers (1,044 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

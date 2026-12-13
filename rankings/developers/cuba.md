@@ -135,17 +135,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/ALbertE03"><img src="https://avatars.githubusercontent.com/u/144077144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALbertE03"><b>Albert</b></a><br><sub>&#64;ALbertE03</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">42</td>
-<td><sub>La Habana, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/dnielpy"><img src="https://avatars.githubusercontent.com/u/132395021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dnielpy"><b>Daniel Quesada</b></a><br><sub>&#64;dnielpy</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">23</td>
 <td><sub>Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/ALbertE03"><img src="https://avatars.githubusercontent.com/u/144077144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALbertE03"><b>Albert</b></a><br><sub>&#64;ALbertE03</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">42</td>
+<td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -276,7 +276,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/lof310"><img src="https://avatars.githubusercontent.com/u/263988982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lof310"><b>Leinier Orama</b></a><br><sub>&#64;lof310</sub></td>
-<td align="right"><b>47</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">13</td>
 <td><sub>Havana, Cuba</sub></td>
 </tr>
@@ -415,38 +415,38 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/Zykl0pz"><img src="https://avatars.githubusercontent.com/u/205447614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zykl0pz"><b>Leonardo David Guirado García</b></a><br><sub>&#64;Zykl0pz</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">15</td>
+<td><sub>Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/llamaret"><img src="https://avatars.githubusercontent.com/u/27508028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/llamaret"><b>Maikel Llamaret Heredia</b></a><br><sub>&#64;llamaret</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Chichimokers"><img src="https://avatars.githubusercontent.com/u/87203631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chichimokers"><b>Ernesto Rodriguez Castillo</b></a><br><sub>&#64;Chichimokers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">83</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/yeikel16"><img src="https://avatars.githubusercontent.com/u/26438532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeikel16"><b>Yeikel Uriarte Arteaga</b></a><br><sub>&#64;yeikel16</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">70</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/egmaleta"><img src="https://avatars.githubusercontent.com/u/57372721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egmaleta"><b>Eduardo García Maleta</b></a><br><sub>&#64;egmaleta</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">37</td>
 <td><sub>Havana, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/Zykl0pz"><img src="https://avatars.githubusercontent.com/u/205447614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zykl0pz"><b>Leonardo David Guirado García</b></a><br><sub>&#64;Zykl0pz</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">15</td>
-<td><sub>Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -709,52 +709,52 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><a href="https://github.com/rblez"><img src="https://avatars.githubusercontent.com/u/218554081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rblez"><b>Ray</b></a><br><sub>&#64;rblez</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">12</td>
+<td><sub>Santiago de Cuba, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><a href="https://github.com/JavierMarrero"><img src="https://avatars.githubusercontent.com/u/53576341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JavierMarrero"><b>Javier Marrero</b></a><br><sub>&#64;JavierMarrero</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">8</td>
 <td><sub>Havana, Cuba.</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">101</td>
 <td><a href="https://github.com/Armando284"><img src="https://avatars.githubusercontent.com/u/72764913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Armando284"><b>Armando</b></a><br><sub>&#64;Armando284</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">94</td>
 <td><sub>Banes, Holguín, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/JalexCode"><img src="https://avatars.githubusercontent.com/u/78095527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JalexCode"><b>Javier Alejandro</b></a><br><sub>&#64;JalexCode</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">53</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/dvalba"><img src="https://avatars.githubusercontent.com/u/101652936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvalba"><b>David Alba</b></a><br><sub>&#64;dvalba</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">23</td>
 <td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><a href="https://github.com/diegoaep07"><img src="https://avatars.githubusercontent.com/u/143117766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegoaep07"><b>Diego</b></a><br><sub>&#64;diegoaep07</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">17</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><a href="https://github.com/BlitzKriegCod"><img src="https://avatars.githubusercontent.com/u/151999329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlitzKriegCod"><b>Yulesky Gonzalez</b></a><br><sub>&#64;BlitzKriegCod</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">15</td>
 <td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/rblez"><img src="https://avatars.githubusercontent.com/u/218554081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rblez"><b>Ray</b></a><br><sub>&#64;rblez</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">12</td>
-<td><sub>Santiago de Cuba, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">106</td>
@@ -1465,80 +1465,80 @@
 </tr>
 <tr>
 <td align="right">207</td>
-<td><a href="https://github.com/STaTbS21D"><img src="https://avatars.githubusercontent.com/u/140084973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/STaTbS21D"><b>Synoptic Edition of Book of the Dead Spell Sources from the 21st Dynasty</b></a><br><sub>&#64;STaTbS21D</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">2</td>
-<td><sub>Báguanos, Holguín, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">208</td>
 <td><a href="https://github.com/aprezcuba24"><img src="https://avatars.githubusercontent.com/u/1106566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aprezcuba24"><b>Renier Ricardo Figueredo</b></a><br><sub>&#64;aprezcuba24</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">70</td>
 <td><sub>Haban, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">209</td>
-<td><a href="https://github.com/ybenitezf"><img src="https://avatars.githubusercontent.com/u/8646381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ybenitezf"><b>Yoel Benítez Fonseca</b></a><br><sub>&#64;ybenitezf</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">66</td>
-<td><sub>Camagüey, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">210</td>
+<td align="right">208</td>
 <td><a href="https://github.com/RaynerSoto"><img src="https://avatars.githubusercontent.com/u/113228881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaynerSoto"><b>Rayner Alejandro Soto Martínez</b></a><br><sub>&#64;RaynerSoto</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">62</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">211</td>
+<td align="right">209</td>
 <td><a href="https://github.com/josevdr95new"><img src="https://avatars.githubusercontent.com/u/119988266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josevdr95new"><b>Josevdr95</b></a><br><sub>&#64;josevdr95new</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">56</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">212</td>
+<td align="right">210</td>
 <td><a href="https://github.com/osmanirosado"><img src="https://avatars.githubusercontent.com/u/17553921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osmanirosado"><b>Osmani Rosado-Falcon</b></a><br><sub>&#64;osmanirosado</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">27</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">213</td>
+<td align="right">211</td>
 <td><a href="https://github.com/AdriCQ"><img src="https://avatars.githubusercontent.com/u/48067864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdriCQ"><b>Adrian Capote Quintana</b></a><br><sub>&#64;AdriCQ</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">25</td>
 <td><sub>Cienfuegos, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">214</td>
+<td align="right">212</td>
 <td><a href="https://github.com/dlampatricio"><img src="https://avatars.githubusercontent.com/u/186743039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dlampatricio"><b>David Lam</b></a><br><sub>&#64;dlampatricio</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">17</td>
 <td><sub>Cienfuegos, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">215</td>
+<td align="right">213</td>
 <td><a href="https://github.com/amaliezzz"><img src="https://avatars.githubusercontent.com/u/171061090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amaliezzz"><b>Amalia Rodríguez Sánchez</b></a><br><sub>&#64;amaliezzz</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">12</td>
 <td><sub>Santa Clara, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">216</td>
+<td align="right">214</td>
 <td><a href="https://github.com/dfiallo35"><img src="https://avatars.githubusercontent.com/u/86890736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dfiallo35"><b>Dennis Fiallo</b></a><br><sub>&#64;dfiallo35</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">11</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">217</td>
+<td align="right">215</td>
+<td><a href="https://github.com/STaTbS21D"><img src="https://avatars.githubusercontent.com/u/140084973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/STaTbS21D"><b>Synoptic Edition of Book of the Dead Spell Sources from the 21st Dynasty</b></a><br><sub>&#64;STaTbS21D</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">2</td>
+<td><sub>Báguanos, Holguín, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">216</td>
 <td><a href="https://github.com/SrDyw"><img src="https://avatars.githubusercontent.com/u/96890386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SrDyw"><b>Dayniel Martinez</b></a><br><sub>&#64;SrDyw</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">66</td>
 <td><sub>Habana, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">217</td>
+<td><a href="https://github.com/ybenitezf"><img src="https://avatars.githubusercontent.com/u/8646381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ybenitezf"><b>Yoel Benítez Fonseca</b></a><br><sub>&#64;ybenitezf</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">66</td>
+<td><sub>Camagüey, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">218</td>
@@ -2552,7 +2552,7 @@
 <td align="right">362</td>
 <td><a href="https://github.com/KevPatterson"><img src="https://avatars.githubusercontent.com/u/130841385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevPatterson"><b>Kevin Reinaldo Patterson Forján</b></a><br><sub>&#64;KevPatterson</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>

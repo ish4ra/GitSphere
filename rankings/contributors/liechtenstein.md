@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **79** | 22 Nov 2026 | <a href="../../data/contributors/LI.json">JSON</a> |
+| 🟡 Provisional | **79** | 23 Nov 2026 | <a href="../../data/contributors/LI.json">JSON</a> |
 
 </div>
 
@@ -152,9 +152,9 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/AHaldner"><img src="https://avatars.githubusercontent.com/u/88372994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AHaldner"><b>Andrin Haldner</b></a><br><sub>&#64;AHaldner · 5 followers</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">126</td>
-<td align="right">19</td>
+<td align="right"><b>137</b></td>
+<td align="right">110</td>
+<td align="right">17</td>
 <td align="right">1</td>
 <td align="right">3</td>
 </tr>

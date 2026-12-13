@@ -289,17 +289,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/app-store-scraper"><b>facundoolano/app-store-scraper</b></a><br><sub>scrape data from the itunes app store</sub></td>
+<td align="right"><b>1,455</b></td>
+<td align="right">303</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/programa-stic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/programa-stic/barf-project"><b>programa-stic/barf-project</b></a><br><sub>BARF : A multiplatform open source Binary Analysis and Reverse engineering Framework</sub></td>
 <td align="right"><b>1,455</b></td>
 <td align="right">170</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/app-store-scraper"><b>facundoolano/app-store-scraper</b></a><br><sub>scrape data from the itunes app store</sub></td>
-<td align="right"><b>1,454</b></td>
-<td align="right">303</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -577,7 +577,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/aso"><b>facundoolano/aso</b></a><br><sub>Tools for app store optimization on iTunes and Google Play</sub></td>
-<td align="right"><b>880</b></td>
+<td align="right"><b>881</b></td>
 <td align="right">145</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 707 stars; 150 attributed candidates are tracked.
-- 147 multi-repository owners are queued for expansion.
+- 146 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

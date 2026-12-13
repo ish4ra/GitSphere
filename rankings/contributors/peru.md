@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **133** | 22 Nov 2026 | <a href="../../data/contributors/PE.json">JSON</a> |
+| 🟡 Provisional | **133** | 23 Nov 2026 | <a href="../../data/contributors/PE.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/JaimeTR"><img src="https://avatars.githubusercontent.com/u/38092883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaimeTR"><b>Jaime Tarazona</b></a><br><sub>&#64;JaimeTR · 120 followers</sub></td>
+<td><a href="https://github.com/JaimeTR"><img src="https://avatars.githubusercontent.com/u/38092883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaimeTR"><b>Jaime Tarazona</b></a><br><sub>&#64;JaimeTR · 119 followers</sub></td>
 <td align="right"><b>2,054</b></td>
 <td align="right">1,950</td>
 <td align="right">56</td>
@@ -296,9 +296,9 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/joelibaceta"><img src="https://avatars.githubusercontent.com/u/864790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joelibaceta"><b>Joel Ibaceta</b></a><br><sub>&#64;joelibaceta · 673 followers</sub></td>
-<td align="right"><b>565</b></td>
-<td align="right">505</td>
-<td align="right">16</td>
+<td align="right"><b>531</b></td>
+<td align="right">485</td>
+<td align="right">15</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -457,7 +457,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/alexchristianqr"><img src="https://avatars.githubusercontent.com/u/22840027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexchristianqr"><b>Alex Christian</b></a><br><sub>&#64;alexchristianqr · 120 followers</sub></td>
+<td><a href="https://github.com/alexchristianqr"><img src="https://avatars.githubusercontent.com/u/22840027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexchristianqr"><b>Alex Christian</b></a><br><sub>&#64;alexchristianqr · 122 followers</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">175</td>
 <td align="right">20</td>
@@ -772,7 +772,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/luiscorrea8"><img src="https://avatars.githubusercontent.com/u/93442560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luiscorrea8"><b>Luis Alberto Correa Yancel</b></a><br><sub>&#64;luiscorrea8 · 124 followers</sub></td>
+<td><a href="https://github.com/luiscorrea8"><img src="https://avatars.githubusercontent.com/u/93442560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luiscorrea8"><b>Luis Alberto Correa Yancel</b></a><br><sub>&#64;luiscorrea8 · 125 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **150** | 22 Nov 2026 | <a href="../../data/contributors/NG.json">JSON</a> |
+| 🟡 Provisional | **150** | 23 Nov 2026 | <a href="../../data/contributors/NG.json">JSON</a> |
 
 </div>
 
@@ -340,9 +340,9 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/tobySolutions"><img src="https://avatars.githubusercontent.com/u/96334363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobySolutions"><b>Tobiloba Adedeji 🦀</b></a><br><sub>&#64;tobySolutions · 644 followers</sub></td>
-<td align="right"><b>651</b></td>
-<td align="right">399</td>
+<td><a href="https://github.com/tobySolutions"><img src="https://avatars.githubusercontent.com/u/96334363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobySolutions"><b>Tobiloba Adedeji 🦀</b></a><br><sub>&#64;tobySolutions · 643 followers</sub></td>
+<td align="right"><b>649</b></td>
+<td align="right">397</td>
 <td align="right">171</td>
 <td align="right">61</td>
 <td align="right">5</td>
@@ -520,7 +520,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Ayokanmi-Adejola"><img src="https://avatars.githubusercontent.com/u/191106326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayokanmi-Adejola"><b>Ayokanmi Adejola</b></a><br><sub>&#64;Ayokanmi-Adejola · 1,521 followers</sub></td>
+<td><a href="https://github.com/Ayokanmi-Adejola"><img src="https://avatars.githubusercontent.com/u/191106326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayokanmi-Adejola"><b>Ayokanmi Adejola</b></a><br><sub>&#64;Ayokanmi-Adejola · 1,529 followers</sub></td>
 <td align="right"><b>418</b></td>
 <td align="right">370</td>
 <td align="right">4</td>
@@ -547,7 +547,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/LordGhostX"><img src="https://avatars.githubusercontent.com/u/47832826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LordGhostX"><b>LordGhostX</b></a><br><sub>&#64;LordGhostX · 447 followers</sub></td>
+<td><a href="https://github.com/LordGhostX"><img src="https://avatars.githubusercontent.com/u/47832826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LordGhostX"><b>LordGhostX</b></a><br><sub>&#64;LordGhostX · 446 followers</sub></td>
 <td align="right"><b>401</b></td>
 <td align="right">391</td>
 <td align="right">1</td>
@@ -1204,7 +1204,7 @@
 </tr>
 <tr>
 <td align="right">132</td>
-<td><a href="https://github.com/oladips772"><img src="https://avatars.githubusercontent.com/u/78825477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oladips772"><b>Oladipupo Akorede</b></a><br><sub>&#64;oladips772 · 125 followers</sub></td>
+<td><a href="https://github.com/oladips772"><img src="https://avatars.githubusercontent.com/u/78825477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oladips772"><b>Oladipupo Akorede</b></a><br><sub>&#64;oladips772 · 127 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">20</td>
 <td align="right">0</td>

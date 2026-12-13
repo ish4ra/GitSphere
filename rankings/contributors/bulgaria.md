@@ -53,15 +53,15 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/bbatsov"><img src="https://avatars.githubusercontent.com/u/103882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbatsov"><b>Bozhidar Batsov</b></a><br><sub>&#64;bbatsov · 4,832 followers</sub></td>
-<td align="right"><b>8,818</b></td>
-<td align="right">6,266</td>
-<td align="right">2,169</td>
-<td align="right">203</td>
-<td align="right">157</td>
+<td align="right"><b>9,671</b></td>
+<td align="right">6,872</td>
+<td align="right">2,389</td>
+<td align="right">217</td>
+<td align="right">167</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/spantaleev"><img src="https://avatars.githubusercontent.com/u/388669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spantaleev"><b>Slavi Pantaleev</b></a><br><sub>&#64;spantaleev · 303 followers</sub></td>
+<td><a href="https://github.com/spantaleev"><img src="https://avatars.githubusercontent.com/u/388669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spantaleev"><b>Slavi Pantaleev</b></a><br><sub>&#64;spantaleev · 302 followers</sub></td>
 <td align="right"><b>8,671</b></td>
 <td align="right">8,633</td>
 <td align="right">17</td>
@@ -133,6 +133,15 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/bobbyiliev"><img src="https://avatars.githubusercontent.com/u/21223421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobbyiliev"><b>Bobby Iliev</b></a><br><sub>&#64;bobbyiliev · 1,234 followers</sub></td>
+<td align="right"><b>2,615</b></td>
+<td align="right">1,045</td>
+<td align="right">715</td>
+<td align="right">671</td>
+<td align="right">177</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/Lightning00Blade"><img src="https://avatars.githubusercontent.com/u/34244704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lightning00Blade"><b>Nikolay Vitkov</b></a><br><sub>&#64;Lightning00Blade · 158 followers</sub></td>
 <td align="right"><b>2,534</b></td>
 <td align="right">1,172</td>
@@ -141,7 +150,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/kryptamine"><img src="https://avatars.githubusercontent.com/u/7682795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kryptamine"><b>Alexander Satretdinov</b></a><br><sub>&#64;kryptamine · 34 followers</sub></td>
 <td align="right"><b>2,469</b></td>
 <td align="right">1,702</td>
@@ -150,22 +159,13 @@
 <td align="right">189</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/Martin322s"><img src="https://avatars.githubusercontent.com/u/117728421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Martin322s"><b>Martin Sofroniev</b></a><br><sub>&#64;Martin322s · 277 followers</sub></td>
 <td align="right"><b>2,297</b></td>
 <td align="right">2,293</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/bobbyiliev"><img src="https://avatars.githubusercontent.com/u/21223421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobbyiliev"><b>Bobby Iliev</b></a><br><sub>&#64;bobbyiliev · 1,234 followers</sub></td>
-<td align="right"><b>2,269</b></td>
-<td align="right">867</td>
-<td align="right">595</td>
-<td align="right">619</td>
-<td align="right">178</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -628,7 +628,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/muki01"><img src="https://avatars.githubusercontent.com/u/75759731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muki01"><b>Muksin Muksin</b></a><br><sub>&#64;muki01 · 126 followers</sub></td>
+<td><a href="https://github.com/muki01"><img src="https://avatars.githubusercontent.com/u/75759731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muki01"><b>Muksin Muksin</b></a><br><sub>&#64;muki01 · 127 followers</sub></td>
 <td align="right"><b>361</b></td>
 <td align="right">341</td>
 <td align="right">12</td>
@@ -736,7 +736,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/idavidov13"><img src="https://avatars.githubusercontent.com/u/118520300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idavidov13"><b>Ivan Davidov</b></a><br><sub>&#64;idavidov13 · 183 followers</sub></td>
+<td><a href="https://github.com/idavidov13"><img src="https://avatars.githubusercontent.com/u/118520300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idavidov13"><b>Ivan Davidov</b></a><br><sub>&#64;idavidov13 · 186 followers</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">145</td>
 <td align="right">16</td>
@@ -1542,7 +1542,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 942 discovered developers (757 awaiting measurement).
+- **Measured:** 185 of 945 discovered developers (760 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 140 in round 1.

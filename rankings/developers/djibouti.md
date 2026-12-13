@@ -51,17 +51,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/hamoudabass"><img src="https://avatars.githubusercontent.com/u/137313862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamoudabass"><b>Hamoud Abass</b></a><br><sub>&#64;hamoudabass</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">18</td>
+<td><sub>Djibouti</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/moustapha-aden"><img src="https://avatars.githubusercontent.com/u/168269942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moustapha-aden"><b>MOUSTAPHA ADEN DIRIYEH</b></a><br><sub>&#64;moustapha-aden</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">26</td>
 <td><sub>Djibouti Dj</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/hamoudabass"><img src="https://avatars.githubusercontent.com/u/137313862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamoudabass"><b>Hamoud Abass</b></a><br><sub>&#64;hamoudabass</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">18</td>
-<td><sub>Djibouti</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>

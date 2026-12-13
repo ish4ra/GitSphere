@@ -200,7 +200,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/beihaili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beihaili/Get-Started-with-Web3"><b>beihaili/Get-Started-with-Web3</b></a><br><sub>Open-source bilingual AI-native Web3 curriculum: wallets, Bitcoin, Ethereum, DeFi, L2, DAO, smart accounts, llms.txt an…</sub></td>
 <td align="right"><b>614</b></td>
-<td align="right">61</td>
+<td align="right">62</td>
 <td>JavaScript</td>
 </tr>
 <tr>

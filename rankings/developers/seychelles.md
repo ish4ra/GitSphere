@@ -170,23 +170,23 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/Denisu-San"><img src="https://avatars.githubusercontent.com/u/143231400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denisu-San"><b>Denis</b></a><br><sub>&#64;Denisu-San</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td><sub>Seychelles</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/digitalcentral"><img src="https://avatars.githubusercontent.com/u/34208186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitalcentral"><b>Digital Central</b></a><br><sub>&#64;digitalcentral</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/nazmultitas"><img src="https://avatars.githubusercontent.com/u/42153505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazmultitas"><b>Nazmul Islam Titas</b></a><br><sub>&#64;nazmultitas</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
+<td><sub>Seychelles</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/Denisu-San"><img src="https://avatars.githubusercontent.com/u/143231400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denisu-San"><b>Denis</b></a><br><sub>&#64;Denisu-San</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
@@ -1395,7 +1395,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 195 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 19 of 39 in round 1.
+- **Location discovery:** term 22 of 39 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/SM.json">JSON</a> |
 
-> **Not yet re-verified.** 92 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 87 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -74,42 +74,42 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><img src="https://github.com/AleRiccardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AleRiccardi/laser_scan_processor"><b>AleRiccardi/laser&#95;scan&#95;processor</b></a><br><sub>Laser Scan Processor is a ROS package developed to process information from Laser Scan messages.</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">4</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/nukedbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nukedbit/blazor-wasm-servicestack"><b>nukedbit/blazor-wasm-servicestack</b></a> <sub>archived</sub><br><sub>This template integrate ServiceStack with Blazor on .NET 6 and ServiceStack. The blazor wasm app is served through the…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">9</td>
-<td><img src="https://github.com/giacomobartoli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giacomobartoli/vision-kit"><b>giacomobartoli/vision-kit</b></a></td>
+<td align="right">10</td>
+<td><img src="https://github.com/giacomobartoli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giacomobartoli/vision-kit"><b>giacomobartoli/vision-kit</b></a><br><sub>experimenting with Google Vision Kit and Object Recognition</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">10</td>
-<td><img src="https://github.com/AleRiccardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AleRiccardi/laser_scan_processor"><b>AleRiccardi/laser&#95;scan&#95;processor</b></a></td>
-<td align="right"><b>11</b></td>
-<td align="right">4</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">11</td>
-<td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/Modbus"><b>gcardi/Modbus</b></a></td>
+<td><img src="https://github.com/gcardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcardi/Modbus"><b>gcardi/Modbus</b></a><br><sub>Modbus master/server library for Embarcadero C++ (clang based) compilers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unirsm/openMuseum"><b>unirsm/openMuseum</b></a></td>
+<td><img src="https://github.com/unirsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unirsm/openMuseum"><b>unirsm/openMuseum</b></a><br><sub>Progetto di ricerca “Nuovi sistemi integrativi per la fruizione del percorso espositivo della Casa Museo“ UNIRSM – Coor…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/andreaventuri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreaventuri/theatre-seat-reservation-snap-svg"><b>andreaventuri/theatre-seat-reservation-snap-svg</b></a></td>
+<td><img src="https://github.com/andreaventuri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreaventuri/theatre-seat-reservation-snap-svg"><b>andreaventuri/theatre-seat-reservation-snap-svg</b></a><br><sub>Theatre seat reservation developed with Snap.svg</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td>PHP</td>
@@ -732,9 +732,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 103 attributed candidates are tracked.
-- 92 entries were carried over from the previous dataset and are pending revalidation.
+- 87 entries were carried over from the previous dataset and are pending revalidation.
 - 105 multi-repository owners are queued for expansion.
-- **Location discovery:** term 19 of 21 in round 1.
+- **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

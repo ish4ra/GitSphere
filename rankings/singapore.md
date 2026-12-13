@@ -290,14 +290,14 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/ritchieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ritchieng/the-incredible-pytorch"><b>ritchieng/the-incredible-pytorch</b></a><br><sub>The Incredible PyTorch: a curated list of tutorials, papers, projects, communities and more relating to PyTorch.</sub></td>
-<td align="right"><b>12,669</b></td>
-<td align="right">2,213</td>
+<td align="right"><b>12,670</b></td>
+<td align="right">2,212</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/loverajoel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loverajoel/jstips"><b>loverajoel/jstips</b></a><br><sub>This is about useful JS tips!</sub></td>
-<td align="right"><b>12,403</b></td>
+<td align="right"><b>12,404</b></td>
 <td align="right">775</td>
 <td>—</td>
 </tr>
@@ -312,7 +312,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/assimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/assimon/dujiaoka"><b>assimon/dujiaoka</b></a> <sub>archived</sub><br><sub>🦄独角数卡(自动售货系统)-开源站长自动化售货解决方案、高效、稳定、快速！🚀🚀🎉🎉</sub></td>
 <td align="right"><b>12,098</b></td>
-<td align="right">2,790</td>
+<td align="right">2,789</td>
 <td>—</td>
 </tr>
 <tr>
@@ -332,29 +332,29 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/luin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luin/medis"><b>luin/medis</b></a><br><sub>💻 Medis is a beautiful, easy-to-use Mac database management application for Redis.</sub></td>
-<td align="right"><b>11,707</b></td>
+<td align="right"><b>11,706</b></td>
 <td align="right">776</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/JamesNK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JamesNK/Newtonsoft.Json"><b>JamesNK/Newtonsoft.Json</b></a><br><sub>Json.NET is a popular high-performance JSON framework for .NET</sub></td>
-<td align="right"><b>11,328</b></td>
+<td align="right"><b>11,329</b></td>
 <td align="right">3,294</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/averygan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/averygan/reclip"><b>averygan/reclip</b></a><br><sub>Download videos from almost any website. Lightweight, self-hosted media downloader with a clean web UI.</sub></td>
-<td align="right"><b>11,301</b></td>
-<td align="right">1,660</td>
+<td align="right"><b>11,302</b></td>
+<td align="right">1,659</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/Hackl0us.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hackl0us/SS-Rule-Snippet"><b>Hackl0us/SS-Rule-Snippet</b></a><br><sub>搜集、整理、维护 Surge / Quantumult (X) / Shadowrocket / Surfboard / clash (Premium) 实用规则。</sub></td>
-<td align="right"><b>11,191</b></td>
-<td align="right">1,750</td>
+<td align="right"><b>11,187</b></td>
+<td align="right">1,749</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -374,8 +374,8 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/timlrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timlrx/tailwind-nextjs-starter-blog"><b>timlrx/tailwind-nextjs-starter-blog</b></a><br><sub>This is a Next.js, Tailwind CSS blogging starter template. Comes out of the box configured with the latest technologies…</sub></td>
-<td align="right"><b>10,552</b></td>
-<td align="right">2,586</td>
+<td align="right"><b>10,551</b></td>
+<td align="right">2,587</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -395,8 +395,8 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/fossasia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fossasia/visdom"><b>fossasia/visdom</b></a><br><sub>Tool for real-time visualization, monitoring and collaborative analysis of AI/ML experiments and live data. Supports Py…</sub></td>
-<td align="right"><b>10,356</b></td>
-<td align="right">1,352</td>
+<td align="right"><b>10,358</b></td>
+<td align="right">1,353</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -473,7 +473,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/cmliu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cmliu/CF-Workers-docker.io"><b>cmliu/CF-Workers-docker.io</b></a> <sub>archived</sub><br><sub>这个项目是一个基于 Cloudflare Workers 的 Docker 镜像代理工具。它能够中转对 Docker 官方镜像仓库的请求，解决一些访问限制和加速访问的问题。</sub></td>
 <td align="right"><b>9,153</b></td>
-<td align="right">10,425</td>
+<td align="right">10,420</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -515,7 +515,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/eooce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eooce/nodejs-argo"><b>eooce/nodejs-argo</b></a><br><sub>nodejs-argo是一个强大的Argo隧道部署工具，专为PaaS平台和游戏玩具平台设计。它支持多种代理协议(VLESS、VMess、Trojan)等，有直连协议(Socks5、Hysteria2、Reality)可选开启，并集成了哪吒…</sub></td>
 <td align="right"><b>8,520</b></td>
-<td align="right">13,608</td>
+<td align="right">13,607</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -528,23 +528,23 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/ztjhz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ztjhz/BetterChatGPT"><b>ztjhz/BetterChatGPT</b></a><br><sub>An amazing UI for OpenAI&#39;s ChatGPT (Website + Windows + MacOS + Linux)</sub></td>
-<td align="right"><b>8,371</b></td>
+<td align="right"><b>8,372</b></td>
 <td align="right">2,582</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/gaozhangmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gaozhangmin/boxplayer"><b>gaozhangmin/boxplayer</b></a><br><sub>BoxPlayer - 聚合网盘管理+影视聚合 支持 Windows Linux iOS macOS tvOS Android</sub></td>
+<td align="right"><b>8,215</b></td>
+<td align="right">526</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/napi-rs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/napi-rs/napi-rs"><b>napi-rs/napi-rs</b></a><br><sub>A framework for building compiled Node.js add-ons in Rust via Node-API</sub></td>
 <td align="right"><b>8,213</b></td>
 <td align="right">447</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/gaozhangmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gaozhangmin/boxplayer"><b>gaozhangmin/boxplayer</b></a><br><sub>BoxPlayer - 聚合网盘管理+影视聚合 支持 Windows Linux iOS macOS tvOS Android</sub></td>
-<td align="right"><b>8,208</b></td>
-<td align="right">524</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -564,7 +564,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/crownpku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crownpku/Awesome-Chinese-NLP"><b>crownpku/Awesome-Chinese-NLP</b></a><br><sub>A curated list of resources for Chinese NLP 中文自然语言处理相关资料</sub></td>
 <td align="right"><b>7,919</b></td>
-<td align="right">1,699</td>
+<td align="right">1,698</td>
 <td>—</td>
 </tr>
 <tr>
@@ -584,8 +584,8 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/SkyworkAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SkyworkAI/SkyReels-V2"><b>SkyworkAI/SkyReels-V2</b></a><br><sub>SkyReels-V2: Infinite-length Film Generative model</sub></td>
-<td align="right"><b>7,865</b></td>
-<td align="right">1,749</td>
+<td align="right"><b>7,871</b></td>
+<td align="right">1,750</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -599,7 +599,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/cmliu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cmliu/CF-Workers-SUB"><b>cmliu/CF-Workers-SUB</b></a> <sub>archived</sub><br><sub>这个是一个通过 Cloudflare Workers 搭建，将你任意节点与多个订阅汇聚成专属于你的订阅链接</sub></td>
 <td align="right"><b>7,508</b></td>
-<td align="right">8,932</td>
+<td align="right">8,931</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -647,14 +647,14 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/abhivaikar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abhivaikar/howtheytest"><b>abhivaikar/howtheytest</b></a><br><sub>A collection of public resources about how software companies test their software</sub></td>
-<td align="right"><b>6,892</b></td>
+<td align="right"><b>6,893</b></td>
 <td align="right">643</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/j3ssie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/j3ssie/osmedeus"><b>j3ssie/osmedeus</b></a><br><sub>A Modern Orchestration Engine for Security</sub></td>
-<td align="right"><b>6,687</b></td>
+<td align="right"><b>6,689</b></td>
 <td align="right">1,040</td>
 <td>Go</td>
 </tr>
@@ -682,7 +682,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/cmliu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cmliu/WorkerVless2sub"><b>cmliu/WorkerVless2sub</b></a><br><sub>自动化批量替换生成优选线路 VMess / VLESS / Trojan 节点的 优选订阅生成器</sub></td>
-<td align="right"><b>6,366</b></td>
+<td align="right"><b>6,371</b></td>
 <td align="right">7,628</td>
 <td>JavaScript</td>
 </tr>
@@ -718,7 +718,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/eooce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eooce/node-ws"><b>eooce/node-ws</b></a><br><sub>基于serverless实现的vless+trojan+shadowsocks+vmess四协议 + Telegram webproxy，无内核，node环境通用项目</sub></td>
 <td align="right"><b>6,248</b></td>
-<td align="right">10,074</td>
+<td align="right">10,071</td>
 <td>HTML</td>
 </tr>
 </tbody>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6,248 stars; 150 attributed candidates are tracked.
-- 132 multi-repository owners are queued for expansion.
+- 110 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

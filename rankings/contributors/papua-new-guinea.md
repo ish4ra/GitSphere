@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **92** | 22 Nov 2026 | <a href="../../data/contributors/PG.json">JSON</a> |
+| 🟡 Provisional | **92** | 23 Nov 2026 | <a href="../../data/contributors/PG.json">JSON</a> |
 
 </div>
 
@@ -151,21 +151,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/mohsinalimat"><img src="https://avatars.githubusercontent.com/u/973676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohsinalimat"><b>MohsinAli</b></a><br><sub>&#64;mohsinalimat · 651 followers</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">14</td>
+<td align="right">14</td>
+<td align="right">4</td>
+<td align="right">25</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/chrisaugu"><img src="https://avatars.githubusercontent.com/u/30349879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisaugu"><b>Christian Augustyn</b></a><br><sub>&#64;chrisaugu · 28 followers</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">127</td>
 <td align="right">12</td>
 <td align="right">5</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/mohsinalimat"><img src="https://avatars.githubusercontent.com/u/973676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohsinalimat"><b>MohsinAli</b></a><br><sub>&#64;mohsinalimat · 652 followers</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">13</td>
-<td align="right">14</td>
-<td align="right">3</td>
-<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">17</td>

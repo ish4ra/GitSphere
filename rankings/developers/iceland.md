@@ -122,7 +122,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/koddsson"><img src="https://avatars.githubusercontent.com/u/318208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koddsson"><b>Kristján Oddsson</b></a><br><sub>&#64;koddsson</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">495</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -555,17 +555,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/BENEVOLENTDAY"><img src="https://avatars.githubusercontent.com/u/247863947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BENEVOLENTDAY"><b>its74j</b></a><br><sub>&#64;BENEVOLENTDAY</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">1</td>
-<td><sub>➜ ALWAYS with any of my friends near the Bakery…</sub></td>
+<td><a href="https://github.com/RODIMUSIRL"><img src="https://avatars.githubusercontent.com/u/191278183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RODIMUSIRL"><b>(˵◝ ⩊ ◜˵マ</b></a><br><sub>&#64;RODIMUSIRL</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">3</td>
+<td><sub>I am mostly at the tranformers area or island!</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/AS7R0SK133SS"><img src="https://avatars.githubusercontent.com/u/191278183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AS7R0SK133SS"><b>(˵◝ ⩊ ◜˵マ</b></a><br><sub>&#64;AS7R0SK133SS</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">3</td>
-<td><sub>I am mostly at the tranformers area or island!</sub></td>
+<td><a href="https://github.com/BENEVOLENTDAY"><img src="https://avatars.githubusercontent.com/u/247863947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BENEVOLENTDAY"><b>its74j</b></a><br><sub>&#64;BENEVOLENTDAY</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">1</td>
+<td><sub>➜ ALWAYS with any of my friends near the Bakery…</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -576,17 +576,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/wiebug"><img src="https://avatars.githubusercontent.com/u/179768794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiebug"><b>Wie 🍀🌙 &#91;◣▲◢&#93;</b></a><br><sub>&#64;wiebug</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">4</td>
+<td><sub>Usually spawn, island, DW, or phighting 🥬 Alwa…</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/zhaoce"><img src="https://avatars.githubusercontent.com/u/16445113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhaoce"><b>zhaoce</b></a><br><sub>&#64;zhaoce</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">0</td>
 <td><sub>Null Island</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/wiebug"><img src="https://avatars.githubusercontent.com/u/179768794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiebug"><b>Wie 🍀🌙 &#91;◣▲◢&#93;</b></a><br><sub>&#64;wiebug</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">4</td>
-<td><sub>Usually spawn, island, DW, or phighting 🥬 Alwa…</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>

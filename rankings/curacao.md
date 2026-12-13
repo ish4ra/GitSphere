@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **73** | 11 Dec 2026 | <a href="../data/CW.json">JSON</a> |
 
-> **Not yet re-verified.** 68 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 63 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -60,14 +60,14 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/rust-app-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rust-app-io/plugin"><b>rust-app-io/plugin</b></a></td>
+<td><img src="https://github.com/rust-app-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rust-app-io/plugin"><b>rust-app-io/plugin</b></a><br><sub>RUST plugin for connecting and ensuring the complete functionality of the RustApp service.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">11</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/dwarfland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwarfland/Steps"><b>dwarfland/Steps</b></a></td>
+<td><img src="https://github.com/dwarfland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwarfland/Steps"><b>dwarfland/Steps</b></a><br><sub>Steps</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Pascal</td>
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/rscoopcur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rscoopcur/dbml2puml"><b>rscoopcur/dbml2puml</b></a></td>
+<td><img src="https://github.com/rscoopcur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rscoopcur/dbml2puml"><b>rscoopcur/dbml2puml</b></a><br><sub>reads a dbml file and outputs a PlantUML file</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -543,7 +543,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 73 attributed candidates are tracked.
-- 68 entries were carried over from the previous dataset and are pending revalidation.
+- 63 entries were carried over from the previous dataset and are pending revalidation.
 - 76 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 06 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

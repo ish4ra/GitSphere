@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/NC.json">JSON</a> |
 
-> **Not yet re-verified.** 86 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 78 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -123,30 +123,30 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/sidneywm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidneywm/iconic-multiselect"><b>sidneywm/iconic-multiselect</b></a></td>
+<td><img src="https://github.com/sidneywm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidneywm/iconic-multiselect"><b>sidneywm/iconic-multiselect</b></a><br><sub>📝 A multiselect component in Pure JS - Compatible with IE11</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/digitalearthpacific.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalearthpacific/depal"><b>digitalearthpacific/depal</b></a></td>
+<td><img src="https://github.com/digitalearthpacific.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalearthpacific/depal"><b>digitalearthpacific/depal</b></a><br><sub>Digital Earth Pacific Abstraction Library</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/Gecka-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gecka-Apps/Gecka-Terms-Ordering"><b>Gecka-Apps/Gecka-Terms-Ordering</b></a></td>
+<td><img src="https://github.com/Gecka-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gecka-Apps/Gecka-Terms-Ordering"><b>Gecka-Apps/Gecka-Terms-Ordering</b></a><br><sub>Allow to order any taxonomy term in Wordpress</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/PacificCommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PacificCommunity/seapodym-codebase"><b>PacificCommunity/seapodym-codebase</b></a></td>
+<td><img src="https://github.com/PacificCommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PacificCommunity/seapodym-codebase"><b>PacificCommunity/seapodym-codebase</b></a><br><sub>SEAPODYM source code, tools, documentations and example configurations</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -158,21 +158,21 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/lschaeffer313.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lschaeffer313/domaine-nc-mobile"><b>lschaeffer313/domaine-nc-mobile</b></a></td>
+<td><img src="https://github.com/lschaeffer313.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lschaeffer313/domaine-nc-mobile"><b>lschaeffer313/domaine-nc-mobile</b></a><br><sub>Appli mobile pour la consultation des domaines en Nouvelle-Calédonie</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/maitredede.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maitredede/angular-openseadragon"><b>maitredede/angular-openseadragon</b></a></td>
+<td><img src="https://github.com/maitredede.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maitredede/angular-openseadragon"><b>maitredede/angular-openseadragon</b></a><br><sub>Angular module for OpenSeaDragon</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/Nem0oo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nem0oo/Flipper-zero---Bluetooth-camera-trigger"><b>Nem0oo/Flipper-zero---Bluetooth-camera-trigger</b></a></td>
+<td><img src="https://github.com/Nem0oo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nem0oo/Flipper-zero---Bluetooth-camera-trigger"><b>Nem0oo/Flipper-zero---Bluetooth-camera-trigger</b></a><br><sub>A Bluetooth trigger / intervalometer for the flipper zero</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>C</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
-- 86 entries were carried over from the previous dataset and are pending revalidation.
+- 78 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

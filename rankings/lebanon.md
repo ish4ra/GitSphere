@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LB.json">JSON</a> |
 
-> **Not yet re-verified.** 43 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 34 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -424,7 +424,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/Ghamza-Jd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ghamza-Jd/Match-3"><b>Ghamza-Jd/Match-3</b></a></td>
+<td><img src="https://github.com/Ghamza-Jd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ghamza-Jd/Match-3"><b>Ghamza-Jd/Match-3</b></a><br><sub>Implemented &quot;Always have move&quot; algorithm on a match 3 game made with Cocos Creator using JavaScript</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
@@ -438,49 +438,49 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/HanaSabih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HanaSabih/awesome-books-with-es6"><b>HanaSabih/awesome-books-with-es6</b></a></td>
+<td><img src="https://github.com/HanaSabih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HanaSabih/awesome-books-with-es6"><b>HanaSabih/awesome-books-with-es6</b></a><br><sub>A Booklist app that makes a list of books by name of book and author to allow users to add and remove from the books, a…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/jpkhawam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpkhawam/WordleFX"><b>jpkhawam/WordleFX</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Jpzero21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jpzero21/WordleFX"><b>Jpzero21/WordleFX</b></a> <sub>archived</sub><br><sub>Wordle clone in JavaFX</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/LordAli961.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LordAli961/WhatsApp"><b>LordAli961/WhatsApp</b></a></td>
-<td align="right"><b>6</b></td>
+<td><img src="https://github.com/LordAli961.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LordAli961/WhatsApp"><b>LordAli961/WhatsApp</b></a><br><sub>🚀 #NRWhatsApp 🚦 # WhatsApp1 $ 🚦 🏷 #Base 2.20.200.22 v1.0 16-11-2020 Exclusive Features ✍ 💢 Safe copy against ban �…</sub></td>
+<td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/AmerAbb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmerAbb/linktor"><b>AmerAbb/linktor</b></a></td>
+<td><img src="https://github.com/AmerAbb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmerAbb/linktor"><b>AmerAbb/linktor</b></a><br><sub>macOS menu bar app for triggering deep links on iOS &amp; Android devices</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/Khodour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Khodour/countries.json"><b>Khodour/countries.json</b></a></td>
+<td><img src="https://github.com/Khodour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Khodour/countries.json"><b>Khodour/countries.json</b></a><br><sub>World Json countries list with all possible information</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/Danyseifedine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Danyseifedine/danyseifedine"><b>Danyseifedine/danyseifedine</b></a></td>
+<td><img src="https://github.com/Danyseifedine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Danyseifedine/danyseifedine"><b>Danyseifedine/danyseifedine</b></a><br><sub>This is me !!!</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/shogunassar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shogunassar/keycloak-totp-custom-api"><b>shogunassar/keycloak-totp-custom-api</b></a></td>
+<td><img src="https://github.com/shogunassar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shogunassar/keycloak-totp-custom-api"><b>shogunassar/keycloak-totp-custom-api</b></a><br><sub>Keycloak Totp custom api</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Java</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 43 entries were carried over from the previous dataset and are pending revalidation.
+- 34 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

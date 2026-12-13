@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **66** | 22 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
+| 🟡 Provisional | **66** | 23 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
 
 </div>
 

@@ -339,8 +339,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/JingMatrix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JingMatrix/Vector"><b>JingMatrix/Vector</b></a><br><sub>Modern Xposed Framework</sub></td>
-<td align="right"><b>13,546</b></td>
-<td align="right">931</td>
+<td align="right"><b>13,559</b></td>
+<td align="right">936</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -360,8 +360,8 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/Canop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canop/broot"><b>Canop/broot</b></a><br><sub>A new way to see and navigate directory trees</sub></td>
-<td align="right"><b>13,350</b></td>
-<td align="right">338</td>
+<td align="right"><b>13,339</b></td>
+<td align="right">337</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -389,13 +389,13 @@
 <td align="right">53</td>
 <td><img src="https://github.com/jacomyal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jacomyal/sigma.js"><b>jacomyal/sigma.js</b></a><br><sub>A JavaScript library aimed at visualizing graphs of thousands of nodes and edges</sub></td>
 <td align="right"><b>12,280</b></td>
-<td align="right">1,615</td>
+<td align="right">1,616</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/Alexays.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexays/Waybar"><b>Alexays/Waybar</b></a><br><sub>Highly customizable Wayland bar for Sway and Wlroots based compositors. :v: :tada:</sub></td>
-<td align="right"><b>12,246</b></td>
+<td align="right"><b>12,247</b></td>
 <td align="right">1,233</td>
 <td>C++</td>
 </tr>
@@ -438,20 +438,20 @@
 <td align="right">60</td>
 <td><img src="https://github.com/kefranabg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kefranabg/readme-md-generator"><b>kefranabg/readme-md-generator</b></a><br><sub>📄 CLI that generates beautiful README.md files</sub></td>
 <td align="right"><b>11,132</b></td>
-<td align="right">1,367</td>
+<td align="right">1,366</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/Calinou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calinou/awesome-godot"><b>Calinou/awesome-godot</b></a><br><sub>A curated list of free/libre plugins, scripts and add-ons for Godot</sub></td>
-<td align="right"><b>11,091</b></td>
-<td align="right">654</td>
+<td align="right"><b>11,095</b></td>
+<td align="right">658</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/gregberge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gregberge/svgr"><b>gregberge/svgr</b></a><br><sub>Transform SVGs into React components 🦁</sub></td>
-<td align="right"><b>11,062</b></td>
+<td align="right"><b>11,063</b></td>
 <td align="right">442</td>
 <td>TypeScript</td>
 </tr>
@@ -486,15 +486,15 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/benoitc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benoitc/gunicorn"><b>benoitc/gunicorn</b></a><br><sub>gunicorn &#39;Green Unicorn&#39; is a WSGI HTTP Server for UNIX, fast clients and sleepy applications.</sub></td>
-<td align="right"><b>10,732</b></td>
-<td align="right">1,884</td>
+<td align="right"><b>10,733</b></td>
+<td align="right">1,887</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/baptisteArno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baptisteArno/typebot.io"><b>baptisteArno/typebot.io</b></a><br><sub>💬 Typebot is a powerful chatbot builder that you can self-host.</sub></td>
-<td align="right"><b>10,722</b></td>
-<td align="right">3,266</td>
+<td align="right"><b>10,728</b></td>
+<td align="right">3,272</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -534,16 +534,16 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/Kozea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kozea/WeasyPrint"><b>Kozea/WeasyPrint</b></a><br><sub>The awesome document factory</sub></td>
-<td align="right"><b>9,843</b></td>
-<td align="right">926</td>
+<td><img src="https://github.com/domlysz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/domlysz/BlenderGIS"><b>domlysz/BlenderGIS</b></a><br><sub>Blender addons to make the bridge between Blender and geographic data</sub></td>
+<td align="right"><b>9,850</b></td>
+<td align="right">1,561</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/domlysz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/domlysz/BlenderGIS"><b>domlysz/BlenderGIS</b></a><br><sub>Blender addons to make the bridge between Blender and geographic data</sub></td>
-<td align="right"><b>9,842</b></td>
-<td align="right">1,562</td>
+<td><img src="https://github.com/Kozea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kozea/WeasyPrint"><b>Kozea/WeasyPrint</b></a><br><sub>The awesome document factory</sub></td>
+<td align="right"><b>9,843</b></td>
+<td align="right">926</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -584,7 +584,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/n1nj4sec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n1nj4sec/pupy"><b>n1nj4sec/pupy</b></a> <sub>archived</sub><br><sub>Pupy is an opensource, cross-platform (Windows, Linux, OSX, Android) C2 and post-exploitation framework written in pyth…</sub></td>
-<td align="right"><b>9,008</b></td>
+<td align="right"><b>9,009</b></td>
 <td align="right">1,848</td>
 <td>Python</td>
 </tr>
@@ -599,27 +599,27 @@
 <td align="right">83</td>
 <td><img src="https://github.com/jd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jd/tenacity"><b>jd/tenacity</b></a><br><sub>Retrying library for Python</sub></td>
 <td align="right"><b>8,848</b></td>
-<td align="right">425</td>
+<td align="right">429</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/groue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/groue/GRDB.swift"><b>groue/GRDB.swift</b></a><br><sub>A toolkit for SQLite databases, with a focus on application development</sub></td>
-<td align="right"><b>8,782</b></td>
-<td align="right">1,133</td>
+<td align="right"><b>8,783</b></td>
+<td align="right">1,134</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/TheRobotStudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheRobotStudio/SO-ARM100"><b>TheRobotStudio/SO-ARM100</b></a><br><sub>Standard Open Arm 100</sub></td>
-<td align="right"><b>8,468</b></td>
-<td align="right">795</td>
+<td align="right"><b>8,482</b></td>
+<td align="right">798</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/baskerville.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baskerville/bspwm"><b>baskerville/bspwm</b></a><br><sub>A tiling window manager based on binary space partitioning</sub></td>
-<td align="right"><b>8,349</b></td>
+<td align="right"><b>8,350</b></td>
 <td align="right">441</td>
 <td>C</td>
 </tr>
@@ -640,7 +640,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/florent37.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florent37/MaterialViewPager"><b>florent37/MaterialViewPager</b></a> <sub>archived</sub><br><sub>A Material Design ViewPager easy to use library</sub></td>
-<td align="right"><b>8,055</b></td>
+<td align="right"><b>8,054</b></td>
 <td align="right">1,456</td>
 <td>Java</td>
 </tr>
@@ -661,14 +661,14 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/Abdess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdess/retrobios"><b>Abdess/retrobios</b></a><br><sub>BIOS and firmware files for emulators, put in the right folder and checked: RetroArch, Batocera, Recalbox, EmuDeck, Ret…</sub></td>
-<td align="right"><b>7,894</b></td>
-<td align="right">731</td>
+<td align="right"><b>7,898</b></td>
+<td align="right">732</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/gregberge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gregberge/loadable-components"><b>gregberge/loadable-components</b></a><br><sub>The recommended Code Splitting library for React ✂️✨</sub></td>
-<td align="right"><b>7,791</b></td>
+<td align="right"><b>7,790</b></td>
 <td align="right">384</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7,252 stars; 150 attributed candidates are tracked.
-- 127 multi-repository owners are queued for expansion.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

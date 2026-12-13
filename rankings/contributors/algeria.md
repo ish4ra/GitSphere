@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **150** | 22 Nov 2026 | <a href="../../data/contributors/DZ.json">JSON</a> |
+| 🟡 Provisional | **150** | 23 Nov 2026 | <a href="../../data/contributors/DZ.json">JSON</a> |
 
 </div>
 
@@ -79,7 +79,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/MOHAMEDB999"><img src="https://avatars.githubusercontent.com/u/127502254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MOHAMEDB999"><b>Mohamed Benabdelghani</b></a><br><sub>&#64;MOHAMEDB999 · 117 followers</sub></td>
+<td><a href="https://github.com/MOHAMEDB999"><img src="https://avatars.githubusercontent.com/u/127502254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MOHAMEDB999"><b>Mohamed Benabdelghani</b></a><br><sub>&#64;MOHAMEDB999 · 126 followers</sub></td>
 <td align="right"><b>1,044</b></td>
 <td align="right">1,025</td>
 <td align="right">6</td>
@@ -421,7 +421,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/emilywrightdev"><img src="https://avatars.githubusercontent.com/u/324891320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emilywrightdev"><b>Amine Khelifi</b></a><br><sub>&#64;emilywrightdev · 123 followers</sub></td>
+<td><a href="https://github.com/emilywrightdev"><img src="https://avatars.githubusercontent.com/u/324891320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emilywrightdev"><b>Amine Khelifi</b></a><br><sub>&#64;emilywrightdev · 130 followers</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">121</td>
 <td align="right">15</td>
@@ -781,7 +781,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/balimou"><img src="https://avatars.githubusercontent.com/u/28562937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balimou"><b>mouadh bali</b></a><br><sub>&#64;balimou · 121 followers</sub></td>
+<td><a href="https://github.com/balimou"><img src="https://avatars.githubusercontent.com/u/28562937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balimou"><b>mouadh bali</b></a><br><sub>&#64;balimou · 122 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">29</td>
 <td align="right">0</td>
@@ -916,6 +916,15 @@
 </tr>
 <tr>
 <td align="right">100</td>
+<td><a href="https://github.com/Hmida71"><img src="https://avatars.githubusercontent.com/u/69757558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hmida71"><b>Hmida71</b></a><br><sub>&#64;Hmida71 · 749 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">101</td>
 <td><a href="https://github.com/GhaniDz"><img src="https://avatars.githubusercontent.com/u/34493011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GhaniDz"><b>A.Ghani BEKKOUCHE</b></a><br><sub>&#64;GhaniDz · 0 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
@@ -924,7 +933,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><a href="https://github.com/AbderrahmeneDjeffal"><img src="https://avatars.githubusercontent.com/u/122089821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbderrahmeneDjeffal"><b>ABDERRAHMANE DJEFFAL</b></a><br><sub>&#64;AbderrahmeneDjeffal · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">15</td>
@@ -933,22 +942,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">102</td>
+<td align="right">103</td>
 <td><a href="https://github.com/abdelkrim115"><img src="https://avatars.githubusercontent.com/u/54541274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelkrim115"><b>Abde The Magnificent</b></a><br><sub>&#64;abdelkrim115 · 2 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/Hmida71"><img src="https://avatars.githubusercontent.com/u/69757558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hmida71"><b>Hmida71</b></a><br><sub>&#64;Hmida71 · 749 followers</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">104</td>

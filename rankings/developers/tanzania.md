@@ -38,14 +38,14 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/lykmapipo"><img src="https://avatars.githubusercontent.com/u/1610857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lykmapipo"><b>lally elias</b></a><br><sub>&#64;lykmapipo</sub></td>
-<td align="right"><b>1,115</b></td>
+<td align="right"><b>1,124</b></td>
 <td align="right">273</td>
 <td><sub>Dar es salaam, Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/karimshaban01"><img src="https://avatars.githubusercontent.com/u/94116967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karimshaban01"><b>Karim S. Haruna</b></a><br><sub>&#64;karimshaban01</sub></td>
-<td align="right"><b>1,071</b></td>
+<td align="right"><b>1,069</b></td>
 <td align="right">53</td>
 <td><sub>ARUSHA, TANZANIA</sub></td>
 </tr>
@@ -219,44 +219,44 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/cleven12"><img src="https://avatars.githubusercontent.com/u/168540659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cleven12"><b>cleven</b></a><br><sub>&#64;cleven12</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">73</td>
+<td><sub>Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/neicore"><img src="https://avatars.githubusercontent.com/u/28825727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neicore"><b>neicore</b></a><br><sub>&#64;neicore</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">62</td>
 <td><sub>Dar es Salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/yezyilomo"><img src="https://avatars.githubusercontent.com/u/20328561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yezyilomo"><b>Yezy Ilomo</b></a><br><sub>&#64;yezyilomo</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">33</td>
 <td><sub>Dar es salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/nickyrabit"><img src="https://avatars.githubusercontent.com/u/7089058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickyrabit"><b>Nicholaus Legnard</b></a><br><sub>&#64;nickyrabit</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">32</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Davisy"><img src="https://avatars.githubusercontent.com/u/20296550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Davisy"><b>Davis David</b></a><br><sub>&#64;Davisy</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">60</td>
 <td><sub>Dar es salaam,Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/T4z4r"><img src="https://avatars.githubusercontent.com/u/121530115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T4z4r"><b>Baltazar Christian</b></a><br><sub>&#64;T4z4r</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">103</td>
-<td><sub>Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/cleven12"><img src="https://avatars.githubusercontent.com/u/168540659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cleven12"><b>cleven</b></a><br><sub>&#64;cleven12</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">73</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
@@ -283,8 +283,8 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/Edwingudfriend"><img src="https://avatars.githubusercontent.com/u/1363934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edwingudfriend"><b>&#64;EdwinPNchia</b></a><br><sub>&#64;Edwingudfriend</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">132</td>
+<td align="right"><b>128</b></td>
+<td align="right">150</td>
 <td><sub>Mbeya</sub></td>
 </tr>
 <tr>
@@ -366,17 +366,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/zechtz"><img src="https://avatars.githubusercontent.com/u/5102513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zechtz"><b>Mtabe</b></a><br><sub>&#64;zechtz</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">113</td>
-<td><sub>Arusha Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/joshuamshana"><img src="https://avatars.githubusercontent.com/u/21006343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuamshana"><b>Joshua Mshana</b></a><br><sub>&#64;joshuamshana</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">17</td>
 <td><sub>Mikocheni, Dar es Salaam Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/zechtz"><img src="https://avatars.githubusercontent.com/u/5102513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zechtz"><b>Mtabe</b></a><br><sub>&#64;zechtz</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">113</td>
+<td><sub>Arusha Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

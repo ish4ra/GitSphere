@@ -62,11 +62,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitsuhiko"><b>Armin Ronacher</b></a><br><sub>&#64;mitsuhiko · 26,863 followers</sub></td>
-<td align="right"><b>9,178</b></td>
-<td align="right">8,838</td>
-<td align="right">207</td>
-<td align="right">32</td>
-<td align="right">68</td>
+<td align="right"><b>9,883</b></td>
+<td align="right">9,541</td>
+<td align="right">216</td>
+<td align="right">30</td>
+<td align="right">64</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -224,11 +224,11 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/rstropek"><img src="https://avatars.githubusercontent.com/u/2341573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rstropek"><b>Rainer Stropek</b></a><br><sub>&#64;rstropek · 1,123 followers</sub></td>
-<td align="right"><b>3,056</b></td>
-<td align="right">2,689</td>
-<td align="right">222</td>
+<td align="right"><b>3,064</b></td>
+<td align="right">2,665</td>
+<td align="right">247</td>
 <td align="right">3</td>
-<td align="right">63</td>
+<td align="right">68</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -349,7 +349,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/michael"><img src="https://avatars.githubusercontent.com/u/2931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michael"><b>Michael Aufreiter</b></a><br><sub>&#64;michael · 842 followers</sub></td>
+<td><a href="https://github.com/michael"><img src="https://avatars.githubusercontent.com/u/2931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michael"><b>Michael Aufreiter</b></a><br><sub>&#64;michael · 843 followers</sub></td>
 <td align="right"><b>2,108</b></td>
 <td align="right">1,764</td>
 <td align="right">172</td>
@@ -817,7 +817,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/sudara"><img src="https://avatars.githubusercontent.com/u/472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudara"><b>Sudara</b></a><br><sub>&#64;sudara · 414 followers</sub></td>
+<td><a href="https://github.com/sudara"><img src="https://avatars.githubusercontent.com/u/472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudara"><b>Sudara</b></a><br><sub>&#64;sudara · 413 followers</sub></td>
 <td align="right"><b>534</b></td>
 <td align="right">488</td>
 <td align="right">33</td>
@@ -1713,7 +1713,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 190 of 1,419 discovered developers (1,229 awaiting measurement).
+- **Measured:** 190 of 1,421 discovered developers (1,231 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 2.

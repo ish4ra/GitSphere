@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/SZ.json">JSON</a> |
 
-> **Not yet re-verified.** 99 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 82 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -32,14 +32,14 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><img src="https://github.com/crypto-jobs-fyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crypto-jobs-fyi/crawler"><b>crypto-jobs-fyi/crawler</b></a></td>
+<td><img src="https://github.com/crypto-jobs-fyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crypto-jobs-fyi/crawler"><b>crypto-jobs-fyi/crawler</b></a><br><sub>The idea is to collect existing jobs directly from Web3 companies and aggregate them for future use and analysis</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">3</td>
-<td><img src="https://github.com/allGhostAnon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allGhostAnon/wifi-hacker-advanced"><b>allGhostAnon/wifi-hacker-advanced</b></a></td>
+<td><img src="https://github.com/allGhostAnon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allGhostAnon/wifi-hacker-advanced"><b>allGhostAnon/wifi-hacker-advanced</b></a><br><sub>Using your Linux OS, now you can run this script on your terminal, and hack wifi anywhere. Simple and very fast, 100% w…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>Shell</td>
@@ -53,42 +53,42 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/wandilemawelela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wandilemawelela/ai-engineer-project-1-llm-chatbot"><b>wandilemawelela/ai-engineer-project-1-llm-chatbot</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><img src="https://github.com/patiesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patiesoft/Law-Of-Contract"><b>patiesoft/Law-Of-Contract</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><img src="https://github.com/Addis-AI-Org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Addis-AI-Org/addis-ai-docs"><b>Addis-AI-Org/addis-ai-docs</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>MDX</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><img src="https://github.com/Mtsetfosisekelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mtsetfosisekelo/Variance-Gamma-Model-Calibration"><b>Mtsetfosisekelo/Variance-Gamma-Model-Calibration</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><img src="https://github.com/nigeljohnson73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nigeljohnson73/gStation"><b>nigeljohnson73/gStation</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><img src="https://github.com/phume03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phume03/Level-Up-Python"><b>phume03/Level-Up-Python</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/wandilemawelela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wandilemawelela/ai-engineer-project-1-llm-chatbot"><b>wandilemawelela/ai-engineer-project-1-llm-chatbot</b></a><br><sub>This project is the foundation of an AI-powered chatbot built using a Large Language Model (LLM) API. By Day 7, it will…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -256,7 +256,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/ardiamamba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardiamamba/CarComputerBox-"><b>ardiamamba/CarComputerBox-</b></a></td>
+<td><img src="https://github.com/ardiamamba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardiamamba/CarComputerBox-"><b>ardiamamba/CarComputerBox-</b></a><br><sub>This project gives understanding on. How car computer box control the function of the car</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/CBahtaria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CBahtaria/MahlanyaRPG"><b>CBahtaria/MahlanyaRPG</b></a></td>
+<td><img src="https://github.com/CBahtaria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CBahtaria/MahlanyaRPG"><b>CBahtaria/MahlanyaRPG</b></a><br><sub>Swazi historical 3D RPG — UE5 C++ · Zig SIMD · Python pipeline. Geomorphological terrain, Lotka-Volterra ecology, cattl…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
@@ -333,7 +333,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/kangethu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kangethu/hello-world"><b>kangethu/hello-world</b></a></td>
+<td><img src="https://github.com/kangethu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kangethu/hello-world"><b>kangethu/hello-world</b></a><br><sub>Just a demo repo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -557,171 +557,171 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/Thando-M448.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thando-M448/PySecT"><b>Thando-M448/PySecT</b></a><br><sub>A Security tool kit designed mostly to enhance my python scripting and automation skill. It made of 4 main modules: Fil…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/thinkermsandi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thinkermsandi/uno-capture"><b>thinkermsandi/uno-capture</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/tkwanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkwanm/db_analyser"><b>tkwanm/db&#95;analyser</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><img src="https://github.com/trucewxrld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trucewxrld/trucewxrld"><b>trucewxrld/trucewxrld</b></a></td>
+<td align="right">80</td>
+<td><img src="https://github.com/trucewxrld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trucewxrld/trucewxrld"><b>trucewxrld/trucewxrld</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Wanele-Dlamini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wanele-Dlamini/Boutique-Management-System"><b>Wanele-Dlamini/Boutique-Management-System</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Zwikky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zwikky/eLive"><b>Zwikky/eLive</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Oscah3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oscah3/whmcs-expenses"><b>Oscah3/whmcs-expenses</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Co-ordinator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Co-ordinator/sds-test-system"><b>Co-ordinator/sds-test-system</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/minenhledlamini12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minenhledlamini12/IFMIS-Meeting-Registration-Portal"><b>minenhledlamini12/IFMIS-Meeting-Registration-Portal</b></a></td>
 <td align="right"><b>0</b></td>
-<td align="right">2</td>
+<td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Squard3Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Squard3Technologies/PRJ371PyracanthaGroup11"><b>Squard3Technologies/PRJ371PyracanthaGroup11</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/wnxumalo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wnxumalo/machuzu-fhir-smarthealth"><b>wnxumalo/machuzu-fhir-smarthealth</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/149980-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/149980-lab/AMS"><b>149980-lab/AMS</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/833AshPotatoQueer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/833AshPotatoQueer/yui3"><b>833AshPotatoQueer/yui3</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/adekunleowolabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adekunleowolabi/bvn-validator-wordpress-plugin"><b>adekunleowolabi/bvn-validator-wordpress-plugin</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/alainm21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alainm21/movieland"><b>alainm21/movieland</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/anarhiangoodman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anarhiangoodman/anarhiangoodman"><b>anarhiangoodman/anarhiangoodman</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Andile192.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andile192/LearningPython"><b>Andile192/LearningPython</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/andrewmlee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewmlee/mungepy"><b>andrewmlee/mungepy</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Aubrey41.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aubrey41/LinkedListExample"><b>Aubrey41/LinkedListExample</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
+<td><img src="https://github.com/ayandakhumalo-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayandakhumalo-ai/Bokamoso_ZAKI_new"><b>ayandakhumalo-ai/Bokamoso&#95;ZAKI&#95;new</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/ayandakhumalo-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayandakhumalo-ai/sawa-hospital-platform"><b>ayandakhumalo-ai/sawa-hospital-platform</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/bandilegoje484-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bandilegoje484-bit/Bandile"><b>bandilegoje484-bit/Bandile</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Bayabonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayabonga/Football-Analytics"><b>Bayabonga/Football-Analytics</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Bheki12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bheki12/farm-planner"><b>Bheki12/farm-planner</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/bhekie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhekie/yolo"><b>bhekie/yolo</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/bhekisimza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhekisimza/SkillsHub-backend"><b>bhekisimza/SkillsHub-backend</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -731,10 +731,10 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 143 attributed candidates are tracked.
-- 99 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
+- 82 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 16 of 36 in round 1.
+- **Location discovery:** term 19 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

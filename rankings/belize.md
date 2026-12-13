@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/BZ.json">JSON</a> |
 
-> **Not yet re-verified.** 93 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 87 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -74,42 +74,42 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/Maou-Shimazu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maou-Shimazu/Projects-Answers"><b>Maou-Shimazu/Projects-Answers</b></a></td>
+<td><img src="https://github.com/Maou-Shimazu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maou-Shimazu/Projects-Answers"><b>Maou-Shimazu/Projects-Answers</b></a><br><sub>Various Code answers for karan&#39;s Project questions.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">8</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/Prufio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Prufio/PRUF"><b>Prufio/PRUF</b></a></td>
+<td><img src="https://github.com/Prufio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Prufio/PRUF"><b>Prufio/PRUF</b></a><br><sub>PRuF blockchain registry system</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/hellcat443.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellcat443/hellcat"><b>hellcat443/hellcat</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">5</td>
-<td>Go</td>
+<td><img src="https://github.com/TyronJerezBz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TyronJerezBz/Arista-Switch-Management"><b>TyronJerezBz/Arista-Switch-Management</b></a><br><sub>Web Software Designed to assist users manage Arista Switches via Graphic Interface, through eAPI</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">2</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/Nick-R9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nick-R9/pipistrel-virus-sw"><b>Nick-R9/pipistrel-virus-sw</b></a></td>
+<td><img src="https://github.com/hellcat443.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellcat443/hellcat"><b>hellcat443/hellcat</b></a><br><sub>A high–intensity VLESS pentesting-testing tool using xray-core and Go.</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">6</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/Nick-R9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nick-R9/pipistrel-virus-sw"><b>Nick-R9/pipistrel-virus-sw</b></a><br><sub>Pipistrel Virus SW for FlighGear.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><img src="https://github.com/TyronJerezBz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TyronJerezBz/Arista-Switch-Management"><b>TyronJerezBz/Arista-Switch-Management</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">2</td>
-<td>PHP</td>
-</tr>
-<tr>
 <td align="right">13</td>
-<td><img src="https://github.com/roock3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roock3r/eshop-mobile"><b>roock3r/eshop-mobile</b></a></td>
+<td><img src="https://github.com/roock3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roock3r/eshop-mobile"><b>roock3r/eshop-mobile</b></a><br><sub>Bigshop is a shopping pickup application where small business sellers can post items and users can view items, get in t…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Dart</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 93 entries were carried over from the previous dataset and are pending revalidation.
+- 87 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 20 of 48 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

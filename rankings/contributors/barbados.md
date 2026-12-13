@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **97** | 22 Nov 2026 | <a href="../../data/contributors/BB.json">JSON</a> |
+| 🟡 Provisional | **97** | 23 Nov 2026 | <a href="../../data/contributors/BB.json">JSON</a> |
 
 </div>
 
@@ -44,10 +44,10 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/hammertoe"><img src="https://avatars.githubusercontent.com/u/1651303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hammertoe"><b>Matt Hamilton</b></a><br><sub>&#64;hammertoe · 84 followers</sub></td>
-<td align="right"><b>486</b></td>
-<td align="right">454</td>
+<td align="right"><b>483</b></td>
+<td align="right">452</td>
 <td align="right">4</td>
-<td align="right">1</td>
+<td align="right">0</td>
 <td align="right">15</td>
 </tr>
 <tr>
@@ -547,7 +547,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/YekimCodez"><img src="https://avatars.githubusercontent.com/u/118180798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YekimCodez"><b>Michael Doughty</b></a><br><sub>&#64;YekimCodez · 3 followers</sub></td>
+<td><a href="https://github.com/YekimCodez"><img src="https://avatars.githubusercontent.com/u/118180798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YekimCodez"><b>Michael Doughty</b></a><br><sub>&#64;YekimCodez · 2 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
 <td align="right">0</td>

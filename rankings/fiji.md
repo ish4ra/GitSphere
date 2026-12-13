@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/FJ.json">JSON</a> |
 
-> **Not yet re-verified.** 76 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 59 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -193,112 +193,112 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/coderlfm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderlfm/luckin-coffee"><b>coderlfm/luckin-coffee</b></a></td>
+<td><img src="https://github.com/coderlfm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderlfm/luckin-coffee"><b>coderlfm/luckin-coffee</b></a><br><sub>使用 Flutter及Dart 2.0 仿写的 瑞幸咖啡，项目使用 瑞幸 的真实接口</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/statistics-student.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/statistics-student/Django_dashboard"><b>statistics-student/Django&#95;dashboard</b></a></td>
+<td><img src="https://github.com/statistics-student.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/statistics-student/Django_dashboard"><b>statistics-student/Django&#95;dashboard</b></a><br><sub>一个Django框架搭建的数据实时预测与监控系统</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/ShiuKumar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShiuKumar/OPTICAL"><b>ShiuKumar/OPTICAL</b></a></td>
+<td><img src="https://github.com/ShiuKumar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShiuKumar/OPTICAL"><b>ShiuKumar/OPTICAL</b></a><br><sub>OPTICAL Predictor</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>MATLAB</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/zhenttang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhenttang/yunkebaiban-react"><b>zhenttang/yunkebaiban-react</b></a></td>
+<td><img src="https://github.com/zhenttang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhenttang/yunkebaiban-react"><b>zhenttang/yunkebaiban-react</b></a><br><sub>“为爱发电，让协作更闪耀。” 这是云科白板开源计划的主题，我们用 React + Vite 重构了一比一的官网与下载面板，欢迎你参与共建</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/anuraganands.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anuraganands/Non-image-data-classification-with-CNN"><b>anuraganands/Non-image-data-classification-with-CNN</b></a></td>
+<td><img src="https://github.com/magician-Jackson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/magician-Jackson/kaoyan.skill"><b>magician-Jackson/kaoyan.skill</b></a><br><sub>专为考研人发明的skill</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><img src="https://github.com/anuraganands.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anuraganands/Non-image-data-classification-with-CNN"><b>anuraganands/Non-image-data-classification-with-CNN</b></a><br><sub>Non-image data classification with CNN: 3 algorithms</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">30</td>
-<td><img src="https://github.com/Boxser567.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boxser567/SEOChallenge"><b>Boxser567/SEOChallenge</b></a></td>
+<td align="right">31</td>
+<td><img src="https://github.com/Boxser567.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boxser567/SEOChallenge"><b>Boxser567/SEOChallenge</b></a><br><sub>SEO密码实战 书籍全文 pdf 格式</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
-<td><img src="https://github.com/vikichand.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vikichand/vikichand"><b>vikichand/vikichand</b></a></td>
+<td align="right">32</td>
+<td><img src="https://github.com/vikichand.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vikichand/vikichand"><b>vikichand/vikichand</b></a><br><sub>Profile 🌻</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
-<td><img src="https://github.com/magician-Jackson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/magician-Jackson/kaoyan.skill"><b>magician-Jackson/kaoyan.skill</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">33</td>
-<td><img src="https://github.com/daiHao4312.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daiHao4312/gpt-cosplay2.0"><b>daiHao4312/gpt-cosplay2.0</b></a></td>
+<td><img src="https://github.com/daiHao4312.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daiHao4312/gpt-cosplay2.0"><b>daiHao4312/gpt-cosplay2.0</b></a><br><sub>可以让ai扮演角色进行对话的应用</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><img src="https://github.com/wuxubj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wuxubj/hexo-theme-next-wuxubj"><b>wuxubj/hexo-theme-next-wuxubj</b></a></td>
+<td><img src="https://github.com/wuxubj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wuxubj/hexo-theme-next-wuxubj"><b>wuxubj/hexo-theme-next-wuxubj</b></a><br><sub>基于官方hexo-theme-next主题5.0.1版修改</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/lxy2018.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxy2018/TencentCourse-Downloader"><b>lxy2018/TencentCourse-Downloader</b></a></td>
+<td><img src="https://github.com/xutianq999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xutianq999/pcb-design-skill"><b>xutianq999/pcb-design-skill</b></a><br><sub>KiCad PCB full-flow design &amp; review skill for AI coding agents — schematic, placement, routing, SI/PI, DRC, JLCPCB fab…</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><img src="https://github.com/lxy2018.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxy2018/TencentCourse-Downloader"><b>lxy2018/TencentCourse-Downloader</b></a><br><sub>腾讯课堂视频下载，腾讯课堂模拟登陆，自动批量多线程下载</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">36</td>
-<td><img src="https://github.com/SMani0547.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SMani0547/PacMan"><b>SMani0547/PacMan</b></a></td>
+<td align="right">37</td>
+<td><img src="https://github.com/SMani0547.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SMani0547/PacMan"><b>SMani0547/PacMan</b></a><br><sub>COUNTERPOINT PAC-MAN ARCADE: a Pac-Man game with ghost AI, difficulty modes and a company leaderboard.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
-<td><img src="https://github.com/gurlan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gurlan/dream"><b>gurlan/dream</b></a></td>
+<td align="right">38</td>
+<td><img src="https://github.com/gurlan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gurlan/dream"><b>gurlan/dream</b></a><br><sub>算命小程序</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><img src="https://github.com/RaySharing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaySharing/GetHanziBihuaGIF"><b>RaySharing/GetHanziBihuaGIF</b></a></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">39</td>
-<td><img src="https://github.com/shadowzey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadowzey/MySite"><b>shadowzey/MySite</b></a></td>
+<td><img src="https://github.com/RaySharing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaySharing/GetHanziBihuaGIF"><b>RaySharing/GetHanziBihuaGIF</b></a><br><sub>Python获取百度汉语的汉字笔顺GIF动图</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/xutianq999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xutianq999/pcb-design-skill"><b>xutianq999/pcb-design-skill</b></a></td>
+<td><img src="https://github.com/shadowzey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadowzey/MySite"><b>shadowzey/MySite</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 76 entries were carried over from the previous dataset and are pending revalidation.
+- 59 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 32 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
