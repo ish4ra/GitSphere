@@ -108,15 +108,15 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/koosoli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koosoli/ESPHomeDesigner"><b>koosoli/ESPHomeDesigner</b></a><br><sub>A visual drag-and-drop editor for ESPHome displays (E-Ink, OLED, LCD, Touch), running as a Home Assistant integration o…</sub></td>
-<td align="right"><b>1,175</b></td>
+<td align="right"><b>1,176</b></td>
 <td align="right">85</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/primesieve"><b>kimwalisch/primesieve</b></a><br><sub>🚀 Fast prime number generator</sub></td>
-<td align="right"><b>1,133</b></td>
-<td align="right">146</td>
+<td align="right"><b>1,134</b></td>
+<td align="right">147</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/primecount"><b>kimwalisch/primecount</b></a><br><sub>🚀 Fast prime counting function library</sub></td>
-<td align="right"><b>368</b></td>
+<td align="right"><b>369</b></td>
 <td align="right">50</td>
 <td>C++</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 141 multi-repository owners are queued for expansion.
+- 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

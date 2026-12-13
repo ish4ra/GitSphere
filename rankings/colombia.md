@@ -122,8 +122,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/jahirfiquitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahirfiquitiva/Blueprint"><b>jahirfiquitiva/Blueprint</b></a><br><sub>Free, feature-rich, easily customizable Android dashboard for icon packs</sub></td>
-<td align="right"><b>952</b></td>
-<td align="right">179</td>
+<td align="right"><b>953</b></td>
+<td align="right">178</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rohaquinlop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohaquinlop/complexipy"><b>rohaquinlop/complexipy</b></a><br><sub>Blazingly fast cognitive complexity analysis for Python, written in Rust.</sub></td>
-<td align="right"><b>942</b></td>
+<td align="right"><b>944</b></td>
 <td align="right">30</td>
 <td>Rust</td>
 </tr>
@@ -158,7 +158,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/stivenhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stivenhacker/GhostStrike"><b>stivenhacker/GhostStrike</b></a><br><sub>Deploy stealthy reverse shells using advanced process hollowing with GhostStrike – a C++ tool for ethical hacking and R…</sub></td>
 <td align="right"><b>831</b></td>
-<td align="right">94</td>
+<td align="right">95</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 265 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 139 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

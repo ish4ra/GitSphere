@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **144** | 24 Nov 2026 | <a href="../../data/contributors/LK.json">JSON</a> |
+| 🟡 Provisional | **144** | 26 Nov 2026 | <a href="../../data/contributors/LK.json">JSON</a> |
 
 </div>
 
@@ -241,7 +241,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/mhdzumair"><img src="https://avatars.githubusercontent.com/u/44891939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhdzumair"><b>Mohamed Zumair</b></a><br><sub>&#64;mhdzumair · 246 followers</sub></td>
+<td><a href="https://github.com/mhdzumair"><img src="https://avatars.githubusercontent.com/u/44891939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhdzumair"><b>Mohamed Zumair</b></a><br><sub>&#64;mhdzumair · 247 followers</sub></td>
 <td align="right"><b>1,138</b></td>
 <td align="right">1,120</td>
 <td align="right">9</td>
@@ -421,6 +421,15 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/charithmadhuranga"><img src="https://avatars.githubusercontent.com/u/23694205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charithmadhuranga"><b>Proto Vision Lab</b></a><br><sub>&#64;charithmadhuranga · 199 followers</sub></td>
+<td align="right"><b>435</b></td>
+<td align="right">359</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/fiqriismail"><img src="https://avatars.githubusercontent.com/u/8079037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fiqriismail"><b>Fiqri Ismail</b></a><br><sub>&#64;fiqriismail · 127 followers</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">326</td>
@@ -429,7 +438,7 @@
 <td align="right">42</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/charith-codex"><img src="https://avatars.githubusercontent.com/u/131009269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charith-codex"><b>Charith Wickramasinghe</b></a><br><sub>&#64;charith-codex · 136 followers</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">337</td>
@@ -438,7 +447,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/OnaliyVinukiy"><img src="https://avatars.githubusercontent.com/u/114973581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OnaliyVinukiy"><b>Onaliy Vinukiy Jayawardana</b></a><br><sub>&#64;OnaliyVinukiy · 109 followers</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">386</td>
@@ -447,22 +456,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/sachithdh"><img src="https://avatars.githubusercontent.com/u/110117965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sachithdh"><b>Sachith</b></a><br><sub>&#64;sachithdh · 522 followers</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">286</td>
 <td align="right">51</td>
 <td align="right">0</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/charithmadhuranga"><img src="https://avatars.githubusercontent.com/u/23694205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charithmadhuranga"><b>Proto Vision Lab</b></a><br><sub>&#64;charithmadhuranga · 199 followers</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">293</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -682,7 +682,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/aweeraman"><img src="https://avatars.githubusercontent.com/u/2835469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aweeraman"><b>Anuradha Weeraman</b></a><br><sub>&#64;aweeraman · 101 followers</sub></td>
+<td><a href="https://github.com/aweeraman"><img src="https://avatars.githubusercontent.com/u/2835469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aweeraman"><b>Anuradha Weeraman</b></a><br><sub>&#64;aweeraman · 102 followers</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">135</td>
 <td align="right">10</td>
@@ -1106,8 +1106,8 @@
 <tr>
 <td align="right">121</td>
 <td><a href="https://github.com/Mindula-Dilthushan"><img src="https://avatars.githubusercontent.com/u/66836116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mindula-Dilthushan"><b>Mindula Dilthushan Manamperi</b></a><br><sub>&#64;Mindula-Dilthushan · 258 followers</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">16</td>
+<td align="right"><b>26</b></td>
+<td align="right">17</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1232,9 +1232,9 @@
 <tr>
 <td align="right">135</td>
 <td><a href="https://github.com/lakmalrupasinghe"><img src="https://avatars.githubusercontent.com/u/7529618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakmalrupasinghe"><b>Lakmal Rupasinghe</b></a><br><sub>&#64;lakmalrupasinghe · 224 followers</sub></td>
-<td align="right"><b>10</b></td>
+<td align="right"><b>8</b></td>
 <td align="right">1</td>
-<td align="right">5</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1326,7 +1326,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 973 discovered developers (818 awaiting measurement).
+- **Measured:** 155 of 1,168 discovered developers (1,013 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 95 in round 1.

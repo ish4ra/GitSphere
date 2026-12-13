@@ -24,8 +24,8 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/gustavoguanabara"><img src="https://avatars.githubusercontent.com/u/8683378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a><br><sub>&#64;gustavoguanabara</sub></td>
-<td align="right"><b>118,638</b></td>
-<td align="right">15</td>
+<td align="right"><b>118,641</b></td>
+<td align="right">16</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
 <tr>
@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/diego3g"><img src="https://avatars.githubusercontent.com/u/2254731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diego3g"><b>Diego Fernandes</b></a><br><sub>&#64;diego3g</sub></td>
-<td align="right"><b>32,771</b></td>
+<td align="right"><b>32,776</b></td>
 <td align="right">78</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a><br><sub>&#64;akitaonrails</sub></td>
 <td align="right"><b>23,607</b></td>
-<td align="right">215</td>
+<td align="right">222</td>
 <td><sub>Brazil</sub></td>
 </tr>
 <tr>
@@ -80,14 +80,14 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/professorguanabara"><img src="https://avatars.githubusercontent.com/u/66076428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/professorguanabara"><b>Gustavo Guanabara</b></a><br><sub>&#64;professorguanabara</sub></td>
-<td align="right"><b>13,902</b></td>
+<td align="right"><b>13,918</b></td>
 <td align="right">7</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/dsacademybr"><img src="https://avatars.githubusercontent.com/u/18689183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dsacademybr"><b>Data Science Academy</b></a><br><sub>&#64;dsacademybr</sub></td>
-<td align="right"><b>11,447</b></td>
+<td align="right"><b>11,446</b></td>
 <td align="right">4</td>
 <td><sub>Brasil</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickWendel"><b>Erick Wendel</b></a><br><sub>&#64;ErickWendel</sub></td>
 <td align="right"><b>11,413</b></td>
-<td align="right">342</td>
+<td align="right">351</td>
 <td><sub>São Paulo - Brazil</sub></td>
 </tr>
 <tr>
@@ -129,8 +129,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/teteusAraujo"><img src="https://avatars.githubusercontent.com/u/60048274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teteusAraujo"><b>Mateus Araújo</b></a><br><sub>&#64;teteusAraujo</sub></td>
-<td align="right"><b>8,893</b></td>
-<td align="right">18</td>
+<td align="right"><b>8,896</b></td>
+<td align="right">19</td>
 <td><sub>São Paulo/SP</sub></td>
 </tr>
 <tr>
@@ -143,14 +143,14 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/cami-la"><img src="https://avatars.githubusercontent.com/u/64323124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cami-la"><b>Camila Cavalcante</b></a><br><sub>&#64;cami-la</sub></td>
-<td align="right"><b>8,092</b></td>
+<td align="right"><b>8,094</b></td>
 <td align="right">163</td>
 <td><sub>Pernambuco, Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Rafaelmdcarneiro"><img src="https://avatars.githubusercontent.com/u/20961091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rafaelmdcarneiro"><b>Rafael Carneiro</b></a><br><sub>&#64;Rafaelmdcarneiro</sub></td>
-<td align="right"><b>7,873</b></td>
+<td align="right"><b>7,869</b></td>
 <td align="right">308</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -185,28 +185,28 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/rodrigobranas"><img src="https://avatars.githubusercontent.com/u/7491283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigobranas"><b>Rodrigo Branas</b></a><br><sub>&#64;rodrigobranas</sub></td>
-<td align="right"><b>7,056</b></td>
+<td align="right"><b>7,058</b></td>
 <td align="right">395</td>
 <td><sub>Florianópolis, Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/avelino"><img src="https://avatars.githubusercontent.com/u/31996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avelino"><b>Avelino</b></a><br><sub>&#64;avelino</sub></td>
-<td align="right"><b>6,834</b></td>
-<td align="right">251</td>
-<td><sub>Brazil</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/falvojr"><img src="https://avatars.githubusercontent.com/u/730492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/falvojr"><b>Venilton FalvoJr</b></a><br><sub>&#64;falvojr</sub></td>
-<td align="right"><b>6,814</b></td>
+<td align="right"><b>6,842</b></td>
 <td align="right">78</td>
 <td><sub>Araraquara-SP, Brazil</sub></td>
 </tr>
 <tr>
+<td align="right">26</td>
+<td><a href="https://github.com/avelino"><img src="https://avatars.githubusercontent.com/u/31996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avelino"><b>Avelino</b></a><br><sub>&#64;avelino</sub></td>
+<td align="right"><b>6,835</b></td>
+<td align="right">251</td>
+<td><sub>Brazil</sub></td>
+</tr>
+<tr>
 <td align="right">27</td>
 <td><a href="https://github.com/oluiscabral"><img src="https://avatars.githubusercontent.com/u/58452540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oluiscabral"><b>oluiscabral</b></a><br><sub>&#64;oluiscabral</sub></td>
-<td align="right"><b>6,451</b></td>
+<td align="right"><b>6,462</b></td>
 <td align="right">41</td>
 <td><sub>São Paulo, Brazil</sub></td>
 </tr>
@@ -214,27 +214,27 @@
 <td align="right">28</td>
 <td><a href="https://github.com/felipeAguiarCode"><img src="https://avatars.githubusercontent.com/u/37452836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felipeAguiarCode"><b>Felipe Silva Aguiar</b></a><br><sub>&#64;felipeAguiarCode</sub></td>
 <td align="right"><b>6,328</b></td>
-<td align="right">108</td>
+<td align="right">111</td>
 <td><sub>São paulo - SP, Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/jeffersongoncalves"><img src="https://avatars.githubusercontent.com/u/411493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeffersongoncalves"><b>Jefferson Gonçalves</b></a><br><sub>&#64;jeffersongoncalves</sub></td>
-<td align="right"><b>6,125</b></td>
-<td align="right">559</td>
+<td align="right"><b>6,250</b></td>
+<td align="right">916</td>
 <td><sub>Assis, SP, Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/JoasASantos"><img src="https://avatars.githubusercontent.com/u/34966120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoasASantos"><b>Joas A Santos</b></a><br><sub>&#64;JoasASantos</sub></td>
 <td align="right"><b>5,764</b></td>
-<td align="right">325</td>
+<td align="right">328</td>
 <td><sub>Brasil</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/MichelliBrito"><img src="https://avatars.githubusercontent.com/u/23387339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichelliBrito"><b>Michelli Brito</b></a><br><sub>&#64;MichelliBrito</sub></td>
-<td align="right"><b>5,522</b></td>
+<td align="right"><b>5,523</b></td>
 <td align="right">39</td>
 <td><sub>Alphaville, SP, Brasil</sub></td>
 </tr>
@@ -255,28 +255,28 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/AlianeAmaral"><img src="https://avatars.githubusercontent.com/u/108065159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlianeAmaral"><b>Aliane Amaral</b></a><br><sub>&#64;AlianeAmaral</sub></td>
-<td align="right"><b>4,895</b></td>
+<td align="right"><b>4,900</b></td>
 <td align="right">27</td>
 <td><sub>Campo Grande, MS - Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/caarlos0"><img src="https://avatars.githubusercontent.com/u/245435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caarlos0"><b>Carlos Alexandro Becker</b></a><br><sub>&#64;caarlos0</sub></td>
-<td align="right"><b>4,736</b></td>
-<td align="right">100</td>
-<td><sub>Brazil</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/lucasrmagalhaes"><img src="https://avatars.githubusercontent.com/u/43296467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucasrmagalhaes"><b>Lucas Magalhães</b></a><br><sub>&#64;lucasrmagalhaes</sub></td>
-<td align="right"><b>4,732</b></td>
+<td align="right"><b>4,740</b></td>
 <td align="right">212</td>
 <td><sub>Esteio, RS - Brazil</sub></td>
 </tr>
 <tr>
+<td align="right">36</td>
+<td><a href="https://github.com/caarlos0"><img src="https://avatars.githubusercontent.com/u/245435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caarlos0"><b>Carlos Alexandro Becker</b></a><br><sub>&#64;caarlos0</sub></td>
+<td align="right"><b>4,736</b></td>
+<td align="right">101</td>
+<td><sub>Brazil</sub></td>
+</tr>
+<tr>
 <td align="right">37</td>
 <td><a href="https://github.com/dunossauro"><img src="https://avatars.githubusercontent.com/u/6801122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dunossauro"><b>Eduardo Mendes</b></a><br><sub>&#64;dunossauro</sub></td>
-<td align="right"><b>4,621</b></td>
+<td align="right"><b>4,623</b></td>
 <td align="right">195</td>
 <td><sub>São Paulo, Brazil</sub></td>
 </tr>
@@ -284,13 +284,13 @@
 <td align="right">38</td>
 <td><a href="https://github.com/glaucia86"><img src="https://avatars.githubusercontent.com/u/1631477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glaucia86"><b>Glaucia Lemos</b></a><br><sub>&#64;glaucia86</sub></td>
 <td align="right"><b>4,568</b></td>
-<td align="right">566</td>
+<td align="right">569</td>
 <td><sub>Rio de Janeiro</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/ramalho"><img src="https://avatars.githubusercontent.com/u/29944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramalho"><b>Luciano Ramalho</b></a><br><sub>&#64;ramalho</sub></td>
-<td align="right"><b>4,536</b></td>
+<td align="right"><b>4,540</b></td>
 <td align="right">262</td>
 <td><sub>São Paulo</sub></td>
 </tr>
@@ -318,28 +318,28 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/andrebaltieri"><img src="https://avatars.githubusercontent.com/u/965305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrebaltieri"><b>Andre Baltieri</b></a><br><sub>&#64;andrebaltieri</sub></td>
-<td align="right"><b>4,260</b></td>
+<td align="right"><b>4,263</b></td>
 <td align="right">431</td>
 <td><sub>São Paulo, SP - Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/Rodrigo-Cn"><img src="https://avatars.githubusercontent.com/u/125518378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rodrigo-Cn"><b>Rodrigo Costa</b></a><br><sub>&#64;Rodrigo-Cn</sub></td>
-<td align="right"><b>4,219</b></td>
+<td align="right"><b>4,218</b></td>
 <td align="right">39</td>
 <td><sub>Caetité - Bahia - Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/brunodev85"><img src="https://avatars.githubusercontent.com/u/11407071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunodev85"><b>BrunoSX</b></a><br><sub>&#64;brunodev85</sub></td>
-<td align="right"><b>4,200</b></td>
+<td align="right"><b>4,201</b></td>
 <td align="right">14</td>
 <td><sub>Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/rmanguinho"><img src="https://avatars.githubusercontent.com/u/4589851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmanguinho"><b>Rodrigo Manguinho</b></a><br><sub>&#64;rmanguinho</sub></td>
-<td align="right"><b>4,181</b></td>
+<td align="right"><b>4,180</b></td>
 <td align="right">12</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
@@ -360,14 +360,14 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/peas"><img src="https://avatars.githubusercontent.com/u/71636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peas"><b>Paulo Silveira</b></a><br><sub>&#64;peas</sub></td>
-<td align="right"><b>4,046</b></td>
+<td align="right"><b>4,047</b></td>
 <td align="right">27</td>
 <td><sub>São Paulo, Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/jpsantos1"><img src="https://avatars.githubusercontent.com/u/88748637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpsantos1"><b>joao santos</b></a><br><sub>&#64;jpsantos1</sub></td>
-<td align="right"><b>3,934</b></td>
+<td align="right"><b>3,932</b></td>
 <td align="right">12</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -381,14 +381,14 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/JeffersonRPM"><img src="https://avatars.githubusercontent.com/u/48998618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeffersonRPM"><b>Jefferson Martines</b></a><br><sub>&#64;JeffersonRPM</sub></td>
-<td align="right"><b>3,720</b></td>
+<td align="right"><b>3,718</b></td>
 <td align="right">31</td>
 <td><sub>SP - Brasil</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/rcaferati"><img src="https://avatars.githubusercontent.com/u/8358797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcaferati"><b>Rafael Caferati</b></a><br><sub>&#64;rcaferati</sub></td>
-<td align="right"><b>3,548</b></td>
+<td align="right"><b>3,549</b></td>
 <td align="right">10</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -409,35 +409,35 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/vitorfs"><img src="https://avatars.githubusercontent.com/u/1429529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vitorfs"><b>Vitor Freitas</b></a><br><sub>&#64;vitorfs</sub></td>
-<td align="right"><b>3,336</b></td>
+<td align="right"><b>3,338</b></td>
 <td align="right">46</td>
 <td><sub>São Paulo, Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/LauraBeatris"><img src="https://avatars.githubusercontent.com/u/48022589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LauraBeatris"><b>Laura Beatris</b></a><br><sub>&#64;LauraBeatris</sub></td>
-<td align="right"><b>3,303</b></td>
-<td align="right">126</td>
+<td align="right"><b>3,306</b></td>
+<td align="right">127</td>
 <td><sub>Florianópolis, Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/rodolfomori"><img src="https://avatars.githubusercontent.com/u/47903440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodolfomori"><b>Rodolfo Mori</b></a><br><sub>&#64;rodolfomori</sub></td>
-<td align="right"><b>3,300</b></td>
+<td align="right"><b>3,303</b></td>
 <td align="right">197</td>
 <td><sub>São Paulo - Brasil</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/diegosouzapw"><img src="https://avatars.githubusercontent.com/u/8016841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegosouzapw"><b>Diego Rodrigues de Sa e Souza</b></a><br><sub>&#64;diegosouzapw</sub></td>
-<td align="right"><b>3,262</b></td>
+<td align="right"><b>3,263</b></td>
 <td align="right">70</td>
 <td><sub>São Paulo - Brasil</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/JVictorDias"><img src="https://avatars.githubusercontent.com/u/32246598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JVictorDias"><b>Victor Dias</b></a><br><sub>&#64;JVictorDias</sub></td>
-<td align="right"><b>3,259</b></td>
+<td align="right"><b>3,260</b></td>
 <td align="right">11</td>
 <td><sub>Rio de Janeiro, Brasil</sub></td>
 </tr>
@@ -976,7 +976,7 @@
 <tr>
 <td align="right">137</td>
 <td><a href="https://github.com/wilsonfreitas"><img src="https://avatars.githubusercontent.com/u/1583922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilsonfreitas"><b>Wilson Freitas</b></a><br><sub>&#64;wilsonfreitas</sub></td>
-<td align="right"><b>1,647</b></td>
+<td align="right"><b>1,648</b></td>
 <td align="right">125</td>
 <td><sub>São Paulo, Brazil</sub></td>
 </tr>
@@ -1409,17 +1409,17 @@
 </tr>
 <tr>
 <td align="right">199</td>
+<td><a href="https://github.com/josemalcher"><img src="https://avatars.githubusercontent.com/u/914913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josemalcher"><b>José Malcher Jr.</b></a><br><sub>&#64;josemalcher</sub></td>
+<td align="right"><b>1,237</b></td>
+<td align="right">677</td>
+<td><sub>Brazil</sub></td>
+</tr>
+<tr>
+<td align="right">200</td>
 <td><a href="https://github.com/GuilhermeNobrega"><img src="https://avatars.githubusercontent.com/u/100214869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuilhermeNobrega"><b>Mclaren Senna mp4/6</b></a><br><sub>&#64;GuilhermeNobrega</sub></td>
 <td align="right"><b>1,237</b></td>
 <td align="right">48</td>
 <td><sub>Brasil</sub></td>
-</tr>
-<tr>
-<td align="right">200</td>
-<td><a href="https://github.com/josemalcher"><img src="https://avatars.githubusercontent.com/u/914913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josemalcher"><b>José Malcher Jr.</b></a><br><sub>&#64;josemalcher</sub></td>
-<td align="right"><b>1,235</b></td>
-<td align="right">677</td>
-<td><sub>Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">201</td>
@@ -2740,7 +2740,7 @@
 <tr>
 <td align="right">389</td>
 <td><a href="https://github.com/danielgatis"><img src="https://avatars.githubusercontent.com/u/7380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielgatis"><b>Daniel Gatis</b></a><br><sub>&#64;danielgatis</sub></td>
-<td align="right"><b>746</b></td>
+<td align="right"><b>747</b></td>
 <td align="right">48</td>
 <td><sub>Recife - PE</sub></td>
 </tr>
@@ -3166,17 +3166,17 @@
 </tr>
 <tr>
 <td align="right">450</td>
+<td><a href="https://github.com/danieldonda"><img src="https://avatars.githubusercontent.com/u/16530643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieldonda"><b>Daniel Donda</b></a><br><sub>&#64;danieldonda</sub></td>
+<td align="right"><b>669</b></td>
+<td align="right">41</td>
+<td><sub>São Paulo</sub></td>
+</tr>
+<tr>
+<td align="right">451</td>
 <td><a href="https://github.com/carlosportella16"><img src="https://avatars.githubusercontent.com/u/66968264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosportella16"><b>Carlos Eduardo Rosa Portella</b></a><br><sub>&#64;carlosportella16</sub></td>
 <td align="right"><b>668</b></td>
 <td align="right">76</td>
 <td><sub>Brazil</sub></td>
-</tr>
-<tr>
-<td align="right">451</td>
-<td><a href="https://github.com/danieldonda"><img src="https://avatars.githubusercontent.com/u/16530643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieldonda"><b>Daniel Donda</b></a><br><sub>&#64;danieldonda</sub></td>
-<td align="right"><b>668</b></td>
-<td align="right">41</td>
-<td><sub>São Paulo</sub></td>
 </tr>
 <tr>
 <td align="right">452</td>
@@ -3817,24 +3817,24 @@
 </tr>
 <tr>
 <td align="right">543</td>
+<td><a href="https://github.com/jcldf"><img src="https://avatars.githubusercontent.com/u/20714741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcldf"><b>Julio Della Flora</b></a><br><sub>&#64;jcldf</sub></td>
+<td align="right"><b>593</b></td>
+<td align="right">38</td>
+<td><sub>Londrina</sub></td>
+</tr>
+<tr>
+<td align="right">544</td>
 <td><a href="https://github.com/fgrehm"><img src="https://avatars.githubusercontent.com/u/81859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fgrehm"><b>Fabio</b></a><br><sub>&#64;fgrehm</sub></td>
 <td align="right"><b>592</b></td>
 <td align="right">242</td>
 <td><sub>Brazil</sub></td>
 </tr>
 <tr>
-<td align="right">544</td>
+<td align="right">545</td>
 <td><a href="https://github.com/CauanDZN"><img src="https://avatars.githubusercontent.com/u/91569130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CauanDZN"><b>Cauan Victor</b></a><br><sub>&#64;CauanDZN</sub></td>
 <td align="right"><b>592</b></td>
 <td align="right">219</td>
 <td><sub>Fortaleza</sub></td>
-</tr>
-<tr>
-<td align="right">545</td>
-<td><a href="https://github.com/jcldf"><img src="https://avatars.githubusercontent.com/u/20714741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcldf"><b>Julio Della Flora</b></a><br><sub>&#64;jcldf</sub></td>
-<td align="right"><b>592</b></td>
-<td align="right">38</td>
-<td><sub>Londrina</sub></td>
 </tr>
 <tr>
 <td align="right">546</td>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,045 attributed developers are tracked; the cutoff is 376 followers.
+- Organizations are excluded. 2,044 attributed developers are tracked; the cutoff is 376 followers.
 - **Location discovery:** term 0 of 156 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/PKRoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PKRoma/ProcessHacker"><b>PKRoma/ProcessHacker</b></a><br><sub>A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware—mirror…</sub></td>
-<td align="right"><b>1,221</b></td>
+<td align="right"><b>1,222</b></td>
 <td align="right">201</td>
 <td>C</td>
 </tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/arturssmirnovs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arturssmirnovs/github-profile-readme-generator"><b>arturssmirnovs/github-profile-readme-generator</b></a><br><sub>GitHub profile readme generator allows you to create nice and simple GitHub profile readme files that will be included…</sub></td>
-<td align="right"><b>901</b></td>
+<td align="right"><b>902</b></td>
 <td align="right">88</td>
 <td>JavaScript</td>
 </tr>
@@ -248,7 +248,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Kirlovon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kirlovon/Tape-Operator"><b>Kirlovon/Tape-Operator</b></a><br><sub>Скрипт, превращающий IMDB, TMDB, Kinopoisk и Letterboxd в бесплатные онлайн - кинотеатры! 🎥</sub></td>
-<td align="right"><b>882</b></td>
+<td align="right"><b>883</b></td>
 <td align="right">60</td>
 <td>JavaScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 253 stars; 150 attributed candidates are tracked.
-- 140 multi-repository owners are queued for expansion.
+- 133 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

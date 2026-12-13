@@ -157,7 +157,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Duff89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duff89/parser_avito"><b>Duff89/parser&#95;avito</b></a><br><sub>Avito Parser —бесплатный парсер для автоматического мониторинга новых объявлений Avito и\или выгрузки объявлений в файл</sub></td>
-<td align="right"><b>850</b></td>
+<td align="right"><b>852</b></td>
 <td align="right">210</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 155 stars; 150 attributed candidates are tracked.
-- 137 multi-repository owners are queued for expansion.
+- 136 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

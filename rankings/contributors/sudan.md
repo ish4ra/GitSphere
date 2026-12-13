@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **108** | 24 Nov 2026 | <a href="../../data/contributors/SD.json">JSON</a> |
+| 🟡 Provisional | **108** | 26 Nov 2026 | <a href="../../data/contributors/SD.json">JSON</a> |
 
 </div>
 
@@ -79,19 +79,19 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/JohnMarit"><img src="https://avatars.githubusercontent.com/u/108179310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMarit"><b>John Marit</b></a><br><sub>&#64;JohnMarit · 36 followers</sub></td>
-<td align="right"><b>452</b></td>
-<td align="right">429</td>
-<td align="right">14</td>
+<td><a href="https://github.com/Mohammed-Moniem"><img src="https://avatars.githubusercontent.com/u/52127214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-Moniem"><b>Mohammed-Moniem</b></a><br><sub>&#64;Mohammed-Moniem · 7 followers</sub></td>
+<td align="right"><b>437</b></td>
+<td align="right">376</td>
+<td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/Mohammed-Moniem"><img src="https://avatars.githubusercontent.com/u/52127214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-Moniem"><b>Mohammed-Moniem</b></a><br><sub>&#64;Mohammed-Moniem · 7 followers</sub></td>
-<td align="right"><b>437</b></td>
-<td align="right">376</td>
-<td align="right">19</td>
+<td><a href="https://github.com/JohnMarit"><img src="https://avatars.githubusercontent.com/u/108179310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMarit"><b>John Marit</b></a><br><sub>&#64;JohnMarit · 36 followers</sub></td>
+<td align="right"><b>435</b></td>
+<td align="right">412</td>
+<td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

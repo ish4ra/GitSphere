@@ -5,7 +5,7 @@
 "country": {"code":"KR","name":"South Korea","slug":"south-korea"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":3043,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":125,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":152,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":3043,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":124,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":152,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQheEEQ","name":"oh-my-openagent","nameWithOwner":"code-yeongyu/oh-my-openagent","url":"https://github.com/code-yeongyu/oh-my-openagent","description":"OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.","stars":71486,"forks":5871,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2025-12-03T01:40:05Z","pushedAt":"2026-12-11T21:54:52Z","archived":false,"owner":{"login":"code-yeongyu","name":"YeonGyu-Kim","type":"User","url":"https://github.com/code-yeongyu","location":"Seoul","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMzc3OTEwNzc=","name":"diagrams","nameWithOwner":"mingrammer/diagrams","url":"https://github.com/mingrammer/diagrams","description":":art: Diagram as Code for prototyping cloud system architectures","stars":42854,"forks":2737,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2020-02-02T15:23:24Z","pushedAt":"2026-12-09T11:34:15Z","archived":false,"owner":{"login":"mingrammer","name":"MinJae Kwon","type":"User","url":"https://github.com/mingrammer","location":"South Korea","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJGCMhQ","name":"GPTQ-for-LLaMa","nameWithOwner":"qwopqwop200/GPTQ-for-LLaMa","url":"https://github.com/qwopqwop200/GPTQ-for-LLaMa","description":"4 bits quantization of LLaMA using GPTQ","stars":3070,"forks":445,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2023-03-06T14:09:39Z","pushedAt":"2024-07-13T04:45:28Z","archived":false,"owner":{"login":"qwopqwop200","name":null,"type":"User","url":"https://github.com/qwopqwop200","location":"Seoul, South Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOT58MXw","name":"native-subtitle-quote-image","nameWithOwner":"chengyi-ai/native-subtitle-quote-image","url":"https://github.com/chengyi-ai/native-subtitle-quote-image","description":"视频字幕长图 Agent Skill：台词定位、精确取帧、拼图与逐张质检；原生字幕直接取自画面像素，不做 OCR 重绘","stars":3043,"forks":297,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2026-08-16T10:35:30Z","pushedAt":"2026-12-09T03:09:04Z","archived":false,"owner":{"login":"chengyi-ai","name":"程意","type":"User","url":"https://github.com/chengyi-ai","location":"Seoul, South Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "470d0ecc044a9a3c",
-"updatedAt": "2026-12-13T06:38:55.169Z",
+"contentHash": "b30c0b1e9ac5ac0e",
+"updatedAt": "2026-12-13T08:06:23.782Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T06:38:55.169Z"
+"generatedAt": "2026-12-13T08:06:23.782Z"
 }

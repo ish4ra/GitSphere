@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Gezine"><img src="https://avatars.githubusercontent.com/u/30000519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gezine"><b>Gezine</b></a><br><sub>&#64;Gezine</sub></td>
-<td align="right"><b>4,575</b></td>
+<td align="right"><b>4,589</b></td>
 <td align="right">6</td>
 <td><sub>Seoul, South Korea</sub></td>
 </tr>
@@ -46,14 +46,14 @@
 <td align="right">4</td>
 <td><a href="https://github.com/kdy1"><img src="https://avatars.githubusercontent.com/u/29931815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdy1"><b>Donny/강동윤</b></a><br><sub>&#64;kdy1</sub></td>
 <td align="right"><b>4,516</b></td>
-<td align="right">331</td>
+<td align="right">332</td>
 <td><sub>South korea</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/code-yeongyu"><img src="https://avatars.githubusercontent.com/u/11153873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/code-yeongyu"><b>YeonGyu-Kim</b></a><br><sub>&#64;code-yeongyu</sub></td>
 <td align="right"><b>4,406</b></td>
-<td align="right">216</td>
+<td align="right">217</td>
 <td><sub>Seoul</sub></td>
 </tr>
 <tr>
@@ -81,14 +81,14 @@
 <td align="right">9</td>
 <td><a href="https://github.com/devxoul"><img src="https://avatars.githubusercontent.com/u/931655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devxoul"><b>Jeon Suyeol</b></a><br><sub>&#64;devxoul</sub></td>
 <td align="right"><b>4,043</b></td>
-<td align="right">241</td>
+<td align="right">242</td>
 <td><sub>Seoul, Korea</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/ndb796"><img src="https://avatars.githubusercontent.com/u/16822641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndb796"><b>Dongbin Na / 나동빈</b></a><br><sub>&#64;ndb796</sub></td>
 <td align="right"><b>3,913</b></td>
-<td align="right">225</td>
+<td align="right">226</td>
 <td><sub>Korea, Republic of</sub></td>
 </tr>
 <tr>
@@ -220,7 +220,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/posquit0"><img src="https://avatars.githubusercontent.com/u/1484002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/posquit0"><b>Byungjin Park (Claud)</b></a><br><sub>&#64;posquit0</sub></td>
-<td align="right"><b>1,550</b></td>
+<td align="right"><b>1,551</b></td>
 <td align="right">112</td>
 <td><sub>Seoul, Korea</sub></td>
 </tr>
@@ -2606,17 +2606,17 @@
 </tr>
 <tr>
 <td align="right">370</td>
+<td><a href="https://github.com/ghostdogpr"><img src="https://avatars.githubusercontent.com/u/7413894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghostdogpr"><b>Pierre Ricadat</b></a><br><sub>&#64;ghostdogpr</sub></td>
+<td align="right"><b>276</b></td>
+<td align="right">87</td>
+<td><sub>Seoul, Korea</sub></td>
+</tr>
+<tr>
+<td align="right">371</td>
 <td><a href="https://github.com/wzrabbit"><img src="https://avatars.githubusercontent.com/u/87642422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wzrabbit"><b>요술토끼</b></a><br><sub>&#64;wzrabbit</sub></td>
 <td align="right"><b>276</b></td>
 <td align="right">83</td>
 <td><sub>South Korea</sub></td>
-</tr>
-<tr>
-<td align="right">371</td>
-<td><a href="https://github.com/ghostdogpr"><img src="https://avatars.githubusercontent.com/u/7413894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghostdogpr"><b>Pierre Ricadat</b></a><br><sub>&#64;ghostdogpr</sub></td>
-<td align="right"><b>275</b></td>
-<td align="right">87</td>
-<td><sub>Seoul, Korea</sub></td>
 </tr>
 <tr>
 <td align="right">372</td>
@@ -2734,7 +2734,7 @@
 <td align="right">388</td>
 <td><a href="https://github.com/progh2"><img src="https://avatars.githubusercontent.com/u/1307187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/progh2"><b>Gihun Ham</b></a><br><sub>&#64;progh2</sub></td>
 <td align="right"><b>263</b></td>
-<td align="right">466</td>
+<td align="right">465</td>
 <td><sub>Seoul</sub></td>
 </tr>
 <tr>
@@ -3132,7 +3132,7 @@
 <tr>
 <td align="right">445</td>
 <td><a href="https://github.com/sinkyoungdeok"><img src="https://avatars.githubusercontent.com/u/28394879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinkyoungdeok"><b>Bob Sin</b></a><br><sub>&#64;sinkyoungdeok</sub></td>
-<td align="right"><b>239</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">42</td>
 <td><sub>Suwon, South Korea</sub></td>
 </tr>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 1,592 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 1,626 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

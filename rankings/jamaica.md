@@ -45,7 +45,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/njbrown.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njbrown/texturelab"><b>njbrown/texturelab</b></a><br><sub>Free, Cross-Platform, GPU-Accelerated Procedural Texture Generator</sub></td>
-<td align="right"><b>818</b></td>
+<td align="right"><b>817</b></td>
 <td align="right">48</td>
 <td>C++</td>
 </tr>
@@ -604,122 +604,122 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/njbrown.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njbrown/loris"><b>njbrown/loris</b></a><br><sub>toy language used for making games, currently in development</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/shamar-morrison.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shamar-morrison/suburbia-skate"><b>shamar-morrison/suburbia-skate</b></a><br><sub>A modern, visually-rich, and interactive website for a fictional skateboard brand.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/iCosmosNeuroverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iCosmosNeuroverse/Cryptosynth"><b>iCosmosNeuroverse/Cryptosynth</b></a><br><sub>A Cryptosynth Aeon (created by God Bennett/Cryptosynth Labs) is an artificial intelligence powered, artistically realis…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/dimitriharding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimitriharding/supacoin"><b>dimitriharding/supacoin</b></a><br><sub>A Web3 project that&#39;s supported by Supabase storage and database.⚡️🪙⚡️</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/AnthonyLatty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnthonyLatty/Covid19.Forms"><b>AnthonyLatty/Covid19.Forms</b></a><br><sub>🦠 A simple and fast mobile app for tracking the global coronavirus (COVID-19, SARS-CoV-2) outbreak worldwide.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Berks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Berks/python_erc"><b>Berks/python&#95;erc</b></a><br><sub>Python implementation of the toyota ERC calculator. Code is working and on par with alexeyfadeev / erc-calculator from…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/skillbobby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skillbobby/Spiggle-Form-Builder-Core"><b>skillbobby/Spiggle-Form-Builder-Core</b></a><br><sub>Filament Form Builder Community Edition - public forms, submissions, CSV export (MIT).</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/jordan-barrett-jm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jordan-barrett-jm/ollama-tts-assistant"><b>jordan-barrett-jm/ollama-tts-assistant</b></a><br><sub>Add voice to your ollama model. Supports real-time speech generation and streaming output from your LLM.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ettalin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ettalin/life-structure"><b>ettalin/life-structure</b></a><br><sub>Life Structure — a calm personal PWA for money, routines, wellness, and long-term goals (Solo Leveling-inspired). Data…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Teino1978-Corp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Teino1978-Corp/Teino1978-Corp-High-Frequency-Trading-Model-with-IB"><b>Teino1978-Corp/Teino1978-Corp-High-Frequency-Trading-Model-with-IB</b></a><br><sub>A high-frequency trading model using Interactive Brokers API with pairs and mean-reversion in Python</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/chadstewart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chadstewart/ts-node-executable-article-example"><b>chadstewart/ts-node-executable-article-example</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/heyjordn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyjordn/gatsby-slide-example"><b>heyjordn/gatsby-slide-example</b></a><br><sub>Example of a slideshow in gatsbyjs</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/pigeonflight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pigeonflight/web2py-unpacker"><b>pigeonflight/web2py-unpacker</b></a><br><sub>Unpack w2p packages</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/sdclarkelab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdclarkelab/jamstockex-api"><b>sdclarkelab/jamstockex-api</b></a><br><sub>Jamaica Stock Exchange (jamstockex/ JSE) API v2.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/kareypowell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kareypowell/CakePHP-InPlace-Editing"><b>kareypowell/CakePHP-InPlace-Editing</b></a><br><sub>A simple helper that allows fields to be made editable from the views in CakePHP.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/raheem81kg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raheem81kg/docsurf"><b>raheem81kg/docsurf</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/b4oshany.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/b4oshany/fabric-annotator"><b>b4oshany/fabric-annotator</b></a><br><sub>Annotate images on HTML Canvas using Fabric.js</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Rickodesea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rickodesea/ValgrindSuppression"><b>Rickodesea/ValgrindSuppression</b></a> <sub>archived</sub><br><sub>Valgrind Suppression</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td>C</td>
 </tr>
 </tbody>
 </table>
@@ -730,7 +730,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 8 stars; 150 attributed candidates are tracked.
-- 150 multi-repository owners are queued for expansion.
+- 148 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

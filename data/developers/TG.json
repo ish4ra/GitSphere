@@ -367,7 +367,7 @@
   {"rank":358,"id":"U_kgDOBhBdbA","login":"DidierHounake","name":"Didier HOUNAKE","url":"https://github.com/DidierHounake","avatarUrl":"https://avatars.githubusercontent.com/u/101735788?s=80&v=4","followers":1,"publicRepos":1,"location":"Lomé - Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":359,"id":"U_kgDOBc40-A","login":"joshsukuna","name":"Josh Sukuna","url":"https://github.com/joshsukuna","avatarUrl":"https://avatars.githubusercontent.com/u/97400056?s=80&v=4","followers":1,"publicRepos":1,"location":"Togo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":360,"id":"MDQ6VXNlcjM2ODQ1MTE4","login":"lilprod","name":"Prodige KOSSIGAN","url":"https://github.com/lilprod","avatarUrl":"https://avatars.githubusercontent.com/u/36845118?s=80&v=4","followers":0,"publicRepos":61,"location":"Lomé, Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-10"},
-  {"rank":361,"id":"U_kgDOD40Z5g","login":"abdoulridwan2-commits","name":"Abdoulaye ridwan","url":"https://github.com/abdoulridwan2-commits","avatarUrl":"https://avatars.githubusercontent.com/u/260905446?s=80&v=4","followers":0,"publicRepos":45,"location":"Kara, Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-11"},
+  {"rank":361,"id":"U_kgDOD40Z5g","login":"abdoulridwan2-commits","name":"Abdoulaye ridwan","url":"https://github.com/abdoulridwan2-commits","avatarUrl":"https://avatars.githubusercontent.com/u/260905446?s=80&v=4","followers":0,"publicRepos":46,"location":"Kara, Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":362,"id":"MDQ6VXNlcjc2NDQ1NjIz","login":"angelo-inexa","name":"KWAMIVI MAWUSSI N'LAGNI","url":"https://github.com/angelo-inexa","avatarUrl":"https://avatars.githubusercontent.com/u/76445623?s=80&v=4","followers":0,"publicRepos":40,"location":"Lomé Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-08"},
   {"rank":363,"id":"U_kgDODnJwKw","login":"adjagbafortune","name":"Fortuné S.E.S. ADJAGBA","url":"https://github.com/adjagbafortune","avatarUrl":"https://avatars.githubusercontent.com/u/242380843?s=80&v=4","followers":0,"publicRepos":30,"location":"Lomé, Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":364,"id":"U_kgDODbRI2Q","login":"gnimdoupatrice","name":"Gnimdou Patrice","url":"https://github.com/gnimdoupatrice","avatarUrl":"https://avatars.githubusercontent.com/u/229918937?s=80&v=4","followers":0,"publicRepos":29,"location":"Kara-Togo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
@@ -420,8 +420,8 @@
   {"rank":411,"id":"MDQ6VXNlcjgzODg1MjM3","login":"lekanM","name":null,"url":"https://github.com/lekanM","avatarUrl":"https://avatars.githubusercontent.com/u/83885237?s=80&v=4","followers":0,"publicRepos":1,"location":"Lome-TOGO","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":412,"id":"U_kgDOCGRC_w","login":"lesgarconperdus","name":"lesgarconperdus","url":"https://github.com/lesgarconperdus","avatarUrl":"https://avatars.githubusercontent.com/u/140788479?s=80&v=4","followers":0,"publicRepos":1,"location":"togo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "0deb15cd341f9cbd",
-"updatedAt": "2026-12-13T07:22:06.545Z",
+"contentHash": "a528411b756e2289",
+"updatedAt": "2026-12-13T08:06:23.782Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-13T07:22:06.545Z"
+"generatedAt": "2026-12-13T08:06:23.782Z"
 }

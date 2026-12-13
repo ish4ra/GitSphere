@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LA.json">JSON</a> |
 
-> **Not yet re-verified.** 59 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -172,556 +170,556 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/bytoum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytoum/flutter_clean_architecture"><b>bytoum/flutter&#95;clean&#95;architecture</b></a></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/geek-ni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geek-ni/sup"><b>geek-ni/sup</b></a><br><sub>Pass control and management system. Educational project</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/KETSANA-DOUANGPANYA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KETSANA-DOUANGPANYA/appdemo2"><b>KETSANA-DOUANGPANYA/appdemo2</b></a><br><sub>demo</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/mindset-tt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mindset-tt/Lao_Text-to-Speech"><b>mindset-tt/Lao&#95;Text-to-Speech</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/SitthiphoneDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SitthiphoneDev/Login-Register"><b>SitthiphoneDev/Login-Register</b></a><br><sub>Login and Register(basic) using Flutter</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/tibeemts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tibeemts/laos_province_district_village"><b>tibeemts/laos&#95;province&#95;district&#95;village</b></a><br><sub>Database for Lao Provinces, Districts, Village in PostgreSQL Format</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>PLpgSQL</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Welnance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Welnance/smart-contract"><b>Welnance/smart-contract</b></a><br><sub>This smart-contract of Welnance</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/0101240207164.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0101240207164/ideal-octo-parakeet"><b>0101240207164/ideal-octo-parakeet</b></a><br><sub>08/26</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/1x000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1x000/zdzy"><b>1x000/zdzy</b></a><br><sub>站点资源</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/Aftical.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aftical/kivotos-pick"><b>Aftical/kivotos-pick</b></a><br><sub>inspired by vercel-blue-archive-pick</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/BigguyPapsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BigguyPapsi/Colab"><b>BigguyPapsi/Colab</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Bozzadyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bozzadyy/busbookinginjava"><b>Bozzadyy/busbookinginjava</b></a><br><sub>Bus Booking System in Java</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/dhecaptain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhecaptain/dhecaptain"><b>dhecaptain/dhecaptain</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/JinDev627.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JinDev627/metarepo"><b>JinDev627/metarepo</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/kothsada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kothsada/cuteflow_v2"><b>kothsada/cuteflow&#95;v2</b></a><br><sub>Version 2 of CuteFlow</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/LethDz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LethDz/Mono-Repo-FE"><b>LethDz/Mono-Repo-FE</b></a><br><sub>This is a mono repo for FE projects</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Phonekham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Phonekham/mernQL-eventBooking"><b>Phonekham/mernQL-eventBooking</b></a><br><sub>Building App with MERN Stack with GraphQL</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Sengkue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sengkue/AI-SCRIPT"><b>Sengkue/AI-SCRIPT</b></a><br><sub>AI Chatbox</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/soulinmaikadua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soulinmaikadua/nkauj-astrojs"><b>soulinmaikadua/nkauj-astrojs</b></a><br><sub>Nkauj hmoob https://nkauj.netlify.app</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>MDX</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/thailengthol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thailengthol/WRF_PostPrcocessing"><b>thailengthol/WRF&#95;PostPrcocessing</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/TheBrown.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheBrown/spotipy"><b>TheBrown/spotipy</b></a><br><sub>Takes top 100 music from date in past to creat a Spotify playlist</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
-<td><img src="https://github.com/bytoum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytoum/flutter_clean_architecture"><b>bytoum/flutter&#95;clean&#95;architecture</b></a></td>
+<td align="right">43</td>
+<td><img src="https://github.com/bridgemekong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bridgemekong/shopee-skill"><b>bridgemekong/shopee-skill</b></a><br><sub>Model-agnostic skill (Thai + English) to connect a Shopee Affiliate/Shop account and auto-post tracked product links to…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
-<td>C++</td>
+<td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
-<td><img src="https://github.com/jiujiutech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiujiutech/jiujiu-security"><b>jiujiutech/jiujiu-security</b></a></td>
+<td align="right">44</td>
+<td><img src="https://github.com/jiujiutech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiujiutech/jiujiu-security"><b>jiujiutech/jiujiu-security</b></a><br><sub>A set of permission systems developed using SpringBoot, MyBatis, and Shiro frameworks, with a very low threshold and re…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><img src="https://github.com/SaiyaladPS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaiyaladPS/upload-system"><b>SaiyaladPS/upload-system</b></a></td>
+<td align="right">45</td>
+<td><img src="https://github.com/SaiyaladPS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaiyaladPS/upload-system"><b>SaiyaladPS/upload-system</b></a><br><sub>ລະບົບອັບໂລດຮູບແບບ PHP PDO bootstrap 5</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">45</td>
-<td><img src="https://github.com/sensornodeiot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sensornodeiot/iiot-training"><b>sensornodeiot/iiot-training</b></a></td>
+<td align="right">46</td>
+<td><img src="https://github.com/sensornodeiot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sensornodeiot/iiot-training"><b>sensornodeiot/iiot-training</b></a><br><sub>Industrial IoT Training material</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
-<td><img src="https://github.com/ThaksinhCW3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThaksinhCW3/Naphalai_App_Project"><b>ThaksinhCW3/Naphalai&#95;App&#95;Project</b></a></td>
+<td align="right">47</td>
+<td><img src="https://github.com/ThaksinhCW3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThaksinhCW3/Naphalai_App_Project"><b>ThaksinhCW3/Naphalai&#95;App&#95;Project</b></a><br><sub>Group project for App Programming class via National University of Laos &#124; Faculty Of Natural Science &#124; Web Development…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Thexkpx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thexkpx/company_info"><b>Thexkpx/company&#95;info</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Thitphavanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thitphavanh/Uncle-E-Commerce"><b>Thitphavanh/Uncle-E-Commerce</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/18maynak-gif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/18maynak-gif/Maynaka4949-"><b>18maynak-gif/Maynaka4949-</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/8562056816031.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/8562056816031/re-is"><b>8562056816031/re-is</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
-<td><img src="https://github.com/Aekzy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aekzy/phousom-tea"><b>Aekzy/phousom-tea</b></a></td>
+<td align="right">52</td>
+<td><img src="https://github.com/Aekzy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aekzy/phousom-tea"><b>Aekzy/phousom-tea</b></a><br><sub>A tea brand website template</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
-<td><img src="https://github.com/Alamnzr123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alamnzr123/OpenAPI-data-retrievals"><b>Alamnzr123/OpenAPI-data-retrievals</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">53</td>
-<td><img src="https://github.com/Anousone-XYL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anousone-XYL/Anousone11"><b>Anousone-XYL/Anousone11</b></a></td>
+<td><img src="https://github.com/algilthegreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/algilthegreat/niki-analytics"><b>algilthegreat/niki-analytics</b></a><br><sub>analyse your facebook page</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/anousonefs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anousonefs/react-golang-jwt-cookie"><b>anousonefs/react-golang-jwt-cookie</b></a></td>
+<td><img src="https://github.com/Anousone-XYL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anousone-XYL/Anousone11"><b>Anousone-XYL/Anousone11</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><img src="https://github.com/anousonefs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anousonefs/react-golang-jwt-cookie"><b>anousonefs/react-golang-jwt-cookie</b></a><br><sub>this project is authentication system. using react.js as font-end, golang, postgres as back-end and store jwt in cookie</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/aoypsk8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aoypsk8/aoypsk8"><b>aoypsk8/aoypsk8</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
-<td><img src="https://github.com/barluscuda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barluscuda/golang-image-guard-shieldgemma-2"><b>barluscuda/golang-image-guard-shieldgemma-2</b></a></td>
+<td align="right">57</td>
+<td><img src="https://github.com/barluscuda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barluscuda/golang-image-guard-shieldgemma-2"><b>barluscuda/golang-image-guard-shieldgemma-2</b></a><br><sub>Golang image guard with shieldgemma 2</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">57</td>
-<td><img src="https://github.com/bobbysihalath.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbysihalath/flutter_first"><b>bobbysihalath/flutter&#95;first</b></a></td>
+<td align="right">58</td>
+<td><img src="https://github.com/bobbysihalath.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbysihalath/flutter_first"><b>bobbysihalath/flutter&#95;first</b></a><br><sub>Test first flutter</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><img src="https://github.com/Bornsvc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bornsvc/Printer-agent"><b>Bornsvc/Printer-agent</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">59</td>
-<td><img src="https://github.com/Bounlald.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bounlald/Bounlald"><b>Bounlald/Bounlald</b></a></td>
+<td><img src="https://github.com/Bounlald.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bounlald/Bounlald"><b>Bounlald/Bounlald</b></a><br><sub>Vientiane, Laos</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/BOXAYYASONE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BOXAYYASONE/XANGVOTE"><b>BOXAYYASONE/XANGVOTE</b></a></td>
+<td><img src="https://github.com/BOXAYYASONE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BOXAYYASONE/XANGVOTE"><b>BOXAYYASONE/XANGVOTE</b></a><br><sub>n1xlap</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/bridgemekong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bridgemekong/shopee-skill"><b>bridgemekong/shopee-skill</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><img src="https://github.com/cometdigitalagency.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cometdigitalagency/comet_quiz_game"><b>cometdigitalagency/comet&#95;quiz&#95;game</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">63</td>
-<td><img src="https://github.com/CRYPTO1500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CRYPTO1500/bookish-guidebookish-guide-is-available"><b>CRYPTO1500/bookish-guidebookish-guide-is-available</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">64</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Ct-p-h-w.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ct-p-h-w/Huawei-Nova5T"><b>Ct-p-h-w/Huawei-Nova5T</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">63</td>
+<td><img src="https://github.com/Dorntk4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dorntk4/Dorntk4"><b>Dorntk4/Dorntk4</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/douangtavanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/douangtavanh/building-map-laos"><b>douangtavanh/building-map-laos</b></a><br><sub>Building Map of Laos in GeoJSON</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">65</td>
-<td><img src="https://github.com/Dorntk4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dorntk4/Dorntk4"><b>Dorntk4/Dorntk4</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/douangtavanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/douangtavanh/building-map-laos"><b>douangtavanh/building-map-laos</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/ecomore2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ecomore2/ghsl"><b>ecomore2/ghsl</b></a></td>
+<td><img src="https://github.com/ecomore2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ecomore2/ghsl"><b>ecomore2/ghsl</b></a><br><sub>Global Human Settlement Layer data</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">66</td>
 <td><img src="https://github.com/grapongz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grapongz/SQLite_in_Android"><b>grapongz/SQLite&#95;in&#95;Android</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/Hatsachan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hatsachan/Hatsachan"><b>Hatsachan/Hatsachan</b></a></td>
+<td align="right">67</td>
+<td><img src="https://github.com/Hatsachan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hatsachan/Hatsachan"><b>Hatsachan/Hatsachan</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">68</td>
 <td><img src="https://github.com/huevangxp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huevangxp/huevangxp"><b>huevangxp/huevangxp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">69</td>
 <td><img src="https://github.com/iamsouliya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamsouliya/Gallery2"><b>iamsouliya/Gallery2</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/iNAYATechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iNAYATechLab/semver-Python-"><b>iNAYATechLab/semver-Python-</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">73</td>
+<td align="right">70</td>
 <td><img src="https://github.com/inthavongvls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inthavongvls/hello-world"><b>inthavongvls/hello-world</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">74</td>
-<td><img src="https://github.com/itne04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itne04/OverlayChat_Twitch"><b>itne04/OverlayChat&#95;Twitch</b></a></td>
+<td align="right">71</td>
+<td><img src="https://github.com/itne04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itne04/OverlayChat_Twitch"><b>itne04/OverlayChat&#95;Twitch</b></a><br><sub>A sleek, lightweight, and fully transparent Twitch chat overlay for single-monitor setups. Features custom channel badg…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">72</td>
 <td><img src="https://github.com/JarnGit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JarnGit/jarnyod-portfolio"><b>JarnGit/jarnyod-portfolio</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">73</td>
 <td><img src="https://github.com/JarnKet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JarnKet/odin-project-calculator"><b>JarnKet/odin-project-calculator</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><img src="https://github.com/Jonhny11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jonhny11/Jonhny"><b>Jonhny11/Jonhny</b></a></td>
+<td align="right">74</td>
+<td><img src="https://github.com/Jonhny11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jonhny11/Jonhny"><b>Jonhny11/Jonhny</b></a><br><sub>The first time</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><img src="https://github.com/jvongxay0308.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvongxay0308/telbiz-go"><b>jvongxay0308/telbiz-go</b></a></td>
+<td align="right">75</td>
+<td><img src="https://github.com/jvongxay0308.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvongxay0308/telbiz-go"><b>jvongxay0308/telbiz-go</b></a><br><sub>Telbiz-Go is Golang SDK for Telbiz</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><img src="https://github.com/k4izokage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4izokage/dotfiles"><b>k4izokage/dotfiles</b></a></td>
+<td align="right">76</td>
+<td><img src="https://github.com/k4izokage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4izokage/dotfiles"><b>k4izokage/dotfiles</b></a><br><sub>My personal 🔧.files</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">80</td>
-<td><img src="https://github.com/khamphong58882388.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khamphong58882388/NBB-Token"><b>khamphong58882388/NBB-Token</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">81</td>
+<td align="right">77</td>
 <td><img src="https://github.com/khatthaphone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khatthaphone/Physix"><b>khatthaphone/Physix</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Kicks-Me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kicks-Me/test-movie-db"><b>Kicks-Me/test-movie-db</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">79</td>
 <td><img src="https://github.com/kidtikone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kidtikone/go-starter"><b>kidtikone/go-starter</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">80</td>
 <td><img src="https://github.com/konglaodev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/konglaodev/webbasic"><b>konglaodev/webbasic</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">81</td>
 <td><img src="https://github.com/KT246.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KT246/LaoSA"><b>KT246/LaoSA</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><img src="https://github.com/lanuxos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lanuxos/pythonForBeginnersFromZero"><b>lanuxos/pythonForBeginnersFromZero</b></a></td>
+<td align="right">82</td>
+<td><img src="https://github.com/lanuxos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lanuxos/pythonForBeginnersFromZero"><b>lanuxos/pythonForBeginnersFromZero</b></a><br><sub>Python for beginners from zero</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Laoapp-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laoapp-dev/mydictionary101"><b>Laoapp-dev/mydictionary101</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Lee-L33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lee-L33/lao-ferrari"><b>Lee-L33/lao-ferrari</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">85</td>
 <td><img src="https://github.com/lomondev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lomondev/arnfar-rag"><b>lomondev/arnfar-rag</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/MaiphanBK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaiphanBK/NFT-preview-card-component"><b>MaiphanBK/NFT-preview-card-component</b></a></td>
+<td align="right">86</td>
+<td><img src="https://github.com/MaiphanBK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaiphanBK/NFT-preview-card-component"><b>MaiphanBK/NFT-preview-card-component</b></a><br><sub>this for learning frontend only</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>SCSS</td>
 </tr>
 <tr>
+<td align="right">87</td>
+<td><img src="https://github.com/makerboxlao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/makerboxlao/training_resources"><b>makerboxlao/training&#95;resources</b></a><br><sub>A repository of data, presentations, and materials for the workshops given at the Makerbox Lao</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><img src="https://github.com/Manophab-L.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manophab-L/mahosot_melioidosis_study"><b>Manophab-L/mahosot&#95;melioidosis&#95;study</b></a><br><sub>Melioidosis case series epidemiology</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>R</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/MCOffice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MCOffice/imguimemory"><b>MCOffice/imguimemory</b></a><br><sub>This is my memory proce</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/med1213.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/med1213/python-unittest"><b>med1213/python-unittest</b></a><br><sub>Unit Test, Code coverage in python</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">91</td>
-<td><img src="https://github.com/makerboxlao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/makerboxlao/training_resources"><b>makerboxlao/training&#95;resources</b></a></td>
+<td><img src="https://github.com/miraicodestudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miraicodestudio/miraicodestudio"><b>miraicodestudio/miraicodestudio</b></a><br><sub>Official GitHub profile repository for Mirai Code Studio</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/Manophab-L.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manophab-L/mahosot_melioidosis_study"><b>Manophab-L/mahosot&#95;melioidosis&#95;study</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>R</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/MCOffice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MCOffice/imguimemory"><b>MCOffice/imguimemory</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/med1213.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/med1213/python-unittest"><b>med1213/python-unittest</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/miraicodestudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miraicodestudio/miraicodestudio"><b>miraicodestudio/miraicodestudio</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><img src="https://github.com/Moly121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moly121/Molimilo"><b>Moly121/Molimilo</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/MrV1777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrV1777/flutter_shop_admin_backend"><b>MrV1777/flutter&#95;shop&#95;admin&#95;backend</b></a></td>
+<td align="right">93</td>
+<td><img src="https://github.com/MrV1777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrV1777/flutter_shop_admin_backend"><b>MrV1777/flutter&#95;shop&#95;admin&#95;backend</b></a><br><sub>ihaveGpu shop,admin,backend</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Nanthavath.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nanthavath/covid19_dashboard"><b>Nanthavath/covid19&#95;dashboard</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">95</td>
 <td><img src="https://github.com/nltsoke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nltsoke/billoder"><b>nltsoke/billoder</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">100</td>
-<td><img src="https://github.com/nokieng17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nokieng17/PDO_CRUD"><b>nokieng17/PDO&#95;CRUD</b></a></td>
+<td align="right">96</td>
+<td><img src="https://github.com/nokieng17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nokieng17/PDO_CRUD"><b>nokieng17/PDO&#95;CRUD</b></a><br><sub>this class is sql CRUD function used PDO to connect database and do crud</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/nujsuahawj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nujsuahawj/nujsuahawj"><b>nujsuahawj/nujsuahawj</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/oddycode-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oddycode-x/oddycodex.github.io"><b>oddycode-x/oddycodex.github.io</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/OudonePKL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OudonePKL/Java-HW3"><b>OudonePKL/Java-HW3</b></a><br><sub>My Java and Python projects</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/Ounalom400.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ounalom400/Ounalom400"><b>Ounalom400/Ounalom400</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -731,10 +729,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 59 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 1 stars; 149 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 18 of 112 in round 1.
+- **Location discovery:** term 21 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

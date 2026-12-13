@@ -193,7 +193,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/Snickdx"><img src="https://avatars.githubusercontent.com/u/5845054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snickdx"><b>Nicholas Mendez</b></a><br><sub>&#64;Snickdx</sub></td>
 <td align="right"><b>51</b></td>
-<td align="right">206</td>
+<td align="right">205</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>

@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/livewire-calendar"><b>asantibanez/livewire-calendar</b></a><br><sub>Laravel Livewire component to show Events in a good looking monthly calendar</sub></td>
-<td align="right"><b>967</b></td>
+<td align="right"><b>965</b></td>
 <td align="right">233</td>
 <td>PHP</td>
 </tr>
@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Eddycrack864.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eddycrack864/UVR5-UI"><b>Eddycrack864/UVR5-UI</b></a><br><sub>Ultimate Vocal Remover 5 with Gradio UI. Separate an audio file into various stems, using multiple models</sub></td>
-<td align="right"><b>842</b></td>
+<td align="right"><b>843</b></td>
 <td align="right">76</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
-- 145 multi-repository owners are queued for expansion.
+- 140 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

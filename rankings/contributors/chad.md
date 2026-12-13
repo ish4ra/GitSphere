@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **93** | 24 Nov 2026 | <a href="../../data/contributors/TD.json">JSON</a> |
+| 🟡 Provisional | **93** | 26 Nov 2026 | <a href="../../data/contributors/TD.json">JSON</a> |
 
 </div>
 
@@ -44,8 +44,8 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/Sanusihassan"><img src="https://avatars.githubusercontent.com/u/60857931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanusihassan"><b>Sanusi Hassan</b></a><br><sub>&#64;Sanusihassan · 6 followers</sub></td>
-<td align="right"><b>398</b></td>
-<td align="right">398</td>
+<td align="right"><b>356</b></td>
+<td align="right">356</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -107,8 +107,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helionux"><b>Deoule-Allah Madjitoloum Heliodore</b></a><br><sub>&#64;Helionux · 218 followers</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">139</td>
+<td align="right"><b>181</b></td>
+<td align="right">152</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -160,15 +160,6 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Djerade"><img src="https://avatars.githubusercontent.com/u/70259653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djerade"><b>Djeradé Golbé Parfait</b></a><br><sub>&#64;Djerade · 8 followers</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">106</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/abelmohsinmahamat-crypto"><img src="https://avatars.githubusercontent.com/u/266070729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abelmohsinmahamat-crypto"><b>ABDELMOHSIN MAHAMAT</b></a><br><sub>&#64;abelmohsinmahamat-crypto · 1 followers</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">63</td>
@@ -177,12 +168,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/BenjosMB235"><img src="https://avatars.githubusercontent.com/u/166937143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenjosMB235"><b>MBAIRAM BENJAMIN BEASSOUM</b></a><br><sub>&#64;BenjosMB235 · 4 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">79</td>
 <td align="right">4</td>
 <td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/Djerade"><img src="https://avatars.githubusercontent.com/u/70259653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djerade"><b>Djeradé Golbé Parfait</b></a><br><sub>&#64;Djerade · 8 followers</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">74</td>
+<td align="right">4</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -493,6 +493,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/malachieborohoul"><img src="https://avatars.githubusercontent.com/u/80067657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malachieborohoul"><b>BOROHOUL Soguelni Malachie</b></a><br><sub>&#64;malachieborohoul · 14 followers</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">12</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/Yamingue"><img src="https://avatars.githubusercontent.com/u/32344953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yamingue"><b>Yamingue</b></a><br><sub>&#64;Yamingue · 11 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">13</td>
@@ -501,7 +510,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/mahamataliabdramanesergouno-art"><img src="https://avatars.githubusercontent.com/u/284997150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahamataliabdramanesergouno-art"><b>Mahamat Sergouno</b></a><br><sub>&#64;mahamataliabdramanesergouno-art · 0 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
@@ -510,7 +519,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Badr3dobgu3"><img src="https://avatars.githubusercontent.com/u/145296268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Badr3dobgu3"><b>Badré</b></a><br><sub>&#64;Badr3dobgu3 · 0 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">10</td>
@@ -519,20 +528,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/TenoAbba"><img src="https://avatars.githubusercontent.com/u/39222870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TenoAbba"><b>turki abba</b></a><br><sub>&#64;TenoAbba · 0 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">10</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/malachieborohoul"><img src="https://avatars.githubusercontent.com/u/80067657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malachieborohoul"><b>BOROHOUL Soguelni Malachie</b></a><br><sub>&#64;malachieborohoul · 14 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">8</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

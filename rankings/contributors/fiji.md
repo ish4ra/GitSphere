@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **117** | 24 Nov 2026 | <a href="../../data/contributors/FJ.json">JSON</a> |
+| 🟡 Provisional | **117** | 25 Nov 2026 | <a href="../../data/contributors/FJ.json">JSON</a> |
 
 </div>
 
@@ -134,7 +134,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/rudrprasad05"><img src="https://avatars.githubusercontent.com/u/84302015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rudrprasad05"><b>Rudr Prasad</b></a><br><sub>&#64;rudrprasad05 · 23 followers</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>168</b></td>
 <td align="right">149</td>
 <td align="right">7</td>
 <td align="right">0</td>
@@ -637,15 +637,6 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/swiftlc"><img src="https://avatars.githubusercontent.com/u/27080019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swiftlc"><b>swiftlc</b></a><br><sub>&#64;swiftlc · 3 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/KUKHUA"><img src="https://avatars.githubusercontent.com/u/118825279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KUKHUA"><b>KUKHUA</b></a><br><sub>&#64;KUKHUA · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
@@ -654,8 +645,17 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/salamiGeek"><img src="https://avatars.githubusercontent.com/u/50391336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salamiGeek"><b>Yarnell Tao</b></a><br><sub>&#64;salamiGeek · 8 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/swiftlc"><img src="https://avatars.githubusercontent.com/u/27080019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swiftlc"><b>swiftlc</b></a><br><sub>&#64;swiftlc · 3 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td align="right">1</td>

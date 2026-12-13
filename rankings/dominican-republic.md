@@ -576,150 +576,150 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/rmariuzzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmariuzzo/laravel-localization-loader"><b>rmariuzzo/laravel-localization-loader</b></a><br><sub>Laravel Localization loader for webpack. Convert Laravel Translation strings to JavaScript Objects.</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">6</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/ricardo-rod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricardo-rod/sdd-engram-plugin"><b>ricardo-rod/sdd-engram-plugin</b></a><br><sub>Interactive SDD model selection and profile management for opencode</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
+<td><img src="https://github.com/piXelicidio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piXelicidio/pxMaxScript"><b>piXelicidio/pxMaxScript</b></a><br><sub>Time-Saving MaxScript Tools and Tricks - From my personal workflow jungle</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">12</td>
+<td>MAXScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/avbdr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avbdr/php-bootstrap-form"><b>avbdr/php-bootstrap-form</b></a><br><sub>Continuation of php-form-builder-class (PFBC) development as a fork. Docs (http://smarttechdo.com/~avb/pfbc/)</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">34</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/itsalb3rt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsalb3rt/savycart-app"><b>itsalb3rt/savycart-app</b></a><br><sub>Track personal purchases, No more paper and pencil to go to the supermarket 🏬</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">14</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/DannyFeliz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DannyFeliz/Datos-Rep-Dom"><b>DannyFeliz/Datos-Rep-Dom</b></a><br><sub>Provincias, Municipios y Sectores de República Dominicana en formato JSON y SQL</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/GlitchyPSIX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GlitchyPSIX/VEGASRPC"><b>GlitchyPSIX/VEGASRPC</b></a><br><sub>Discord Rich Presence for VEGAS Pro</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/robertlluberes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlluberes/SisVentas"><b>robertlluberes/SisVentas</b></a><br><sub>Learning project: C# Windows Forms sales and inventory system using layered architecture, ADO.NET and SQL Server.</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">27</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/edgarnadal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edgarnadal/vue-tidyroutes"><b>edgarnadal/vue-tidyroutes</b></a><br><sub>Tidy routes definitions across your entire project</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/eduardoejp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eduardoejp/clj-orient"><b>eduardoejp/clj-orient</b></a><br><sub>Wrapper for the OrientDB Native APIs. It supports version 1.1 of the APIs.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">14</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/xenomuta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenomuta/caraweb"><b>xenomuta/caraweb</b></a><br><sub>Face Detection With HTML5&#39;s WebSockets, WebRTC&#39;s getUserMedia() and OpenCV on Node.js</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/wm3ndez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wm3ndez/realestate"><b>wm3ndez/realestate</b></a><br><sub>Very basic realestate app, built on Django</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">22</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/jesusantguerrero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesusantguerrero/sunday"><b>jesusantguerrero/sunday</b></a><br><sub>monday clone with laravel 8, jetstream, inertia and vue</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">16</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/jctaveras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jctaveras/heroku-deploy"><b>jctaveras/heroku-deploy</b></a><br><sub>A simple action to build, push and deploy your dockerized app to your Heroku Application</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">38</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/LeomarisReyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeomarisReyes/FoodAppSample"><b>LeomarisReyes/FoodAppSample</b></a></td>
 <td align="right"><b>41</b></td>
 <td align="right">18</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/xvicmanx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xvicmanx/react-crud-table"><b>xvicmanx/react-crud-table</b></a><br><sub>A table that includes all the CRUD operations.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">18</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/adonyssantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adonyssantos/dotsync"><b>adonyssantos/dotsync</b></a><br><sub>⚙️ Sync your git &amp; shell dotfiles across machines with a Git repo + symlinks. Zero dependencies.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">39</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Gperez88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gperez88/CalculatorInputView"><b>Gperez88/CalculatorInputView</b></a><br><sub>With Calculator InputView you can add functionality of calculation in an EditText.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">14</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/nminaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nminaya/grammar-nazi-bot"><b>nminaya/grammar-nazi-bot</b></a><br><sub>Bot that corrects spelling mistakes.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">12</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/je7remy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/je7remy/linuxknowledge"><b>je7remy/linuxknowledge</b></a><br><sub>Este repositorio es un recurso completo para aprender sobre Linux, Bash scripting y ciberseguridad. Incluye guías práct…</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/danipv54.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danipv54/HTML-Dominicana"><b>danipv54/HTML-Dominicana</b></a><br><sub>Aprender html desde cero</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">1</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/RaptorX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaptorX/SQLite"><b>RaptorX/SQLite</b></a><br><sub>SQLite wrapper library for Autohotkey v2</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">6</td>
-<td>AutoHotkey</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/jalvarezz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jalvarezz/BackendArquitecture"><b>jalvarezz/BackendArquitecture</b></a></td>
-<td align="right"><b>30</b></td>
-<td align="right">12</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 30 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 32 stars; 150 attributed candidates are tracked.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

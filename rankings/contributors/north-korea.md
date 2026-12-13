@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **80** | 24 Nov 2026 | <a href="../../data/contributors/KP.json">JSON</a> |
+| 🟡 Provisional | **80** | 26 Nov 2026 | <a href="../../data/contributors/KP.json">JSON</a> |
 
 </div>
 
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/dl4194"><img src="https://avatars.githubusercontent.com/u/144667823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dl4194"><b>dl4194</b></a><br><sub>&#64;dl4194 · 1 followers</sub></td>
+<td><a href="https://github.com/dl4194"><img src="https://avatars.githubusercontent.com/u/144667823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dl4194"><b>dl4194</b></a><br><sub>&#64;dl4194 · 2 followers</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">113</td>
 <td align="right">0</td>
@@ -224,7 +224,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Radless0"><img src="https://avatars.githubusercontent.com/u/54997703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Radless0"><b>Radless0</b></a><br><sub>&#64;Radless0 · 0 followers</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>55</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -475,7 +475,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/panchenko-maxim"><img src="https://avatars.githubusercontent.com/u/60844142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panchenko-maxim"><b>Max Pnch</b></a><br><sub>&#64;panchenko-maxim · 140 followers</sub></td>
+<td><a href="https://github.com/panchenko-maxim"><img src="https://avatars.githubusercontent.com/u/60844142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panchenko-maxim"><b>Max Pnch</b></a><br><sub>&#64;panchenko-maxim · 150 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">12</td>
 <td align="right">0</td>
@@ -593,11 +593,11 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/manlycracker65"><img src="https://avatars.githubusercontent.com/u/103338779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manlycracker65"><b>manlycracker65</b></a><br><sub>&#64;manlycracker65 · 11 followers</sub></td>
-<td align="right"><b>4</b></td>
+<td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -750,10 +750,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 443 discovered developers (287 awaiting measurement).
+- **Measured:** 156 of 446 discovered developers (290 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 18 of 130 in round 1.
+- **Location discovery:** term 21 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

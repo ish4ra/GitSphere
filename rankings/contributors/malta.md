@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **114** | 24 Nov 2026 | <a href="../../data/contributors/MT.json">JSON</a> |
+| 🟡 Provisional | **114** | 26 Nov 2026 | <a href="../../data/contributors/MT.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar · 4,116 followers</sub></td>
+<td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar · 4,118 followers</sub></td>
 <td align="right"><b>3,977</b></td>
 <td align="right">2,662</td>
 <td align="right">677</td>
@@ -88,21 +88,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/mbj"><img src="https://avatars.githubusercontent.com/u/117966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbj"><b>Markus Schirp</b></a><br><sub>&#64;mbj · 296 followers</sub></td>
-<td align="right"><b>1,549</b></td>
-<td align="right">1,148</td>
-<td align="right">315</td>
-<td align="right">81</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/TimidRobot"><img src="https://avatars.githubusercontent.com/u/691322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TimidRobot"><b>Timid Robot Zehta</b></a><br><sub>&#64;TimidRobot · 235 followers</sub></td>
 <td align="right"><b>1,396</b></td>
 <td align="right">989</td>
 <td align="right">228</td>
 <td align="right">138</td>
 <td align="right">37</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/mbj"><img src="https://avatars.githubusercontent.com/u/117966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbj"><b>Markus Schirp</b></a><br><sub>&#64;mbj · 296 followers</sub></td>
+<td align="right"><b>1,267</b></td>
+<td align="right">910</td>
+<td align="right">271</td>
+<td align="right">81</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -125,8 +125,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Angel-cuba"><img src="https://avatars.githubusercontent.com/u/69958243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angel-cuba"><b>Angel Luis Araoz Morales</b></a><br><sub>&#64;Angel-cuba · 1 followers</sub></td>
-<td align="right"><b>597</b></td>
-<td align="right">569</td>
+<td align="right"><b>624</b></td>
+<td align="right">595</td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -224,7 +224,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/cybernerdie"><img src="https://avatars.githubusercontent.com/u/52431939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybernerdie"><b>Joshua Paul</b></a><br><sub>&#64;cybernerdie · 100 followers</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">230</td>
 <td align="right">4</td>
 <td align="right">0</td>
@@ -1056,7 +1056,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 586 discovered developers (422 awaiting measurement).
+- **Measured:** 164 of 780 discovered developers (616 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 104 in round 1.

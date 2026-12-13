@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **158** | 24 Nov 2026 | <a href="../../data/contributors/HK.json">JSON</a> |
+| 🟡 Provisional | **158** | 25 Nov 2026 | <a href="../../data/contributors/HK.json">JSON</a> |
 
 </div>
 
@@ -322,7 +322,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann · 9,826 followers</sub></td>
+<td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann · 9,855 followers</sub></td>
 <td align="right"><b>1,219</b></td>
 <td align="right">1,122</td>
 <td align="right">42</td>
@@ -673,7 +673,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/logere"><img src="https://avatars.githubusercontent.com/u/42234146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/logere"><b>log{e}</b></a><br><sub>&#64;logere · 102 followers</sub></td>
+<td><a href="https://github.com/logere"><img src="https://avatars.githubusercontent.com/u/42234146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/logere"><b>log{e}</b></a><br><sub>&#64;logere · 101 followers</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">289</td>
 <td align="right">12</td>
@@ -1097,7 +1097,7 @@
 <tr>
 <td align="right">120</td>
 <td><a href="https://github.com/ScriptIdiot"><img src="https://avatars.githubusercontent.com/u/21979646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScriptIdiot"><b>James Y</b></a><br><sub>&#64;ScriptIdiot · 228 followers</sub></td>
-<td align="right"><b>50</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1213,7 +1213,7 @@
 </tr>
 <tr>
 <td align="right">133</td>
-<td><a href="https://github.com/juyongjiang"><img src="https://avatars.githubusercontent.com/u/50765248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juyongjiang"><b>John</b></a><br><sub>&#64;juyongjiang · 218 followers</sub></td>
+<td><a href="https://github.com/juyongjiang"><img src="https://avatars.githubusercontent.com/u/50765248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juyongjiang"><b>John</b></a><br><sub>&#64;juyongjiang · 228 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">21</td>
 <td align="right">0</td>
@@ -1452,7 +1452,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 172 of 1,346 discovered developers (1,174 awaiting measurement).
+- **Measured:** 172 of 1,357 discovered developers (1,185 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

@@ -94,22 +94,22 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/QaidVoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough"><b>QaidVoid/Complete-Single-GPU-Passthrough</b></a><br><sub>Single GPU VFIO Passthrough Guide</sub></td>
-<td align="right"><b>1,140</b></td>
+<td align="right"><b>1,141</b></td>
 <td align="right">52</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Prajwal100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10"><b>Prajwal100/Complete-Ecommerce-in-laravel-10</b></a><br><sub>Complete E-commerce Website in Laravel 10 - Full-featured eCommerce solution with modern UI, admin panel, PayPal integr…</sub></td>
-<td align="right"><b>1,023</b></td>
-<td align="right">561</td>
+<td align="right"><b>1,024</b></td>
+<td align="right">562</td>
 <td>Blade</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ghimiresunil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghimiresunil/Top-AI-Tools"><b>ghimiresunil/Top-AI-Tools</b></a><br><sub>Curated list of AI Tools</sub></td>
-<td align="right"><b>962</b></td>
-<td align="right">770</td>
+<td align="right"><b>963</b></td>
+<td align="right">777</td>
 <td>—</td>
 </tr>
 <tr>
@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ghimiresunil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing"><b>ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing</b></a><br><sub>LLM-PowerHouse: Unleash LLMs&#39; potential through curated tutorials, best practices, and ready-to-use code for custom tra…</sub></td>
-<td align="right"><b>735</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">126</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 155 stars; 150 attributed candidates are tracked.
-- 144 multi-repository owners are queued for expansion.
+- 139 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

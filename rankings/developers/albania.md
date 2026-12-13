@@ -80,15 +80,15 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Sk1ttlezWasH3re"><img src="https://avatars.githubusercontent.com/u/220615358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sk1ttlezWasH3re"><b>ʚɞ . skittles / miso / tears 🐇</b></a><br><sub>&#64;Sk1ttlezWasH3re</sub></td>
-<td align="right"><b>232</b></td>
+<td align="right"><b>240</b></td>
 <td align="right">1</td>
 <td><sub>ˏˋ°•&#42;⁀➷ &#91; Safe serv ; docks , DW or roblox area…</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/DenDev712"><img src="https://avatars.githubusercontent.com/u/114522869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DenDev712"><b>Denis Papara</b></a><br><sub>&#64;DenDev712</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">9</td>
+<td align="right"><b>225</b></td>
+<td align="right">11</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>

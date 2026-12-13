@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **19** | 13 Dec 2026 | <a href="../data/MP.json">JSON</a> |
 
-> **Not yet re-verified.** 14 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -60,21 +60,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/ellieroark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellieroark/StopoverHabitatMonitoring"><b>ellieroark/StopoverHabitatMonitoring</b></a></td>
+<td><img src="https://github.com/ellieroark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellieroark/StopoverHabitatMonitoring"><b>ellieroark/StopoverHabitatMonitoring</b></a><br><sub>This is the repository for all ARU vs Point Count analyses for the Point Abbaye project. &quot;StopoverHabitatMonitoring.R&quot;…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/dipsmhsacc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dipsmhsacc/ldstr"><b>dipsmhsacc/ldstr</b></a></td>
+<td><img src="https://github.com/dipsmhsacc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dipsmhsacc/ldstr"><b>dipsmhsacc/ldstr</b></a><br><sub>A little introduction</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/wgaul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wgaul/R_Crash_Course"><b>wgaul/R&#95;Crash&#95;Course</b></a></td>
+<td><img src="https://github.com/wgaul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wgaul/R_Crash_Course"><b>wgaul/R&#95;Crash&#95;Course</b></a><br><sub>Materials for an introductory workshop about data handling in R.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -165,9 +165,9 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 19 attributed candidates are tracked.
-- 14 entries were carried over from the previous dataset and are pending revalidation.
+- 11 entries were carried over from the previous dataset and are pending revalidation.
 - 19 multi-repository owners are queued for expansion.
-- **Location discovery:** term 24 of 26 in round 1.
+- **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

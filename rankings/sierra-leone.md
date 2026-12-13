@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/SL.json">JSON</a> |
 
-> **Not yet re-verified.** 40 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -452,7 +450,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/skulup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skulup/erlwater"><b>skulup/erlwater</b></a></td>
+<td><img src="https://github.com/skulup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skulup/erlwater"><b>skulup/erlwater</b></a><br><sub>A super useful Erlang utilities all in one library.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Erlang</td>
@@ -473,7 +471,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/joshuacharley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joshuacharley/netflix-clone"><b>joshuacharley/netflix-clone</b></a></td>
+<td><img src="https://github.com/joshuacharley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joshuacharley/netflix-clone"><b>joshuacharley/netflix-clone</b></a><br><sub>In this Netflix React Clone, user is presented with the Netflix experience. Sign up, browse, and watch your favorite sh…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
@@ -487,14 +485,14 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/LinuxFofinspiron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LinuxFofinspiron/SierraLeoneHackathon2019"><b>LinuxFofinspiron/SierraLeoneHackathon2019</b></a></td>
+<td><img src="https://github.com/LinuxFofinspiron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LinuxFofinspiron/SierraLeoneHackathon2019"><b>LinuxFofinspiron/SierraLeoneHackathon2019</b></a><br><sub>This contains solution to the Sierra Leone Hackathon entry problem set for the 2019 session.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/Lizkemi-capital-firm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lizkemi-capital-firm/lizkemi-capital-firm.github.io"><b>Lizkemi-capital-firm/lizkemi-capital-firm.github.io</b></a></td>
+<td><img src="https://github.com/Lizkemi-capital-firm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lizkemi-capital-firm/lizkemi-capital-firm.github.io"><b>Lizkemi-capital-firm/lizkemi-capital-firm.github.io</b></a><br><sub>Initial commit</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
@@ -508,14 +506,14 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/timzaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timzaz/interop"><b>timzaz/interop</b></a></td>
+<td><img src="https://github.com/timzaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timzaz/interop"><b>timzaz/interop</b></a><br><sub>PubSub application for python asyncio using RabbitMQ.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/Wisdom-Kayode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wisdom-Kayode/School-Website"><b>Wisdom-Kayode/School-Website</b></a></td>
+<td><img src="https://github.com/Wisdom-Kayode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wisdom-Kayode/School-Website"><b>Wisdom-Kayode/School-Website</b></a><br><sub>just playing around</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
@@ -529,199 +527,199 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/ZenoPrime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZenoPrime/cf-springboard"><b>ZenoPrime/cf-springboard</b></a></td>
+<td><img src="https://github.com/ZenoPrime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZenoPrime/cf-springboard"><b>ZenoPrime/cf-springboard</b></a><br><sub>Springboard - Your Launchpad for Digital Innovation</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/034009589ARUNA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/034009589ARUNA/national-digital-vault"><b>034009589ARUNA/national-digital-vault</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/abdulkargbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdulkargbo/Telecom-management-system-"><b>abdulkargbo/Telecom-management-system-</b></a></td>
+<td><img src="https://github.com/abdulkargbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdulkargbo/Telecom-management-system-"><b>abdulkargbo/Telecom-management-system-</b></a><br><sub>Telecom Network Management System is a C++ application that helps telecom staff manage subscribers , process calls, rec…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Abrahambobson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abrahambobson/Hospita-Management-System-1"><b>Abrahambobson/Hospita-Management-System-1</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Agnesgbla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Agnesgbla/FMSL"><b>Agnesgbla/FMSL</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/alfredsimeon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alfredsimeon/OmegaRed"><b>alfredsimeon/OmegaRed</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><img src="https://github.com/alimamydadoss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alimamydadoss/alimamydadoss"><b>alimamydadoss/alimamydadoss</b></a></td>
+<td align="right">78</td>
+<td><img src="https://github.com/alimamydadoss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alimamydadoss/alimamydadoss"><b>alimamydadoss/alimamydadoss</b></a><br><sub>Bookmark this page to keep my project alive</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/AlphaDumbuya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlphaDumbuya/hamburger-menu"><b>AlphaDumbuya/hamburger-menu</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
-<td><img src="https://github.com/alvinkgbateh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvinkgbateh/Quantum-Trade_EA_MT4"><b>alvinkgbateh/Quantum-Trade&#95;EA&#95;MT4</b></a></td>
+<td align="right">80</td>
+<td><img src="https://github.com/alvinkgbateh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvinkgbateh/Quantum-Trade_EA_MT4"><b>alvinkgbateh/Quantum-Trade&#95;EA&#95;MT4</b></a><br><sub>AI Forex Tool to Analyze takes Trades.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
-<td><img src="https://github.com/AMARASAFFA001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AMARASAFFA001/-Coffee--menu-project"><b>AMARASAFFA001/-Coffee--menu-project</b></a></td>
+<td align="right">81</td>
+<td><img src="https://github.com/AMARASAFFA001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AMARASAFFA001/-Coffee--menu-project"><b>AMARASAFFA001/-Coffee--menu-project</b></a><br><sub>My second Website - cofee menu using HTML only</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Appleadstec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Appleadstec/remember-us-and-we-would-remember-you-too"><b>Appleadstec/remember-us-and-we-would-remember-you-too</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><img src="https://github.com/AUGUSTA-FinTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AUGUSTA-FinTech/docs"><b>AUGUSTA-FinTech/docs</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/awbah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awbah/awb-my-appp"><b>awbah/awb-my-appp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/BabsJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BabsJ/StarFi-Hotspot-Portal"><b>BabsJ/StarFi-Hotspot-Portal</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><img src="https://github.com/BarrieLAJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BarrieLAJ/xandeum-pnode-analytics"><b>BarrieLAJ/xandeum-pnode-analytics</b></a></td>
+<td align="right">86</td>
+<td><img src="https://github.com/BarrieLAJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BarrieLAJ/xandeum-pnode-analytics"><b>BarrieLAJ/xandeum-pnode-analytics</b></a><br><sub>A dashboard for the Xandeum pNodes</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/bbindi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbindi/Tsk.R-Procrastinateless"><b>bbindi/Tsk.R-Procrastinateless</b></a></td>
+<td align="right">87</td>
+<td><img src="https://github.com/bbindi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbindi/Tsk.R-Procrastinateless"><b>bbindi/Tsk.R-Procrastinateless</b></a><br><sub>Tsk.R (short for Task Reminder) is a high-impact, unhinged productivity companion for Android, designed to eliminate pr…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/bmaellet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bmaellet/zero_day"><b>bmaellet/zero&#95;day</b></a></td>
+<td align="right">88</td>
+<td><img src="https://github.com/bmaellet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bmaellet/zero_day"><b>bmaellet/zero&#95;day</b></a><br><sub>This is my first repository as a full-stack engineer</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/bytebridgesalone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytebridgesalone/Practice_projects"><b>bytebridgesalone/Practice&#95;projects</b></a></td>
+<td align="right">89</td>
+<td><img src="https://github.com/bytebridgesalone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytebridgesalone/Practice_projects"><b>bytebridgesalone/Practice&#95;projects</b></a><br><sub>ByteBridge Salone Projects</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><img src="https://github.com/CDatacentric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CDatacentric/healthcare-analytics-dashboard-powerbi"><b>CDatacentric/healthcare-analytics-dashboard-powerbi</b></a></td>
+<td align="right">90</td>
+<td><img src="https://github.com/CDatacentric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CDatacentric/healthcare-analytics-dashboard-powerbi"><b>CDatacentric/healthcare-analytics-dashboard-powerbi</b></a><br><sub>Executive Healthcare Analytics Dashboard built in Power BI featuring Power Query, DAX, Star Schema modeling, explorator…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/cdawsonhall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cdawsonhall/charitywater"><b>cdawsonhall/charitywater</b></a></td>
+<td align="right">91</td>
+<td><img src="https://github.com/cdawsonhall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cdawsonhall/charitywater"><b>cdawsonhall/charitywater</b></a><br><sub>Landing Page for upcoming charity:water campaign</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><img src="https://github.com/chillidon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chillidon/Sierra-sound"><b>chillidon/Sierra-sound</b></a></td>
+<td align="right">92</td>
+<td><img src="https://github.com/chillidon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chillidon/Sierra-sound"><b>chillidon/Sierra-sound</b></a><br><sub>A music website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/CodeMateAfrica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeMateAfrica/learn-ai-tools.ai"><b>CodeMateAfrica/learn-ai-tools.ai</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/coderPseudoCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderPseudoCode/TextToWav"><b>coderPseudoCode/TextToWav</b></a></td>
+<td align="right">94</td>
+<td><img src="https://github.com/coderPseudoCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderPseudoCode/TextToWav"><b>coderPseudoCode/TextToWav</b></a><br><sub>The program converts text read from either a text file, richtext document or a pdf into an audio file that is supported…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/cyb3rwize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyb3rwize/cyb3rwize"><b>cyb3rwize/cyb3rwize</b></a></td>
+<td align="right">95</td>
+<td><img src="https://github.com/cyb3rwize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyb3rwize/cyb3rwize"><b>cyb3rwize/cyb3rwize</b></a><br><sub>My GitHub Profile</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Daniel32-spec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Daniel32-spec/Njala-Grade-point-predicator"><b>Daniel32-spec/Njala-Grade-point-predicator</b></a></td>
+<td align="right">96</td>
+<td><img src="https://github.com/Daniel32-spec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Daniel32-spec/Njala-Grade-point-predicator"><b>Daniel32-spec/Njala-Grade-point-predicator</b></a><br><sub>Njala Grade point predicator</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/David-coder001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/David-coder001/flyer"><b>David-coder001/flyer</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Dennis2340.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dennis2340/Medify"><b>Dennis2340/Medify</b></a></td>
+<td align="right">98</td>
+<td><img src="https://github.com/Dennis2340.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dennis2340/Medify"><b>Dennis2340/Medify</b></a><br><sub>This app tends to do drug verification ,managing, monitoring user health</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Dev-Ahmad001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dev-Ahmad001/Dev-Ahmad001"><b>Dev-Ahmad001/Dev-Ahmad001</b></a></td>
+<td align="right">99</td>
+<td><img src="https://github.com/Dev-Ahmad001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dev-Ahmad001/Dev-Ahmad001"><b>Dev-Ahmad001/Dev-Ahmad001</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/EcoTraces.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EcoTraces/EcoTrace-Intelligent-Electronic-Waste-Recovery-and-Circular-Economy-Management-System"><b>EcoTraces/EcoTrace-Intelligent-Electronic-Waste-Recovery-and-Circular-Economy-Management-System</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>TeX</td>
 </tr>
 </tbody>
 </table>
@@ -731,8 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 40 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 1 stars; 148 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 15 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

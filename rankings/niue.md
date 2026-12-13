@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **10** | 13 Dec 2026 | <a href="../data/NU.json">JSON</a> |
 
-> **Not yet re-verified.** 7 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 6 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -46,7 +46,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/Fusion-Perception-Group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fusion-Perception-Group/AeroPointer"><b>Fusion-Perception-Group/AeroPointer</b></a></td>
+<td><img src="https://github.com/Fusion-Perception-Group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fusion-Perception-Group/AeroPointer"><b>Fusion-Perception-Group/AeroPointer</b></a><br><sub>Near field unmanned aerial vehicle interaction system powered by PX4</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -102,7 +102,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 10 attributed candidates are tracked.
-- 7 entries were carried over from the previous dataset and are pending revalidation.
+- 6 entries were carried over from the previous dataset and are pending revalidation.
 - 10 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 10 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

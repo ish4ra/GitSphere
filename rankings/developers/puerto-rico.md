@@ -101,7 +101,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/FrenzyExists"><img src="https://avatars.githubusercontent.com/u/47986470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrenzyExists"><b>Detective Pikachu</b></a><br><sub>&#64;FrenzyExists</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">115</td>
 <td><sub>Aguadilla, Puerto Rico</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/Wolfkid200444"><img src="https://avatars.githubusercontent.com/u/32025746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wolfkid200444"><b>Wolfie</b></a><br><sub>&#64;Wolfkid200444</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">159</td>
+<td align="right">162</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>

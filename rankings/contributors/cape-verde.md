@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **126** | 24 Nov 2026 | <a href="../../data/contributors/CV.json">JSON</a> |
+| 🟡 Provisional | **126** | 26 Nov 2026 | <a href="../../data/contributors/CV.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>25 Nov 2025</b> to <b>25 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,9 +26,9 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Gonzih"><img src="https://avatars.githubusercontent.com/u/266275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gonzih"><b>Maksim Soltan</b></a><br><sub>&#64;Gonzih · 210 followers</sub></td>
-<td align="right"><b>3,280</b></td>
-<td align="right">2,336</td>
-<td align="right">816</td>
+<td align="right"><b>3,287</b></td>
+<td align="right">2,344</td>
+<td align="right">815</td>
 <td align="right">6</td>
 <td align="right">71</td>
 </tr>
@@ -71,8 +71,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Coyas"><img src="https://avatars.githubusercontent.com/u/8118827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coyas"><b>Ailton Duarte</b></a><br><sub>&#64;Coyas · 12 followers</sub></td>
-<td align="right"><b>505</b></td>
-<td align="right">491</td>
+<td align="right"><b>521</b></td>
+<td align="right">507</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -394,15 +394,6 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/wladitavar"><img src="https://avatars.githubusercontent.com/u/2279836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wladitavar"><b>Wladimir Tavares</b></a><br><sub>&#64;wladitavar · 2 followers</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">20</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/DarkFZ"><img src="https://avatars.githubusercontent.com/u/167908498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarkFZ"><b>DarkFZ</b></a><br><sub>&#64;DarkFZ · 4 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">42</td>
@@ -411,13 +402,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Mohamed-Sll"><img src="https://avatars.githubusercontent.com/u/253965853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-Sll"><b>Mohamed sillah</b></a><br><sub>&#64;Mohamed-Sll · 12 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">39</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/wladitavar"><img src="https://avatars.githubusercontent.com/u/2279836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wladitavar"><b>Wladimir Tavares</b></a><br><sub>&#64;wladitavar · 2 followers</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">45</td>

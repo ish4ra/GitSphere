@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/xikipedia"><b>rebane2001/xikipedia</b></a><br><sub>Wikipedia as a social media feed</sub></td>
-<td align="right"><b>1,146</b></td>
+<td align="right"><b>1,147</b></td>
 <td align="right">77</td>
 <td>HTML</td>
 </tr>
@@ -353,7 +353,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/x86CSS"><b>rebane2001/x86CSS</b></a><br><sub>x86CSS is a working CSS-only x86 CPU/emulator/computer. No JavaScript required.</sub></td>
-<td align="right"><b>943</b></td>
+<td align="right"><b>944</b></td>
 <td align="right">24</td>
 <td>HTML</td>
 </tr>
@@ -402,8 +402,8 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/nordic-institute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nordic-institute/X-Road"><b>nordic-institute/X-Road</b></a><br><sub>Source code of the X-Road® data exchange layer software</sub></td>
-<td align="right"><b>883</b></td>
-<td align="right">278</td>
+<td align="right"><b>885</b></td>
+<td align="right">279</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -416,7 +416,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/srcnalt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srcnalt/OpenAI-Unity"><b>srcnalt/OpenAI-Unity</b></a><br><sub>An unofficial OpenAI Unity Package that aims to help you use OpenAI API directly in Unity Game engine.</sub></td>
-<td align="right"><b>843</b></td>
+<td align="right"><b>844</b></td>
 <td align="right">169</td>
 <td>C#</td>
 </tr>
@@ -675,8 +675,8 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/matterport-dl"><b>rebane2001/matterport-dl</b></a><br><sub>A downloader for matterport virtual tours</sub></td>
-<td align="right"><b>528</b></td>
-<td align="right">147</td>
+<td align="right"><b>529</b></td>
+<td align="right">148</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 487 stars; 150 attributed candidates are tracked.
-- 133 multi-repository owners are queued for expansion.
+- 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

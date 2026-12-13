@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **139** | 24 Nov 2026 | <a href="../../data/contributors/AM.json">JSON</a> |
+| 🟡 Provisional | **139** | 26 Nov 2026 | <a href="../../data/contributors/AM.json">JSON</a> |
 
 </div>
 
@@ -53,29 +53,29 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/i582"><img src="https://avatars.githubusercontent.com/u/51853996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i582"><b>Petr Makhnev</b></a><br><sub>&#64;i582 · 205 followers</sub></td>
-<td align="right"><b>4,530</b></td>
-<td align="right">3,193</td>
-<td align="right">441</td>
-<td align="right">424</td>
-<td align="right">451</td>
+<td align="right"><b>4,363</b></td>
+<td align="right">3,039</td>
+<td align="right">436</td>
+<td align="right">417</td>
+<td align="right">450</td>
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/norayr"><img src="https://avatars.githubusercontent.com/u/11881650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/norayr"><b>Norayr Chilingarian</b></a><br><sub>&#64;norayr · 235 followers</sub></td>
+<td align="right"><b>3,508</b></td>
+<td align="right">3,458</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/0xF6"><img src="https://avatars.githubusercontent.com/u/13326808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xF6"><b>Yuuki Wesp</b></a><br><sub>&#64;0xF6 · 170 followers</sub></td>
 <td align="right"><b>3,490</b></td>
 <td align="right">3,397</td>
 <td align="right">20</td>
 <td align="right">6</td>
 <td align="right">64</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/norayr"><img src="https://avatars.githubusercontent.com/u/11881650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/norayr"><b>Norayr Chilingarian</b></a><br><sub>&#64;norayr · 235 followers</sub></td>
-<td align="right"><b>3,228</b></td>
-<td align="right">3,179</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -107,9 +107,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/igrishaev"><img src="https://avatars.githubusercontent.com/u/1059232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igrishaev"><b>Ivan Grishaev</b></a><br><sub>&#64;igrishaev · 254 followers</sub></td>
-<td align="right"><b>1,220</b></td>
-<td align="right">1,120</td>
-<td align="right">91</td>
+<td align="right"><b>1,251</b></td>
+<td align="right">1,155</td>
+<td align="right">88</td>
 <td align="right">1</td>
 <td align="right">1</td>
 </tr>
@@ -188,11 +188,11 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Kaaveh"><img src="https://avatars.githubusercontent.com/u/39463024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaaveh"><b>Kaaveh Mohamedi</b></a><br><sub>&#64;Kaaveh · 248 followers</sub></td>
-<td align="right"><b>700</b></td>
-<td align="right">442</td>
-<td align="right">165</td>
+<td align="right"><b>711</b></td>
+<td align="right">447</td>
+<td align="right">169</td>
 <td align="right">8</td>
-<td align="right">67</td>
+<td align="right">69</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -295,21 +295,21 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/NarHakobyan"><img src="https://avatars.githubusercontent.com/u/1781506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NarHakobyan"><b>Narek Hakobyan</b></a><br><sub>&#64;NarHakobyan · 226 followers</sub></td>
+<td align="right"><b>305</b></td>
+<td align="right">269</td>
+<td align="right">17</td>
+<td align="right">9</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/dim-s"><img src="https://avatars.githubusercontent.com/u/1113915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dim-s"><b>Dmitrii Zaitsev</b></a><br><sub>&#64;dim-s · 111 followers</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">260</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/NarHakobyan"><img src="https://avatars.githubusercontent.com/u/1781506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NarHakobyan"><b>Narek Hakobyan</b></a><br><sub>&#64;NarHakobyan · 226 followers</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">257</td>
-<td align="right">10</td>
-<td align="right">4</td>
-<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -493,15 +493,6 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/armdev"><img src="https://avatars.githubusercontent.com/u/467183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armdev"><b>Armen</b></a><br><sub>&#64;armdev · 228 followers</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">47</td>
-<td align="right">29</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/javaherisaber"><img src="https://avatars.githubusercontent.com/u/29440700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javaherisaber"><b>Mahdi Javaheri</b></a><br><sub>&#64;javaherisaber · 57 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">86</td>
@@ -510,11 +501,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/ivan4th"><img src="https://avatars.githubusercontent.com/u/190448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan4th"><b>Ivan Shvedunov</b></a><br><sub>&#64;ivan4th · 111 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">77</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/armdev"><img src="https://avatars.githubusercontent.com/u/467183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armdev"><b>Armen</b></a><br><sub>&#64;armdev · 228 followers</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">47</td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1281,7 +1281,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 189 of 936 discovered developers (747 awaiting measurement).
+- **Measured:** 189 of 937 discovered developers (748 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 135 in round 1.

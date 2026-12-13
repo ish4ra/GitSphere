@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **151** | 24 Nov 2026 | <a href="../../data/contributors/SE.json">JSON</a> |
+| 🟡 Provisional | **151** | 26 Nov 2026 | <a href="../../data/contributors/SE.json">JSON</a> |
 
 </div>
 
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td align="right">2</td>
-<td><a href="https://github.com/juliusmarminge"><img src="https://avatars.githubusercontent.com/u/51714798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliusmarminge"><b>Julius Marminge</b></a><br><sub>&#64;juliusmarminge · 4,301 followers</sub></td>
+<td><a href="https://github.com/juliusmarminge"><img src="https://avatars.githubusercontent.com/u/51714798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliusmarminge"><b>Julius Marminge</b></a><br><sub>&#64;juliusmarminge · 4,352 followers</sub></td>
 <td align="right"><b>17,428</b></td>
 <td align="right">9,387</td>
 <td align="right">7,418</td>
@@ -394,7 +394,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/ErikBjare"><img src="https://avatars.githubusercontent.com/u/1405370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErikBjare"><b>Erik Bjäreholt</b></a><br><sub>&#64;ErikBjare · 3,972 followers</sub></td>
+<td><a href="https://github.com/ErikBjare"><img src="https://avatars.githubusercontent.com/u/1405370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErikBjare"><b>Erik Bjäreholt</b></a><br><sub>&#64;ErikBjare · 3,993 followers</sub></td>
 <td align="right"><b>2,149</b></td>
 <td align="right">1,024</td>
 <td align="right">551</td>
@@ -845,10 +845,10 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/samuell"><img src="https://avatars.githubusercontent.com/u/125003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuell"><b>Samuel Lampa</b></a><br><sub>&#64;samuell · 276 followers</sub></td>
-<td align="right"><b>380</b></td>
-<td align="right">284</td>
-<td align="right">24</td>
-<td align="right">24</td>
+<td align="right"><b>356</b></td>
+<td align="right">254</td>
+<td align="right">26</td>
+<td align="right">28</td>
 <td align="right">27</td>
 </tr>
 <tr>
@@ -953,8 +953,8 @@
 <tr>
 <td align="right">104</td>
 <td><a href="https://github.com/sebbekarlsson"><img src="https://avatars.githubusercontent.com/u/6907725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebbekarlsson"><b>Sebastian Karlsson (ianertson)</b></a><br><sub>&#64;sebbekarlsson · 395 followers</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">192</td>
+<td align="right"><b>195</b></td>
+<td align="right">186</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1060,12 +1060,12 @@
 </tr>
 <tr>
 <td align="right">116</td>
-<td><a href="https://github.com/mehrdad-shokri"><img src="https://avatars.githubusercontent.com/u/13661520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mehrdad-shokri"><b>Mehrdad Shokri</b></a><br><sub>&#64;mehrdad-shokri · 204 followers</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">87</td>
+<td><a href="https://github.com/mehrdad-shokri"><img src="https://avatars.githubusercontent.com/u/13661520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mehrdad-shokri"><b>Mehrdad Shokri</b></a><br><sub>&#64;mehrdad-shokri · 205 followers</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">92</td>
 <td align="right">3</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">117</td>

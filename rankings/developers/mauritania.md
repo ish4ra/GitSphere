@@ -184,17 +184,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/rajelmn"><img src="https://avatars.githubusercontent.com/u/139687519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rajelmn"><b>ra&#95;mn</b></a><br><sub>&#64;rajelmn</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">19</td>
-<td><sub>mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/SmellyArmure"><img src="https://avatars.githubusercontent.com/u/46225092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SmellyArmure"><b>Maryse MULLER</b></a><br><sub>&#64;SmellyArmure</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">16</td>
 <td><sub>Nouakchott (Mauritania)</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/rajelmn"><img src="https://avatars.githubusercontent.com/u/139687519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rajelmn"><b>ra&#95;mn</b></a><br><sub>&#64;rajelmn</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">19</td>
+<td><sub>mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -2585,7 +2585,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 365 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 20 of 104 in round 1.
+- **Location discovery:** term 23 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

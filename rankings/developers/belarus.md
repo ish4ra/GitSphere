@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/yzh44yzh"><img src="https://avatars.githubusercontent.com/u/460032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yzh44yzh"><b>Yuri Zhloba</b></a><br><sub>&#64;yzh44yzh</sub></td>
 <td align="right"><b>267</b></td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>

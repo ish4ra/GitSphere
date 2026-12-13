@@ -109,7 +109,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/AsmResolver"><b>Washi1337/AsmResolver</b></a><br><sub>A library for creating, reading and editing PE files and .NET modules.</sub></td>
 <td align="right"><b>1,144</b></td>
-<td align="right">158</td>
+<td align="right">159</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -311,7 +311,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/ghidra-nativeaot"><b>Washi1337/ghidra-nativeaot</b></a><br><sub>Ghidra .NET Native AOT Analyzer Plugin</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">51</td>
 <td>Java</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 108 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- 139 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

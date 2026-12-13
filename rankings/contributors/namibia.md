@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **117** | 24 Nov 2026 | <a href="../../data/contributors/NA.json">JSON</a> |
+| 🟡 Provisional | **117** | 26 Nov 2026 | <a href="../../data/contributors/NA.json">JSON</a> |
 
 </div>
 
@@ -196,15 +196,6 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/Eckhardt-D"><img src="https://avatars.githubusercontent.com/u/37825447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eckhardt-D"><b>Eckhardt Scheffer</b></a><br><sub>&#64;Eckhardt-D · 107 followers</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">152</td>
-<td align="right">9</td>
-<td align="right">1</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/AKChumba"><img src="https://avatars.githubusercontent.com/u/152489710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AKChumba"><b>alvan</b></a><br><sub>&#64;AKChumba · 12 followers</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">139</td>
@@ -213,13 +204,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/sein-pr"><img src="https://avatars.githubusercontent.com/u/73616003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sein-pr"><b>Sein Muwana</b></a><br><sub>&#64;sein-pr · 1 followers</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">142</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/Eckhardt-D"><img src="https://avatars.githubusercontent.com/u/37825447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eckhardt-D"><b>Eckhardt Scheffer</b></a><br><sub>&#64;Eckhardt-D · 107 followers</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">148</td>
+<td align="right">9</td>
+<td align="right">1</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -637,15 +637,6 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/GeronimoKTT"><img src="https://avatars.githubusercontent.com/u/22383626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeronimoKTT"><b>Dominique</b></a><br><sub>&#64;GeronimoKTT · 5 followers</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">2</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/SamuelNduw"><img src="https://avatars.githubusercontent.com/u/122307724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamuelNduw"><b>Samuel Nduw</b></a><br><sub>&#64;SamuelNduw · 21 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">21</td>
@@ -654,10 +645,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/barletteM"><img src="https://avatars.githubusercontent.com/u/82427303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barletteM"><b>Barlette Makuwe</b></a><br><sub>&#64;barletteM · 1 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">21</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/GeronimoKTT"><img src="https://avatars.githubusercontent.com/u/22383626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeronimoKTT"><b>Dominique</b></a><br><sub>&#64;GeronimoKTT · 5 followers</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">2</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

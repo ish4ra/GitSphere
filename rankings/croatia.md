@@ -508,20 +508,20 @@
 <td align="right">70</td>
 <td><img src="https://github.com/karlomikus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlomikus/bar-assistant"><b>karlomikus/bar-assistant</b></a><br><sub>Bar assistant is a all-in-one solution for managing your home bar</sub></td>
 <td align="right"><b>1,125</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/tkrajina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkrajina/gpxpy"><b>tkrajina/gpxpy</b></a><br><sub>gpx-py is a python GPX parser. GPX (GPS eXchange Format) is an XML based file format for GPS tracks.</sub></td>
 <td align="right"><b>1,110</b></td>
-<td align="right">250</td>
+<td align="right">253</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/dkorunic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dkorunic/betteralign"><b>dkorunic/betteralign</b></a><br><sub>Detect and fix suboptimal struct field layout in Go: reduces padding and GC pointer bytes, rewrites files while preserv…</sub></td>
-<td align="right"><b>1,089</b></td>
+<td align="right"><b>1,088</b></td>
 <td align="right">22</td>
 <td>Go</td>
 </tr>
@@ -549,7 +549,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/niksy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niksy/throttle-debounce"><b>niksy/throttle-debounce</b></a><br><sub>Throttle and debounce functions.</sub></td>
-<td align="right"><b>1,045</b></td>
+<td align="right"><b>1,044</b></td>
 <td align="right">108</td>
 <td>JavaScript</td>
 </tr>
@@ -571,7 +571,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/sasa1977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sasa1977/boundary"><b>sasa1977/boundary</b></a><br><sub>Manage and restrain cross-module dependencies in Elixir projects</sub></td>
 <td align="right"><b>1,007</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td>Elixir</td>
 </tr>
 <tr>
@@ -660,17 +660,17 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/ivan-sincek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivan-sincek/penetration-testing-cheat-sheet"><b>ivan-sincek/penetration-testing-cheat-sheet</b></a><br><sub>Work in progress...</sub></td>
+<td align="right"><b>858</b></td>
+<td align="right">167</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/jcavar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcavar/refresher"><b>jcavar/refresher</b></a><br><sub>DEPRECATED: Pull to refresh in Swift</sub></td>
 <td align="right"><b>858</b></td>
 <td align="right">95</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/ivan-sincek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivan-sincek/penetration-testing-cheat-sheet"><b>ivan-sincek/penetration-testing-cheat-sheet</b></a><br><sub>Work in progress...</sub></td>
-<td align="right"><b>857</b></td>
-<td align="right">167</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 759 stars; 150 attributed candidates are tracked.
-- 134 multi-repository owners are queued for expansion.
+- 125 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

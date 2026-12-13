@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **170** | 24 Nov 2026 | <a href="../../data/contributors/FR.json">JSON</a> |
+| 🟡 Provisional | **170** | 25 Nov 2026 | <a href="../../data/contributors/FR.json">JSON</a> |
 
 </div>
 
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/ornicar"><img src="https://avatars.githubusercontent.com/u/140370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ornicar"><b>Thibault Duplessis</b></a><br><sub>&#64;ornicar · 6,547 followers</sub></td>
+<td><a href="https://github.com/ornicar"><img src="https://avatars.githubusercontent.com/u/140370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ornicar"><b>Thibault Duplessis</b></a><br><sub>&#64;ornicar · 6,551 followers</sub></td>
 <td align="right"><b>8,036</b></td>
 <td align="right">7,679</td>
 <td align="right">172</td>
@@ -305,10 +305,10 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/rm3l"><img src="https://avatars.githubusercontent.com/u/593208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rm3l"><b>Armel Soro</b></a><br><sub>&#64;rm3l · 228 followers</sub></td>
-<td align="right"><b>3,949</b></td>
-<td align="right">912</td>
-<td align="right">450</td>
-<td align="right">2,515</td>
+<td align="right"><b>3,975</b></td>
+<td align="right">902</td>
+<td align="right">458</td>
+<td align="right">2,543</td>
 <td align="right">8</td>
 </tr>
 <tr>
@@ -386,11 +386,11 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/davidbrochart"><img src="https://avatars.githubusercontent.com/u/4711805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidbrochart"><b>David Brochart</b></a><br><sub>&#64;davidbrochart · 397 followers</sub></td>
-<td align="right"><b>2,985</b></td>
-<td align="right">1,797</td>
+<td align="right"><b>2,973</b></td>
+<td align="right">1,833</td>
 <td align="right">477</td>
-<td align="right">464</td>
-<td align="right">140</td>
+<td align="right">423</td>
+<td align="right">134</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -610,7 +610,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/atinux"><img src="https://avatars.githubusercontent.com/u/904724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atinux"><b>Sébastien Chopin</b></a><br><sub>&#64;atinux · 5,544 followers</sub></td>
+<td><a href="https://github.com/atinux"><img src="https://avatars.githubusercontent.com/u/904724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atinux"><b>Sébastien Chopin</b></a><br><sub>&#64;atinux · 5,547 followers</sub></td>
 <td align="right"><b>1,820</b></td>
 <td align="right">942</td>
 <td align="right">390</td>
@@ -898,7 +898,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/arcanis"><img src="https://avatars.githubusercontent.com/u/1037931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arcanis"><b>Maël Nison</b></a><br><sub>&#64;arcanis · 1,956 followers</sub></td>
+<td><a href="https://github.com/arcanis"><img src="https://avatars.githubusercontent.com/u/1037931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arcanis"><b>Maël Nison</b></a><br><sub>&#64;arcanis · 1,959 followers</sub></td>
 <td align="right"><b>770</b></td>
 <td align="right">469</td>
 <td align="right">258</td>
@@ -1087,7 +1087,7 @@
 </tr>
 <tr>
 <td align="right">119</td>
-<td><a href="https://github.com/romainfrancois"><img src="https://avatars.githubusercontent.com/u/2625526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romainfrancois"><b>Romain François</b></a><br><sub>&#64;romainfrancois · 2,510 followers</sub></td>
+<td><a href="https://github.com/romainfrancois"><img src="https://avatars.githubusercontent.com/u/2625526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romainfrancois"><b>Romain François</b></a><br><sub>&#64;romainfrancois · 2,511 followers</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">275</td>
 <td align="right">51</td>
@@ -1285,7 +1285,7 @@
 </tr>
 <tr>
 <td align="right">141</td>
-<td><a href="https://github.com/gbourel"><img src="https://avatars.githubusercontent.com/u/6011579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gbourel"><b>gbourel</b></a><br><sub>&#64;gbourel · 10 followers</sub></td>
+<td><a href="https://github.com/gbourel"><img src="https://avatars.githubusercontent.com/u/6011579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gbourel"><b>gbourel</b></a><br><sub>&#64;gbourel · 11 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">116</td>
 <td align="right">1</td>
@@ -1560,7 +1560,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 178 of 1,756 discovered developers (1,578 awaiting measurement).
+- **Measured:** 178 of 1,758 discovered developers (1,580 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 195 in round 1.

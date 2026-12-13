@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **127** | 24 Nov 2026 | <a href="../../data/contributors/XK.json">JSON</a> |
+| 🟡 Provisional | **127** | 26 Nov 2026 | <a href="../../data/contributors/XK.json">JSON</a> |
 
 </div>
 
@@ -53,9 +53,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/behark"><img src="https://avatars.githubusercontent.com/u/206588944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/behark"><b>Behar Kabashi</b></a><br><sub>&#64;behark · 0 followers</sub></td>
-<td align="right"><b>824</b></td>
-<td align="right">765</td>
-<td align="right">23</td>
+<td align="right"><b>811</b></td>
+<td align="right">755</td>
+<td align="right">20</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
@@ -520,15 +520,6 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/arddluma"><img src="https://avatars.githubusercontent.com/u/34317628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arddluma"><b>AArdian</b></a><br><sub>&#64;arddluma · 152 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">45</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/askoti"><img src="https://avatars.githubusercontent.com/u/105307478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/askoti"><b>Kastriot Aliu</b></a><br><sub>&#64;askoti · 0 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">44</td>
@@ -537,7 +528,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/etnikbeqiri1"><img src="https://avatars.githubusercontent.com/u/82059535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/etnikbeqiri1"><b>Etnik Beqiri</b></a><br><sub>&#64;etnikbeqiri1 · 4 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">50</td>
@@ -546,13 +537,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/enesshala"><img src="https://avatars.githubusercontent.com/u/51416158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enesshala"><b>Enes Shala</b></a><br><sub>&#64;enesshala · 23 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">44</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/arddluma"><img src="https://avatars.githubusercontent.com/u/34317628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arddluma"><b>AArdian</b></a><br><sub>&#64;arddluma · 152 followers</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">43</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -710,8 +710,8 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/mentorkadriu"><img src="https://avatars.githubusercontent.com/u/7710840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mentorkadriu"><b>Mentor Kadriu</b></a><br><sub>&#64;mentorkadriu · 14 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">28</td>
+<td align="right"><b>33</b></td>
+<td align="right">27</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1132,7 +1132,7 @@
 </tr>
 <tr>
 <td align="right">124</td>
-<td><a href="https://github.com/vjanz"><img src="https://avatars.githubusercontent.com/u/25842655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjanz"><b>Valon Januzaj</b></a><br><sub>&#64;vjanz · 8,979 followers</sub></td>
+<td><a href="https://github.com/vjanz"><img src="https://avatars.githubusercontent.com/u/25842655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjanz"><b>Valon Januzaj</b></a><br><sub>&#64;vjanz · 8,980 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

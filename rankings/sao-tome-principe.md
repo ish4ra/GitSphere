@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **18** | 13 Dec 2026 | <a href="../data/ST.json">JSON</a> |
 
-> **Not yet re-verified.** 16 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -39,35 +39,35 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><img src="https://github.com/abdulay-cusodio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdulay-cusodio/abdulay-cusodio"><b>abdulay-cusodio/abdulay-cusodio</b></a></td>
+<td><img src="https://github.com/abdulay-cusodio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdulay-cusodio/abdulay-cusodio"><b>abdulay-cusodio/abdulay-cusodio</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/alekssanderquintas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alekssanderquintas/portif-lio"><b>alekssanderquintas/portif-lio</b></a></td>
+<td><img src="https://github.com/alekssanderquintas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alekssanderquintas/portif-lio"><b>alekssanderquintas/portif-lio</b></a><br><sub>Meu Portifólio</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/henilcioterras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henilcioterras/Padr_mvc_php"><b>henilcioterras/Padr&#95;mvc&#95;php</b></a></td>
+<td><img src="https://github.com/henilcioterras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henilcioterras/Padr_mvc_php"><b>henilcioterras/Padr&#95;mvc&#95;php</b></a><br><sub>Este repositório contem o padrão desenvolvido por mim para Projetos Web com PHP usando o MVC</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/calculadoraIMC"><b>JoelGraca/calculadoraIMC</b></a></td>
+<td><img src="https://github.com/JoelGraca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoelGraca/calculadoraIMC"><b>JoelGraca/calculadoraIMC</b></a><br><sub>Construção e desenvolvimento de uma calculadora de IMC, em JavaScript usando HTML e CSS.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/app-bank-transfert"><b>nevesade/app-bank-transfert</b></a></td>
+<td><img src="https://github.com/nevesade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevesade/app-bank-transfert"><b>nevesade/app-bank-transfert</b></a><br><sub>Aplicação de transferências bancárias</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
@@ -158,7 +158,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 18 attributed candidates are tracked.
-- 16 entries were carried over from the previous dataset and are pending revalidation.
+- 11 entries were carried over from the previous dataset and are pending revalidation.
 - 20 multi-repository owners are queued for expansion.
 - **Location discovery:** term 24 of 33 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

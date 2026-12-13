@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **35** | 24 Nov 2026 | <a href="../../data/contributors/GU.json">JSON</a> |
+| 🟡 Provisional | **35** | 25 Nov 2026 | <a href="../../data/contributors/GU.json">JSON</a> |
 
 </div>
 
@@ -35,8 +35,8 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/xiaden"><img src="https://avatars.githubusercontent.com/u/3605480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaden"><b>Lucian Hardy</b></a><br><sub>&#64;xiaden · 3 followers</sub></td>
-<td align="right"><b>1,520</b></td>
-<td align="right">1,094</td>
+<td align="right"><b>1,396</b></td>
+<td align="right">970</td>
 <td align="right">21</td>
 <td align="right">15</td>
 <td align="right">374</td>
@@ -89,8 +89,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/dagogue671"><img src="https://avatars.githubusercontent.com/u/2181022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagogue671"><b>David Gogue</b></a><br><sub>&#64;dagogue671 · 1 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">42</td>
+<td align="right"><b>55</b></td>
+<td align="right">41</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>

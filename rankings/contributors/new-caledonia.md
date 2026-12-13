@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **83** | 24 Nov 2026 | <a href="../../data/contributors/NC.json">JSON</a> |
+| 🟡 Provisional | **83** | 26 Nov 2026 | <a href="../../data/contributors/NC.json">JSON</a> |
 
 </div>
 
@@ -53,11 +53,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/gvdr"><img src="https://avatars.githubusercontent.com/u/4627111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gvdr"><b>Giulio Valentino Dalla Riva</b></a><br><sub>&#64;gvdr · 56 followers</sub></td>
-<td align="right"><b>1,076</b></td>
-<td align="right">802</td>
-<td align="right">255</td>
-<td align="right">7</td>
-<td align="right">2</td>
+<td align="right"><b>1,283</b></td>
+<td align="right">929</td>
+<td align="right">330</td>
+<td align="right">8</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -88,19 +88,19 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/Nem0oo"><img src="https://avatars.githubusercontent.com/u/3356265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nem0oo"><b>Guillaume COURTOT</b></a><br><sub>&#64;Nem0oo · 7 followers</sub></td>
-<td align="right"><b>439</b></td>
-<td align="right">337</td>
-<td align="right">85</td>
+<td><a href="https://github.com/PLStenger"><img src="https://avatars.githubusercontent.com/u/16536974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PLStenger"><b>Pierre-Louis Stenger</b></a><br><sub>&#64;PLStenger · 7 followers</sub></td>
+<td align="right"><b>441</b></td>
+<td align="right">429</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/PLStenger"><img src="https://avatars.githubusercontent.com/u/16536974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PLStenger"><b>Pierre-Louis Stenger</b></a><br><sub>&#64;PLStenger · 7 followers</sub></td>
-<td align="right"><b>420</b></td>
-<td align="right">410</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Nem0oo"><img src="https://avatars.githubusercontent.com/u/3356265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nem0oo"><b>Guillaume COURTOT</b></a><br><sub>&#64;Nem0oo · 7 followers</sub></td>
+<td align="right"><b>439</b></td>
+<td align="right">337</td>
+<td align="right">85</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

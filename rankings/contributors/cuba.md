@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **166** | 24 Nov 2026 | <a href="../../data/contributors/CU.json">JSON</a> |
+| 🟡 Provisional | **166** | 26 Nov 2026 | <a href="../../data/contributors/CU.json">JSON</a> |
 
 </div>
 
@@ -727,9 +727,9 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/GamerHack"><img src="https://avatars.githubusercontent.com/u/76641485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GamerHack"><b>GamerHack</b></a><br><sub>&#64;GamerHack · 247 followers</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">140</td>
+<td><a href="https://github.com/GamerHack"><img src="https://avatars.githubusercontent.com/u/76641485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GamerHack"><b>GamerHack</b></a><br><sub>&#64;GamerHack · 250 followers</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">131</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -772,7 +772,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/Aran-tm"><img src="https://avatars.githubusercontent.com/u/113542332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aran-tm"><b>Aran</b></a><br><sub>&#64;Aran-tm · 218 followers</sub></td>
+<td><a href="https://github.com/Aran-tm"><img src="https://avatars.githubusercontent.com/u/113542332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aran-tm"><b>Aran</b></a><br><sub>&#64;Aran-tm · 220 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">104</td>
 <td align="right">0</td>
@@ -1033,6 +1033,15 @@
 </tr>
 <tr>
 <td align="right">113</td>
+<td><a href="https://github.com/addielmoldes"><img src="https://avatars.githubusercontent.com/u/105292535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/addielmoldes"><b>Addiel Moldes</b></a><br><sub>&#64;addielmoldes · 6 followers</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">37</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">114</td>
 <td><a href="https://github.com/andaniel05"><img src="https://avatars.githubusercontent.com/u/21297818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andaniel05"><b>Andy Daniel Navarro Taño</b></a><br><sub>&#64;andaniel05 · 24 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">30</td>
@@ -1041,25 +1050,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">114</td>
-<td><a href="https://github.com/AdanV06"><img src="https://avatars.githubusercontent.com/u/172984153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdanV06"><b>Edael Adan Verdecia Valdivia</b></a><br><sub>&#64;AdanV06 · 14 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">30</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
 <td align="right">115</td>
-<td><a href="https://github.com/addielmoldes"><img src="https://avatars.githubusercontent.com/u/105292535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/addielmoldes"><b>Addiel Moldes</b></a><br><sub>&#64;addielmoldes · 6 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">27</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">116</td>
 <td><a href="https://github.com/leoGlez01"><img src="https://avatars.githubusercontent.com/u/121408637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leoGlez01"><b>Leandro González</b></a><br><sub>&#64;leoGlez01 · 69 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">30</td>
@@ -1068,7 +1059,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">117</td>
+<td align="right">116</td>
 <td><a href="https://github.com/RoldanIsaac"><img src="https://avatars.githubusercontent.com/u/157665903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RoldanIsaac"><b>Orlando Llamos Isaac</b></a><br><sub>&#64;RoldanIsaac · 54 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">26</td>
@@ -1077,13 +1068,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">117</td>
 <td><a href="https://github.com/raymand211092"><img src="https://avatars.githubusercontent.com/u/50679989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raymand211092"><b>RayManD</b></a><br><sub>&#64;raymand211092 · 15 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">5</td>
+</tr>
+<tr>
+<td align="right">118</td>
+<td><a href="https://github.com/AdanV06"><img src="https://avatars.githubusercontent.com/u/172984153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdanV06"><b>Edael Adan Verdecia Valdivia</b></a><br><sub>&#64;AdanV06 · 14 followers</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">27</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">119</td>

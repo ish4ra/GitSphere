@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/ehsannarmani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ehsannarmani/ComposeCharts"><b>ehsannarmani/ComposeCharts</b></a><br><sub>Animated &amp; Flexible Practical Charts For Jetpack Compose</sub></td>
-<td align="right"><b>926</b></td>
+<td align="right"><b>927</b></td>
 <td align="right">75</td>
 <td>Kotlin</td>
 </tr>
@@ -206,8 +206,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/junguler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junguler/m3u-radio-music-playlists"><b>junguler/m3u-radio-music-playlists</b></a><br><sub>m3u playlists for radio music, sorted by popularity</sub></td>
-<td align="right"><b>776</b></td>
-<td align="right">114</td>
+<td align="right"><b>778</b></td>
+<td align="right">115</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -241,7 +241,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/MatinGhanbari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatinGhanbari/v2ray-configs"><b>MatinGhanbari/v2ray-configs</b></a><br><sub>♾️ Free V2ray Configs, Updating Every 15 minutes.</sub></td>
-<td align="right"><b>727</b></td>
+<td align="right"><b>729</b></td>
 <td align="right">86</td>
 <td>HTML</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 351 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- 135 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

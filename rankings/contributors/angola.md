@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **126** | 24 Nov 2026 | <a href="../../data/contributors/AO.json">JSON</a> |
+| 🟡 Provisional | **126** | 26 Nov 2026 | <a href="../../data/contributors/AO.json">JSON</a> |
 
 </div>
 
@@ -160,6 +160,15 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/EufranioDiogo"><img src="https://avatars.githubusercontent.com/u/62727833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EufranioDiogo"><b>Eufránio Diogo</b></a><br><sub>&#64;EufranioDiogo · 178 followers</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">178</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/Antonio-Gabriel"><img src="https://avatars.githubusercontent.com/u/69061087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antonio-Gabriel"><b>Antonio Gabriel</b></a><br><sub>&#64;Antonio-Gabriel · 105 followers</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">172</td>
@@ -168,19 +177,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/AngoCredit"><img src="https://avatars.githubusercontent.com/u/265755365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngoCredit"><b>Geral Bytekwanza</b></a><br><sub>&#64;AngoCredit · 0 followers</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">167</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/EufranioDiogo"><img src="https://avatars.githubusercontent.com/u/62727833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EufranioDiogo"><b>Eufránio Diogo</b></a><br><sub>&#64;EufranioDiogo · 178 followers</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">143</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -538,15 +538,6 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/trupakufi"><img src="https://avatars.githubusercontent.com/u/72455038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trupakufi"><b>Mário Varela</b></a><br><sub>&#64;trupakufi · 205 followers</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">18</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/Cristianocalufele"><img src="https://avatars.githubusercontent.com/u/222673206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cristianocalufele"><b>Cristiano Calufele</b></a><br><sub>&#64;Cristianocalufele · 0 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">22</td>
@@ -555,7 +546,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/fernando-engenheiro"><img src="https://avatars.githubusercontent.com/u/165406766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fernando-engenheiro"><b>fernando-engenheiro</b></a><br><sub>&#64;fernando-engenheiro · 1 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">20</td>
@@ -564,7 +555,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Aureo-z"><img src="https://avatars.githubusercontent.com/u/216942817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aureo-z"><b>Áureo</b></a><br><sub>&#64;Aureo-z · 0 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">17</td>
@@ -573,7 +564,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Augusto-204"><img src="https://avatars.githubusercontent.com/u/222502751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Augusto-204"><b>Augusto</b></a><br><sub>&#64;Augusto-204 · 1 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">17</td>
@@ -582,10 +573,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Candyernandes"><img src="https://avatars.githubusercontent.com/u/223034373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Candyernandes"><b>Alberto Ernandes</b></a><br><sub>&#64;Candyernandes · 0 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">17</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/trupakufi"><img src="https://avatars.githubusercontent.com/u/72455038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trupakufi"><b>Mário Varela</b></a><br><sub>&#64;trupakufi · 205 followers</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">16</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -961,15 +961,6 @@
 </tr>
 <tr>
 <td align="right">105</td>
-<td><a href="https://github.com/braulio94"><img src="https://avatars.githubusercontent.com/u/20057010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/braulio94"><b>Braulio Cassule</b></a><br><sub>&#64;braulio94 · 269 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">106</td>
 <td><a href="https://github.com/123Faustino"><img src="https://avatars.githubusercontent.com/u/135993455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/123Faustino"><b>FAUSTINO JC</b></a><br><sub>&#64;123Faustino · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -978,12 +969,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">107</td>
+<td align="right">106</td>
 <td><a href="https://github.com/GenniferSebastiao"><img src="https://avatars.githubusercontent.com/u/169681344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GenniferSebastiao"><b>Gennifer Sebastião</b></a><br><sub>&#64;GenniferSebastiao · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">107</td>
+<td><a href="https://github.com/braulio94"><img src="https://avatars.githubusercontent.com/u/20057010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/braulio94"><b>Braulio Cassule</b></a><br><sub>&#64;braulio94 · 269 followers</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>

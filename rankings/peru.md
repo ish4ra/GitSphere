@@ -129,7 +129,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/marcelo-earth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcelo-earth/generative-manim"><b>marcelo-earth/generative-manim</b></a><br><sub>🎨 GPT for video generation ⚡️</sub></td>
-<td align="right"><b>948</b></td>
+<td align="right"><b>951</b></td>
 <td align="right">141</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 139 stars; 150 attributed candidates are tracked.
-- 144 multi-repository owners are queued for expansion.
+- 143 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

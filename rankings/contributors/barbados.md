@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **96** | 24 Nov 2026 | <a href="../../data/contributors/BB.json">JSON</a> |
+| 🟡 Provisional | **96** | 26 Nov 2026 | <a href="../../data/contributors/BB.json">JSON</a> |
 
 </div>
 
@@ -547,19 +547,19 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/YekimCodez"><img src="https://avatars.githubusercontent.com/u/118180798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YekimCodez"><b>Michael Doughty</b></a><br><sub>&#64;YekimCodez · 2 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">13</td>
+<td><a href="https://github.com/selbourne-web"><img src="https://avatars.githubusercontent.com/u/263088014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selbourne-web"><b>Scott G</b></a><br><sub>&#64;selbourne-web · 0 followers</sub></td>
+<td align="right"><b>15</b></td>
 <td align="right">0</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/selbourne-web"><img src="https://avatars.githubusercontent.com/u/263088014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selbourne-web"><b>Scott G</b></a><br><sub>&#64;selbourne-web · 0 followers</sub></td>
-<td align="right"><b>15</b></td>
+<td><a href="https://github.com/YekimCodez"><img src="https://avatars.githubusercontent.com/u/118180798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YekimCodez"><b>Michael Doughty</b></a><br><sub>&#64;YekimCodez · 2 followers</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">10</td>
 <td align="right">0</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/NA.json">JSON</a> |
 
-> **Not yet re-verified.** 20 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -522,7 +520,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/meyabase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meyabase/elaka"><b>meyabase/elaka</b></a></td>
+<td><img src="https://github.com/meyabase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meyabase/elaka"><b>meyabase/elaka</b></a><br><sub>Learn Oshiwambo is where numerous community members shape the future of the Oshiwambo language, together. Contribute to…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Perl</td>
@@ -536,7 +534,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/ThomasShikalepo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThomasShikalepo/deon_room_Porfolio"><b>ThomasShikalepo/deon&#95;room&#95;Porfolio</b></a></td>
+<td><img src="https://github.com/ThomasShikalepo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThomasShikalepo/deon_room_Porfolio"><b>ThomasShikalepo/deon&#95;room&#95;Porfolio</b></a><br><sub>A fully interactive 3D portfolio that transforms a traditional website into a digital experience. Instead of scrolling…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
@@ -564,7 +562,7 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/Kunaije.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kunaije/TODO-APP"><b>Kunaije/TODO-APP</b></a></td>
+<td><img src="https://github.com/Kunaije.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kunaije/TODO-APP"><b>Kunaije/TODO-APP</b></a><br><sub>TODO-APP built node.js and mongo database and to play around with please check out https://kuna-to-do.herokuapp.com/ 😃</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
@@ -599,21 +597,21 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/Tangeni-S.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tangeni-S/Penetration-Testing-Lab---LazySysAdmin"><b>Tangeni-S/Penetration-Testing-Lab---LazySysAdmin</b></a></td>
+<td><img src="https://github.com/Tangeni-S.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tangeni-S/Penetration-Testing-Lab---LazySysAdmin"><b>Tangeni-S/Penetration-Testing-Lab---LazySysAdmin</b></a><br><sub>This lab consist of me utilizing the tools within Kali Linux to enumerate a vulnerable machine.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/201306038.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/201306038/SPELLING-APP-IN-OSHIKWANYAMA"><b>201306038/SPELLING-APP-IN-OSHIKWANYAMA</b></a></td>
+<td><img src="https://github.com/201306038.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/201306038/SPELLING-APP-IN-OSHIKWANYAMA"><b>201306038/SPELLING-APP-IN-OSHIKWANYAMA</b></a><br><sub>This is my last undergraduate project. A spelling learning app in Oshikwanyama(Namibia). It will teach kids their nativ…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/Addores.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Addores/zimmy_chatterbot"><b>Addores/zimmy&#95;chatterbot</b></a></td>
+<td><img src="https://github.com/Addores.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Addores/zimmy_chatterbot"><b>Addores/zimmy&#95;chatterbot</b></a><br><sub>AIG710S - Computer Science project. Based of the chatterbot engine for conversations</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -627,7 +625,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/aisod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aisod/aisod3a-harness"><b>aisod/aisod3a-harness</b></a></td>
+<td><img src="https://github.com/aisod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aisod/aisod3a-harness"><b>aisod/aisod3a-harness</b></a><br><sub>AISOD 3A Harness</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -641,21 +639,21 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/amajuris-cpu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amajuris-cpu/security-portfolio"><b>amajuris-cpu/security-portfolio</b></a></td>
+<td><img src="https://github.com/amajuris-cpu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amajuris-cpu/security-portfolio"><b>amajuris-cpu/security-portfolio</b></a><br><sub>Cybersecurity GRC &amp; Operational Resilience artifacts created by Ama Uris</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/annambata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/annambata/Voter-Turnout-Modeling-and-Predictive-Analysis"><b>annambata/Voter-Turnout-Modeling-and-Predictive-Analysis</b></a></td>
+<td><img src="https://github.com/annambata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/annambata/Voter-Turnout-Modeling-and-Predictive-Analysis"><b>annambata/Voter-Turnout-Modeling-and-Predictive-Analysis</b></a><br><sub>This project focuses on performing essential data engineering and data visualization tasks to prepare and analyze voter…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/Arrrosec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arrrosec/finance-dashboard"><b>Arrrosec/finance-dashboard</b></a></td>
+<td><img src="https://github.com/Arrrosec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arrrosec/finance-dashboard"><b>Arrrosec/finance-dashboard</b></a><br><sub>Finance Dashboard — A React + Vite dashboard showcasing key financial metrics with interactive charts, summary KPIs, an…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
@@ -669,7 +667,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/barletteM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barletteM/Shona-Sentiment-Analysis"><b>barletteM/Shona-Sentiment-Analysis</b></a></td>
+<td><img src="https://github.com/barletteM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barletteM/Shona-Sentiment-Analysis"><b>barletteM/Shona-Sentiment-Analysis</b></a><br><sub>Sentiment analysis for a low-resource Shona Language</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
@@ -690,7 +688,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/CotaBuzzuma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CotaBuzzuma/Welcome-to-Swakop-Mine-Management-System-"><b>CotaBuzzuma/Welcome-to-Swakop-Mine-Management-System-</b></a></td>
+<td><img src="https://github.com/CotaBuzzuma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CotaBuzzuma/Welcome-to-Swakop-Mine-Management-System-"><b>CotaBuzzuma/Welcome-to-Swakop-Mine-Management-System-</b></a><br><sub>This system will have attendance system, visitor sign in system, record employee details. Employee will be using their…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -732,7 +730,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 149 attributed candidates are tracked.
-- 20 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 91 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **138** | 24 Nov 2026 | <a href="../../data/contributors/DO.json">JSON</a> |
+| 🟡 Provisional | **138** | 25 Nov 2026 | <a href="../../data/contributors/DO.json">JSON</a> |
 
 </div>
 
@@ -98,10 +98,10 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Jadhielv"><img src="https://avatars.githubusercontent.com/u/24376900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jadhielv"><b>Jadhiel Vélez</b></a><br><sub>&#64;Jadhielv · 218 followers</sub></td>
-<td align="right"><b>1,072</b></td>
-<td align="right">697</td>
-<td align="right">68</td>
-<td align="right">287</td>
+<td align="right"><b>1,035</b></td>
+<td align="right">670</td>
+<td align="right">65</td>
+<td align="right">280</td>
 <td align="right">20</td>
 </tr>
 <tr>

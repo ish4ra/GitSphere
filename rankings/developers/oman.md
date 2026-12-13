@@ -79,17 +79,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/AhmedBafkir"><img src="https://avatars.githubusercontent.com/u/23465014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedBafkir"><b>AhmedBafkir</b></a><br><sub>&#64;AhmedBafkir</sub></td>
+<td align="right"><b>203</b></td>
+<td align="right">4</td>
+<td><sub>Oman</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/ahmedtechm"><img src="https://avatars.githubusercontent.com/u/121158764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedtechm"><b>Ahmed ALAbri</b></a><br><sub>&#64;ahmedtechm</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">28</td>
 <td><sub>Muscat, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/AhmedBafkir"><img src="https://avatars.githubusercontent.com/u/23465014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedBafkir"><b>AhmedBafkir</b></a><br><sub>&#64;AhmedBafkir</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">4</td>
-<td><sub>Oman</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -206,7 +206,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/123usef"><img src="https://avatars.githubusercontent.com/u/37602197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/123usef"><b>Yousif Mohamed</b></a><br><sub>&#64;123usef</sub></td>
-<td align="right"><b>88</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">27</td>
 <td><sub>Muscat , Oman</sub></td>
 </tr>
@@ -522,7 +522,7 @@
 <td align="right">72</td>
 <td><a href="https://github.com/dhyabi2"><img src="https://avatars.githubusercontent.com/u/32069256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhyabi2"><b>dhyabi2</b></a><br><sub>&#64;dhyabi2</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">390</td>
+<td align="right">403</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>

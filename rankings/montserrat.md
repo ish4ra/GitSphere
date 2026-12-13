@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **68** | 13 Dec 2026 | <a href="../data/MS.json">JSON</a> |
 
-> **Not yet re-verified.** 42 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 38 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -130,14 +130,14 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/broom"><b>Belkworks/broom</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/broom"><b>Belkworks/broom</b></a> <sub>archived</sub><br><sub>A reactive task runner in MoonScript</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/hold"><b>Belkworks/hold</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/hold"><b>Belkworks/hold</b></a> <sub>archived</sub><br><sub>A caching mechanism in MoonScript</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/state-clerk"><b>Belkworks/state-clerk</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/Belkworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belkworks/state-clerk"><b>Belkworks/state-clerk</b></a> <sub>archived</sub><br><sub>a state manager in MoonScript</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>MoonScript</td>
@@ -508,7 +508,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 68 attributed candidates are tracked.
-- 42 entries were carried over from the previous dataset and are pending revalidation.
+- 38 entries were carried over from the previous dataset and are pending revalidation.
 - 17 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 28 Nov 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

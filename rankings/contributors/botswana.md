@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **130** | 24 Nov 2026 | <a href="../../data/contributors/BW.json">JSON</a> |
+| 🟡 Provisional | **130** | 26 Nov 2026 | <a href="../../data/contributors/BW.json">JSON</a> |
 
 </div>
 
@@ -250,21 +250,21 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/alakanani"><img src="https://avatars.githubusercontent.com/u/22003428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alakanani"><b>Alakanani Itireleng</b></a><br><sub>&#64;alakanani · 30 followers</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">139</td>
+<td align="right">20</td>
+<td align="right">2</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/lesley-cyborg"><img src="https://avatars.githubusercontent.com/u/122064840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesley-cyborg"><b>Kagiso Lesley Setilo</b></a><br><sub>&#64;lesley-cyborg · 9 followers</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">116</td>
 <td align="right">22</td>
 <td align="right">2</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/alakanani"><img src="https://avatars.githubusercontent.com/u/22003428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alakanani"><b>Alakanani Itireleng</b></a><br><sub>&#64;alakanani · 30 followers</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">129</td>
-<td align="right">15</td>
-<td align="right">2</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -386,8 +386,8 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/alexbray45"><img src="https://avatars.githubusercontent.com/u/164928593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexbray45"><b>Alexander Bray</b></a><br><sub>&#64;alexbray45 · 3 followers</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">66</td>
+<td align="right"><b>72</b></td>
+<td align="right">67</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -727,15 +727,6 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/Alfonzo-Kgakole"><img src="https://avatars.githubusercontent.com/u/143542835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfonzo-Kgakole"><b>Alfonzo kgakole</b></a><br><sub>&#64;Alfonzo-Kgakole · 3 followers</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">8</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/legarams"><img src="https://avatars.githubusercontent.com/u/11367672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/legarams"><b>LegaRams</b></a><br><sub>&#64;legarams · 1 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
@@ -744,11 +735,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/lefikabriantebogo"><img src="https://avatars.githubusercontent.com/u/197585055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lefikabriantebogo"><b>Lefika Brian Tebogo</b></a><br><sub>&#64;lefikabriantebogo · 4 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/Alfonzo-Kgakole"><img src="https://avatars.githubusercontent.com/u/143542835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfonzo-Kgakole"><b>Alfonzo kgakole</b></a><br><sub>&#64;Alfonzo-Kgakole · 3 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">6</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -890,7 +890,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/Fuzzworth"><img src="https://avatars.githubusercontent.com/u/6101893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fuzzworth"><b>Nyangasi Mhozya</b></a><br><sub>&#64;Fuzzworth · 244 followers</sub></td>
-<td align="right"><b>4</b></td>
+<td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>

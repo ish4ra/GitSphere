@@ -136,7 +136,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/mhdzumair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhdzumair/MediaFusion"><b>mhdzumair/MediaFusion</b></a><br><sub>The ultimate open-source streaming platform</sub></td>
-<td align="right"><b>990</b></td>
+<td align="right"><b>991</b></td>
 <td align="right">146</td>
 <td>Rust</td>
 </tr>
@@ -178,8 +178,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/mhdzumair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhdzumair/mediaflow-proxy"><b>mhdzumair/mediaflow-proxy</b></a><br><sub>A high-performance proxy server for streaming media, supporting HTTP(S), HLS, and MPEG-DASH with real-time DRM decrypti…</sub></td>
-<td align="right"><b>852</b></td>
-<td align="right">557</td>
+<td align="right"><b>851</b></td>
+<td align="right">558</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/IsuruMaduranga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IsuruMaduranga/harness-engineering-101"><b>IsuruMaduranga/harness-engineering-101</b></a><br><sub>Harness Engineering 101 — building AI agents from first principles. The LLM is the brain; the harness is the body.</sub></td>
-<td align="right"><b>676</b></td>
+<td align="right"><b>677</b></td>
 <td align="right">75</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 222 stars; 150 attributed candidates are tracked.
-- 139 multi-repository owners are queued for expansion.
+- 135 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

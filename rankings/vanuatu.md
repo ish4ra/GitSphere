@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **56** | 13 Dec 2026 | <a href="../data/VU.json">JSON</a> |
 
-> **Not yet re-verified.** 51 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 45 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -60,7 +60,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/APCSadmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APCSadmin/melanesian-women-today"><b>APCSadmin/melanesian-women-today</b></a></td>
+<td><img src="https://github.com/APCSadmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APCSadmin/melanesian-women-today"><b>APCSadmin/melanesian-women-today</b></a><br><sub>Melanesian Women Today is the VOICE of the Melanesian Women, Mothers, and Girls throughout the South Pacific Countries…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
@@ -74,14 +74,14 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/Cameron-TripleC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cameron-TripleC/hello-world"><b>Cameron-TripleC/hello-world</b></a></td>
+<td><img src="https://github.com/Cameron-TripleC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cameron-TripleC/hello-world"><b>Cameron-TripleC/hello-world</b></a><br><sub>Just another repository</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/Pharm2Phork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pharm2Phork/BPEL-Doc-Server"><b>Pharm2Phork/BPEL-Doc-Server</b></a></td>
+<td><img src="https://github.com/Pharm2Phork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pharm2Phork/BPEL-Doc-Server"><b>Pharm2Phork/BPEL-Doc-Server</b></a><br><sub>eXist based automated documentation server for Oracle BPEL processes</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -95,7 +95,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/Yair-Tendler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yair-Tendler/Amazon-Order-History"><b>Yair-Tendler/Amazon-Order-History</b></a></td>
+<td><img src="https://github.com/Yair-Tendler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yair-Tendler/Amazon-Order-History"><b>Yair-Tendler/Amazon-Order-History</b></a><br><sub>Create a CSV of your Amazon order History For buyers not sellers with OrderID/QTY/images/tracking#</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -424,7 +424,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 56 attributed candidates are tracked.
-- 51 entries were carried over from the previous dataset and are pending revalidation.
+- 45 entries were carried over from the previous dataset and are pending revalidation.
 - 57 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 22 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

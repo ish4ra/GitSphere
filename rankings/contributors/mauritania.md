@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **121** | 24 Nov 2026 | <a href="../../data/contributors/MR.json">JSON</a> |
+| 🟡 Provisional | **121** | 26 Nov 2026 | <a href="../../data/contributors/MR.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>24 Nov 2025</b> to <b>24 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,11 +26,11 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/mohameden19961"><img src="https://avatars.githubusercontent.com/u/205305118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohameden19961"><b>abdy mohameden</b></a><br><sub>&#64;mohameden19961 · 10 followers</sub></td>
-<td align="right"><b>4,121</b></td>
-<td align="right">3,886</td>
-<td align="right">161</td>
+<td align="right"><b>4,154</b></td>
+<td align="right">3,918</td>
+<td align="right">160</td>
 <td align="right">0</td>
-<td align="right">22</td>
+<td align="right">23</td>
 </tr>
 <tr>
 <td align="right">2</td>
@@ -331,6 +331,15 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/drBenanyMM"><img src="https://avatars.githubusercontent.com/u/9400070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drBenanyMM"><b>Dr. EL BENANY Mohamed Mahmoud</b></a><br><sub>&#64;drBenanyMM · 19 followers</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/youssouf064"><img src="https://avatars.githubusercontent.com/u/112676520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youssouf064"><b>youssouf seme</b></a><br><sub>&#64;youssouf064 · 0 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">58</td>
@@ -339,20 +348,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/moulay-selam"><img src="https://avatars.githubusercontent.com/u/223468054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moulay-selam"><b>Moulaye El Hacen Moulaye</b></a><br><sub>&#64;moulay-selam · 0 followers</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">56</td>
 <td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/drBenanyMM"><img src="https://avatars.githubusercontent.com/u/9400070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drBenanyMM"><b>Dr. EL BENANY Mohamed Mahmoud</b></a><br><sub>&#64;drBenanyMM · 19 followers</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">23</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -529,15 +529,6 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/justmamadou"><img src="https://avatars.githubusercontent.com/u/66375343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justmamadou"><b>iam&#95;mamadou</b></a><br><sub>&#64;justmamadou · 1 followers</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">30</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/medsalem-code"><img src="https://avatars.githubusercontent.com/u/262008441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medsalem-code"><b>Med salem</b></a><br><sub>&#64;medsalem-code · 10 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">29</td>
@@ -546,13 +537,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/medsabbar"><img src="https://avatars.githubusercontent.com/u/69307808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medsabbar"><b>Mohamed Sabbar</b></a><br><sub>&#64;medsabbar · 12 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">15</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/justmamadou"><img src="https://avatars.githubusercontent.com/u/66375343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justmamadou"><b>iam&#95;mamadou</b></a><br><sub>&#64;justmamadou · 1 followers</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">29</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1051,7 +1051,7 @@
 </tr>
 <tr>
 <td align="right">115</td>
-<td><a href="https://github.com/rajelmn"><img src="https://avatars.githubusercontent.com/u/139687519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rajelmn"><b>ra&#95;mn</b></a><br><sub>&#64;rajelmn · 21 followers</sub></td>
+<td><a href="https://github.com/rajelmn"><img src="https://avatars.githubusercontent.com/u/139687519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rajelmn"><b>ra&#95;mn</b></a><br><sub>&#64;rajelmn · 20 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -1122,7 +1122,7 @@
 - **Measured:** 164 of 365 discovered developers (201 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 20 of 104 in round 1.
+- **Location discovery:** term 23 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

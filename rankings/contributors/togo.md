@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **128** | 24 Nov 2026 | <a href="../../data/contributors/TG.json">JSON</a> |
+| 🟡 Provisional | **128** | 26 Nov 2026 | <a href="../../data/contributors/TG.json">JSON</a> |
 
 </div>
 
@@ -277,6 +277,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/abdoulridwan2-commits"><img src="https://avatars.githubusercontent.com/u/260905446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoulridwan2-commits"><b>Abdoulaye ridwan</b></a><br><sub>&#64;abdoulridwan2-commits · 0 followers</sub></td>
+<td align="right"><b>288</b></td>
+<td align="right">225</td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/Singosirutonamikaze"><img src="https://avatars.githubusercontent.com/u/161136950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Singosirutonamikaze"><b>SINGO Yao Dieu Donné</b></a><br><sub>&#64;Singosirutonamikaze · 31 followers</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">121</td>
@@ -285,7 +294,7 @@
 <td align="right">145</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Djanfarouhanif"><img src="https://avatars.githubusercontent.com/u/151390450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djanfarouhanif"><b>Djanfarou</b></a><br><sub>&#64;Djanfarouhanif · 5 followers</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">266</td>
@@ -294,7 +303,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/mayonorris"><img src="https://avatars.githubusercontent.com/u/78285134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayonorris"><b>Mayo Takémsi Norris KADANGA</b></a><br><sub>&#64;mayonorris · 198 followers</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">231</td>
@@ -303,7 +312,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/tkossi3"><img src="https://avatars.githubusercontent.com/u/191682523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkossi3"><b>Kossivi Tinè KOSSI</b></a><br><sub>&#64;tkossi3 · 17 followers</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">225</td>
@@ -312,7 +321,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/juniorGitH"><img src="https://avatars.githubusercontent.com/u/107947167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juniorGitH"><b>Emmanuel AMELA</b></a><br><sub>&#64;juniorGitH · 33 followers</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">242</td>
@@ -321,7 +330,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/starlabman"><img src="https://avatars.githubusercontent.com/u/50450380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starlabman"><b>starlabman</b></a><br><sub>&#64;starlabman · 31 followers</sub></td>
 <td align="right"><b>248</b></td>
 <td align="right">208</td>
@@ -330,7 +339,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/elisco-latour"><img src="https://avatars.githubusercontent.com/u/7362692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elisco-latour"><b>Eli</b></a><br><sub>&#64;elisco-latour · 12 followers</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">191</td>
@@ -339,7 +348,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Godwin-creator"><img src="https://avatars.githubusercontent.com/u/191675803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Godwin-creator"><b>EDOH BEDI Komi Godwin</b></a><br><sub>&#64;Godwin-creator · 14 followers</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">174</td>
@@ -348,20 +357,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Godwin-Jules"><img src="https://avatars.githubusercontent.com/u/122441480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Godwin-Jules"><b>Dieu donné K. Jules MILEGNE</b></a><br><sub>&#64;Godwin-Jules · 5 followers</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">189</td>
 <td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/abdoulridwan2-commits"><img src="https://avatars.githubusercontent.com/u/260905446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoulridwan2-commits"><b>Abdoulaye ridwan</b></a><br><sub>&#64;abdoulridwan2-commits · 0 followers</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">160</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -908,8 +908,8 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/abenibernard"><img src="https://avatars.githubusercontent.com/u/183345858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abenibernard"><b>Abeni Bernard</b></a><br><sub>&#64;abenibernard · 12 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">25</td>
+<td align="right"><b>30</b></td>
+<td align="right">24</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>

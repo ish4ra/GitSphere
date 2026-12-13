@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **116** | 24 Nov 2026 | <a href="../../data/contributors/MN.json">JSON</a> |
+| 🟡 Provisional | **116** | 26 Nov 2026 | <a href="../../data/contributors/MN.json">JSON</a> |
 
 </div>
 
@@ -430,19 +430,19 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/EnvyGod-dev"><img src="https://avatars.githubusercontent.com/u/74611130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnvyGod-dev"><b>Yako</b></a><br><sub>&#64;EnvyGod-dev · 2 followers</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">49</td>
-<td align="right">47</td>
+<td><a href="https://github.com/tgldrchn"><img src="https://avatars.githubusercontent.com/u/110895118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tgldrchn"><b>Tuguldur Chultemsuren</b></a><br><sub>&#64;tgldrchn · 0 followers</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">80</td>
+<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/tgldrchn"><img src="https://avatars.githubusercontent.com/u/110895118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tgldrchn"><b>Tuguldur Chultemsuren</b></a><br><sub>&#64;tgldrchn · 0 followers</sub></td>
-<td align="right"><b>98</b></td>
-<td align="right">80</td>
-<td align="right">6</td>
+<td><a href="https://github.com/EnvyGod-dev"><img src="https://avatars.githubusercontent.com/u/74611130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnvyGod-dev"><b>Yako</b></a><br><sub>&#64;EnvyGod-dev · 2 followers</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">48</td>
+<td align="right">47</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -754,18 +754,18 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/KInGATiLLa"><img src="https://avatars.githubusercontent.com/u/17881842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KInGATiLLa"><b>KInGATiLLa</b></a><br><sub>&#64;KInGATiLLa · 99 followers</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">0</td>
+<td><a href="https://github.com/ulziibox"><img src="https://avatars.githubusercontent.com/u/37016940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulziibox"><b>Bat-Ulzii Batbayar</b></a><br><sub>&#64;ulziibox · 36 followers</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/ulziibox"><img src="https://avatars.githubusercontent.com/u/37016940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ulziibox"><b>Bat-Ulzii Batbayar</b></a><br><sub>&#64;ulziibox · 36 followers</sub></td>
+<td><a href="https://github.com/KInGATiLLa"><img src="https://avatars.githubusercontent.com/u/17881842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KInGATiLLa"><b>KInGATiLLa</b></a><br><sub>&#64;KInGATiLLa · 99 followers</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">16</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -979,15 +979,6 @@
 </tr>
 <tr>
 <td align="right">107</td>
-<td><a href="https://github.com/mnkhod"><img src="https://avatars.githubusercontent.com/u/46494779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnkhod"><b>Munkh-Od</b></a><br><sub>&#64;mnkhod · 201 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">108</td>
 <td><a href="https://github.com/b1rigu"><img src="https://avatars.githubusercontent.com/u/98158217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b1rigu"><b>Biligjargal Ganbold</b></a><br><sub>&#64;b1rigu · 2 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -996,7 +987,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">109</td>
+<td align="right">108</td>
 <td><a href="https://github.com/aravt-mn"><img src="https://avatars.githubusercontent.com/u/8475511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aravt-mn"><b>Aravt</b></a><br><sub>&#64;aravt-mn · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -1005,13 +996,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">109</td>
 <td><a href="https://github.com/bashuu"><img src="https://avatars.githubusercontent.com/u/34757946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashuu"><b>Sumyakhuu Ganbayar</b></a><br><sub>&#64;bashuu · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">110</td>
+<td><a href="https://github.com/mnkhod"><img src="https://avatars.githubusercontent.com/u/46494779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mnkhod"><b>Munkh-Od</b></a><br><sub>&#64;mnkhod · 201 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">111</td>
@@ -1074,7 +1074,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 163 of 506 discovered developers (343 awaiting measurement).
+- **Measured:** 163 of 710 discovered developers (547 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

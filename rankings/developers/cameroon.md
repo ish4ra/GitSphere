@@ -142,24 +142,24 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/tegha-romeo"><img src="https://avatars.githubusercontent.com/u/180978410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tegha-romeo"><b>tegha-romeo</b></a><br><sub>&#64;tegha-romeo</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">37</td>
+<td><sub>Bangante, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/patrick-thadeus01"><img src="https://avatars.githubusercontent.com/u/140690836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patrick-thadeus01"><b>Ichu Thadeus N.</b></a><br><sub>&#64;patrick-thadeus01</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">38</td>
 <td><sub>Douala Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Kanjo-Elkamira-Ndi"><img src="https://avatars.githubusercontent.com/u/97769140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kanjo-Elkamira-Ndi"><b>Alchemy Codes</b></a><br><sub>&#64;Kanjo-Elkamira-Ndi</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">60</td>
 <td><sub>Yaoundé Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/tegha-romeo"><img src="https://avatars.githubusercontent.com/u/180978410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tegha-romeo"><b>tegha-romeo</b></a><br><sub>&#64;tegha-romeo</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">37</td>
-<td><sub>Bangante, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -359,17 +359,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/simo97"><img src="https://avatars.githubusercontent.com/u/14660547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simo97"><b>adonis simo</b></a><br><sub>&#64;simo97</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">143</td>
+<td><sub>Douala, Cameroun</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/Marcraphael12"><img src="https://avatars.githubusercontent.com/u/68046127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcraphael12"><b>Marc Raphael</b></a><br><sub>&#64;Marcraphael12</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">58</td>
 <td><sub>Yaounde, Center, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/simo97"><img src="https://avatars.githubusercontent.com/u/14660547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simo97"><b>adonis simo</b></a><br><sub>&#64;simo97</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">143</td>
-<td><sub>Douala, Cameroun</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>

@@ -485,17 +485,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/robertnisipeanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertnisipeanu/mgu-store"><b>robertnisipeanu/mgu-store</b></a><br><sub>App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks</sub></td>
+<td align="right"><b>1,148</b></td>
+<td align="right">165</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/cretueusebiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cretueusebiu/laravel-nuxt"><b>cretueusebiu/laravel-nuxt</b></a><br><sub>A Laravel-Nuxt starter kit.</sub></td>
 <td align="right"><b>1,141</b></td>
 <td align="right">248</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/robertnisipeanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertnisipeanu/mgu-store"><b>robertnisipeanu/mgu-store</b></a><br><sub>App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks</sub></td>
-<td align="right"><b>1,124</b></td>
-<td align="right">162</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -549,7 +549,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/carcabot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carcabot/tiktok-signature"><b>carcabot/tiktok-signature</b></a><br><sub>Generate tiktok signature token using node</sub></td>
-<td align="right"><b>1,063</b></td>
+<td align="right"><b>1,062</b></td>
 <td align="right">346</td>
 <td>JavaScript</td>
 </tr>
@@ -564,7 +564,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/adrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrg/xdg"><b>adrg/xdg</b></a><br><sub>Go implementation of the XDG Base Directory Specification and XDG user directories</sub></td>
 <td align="right"><b>1,034</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -612,7 +612,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/mariusbancila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariusbancila/stduuid"><b>mariusbancila/stduuid</b></a><br><sub>A C++17 cross-platform implementation for UUIDs</sub></td>
-<td align="right"><b>928</b></td>
+<td align="right"><b>929</b></td>
 <td align="right">131</td>
 <td>C++</td>
 </tr>
@@ -626,7 +626,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/cosdensolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cosdensolutions/code"><b>cosdensolutions/code</b></a><br><sub>Source code for all Cosden Solutions videos</sub></td>
-<td align="right"><b>914</b></td>
+<td align="right"><b>913</b></td>
 <td align="right">439</td>
 <td>TypeScript</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 782 stars; 150 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- 110 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

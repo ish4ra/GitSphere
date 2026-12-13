@@ -14,9 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **77** | 10 Dec 2026 | <a href="../data/KN.json">JSON</a> |
+| 🟡 Provisional | **86** | 10 Dec 2026 | <a href="../data/KN.json">JSON</a> |
 
-> **Not yet re-verified.** 37 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 32 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -41,7 +41,7 @@
 <td align="right">3</td>
 <td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/bench-scripts"><b>haydenjames/bench-scripts</b></a><br><sub>A compilation of Linux server benchmarking scripts.</sub></td>
 <td align="right"><b>1,192</b></td>
-<td align="right">167</td>
+<td align="right">166</td>
 <td>—</td>
 </tr>
 <tr>
@@ -74,489 +74,552 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/mysqlmonitor-script"><b>haydenjames/mysqlmonitor-script</b></a><br><sub>MySQL Monitor for the Terminal: A quick tool to view MySQL runtime and performance metrics.</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">8</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/Volkanite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Volkanite/TestSpoof"><b>Volkanite/TestSpoof</b></a><br><sub>Spoof Windows Test Signing Mode</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">8</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/btwallet"><b>RaoFoundation/btwallet</b></a> <sub>archived</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">30</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/Thutmose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thutmose/Pokecube"><b>Thutmose/Pokecube</b></a><br><sub>Primary Development has moved to: https://github.com/Pokecube-Development</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">6</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
+<td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/VPS-Disk-Latency-Bench"><b>haydenjames/VPS-Disk-Latency-Bench</b></a><br><sub>Latency-focused disk benchmarks for Linux VPS environments.</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">1</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/async-substrate-interface"><b>RaoFoundation/async-substrate-interface</b></a> <sub>archived</sub><br><sub>Modernised py-substrate-interface and associated utils</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><img src="https://github.com/typebrook.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/typebrook/helper"><b>typebrook/helper</b></a><br><sub>My commonly used scripts and dotfiles. Maybe you&#39;ll find something useful here</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">15</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/polyseed_dart"><b>cake-tech/polyseed&#95;dart</b></a><br><sub>Mnemonic seed dart library for Monero and other CryptoNote-based currencies.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">16</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/cakewallet-guides"><b>cake-tech/cakewallet-guides</b></a> <sub>archived</sub><br><sub>Cake Wallet Guides and Support Resources</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">11</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">17</td>
+<td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/cf-colo-watcher"><b>haydenjames/cf-colo-watcher</b></a><br><sub>Monitor which Cloudflare colo is serving your requests, with TTFB and cache status, in real time.</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/ledger-flutter-plus-plugins"><b>cake-tech/ledger-flutter-plus-plugins</b></a><br><sub>A collection of Flutter plugins to scan, connect &amp; sign transactions using Ledger devices using USB &amp; BLE</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">19</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/cake-docs"><b>cake-tech/cake-docs</b></a> <sub>archived</sub><br><sub>Cake Wallet Documentation</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">20</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/upptime-cakewallet"><b>cake-tech/upptime-cakewallet</b></a> <sub>archived</sub><br><sub>📈 Uptime monitor and status page for Cake Labs LLC, powered by &#64;upptime</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>Markdown</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">21</td>
+<td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/dirty-frag-check"><b>haydenjames/dirty-frag-check</b></a><br><sub>Read-only checker for CVE-2026-43284 / CVE-2026-43500 (Dirty Frag) Linux kernel local-root vulns</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/bittensor-drand"><b>RaoFoundation/bittensor-drand</b></a> <sub>archived</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">9</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">23</td>
+<td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/100-Linux-Commands"><b>haydenjames/100-Linux-Commands</b></a><br><sub>100+ Linux commands</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/Allisterh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allisterh/Large-BVAR-Python-codes-"><b>Allisterh/Large-BVAR-Python-codes-</b></a><br><sub>Python estimation of a large Bayesian VAR.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">25</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/autoforward-autoconvert-legacy"><b>cake-tech/autoforward-autoconvert-legacy</b></a><br><sub>LEGACY (2022) cron scripts, superseded by cake-tech/autoforward-autoconvert (fork of MAGICGrants/autoforward-autoconver…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">26</td>
+<td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/CVE-2026-31431-check"><b>haydenjames/CVE-2026-31431-check</b></a><br><sub>Read-only checker for CVE-2026-31431 (algif&#95;aead local root). Reports kernel/module state and suggests mitigations.</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/discourse-stats-helper"><b>haydenjames/discourse-stats-helper</b></a><br><sub>Interactive Bash script for quickly viewing Discourse forum metrics via the statistics.json API.</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/bitbox_flutter"><b>cake-tech/bitbox&#95;flutter</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">29</td>
 <td><img src="https://github.com/shopxlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shopxlabs/shopxcommunity"><b>shopxlabs/shopxcommunity</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">30</td>
 <td><img src="https://github.com/25x-casino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/25x-casino/eldorado"><b>25x-casino/eldorado</b></a><br><sub>Online Secure MultiCoins Wallet</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">31</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/cw"><b>cake-tech/cw</b></a> <sub>archived</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">32</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/cake_backup"><b>cake-tech/cake&#95;backup</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">33</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/ledger-bitcoin"><b>cake-tech/ledger-bitcoin</b></a> <sub>archived</sub><br><sub>A Flutter Ledger App Plugin for the Bitcoin blockchain</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">34</td>
 <td><img src="https://github.com/Anonymous-Partners.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anonymous-Partners/traderJS"><b>Anonymous-Partners/traderJS</b></a> <sub>archived</sub><br><sub>Simple nodejs module to help clean up placing orders through tradovate&#39;s api</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">35</td>
+<td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/discourse-health-check"><b>haydenjames/discourse-health-check</b></a><br><sub>One-shot health overview for a Discourse forum server: system resources, Docker, all Discourse services, backups, TLS,…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/CWMonero"><b>cake-tech/CWMonero</b></a> <sub>archived</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><img src="https://github.com/Assetbasefoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Assetbasefoundation/AssetBase-CrowdSale-Token"><b>Assetbasefoundation/AssetBase-CrowdSale-Token</b></a></td>
+<td align="right">37</td>
+<td><img src="https://github.com/Assetbasefoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Assetbasefoundation/AssetBase-CrowdSale-Token"><b>Assetbasefoundation/AssetBase-CrowdSale-Token</b></a><br><sub>CrowdSale Token ERC20 Code Review</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">38</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/android-test-task"><b>cake-tech/android-test-task</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">39</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/ledger-nano"><b>cake-tech/ledger-nano</b></a> <sub>archived</sub><br><sub>A Flutter Ledger App Plugin for the Nano Blockchain.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">32</td>
-<td><img src="https://github.com/GabriellaLaPlace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GabriellaLaPlace/Data-Analyst-Portfolio-ProjectHandWashingDiscoveryFromDataCamp"><b>GabriellaLaPlace/Data-Analyst-Portfolio-ProjectHandWashingDiscoveryFromDataCamp</b></a></td>
+<td align="right">40</td>
+<td><img src="https://github.com/GabriellaLaPlace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GabriellaLaPlace/Data-Analyst-Portfolio-ProjectHandWashingDiscoveryFromDataCamp"><b>GabriellaLaPlace/Data-Analyst-Portfolio-ProjectHandWashingDiscoveryFromDataCamp</b></a><br><sub>Data-Analyst-Portfolio-Project-Hand Washing Discovery From DataCamp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">41</td>
+<td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/Arch-WiPi"><b>haydenjames/Arch-WiPi</b></a><br><sub>Official Arch WiPi project page -&gt;</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/koepp92260.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koepp92260/api"><b>koepp92260/api</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">34</td>
-<td><img src="https://github.com/PatcharaGun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PatcharaGun/FAI"><b>PatcharaGun/FAI</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Lua</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><img src="https://github.com/SimpledPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpledPro/Crypto-StartUp"><b>SimpledPro/Crypto-StartUp</b></a></td>
+<td align="right">43</td>
+<td><img src="https://github.com/SimpledPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpledPro/Crypto-StartUp"><b>SimpledPro/Crypto-StartUp</b></a><br><sub>Basic frontend</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">44</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/trezor-flutter"><b>cake-tech/trezor-flutter</b></a><br><sub>A Flutter library to interact with trezor devices (mainly Safe 7)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">45</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/docs-assets"><b>cake-tech/docs-assets</b></a><br><sub>Screenshots used on docs.cakewallet.com. Images only.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">46</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/monerocom-charts"><b>cake-tech/monerocom-charts</b></a><br><sub>Public charts used for the Monero.com website</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">47</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/trezor_connect"><b>cake-tech/trezor&#95;connect</b></a><br><sub>A Flutter Package for the Trezor Connect Plattform</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Aloapollo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aloapollo/Aloapollo"><b>Aloapollo/Aloapollo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">49</td>
 <td><img src="https://github.com/bankcoin-capital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bankcoin-capital/contracts"><b>bankcoin-capital/contracts</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">50</td>
 <td><img src="https://github.com/bankcoincapital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bankcoincapital/assets"><b>bankcoincapital/assets</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">51</td>
 <td><img src="https://github.com/boesequeenie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boesequeenie/boesequeenie"><b>boesequeenie/boesequeenie</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">52</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/builds"><b>cake-tech/builds</b></a><br><sub>Repository for distributing test builds</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">53</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/dnssec_proof"><b>cake-tech/dnssec&#95;proof</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">54</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/ledger-ethereum"><b>cake-tech/ledger-ethereum</b></a> <sub>archived</sub><br><sub>A Flutter Ledger App Plugin for the Ethereum blockchain</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">55</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/ledger-litecoin"><b>cake-tech/ledger-litecoin</b></a> <sub>archived</sub><br><sub>A Flutter Ledger App Plugin for the Litecoin and Bitcoin Cash blockchain</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">56</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/topaz-swift"><b>cake-tech/topaz-swift</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">57</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/zcash_dart"><b>cake-tech/zcash&#95;dart</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">58</td>
 <td><img src="https://github.com/cryptodeposit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptodeposit/crypto-deposit-contracts"><b>cryptodeposit/crypto-deposit-contracts</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Daesha777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Daesha777/Pipelines"><b>Daesha777/Pipelines</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">60</td>
 <td><img src="https://github.com/decentralfi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decentralfi/.github"><b>decentralfi/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">61</td>
 <td><img src="https://github.com/dimonvordamiones.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimonvordamiones/dimonvordamiones"><b>dimonvordamiones/dimonvordamiones</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Dore133.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dore133/JenkinsProgram"><b>Dore133/JenkinsProgram</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">63</td>
 <td><img src="https://github.com/dparis164.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dparis164/hello_test"><b>dparis164/hello&#95;test</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">64</td>
 <td><img src="https://github.com/EvolutionOfGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EvolutionOfGaming/EOG-Beta-Bug-Reporting"><b>EvolutionOfGaming/EOG-Beta-Bug-Reporting</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">65</td>
 <td><img src="https://github.com/GiggyDragoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GiggyDragoon/haxe"><b>GiggyDragoon/haxe</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">66</td>
 <td><img src="https://github.com/gildercoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gildercoin/spec"><b>gildercoin/spec</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">67</td>
 <td><img src="https://github.com/GoatVPN-Technologies-Corp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoatVPN-Technologies-Corp/desktop-app"><b>GoatVPN-Technologies-Corp/desktop-app</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">68</td>
+<td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/discourse-vetter"><b>haydenjames/discourse-vetter</b></a><br><sub>Discourse plugin that vets new sign-ups against AbuseIPDB, StopForumSpam and IP blocklists (Spamhaus DROP, CrowdSec, Fi…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/JL-Scorpion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JL-Scorpion/Pascal-Lessonn"><b>JL-Scorpion/Pascal-Lessonn</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">70</td>
 <td><img src="https://github.com/kemare2012.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kemare2012/antibiotics_use"><b>kemare2012/antibiotics&#95;use</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">71</td>
 <td><img src="https://github.com/ky-martin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ky-martin/Data-Science-Capstone"><b>ky-martin/Data-Science-Capstone</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">72</td>
 <td><img src="https://github.com/lgayc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lgayc/montrack-web"><b>lgayc/montrack-web</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">73</td>
 <td><img src="https://github.com/ll1301.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ll1301/t"><b>ll1301/t</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">74</td>
 <td><img src="https://github.com/lubberayescobar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lubberayescobar/lubberayescobar"><b>lubberayescobar/lubberayescobar</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">75</td>
 <td><img src="https://github.com/mercedesbenzley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mercedesbenzley/mercedesbenzley"><b>mercedesbenzley/mercedesbenzley</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">76</td>
 <td><img src="https://github.com/nnaajones.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nnaajones/datasciencecoursera-repo"><b>nnaajones/datasciencecoursera-repo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">77</td>
 <td><img src="https://github.com/notryhardfirsglad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/notryhardfirsglad/notryhardfirsglad"><b>notryhardfirsglad/notryhardfirsglad</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">78</td>
 <td><img src="https://github.com/quotexvc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quotexvc/Quotex"><b>quotexvc/Quotex</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">79</td>
 <td><img src="https://github.com/shadriandancingman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadriandancingman/shadriandancingman"><b>shadriandancingman/shadriandancingman</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Sofrinix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sofrinix/IP2ORG"><b>Sofrinix/IP2ORG</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">81</td>
 <td><img src="https://github.com/SusuChief.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SusuChief/susumi-telegram-bot"><b>SusuChief/susumi-telegram-bot</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">82</td>
 <td><img src="https://github.com/TechwithD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TechwithD/cloud-playground"><b>TechwithD/cloud-playground</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">83</td>
 <td><img src="https://github.com/valygo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valygo/logo"><b>valygo/logo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">84</td>
 <td><img src="https://github.com/VeniGroup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VeniGroup/KPNcontracts"><b>VeniGroup/KPNcontracts</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Viridia-Research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Viridia-Research/.github"><b>Viridia-Research/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">86</td>
 <td><img src="https://github.com/vpn-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vpn-testing/VPN"><b>vpn-testing/VPN</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -570,10 +633,10 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 77 attributed candidates are tracked.
-- 37 entries were carried over from the previous dataset and are pending revalidation.
-- 52 multi-repository owners are queued for expansion.
-- **Location discovery:** term 23 of 47 in round 1.
+- **Cutoff:** the last listed repository has 0 stars; 86 attributed candidates are tracked.
+- 32 entries were carried over from the previous dataset and are pending revalidation.
+- 51 multi-repository owners are queued for expansion.
+- **Location discovery:** term 26 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

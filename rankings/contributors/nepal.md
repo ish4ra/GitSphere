@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **146** | 24 Nov 2026 | <a href="../../data/contributors/NP.json">JSON</a> |
+| 🟡 Provisional | **146** | 26 Nov 2026 | <a href="../../data/contributors/NP.json">JSON</a> |
 
 </div>
 
@@ -826,15 +826,6 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/ashokpant"><img src="https://avatars.githubusercontent.com/u/1482925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashokpant"><b>Ashok Kumar Pant</b></a><br><sub>&#64;ashokpant · 208 followers</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">66</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/pushitchaudhary"><img src="https://avatars.githubusercontent.com/u/56717453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pushitchaudhary"><b>Pushit Chaudhary</b></a><br><sub>&#64;pushitchaudhary · 1,369 followers</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">51</td>
@@ -843,12 +834,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/bsantosh909"><img src="https://avatars.githubusercontent.com/u/23402178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsantosh909"><b>Santosh Bhandari</b></a><br><sub>&#64;bsantosh909 · 126 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">50</td>
 <td align="right">15</td>
 <td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/ashokpant"><img src="https://avatars.githubusercontent.com/u/1482925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashokpant"><b>Ashok Kumar Pant</b></a><br><sub>&#64;ashokpant · 208 followers</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">64</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -898,7 +898,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/nix1947"><img src="https://avatars.githubusercontent.com/u/15655524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nix1947"><b>Manoj Gautam</b></a><br><sub>&#64;nix1947 · 102 followers</sub></td>
+<td><a href="https://github.com/nix1947"><img src="https://avatars.githubusercontent.com/u/15655524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nix1947"><b>Manoj Gautam</b></a><br><sub>&#64;nix1947 · 103 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">51</td>
 <td align="right">4</td>
@@ -979,7 +979,7 @@
 </tr>
 <tr>
 <td align="right">107</td>
-<td><a href="https://github.com/OracleBrain"><img src="https://avatars.githubusercontent.com/u/121432807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OracleBrain"><b>Aashis Jha</b></a><br><sub>&#64;OracleBrain · 15,964 followers</sub></td>
+<td><a href="https://github.com/OracleBrain"><img src="https://avatars.githubusercontent.com/u/121432807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OracleBrain"><b>Aashis Jha</b></a><br><sub>&#64;OracleBrain · 15,958 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">26</td>
 <td align="right">3</td>
@@ -1344,7 +1344,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 161 of 865 discovered developers (704 awaiting measurement).
+- **Measured:** 161 of 868 discovered developers (707 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **118** | 24 Nov 2026 | <a href="../../data/contributors/TJ.json">JSON</a> |
+| 🟡 Provisional | **118** | 26 Nov 2026 | <a href="../../data/contributors/TJ.json">JSON</a> |
 
 </div>
 
@@ -484,19 +484,19 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/RahimovAbdurahmon"><img src="https://avatars.githubusercontent.com/u/142809002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahimovAbdurahmon"><b>RahimovAbdurahmon</b></a><br><sub>&#64;RahimovAbdurahmon · 267 followers</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">34</td>
-<td align="right">0</td>
+<td><a href="https://github.com/CodeByMaks"><img src="https://avatars.githubusercontent.com/u/127545106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeByMaks"><b>Muhsin Behbudov</b></a><br><sub>&#64;CodeByMaks · 8 followers</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">35</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/CodeByMaks"><img src="https://avatars.githubusercontent.com/u/127545106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeByMaks"><b>Muhsin Behbudov</b></a><br><sub>&#64;CodeByMaks · 8 followers</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">35</td>
-<td align="right">3</td>
+<td><a href="https://github.com/RahimovAbdurahmon"><img src="https://avatars.githubusercontent.com/u/142809002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahimovAbdurahmon"><b>RahimovAbdurahmon</b></a><br><sub>&#64;RahimovAbdurahmon · 267 followers</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">32</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

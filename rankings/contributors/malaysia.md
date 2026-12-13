@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **148** | 24 Nov 2026 | <a href="../../data/contributors/MY.json">JSON</a> |
+| 🟡 Provisional | **148** | 26 Nov 2026 | <a href="../../data/contributors/MY.json">JSON</a> |
 
 </div>
 
@@ -655,7 +655,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/AnuarRazii"><img src="https://avatars.githubusercontent.com/u/182597573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnuarRazii"><b>Human In The Loop</b></a><br><sub>&#64;AnuarRazii · 223 followers</sub></td>
+<td><a href="https://github.com/AnuarRazii"><img src="https://avatars.githubusercontent.com/u/182597573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnuarRazii"><b>Human In The Loop</b></a><br><sub>&#64;AnuarRazii · 225 followers</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">39</td>
 <td align="right">20</td>
@@ -952,7 +952,7 @@
 </tr>
 <tr>
 <td align="right">104</td>
-<td><a href="https://github.com/zineanteoh"><img src="https://avatars.githubusercontent.com/u/58854510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zineanteoh"><b>Zi Nean Teoh</b></a><br><sub>&#64;zineanteoh · 102 followers</sub></td>
+<td><a href="https://github.com/zineanteoh"><img src="https://avatars.githubusercontent.com/u/58854510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zineanteoh"><b>Zi Nean Teoh</b></a><br><sub>&#64;zineanteoh · 101 followers</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">34</td>
 <td align="right">5</td>
@@ -961,21 +961,21 @@
 </tr>
 <tr>
 <td align="right">105</td>
-<td><a href="https://github.com/teohhanhui"><img src="https://avatars.githubusercontent.com/u/548843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teohhanhui"><b>Teoh Han Hui</b></a><br><sub>&#64;teohhanhui · 199 followers</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">6</td>
-<td align="right">7</td>
-<td align="right">16</td>
-<td align="right">13</td>
-</tr>
-<tr>
-<td align="right">106</td>
 <td><a href="https://github.com/darwishathibi"><img src="https://avatars.githubusercontent.com/u/119912350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darwishathibi"><b>Darwis Shathibi</b></a><br><sub>&#64;darwishathibi · 121 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">106</td>
+<td><a href="https://github.com/teohhanhui"><img src="https://avatars.githubusercontent.com/u/548843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teohhanhui"><b>Teoh Han Hui</b></a><br><sub>&#64;teohhanhui · 200 followers</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">6</td>
+<td align="right">7</td>
+<td align="right">17</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">107</td>
@@ -1362,7 +1362,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 918 discovered developers (753 awaiting measurement).
+- **Measured:** 165 of 923 discovered developers (758 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

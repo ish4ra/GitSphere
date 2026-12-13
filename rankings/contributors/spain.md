@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **147** | 24 Nov 2026 | <a href="../../data/contributors/ES.json">JSON</a> |
+| 🟡 Provisional | **147** | 26 Nov 2026 | <a href="../../data/contributors/ES.json">JSON</a> |
 
 </div>
 
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/jgsogo"><img src="https://avatars.githubusercontent.com/u/1406456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgsogo"><b>Javier G. Sogo</b></a><br><sub>&#64;jgsogo · 100 followers</sub></td>
+<td><a href="https://github.com/jgsogo"><img src="https://avatars.githubusercontent.com/u/1406456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgsogo"><b>Javier G. Sogo</b></a><br><sub>&#64;jgsogo · 101 followers</sub></td>
 <td align="right"><b>5,033</b></td>
 <td align="right">4,625</td>
 <td align="right">354</td>
@@ -223,7 +223,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/joseluisgs"><img src="https://avatars.githubusercontent.com/u/47913953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joseluisgs"><b>José Luis González Sánchez</b></a><br><sub>&#64;joseluisgs · 663 followers</sub></td>
+<td><a href="https://github.com/joseluisgs"><img src="https://avatars.githubusercontent.com/u/47913953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joseluisgs"><b>José Luis González Sánchez</b></a><br><sub>&#64;joseluisgs · 664 followers</sub></td>
 <td align="right"><b>2,894</b></td>
 <td align="right">2,860</td>
 <td align="right">0</td>
@@ -421,6 +421,15 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/userquin"><img src="https://avatars.githubusercontent.com/u/6311119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/userquin"><b>Joaquín Sánchez</b></a><br><sub>&#64;userquin · 576 followers</sub></td>
+<td align="right"><b>1,581</b></td>
+<td align="right">864</td>
+<td align="right">398</td>
+<td align="right">243</td>
+<td align="right">55</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/vitalets"><img src="https://avatars.githubusercontent.com/u/1473072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vitalets"><b>Vitaliy Potapov</b></a><br><sub>&#64;vitalets · 735 followers</sub></td>
 <td align="right"><b>1,574</b></td>
 <td align="right">1,537</td>
@@ -429,7 +438,7 @@
 <td align="right">22</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/AntoniHub"><img src="https://avatars.githubusercontent.com/u/101680847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntoniHub"><b>Antonio Rodriguez Farias</b></a><br><sub>&#64;AntoniHub · 603 followers</sub></td>
 <td align="right"><b>1,537</b></td>
 <td align="right">1,533</td>
@@ -438,7 +447,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/jirikuncar"><img src="https://avatars.githubusercontent.com/u/189798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jirikuncar"><b>Jiri Kuncar</b></a><br><sub>&#64;jirikuncar · 133 followers</sub></td>
 <td align="right"><b>1,529</b></td>
 <td align="right">533</td>
@@ -447,22 +456,13 @@
 <td align="right">461</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/horacioh"><img src="https://avatars.githubusercontent.com/u/725120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/horacioh"><b>Horacio Herrera</b></a><br><sub>&#64;horacioh · 225 followers</sub></td>
 <td align="right"><b>1,506</b></td>
 <td align="right">935</td>
 <td align="right">447</td>
 <td align="right">11</td>
 <td align="right">91</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/userquin"><img src="https://avatars.githubusercontent.com/u/6311119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/userquin"><b>Joaquín Sánchez</b></a><br><sub>&#64;userquin · 576 followers</sub></td>
-<td align="right"><b>1,448</b></td>
-<td align="right">808</td>
-<td align="right">367</td>
-<td align="right">203</td>
-<td align="right">51</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -602,7 +602,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/mysticaltech"><img src="https://avatars.githubusercontent.com/u/518555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mysticaltech"><b>K. N.</b></a><br><sub>&#64;mysticaltech · 230 followers</sub></td>
-<td align="right"><b>825</b></td>
+<td align="right"><b>828</b></td>
 <td align="right">677</td>
 <td align="right">119</td>
 <td align="right">6</td>
@@ -682,7 +682,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/roziscoding"><img src="https://avatars.githubusercontent.com/u/3948961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roziscoding"><b>Roz</b></a><br><sub>&#64;roziscoding · 413 followers</sub></td>
+<td><a href="https://github.com/roziscoding"><img src="https://avatars.githubusercontent.com/u/3948961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roziscoding"><b>Roz</b></a><br><sub>&#64;roziscoding · 412 followers</sub></td>
 <td align="right"><b>680</b></td>
 <td align="right">463</td>
 <td align="right">122</td>
@@ -1353,7 +1353,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 1,390 discovered developers (1,233 awaiting measurement).
+- **Measured:** 157 of 1,391 discovered developers (1,234 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 125 in round 1.

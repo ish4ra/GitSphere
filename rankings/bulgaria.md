@@ -535,8 +535,8 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/itay-grudev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itay-grudev/SingleApplication"><b>itay-grudev/SingleApplication</b></a><br><sub>Replacement of QtSingleApplication for Qt 5 and Qt 6 with support for inter-instance communication.</sub></td>
-<td align="right"><b>1,013</b></td>
-<td align="right">247</td>
+<td align="right"><b>1,012</b></td>
+<td align="right">246</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -591,7 +591,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/djlastnight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djlastnight/KeyboardSplitterXbox"><b>djlastnight/KeyboardSplitterXbox</b></a><br><sub>Creates up to 4 virtual xbox 360 controllers and feeds them via one or more keyboards.</sub></td>
-<td align="right"><b>894</b></td>
+<td align="right"><b>895</b></td>
 <td align="right">73</td>
 <td>C#</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 691 stars; 150 attributed candidates are tracked.
-- 114 multi-repository owners are queued for expansion.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

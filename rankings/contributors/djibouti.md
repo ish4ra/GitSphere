@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **79** | 24 Nov 2026 | <a href="../../data/contributors/DJ.json">JSON</a> |
+| 🟡 Provisional | **79** | 26 Nov 2026 | <a href="../../data/contributors/DJ.json">JSON</a> |
 
 </div>
 
@@ -106,15 +106,6 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/sammed384"><img src="https://avatars.githubusercontent.com/u/182732033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammed384"><b>Samatar Mohamed Ali</b></a><br><sub>&#64;sammed384 · 4 followers</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">83</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/jibo-zz"><img src="https://avatars.githubusercontent.com/u/276805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jibo-zz"><b>Mohamed Cheikh</b></a><br><sub>&#64;jibo-zz · 5 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">58</td>
@@ -123,13 +114,22 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><a href="https://github.com/Captain-iiro"><img src="https://avatars.githubusercontent.com/u/104092245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Captain-iiro"><b>Captain iiro (Abdourahman)</b></a><br><sub>&#64;Captain-iiro · 26 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">39</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/moustapha-aden"><img src="https://avatars.githubusercontent.com/u/168269942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moustapha-aden"><b>MOUSTAPHA ADEN DIRIYEH</b></a><br><sub>&#64;moustapha-aden · 11 followers</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">58</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -142,6 +142,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/sammed384"><img src="https://avatars.githubusercontent.com/u/182732033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammed384"><b>Samatar Mohamed Ali</b></a><br><sub>&#64;sammed384 · 4 followers</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">64</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/nassir-cybersan"><img src="https://avatars.githubusercontent.com/u/278711846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nassir-cybersan"><b>ABDELNASSIR</b></a><br><sub>&#64;nassir-cybersan · 0 followers</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">68</td>
@@ -150,20 +159,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/rahimamem03-debug"><img src="https://avatars.githubusercontent.com/u/251786027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahimamem03-debug"><b>Rahima Moussoulouhou Eddine</b></a><br><sub>&#64;rahimamem03-debug · 1 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">49</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/moustapha-aden"><img src="https://avatars.githubusercontent.com/u/168269942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moustapha-aden"><b>MOUSTAPHA ADEN DIRIYEH</b></a><br><sub>&#64;moustapha-aden · 11 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">44</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

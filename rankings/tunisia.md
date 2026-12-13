@@ -94,7 +94,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Zephkek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive"><b>Zephkek/Asus-ROG-Aml-Deep-Dive</b></a><br><sub>A deep dive into the ACPI.sys DPC latency problems on Asus ROG laptops</sub></td>
-<td align="right"><b>1,000</b></td>
+<td align="right"><b>1,001</b></td>
 <td align="right">21</td>
 <td>ASL</td>
 </tr>
@@ -290,7 +290,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Zephkek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zephkek/XStoreUnlocker"><b>Zephkek/XStoreUnlocker</b></a><br><sub>DLC unlocker for Microsoft Store and Xbox PC games.</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">25</td>
 <td>C++</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 112 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- 140 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

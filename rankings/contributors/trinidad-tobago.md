@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 24 Nov 2026 | <a href="../../data/contributors/TT.json">JSON</a> |
+| 🟡 Provisional | **100** | 26 Nov 2026 | <a href="../../data/contributors/TT.json">JSON</a> |
 
 </div>
 
@@ -170,11 +170,11 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Brandonbr1"><img src="https://avatars.githubusercontent.com/u/74426342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brandonbr1"><b>Java sauce</b></a><br><sub>&#64;Brandonbr1 · 12 followers</sub></td>
-<td align="right"><b>318</b></td>
-<td align="right">290</td>
-<td align="right">7</td>
+<td align="right"><b>328</b></td>
+<td align="right">297</td>
+<td align="right">8</td>
 <td align="right">0</td>
-<td align="right">9</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -187,15 +187,6 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Snickdx"><img src="https://avatars.githubusercontent.com/u/5845054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snickdx"><b>Nicholas Mendez</b></a><br><sub>&#64;Snickdx · 51 followers</sub></td>
-<td align="right"><b>279</b></td>
-<td align="right">246</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/joes9987"><img src="https://avatars.githubusercontent.com/u/46075221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joes9987"><b>Joseph Singh</b></a><br><sub>&#64;joes9987 · 1 followers</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">128</td>
@@ -204,7 +195,7 @@
 <td align="right">49</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/mungruez"><img src="https://avatars.githubusercontent.com/u/16914862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mungruez"><b>Zaakir Mungrue</b></a><br><sub>&#64;mungruez · 4 followers</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">206</td>
@@ -213,7 +204,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/martial-plains"><img src="https://avatars.githubusercontent.com/u/41553768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martial-plains"><b>Allister Isaiah Harvey</b></a><br><sub>&#64;martial-plains · 5 followers</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">166</td>
@@ -222,7 +213,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/J4m331"><img src="https://avatars.githubusercontent.com/u/80857027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/J4m331"><b>Jameel Ali</b></a><br><sub>&#64;J4m331 · 10 followers</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">176</td>
@@ -231,7 +222,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/IshikaGopie"><img src="https://avatars.githubusercontent.com/u/60522247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IshikaGopie"><b>Ishika&#95;Gopie</b></a><br><sub>&#64;IshikaGopie · 3 followers</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">159</td>
@@ -240,7 +231,7 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/dillonganpat"><img src="https://avatars.githubusercontent.com/u/196722205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dillonganpat"><b>Dillon Ganpat</b></a><br><sub>&#64;dillonganpat · 0 followers</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">130</td>
@@ -249,13 +240,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Septerm"><img src="https://avatars.githubusercontent.com/u/83568042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Septerm"><b>Garion Charles</b></a><br><sub>&#64;Septerm · 0 followers</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">144</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/Snickdx"><img src="https://avatars.githubusercontent.com/u/5845054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snickdx"><b>Nicholas Mendez</b></a><br><sub>&#64;Snickdx · 51 followers</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">133</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">27</td>

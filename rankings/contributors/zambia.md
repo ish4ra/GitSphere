@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **126** | 24 Nov 2026 | <a href="../../data/contributors/ZM.json">JSON</a> |
+| 🟡 Provisional | **126** | 26 Nov 2026 | <a href="../../data/contributors/ZM.json">JSON</a> |
 
 </div>
 
@@ -98,8 +98,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/marksikaundi"><img src="https://avatars.githubusercontent.com/u/58531374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marksikaundi"><b>Mark Sikaundi</b></a><br><sub>&#64;marksikaundi · 221 followers</sub></td>
-<td align="right"><b>727</b></td>
-<td align="right">708</td>
+<td align="right"><b>764</b></td>
+<td align="right">744</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -745,6 +745,15 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/KMKCODER"><img src="https://avatars.githubusercontent.com/u/66021442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KMKCODER"><b>Kapembwa Kangali</b></a><br><sub>&#64;KMKCODER · 250 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">13</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/JojoBaPb"><img src="https://avatars.githubusercontent.com/u/117759646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JojoBaPb"><b>Sipo Joe Mudenda</b></a><br><sub>&#64;JojoBaPb · 95 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">25</td>
@@ -753,7 +762,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/ChrisSelemani"><img src="https://avatars.githubusercontent.com/u/126003120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrisSelemani"><b>ChrisSelemani</b></a><br><sub>&#64;ChrisSelemani · 4 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">23</td>
@@ -762,7 +771,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/makayi"><img src="https://avatars.githubusercontent.com/u/16419710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makayi"><b>Mbuyu Makayi</b></a><br><sub>&#64;makayi · 88 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">25</td>
@@ -771,20 +780,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/sjtgs"><img src="https://avatars.githubusercontent.com/u/7236041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sjtgs"><b>Joshua Chipile</b></a><br><sub>&#64;sjtgs · 76 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">24</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/KMKCODER"><img src="https://avatars.githubusercontent.com/u/66021442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KMKCODER"><b>Kapembwa Kangali</b></a><br><sub>&#64;KMKCODER · 240 followers</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">10</td>
-<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

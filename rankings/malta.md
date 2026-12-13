@@ -73,8 +73,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/salitronic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salitronic/eda-agent"><b>salitronic/eda-agent</b></a><br><sub>Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, ed…</sub></td>
-<td align="right"><b>470</b></td>
-<td align="right">101</td>
+<td align="right"><b>477</b></td>
+<td align="right">104</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -444,7 +444,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/schembriaiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schembriaiden/helium-browser-nix-flake"><b>schembriaiden/helium-browser-nix-flake</b></a><br><sub>Nix Flake for Helium Browser</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">13</td>
 <td>Nix</td>
 </tr>

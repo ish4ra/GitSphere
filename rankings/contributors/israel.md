@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **157** | 24 Nov 2026 | <a href="../../data/contributors/IL.json">JSON</a> |
+| 🟡 Provisional | **157** | 26 Nov 2026 | <a href="../../data/contributors/IL.json">JSON</a> |
 
 </div>
 
@@ -106,6 +106,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/t0mer"><img src="https://avatars.githubusercontent.com/u/4478920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t0mer"><b>Tomer Klein</b></a><br><sub>&#64;t0mer · 214 followers</sub></td>
+<td align="right"><b>5,391</b></td>
+<td align="right">4,690</td>
+<td align="right">593</td>
+<td align="right">1</td>
+<td align="right">19</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/szabgab"><img src="https://avatars.githubusercontent.com/u/48833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szabgab"><b>Gábor Szabó</b></a><br><sub>&#64;szabgab · 736 followers</sub></td>
 <td align="right"><b>5,307</b></td>
 <td align="right">4,795</td>
@@ -114,22 +123,13 @@
 <td align="right">190</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/gkorland"><img src="https://avatars.githubusercontent.com/u/753206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gkorland"><b>Guy Korland</b></a><br><sub>&#64;gkorland · 287 followers</sub></td>
 <td align="right"><b>5,188</b></td>
 <td align="right">2,557</td>
 <td align="right">833</td>
 <td align="right">1,106</td>
 <td align="right">666</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/t0mer"><img src="https://avatars.githubusercontent.com/u/4478920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t0mer"><b>Tomer Klein</b></a><br><sub>&#64;t0mer · 214 followers</sub></td>
-<td align="right"><b>4,856</b></td>
-<td align="right">4,194</td>
-<td align="right">575</td>
-<td align="right">1</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -863,11 +863,11 @@
 <tr>
 <td align="right">94</td>
 <td><a href="https://github.com/cool-RR"><img src="https://avatars.githubusercontent.com/u/56778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cool-RR"><b>Ram Rachum</b></a><br><sub>&#64;cool-RR · 555 followers</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">193</td>
-<td align="right">9</td>
+<td align="right"><b>224</b></td>
+<td align="right">191</td>
+<td align="right">10</td>
 <td align="right">2</td>
-<td align="right">13</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">95</td>

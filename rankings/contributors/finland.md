@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **174** | 24 Nov 2026 | <a href="../../data/contributors/FI.json">JSON</a> |
+| 🟡 Provisional | **174** | 25 Nov 2026 | <a href="../../data/contributors/FI.json">JSON</a> |
 
 </div>
 
@@ -80,9 +80,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/bebraw"><img src="https://avatars.githubusercontent.com/u/166921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bebraw"><b>Juho Vepsäläinen</b></a><br><sub>&#64;bebraw · 2,224 followers</sub></td>
-<td align="right"><b>6,920</b></td>
-<td align="right">6,816</td>
-<td align="right">57</td>
+<td align="right"><b>7,082</b></td>
+<td align="right">6,973</td>
+<td align="right">62</td>
 <td align="right">0</td>
 <td align="right">11</td>
 </tr>
@@ -161,10 +161,10 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/lhotari"><img src="https://avatars.githubusercontent.com/u/66864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lhotari"><b>Lari Hotari</b></a><br><sub>&#64;lhotari · 283 followers</sub></td>
-<td align="right"><b>3,533</b></td>
-<td align="right">1,365</td>
-<td align="right">896</td>
-<td align="right">1,078</td>
+<td align="right"><b>3,625</b></td>
+<td align="right">1,411</td>
+<td align="right">910</td>
+<td align="right">1,113</td>
 <td align="right">162</td>
 </tr>
 <tr>
@@ -313,12 +313,12 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/mluukkai"><img src="https://avatars.githubusercontent.com/u/523235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mluukkai"><b>Matti Luukkainen</b></a><br><sub>&#64;mluukkai · 3,036 followers</sub></td>
-<td align="right"><b>1,672</b></td>
-<td align="right">1,317</td>
+<td><a href="https://github.com/mluukkai"><img src="https://avatars.githubusercontent.com/u/523235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mluukkai"><b>Matti Luukkainen</b></a><br><sub>&#64;mluukkai · 3,040 followers</sub></td>
+<td align="right"><b>1,665</b></td>
+<td align="right">1,325</td>
 <td align="right">23</td>
-<td align="right">176</td>
-<td align="right">148</td>
+<td align="right">165</td>
+<td align="right">145</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -385,7 +385,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/kijai"><img src="https://avatars.githubusercontent.com/u/40791699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kijai"><b>Jukka Seppänen</b></a><br><sub>&#64;kijai · 6,819 followers</sub></td>
+<td><a href="https://github.com/kijai"><img src="https://avatars.githubusercontent.com/u/40791699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kijai"><b>Jukka Seppänen</b></a><br><sub>&#64;kijai · 6,820 followers</sub></td>
 <td align="right"><b>1,343</b></td>
 <td align="right">1,056</td>
 <td align="right">215</td>
@@ -619,7 +619,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/sangdth"><img src="https://avatars.githubusercontent.com/u/1083478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangdth"><b>Sang Dang</b></a><br><sub>&#64;sangdth · 102 followers</sub></td>
+<td><a href="https://github.com/sangdth"><img src="https://avatars.githubusercontent.com/u/1083478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangdth"><b>Sang Dang</b></a><br><sub>&#64;sangdth · 103 followers</sub></td>
 <td align="right"><b>585</b></td>
 <td align="right">457</td>
 <td align="right">114</td>
@@ -808,7 +808,7 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asabeneh"><b>Asabeneh</b></a><br><sub>&#64;Asabeneh · 22,649 followers</sub></td>
+<td><a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asabeneh"><b>Asabeneh</b></a><br><sub>&#64;Asabeneh · 22,650 followers</sub></td>
 <td align="right"><b>367</b></td>
 <td align="right">240</td>
 <td align="right">6</td>
@@ -1596,7 +1596,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 177 of 1,342 discovered developers (1,165 awaiting measurement).
+- **Measured:** 177 of 1,343 discovered developers (1,166 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 176 in round 1.

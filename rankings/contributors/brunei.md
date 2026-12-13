@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **82** | 24 Nov 2026 | <a href="../../data/contributors/BN.json">JSON</a> |
+| 🟡 Provisional | **82** | 26 Nov 2026 | <a href="../../data/contributors/BN.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>25 Nov 2025</b> to <b>25 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,9 +26,9 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/chriswalker-afk"><img src="https://avatars.githubusercontent.com/u/260836996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chriswalker-afk"><b>Christopher Stephen Walker</b></a><br><sub>&#64;chriswalker-afk · 0 followers</sub></td>
-<td align="right"><b>5,475</b></td>
-<td align="right">4,710</td>
-<td align="right">734</td>
+<td align="right"><b>6,710</b></td>
+<td align="right">5,682</td>
+<td align="right">989</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/DannyRidz"><img src="https://avatars.githubusercontent.com/u/215490395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DannyRidz"><b>Daniel Ridzwan Bin Mohamad</b></a><br><sub>&#64;DannyRidz · 0 followers</sub></td>
-<td align="right"><b>691</b></td>
-<td align="right">618</td>
+<td align="right"><b>693</b></td>
+<td align="right">619</td>
 <td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -188,10 +188,10 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/princealip211-sketch"><img src="https://avatars.githubusercontent.com/u/295095883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/princealip211-sketch"><b>Prince Alip Robin Clinton (Mohamad Alip Bin Abdullah)</b></a><br><sub>&#64;princealip211-sketch · 0 followers</sub></td>
-<td align="right"><b>85</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">2</td>
 <td align="right">21</td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td align="right">12</td>
 </tr>
 <tr>
@@ -349,15 +349,6 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/anwari-fikri"><img src="https://avatars.githubusercontent.com/u/50336496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anwari-fikri"><b>Anwari Fikri</b></a><br><sub>&#64;anwari-fikri · 6 followers</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">43</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/akasmirhan4"><img src="https://avatars.githubusercontent.com/u/38617768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akasmirhan4"><b>Amirrul Kasmirhan</b></a><br><sub>&#64;akasmirhan4 · 7 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">39</td>
@@ -366,7 +357,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Nekrozu"><img src="https://avatars.githubusercontent.com/u/111578873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nekrozu"><b>Luq</b></a><br><sub>&#64;Nekrozu · 2 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">38</td>
@@ -375,7 +366,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/albertsyh"><img src="https://avatars.githubusercontent.com/u/21016674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertsyh"><b>Albert Shim</b></a><br><sub>&#64;albertsyh · 6 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">36</td>
@@ -384,10 +375,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/ffarzanazinta-maker"><img src="https://avatars.githubusercontent.com/u/240615680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ffarzanazinta-maker"><b>Farzana Zinta</b></a><br><sub>&#64;ffarzanazinta-maker · 0 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">30</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/anwari-fikri"><img src="https://avatars.githubusercontent.com/u/50336496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anwari-fikri"><b>Anwari Fikri</b></a><br><sub>&#64;anwari-fikri · 6 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

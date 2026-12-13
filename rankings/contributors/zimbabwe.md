@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **105** | 24 Nov 2026 | <a href="../../data/contributors/ZW.json">JSON</a> |
+| 🟡 Provisional | **105** | 26 Nov 2026 | <a href="../../data/contributors/ZW.json">JSON</a> |
 
 </div>
 
@@ -35,11 +35,11 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/iamngoni"><img src="https://avatars.githubusercontent.com/u/38191932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamngoni"><b>Ngonidzashe Mangudya</b></a><br><sub>&#64;iamngoni · 235 followers</sub></td>
-<td align="right"><b>4,690</b></td>
-<td align="right">3,742</td>
-<td align="right">668</td>
+<td align="right"><b>4,704</b></td>
+<td align="right">3,737</td>
+<td align="right">686</td>
 <td align="right">7</td>
-<td align="right">209</td>
+<td align="right">212</td>
 </tr>
 <tr>
 <td align="right">3</td>
@@ -52,12 +52,12 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/prjctimg"><img src="https://avatars.githubusercontent.com/u/104896135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prjctimg"><b>meraki 🐦⬛</b></a><br><sub>&#64;prjctimg · 284 followers</sub></td>
-<td align="right"><b>2,362</b></td>
-<td align="right">2,277</td>
-<td align="right">44</td>
+<td><a href="https://github.com/prjctimg"><img src="https://avatars.githubusercontent.com/u/104896135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prjctimg"><b>meraki 🐦⬛</b></a><br><sub>&#64;prjctimg · 283 followers</sub></td>
+<td align="right"><b>2,457</b></td>
+<td align="right">2,364</td>
+<td align="right">47</td>
 <td align="right">1</td>
-<td align="right">19</td>
+<td align="right">20</td>
 </tr>
 <tr>
 <td align="right">5</td>

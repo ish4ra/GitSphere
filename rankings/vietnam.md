@@ -534,191 +534,191 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/hoangsvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoangsvit/google-ai"><b>hoangsvit/google-ai</b></a><br><sub>A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. T…</sub></td>
+<td align="right"><b>1,289</b></td>
+<td align="right">301</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/favadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/favadi/protoc-go-inject-tag"><b>favadi/protoc-go-inject-tag</b></a><br><sub>Inject custom tags to protobuf golang struct</sub></td>
 <td align="right"><b>1,263</b></td>
 <td align="right">159</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/wpmetabox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wpmetabox/meta-box"><b>wpmetabox/meta-box</b></a><br><sub>The best plugin for WordPress custom fields and custom meta boxes</sub></td>
 <td align="right"><b>1,247</b></td>
 <td align="right">406</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/dungngminh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dungngminh/simutil"><b>dungngminh/simutil</b></a><br><sub>Utilities for Android emulators, iOS simulators and real devices: launch, stream, control, record and automate them fro…</sub></td>
 <td align="right"><b>1,238</b></td>
 <td align="right">143</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/aiko-chan-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiko-chan-ai/discord.js-selfbot-v13"><b>aiko-chan-ai/discord.js-selfbot-v13</b></a> <sub>archived</sub><br><sub>An unofficial discord.js fork for creating selfbots</sub></td>
 <td align="right"><b>1,231</b></td>
 <td align="right">285</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/KhoaSuperman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhoaSuperman/findseat"><b>KhoaSuperman/findseat</b></a><br><sub>A Completed Functional Flutter App - FindSeat (BLoC + Json API + Unit Test + Firebase Auth)</sub></td>
 <td align="right"><b>1,211</b></td>
 <td align="right">354</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/vechai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vechai/vechaiui"><b>vechai/vechaiui</b></a> <sub>archived</sub><br><sub>A set of high-quality accessible React UI components with the built-in dark mode using Tailwind CSS. Pre-designed headl…</sub></td>
 <td align="right"><b>1,207</b></td>
 <td align="right">64</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/heyhuynhgiabuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyhuynhgiabuu/proxypal"><b>heyhuynhgiabuu/proxypal</b></a><br><sub>A desktop app that lets you use your AI subscriptions (Claude, ChatGPT, Gemini, GitHub Copilot) with any coding tool. W…</sub></td>
 <td align="right"><b>1,201</b></td>
 <td align="right">223</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/tuanpmt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuanpmt/esp_mqtt"><b>tuanpmt/esp&#95;mqtt</b></a><br><sub>MQTT client library for ESP8266</sub></td>
-<td align="right"><b>1,170</b></td>
+<td align="right"><b>1,169</b></td>
 <td align="right">396</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/codepawl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codepawl/crucible"><b>codepawl/crucible</b></a><br><sub>3D engine that AI agents drive</sub></td>
 <td align="right"><b>1,168</b></td>
 <td align="right">117</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/vndee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vndee/llm-sandbox"><b>vndee/llm-sandbox</b></a><br><sub>Lightweight and portable LLM sandbox runtime (code interpreter) Python library.</sub></td>
 <td align="right"><b>1,152</b></td>
 <td align="right">110</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/tuan3w.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuan3w/obsidian-template"><b>tuan3w/obsidian-template</b></a><br><sub>Starter templates for Obsidian</sub></td>
 <td align="right"><b>1,146</b></td>
 <td align="right">149</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/maudzung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maudzung/SFA3D"><b>maudzung/SFA3D</b></a><br><sub>Super Fast and Accurate 3D Object Detection based on 3D LiDAR Point Clouds (The PyTorch implementation)</sub></td>
 <td align="right"><b>1,129</b></td>
 <td align="right">277</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/truong-bui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truong-bui/AsyncLoadingScreen"><b>truong-bui/AsyncLoadingScreen</b></a><br><sub>Async Loading Screen is a free and open-source plugin for Unreal Engine. Async Loading Screen allows you to easily conf…</sub></td>
 <td align="right"><b>1,124</b></td>
 <td align="right">142</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Kotlin-Android-Open-Source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kotlin-Android-Open-Source/MVI-Coroutines-Flow"><b>Kotlin-Android-Open-Source/MVI-Coroutines-Flow</b></a><br><sub>Play MVI with Kotlin Coroutines Flow &#124; MVI pattern on Android using Kotlin Coroutines Flow &#124; Dagger Hilt DI &#124; Koin DI &#124;…</sub></td>
 <td align="right"><b>1,116</b></td>
 <td align="right">116</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/toidicode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toidicode/template"><b>toidicode/template</b></a><br><sub>Share 100 templates HTML5 CSS3 for developer or beginner</sub></td>
 <td align="right"><b>1,068</b></td>
 <td align="right">455</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/bluzky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluzky/salad_ui"><b>bluzky/salad&#95;ui</b></a><br><sub>Phoenix Liveview component library inspired by shadcn UI</sub></td>
 <td align="right"><b>1,058</b></td>
 <td align="right">73</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/hnvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hnvn/flutter_image_cropper"><b>hnvn/flutter&#95;image&#95;cropper</b></a><br><sub>A Flutter plugin for Android and iOS supports cropping images</sub></td>
 <td align="right"><b>1,054</b></td>
 <td align="right">478</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/AlbertoMontalesi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlbertoMontalesi/The-complete-guide-to-modern-JavaScript"><b>AlbertoMontalesi/The-complete-guide-to-modern-JavaScript</b></a><br><sub>A comprehensive, easy-to-follow ebook to learn everything from the basics of JavaScript to ES2022. Read more on my blog…</sub></td>
 <td align="right"><b>1,054</b></td>
 <td align="right">166</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/sondnpt00343.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sondnpt00343/tiktok-ui"><b>sondnpt00343/tiktok-ui</b></a><br><sub>Tiktok Clone, dự án thực hành trong khóa ReactJS tại F8: https://fullstack.edu.vn/courses/reactjs</sub></td>
 <td align="right"><b>1,052</b></td>
 <td align="right">123</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/blogminhquy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blogminhquy/javis-os"><b>blogminhquy/javis-os</b></a></td>
 <td align="right"><b>1,048</b></td>
 <td align="right">323</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/vnphanquang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vnphanquang/svelte-put"><b>vnphanquang/svelte-put</b></a><br><sub>Useful svelte stuff to put in your projects</sub></td>
 <td align="right"><b>1,041</b></td>
 <td align="right">26</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/YangJiiii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YangJiiii/3105"><b>YangJiiii/3105</b></a><br><sub>Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.</sub></td>
 <td align="right"><b>1,037</b></td>
 <td align="right">222</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/fromhgbwithluv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fromhgbwithluv/WSA-Script"><b>fromhgbwithluv/WSA-Script</b></a> <sub>archived</sub><br><sub>Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android) with GitHub Actions</sub></td>
 <td align="right"><b>1,029</b></td>
 <td align="right">202</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/iamvucms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamvucms/react-native-instagram-clone"><b>iamvucms/react-native-instagram-clone</b></a><br><sub>A React Native app - Clone Instagram mobile app</sub></td>
 <td align="right"><b>1,007</b></td>
 <td align="right">309</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/tuyenvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuyenvm/OpenKey"><b>tuyenvm/OpenKey</b></a><br><sub>Vietnamese Input for macOS, Windows and Linux - Bộ gõ Tiếng Việt nguồn mở đa nền tảng</sub></td>
 <td align="right"><b>985</b></td>
 <td align="right">383</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/vinhnx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinhnx/VTCode"><b>vinhnx/VTCode</b></a><br><sub>VT Code is an open-source agent harness.</sub></td>
-<td align="right"><b>931</b></td>
-<td align="right">105</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/htkhiem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htkhiem/euphonica"><b>htkhiem/euphonica</b></a><br><sub>Local music player with delusions of grandeur, powered by MPD</sub></td>
-<td align="right"><b>922</b></td>
-<td align="right">37</td>
+<td><img src="https://github.com/vinhnx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinhnx/VTCode"><b>vinhnx/VTCode</b></a><br><sub>VT Code is an open-source agent harness.</sub></td>
+<td align="right"><b>932</b></td>
+<td align="right">105</td>
 <td>Rust</td>
 </tr>
 </tbody>
@@ -729,8 +729,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 922 stars; 150 attributed candidates are tracked.
-- 113 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 932 stars; 150 attributed candidates are tracked.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

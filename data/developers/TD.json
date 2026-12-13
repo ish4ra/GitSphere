@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"partial","cutoffFollowers":0,"candidates":287,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":74,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"U_kgDOCaSUDw","login":"Helionux","name":"Deoule-Allah Madjitoloum Heliodore","url":"https://github.com/Helionux","avatarUrl":"https://avatars.githubusercontent.com/u/161780751?s=80&v=4","followers":218,"publicRepos":62,"location":"Tchad","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"},
+  {"rank":1,"id":"U_kgDOCaSUDw","login":"Helionux","name":"Deoule-Allah Madjitoloum Heliodore","url":"https://github.com/Helionux","avatarUrl":"https://avatars.githubusercontent.com/u/161780751?s=80&v=4","followers":218,"publicRepos":62,"location":"Tchad","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"U_kgDOCeCj9g","login":"Abdelkerim516","name":"ABDEL_ABBO","url":"https://github.com/Abdelkerim516","avatarUrl":"https://avatars.githubusercontent.com/u/165716982?s=80&v=4","followers":121,"publicRepos":51,"location":"N'djamena","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-13"},
   {"rank":3,"id":"MDQ6VXNlcjE3NTYxOTg=","login":"black-roland","name":"Black Roland","url":"https://github.com/black-roland","avatarUrl":"https://avatars.githubusercontent.com/u/1756198?s=80&v=4","followers":63,"location":"Bir Tawil","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
   {"rank":4,"id":"U_kgDOBoW-_w","login":"Kakaymi10","name":"Moussa","url":"https://github.com/Kakaymi10","avatarUrl":"https://avatars.githubusercontent.com/u/109428479?s=80&v=4","followers":58,"publicRepos":108,"location":"NDjamena, Chad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
@@ -295,8 +295,8 @@
   {"rank":286,"id":"U_kgDOCx1EJA","login":"Youssoufsalehyoussouf","name":"Youssouf Saleh Youssouf","url":"https://github.com/Youssoufsalehyoussouf","avatarUrl":"https://avatars.githubusercontent.com/u/186467364?s=80&v=4","followers":0,"publicRepos":0,"location":"Guinebor, Ndjamena - Tchad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-07"},
   {"rank":287,"id":"U_kgDOCppc1g","login":"ZaraZsa","name":"Zara_Saleh","url":"https://github.com/ZaraZsa","avatarUrl":"https://avatars.githubusercontent.com/u/177888470?s=80&v=4","followers":0,"publicRepos":0,"location":"Ndjamena, Tchad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-07"}
 ],
-"contentHash": "8f9f9c14dc20a862",
-"updatedAt": "2026-12-13T07:22:06.545Z",
+"contentHash": "bf9244ad93425791",
+"updatedAt": "2026-12-13T08:06:23.782Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-13T07:22:06.545Z"
+"generatedAt": "2026-12-13T08:06:23.782Z"
 }

@@ -31,7 +31,7 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/befoulers"><img src="https://avatars.githubusercontent.com/u/149725576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/befoulers"><b>befoulers</b></a><br><sub>&#64;befoulers</sub></td>
-<td align="right"><b>3,942</b></td>
+<td align="right"><b>3,940</b></td>
 <td align="right">17</td>
 <td><sub>Jerusalém</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <td align="right">3</td>
 <td><a href="https://github.com/elie222"><img src="https://avatars.githubusercontent.com/u/3090527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elie222"><b>Elie Steinbock</b></a><br><sub>&#64;elie222</sub></td>
 <td align="right"><b>3,171</b></td>
-<td align="right">165</td>
+<td align="right">166</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
@@ -746,7 +746,7 @@
 <td align="right">104</td>
 <td><a href="https://github.com/t0mer"><img src="https://avatars.githubusercontent.com/u/4478920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t0mer"><b>Tomer Klein</b></a><br><sub>&#64;t0mer</sub></td>
 <td align="right"><b>214</b></td>
-<td align="right">240</td>
+<td align="right">241</td>
 <td><sub>Raanana, Israel</sub></td>
 </tr>
 <tr>
@@ -1864,10 +1864,10 @@
 </tr>
 <tr>
 <td align="right">264</td>
-<td><a href="https://github.com/guyltech"><img src="https://avatars.githubusercontent.com/u/175968924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guyltech"><b>Guy Levy</b></a><br><sub>&#64;guyltech</sub></td>
+<td><a href="https://github.com/EstyKauftiel"><img src="https://avatars.githubusercontent.com/u/151885141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EstyKauftiel"><b>Esty Kauftiel</b></a><br><sub>&#64;EstyKauftiel</sub></td>
 <td align="right"><b>103</b></td>
-<td align="right">4</td>
-<td><sub>Tel Aviv</sub></td>
+<td align="right">9</td>
+<td><sub>Jerusalem, Israel</sub></td>
 </tr>
 <tr>
 <td align="right">265</td>
@@ -1892,10 +1892,10 @@
 </tr>
 <tr>
 <td align="right">268</td>
-<td><a href="https://github.com/EstyKauftiel"><img src="https://avatars.githubusercontent.com/u/151885141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EstyKauftiel"><b>Esty Kauftiel</b></a><br><sub>&#64;EstyKauftiel</sub></td>
+<td><a href="https://github.com/guyltech"><img src="https://avatars.githubusercontent.com/u/175968924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guyltech"><b>Guy Levy</b></a><br><sub>&#64;guyltech</sub></td>
 <td align="right"><b>102</b></td>
-<td align="right">9</td>
-<td><sub>Jerusalem, Israel</sub></td>
+<td align="right">4</td>
+<td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
 <td align="right">269</td>
@@ -1908,7 +1908,7 @@
 <td align="right">270</td>
 <td><a href="https://github.com/yosit"><img src="https://avatars.githubusercontent.com/u/123805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yosit"><b>Yosi Taguri</b></a><br><sub>&#64;yosit</sub></td>
 <td align="right"><b>101</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -5868,1158 +5868,1158 @@
 </tr>
 <tr>
 <td align="right">836</td>
+<td><a href="https://github.com/guyromm"><img src="https://avatars.githubusercontent.com/u/571043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guyromm"><b>Guy Romm</b></a><br><sub>&#64;guyromm</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">0</td>
+<td><sub>Tel Aviv</sub></td>
+</tr>
+<tr>
+<td align="right">837</td>
+<td><a href="https://github.com/ilyaevseev"><img src="https://avatars.githubusercontent.com/u/3008348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyaevseev"><b>Ilya Evseev</b></a><br><sub>&#64;ilyaevseev</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">0</td>
+<td><sub>Nazareth, Israel</sub></td>
+</tr>
+<tr>
+<td align="right">838</td>
 <td><a href="https://github.com/altaurog"><img src="https://avatars.githubusercontent.com/u/426636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/altaurog"><b>Aryeh Leib Taurog</b></a><br><sub>&#64;altaurog</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">60</td>
 <td><sub>Jerusalem, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">837</td>
+<td align="right">839</td>
 <td><a href="https://github.com/bivas"><img src="https://avatars.githubusercontent.com/u/530883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bivas"><b>Eliran Bivas</b></a><br><sub>&#64;bivas</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">49</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">838</td>
+<td align="right">840</td>
 <td><a href="https://github.com/exx8"><img src="https://avatars.githubusercontent.com/u/8540180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exx8"><b>Eran</b></a><br><sub>&#64;exx8</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">30</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">839</td>
+<td align="right">841</td>
 <td><a href="https://github.com/AvivK5498"><img src="https://avatars.githubusercontent.com/u/249748236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AvivK5498"><b>Aviv Kaplan</b></a><br><sub>&#64;AvivK5498</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">24</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">840</td>
+<td align="right">842</td>
 <td><a href="https://github.com/ekosman"><img src="https://avatars.githubusercontent.com/u/10260165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ekosman"><b>eitan kosman</b></a><br><sub>&#64;ekosman</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">20</td>
 <td><sub>Haifa, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">841</td>
+<td align="right">843</td>
 <td><a href="https://github.com/AssafSinger94"><img src="https://avatars.githubusercontent.com/u/43016459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AssafSinger94"><b>Assaf Singer</b></a><br><sub>&#64;AssafSinger94</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">842</td>
+<td align="right">844</td>
 <td><a href="https://github.com/jertubiana"><img src="https://avatars.githubusercontent.com/u/9381798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jertubiana"><b>Jérôme Tubiana</b></a><br><sub>&#64;jertubiana</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">843</td>
+<td align="right">845</td>
 <td><a href="https://github.com/erezposner"><img src="https://avatars.githubusercontent.com/u/8953700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erezposner"><b>Erez Posner</b></a><br><sub>&#64;erezposner</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">844</td>
+<td align="right">846</td>
 <td><a href="https://github.com/lenaten"><img src="https://avatars.githubusercontent.com/u/1751483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lenaten"><b>lenaten</b></a><br><sub>&#64;lenaten</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">845</td>
+<td align="right">847</td>
 <td><a href="https://github.com/zivl"><img src="https://avatars.githubusercontent.com/u/4571570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zivl"><b>Ziv Levy</b></a><br><sub>&#64;zivl</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">56</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">846</td>
+<td align="right">848</td>
 <td><a href="https://github.com/liorshk"><img src="https://avatars.githubusercontent.com/u/7127502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liorshk"><b>Lior</b></a><br><sub>&#64;liorshk</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">20</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">847</td>
+<td align="right">849</td>
 <td><a href="https://github.com/davidbeloo"><img src="https://avatars.githubusercontent.com/u/4125349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidbeloo"><b>David</b></a><br><sub>&#64;davidbeloo</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">14</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">848</td>
+<td align="right">850</td>
 <td><a href="https://github.com/bindecy"><img src="https://avatars.githubusercontent.com/u/33990073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bindecy"><b>bindecy</b></a><br><sub>&#64;bindecy</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">2</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">849</td>
+<td align="right">851</td>
 <td><a href="https://github.com/rodikh"><img src="https://avatars.githubusercontent.com/u/1436175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodikh"><b>Rodik Hanukaev</b></a><br><sub>&#64;rodikh</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">850</td>
+<td align="right">852</td>
 <td><a href="https://github.com/Shareed2k"><img src="https://avatars.githubusercontent.com/u/1666303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shareed2k"><b>Roman Kredentser</b></a><br><sub>&#64;Shareed2k</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">851</td>
+<td align="right">853</td>
 <td><a href="https://github.com/ItayGarin"><img src="https://avatars.githubusercontent.com/u/2856841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ItayGarin"><b>Itay Garin</b></a><br><sub>&#64;ItayGarin</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">32</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">852</td>
+<td align="right">854</td>
 <td><a href="https://github.com/DavidWeiss2"><img src="https://avatars.githubusercontent.com/u/12801099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidWeiss2"><b>David Weiss</b></a><br><sub>&#64;DavidWeiss2</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">25</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">853</td>
+<td align="right">855</td>
 <td><a href="https://github.com/NaserElziadna"><img src="https://avatars.githubusercontent.com/u/24838963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NaserElziadna"><b>Naser</b></a><br><sub>&#64;NaserElziadna</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">21</td>
 <td><sub>israel</sub></td>
 </tr>
 <tr>
-<td align="right">854</td>
+<td align="right">856</td>
 <td><a href="https://github.com/NRG-Wardog"><img src="https://avatars.githubusercontent.com/u/72792463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NRG-Wardog"><b>Wardoris</b></a><br><sub>&#64;NRG-Wardog</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">19</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">855</td>
+<td align="right">857</td>
 <td><a href="https://github.com/nivbend"><img src="https://avatars.githubusercontent.com/u/4702067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nivbend"><b>Niv Roit Ben-David</b></a><br><sub>&#64;nivbend</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">17</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">856</td>
+<td align="right">858</td>
 <td><a href="https://github.com/gallilmaimon"><img src="https://avatars.githubusercontent.com/u/62688880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gallilmaimon"><b>Gallil Maimon</b></a><br><sub>&#64;gallilmaimon</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">5</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">857</td>
+<td align="right">859</td>
 <td><a href="https://github.com/abeksis"><img src="https://avatars.githubusercontent.com/u/10877299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abeksis"><b>Avi</b></a><br><sub>&#64;abeksis</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">858</td>
+<td align="right">860</td>
 <td><a href="https://github.com/harelsegev"><img src="https://avatars.githubusercontent.com/u/84273110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harelsegev"><b>Harel Segev</b></a><br><sub>&#64;harelsegev</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">859</td>
+<td align="right">861</td>
 <td><a href="https://github.com/tsi"><img src="https://avatars.githubusercontent.com/u/346835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsi"><b>Tsachi Shlidor</b></a><br><sub>&#64;tsi</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">62</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">860</td>
+<td align="right">862</td>
 <td><a href="https://github.com/betab0t"><img src="https://avatars.githubusercontent.com/u/40000473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/betab0t"><b>Omri Ben-Bassat</b></a><br><sub>&#64;betab0t</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">58</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">861</td>
+<td align="right">863</td>
 <td><a href="https://github.com/himelbrand"><img src="https://avatars.githubusercontent.com/u/19415789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/himelbrand"><b>Omri Himelbrand</b></a><br><sub>&#64;himelbrand</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">55</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">862</td>
+<td align="right">864</td>
 <td><a href="https://github.com/OrRon"><img src="https://avatars.githubusercontent.com/u/1096486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OrRon"><b>Or Ron</b></a><br><sub>&#64;OrRon</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">24</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">863</td>
+<td align="right">865</td>
 <td><a href="https://github.com/LooLzzz"><img src="https://avatars.githubusercontent.com/u/8081213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LooLzzz"><b>LooLzzz</b></a><br><sub>&#64;LooLzzz</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">22</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">864</td>
+<td align="right">866</td>
 <td><a href="https://github.com/IgKh"><img src="https://avatars.githubusercontent.com/u/417525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IgKh"><b>Igor Khanin</b></a><br><sub>&#64;IgKh</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">20</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">865</td>
+<td align="right">867</td>
 <td><a href="https://github.com/DavidHuji"><img src="https://avatars.githubusercontent.com/u/28778422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidHuji"><b>David Nukrai</b></a><br><sub>&#64;DavidHuji</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">17</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">866</td>
+<td align="right">868</td>
 <td><a href="https://github.com/royben"><img src="https://avatars.githubusercontent.com/u/1214312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/royben"><b>Roy Ben Shabat</b></a><br><sub>&#64;royben</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">9</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">867</td>
+<td align="right">869</td>
 <td><a href="https://github.com/amitassaraf"><img src="https://avatars.githubusercontent.com/u/16493770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amitassaraf"><b>Amit Assaraf</b></a><br><sub>&#64;amitassaraf</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">868</td>
+<td align="right">870</td>
 <td><a href="https://github.com/igorsheg"><img src="https://avatars.githubusercontent.com/u/7035267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorsheg"><b>Igor Shegolev</b></a><br><sub>&#64;igorsheg</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>Tel-Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">869</td>
+<td align="right">871</td>
 <td><a href="https://github.com/magicelk235"><img src="https://avatars.githubusercontent.com/u/120495924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/magicelk235"><b>Yehonatan Cohen</b></a><br><sub>&#64;magicelk235</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">870</td>
+<td align="right">872</td>
 <td><a href="https://github.com/saguiitay"><img src="https://avatars.githubusercontent.com/u/1009589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saguiitay"><b>Itay Sagui</b></a><br><sub>&#64;saguiitay</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">871</td>
+<td align="right">873</td>
 <td><a href="https://github.com/sharvit"><img src="https://avatars.githubusercontent.com/u/1262502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharvit"><b>Avi Sharvit</b></a><br><sub>&#64;sharvit</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">872</td>
+<td align="right">874</td>
 <td><a href="https://github.com/uripeled2"><img src="https://avatars.githubusercontent.com/u/57635279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uripeled2"><b>Uri Peled</b></a><br><sub>&#64;uripeled2</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv- IL</sub></td>
 </tr>
 <tr>
-<td align="right">873</td>
+<td align="right">875</td>
 <td><a href="https://github.com/nickguletskii"><img src="https://avatars.githubusercontent.com/u/786473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickguletskii"><b>Nick Guletskii</b></a><br><sub>&#64;nickguletskii</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">48</td>
 <td><sub>Haifa, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">874</td>
+<td align="right">876</td>
 <td><a href="https://github.com/SamuraiPolix"><img src="https://avatars.githubusercontent.com/u/52662032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamuraiPolix"><b>Samuel Lazareanu</b></a><br><sub>&#64;SamuraiPolix</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">45</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">875</td>
+<td align="right">877</td>
 <td><a href="https://github.com/o4oren"><img src="https://avatars.githubusercontent.com/u/23486326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/o4oren"><b>Oren Geva</b></a><br><sub>&#64;o4oren</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">32</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">876</td>
+<td align="right">878</td>
 <td><a href="https://github.com/AnatolyUss"><img src="https://avatars.githubusercontent.com/u/13574071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnatolyUss"><b>Anatoly Khaytovich</b></a><br><sub>&#64;AnatolyUss</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">19</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">877</td>
+<td align="right">879</td>
 <td><a href="https://github.com/fallenshock"><img src="https://avatars.githubusercontent.com/u/36074405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fallenshock"><b>Vladimir Kulikov</b></a><br><sub>&#64;fallenshock</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">7</td>
 <td><sub>Haifa, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">878</td>
+<td align="right">880</td>
 <td><a href="https://github.com/ariel415el"><img src="https://avatars.githubusercontent.com/u/32613612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ariel415el"><b>ariel415el</b></a><br><sub>&#64;ariel415el</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Jerusalem</sub></td>
 </tr>
 <tr>
-<td align="right">879</td>
+<td align="right">881</td>
 <td><a href="https://github.com/sagioto"><img src="https://avatars.githubusercontent.com/u/1556217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagioto"><b>Sagi Bernstein</b></a><br><sub>&#64;sagioto</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">880</td>
+<td align="right">882</td>
 <td><a href="https://github.com/yeger00"><img src="https://avatars.githubusercontent.com/u/4067567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeger00"><b>Yeger</b></a><br><sub>&#64;yeger00</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">127</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">881</td>
+<td align="right">883</td>
 <td><a href="https://github.com/nitaiaharoni1"><img src="https://avatars.githubusercontent.com/u/31254860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nitaiaharoni1"><b>Nitai Aharoni</b></a><br><sub>&#64;nitaiaharoni1</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">50</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">882</td>
+<td align="right">884</td>
 <td><a href="https://github.com/vsternbach"><img src="https://avatars.githubusercontent.com/u/3830668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vsternbach"><b>Vlad Sternbach</b></a><br><sub>&#64;vsternbach</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">47</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">883</td>
+<td align="right">885</td>
 <td><a href="https://github.com/adamyodinsky"><img src="https://avatars.githubusercontent.com/u/27074934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamyodinsky"><b>Adam</b></a><br><sub>&#64;adamyodinsky</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">33</td>
 <td><sub>israel</sub></td>
 </tr>
 <tr>
-<td align="right">884</td>
+<td align="right">886</td>
 <td><a href="https://github.com/voidbar"><img src="https://avatars.githubusercontent.com/u/26578642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voidbar"><b>Tomer Lev</b></a><br><sub>&#64;voidbar</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">24</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">885</td>
+<td align="right">887</td>
 <td><a href="https://github.com/yotamr"><img src="https://avatars.githubusercontent.com/u/622965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yotamr"><b>Yotam Rubin</b></a><br><sub>&#64;yotamr</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">20</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">886</td>
+<td align="right">888</td>
 <td><a href="https://github.com/MichaelYochpaz"><img src="https://avatars.githubusercontent.com/u/8832013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichaelYochpaz"><b>Michael Yochpaz</b></a><br><sub>&#64;MichaelYochpaz</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">12</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">887</td>
+<td align="right">889</td>
 <td><a href="https://github.com/danielbraun89"><img src="https://avatars.githubusercontent.com/u/17760492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielbraun89"><b>Daniel Braun</b></a><br><sub>&#64;danielbraun89</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">6</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">888</td>
+<td align="right">890</td>
 <td><a href="https://github.com/alexeyza"><img src="https://avatars.githubusercontent.com/u/1856224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexeyza"><b>Alexey Zagalsky</b></a><br><sub>&#64;alexeyza</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">889</td>
+<td align="right">891</td>
 <td><a href="https://github.com/dtolpin"><img src="https://avatars.githubusercontent.com/u/591245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtolpin"><b>David Tolpin</b></a><br><sub>&#64;dtolpin</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">890</td>
+<td align="right">892</td>
 <td><a href="https://github.com/kfiros"><img src="https://avatars.githubusercontent.com/u/14863524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kfiros"><b>Kfir Shtober</b></a><br><sub>&#64;kfiros</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">891</td>
+<td align="right">893</td>
 <td><a href="https://github.com/netanelavr"><img src="https://avatars.githubusercontent.com/u/58907447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/netanelavr"><b>Netanel Avraham</b></a><br><sub>&#64;netanelavr</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">892</td>
+<td align="right">894</td>
 <td><a href="https://github.com/NustyFrozen"><img src="https://avatars.githubusercontent.com/u/43705995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NustyFrozen"><b>NustyFrozen</b></a><br><sub>&#64;NustyFrozen</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">893</td>
+<td align="right">895</td>
 <td><a href="https://github.com/ronshnapp"><img src="https://avatars.githubusercontent.com/u/34024910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronshnapp"><b>Ron Shnapp</b></a><br><sub>&#64;ronshnapp</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">894</td>
+<td align="right">896</td>
 <td><a href="https://github.com/Valmarelox"><img src="https://avatars.githubusercontent.com/u/8359769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valmarelox"><b>Efi Weiss</b></a><br><sub>&#64;Valmarelox</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">895</td>
+<td align="right">897</td>
 <td><a href="https://github.com/GuyTeichman"><img src="https://avatars.githubusercontent.com/u/48219633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuyTeichman"><b>Guy Teichman</b></a><br><sub>&#64;GuyTeichman</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">20</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">896</td>
+<td align="right">898</td>
 <td><a href="https://github.com/MishaKav"><img src="https://avatars.githubusercontent.com/u/289035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MishaKav"><b>Misha Kav</b></a><br><sub>&#64;MishaKav</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">19</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">897</td>
+<td align="right">899</td>
 <td><a href="https://github.com/davidohayon669"><img src="https://avatars.githubusercontent.com/u/7001025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidohayon669"><b>David Ohayon</b></a><br><sub>&#64;davidohayon669</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">12</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">898</td>
+<td align="right">900</td>
 <td><a href="https://github.com/ShirAmir"><img src="https://avatars.githubusercontent.com/u/20419132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShirAmir"><b>Shir Amir</b></a><br><sub>&#64;ShirAmir</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">10</td>
 <td><sub>Herzliya, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">899</td>
+<td align="right">901</td>
 <td><a href="https://github.com/aedev-tools"><img src="https://avatars.githubusercontent.com/u/52191514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aedev-tools"><b>Michael Nahmias</b></a><br><sub>&#64;aedev-tools</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">7</td>
 <td><sub>Tel-Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">900</td>
+<td align="right">902</td>
 <td><a href="https://github.com/ozzik"><img src="https://avatars.githubusercontent.com/u/3399560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozzik"><b>Oz Pinhas</b></a><br><sub>&#64;ozzik</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">6</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">901</td>
+<td align="right">903</td>
 <td><a href="https://github.com/yuri-gushin"><img src="https://avatars.githubusercontent.com/u/281462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuri-gushin"><b>Yuri Gushin</b></a><br><sub>&#64;yuri-gushin</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">902</td>
+<td align="right">904</td>
 <td><a href="https://github.com/amirfefer"><img src="https://avatars.githubusercontent.com/u/11807069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirfefer"><b>Amir Fefer</b></a><br><sub>&#64;amirfefer</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">903</td>
+<td align="right">905</td>
 <td><a href="https://github.com/danyi1212"><img src="https://avatars.githubusercontent.com/u/12188774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danyi1212"><b>Dan Yishai</b></a><br><sub>&#64;danyi1212</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">904</td>
+<td align="right">906</td>
 <td><a href="https://github.com/dfa1234"><img src="https://avatars.githubusercontent.com/u/8502517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dfa1234"><b>David Faure</b></a><br><sub>&#64;dfa1234</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">905</td>
+<td align="right">907</td>
 <td><a href="https://github.com/kulikovv"><img src="https://avatars.githubusercontent.com/u/601869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kulikovv"><b>Victor Kulikov</b></a><br><sub>&#64;kulikovv</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td><sub>Israel, Ramat Gan</sub></td>
 </tr>
 <tr>
-<td align="right">906</td>
+<td align="right">908</td>
 <td><a href="https://github.com/Miker2808"><img src="https://avatars.githubusercontent.com/u/50464457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miker2808"><b>Michael</b></a><br><sub>&#64;Miker2808</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td><sub>Israel, center</sub></td>
 </tr>
 <tr>
-<td align="right">907</td>
+<td align="right">909</td>
 <td><a href="https://github.com/nrbnlulu"><img src="https://avatars.githubusercontent.com/u/88795475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nrbnlulu"><b>ניר</b></a><br><sub>&#64;nrbnlulu</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td><sub>Israel, Jerusalem</sub></td>
 </tr>
 <tr>
-<td align="right">908</td>
+<td align="right">910</td>
 <td><a href="https://github.com/sekogan"><img src="https://avatars.githubusercontent.com/u/722508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sekogan"><b>Sergei Kogan</b></a><br><sub>&#64;sekogan</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">909</td>
+<td align="right">911</td>
 <td><a href="https://github.com/MatanYadaev"><img src="https://avatars.githubusercontent.com/u/13586343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MatanYadaev"><b>Matan Yadaev</b></a><br><sub>&#64;MatanYadaev</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">32</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">910</td>
+<td align="right">912</td>
 <td><a href="https://github.com/ireis"><img src="https://avatars.githubusercontent.com/u/23705637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ireis"><b>Itamar Reis</b></a><br><sub>&#64;ireis</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">27</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">911</td>
+<td align="right">913</td>
 <td><a href="https://github.com/noamtcohen"><img src="https://avatars.githubusercontent.com/u/4671571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noamtcohen"><b>noamtcohen</b></a><br><sub>&#64;noamtcohen</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">23</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">912</td>
+<td align="right">914</td>
 <td><a href="https://github.com/avivais"><img src="https://avatars.githubusercontent.com/u/1503623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avivais"><b>Avi Vaisenberger</b></a><br><sub>&#64;avivais</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">22</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">913</td>
+<td align="right">915</td>
 <td><a href="https://github.com/gitpel"><img src="https://avatars.githubusercontent.com/u/22429622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gitpel"><b>Konstantin Gimpel</b></a><br><sub>&#64;gitpel</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">8</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">914</td>
+<td align="right">916</td>
 <td><a href="https://github.com/dwaan"><img src="https://avatars.githubusercontent.com/u/1238465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwaan"><b>Dwan</b></a><br><sub>&#64;dwaan</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv-Yafo</sub></td>
 </tr>
 <tr>
-<td align="right">915</td>
+<td align="right">917</td>
 <td><a href="https://github.com/Lotemn102"><img src="https://avatars.githubusercontent.com/u/35609587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lotemn102"><b>Lotem Nadir</b></a><br><sub>&#64;Lotemn102</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">916</td>
+<td align="right">918</td>
 <td><a href="https://github.com/aserebryakov"><img src="https://avatars.githubusercontent.com/u/3002583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aserebryakov"><b>Alexander Serebryakov</b></a><br><sub>&#64;aserebryakov</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">49</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">917</td>
+<td align="right">919</td>
 <td><a href="https://github.com/levz0r"><img src="https://avatars.githubusercontent.com/u/4564386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/levz0r"><b>Lev Gelfenbuim</b></a><br><sub>&#64;levz0r</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">45</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">918</td>
+<td align="right">920</td>
 <td><a href="https://github.com/omergertel"><img src="https://avatars.githubusercontent.com/u/370574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omergertel"><b>Omer Gertel</b></a><br><sub>&#64;omergertel</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">26</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">919</td>
+<td align="right">921</td>
 <td><a href="https://github.com/souly1"><img src="https://avatars.githubusercontent.com/u/6670452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/souly1"><b>Ophir Stern</b></a><br><sub>&#64;souly1</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">19</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">920</td>
+<td align="right">922</td>
 <td><a href="https://github.com/tigrawap"><img src="https://avatars.githubusercontent.com/u/734531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tigrawap"><b>Anton Bykov</b></a><br><sub>&#64;tigrawap</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">19</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">921</td>
+<td align="right">923</td>
 <td><a href="https://github.com/EliranG"><img src="https://avatars.githubusercontent.com/u/9072244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EliranG"><b>Eliran Geffen</b></a><br><sub>&#64;EliranG</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">13</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">922</td>
+<td align="right">924</td>
 <td><a href="https://github.com/adibendahan"><img src="https://avatars.githubusercontent.com/u/2807536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adibendahan"><b>Adi Ben-Dahan</b></a><br><sub>&#64;adibendahan</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">923</td>
+<td align="right">925</td>
 <td><a href="https://github.com/asafschers"><img src="https://avatars.githubusercontent.com/u/2995383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asafschers"><b>Asaf Schers</b></a><br><sub>&#64;asafschers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">924</td>
+<td align="right">926</td>
 <td><a href="https://github.com/kligvasser"><img src="https://avatars.githubusercontent.com/u/16685763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kligvasser"><b>Idan Kligvasser</b></a><br><sub>&#64;kligvasser</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">925</td>
+<td align="right">927</td>
 <td><a href="https://github.com/shaharv"><img src="https://avatars.githubusercontent.com/u/22004062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaharv"><b>shahar.valiano</b></a><br><sub>&#64;shaharv</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">926</td>
+<td align="right">928</td>
 <td><a href="https://github.com/hidai25"><img src="https://avatars.githubusercontent.com/u/31502796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hidai25"><b>Hidai Bar-Mor</b></a><br><sub>&#64;hidai25</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">44</td>
 <td><sub>Tel-Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">927</td>
+<td align="right">929</td>
 <td><a href="https://github.com/jegesh"><img src="https://avatars.githubusercontent.com/u/6535446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jegesh"><b>Yaakov Gesher</b></a><br><sub>&#64;jegesh</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">39</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">928</td>
+<td align="right">930</td>
 <td><a href="https://github.com/adamiBs"><img src="https://avatars.githubusercontent.com/u/22242862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamiBs"><b>adamiBs</b></a><br><sub>&#64;adamiBs</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">25</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">929</td>
+<td align="right">931</td>
 <td><a href="https://github.com/aviveldan"><img src="https://avatars.githubusercontent.com/u/39082532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aviveldan"><b>Aviv Eldan</b></a><br><sub>&#64;aviveldan</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">19</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">930</td>
+<td align="right">932</td>
 <td><a href="https://github.com/yaakov123"><img src="https://avatars.githubusercontent.com/u/3929651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaakov123"><b>Jacob</b></a><br><sub>&#64;yaakov123</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">15</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">931</td>
+<td align="right">933</td>
 <td><a href="https://github.com/DanielGorlo"><img src="https://avatars.githubusercontent.com/u/567232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielGorlo"><b>Daniel Gorlovetsky</b></a><br><sub>&#64;DanielGorlo</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">14</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">932</td>
+<td align="right">934</td>
 <td><a href="https://github.com/antonio-antuan"><img src="https://avatars.githubusercontent.com/u/6426720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonio-antuan"><b>antonio&#95;antuan</b></a><br><sub>&#64;antonio-antuan</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">933</td>
+<td align="right">935</td>
 <td><a href="https://github.com/IdanAchituve"><img src="https://avatars.githubusercontent.com/u/32598893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IdanAchituve"><b>Idan Achituve</b></a><br><sub>&#64;IdanAchituve</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">934</td>
+<td align="right">936</td>
 <td><a href="https://github.com/marcelreppi"><img src="https://avatars.githubusercontent.com/u/22420478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelreppi"><b>Marcel Reppenhagen</b></a><br><sub>&#64;marcelreppi</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">935</td>
+<td align="right">937</td>
 <td><a href="https://github.com/noamsto"><img src="https://avatars.githubusercontent.com/u/17932324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noamsto"><b>Noam Stolero</b></a><br><sub>&#64;noamsto</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">936</td>
+<td align="right">938</td>
 <td><a href="https://github.com/shmul"><img src="https://avatars.githubusercontent.com/u/701036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shmul"><b>Shmulik Regev</b></a><br><sub>&#64;shmul</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">937</td>
+<td align="right">939</td>
+<td><a href="https://github.com/slavik57"><img src="https://avatars.githubusercontent.com/u/6184997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slavik57"><b>Slava Shpitalny</b></a><br><sub>&#64;slavik57</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">0</td>
+<td><sub>Israel</sub></td>
+</tr>
+<tr>
+<td align="right">940</td>
 <td><a href="https://github.com/zoharby"><img src="https://avatars.githubusercontent.com/u/6084508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoharby"><b>Zohar Bar-Yehuda</b></a><br><sub>&#64;zoharby</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">938</td>
+<td align="right">941</td>
 <td><a href="https://github.com/shuky19"><img src="https://avatars.githubusercontent.com/u/1663556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shuky19"><b>Shuky Chen</b></a><br><sub>&#64;shuky19</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">30</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">939</td>
+<td align="right">942</td>
 <td><a href="https://github.com/nasedkinpv"><img src="https://avatars.githubusercontent.com/u/3624394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nasedkinpv"><b>Ben Nasedkin</b></a><br><sub>&#64;nasedkinpv</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">29</td>
 <td><sub>Jerusalem, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">940</td>
+<td align="right">943</td>
 <td><a href="https://github.com/dtylman"><img src="https://avatars.githubusercontent.com/u/5237465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtylman"><b>Danny</b></a><br><sub>&#64;dtylman</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">21</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">941</td>
+<td align="right">944</td>
 <td><a href="https://github.com/ozzs"><img src="https://avatars.githubusercontent.com/u/11197251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozzs"><b>Ozz Shafriri</b></a><br><sub>&#64;ozzs</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">12</td>
 <td><sub>TLV, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">942</td>
+<td align="right">945</td>
 <td><a href="https://github.com/tamir7"><img src="https://avatars.githubusercontent.com/u/2523183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamir7"><b>Tamir Shomer</b></a><br><sub>&#64;tamir7</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">6</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">943</td>
+<td align="right">946</td>
 <td><a href="https://github.com/afiffon"><img src="https://avatars.githubusercontent.com/u/34813756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afiffon"><b>Aviv</b></a><br><sub>&#64;afiffon</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">944</td>
+<td align="right">947</td>
 <td><a href="https://github.com/amih"><img src="https://avatars.githubusercontent.com/u/876722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amih"><b>Ami Heines</b></a><br><sub>&#64;amih</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">945</td>
+<td align="right">948</td>
 <td><a href="https://github.com/anhermon"><img src="https://avatars.githubusercontent.com/u/107818450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anhermon"><b>Angel Hermon</b></a><br><sub>&#64;anhermon</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">946</td>
+<td align="right">949</td>
 <td><a href="https://github.com/avihu111"><img src="https://avatars.githubusercontent.com/u/39214195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avihu111"><b>Avihu Dekel</b></a><br><sub>&#64;avihu111</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">947</td>
+<td align="right">950</td>
 <td><a href="https://github.com/IdanHajbeko"><img src="https://avatars.githubusercontent.com/u/92939120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IdanHajbeko"><b>Idan Hajbeko</b></a><br><sub>&#64;IdanHajbeko</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>israel</sub></td>
 </tr>
 <tr>
-<td align="right">948</td>
+<td align="right">951</td>
 <td><a href="https://github.com/liran-funaro"><img src="https://avatars.githubusercontent.com/u/1833758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liran-funaro"><b>Liran Funaro</b></a><br><sub>&#64;liran-funaro</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">949</td>
+<td align="right">952</td>
 <td><a href="https://github.com/MichalSahar"><img src="https://avatars.githubusercontent.com/u/13056369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichalSahar"><b>Michal Sahar</b></a><br><sub>&#64;MichalSahar</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">950</td>
+<td align="right">953</td>
 <td><a href="https://github.com/moshesham"><img src="https://avatars.githubusercontent.com/u/7207587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moshesham"><b>Moshe Shamouilian</b></a><br><sub>&#64;moshesham</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">951</td>
+<td align="right">954</td>
 <td><a href="https://github.com/oferei"><img src="https://avatars.githubusercontent.com/u/2555811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oferei"><b>Ofer Reichman</b></a><br><sub>&#64;oferei</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">952</td>
+<td align="right">955</td>
 <td><a href="https://github.com/Rank23"><img src="https://avatars.githubusercontent.com/u/53865285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rank23"><b>Rank23</b></a><br><sub>&#64;Rank23</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">953</td>
+<td align="right">956</td>
 <td><a href="https://github.com/spaiz"><img src="https://avatars.githubusercontent.com/u/5892159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spaiz"><b>Alexander R.</b></a><br><sub>&#64;spaiz</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">954</td>
+<td align="right">957</td>
 <td><a href="https://github.com/velsa"><img src="https://avatars.githubusercontent.com/u/873278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/velsa"><b>Itzhak Lobak</b></a><br><sub>&#64;velsa</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">49</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">955</td>
+<td align="right">958</td>
 <td><a href="https://github.com/iTaybb"><img src="https://avatars.githubusercontent.com/u/3614982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iTaybb"><b>Itay Brandes</b></a><br><sub>&#64;iTaybb</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">24</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">956</td>
+<td align="right">959</td>
 <td><a href="https://github.com/LordKnish"><img src="https://avatars.githubusercontent.com/u/6944124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LordKnish"><b>Bernard Moerdler</b></a><br><sub>&#64;LordKnish</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">23</td>
 <td><sub>TLV, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">957</td>
+<td align="right">960</td>
 <td><a href="https://github.com/ospector"><img src="https://avatars.githubusercontent.com/u/1214052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ospector"><b>Omri Spector</b></a><br><sub>&#64;ospector</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">17</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">958</td>
+<td align="right">961</td>
 <td><a href="https://github.com/shon-otmazgin"><img src="https://avatars.githubusercontent.com/u/17564565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shon-otmazgin"><b>Shon Otmazgin</b></a><br><sub>&#64;shon-otmazgin</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">14</td>
 <td><sub>Israel, Tel-Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">959</td>
+<td align="right">962</td>
 <td><a href="https://github.com/itaysharir"><img src="https://avatars.githubusercontent.com/u/87126382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itaysharir"><b>Itay Sharir</b></a><br><sub>&#64;itaysharir</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">960</td>
+<td align="right">963</td>
 <td><a href="https://github.com/Shiriluz"><img src="https://avatars.githubusercontent.com/u/79925490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shiriluz"><b>Shiriluz</b></a><br><sub>&#64;Shiriluz</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">961</td>
+<td align="right">964</td>
 <td><a href="https://github.com/GalBrandwine"><img src="https://avatars.githubusercontent.com/u/16762733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GalBrandwine"><b>gal brandwine</b></a><br><sub>&#64;GalBrandwine</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td><sub>israel</sub></td>
 </tr>
 <tr>
-<td align="right">962</td>
+<td align="right">965</td>
 <td><a href="https://github.com/nitzanpap"><img src="https://avatars.githubusercontent.com/u/87342833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nitzanpap"><b>Nitzan Papini</b></a><br><sub>&#64;nitzanpap</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">963</td>
+<td align="right">966</td>
 <td><a href="https://github.com/osherjacobs"><img src="https://avatars.githubusercontent.com/u/24775279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osherjacobs"><b>O.J.</b></a><br><sub>&#64;osherjacobs</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td><sub>ISRAEL</sub></td>
 </tr>
 <tr>
-<td align="right">964</td>
+<td align="right">967</td>
 <td><a href="https://github.com/Ronvaknins"><img src="https://avatars.githubusercontent.com/u/48179479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ronvaknins"><b>Ron Vaknin</b></a><br><sub>&#64;Ronvaknins</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">965</td>
+<td align="right">968</td>
+<td><a href="https://github.com/ShavitCohen"><img src="https://avatars.githubusercontent.com/u/5239891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShavitCohen"><b>Shavit Cohen</b></a><br><sub>&#64;ShavitCohen</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
+<td><sub>Israel</sub></td>
+</tr>
+<tr>
+<td align="right">969</td>
 <td><a href="https://github.com/Hexamouse"><img src="https://avatars.githubusercontent.com/u/151897038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hexamouse"><b>Muhamad Dzikri Maulana</b></a><br><sub>&#64;Hexamouse</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">64</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">966</td>
+<td align="right">970</td>
 <td><a href="https://github.com/elhayra"><img src="https://avatars.githubusercontent.com/u/15368249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhayra"><b>Elhay Rauper</b></a><br><sub>&#64;elhayra</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">25</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">967</td>
+<td align="right">971</td>
 <td><a href="https://github.com/yonatanmgr"><img src="https://avatars.githubusercontent.com/u/31913495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yonatanmgr"><b>Yonatan Magier</b></a><br><sub>&#64;yonatanmgr</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">20</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">968</td>
+<td align="right">972</td>
 <td><a href="https://github.com/hillaliy"><img src="https://avatars.githubusercontent.com/u/950010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hillaliy"><b>Yossi Hillali</b></a><br><sub>&#64;hillaliy</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">9</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">969</td>
+<td align="right">973</td>
 <td><a href="https://github.com/Alonreznik"><img src="https://avatars.githubusercontent.com/u/8024926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alonreznik"><b>Alon Reznik</b></a><br><sub>&#64;Alonreznik</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">970</td>
+<td align="right">974</td>
 <td><a href="https://github.com/yanivw12"><img src="https://avatars.githubusercontent.com/u/60115056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yanivw12"><b>Yaniv Wolf</b></a><br><sub>&#64;yanivw12</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td><sub>Haifa, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">971</td>
+<td align="right">975</td>
 <td><a href="https://github.com/bahchis"><img src="https://avatars.githubusercontent.com/u/6289401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahchis"><b>Sergey Bahchissaraitsev</b></a><br><sub>&#64;bahchis</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">972</td>
+<td align="right">976</td>
 <td><a href="https://github.com/DavidOsherdiagnostica"><img src="https://avatars.githubusercontent.com/u/230778659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidOsherdiagnostica"><b>David Osher</b></a><br><sub>&#64;DavidOsherdiagnostica</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">973</td>
+<td align="right">977</td>
 <td><a href="https://github.com/dusrdev"><img src="https://avatars.githubusercontent.com/u/8972626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dusrdev"><b>David Shnayder</b></a><br><sub>&#64;dusrdev</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">974</td>
+<td align="right">978</td>
 <td><a href="https://github.com/eldad87"><img src="https://avatars.githubusercontent.com/u/2003946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eldad87"><b>eldad87</b></a><br><sub>&#64;eldad87</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">975</td>
+<td align="right">979</td>
 <td><a href="https://github.com/YaronBlinder"><img src="https://avatars.githubusercontent.com/u/20323857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaronBlinder"><b>Yaron blinder</b></a><br><sub>&#64;YaronBlinder</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">976</td>
+<td align="right">980</td>
 <td><a href="https://github.com/AshBuk"><img src="https://avatars.githubusercontent.com/u/193149543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AshBuk"><b>Asher Buk</b></a><br><sub>&#64;AshBuk</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">16</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">977</td>
+<td align="right">981</td>
 <td><a href="https://github.com/eranbo"><img src="https://avatars.githubusercontent.com/u/3517429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eranbo"><b>Eran Bar-Oz</b></a><br><sub>&#64;eranbo</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">12</td>
 <td><sub>Tel-Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">978</td>
+<td align="right">982</td>
 <td><a href="https://github.com/yakeer"><img src="https://avatars.githubusercontent.com/u/19772782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yakeer"><b>Yakir Sabag</b></a><br><sub>&#64;yakeer</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">979</td>
+<td align="right">983</td>
 <td><a href="https://github.com/Alexander-0x80"><img src="https://avatars.githubusercontent.com/u/1289062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexander-0x80"><b>Alexander Malkosh</b></a><br><sub>&#64;Alexander-0x80</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">980</td>
+<td align="right">984</td>
 <td><a href="https://github.com/ArieLevs"><img src="https://avatars.githubusercontent.com/u/34907201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArieLevs"><b>Arie Lev</b></a><br><sub>&#64;ArieLevs</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">981</td>
+<td align="right">985</td>
 <td><a href="https://github.com/giladfrid009"><img src="https://avatars.githubusercontent.com/u/28793332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giladfrid009"><b>Gilad Freidkin</b></a><br><sub>&#64;giladfrid009</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">982</td>
+<td align="right">986</td>
 <td><a href="https://github.com/gutiguy"><img src="https://avatars.githubusercontent.com/u/43778549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gutiguy"><b>Guy Gutman</b></a><br><sub>&#64;gutiguy</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Israel, Tel-Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">983</td>
+<td align="right">987</td>
 <td><a href="https://github.com/natysoz"><img src="https://avatars.githubusercontent.com/u/16538415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natysoz"><b>Natysoz</b></a><br><sub>&#64;natysoz</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">984</td>
+<td align="right">988</td>
 <td><a href="https://github.com/nitaybl"><img src="https://avatars.githubusercontent.com/u/60972707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nitaybl"><b>nitaybl</b></a><br><sub>&#64;nitaybl</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">985</td>
+<td align="right">989</td>
 <td><a href="https://github.com/oreporan"><img src="https://avatars.githubusercontent.com/u/2146999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oreporan"><b>Ore Poran</b></a><br><sub>&#64;oreporan</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">986</td>
+<td align="right">990</td>
 <td><a href="https://github.com/sdblepas"><img src="https://avatars.githubusercontent.com/u/6726241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdblepas"><b>sdblepas</b></a><br><sub>&#64;sdblepas</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">987</td>
+<td align="right">991</td>
 <td><a href="https://github.com/tsvikas"><img src="https://avatars.githubusercontent.com/u/19141733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsvikas"><b>Tsvika Shapira</b></a><br><sub>&#64;tsvikas</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">988</td>
+<td align="right">992</td>
 <td><a href="https://github.com/VirtualL"><img src="https://avatars.githubusercontent.com/u/10164935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VirtualL"><b>Eliran Turgeman</b></a><br><sub>&#64;VirtualL</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">989</td>
+<td align="right">993</td>
 <td><a href="https://github.com/zRedShift"><img src="https://avatars.githubusercontent.com/u/8390877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zRedShift"><b>Ronen Ulanovsky</b></a><br><sub>&#64;zRedShift</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">990</td>
+<td align="right">994</td>
 <td><a href="https://github.com/gullerya"><img src="https://avatars.githubusercontent.com/u/5089589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gullerya"><b>Yuri Guller</b></a><br><sub>&#64;gullerya</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">991</td>
+<td align="right">995</td>
 <td><a href="https://github.com/johnyrose"><img src="https://avatars.githubusercontent.com/u/26342860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnyrose"><b>Jonathan Rosenboim</b></a><br><sub>&#64;johnyrose</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">15</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">992</td>
+<td align="right">996</td>
 <td><a href="https://github.com/alexpospekhov"><img src="https://avatars.githubusercontent.com/u/252882473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexpospekhov"><b>Alex Pospekhov - Founder hyperfocus.tech // Engineer, Innovator, Entrepreneur</b></a><br><sub>&#64;alexpospekhov</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">13</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
 <tr>
-<td align="right">993</td>
+<td align="right">997</td>
 <td><a href="https://github.com/Dave-London"><img src="https://avatars.githubusercontent.com/u/126142871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dave-London"><b>Dave London</b></a><br><sub>&#64;Dave-London</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">12</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">994</td>
+<td align="right">998</td>
 <td><a href="https://github.com/orgordin"><img src="https://avatars.githubusercontent.com/u/22014432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orgordin"><b>Or Gordin</b></a><br><sub>&#64;orgordin</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">11</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">995</td>
+<td align="right">999</td>
 <td><a href="https://github.com/grnadav"><img src="https://avatars.githubusercontent.com/u/567446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grnadav"><b>Nadav Lavy</b></a><br><sub>&#64;grnadav</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">996</td>
+<td align="right">1000</td>
 <td><a href="https://github.com/idoberko2"><img src="https://avatars.githubusercontent.com/u/6158608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idoberko2"><b>Ido Berkovich</b></a><br><sub>&#64;idoberko2</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td><sub>Israel</sub></td>
-</tr>
-<tr>
-<td align="right">997</td>
-<td><a href="https://github.com/mcouthon"><img src="https://avatars.githubusercontent.com/u/844807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcouthon"><b>Pavel Brodsky</b></a><br><sub>&#64;mcouthon</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td><sub>Israel</sub></td>
-</tr>
-<tr>
-<td align="right">998</td>
-<td><a href="https://github.com/zach-m"><img src="https://avatars.githubusercontent.com/u/2587948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zach-m"><b>Zach Melamed</b></a><br><sub>&#64;zach-m</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td><sub>Israel</sub></td>
-</tr>
-<tr>
-<td align="right">999</td>
-<td><a href="https://github.com/zoharsf"><img src="https://avatars.githubusercontent.com/u/7031254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoharsf"><b>Zohar Fischer</b></a><br><sub>&#64;zoharsf</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td><sub>Israel</sub></td>
-</tr>
-<tr>
-<td align="right">1000</td>
-<td><a href="https://github.com/GiilDe"><img src="https://avatars.githubusercontent.com/u/38991777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiilDe"><b>Gilad Deutsch</b></a><br><sub>&#64;GiilDe</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">37</td>
-<td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 </tbody>
 </table>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

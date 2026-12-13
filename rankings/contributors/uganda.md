@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **90** | 24 Nov 2026 | <a href="../../data/contributors/UG.json">JSON</a> |
+| 🟡 Provisional | **90** | 26 Nov 2026 | <a href="../../data/contributors/UG.json">JSON</a> |
 
 </div>
 
@@ -53,11 +53,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/has2k1"><img src="https://avatars.githubusercontent.com/u/780341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/has2k1"><b>Hassan Kibirige</b></a><br><sub>&#64;has2k1 · 303 followers</sub></td>
-<td align="right"><b>2,585</b></td>
-<td align="right">2,099</td>
-<td align="right">432</td>
+<td align="right"><b>2,810</b></td>
+<td align="right">2,233</td>
+<td align="right">526</td>
 <td align="right">9</td>
-<td align="right">27</td>
+<td align="right">24</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -763,7 +763,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/jesar-enl"><img src="https://avatars.githubusercontent.com/u/85540701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesar-enl"><b>Jesse Kyambadde</b></a><br><sub>&#64;jesar-enl · 380 followers</sub></td>
+<td><a href="https://github.com/jesar-enl"><img src="https://avatars.githubusercontent.com/u/85540701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesar-enl"><b>Jesse Kyambadde</b></a><br><sub>&#64;jesar-enl · 384 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td align="right">0</td>

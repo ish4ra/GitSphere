@@ -95,7 +95,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/TriForceX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TriForceX/MiyooCFW"><b>TriForceX/MiyooCFW</b></a><br><sub>Custom firmware source code and resources for BittBoy, PocketGo, PowKiddy V90-Q90-Q20 and third party handheld consoles</sub></td>
 <td align="right"><b>1,231</b></td>
-<td align="right">119</td>
+<td align="right">118</td>
 <td>—</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/jbkunst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbkunst/highcharter"><b>jbkunst/highcharter</b></a><br><sub>R wrapper for highcharts</sub></td>
-<td align="right"><b>743</b></td>
+<td align="right"><b>742</b></td>
 <td align="right">156</td>
 <td>R</td>
 </tr>
@@ -507,7 +507,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/ColdGrub1384.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColdGrub1384/LibTerm-Packages"><b>ColdGrub1384/LibTerm-Packages</b></a><br><sub>A repo where put Python scripts installable in LibTerm</sub></td>
-<td align="right"><b>347</b></td>
+<td align="right"><b>348</b></td>
 <td align="right">88</td>
 <td>—</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 259 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 132 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

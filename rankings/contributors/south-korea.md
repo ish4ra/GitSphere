@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **151** | 24 Nov 2026 | <a href="../../data/contributors/KR.json">JSON</a> |
+| 🟡 Provisional | **151** | 26 Nov 2026 | <a href="../../data/contributors/KR.json">JSON</a> |
 
 </div>
 
@@ -151,7 +151,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/hslcrb"><img src="https://avatars.githubusercontent.com/u/175705366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hslcrb"><b>Rheehose</b></a><br><sub>&#64;hslcrb · 102 followers</sub></td>
+<td><a href="https://github.com/hslcrb"><img src="https://avatars.githubusercontent.com/u/175705366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hslcrb"><b>Rheehose</b></a><br><sub>&#64;hslcrb · 101 followers</sub></td>
 <td align="right"><b>8,243</b></td>
 <td align="right">7,541</td>
 <td align="right">455</td>
@@ -278,11 +278,11 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/progh2"><img src="https://avatars.githubusercontent.com/u/1307187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/progh2"><b>Gihun Ham</b></a><br><sub>&#64;progh2 · 263 followers</sub></td>
-<td align="right"><b>3,363</b></td>
-<td align="right">1,549</td>
-<td align="right">506</td>
+<td align="right"><b>3,044</b></td>
+<td align="right">1,374</td>
+<td align="right">463</td>
 <td align="right">0</td>
-<td align="right">1,236</td>
+<td align="right">1,133</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -323,8 +323,8 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/tmdgusya"><img src="https://avatars.githubusercontent.com/u/57784077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmdgusya"><b>roach</b></a><br><sub>&#64;tmdgusya · 257 followers</sub></td>
-<td align="right"><b>2,517</b></td>
-<td align="right">2,284</td>
+<td align="right"><b>2,496</b></td>
+<td align="right">2,267</td>
 <td align="right">144</td>
 <td align="right">3</td>
 <td align="right">30</td>
@@ -1389,7 +1389,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 154 of 1,592 discovered developers (1,438 awaiting measurement).
+- **Measured:** 154 of 1,626 discovered developers (1,472 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

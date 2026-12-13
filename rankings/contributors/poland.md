@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **149** | 24 Nov 2026 | <a href="../../data/contributors/PL.json">JSON</a> |
+| 🟡 Provisional | **149** | 26 Nov 2026 | <a href="../../data/contributors/PL.json">JSON</a> |
 
 </div>
 
@@ -214,21 +214,21 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/MateuszNaKodach"><img src="https://avatars.githubusercontent.com/u/18637116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MateuszNaKodach"><b>Mateusz Nowak</b></a><br><sub>&#64;MateuszNaKodach · 237 followers</sub></td>
-<td align="right"><b>2,753</b></td>
-<td align="right">1,854</td>
-<td align="right">210</td>
-<td align="right">261</td>
-<td align="right">409</td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/adamw"><img src="https://avatars.githubusercontent.com/u/60503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamw"><b>Adam Warski</b></a><br><sub>&#64;adamw · 808 followers</sub></td>
 <td align="right"><b>2,701</b></td>
 <td align="right">2,049</td>
 <td align="right">536</td>
 <td align="right">55</td>
 <td align="right">52</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/MateuszNaKodach"><img src="https://avatars.githubusercontent.com/u/18637116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MateuszNaKodach"><b>Mateusz Nowak</b></a><br><sub>&#64;MateuszNaKodach · 236 followers</sub></td>
+<td align="right"><b>2,689</b></td>
+<td align="right">1,787</td>
+<td align="right">202</td>
+<td align="right">270</td>
+<td align="right">409</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -557,10 +557,10 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/asiekierka"><img src="https://avatars.githubusercontent.com/u/113514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asiekierka"><b>Adrian &quot;asie&quot; Siekierka</b></a><br><sub>&#64;asiekierka · 733 followers</sub></td>
-<td align="right"><b>806</b></td>
-<td align="right">710</td>
-<td align="right">57</td>
-<td align="right">13</td>
+<td align="right"><b>800</b></td>
+<td align="right">712</td>
+<td align="right">53</td>
+<td align="right">10</td>
 <td align="right">19</td>
 </tr>
 <tr>
@@ -1105,7 +1105,7 @@
 </tr>
 <tr>
 <td align="right">121</td>
-<td><a href="https://github.com/cristaloleg"><img src="https://avatars.githubusercontent.com/u/366002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristaloleg"><b>Oleg Kovalov</b></a><br><sub>&#64;cristaloleg · 659 followers</sub></td>
+<td><a href="https://github.com/cristaloleg"><img src="https://avatars.githubusercontent.com/u/366002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristaloleg"><b>Oleg Kovalov</b></a><br><sub>&#64;cristaloleg · 658 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">47</td>
 <td align="right">27</td>
@@ -1276,7 +1276,7 @@
 </tr>
 <tr>
 <td align="right">140</td>
-<td><a href="https://github.com/BekBrace"><img src="https://avatars.githubusercontent.com/u/60483846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BekBrace"><b>BekBrace</b></a><br><sub>&#64;BekBrace · 617 followers</sub></td>
+<td><a href="https://github.com/BekBrace"><img src="https://avatars.githubusercontent.com/u/60483846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BekBrace"><b>BekBrace</b></a><br><sub>&#64;BekBrace · 618 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">12</td>
 <td align="right">0</td>

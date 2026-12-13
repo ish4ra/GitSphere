@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **111** | 24 Nov 2026 | <a href="../../data/contributors/IQ.json">JSON</a> |
+| 🟡 Provisional | **111** | 25 Nov 2026 | <a href="../../data/contributors/IQ.json">JSON</a> |
 
 </div>
 
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/9gkc"><img src="https://avatars.githubusercontent.com/u/213127244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/9gkc"><b>Ali Al-Karrar</b></a><br><sub>&#64;9gkc · 64 followers</sub></td>
+<td><a href="https://github.com/9gkc"><img src="https://avatars.githubusercontent.com/u/213127244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/9gkc"><b>Ali Al-Karrar</b></a><br><sub>&#64;9gkc · 63 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">119</td>
 <td align="right">6</td>
@@ -1029,7 +1029,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 466 discovered developers (296 awaiting measurement).
+- **Measured:** 170 of 468 discovered developers (298 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 149 in round 2.

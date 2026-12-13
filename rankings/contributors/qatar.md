@@ -14,11 +14,11 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **127** | 24 Nov 2026 | <a href="../../data/contributors/QA.json">JSON</a> |
+| 🟡 Provisional | **127** | 26 Nov 2026 | <a href="../../data/contributors/QA.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>24 Nov 2025</b> to <b>24 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -26,10 +26,10 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/nirzaf"><img src="https://avatars.githubusercontent.com/u/18024930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nirzaf"><b>M.F.M Fazrin</b></a><br><sub>&#64;nirzaf · 128 followers</sub></td>
-<td align="right"><b>7,958</b></td>
-<td align="right">7,114</td>
-<td align="right">423</td>
-<td align="right">1</td>
+<td align="right"><b>11,063</b></td>
+<td align="right">10,107</td>
+<td align="right">528</td>
+<td align="right">2</td>
 <td align="right">398</td>
 </tr>
 <tr>
@@ -305,8 +305,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/myofficework000"><img src="https://avatars.githubusercontent.com/u/51234843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/myofficework000"><b>ABHISHEK PATHAK</b></a><br><sub>&#64;myofficework000 · 160 followers</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">154</td>
+<td align="right"><b>187</b></td>
+<td align="right">160</td>
 <td align="right">9</td>
 <td align="right">4</td>
 <td align="right">1</td>
@@ -817,18 +817,18 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/025rashiditedpl"><img src="https://avatars.githubusercontent.com/u/196416709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/025rashiditedpl"><b>Muhammed Rashid Kp</b></a><br><sub>&#64;025rashiditedpl · 0 followers</sub></td>
+<td><a href="https://github.com/vijeshmperumbala"><img src="https://avatars.githubusercontent.com/u/37365979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vijeshmperumbala"><b>VijeshMPerumbala</b></a><br><sub>&#64;vijeshmperumbala · 1 followers</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">21</td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/vijeshmperumbala"><img src="https://avatars.githubusercontent.com/u/37365979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vijeshmperumbala"><b>VijeshMPerumbala</b></a><br><sub>&#64;vijeshmperumbala · 1 followers</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">16</td>
+<td><a href="https://github.com/025rashiditedpl"><img src="https://avatars.githubusercontent.com/u/196416709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/025rashiditedpl"><b>Muhammed Rashid Kp</b></a><br><sub>&#64;025rashiditedpl · 0 followers</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

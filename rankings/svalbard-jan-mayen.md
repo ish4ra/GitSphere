@@ -14,9 +14,9 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 10 Dec 2026 | <a href="../data/SJ.json">JSON</a> |
+| 🟡 Provisional | **32** | 10 Dec 2026 | <a href="../data/SJ.json">JSON</a> |
 
-> **Not yet re-verified.** 22 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 16 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -109,146 +109,139 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/danavitski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danavitski/PARIS_FLEXPART"><b>danavitski/PARIS&#95;FLEXPART</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Fortran</td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><img src="https://github.com/elden-l0rd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elden-l0rd/blood-glucose"><b>elden-l0rd/blood-glucose</b></a> <sub>archived</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">15</td>
-<td><img src="https://github.com/PyFilesystem3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyFilesystem3/pyfilesystem3"><b>PyFilesystem3/pyfilesystem3</b></a></td>
+<td align="right">14</td>
+<td><img src="https://github.com/PyFilesystem3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyFilesystem3/pyfilesystem3"><b>PyFilesystem3/pyfilesystem3</b></a><br><sub>Python&#39;s Filesystem abstraction layer - next generation fork of pyfilesystem2</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><img src="https://github.com/SantiChoped.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SantiChoped/IIN_Practica_CV"><b>SantiChoped/IIN&#95;Practica&#95;CV</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><img src="https://github.com/SimplyHero-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimplyHero-dev/towerdefense-pygame-practice-autumn"><b>SimplyHero-dev/towerdefense-pygame-practice-autumn</b></a></td>
+<td align="right">16</td>
+<td><img src="https://github.com/SimplyHero-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimplyHero-dev/towerdefense-pygame-practice-autumn"><b>SimplyHero-dev/towerdefense-pygame-practice-autumn</b></a><br><sub>Tower defense game made as practice for learning pygame.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><img src="https://github.com/galdhopiggen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/galdhopiggen/kandlekeel"><b>galdhopiggen/kandlekeel</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><img src="https://github.com/arcticworldarchive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcticworldarchive/.github"><b>arcticworldarchive/.github</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><img src="https://github.com/Bpascal396-sys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bpascal396-sys/LPPR-Legal-Files"><b>Bpascal396-sys/LPPR-Legal-Files</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><img src="https://github.com/frombillyjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frombillyjoe/frombillyjoe"><b>frombillyjoe/frombillyjoe</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><img src="https://github.com/JennyJohnsby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JennyJohnsby/Petagram"><b>JennyJohnsby/Petagram</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><img src="https://github.com/Maya-SV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maya-SV/Maya-SV"><b>Maya-SV/Maya-SV</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><img src="https://github.com/mikkeltoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikkeltoft/ERT-data-from-FoerstehyttePingo"><b>mikkeltoft/ERT-data-from-FoerstehyttePingo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><img src="https://github.com/ngvrnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngvrnd/esp32_rgbw_panel_test"><b>ngvrnd/esp32&#95;rgbw&#95;panel&#95;test</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><img src="https://github.com/nikanoyaboomboom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nikanoyaboomboom/nikanoyaboomboom"><b>nikanoyaboomboom/nikanoyaboomboom</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><img src="https://github.com/PiFader.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PiFader/WIFI-BOOTER"><b>PiFader/WIFI-BOOTER</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><img src="https://github.com/PintCoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PintCoders/lazarus"><b>PintCoders/lazarus</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><img src="https://github.com/PodziemnaOrganizacjaWulkaniczna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PodziemnaOrganizacjaWulkaniczna/czylibrusapojebalo"><b>PodziemnaOrganizacjaWulkaniczna/czylibrusapojebalo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><img src="https://github.com/Rang-du-fond.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rang-du-fond/aura-seeker-api"><b>Rang-du-fond/aura-seeker-api</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><img src="https://github.com/sexyguylublukust.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sexyguylublukust/sexyguylublukust"><b>sexyguylublukust/sexyguylublukust</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><img src="https://github.com/SvalbardFHS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvalbardFHS/Spirologi"><b>SvalbardFHS/Spirologi</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><img src="https://github.com/YTHEDOGKING.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YTHEDOGKING/YTHEDOGKING"><b>YTHEDOGKING/YTHEDOGKING</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -262,8 +255,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 33 attributed candidates are tracked.
-- 22 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 0 stars; 32 attributed candidates are tracked.
+- 16 entries were carried over from the previous dataset and are pending revalidation.
 - 53 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 05 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

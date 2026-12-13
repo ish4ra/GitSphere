@@ -926,17 +926,17 @@
 </tr>
 <tr>
 <td align="right">130</td>
+<td><a href="https://github.com/orgkamolbek"><img src="https://avatars.githubusercontent.com/u/233425322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orgkamolbek"><b>𓊈 𝗞𝗮𝗺𝗼𝗹𝗯𝗲𝗸 𓊉</b></a><br><sub>&#64;orgkamolbek</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">20</td>
+<td><sub>Uzbekistan, Xorazm, Xonqa📍</sub></td>
+</tr>
+<tr>
+<td align="right">131</td>
 <td><a href="https://github.com/izzat-khudoyberganov"><img src="https://avatars.githubusercontent.com/u/88366691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izzat-khudoyberganov"><b>Izzat Khudoyberganov</b></a><br><sub>&#64;izzat-khudoyberganov</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">78</td>
 <td><sub>Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/orgkamolbek"><img src="https://avatars.githubusercontent.com/u/233425322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orgkamolbek"><b>𓊈 𝗞𝗮𝗺𝗼𝗹𝗯𝗲𝗸 𓊉</b></a><br><sub>&#64;orgkamolbek</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">20</td>
-<td><sub>Uzbekistan, Xorazm, Xonqa📍</sub></td>
 </tr>
 <tr>
 <td align="right">132</td>

@@ -9,9 +9,9 @@
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE3NzgyMDQ=","login":"apiad","name":"Alejandro Piad","url":"https://github.com/apiad","avatarUrl":"https://avatars.githubusercontent.com/u/1778204?s=80&v=4","followers":459,"publicRepos":80,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDQ6VXNlcjcyOTIyNDc3","login":"jr20xx","name":"José Ricardo","url":"https://github.com/jr20xx","avatarUrl":"https://avatars.githubusercontent.com/u/72922477?s=80&v=4","followers":394,"publicRepos":20,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
-  {"rank":3,"id":"MDQ6VXNlcjc2NjQxNDg1","login":"GamerHack","name":null,"url":"https://github.com/GamerHack","avatarUrl":"https://avatars.githubusercontent.com/u/76641485?s=80&v=4","followers":247,"publicRepos":1,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-10"},
-  {"rank":4,"id":"U_kgDOCRYR_Q","login":"SolAriass","name":"Sol Macarena Arias","url":"https://github.com/SolAriass","avatarUrl":"https://avatars.githubusercontent.com/u/152441341?s=80&v=4","followers":244,"publicRepos":6,"location":"Ramos Mejía, Buenos Aires","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-09"},
-  {"rank":5,"id":"U_kgDOBsSEvA","login":"Aran-tm","name":"Aran","url":"https://github.com/Aran-tm","avatarUrl":"https://avatars.githubusercontent.com/u/113542332?s=80&v=4","followers":218,"publicRepos":32,"location":"Habana","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-10"},
+  {"rank":3,"id":"MDQ6VXNlcjc2NjQxNDg1","login":"GamerHack","name":null,"url":"https://github.com/GamerHack","avatarUrl":"https://avatars.githubusercontent.com/u/76641485?s=80&v=4","followers":250,"publicRepos":1,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":4,"id":"U_kgDOCRYR_Q","login":"SolAriass","name":"Sol Macarena Arias","url":"https://github.com/SolAriass","avatarUrl":"https://avatars.githubusercontent.com/u/152441341?s=80&v=4","followers":244,"publicRepos":6,"location":"Ramos Mejía, Buenos Aires","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-13"},
+  {"rank":5,"id":"U_kgDOBsSEvA","login":"Aran-tm","name":"Aran","url":"https://github.com/Aran-tm","avatarUrl":"https://avatars.githubusercontent.com/u/113542332?s=80&v=4","followers":220,"publicRepos":32,"location":"Habana","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-13"},
   {"rank":6,"id":"U_kgDOB8n9aQ","login":"PushoDev","name":"Luis A. Guisado","url":"https://github.com/PushoDev","avatarUrl":"https://avatars.githubusercontent.com/u/130678121?s=80&v=4","followers":142,"publicRepos":97,"location":"Ciudad de Manzanillo, Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":7,"id":"U_kgDOCYQyiw","login":"LFrench03","name":"Luis Ernesto","url":"https://github.com/LFrench03","avatarUrl":"https://avatars.githubusercontent.com/u/159658635?s=80&v=4","followers":137,"publicRepos":10,"location":"La Habana","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-13"},
   {"rank":8,"id":"U_kgDOCgQx3g","login":"herbertDev12","name":"Herbert L. Navarro","url":"https://github.com/herbertDev12","avatarUrl":"https://avatars.githubusercontent.com/u/168047070?s=80&v=4","followers":135,"publicRepos":22,"location":"La Habana, Cuba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
@@ -562,8 +562,8 @@
   {"rank":553,"id":"U_kgDOCS33KQ","login":"leomedevil","name":"LeoDev","url":"https://github.com/leomedevil","avatarUrl":"https://avatars.githubusercontent.com/u/154007337?s=80&v=4","followers":0,"publicRepos":2,"location":"cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"},
   {"rank":554,"id":"U_kgDODRLn-g","login":"CarlSDWare","name":"Carl","url":"https://github.com/CarlSDWare","avatarUrl":"https://avatars.githubusercontent.com/u/219342842?s=80&v=4","followers":0,"publicRepos":1,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-06"}
 ],
-"contentHash": "46e6710935fadad4",
-"updatedAt": "2026-12-13T07:22:06.545Z",
+"contentHash": "3783d99fa3184744",
+"updatedAt": "2026-12-13T08:06:23.782Z",
 "verifiedOn": "2026-12-06",
-"generatedAt": "2026-12-13T07:22:06.545Z"
+"generatedAt": "2026-12-13T08:06:23.782Z"
 }

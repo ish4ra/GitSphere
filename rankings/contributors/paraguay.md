@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **117** | 24 Nov 2026 | <a href="../../data/contributors/PY.json">JSON</a> |
+| 🟡 Provisional | **117** | 26 Nov 2026 | <a href="../../data/contributors/PY.json">JSON</a> |
 
 </div>
 
@@ -106,6 +106,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/prolic"><img src="https://avatars.githubusercontent.com/u/394428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prolic"><b>Sascha-Oliver Prolić</b></a><br><sub>&#64;prolic · 200 followers</sub></td>
+<td align="right"><b>465</b></td>
+<td align="right">422</td>
+<td align="right">33</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/cardozoaldama"><img src="https://avatars.githubusercontent.com/u/43677419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cardozoaldama"><b>Fernando Cardozo</b></a><br><sub>&#64;cardozoaldama · 117 followers</sub></td>
 <td align="right"><b>412</b></td>
 <td align="right">369</td>
@@ -114,7 +123,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/nemesiscodex"><img src="https://avatars.githubusercontent.com/u/3976562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nemesiscodex"><b>Julio Daniel Reyes</b></a><br><sub>&#64;nemesiscodex · 208 followers</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">377</td>
@@ -123,7 +132,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/VincentMardon"><img src="https://avatars.githubusercontent.com/u/14007483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentMardon"><b>Vincent Mardon</b></a><br><sub>&#64;VincentMardon · 194 followers</sub></td>
 <td align="right"><b>401</b></td>
 <td align="right">398</td>
@@ -132,7 +141,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/tchx84"><img src="https://avatars.githubusercontent.com/u/481418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchx84"><b>Martin Abente Lahaye</b></a><br><sub>&#64;tchx84 · 266 followers</sub></td>
 <td align="right"><b>365</b></td>
 <td align="right">165</td>
@@ -141,7 +150,7 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/manucastelnovo"><img src="https://avatars.githubusercontent.com/u/103391400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manucastelnovo"><b>manucastelnovo</b></a><br><sub>&#64;manucastelnovo · 50 followers</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">185</td>
@@ -150,22 +159,13 @@
 <td align="right">100</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/lexzer42"><img src="https://avatars.githubusercontent.com/u/134535937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lexzer42"><b>Oscar Rojas</b></a><br><sub>&#64;lexzer42 · 573 followers</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">314</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/prolic"><img src="https://avatars.githubusercontent.com/u/394428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prolic"><b>Sascha-Oliver Prolić</b></a><br><sub>&#64;prolic · 200 followers</sub></td>
-<td align="right"><b>312</b></td>
-<td align="right">278</td>
-<td align="right">26</td>
-<td align="right">0</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -502,21 +502,21 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/leodufer"><img src="https://avatars.githubusercontent.com/u/1529986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leodufer"><b>Oscar Duarte</b></a><br><sub>&#64;leodufer · 117 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">40</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">5</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/ramirezsebas"><img src="https://avatars.githubusercontent.com/u/61977214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramirezsebas"><b>Matias Sebastian Ramirez Brizuela</b></a><br><sub>&#64;ramirezsebas · 127 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">43</td>
 <td align="right">7</td>
 <td align="right">3</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/leodufer"><img src="https://avatars.githubusercontent.com/u/1529986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leodufer"><b>Oscar Duarte</b></a><br><sub>&#64;leodufer · 117 followers</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">35</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">56</td>

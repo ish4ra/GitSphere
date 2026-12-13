@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **38** | 13 Dec 2026 | <a href="../data/WS.json">JSON</a> |
 
-> **Not yet re-verified.** 31 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 24 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -74,49 +74,49 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/5thAttemptCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5thAttemptCode/Samoan_Fale--ReactThreeFiber_Blender"><b>5thAttemptCode/Samoan&#95;Fale--ReactThreeFiber&#95;Blender</b></a></td>
-<td align="right"><b>1</b></td>
+<td><img src="https://github.com/Radr443.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Radr443/SSLChecker"><b>Radr443/SSLChecker</b></a><br><sub>I made this as i wanted to have my own terminal version of a SSL Checker. pwetty cool dude</sub></td>
+<td align="right"><b>2</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/aoc"><b>duchonic/aoc</b></a></td>
+<td><img src="https://github.com/SPREP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SPREP/tms-mobile"><b>SPREP/tms-mobile</b></a></td>
 <td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C++</td>
+<td align="right">1</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/figma-fetch"><b>iwtem/figma-fetch</b></a></td>
+<td><img src="https://github.com/5thAttemptCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5thAttemptCode/Samoan_Fale--ReactThreeFiber_Blender"><b>5thAttemptCode/Samoan&#95;Fale--ReactThreeFiber&#95;Blender</b></a><br><sub>Integrate standard React buttons with a .gltf model in R3F</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/Radr443.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Radr443/SSLChecker"><b>Radr443/SSLChecker</b></a></td>
+<td><img src="https://github.com/duchonic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duchonic/aoc"><b>duchonic/aoc</b></a><br><sub>adventofcode challenge</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>Python</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">12</td>
+<td><img src="https://github.com/iwtem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iwtem/figma-fetch"><b>iwtem/figma-fetch</b></a><br><sub>根据指定 Figma 的页面，下载对应页面的 svg、png、jpg</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/raharinjatovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raharinjatovo/n8n-mcp"><b>raharinjatovo/n8n-mcp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><img src="https://github.com/SPREP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SPREP/tms-mobile"><b>SPREP/tms-mobile</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">14</td>
-<td><img src="https://github.com/Tui-Vao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tui-Vao/Vai-PBR"><b>Tui-Vao/Vai-PBR</b></a></td>
+<td><img src="https://github.com/Tui-Vao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tui-Vao/Vai-PBR"><b>Tui-Vao/Vai-PBR</b></a><br><sub>Minecraft water normals resource pack</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -298,7 +298,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 38 attributed candidates are tracked.
-- 31 entries were carried over from the previous dataset and are pending revalidation.
+- 24 entries were carried over from the previous dataset and are pending revalidation.
 - 38 multi-repository owners are queued for expansion.
 - **Location discovery:** term 22 of 41 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Developers | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **52** | 06 Dec 2026 | <a href="../../data/developers/KM.json">JSON</a> |
+| 🟡 Provisional | **53** | 06 Dec 2026 | <a href="../../data/developers/KM.json">JSON</a> |
 
 </div>
 
@@ -385,6 +385,13 @@
 <td align="right">0</td>
 <td><sub>Moroni, Comores</sub></td>
 </tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/shakur0078"><img src="https://avatars.githubusercontent.com/u/226011786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakur0078"><b>MD. Abdus Shakur</b></a><br><sub>&#64;shakur0078</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Chandra</sub></td>
+</tr>
 </tbody>
 </table>
 
@@ -393,8 +400,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 52 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 24 of 88 in round 1.
+- Organizations are excluded. 53 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 26 of 88 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

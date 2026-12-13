@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **157** | 24 Nov 2026 | <a href="../../data/contributors/ID.json">JSON</a> |
+| 🟡 Provisional | **157** | 25 Nov 2026 | <a href="../../data/contributors/ID.json">JSON</a> |
 
 </div>
 
@@ -43,9 +43,9 @@
 </tr>
 <tr>
 <td align="right">3</td>
-<td><a href="https://github.com/kokizzu"><img src="https://avatars.githubusercontent.com/u/1061610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kokizzu"><b>Kiswono Prayogo</b></a><br><sub>&#64;kokizzu · 230 followers</sub></td>
-<td align="right"><b>10,292</b></td>
-<td align="right">10,257</td>
+<td><a href="https://github.com/kokizzu"><img src="https://avatars.githubusercontent.com/u/1061610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kokizzu"><b>Kiswono Prayogo</b></a><br><sub>&#64;kokizzu · 231 followers</sub></td>
+<td align="right"><b>12,712</b></td>
+<td align="right">12,672</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -232,9 +232,9 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/bagasstrongman"><img src="https://avatars.githubusercontent.com/u/54809734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bagasstrongman"><b>Bagas Satria</b></a><br><sub>&#64;bagasstrongman · 258 followers</sub></td>
-<td align="right"><b>1,958</b></td>
-<td align="right">1,954</td>
+<td><a href="https://github.com/bagasstrongman"><img src="https://avatars.githubusercontent.com/u/54809734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bagasstrongman"><b>Bagas Satria</b></a><br><sub>&#64;bagasstrongman · 262 followers</sub></td>
+<td align="right"><b>1,991</b></td>
+<td align="right">1,987</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -367,7 +367,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/abraham-yusuf"><img src="https://avatars.githubusercontent.com/u/76843145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abraham-yusuf"><b>Abraham Yusuf</b></a><br><sub>&#64;abraham-yusuf · 101 followers</sub></td>
+<td><a href="https://github.com/abraham-yusuf"><img src="https://avatars.githubusercontent.com/u/76843145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abraham-yusuf"><b>Abraham Yusuf</b></a><br><sub>&#64;abraham-yusuf · 102 followers</sub></td>
 <td align="right"><b>1,281</b></td>
 <td align="right">1,067</td>
 <td align="right">109</td>
@@ -439,12 +439,12 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/ImBIOS"><img src="https://avatars.githubusercontent.com/u/41441643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ImBIOS"><b>Imamuzzaki Abu Salam</b></a><br><sub>&#64;ImBIOS · 223 followers</sub></td>
-<td align="right"><b>958</b></td>
-<td align="right">578</td>
-<td align="right">211</td>
+<td><a href="https://github.com/ImBIOS"><img src="https://avatars.githubusercontent.com/u/41441643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ImBIOS"><b>Imamuzzaki Abu Salam</b></a><br><sub>&#64;ImBIOS · 224 followers</sub></td>
+<td align="right"><b>981</b></td>
+<td align="right">594</td>
+<td align="right">216</td>
 <td align="right">1</td>
-<td align="right">96</td>
+<td align="right">100</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -1114,7 +1114,7 @@
 </tr>
 <tr>
 <td align="right">122</td>
-<td><a href="https://github.com/rizxyu"><img src="https://avatars.githubusercontent.com/u/88314302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rizxyu"><b>Rizky Adi N.</b></a><br><sub>&#64;rizxyu · 100 followers</sub></td>
+<td><a href="https://github.com/rizxyu"><img src="https://avatars.githubusercontent.com/u/88314302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rizxyu"><b>Rizky Adi N.</b></a><br><sub>&#64;rizxyu · 102 followers</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">32</td>
 <td align="right">1</td>

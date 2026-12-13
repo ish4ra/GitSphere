@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LR.json">JSON</a> |
 
-> **Not yet re-verified.** 70 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -242,7 +240,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/ddolo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ddolo/ipachecksetup"><b>ddolo/ipachecksetup</b></a></td>
+<td><img src="https://github.com/ddolo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ddolo/ipachecksetup"><b>ddolo/ipachecksetup</b></a><br><sub>Stata code to automatically setup IPA DMS excel input file for HFC using HFC template</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Stata</td>
@@ -263,7 +261,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/Alexandersalv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexandersalv/ART277"><b>Alexandersalv/ART277</b></a></td>
+<td><img src="https://github.com/Alexandersalv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexandersalv/ART277"><b>Alexandersalv/ART277</b></a><br><sub>This repository is for my ART277 class</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -277,49 +275,49 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><img src="https://github.com/amineen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amineen/liberia-health-institutions-api"><b>amineen/liberia-health-institutions-api</b></a></td>
+<td><img src="https://github.com/amineen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amineen/liberia-health-institutions-api"><b>amineen/liberia-health-institutions-api</b></a><br><sub>This application provide API endpoints for all health institutions in Liberia</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/ashford232.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ashford232/dkdocs"><b>ashford232/dkdocs</b></a></td>
+<td><img src="https://github.com/ashford232.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ashford232/dkdocs"><b>ashford232/dkdocs</b></a><br><sub>Google Docs clone using Flutter</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/baysahguwor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baysahguwor/ZeroTrust-USB"><b>baysahguwor/ZeroTrust-USB</b></a></td>
+<td><img src="https://github.com/baysahguwor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baysahguwor/ZeroTrust-USB"><b>baysahguwor/ZeroTrust-USB</b></a><br><sub>Protect your pc from unauthorized USB drives by authenticating on insert</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/BestmanMoses.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BestmanMoses/Assignment--6"><b>BestmanMoses/Assignment--6</b></a></td>
+<td><img src="https://github.com/BestmanMoses.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BestmanMoses/Assignment--6"><b>BestmanMoses/Assignment--6</b></a><br><sub>Assignment#6</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><img src="https://github.com/BioHelixNode-Research-Laboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BioHelixNode-Research-Laboratory/.github"><b>BioHelixNode-Research-Laboratory/.github</b></a></td>
+<td><img src="https://github.com/BioHelixNode-Research-Laboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BioHelixNode-Research-Laboratory/.github"><b>BioHelixNode-Research-Laboratory/.github</b></a><br><sub>Official profile repository for BioHelixNode Research Laboratory — advancing bioinformatics, genomics, biotechnology, c…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/BKWeah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BKWeah/justmythesis-website"><b>BKWeah/justmythesis-website</b></a></td>
+<td><img src="https://github.com/BKWeah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BKWeah/justmythesis-website"><b>BKWeah/justmythesis-website</b></a><br><sub>Interactive brochure website for JUSTmyTHESIS™ — Academic Research, Thesis Development Support &amp; Research Coaching.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/Blama2004.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blama2004/Mobile-Money-"><b>Blama2004/Mobile-Money-</b></a></td>
+<td><img src="https://github.com/Blama2004.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blama2004/Mobile-Money-"><b>Blama2004/Mobile-Money-</b></a><br><sub>Scratch card</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -347,63 +345,63 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/Codex26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Codex26/LIB-social-network"><b>Codex26/LIB-social-network</b></a></td>
+<td><img src="https://github.com/Codex26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Codex26/LIB-social-network"><b>Codex26/LIB-social-network</b></a><br><sub>A social network to provide folks with abreast info of ongoing process in Liberia</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><img src="https://github.com/corneliusyobillebrowne1-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/corneliusyobillebrowne1-creator/Liberiaapp"><b>corneliusyobillebrowne1-creator/Liberiaapp</b></a></td>
+<td><img src="https://github.com/corneliusyobillebrowne1-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/corneliusyobillebrowne1-creator/Liberiaapp"><b>corneliusyobillebrowne1-creator/Liberiaapp</b></a><br><sub>Liberia app to guide people outside liberia when they are coming to the country</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><img src="https://github.com/daddysboy21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daddysboy21/africanjokes"><b>daddysboy21/africanjokes</b></a></td>
+<td><img src="https://github.com/daddysboy21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daddysboy21/africanjokes"><b>daddysboy21/africanjokes</b></a><br><sub>pypi library project</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><img src="https://github.com/dadwonkulahjr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadwonkulahjr/_EmployeeManagementSystem.RazorPagesWithApi_"><b>dadwonkulahjr/&#95;EmployeeManagementSystem.RazorPagesWithApi&#95;</b></a></td>
+<td><img src="https://github.com/dadwonkulahjr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadwonkulahjr/_EmployeeManagementSystem.RazorPagesWithApi_"><b>dadwonkulahjr/&#95;EmployeeManagementSystem.RazorPagesWithApi&#95;</b></a><br><sub>This is an Employee Management System using Razor pages, entity frameworkcore for data access, the API provide the Data…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/davewonnah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davewonnah/wordle"><b>davewonnah/wordle</b></a></td>
+<td><img src="https://github.com/davewonnah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davewonnah/wordle"><b>davewonnah/wordle</b></a><br><sub>Javascript project</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/Deviskalo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Deviskalo/pace-ui"><b>Deviskalo/pace-ui</b></a></td>
+<td><img src="https://github.com/Deviskalo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Deviskalo/pace-ui"><b>Deviskalo/pace-ui</b></a><br><sub>A versatile UI component library for React applications.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/dixon-kun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dixon-kun/dixon-kun"><b>dixon-kun/dixon-kun</b></a></td>
+<td><img src="https://github.com/dixon-kun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dixon-kun/dixon-kun"><b>dixon-kun/dixon-kun</b></a><br><sub>ReadMe</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/Dsolomonkyouhnn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dsolomonkyouhnn/Art--277-group-2--FrenzyFruit"><b>Dsolomonkyouhnn/Art--277-group-2--FrenzyFruit</b></a></td>
+<td><img src="https://github.com/Dsolomonkyouhnn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dsolomonkyouhnn/Art--277-group-2--FrenzyFruit"><b>Dsolomonkyouhnn/Art--277-group-2--FrenzyFruit</b></a><br><sub>This is the project of Art 277 Group 2. This is Parallax single page website about the benefit of Fruit consumption.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/Dzogbay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dzogbay/Dzogbay"><b>Dzogbay/Dzogbay</b></a></td>
+<td><img src="https://github.com/Dzogbay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dzogbay/Dzogbay"><b>Dzogbay/Dzogbay</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -417,311 +415,311 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><img src="https://github.com/Emmee101.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Emmee101/art277"><b>Emmee101/art277</b></a></td>
+<td><img src="https://github.com/Emmee101.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Emmee101/art277"><b>Emmee101/art277</b></a><br><sub>This repository is for my art277 class</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><img src="https://github.com/Ezekielweh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ezekielweh/wen-ezekiel"><b>Ezekielweh/wen-ezekiel</b></a></td>
+<td><img src="https://github.com/Ezekielweh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ezekielweh/wen-ezekiel"><b>Ezekielweh/wen-ezekiel</b></a><br><sub>my awesome website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/FeedingLiberia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FeedingLiberia/feedingliberia.github.io"><b>FeedingLiberia/feedingliberia.github.io</b></a></td>
+<td><img src="https://github.com/FeedingLiberia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FeedingLiberia/feedingliberia.github.io"><b>FeedingLiberia/feedingliberia.github.io</b></a><br><sub>Feeding Liberia&#39;s website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/FN244.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FN244/Backend-focused"><b>FN244/Backend-focused</b></a></td>
+<td><img src="https://github.com/FN244.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FN244/Backend-focused"><b>FN244/Backend-focused</b></a><br><sub>Solely focused on backend projects</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><img src="https://github.com/francisfmassaquoijr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francisfmassaquoijr/python101"><b>francisfmassaquoijr/python101</b></a></td>
+<td><img src="https://github.com/francisfmassaquoijr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francisfmassaquoijr/python101"><b>francisfmassaquoijr/python101</b></a><br><sub>Our meetup source code</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/FranklinD10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FranklinD10/FranklinD10"><b>FranklinD10/FranklinD10</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><img src="https://github.com/Gabriel-Dakinah-Vincent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabriel-Dakinah-Vincent/Gabriel-Dakinah-Vincent"><b>Gabriel-Dakinah-Vincent/Gabriel-Dakinah-Vincent</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><img src="https://github.com/galakpaigates.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/galakpaigates/flappy_bird"><b>galakpaigates/flappy&#95;bird</b></a></td>
+<td align="right">63</td>
+<td><img src="https://github.com/galakpaigates.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/galakpaigates/flappy_bird"><b>galakpaigates/flappy&#95;bird</b></a><br><sub>Flappy Bird Game Remake with Lua &amp; LOVE2D</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Gardinermorris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gardinermorris/Art-205"><b>Gardinermorris/Art-205</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><img src="https://github.com/GONTORWON.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GONTORWON/kelvin-tour"><b>GONTORWON/kelvin-tour</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><img src="https://github.com/GTI231.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GTI231/calculator"><b>GTI231/calculator</b></a></td>
+<td align="right">66</td>
+<td><img src="https://github.com/GTI231.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GTI231/calculator"><b>GTI231/calculator</b></a><br><sub>My First React Native App</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/habasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habasr/my-resume-page"><b>habasr/my-resume-page</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/ibrahimjal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahimjal/isj_hello"><b>ibrahimjal/isj&#95;hello</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/isaac-231.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaac-231/care-plus"><b>isaac-231/care-plus</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/Jaweh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jaweh/koloqwa-dictionary-backend"><b>Jaweh/koloqwa-dictionary-backend</b></a></td>
+<td align="right">70</td>
+<td><img src="https://github.com/Jaweh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jaweh/koloqwa-dictionary-backend"><b>Jaweh/koloqwa-dictionary-backend</b></a><br><sub>The Koloqwa Dictionary is a modern web platform for searching and preserving Liberian local language words and phrases.…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><img src="https://github.com/jdaltonll02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jdaltonll02/cv_robot_perception"><b>jdaltonll02/cv&#95;robot&#95;perception</b></a></td>
+<td align="right">71</td>
+<td><img src="https://github.com/jdaltonll02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jdaltonll02/cv_robot_perception"><b>jdaltonll02/cv&#95;robot&#95;perception</b></a><br><sub>A multi-object segmentation pipeline with Grounded SAM2, then analyze and modify SAM2&#39;s memory mechanism to understand…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/jeankangar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeankangar/http-Github.com-jeankangar11-Art-277-Section-3"><b>jeankangar/http-Github.com-jeankangar11-Art-277-Section-3</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Jerry2001397.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jerry2001397/Resume"><b>Jerry2001397/Resume</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/JuicyCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuicyCodes/Web-Design-Assignment"><b>JuicyCodes/Web-Design-Assignment</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">76</td>
-<td><img src="https://github.com/Karam-0-Jasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karam-0-Jasper/Valentine"><b>Karam-0-Jasper/Valentine</b></a></td>
+<td align="right">75</td>
+<td><img src="https://github.com/Karam-0-Jasper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karam-0-Jasper/Valentine"><b>Karam-0-Jasper/Valentine</b></a><br><sub>Fun Valentine website ❤️</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><img src="https://github.com/KayZee52.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KayZee52/gbala"><b>KayZee52/gbala</b></a></td>
+<td align="right">76</td>
+<td><img src="https://github.com/KayZee52.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KayZee52/gbala"><b>KayZee52/gbala</b></a><br><sub>This is the prototype of Gbala - an AI-powered waste management app</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/kingzanser55-lib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kingzanser55-lib/Lib-games-top-up"><b>kingzanser55-lib/Lib-games-top-up</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/kollie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kollie/ad-backend-flask-webhook"><b>kollie/ad-backend-flask-webhook</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Lamber22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lamber22/alx-files_manager"><b>Lamber22/alx-files&#95;manager</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
-<td><img src="https://github.com/lasthopefoundation2025-arch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lasthopefoundation2025-arch/Last-hope-foundation"><b>lasthopefoundation2025-arch/Last-hope-foundation</b></a></td>
+<td align="right">80</td>
+<td><img src="https://github.com/lasthopefoundation2025-arch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lasthopefoundation2025-arch/Last-hope-foundation"><b>lasthopefoundation2025-arch/Last-hope-foundation</b></a><br><sub>Last Hope Foundation</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">82</td>
-<td><img src="https://github.com/leoleesgibson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leoleesgibson/digitalliberia-test"><b>leoleesgibson/digitalliberia-test</b></a></td>
+<td align="right">81</td>
+<td><img src="https://github.com/leoleesgibson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leoleesgibson/digitalliberia-test"><b>leoleesgibson/digitalliberia-test</b></a><br><sub>This is the student lab project</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Marshallteah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marshallteah/Marshallteah"><b>Marshallteah/Marshallteah</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/Massaquoi716.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Massaquoi716/habit_tracker_cli"><b>Massaquoi716/habit&#95;tracker&#95;cli</b></a></td>
+<td align="right">83</td>
+<td><img src="https://github.com/Massaquoi716.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Massaquoi716/habit_tracker_cli"><b>Massaquoi716/habit&#95;tracker&#95;cli</b></a><br><sub>A Python CLI application for tracking daily and weekly habits.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><img src="https://github.com/moifore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moifore/alx-low_level_programming"><b>moifore/alx-low&#95;level&#95;programming</b></a></td>
+<td align="right">84</td>
+<td><img src="https://github.com/moifore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moifore/alx-low_level_programming"><b>moifore/alx-low&#95;level&#95;programming</b></a><br><sub>This repo contains C programming projects</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><img src="https://github.com/MRH2010.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MRH2010/BrutusMat-AI"><b>MRH2010/BrutusMat-AI</b></a></td>
+<td align="right">85</td>
+<td><img src="https://github.com/MRH2010.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MRH2010/BrutusMat-AI"><b>MRH2010/BrutusMat-AI</b></a><br><sub>BrutusMat AI – A human-guided AI assistant for research, digital marketing, professional writing, project management, a…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Musa-bility.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Musa-bility/ART277"><b>Musa-bility/ART277</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/mysterioux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mysterioux/AppRunner"><b>mysterioux/AppRunner</b></a></td>
+<td align="right">87</td>
+<td><img src="https://github.com/mysterioux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mysterioux/AppRunner"><b>mysterioux/AppRunner</b></a><br><sub>AWS App Runner Service Learning Demo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Nat241.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nat241/Nat241"><b>Nat241/Nat241</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/opplib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opplib/lite"><b>opplib/lite</b></a></td>
+<td align="right">89</td>
+<td><img src="https://github.com/opplib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opplib/lite"><b>opplib/lite</b></a><br><sub>This is where all projects of EeasyTech and Ehub will be develop and deliver.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/OrangeLiberia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OrangeLiberia/DataDictionary"><b>OrangeLiberia/DataDictionary</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Batchfile</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/Oscars19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oscars19/LovaLiberia-"><b>Oscars19/LovaLiberia-</b></a></td>
+<td align="right">91</td>
+<td><img src="https://github.com/Oscars19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oscars19/LovaLiberia-"><b>Oscars19/LovaLiberia-</b></a><br><sub>Mobile style LovaLiberia demo+ real time dating app for rewarding movie, talk show, with a mobile features for content…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Otis172024.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Otis172024/Prototype-work-"><b>Otis172024/Prototype-work-</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/paderyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paderyl/0xresonance"><b>paderyl/0xresonance</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/pantoejr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pantoejr/AdmissionPortal"><b>pantoejr/AdmissionPortal</b></a></td>
+<td align="right">94</td>
+<td><img src="https://github.com/pantoejr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pantoejr/AdmissionPortal"><b>pantoejr/AdmissionPortal</b></a><br><sub>This is an online Admission Portal that schools can integrate with their existing student management system to provide…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/pattern-studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pattern-studio/Quiz-App"><b>pattern-studio/Quiz-App</b></a></td>
+<td align="right">95</td>
+<td><img src="https://github.com/pattern-studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pattern-studio/Quiz-App"><b>pattern-studio/Quiz-App</b></a><br><sub>Computer Test App, Quiz App, Vibe Coder</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
+<td align="right">96</td>
+<td><img src="https://github.com/paulgee-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgee-network/network-engineering-labs"><b>paulgee-network/network-engineering-labs</b></a><br><sub>This is my Hands-on networking labs, notes, and practice projects.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">97</td>
-<td><img src="https://github.com/paulgee-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgee-network/network-engineering-labs"><b>paulgee-network/network-engineering-labs</b></a></td>
+<td><img src="https://github.com/Phoenix-Titan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Phoenix-Titan/Library-Study-Docs"><b>Phoenix-Titan/Library-Study-Docs</b></a><br><sub>This is a repository that contain a list of library, topic, and lessons for learning and using it to build projects of…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/Phoenix-Titan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Phoenix-Titan/Library-Study-Docs"><b>Phoenix-Titan/Library-Study-Docs</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><img src="https://github.com/piussamie1byu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piussamie1byu/Pius_GitRepo"><b>piussamie1byu/Pius&#95;GitRepo</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">100</td>
-<td><img src="https://github.com/princegbolon3-debu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/princegbolon3-debu/LibShare"><b>princegbolon3-debu/LibShare</b></a></td>
+<td align="right">99</td>
+<td><img src="https://github.com/princegbolon3-debu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/princegbolon3-debu/LibShare"><b>princegbolon3-debu/LibShare</b></a><br><sub>🇱🇷 Digital Susu Management System Digital Susu Management System is a web-based application designed to help Susu gro…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/prinstinegroupofcompanies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prinstinegroupofcompanies/LIB-Staffconnect"><b>prinstinegroupofcompanies/LIB-Staffconnect</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -732,9 +730,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 70 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 15 of 42 in round 1.
+- **Location discovery:** term 18 of 42 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -150,7 +150,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/zeynallow"><img src="https://avatars.githubusercontent.com/u/7191627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeynallow"><b>Zeynal</b></a><br><sub>&#64;zeynallow</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>268</b></td>
 <td align="right">23</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
@@ -402,7 +402,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/sabuhish"><img src="https://avatars.githubusercontent.com/u/46589585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabuhish"><b>Sabuhi</b></a><br><sub>&#64;sabuhish</sub></td>
-<td align="right"><b>150</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">71</td>
 <td><sub>Baku Azerbaijan</sub></td>
 </tr>
@@ -569,17 +569,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/mahmudfrzl"><img src="https://avatars.githubusercontent.com/u/76992093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahmudfrzl"><b>Mahmud Fərzəli</b></a><br><sub>&#64;mahmudfrzl</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">68</td>
+<td><sub>Baku/Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/nihat417"><img src="https://avatars.githubusercontent.com/u/106085616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihat417"><b>Nihat Akremi</b></a><br><sub>&#64;nihat417</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">106</td>
 <td><sub>Azerbaijan, Baku</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/mahmudfrzl"><img src="https://avatars.githubusercontent.com/u/76992093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahmudfrzl"><b>Mahmud Fərzəli</b></a><br><sub>&#64;mahmudfrzl</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">68</td>
-<td><sub>Baku/Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>

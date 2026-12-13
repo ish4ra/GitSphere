@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **69** | 24 Nov 2026 | <a href="../../data/contributors/GP.json">JSON</a> |
+| 🟡 Provisional | **69** | 26 Nov 2026 | <a href="../../data/contributors/GP.json">JSON</a> |
 
 </div>
 
@@ -61,6 +61,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/macojaune"><img src="https://avatars.githubusercontent.com/u/5950142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macojaune"><b>macojaune</b></a><br><sub>&#64;macojaune · 15 followers</sub></td>
+<td align="right"><b>607</b></td>
+<td align="right">358</td>
+<td align="right">241</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/liobrasil"><img src="https://avatars.githubusercontent.com/u/86023228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liobrasil"><b>Lionel LIMOL</b></a><br><sub>&#64;liobrasil · 74 followers</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">349</td>
@@ -69,22 +78,13 @@
 <td align="right">68</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/Sion971"><img src="https://avatars.githubusercontent.com/u/291319994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sion971"><b>Selbonne</b></a><br><sub>&#64;Sion971 · 1 followers</sub></td>
 <td align="right"><b>534</b></td>
 <td align="right">524</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/macojaune"><img src="https://avatars.githubusercontent.com/u/5950142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macojaune"><b>macojaune</b></a><br><sub>&#64;macojaune · 15 followers</sub></td>
-<td align="right"><b>428</b></td>
-<td align="right">343</td>
-<td align="right">78</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>

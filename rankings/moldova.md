@@ -702,24 +702,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/nickmessing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickmessing/babel-plugin-jsx-vue-functional"><b>nickmessing/babel-plugin-jsx-vue-functional</b></a><br><sub>JSX Syntactic Sugar Plugin for Vue Functional Components</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">4</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/egor-n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egor-n/gunnner"><b>egor-n/gunnner</b></a><br><sub>A handy Dribbble client for Android.</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/CyberShadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyberShadow/Digger"><b>CyberShadow/Digger</b></a><br><sub>A tool to build D and bisect old D versions</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">9</td>
 <td>D</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/lawmaxxing"><b>face-hh/lawmaxxing</b></a><br><sub>A maps website, that reports you to the police if detected speeding. (self-hosted, calls a number of your choice, a mem…</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">3</td>
-<td>Svelte</td>
 </tr>
 </tbody>
 </table>
@@ -730,7 +730,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 57 stars; 150 attributed candidates are tracked.
-- 145 multi-repository owners are queued for expansion.
+- 143 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

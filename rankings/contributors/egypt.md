@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **167** | 24 Nov 2026 | <a href="../../data/contributors/EG.json">JSON</a> |
+| 🟡 Provisional | **167** | 25 Nov 2026 | <a href="../../data/contributors/EG.json">JSON</a> |
 
 </div>
 
@@ -449,11 +449,11 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/galal-hussein"><img src="https://avatars.githubusercontent.com/u/3309968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galal-hussein"><b>Hussein Galal</b></a><br><sub>&#64;galal-hussein · 230 followers</sub></td>
-<td align="right"><b>343</b></td>
-<td align="right">90</td>
-<td align="right">62</td>
-<td align="right">163</td>
-<td align="right">8</td>
+<td align="right"><b>346</b></td>
+<td align="right">97</td>
+<td align="right">65</td>
+<td align="right">160</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -772,7 +772,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/Maher-Elmair"><img src="https://avatars.githubusercontent.com/u/139779947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maher-Elmair"><b>Maher</b></a><br><sub>&#64;Maher-Elmair · 5,680 followers</sub></td>
+<td><a href="https://github.com/Maher-Elmair"><img src="https://avatars.githubusercontent.com/u/139779947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maher-Elmair"><b>Maher</b></a><br><sub>&#64;Maher-Elmair · 5,698 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">85</td>
 <td align="right">0</td>
@@ -1474,7 +1474,7 @@
 </tr>
 <tr>
 <td align="right">162</td>
-<td><a href="https://github.com/amrsekilly"><img src="https://avatars.githubusercontent.com/u/4142276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amrsekilly"><b>Amr Elsekilly</b></a><br><sub>&#64;amrsekilly · 277 followers</sub></td>
+<td><a href="https://github.com/amrsekilly"><img src="https://avatars.githubusercontent.com/u/4142276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amrsekilly"><b>Amr Elsekilly</b></a><br><sub>&#64;amrsekilly · 278 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td align="right">0</td>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **79** | 24 Nov 2026 | <a href="../../data/contributors/LI.json">JSON</a> |
+| 🟡 Provisional | **79** | 26 Nov 2026 | <a href="../../data/contributors/LI.json">JSON</a> |
 
 </div>
 
@@ -80,11 +80,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/archham"><img src="https://avatars.githubusercontent.com/u/166602325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/archham"><b>Nicolas Eberle</b></a><br><sub>&#64;archham · 10 followers</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">291</td>
-<td align="right">12</td>
-<td align="right">125</td>
-<td align="right">6</td>
+<td align="right">11</td>
+<td align="right">126</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -215,8 +215,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/shakespear95"><img src="https://avatars.githubusercontent.com/u/59427923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakespear95"><b>Shakespear Samu</b></a><br><sub>&#64;shakespear95 · 31 followers</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">77</td>
+<td align="right"><b>79</b></td>
+<td align="right">69</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -430,15 +430,6 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Unflexibel"><img src="https://avatars.githubusercontent.com/u/135437116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unflexibel"><b>Unflexibel</b></a><br><sub>&#64;Unflexibel · 1 followers</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/russeb85"><img src="https://avatars.githubusercontent.com/u/17779482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/russeb85"><b>Eugen B. Russ</b></a><br><sub>&#64;russeb85 · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">6</td>
@@ -447,7 +438,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/laabidiRayen"><img src="https://avatars.githubusercontent.com/u/117037061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laabidiRayen"><b>Rayen laabidi</b></a><br><sub>&#64;laabidiRayen · 8 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">8</td>
@@ -456,7 +447,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/meretracz"><img src="https://avatars.githubusercontent.com/u/136455609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meretracz"><b>Meret</b></a><br><sub>&#64;meretracz · 3 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
@@ -465,7 +456,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/silvermono"><img src="https://avatars.githubusercontent.com/u/190155293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silvermono"><b>Simonna Monte</b></a><br><sub>&#64;silvermono · 2 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -474,7 +465,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/CoCoGames-1000"><img src="https://avatars.githubusercontent.com/u/217643141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoCoGames-1000"><b>CocoGames</b></a><br><sub>&#64;CoCoGames-1000 · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
@@ -483,10 +474,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/mrmotchy"><img src="https://avatars.githubusercontent.com/u/72343164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrmotchy"><b>mr.motchy</b></a><br><sub>&#64;mrmotchy · 335 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/Unflexibel"><img src="https://avatars.githubusercontent.com/u/135437116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unflexibel"><b>Unflexibel</b></a><br><sub>&#64;Unflexibel · 1 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -741,10 +741,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 167 of 286 discovered developers (119 awaiting measurement).
+- **Measured:** 167 of 288 discovered developers (121 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 20 of 24 in round 1.
+- **Location discovery:** term 23 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **116** | 24 Nov 2026 | <a href="../../data/contributors/HN.json">JSON</a> |
+| 🟡 Provisional | **116** | 25 Nov 2026 | <a href="../../data/contributors/HN.json">JSON</a> |
 
 </div>
 
@@ -44,9 +44,9 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/hnkatze"><img src="https://avatars.githubusercontent.com/u/130488549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hnkatze"><b>Camilo Henriquez</b></a><br><sub>&#64;hnkatze · 2 followers</sub></td>
-<td align="right"><b>1,537</b></td>
-<td align="right">1,403</td>
-<td align="right">34</td>
+<td align="right"><b>1,567</b></td>
+<td align="right">1,439</td>
+<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">56</td>
 </tr>
@@ -80,9 +80,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/dansiegel"><img src="https://avatars.githubusercontent.com/u/3860573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dansiegel"><b>Dan Siegel</b></a><br><sub>&#64;dansiegel · 513 followers</sub></td>
-<td align="right"><b>808</b></td>
-<td align="right">606</td>
-<td align="right">129</td>
+<td align="right"><b>804</b></td>
+<td align="right">604</td>
+<td align="right">128</td>
 <td align="right">11</td>
 <td align="right">55</td>
 </tr>
@@ -170,10 +170,10 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/f1lander"><img src="https://avatars.githubusercontent.com/u/5679878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f1lander"><b>ethdax</b></a><br><sub>&#64;f1lander · 39 followers</sub></td>
-<td align="right"><b>353</b></td>
-<td align="right">151</td>
-<td align="right">134</td>
-<td align="right">67</td>
+<td align="right"><b>348</b></td>
+<td align="right">142</td>
+<td align="right">128</td>
+<td align="right">76</td>
 <td align="right">0</td>
 </tr>
 <tr>

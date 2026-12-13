@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **124** | 24 Nov 2026 | <a href="../../data/contributors/TN.json">JSON</a> |
+| 🟡 Provisional | **124** | 26 Nov 2026 | <a href="../../data/contributors/TN.json">JSON</a> |
 
 </div>
 
@@ -88,7 +88,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/omarbounawarapy"><img src="https://avatars.githubusercontent.com/u/288121441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarbounawarapy"><b>Omar Bounawara</b></a><br><sub>&#64;omarbounawarapy · 102 followers</sub></td>
+<td><a href="https://github.com/omarbounawarapy"><img src="https://avatars.githubusercontent.com/u/288121441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarbounawarapy"><b>Omar Bounawara</b></a><br><sub>&#64;omarbounawarapy · 101 followers</sub></td>
 <td align="right"><b>2,520</b></td>
 <td align="right">2,283</td>
 <td align="right">74</td>
@@ -106,7 +106,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/sigmaSd"><img src="https://avatars.githubusercontent.com/u/22427111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sigmaSd"><b>Bedis Nbiba</b></a><br><sub>&#64;sigmaSd · 100 followers</sub></td>
+<td><a href="https://github.com/sigmaSd"><img src="https://avatars.githubusercontent.com/u/22427111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sigmaSd"><b>Bedis Nbiba</b></a><br><sub>&#64;sigmaSd · 101 followers</sub></td>
 <td align="right"><b>1,918</b></td>
 <td align="right">1,685</td>
 <td align="right">86</td>
@@ -178,7 +178,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/chahe-dridi"><img src="https://avatars.githubusercontent.com/u/91032735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chahe-dridi"><b>chaher dridi</b></a><br><sub>&#64;chahe-dridi · 3,641 followers</sub></td>
+<td><a href="https://github.com/chahe-dridi"><img src="https://avatars.githubusercontent.com/u/91032735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chahe-dridi"><b>chaher dridi</b></a><br><sub>&#64;chahe-dridi · 3,648 followers</sub></td>
 <td align="right"><b>707</b></td>
 <td align="right">507</td>
 <td align="right">23</td>
@@ -332,8 +332,8 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/khalillakhdhar"><img src="https://avatars.githubusercontent.com/u/12435165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalillakhdhar"><b>Khalil Lakhdhar</b></a><br><sub>&#64;khalillakhdhar · 207 followers</sub></td>
-<td align="right"><b>274</b></td>
-<td align="right">225</td>
+<td align="right"><b>265</b></td>
+<td align="right">219</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -862,15 +862,6 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/SelimHorri"><img src="https://avatars.githubusercontent.com/u/40203497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SelimHorri"><b>Selim Horri</b></a><br><sub>&#64;SelimHorri · 2,295 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">23</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/Eya-Laouini"><img src="https://avatars.githubusercontent.com/u/102996241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eya-Laouini"><b>Eya Laouini</b></a><br><sub>&#64;Eya-Laouini · 101 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">22</td>
@@ -879,10 +870,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Ahmed-Tombari"><img src="https://avatars.githubusercontent.com/u/108124844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmed-Tombari"><b>Ahmed TOMBARI</b></a><br><sub>&#64;Ahmed-Tombari · 169 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">17</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/SelimHorri"><img src="https://avatars.githubusercontent.com/u/40203497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SelimHorri"><b>Selim Horri</b></a><br><sub>&#64;SelimHorri · 2,294 followers</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

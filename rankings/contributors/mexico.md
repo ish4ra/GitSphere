@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **148** | 24 Nov 2026 | <a href="../../data/contributors/MX.json">JSON</a> |
+| 🟡 Provisional | **148** | 26 Nov 2026 | <a href="../../data/contributors/MX.json">JSON</a> |
 
 </div>
 
@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DouweM"><b>Douwe Maan</b></a><br><sub>&#64;DouweM · 670 followers</sub></td>
+<td><a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DouweM"><b>Douwe Maan</b></a><br><sub>&#64;DouweM · 672 followers</sub></td>
 <td align="right"><b>4,915</b></td>
 <td align="right">1,852</td>
 <td align="right">1,750</td>
@@ -223,21 +223,21 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/elf-pavlik"><img src="https://avatars.githubusercontent.com/u/876431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elf-pavlik"><b>elf Pavlik</b></a><br><sub>&#64;elf-pavlik · 470 followers</sub></td>
+<td align="right"><b>1,223</b></td>
+<td align="right">839</td>
+<td align="right">60</td>
+<td align="right">130</td>
+<td align="right">167</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/sabas1080"><img src="https://avatars.githubusercontent.com/u/2874292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabas1080"><b>Sabas</b></a><br><sub>&#64;sabas1080 · 267 followers</sub></td>
 <td align="right"><b>1,192</b></td>
 <td align="right">1,114</td>
 <td align="right">46</td>
 <td align="right">15</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/elf-pavlik"><img src="https://avatars.githubusercontent.com/u/876431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elf-pavlik"><b>elf Pavlik</b></a><br><sub>&#64;elf-pavlik · 469 followers</sub></td>
-<td align="right"><b>1,191</b></td>
-<td align="right">818</td>
-<td align="right">62</td>
-<td align="right">108</td>
-<td align="right">173</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -286,21 +286,21 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/Klozz"><img src="https://avatars.githubusercontent.com/u/1660388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klozz"><b>klozz (TeamMEX)</b></a><br><sub>&#64;Klozz · 197 followers</sub></td>
+<td align="right"><b>913</b></td>
+<td align="right">826</td>
+<td align="right">56</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/IoTeacher"><img src="https://avatars.githubusercontent.com/u/2523851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IoTeacher"><b>René Solis R.</b></a><br><sub>&#64;IoTeacher · 364 followers</sub></td>
 <td align="right"><b>840</b></td>
 <td align="right">633</td>
 <td align="right">17</td>
 <td align="right">142</td>
 <td align="right">26</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/Klozz"><img src="https://avatars.githubusercontent.com/u/1660388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klozz"><b>klozz (TeamMEX)</b></a><br><sub>&#64;Klozz · 197 followers</sub></td>
-<td align="right"><b>819</b></td>
-<td align="right">739</td>
-<td align="right">52</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -1051,7 +1051,7 @@
 </tr>
 <tr>
 <td align="right">115</td>
-<td><a href="https://github.com/rctorr"><img src="https://avatars.githubusercontent.com/u/3845886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rctorr"><b>rctorr</b></a><br><sub>&#64;rctorr · 102 followers</sub></td>
+<td><a href="https://github.com/rctorr"><img src="https://avatars.githubusercontent.com/u/3845886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rctorr"><b>rctorr</b></a><br><sub>&#64;rctorr · 103 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">31</td>
 <td align="right">0</td>
@@ -1362,7 +1362,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 1,253 discovered developers (1,089 awaiting measurement).
+- **Measured:** 164 of 1,300 discovered developers (1,136 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 24 Nov 2026 | <a href="../../data/contributors/EC.json">JSON</a> |
+| 🟡 Provisional | **100** | 26 Nov 2026 | <a href="../../data/contributors/EC.json">JSON</a> |
 
 </div>
 
@@ -34,21 +34,21 @@
 </tr>
 <tr>
 <td align="right">2</td>
+<td><a href="https://github.com/jxlarrea"><img src="https://avatars.githubusercontent.com/u/309902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxlarrea"><b>Xavier Larrea</b></a><br><sub>&#64;jxlarrea · 196 followers</sub></td>
+<td align="right"><b>5,678</b></td>
+<td align="right">5,542</td>
+<td align="right">8</td>
+<td align="right">7</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">3</td>
 <td><a href="https://github.com/Patogol35"><img src="https://avatars.githubusercontent.com/u/128660919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patogol35"><b>Jorge Patricio Santamaría Cherrez</b></a><br><sub>&#64;Patogol35 · 65 followers</sub></td>
 <td align="right"><b>5,025</b></td>
 <td align="right">5,009</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">3</td>
-<td><a href="https://github.com/jxlarrea"><img src="https://avatars.githubusercontent.com/u/309902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxlarrea"><b>Xavier Larrea</b></a><br><sub>&#64;jxlarrea · 196 followers</sub></td>
-<td align="right"><b>4,920</b></td>
-<td align="right">4,795</td>
-<td align="right">8</td>
-<td align="right">7</td>
-<td align="right">13</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -134,11 +134,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/sauljabin"><img src="https://avatars.githubusercontent.com/u/5039802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sauljabin"><b>Saúl Piña</b></a><br><sub>&#64;sauljabin · 103 followers</sub></td>
-<td align="right"><b>1,082</b></td>
-<td align="right">570</td>
-<td align="right">328</td>
-<td align="right">61</td>
-<td align="right">113</td>
+<td align="right"><b>1,062</b></td>
+<td align="right">561</td>
+<td align="right">315</td>
+<td align="right">62</td>
+<td align="right">114</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -296,8 +296,8 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/DevCoreXOfficial"><img src="https://avatars.githubusercontent.com/u/153128408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevCoreXOfficial"><b>DevCoreX</b></a><br><sub>&#64;DevCoreXOfficial · 290 followers</sub></td>
-<td align="right"><b>243</b></td>
-<td align="right">239</td>
+<td align="right"><b>235</b></td>
+<td align="right">231</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -457,21 +457,21 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/CondorCoders"><img src="https://avatars.githubusercontent.com/u/123217980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CondorCoders"><b>Condor Coders</b></a><br><sub>&#64;CondorCoders · 227 followers</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">61</td>
-<td align="right">3</td>
-<td align="right">1</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/adrianeguez"><img src="https://avatars.githubusercontent.com/u/5687655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianeguez"><b>Adrian Eguez</b></a><br><sub>&#64;adrianeguez · 69 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">52</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">12</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/CondorCoders"><img src="https://avatars.githubusercontent.com/u/123217980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CondorCoders"><b>Condor Coders</b></a><br><sub>&#64;CondorCoders · 227 followers</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">53</td>
+<td align="right">3</td>
+<td align="right">1</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">51</td>

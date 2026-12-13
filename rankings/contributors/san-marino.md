@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟢 Published | **58** | 24 Nov 2026 | <a href="../../data/contributors/SM.json">JSON</a> |
+| 🟢 Published | **58** | 27 Nov 2026 | <a href="../../data/contributors/SM.json">JSON</a> |
 
 </div>
 
@@ -223,6 +223,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/giacomobartoli"><img src="https://avatars.githubusercontent.com/u/2913435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giacomobartoli"><b>Giacomo Bartoli</b></a><br><sub>&#64;giacomobartoli · 16 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/GBerardi"><img src="https://avatars.githubusercontent.com/u/24650716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GBerardi"><b>Gianluca</b></a><br><sub>&#64;GBerardi · 3 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
@@ -231,7 +240,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/salugea"><img src="https://avatars.githubusercontent.com/u/239292711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salugea"><b>Salugea</b></a><br><sub>&#64;salugea · 1 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -240,7 +249,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/ellenico77"><img src="https://avatars.githubusercontent.com/u/1744861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ellenico77"><b>Lorenzo Nicoletti</b></a><br><sub>&#64;ellenico77 · 18 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
@@ -249,7 +258,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/eliapasqualini"><img src="https://avatars.githubusercontent.com/u/14938275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliapasqualini"><b>Elia Pasqualini</b></a><br><sub>&#64;eliapasqualini · 1 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
@@ -258,7 +267,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/N1K0232"><img src="https://avatars.githubusercontent.com/u/60029977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1K0232"><b>Nico</b></a><br><sub>&#64;N1K0232 · 12 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
@@ -267,7 +276,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/mirkoleardini"><img src="https://avatars.githubusercontent.com/u/42940511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirkoleardini"><b>Mirko Leardini</b></a><br><sub>&#64;mirkoleardini · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
@@ -276,22 +285,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/sarpatil"><img src="https://avatars.githubusercontent.com/u/296710475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarpatil"><b>sarpatil</b></a><br><sub>&#64;sarpatil · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/giacomobartoli"><img src="https://avatars.githubusercontent.com/u/2913435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giacomobartoli"><b>Giacomo Bartoli</b></a><br><sub>&#64;giacomobartoli · 16 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">31</td>

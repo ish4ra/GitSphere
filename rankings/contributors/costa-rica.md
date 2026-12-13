@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **113** | 24 Nov 2026 | <a href="../../data/contributors/CR.json">JSON</a> |
+| 🟡 Provisional | **113** | 26 Nov 2026 | <a href="../../data/contributors/CR.json">JSON</a> |
 
 </div>
 
@@ -80,9 +80,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/edsiper"><img src="https://avatars.githubusercontent.com/u/369718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edsiper"><b>Eduardo Silva Pereira</b></a><br><sub>&#64;edsiper · 282 followers</sub></td>
-<td align="right"><b>2,154</b></td>
-<td align="right">1,767</td>
-<td align="right">378</td>
+<td align="right"><b>2,672</b></td>
+<td align="right">2,095</td>
+<td align="right">568</td>
 <td align="right">7</td>
 <td align="right">1</td>
 </tr>
@@ -97,21 +97,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/fmontes"><img src="https://avatars.githubusercontent.com/u/751424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmontes"><b>Freddy Montes</b></a><br><sub>&#64;fmontes · 262 followers</sub></td>
+<td align="right"><b>1,649</b></td>
+<td align="right">1,186</td>
+<td align="right">167</td>
+<td align="right">107</td>
+<td align="right">182</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/amontenegro"><img src="https://avatars.githubusercontent.com/u/464461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amontenegro"><b>Angel Montenegro</b></a><br><sub>&#64;amontenegro · 133 followers</sub></td>
 <td align="right"><b>1,629</b></td>
 <td align="right">1,175</td>
 <td align="right">151</td>
 <td align="right">303</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/fmontes"><img src="https://avatars.githubusercontent.com/u/751424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmontes"><b>Freddy Montes</b></a><br><sub>&#64;fmontes · 262 followers</sub></td>
-<td align="right"><b>1,547</b></td>
-<td align="right">1,097</td>
-<td align="right">163</td>
-<td align="right">105</td>
-<td align="right">176</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -188,9 +188,9 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/dryajov"><img src="https://avatars.githubusercontent.com/u/1094341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dryajov"><b>Dmitriy Ryajov</b></a><br><sub>&#64;dryajov · 252 followers</sub></td>
-<td align="right"><b>703</b></td>
-<td align="right">523</td>
-<td align="right">126</td>
+<td align="right"><b>648</b></td>
+<td align="right">471</td>
+<td align="right">123</td>
 <td align="right">10</td>
 <td align="right">42</td>
 </tr>
@@ -970,7 +970,7 @@
 </tr>
 <tr>
 <td align="right">106</td>
-<td><a href="https://github.com/MrAlex6204"><img src="https://avatars.githubusercontent.com/u/8126962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrAlex6204"><b>Alex Vera</b></a><br><sub>&#64;MrAlex6204 · 260 followers</sub></td>
+<td><a href="https://github.com/MrAlex6204"><img src="https://avatars.githubusercontent.com/u/8126962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrAlex6204"><b>Alex Vera</b></a><br><sub>&#64;MrAlex6204 · 259 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>

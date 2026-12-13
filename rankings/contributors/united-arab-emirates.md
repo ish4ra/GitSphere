@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **136** | 24 Nov 2026 | <a href="../../data/contributors/AE.json">JSON</a> |
+| 🟡 Provisional | **136** | 26 Nov 2026 | <a href="../../data/contributors/AE.json">JSON</a> |
 
 </div>
 
@@ -71,19 +71,19 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/fahdi"><img src="https://avatars.githubusercontent.com/u/434134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fahdi"><b>Fahad Murtaza aka iSuperCoder</b></a><br><sub>&#64;fahdi · 248 followers</sub></td>
-<td align="right"><b>7,347</b></td>
-<td align="right">4,985</td>
-<td align="right">1,153</td>
-<td align="right">20</td>
-<td align="right">1,133</td>
+<td align="right"><b>7,923</b></td>
+<td align="right">5,474</td>
+<td align="right">1,290</td>
+<td align="right">18</td>
+<td align="right">1,086</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NdekoCode"><b>Arick B</b></a><br><sub>&#64;NdekoCode · 296 followers</sub></td>
-<td align="right"><b>6,502</b></td>
-<td align="right">5,114</td>
-<td align="right">796</td>
-<td align="right">31</td>
+<td><a href="https://github.com/NdekoCode"><img src="https://avatars.githubusercontent.com/u/85836702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NdekoCode"><b>Arick B</b></a><br><sub>&#64;NdekoCode · 297 followers</sub></td>
+<td align="right"><b>6,549</b></td>
+<td align="right">5,164</td>
+<td align="right">792</td>
+<td align="right">26</td>
 <td align="right">511</td>
 </tr>
 <tr>
@@ -592,15 +592,6 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/avani17101"><img src="https://avatars.githubusercontent.com/u/33591258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avani17101"><b>Avani Gupta</b></a><br><sub>&#64;avani17101 · 206 followers</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">189</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/TadesseDev"><img src="https://avatars.githubusercontent.com/u/69077061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TadesseDev"><b>Tadesse Dubale</b></a><br><sub>&#64;TadesseDev · 538 followers</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">221</td>
@@ -609,7 +600,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/moesaif"><img src="https://avatars.githubusercontent.com/u/39435025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moesaif"><b>Mohammed Saif</b></a><br><sub>&#64;moesaif · 83 followers</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">201</td>
@@ -618,13 +609,22 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/di37"><img src="https://avatars.githubusercontent.com/u/20547074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/di37"><b>Isham Rashik</b></a><br><sub>&#64;di37 · 209 followers</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">178</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">11</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/avani17101"><img src="https://avatars.githubusercontent.com/u/33591258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avani17101"><b>Avani Gupta</b></a><br><sub>&#64;avani17101 · 206 followers</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">182</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">68</td>

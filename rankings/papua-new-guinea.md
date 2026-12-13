@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/PG.json">JSON</a> |
 
-> **Not yet re-verified.** 9 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 6 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -67,14 +67,14 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/ishmaelmarshall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ishmaelmarshall/Mimo-Python-Development-Project-Chatbot-1"><b>ishmaelmarshall/Mimo-Python-Development-Project-Chatbot-1</b></a></td>
+<td><img src="https://github.com/ishmaelmarshall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ishmaelmarshall/Mimo-Python-Development-Project-Chatbot-1"><b>ishmaelmarshall/Mimo-Python-Development-Project-Chatbot-1</b></a><br><sub>This is a simple Python Chatbot.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/josefem247.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josefem247/WhatsApp-OSINT-"><b>josefem247/WhatsApp-OSINT-</b></a></td>
+<td><img src="https://github.com/josefem247.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josefem247/WhatsApp-OSINT-"><b>josefem247/WhatsApp-OSINT-</b></a><br><sub>Digital forensics case study in OSINT investigation</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -732,7 +732,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 123 attributed candidates are tracked.
-- 9 entries were carried over from the previous dataset and are pending revalidation.
+- 6 entries were carried over from the previous dataset and are pending revalidation.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

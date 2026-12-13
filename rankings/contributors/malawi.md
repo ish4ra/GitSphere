@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **145** | 24 Nov 2026 | <a href="../../data/contributors/MW.json">JSON</a> |
+| 🟡 Provisional | **145** | 26 Nov 2026 | <a href="../../data/contributors/MW.json">JSON</a> |
 
 </div>
 
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/hopekali04"><img src="https://avatars.githubusercontent.com/u/72655944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hopekali04"><b>Hope Kalitera</b></a><br><sub>&#64;hopekali04 · 10 followers</sub></td>
+<td><a href="https://github.com/hopekali04"><img src="https://avatars.githubusercontent.com/u/72655944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hopekali04"><b>Hope Kalitera</b></a><br><sub>&#64;hopekali04 · 11 followers</sub></td>
 <td align="right"><b>605</b></td>
 <td align="right">529</td>
 <td align="right">29</td>
@@ -1052,7 +1052,7 @@
 <tr>
 <td align="right">115</td>
 <td><a href="https://github.com/Kumbu23"><img src="https://avatars.githubusercontent.com/u/4396110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kumbu23"><b>Kumbukani Kachingwe</b></a><br><sub>&#64;Kumbu23 · 4 followers</sub></td>
-<td align="right"><b>18</b></td>
+<td align="right"><b>17</b></td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1335,7 +1335,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 519 discovered developers (355 awaiting measurement).
+- **Measured:** 164 of 585 discovered developers (421 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 46 in round 1.

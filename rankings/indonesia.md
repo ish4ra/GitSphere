@@ -542,8 +542,8 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/ardha27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardha27/AI-Song-Cover-RVC"><b>ardha27/AI-Song-Cover-RVC</b></a><br><sub>All-in-one RVC song cover toolkit for Google Colab: pull audio from YouTube, separate vocals, train a model, and run in…</sub></td>
-<td align="right"><b>1,247</b></td>
-<td align="right">163</td>
+<td align="right"><b>1,250</b></td>
+<td align="right">164</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -626,7 +626,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ardha27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardha27/AI-Waifu-Vtuber"><b>ardha27/AI-Waifu-Vtuber</b></a><br><sub>AI Vtuber for Streaming on Youtube/Twitch</sub></td>
-<td align="right"><b>1,129</b></td>
+<td align="right"><b>1,131</b></td>
 <td align="right">178</td>
 <td>Python</td>
 </tr>
@@ -668,15 +668,15 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/Wikidepia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wikidepia/InstaFix"><b>Wikidepia/InstaFix</b></a> <sub>archived</sub><br><sub>Fix Instagram embeds in Discord (and Telegram!)</sub></td>
-<td align="right"><b>1,028</b></td>
+<td align="right"><b>1,029</b></td>
 <td align="right">69</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/MrSanZz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrSanZz/KawaiiGPT"><b>MrSanZz/KawaiiGPT</b></a><br><sub>WormGPT kawaii ver</sub></td>
-<td align="right"><b>973</b></td>
-<td align="right">266</td>
+<td align="right"><b>974</b></td>
+<td align="right">267</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -710,7 +710,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/onlyphantom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onlyphantom/llm-python"><b>onlyphantom/llm-python</b></a><br><sub>Large Language Models (LLMs) tutorials &amp; sample scripts, ft. langchain, openai, llamaindex, gpt, chromadb &amp; pinecone</sub></td>
-<td align="right"><b>932</b></td>
+<td align="right"><b>931</b></td>
 <td align="right">313</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 929 stars; 150 attributed candidates are tracked.
-- 113 multi-repository owners are queued for expansion.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 183 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **106** | 24 Nov 2026 | <a href="../../data/contributors/LT.json">JSON</a> |
+| 🟡 Provisional | **106** | 26 Nov 2026 | <a href="../../data/contributors/LT.json">JSON</a> |
 
 </div>
 
@@ -125,19 +125,19 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/ton31337"><img src="https://avatars.githubusercontent.com/u/3352707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ton31337"><b>Donatas Abraitis</b></a><br><sub>&#64;ton31337 · 144 followers</sub></td>
-<td align="right"><b>1,574</b></td>
-<td align="right">904</td>
-<td align="right">263</td>
-<td align="right">400</td>
+<td align="right"><b>1,619</b></td>
+<td align="right">914</td>
+<td align="right">275</td>
+<td align="right">424</td>
 <td align="right">2</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/p12tic"><img src="https://avatars.githubusercontent.com/u/1056711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p12tic"><b>Povilas Kanapickas</b></a><br><sub>&#64;p12tic · 257 followers</sub></td>
-<td align="right"><b>1,549</b></td>
-<td align="right">1,165</td>
-<td align="right">111</td>
-<td align="right">239</td>
+<td align="right"><b>1,509</b></td>
+<td align="right">1,140</td>
+<td align="right">106</td>
+<td align="right">229</td>
 <td align="right">22</td>
 </tr>
 <tr>
@@ -367,15 +367,6 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/kiprasmel"><img src="https://avatars.githubusercontent.com/u/29430509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiprasmel"><b>Kipras Melnikovas</b></a><br><sub>&#64;kiprasmel · 103 followers</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">127</td>
-<td align="right">82</td>
-<td align="right">4</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/Pawka"><img src="https://avatars.githubusercontent.com/u/2011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pawka"><b>Povilas Balzaravičius</b></a><br><sub>&#64;Pawka · 141 followers</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">200</td>
@@ -384,7 +375,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/augisbud"><img src="https://avatars.githubusercontent.com/u/20900574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/augisbud"><b>Augustas Budnikas</b></a><br><sub>&#64;augisbud · 10 followers</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">156</td>
@@ -393,13 +384,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/ArnCarveris"><img src="https://avatars.githubusercontent.com/u/783361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnCarveris"><b>Arn</b></a><br><sub>&#64;ArnCarveris · 100 followers</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">157</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/kiprasmel"><img src="https://avatars.githubusercontent.com/u/29430509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiprasmel"><b>Kipras Melnikovas</b></a><br><sub>&#64;kiprasmel · 103 followers</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">89</td>
+<td align="right">83</td>
+<td align="right">4</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -727,7 +727,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/KiraLT"><img src="https://avatars.githubusercontent.com/u/10944908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KiraLT"><b>Luke</b></a><br><sub>&#64;KiraLT · 18 followers</sub></td>
+<td><a href="https://github.com/KiraLT"><img src="https://avatars.githubusercontent.com/u/10944908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KiraLT"><b>Luke</b></a><br><sub>&#64;KiraLT · 17 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">17</td>
 <td align="right">0</td>
@@ -984,7 +984,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 774 discovered developers (609 awaiting measurement).
+- **Measured:** 165 of 1,006 discovered developers (841 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 135 in round 1.

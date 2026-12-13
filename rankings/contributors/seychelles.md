@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **49** | 25 Nov 2026 | <a href="../../data/contributors/SC.json">JSON</a> |
+| 🟡 Provisional | **49** | 26 Nov 2026 | <a href="../../data/contributors/SC.json">JSON</a> |
 
 </div>
 
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/SeychellesDev"><img src="https://avatars.githubusercontent.com/u/70610958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeychellesDev"><b>Seychelles</b></a><br><sub>&#64;SeychellesDev · 8 followers</sub></td>
-<td align="right"><b>342</b></td>
-<td align="right">339</td>
+<td align="right"><b>345</b></td>
+<td align="right">342</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -247,37 +247,37 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/JoshKarta"><img src="https://avatars.githubusercontent.com/u/100480986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshKarta"><b>Josh K</b></a><br><sub>&#64;JoshKarta</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">17</td>
+<td><sub>Paramaribo, Suriname</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/flackokj"><img src="https://avatars.githubusercontent.com/u/44498872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flackokj"><b>Kenson Latchmansing</b></a><br><sub>&#64;flackokj</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/bitspleasetechnologies"><img src="https://avatars.githubusercontent.com/u/75862308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bitspleasetechnologies"><b>Bits Please Technologies</b></a><br><sub>&#64;bitspleasetechnologies</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/rlagadeau"><img src="https://avatars.githubusercontent.com/u/47479567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rlagadeau"><b>Rosano Lagadeau</b></a><br><sub>&#64;rlagadeau</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/devbravo"><img src="https://avatars.githubusercontent.com/u/57640751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devbravo"><b>Diego Sabajo</b></a><br><sub>&#64;devbravo</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">40</td>
-<td><sub>Paramaribo, Suriname</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/JoshKarta"><img src="https://avatars.githubusercontent.com/u/100480986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshKarta"><b>Josh K</b></a><br><sub>&#64;JoshKarta</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">17</td>
 <td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>
@@ -317,31 +317,31 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/JustinDouglas16"><img src="https://avatars.githubusercontent.com/u/74329413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JustinDouglas16"><b>Justin Douglas</b></a><br><sub>&#64;JustinDouglas16</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">61</td>
+<td><sub>Paramaribo</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/MeABzZz"><img src="https://avatars.githubusercontent.com/u/73040345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeABzZz"><b>Maya Parbhoe</b></a><br><sub>&#64;MeABzZz</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">19</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/CRE8IVRVLTN"><img src="https://avatars.githubusercontent.com/u/127569486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CRE8IVRVLTN"><b>IIXIV</b></a><br><sub>&#64;CRE8IVRVLTN</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">18</td>
 <td><sub>Paramaribo Suriname</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/jairseedorf"><img src="https://avatars.githubusercontent.com/u/84686887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jairseedorf"><b>Jaïr Seedorf</b></a><br><sub>&#64;jairseedorf</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td><sub>Suriname</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/JustinDouglas16"><img src="https://avatars.githubusercontent.com/u/74329413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JustinDouglas16"><b>Justin Douglas</b></a><br><sub>&#64;JustinDouglas16</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">61</td>
-<td><sub>Paramaribo</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>

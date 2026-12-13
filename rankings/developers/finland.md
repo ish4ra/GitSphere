@@ -24,14 +24,14 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asabeneh"><b>Asabeneh</b></a><br><sub>&#64;Asabeneh</sub></td>
-<td align="right"><b>22,649</b></td>
-<td align="right">206</td>
+<td align="right"><b>22,650</b></td>
+<td align="right">205</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/kijai"><img src="https://avatars.githubusercontent.com/u/40791699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kijai"><b>Jukka Seppänen</b></a><br><sub>&#64;kijai</sub></td>
-<td align="right"><b>6,819</b></td>
+<td align="right"><b>6,820</b></td>
 <td align="right">109</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/youssefHosni"><img src="https://avatars.githubusercontent.com/u/72076328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youssefHosni"><b>Youssef Hosni</b></a><br><sub>&#64;youssefHosni</sub></td>
 <td align="right"><b>4,093</b></td>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mluukkai"><img src="https://avatars.githubusercontent.com/u/523235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mluukkai"><b>Matti Luukkainen</b></a><br><sub>&#64;mluukkai</sub></td>
-<td align="right"><b>3,036</b></td>
+<td align="right"><b>3,040</b></td>
 <td align="right">234</td>
 <td><sub>Helsinki</sub></td>
 </tr>
@@ -346,7 +346,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/maruohon"><img src="https://avatars.githubusercontent.com/u/2331050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maruohon"><b>Matti Ruohonen</b></a><br><sub>&#64;maruohon</sub></td>
-<td align="right"><b>651</b></td>
+<td align="right"><b>652</b></td>
 <td align="right">70</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -788,7 +788,7 @@
 <td align="right">110</td>
 <td><a href="https://github.com/lhotari"><img src="https://avatars.githubusercontent.com/u/66864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lhotari"><b>Lari Hotari</b></a><br><sub>&#64;lhotari</sub></td>
 <td align="right"><b>283</b></td>
-<td align="right">260</td>
+<td align="right">261</td>
 <td><sub>Espoo, Finland</sub></td>
 </tr>
 <tr>
@@ -2690,31 +2690,31 @@
 </tr>
 <tr>
 <td align="right">382</td>
+<td><a href="https://github.com/sangdth"><img src="https://avatars.githubusercontent.com/u/1083478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangdth"><b>Sang Dang</b></a><br><sub>&#64;sangdth</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">150</td>
+<td><sub>Vantaa, Finland</sub></td>
+</tr>
+<tr>
+<td align="right">383</td>
 <td><a href="https://github.com/LittleFox94"><img src="https://avatars.githubusercontent.com/u/2444973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LittleFox94"><b>Mara Sophie Grosch</b></a><br><sub>&#64;LittleFox94</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">71</td>
 <td><sub>Vantaa, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">383</td>
+<td align="right">384</td>
 <td><a href="https://github.com/tornado80"><img src="https://avatars.githubusercontent.com/u/10155290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tornado80"><b>Amir Rajabi</b></a><br><sub>&#64;tornado80</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">33</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">384</td>
+<td align="right">385</td>
 <td><a href="https://github.com/crl-n"><img src="https://avatars.githubusercontent.com/u/65853349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crl-n"><b>Carl Nysten</b></a><br><sub>&#64;crl-n</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">31</td>
 <td><sub>Helsinki</sub></td>
-</tr>
-<tr>
-<td align="right">385</td>
-<td><a href="https://github.com/sangdth"><img src="https://avatars.githubusercontent.com/u/1083478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangdth"><b>Sang Dang</b></a><br><sub>&#64;sangdth</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">150</td>
-<td><sub>Vantaa, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">386</td>
@@ -2767,58 +2767,58 @@
 </tr>
 <tr>
 <td align="right">393</td>
+<td><a href="https://github.com/ParaDoX1994"><img src="https://avatars.githubusercontent.com/u/35791009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ParaDoX1994"><b>neon ball</b></a><br><sub>&#64;ParaDoX1994</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">1</td>
+<td><sub>Finland</sub></td>
+</tr>
+<tr>
+<td align="right">394</td>
 <td><a href="https://github.com/tkurki"><img src="https://avatars.githubusercontent.com/u/1049678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkurki"><b>Teppo Kurki</b></a><br><sub>&#64;tkurki</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">143</td>
 <td><sub>Helsinki</sub></td>
 </tr>
 <tr>
-<td align="right">394</td>
+<td align="right">395</td>
 <td><a href="https://github.com/villesau"><img src="https://avatars.githubusercontent.com/u/2647016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/villesau"><b>Ville Saukkonen</b></a><br><sub>&#64;villesau</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">73</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">395</td>
+<td align="right">396</td>
 <td><a href="https://github.com/endor"><img src="https://avatars.githubusercontent.com/u/21019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/endor"><b>Frank Prößdorf</b></a><br><sub>&#64;endor</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">54</td>
 <td><sub>Tampere, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">396</td>
+<td align="right">397</td>
 <td><a href="https://github.com/aripalo"><img src="https://avatars.githubusercontent.com/u/679146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aripalo"><b>Ari Palo</b></a><br><sub>&#64;aripalo</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">51</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">397</td>
+<td align="right">398</td>
 <td><a href="https://github.com/GilgusMaximus"><img src="https://avatars.githubusercontent.com/u/34301369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GilgusMaximus"><b>Luca Hohmann</b></a><br><sub>&#64;GilgusMaximus</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">31</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">398</td>
+<td align="right">399</td>
 <td><a href="https://github.com/jhartikainen"><img src="https://avatars.githubusercontent.com/u/144132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhartikainen"><b>Jani Hartikainen</b></a><br><sub>&#64;jhartikainen</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">31</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">399</td>
+<td align="right">400</td>
 <td><a href="https://github.com/Sendouc"><img src="https://avatars.githubusercontent.com/u/38327916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sendouc"><b>Kalle</b></a><br><sub>&#64;Sendouc</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">22</td>
-<td><sub>Finland</sub></td>
-</tr>
-<tr>
-<td align="right">400</td>
-<td><a href="https://github.com/ParaDoX1994"><img src="https://avatars.githubusercontent.com/u/35791009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ParaDoX1994"><b>neon ball</b></a><br><sub>&#64;ParaDoX1994</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">1</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
@@ -4643,73 +4643,73 @@
 </tr>
 <tr>
 <td align="right">661</td>
-<td><a href="https://github.com/yuschick"><img src="https://avatars.githubusercontent.com/u/563226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuschick"><b>Daniel Yuschick</b></a><br><sub>&#64;yuschick</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">19</td>
-<td><sub>Helsinki, FI</sub></td>
-</tr>
-<tr>
-<td align="right">662</td>
 <td><a href="https://github.com/buttilda"><img src="https://avatars.githubusercontent.com/u/5294529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buttilda"><b>buttilda</b></a><br><sub>&#64;buttilda</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">16</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">663</td>
+<td align="right">662</td>
 <td><a href="https://github.com/linuswillner"><img src="https://avatars.githubusercontent.com/u/18148938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuswillner"><b>Linus Willner</b></a><br><sub>&#64;linuswillner</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">12</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">664</td>
+<td align="right">663</td>
 <td><a href="https://github.com/huyquoctrinh"><img src="https://avatars.githubusercontent.com/u/47996835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huyquoctrinh"><b>Trinh Quoc Huy</b></a><br><sub>&#64;huyquoctrinh</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">121</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">665</td>
+<td align="right">664</td>
 <td><a href="https://github.com/mattock"><img src="https://avatars.githubusercontent.com/u/1554045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattock"><b>Samuli Seppänen</b></a><br><sub>&#64;mattock</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">50</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">666</td>
+<td align="right">665</td>
 <td><a href="https://github.com/hhyyrylainen"><img src="https://avatars.githubusercontent.com/u/3796411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hhyyrylainen"><b>Henri Hyyryläinen</b></a><br><sub>&#64;hhyyrylainen</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">43</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">667</td>
+<td align="right">666</td>
 <td><a href="https://github.com/ToniA"><img src="https://avatars.githubusercontent.com/u/2128464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ToniA"><b>Toni</b></a><br><sub>&#64;ToniA</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">30</td>
 <td><sub>Kaarina, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">668</td>
+<td align="right">667</td>
 <td><a href="https://github.com/baobabKoodaa"><img src="https://avatars.githubusercontent.com/u/10188072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baobabKoodaa"><b>Atte Juvonen</b></a><br><sub>&#64;baobabKoodaa</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">26</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">669</td>
+<td align="right">668</td>
 <td><a href="https://github.com/jukkan"><img src="https://avatars.githubusercontent.com/u/10254155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jukkan"><b>Jukka Niiranen</b></a><br><sub>&#64;jukkan</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">26</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">670</td>
+<td align="right">669</td>
 <td><a href="https://github.com/Dreameh"><img src="https://avatars.githubusercontent.com/u/9027391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dreameh"><b>Lucas</b></a><br><sub>&#64;Dreameh</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">22</td>
 <td><sub>Finland</sub></td>
+</tr>
+<tr>
+<td align="right">670</td>
+<td><a href="https://github.com/yuschick"><img src="https://avatars.githubusercontent.com/u/563226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuschick"><b>Daniel Yuschick</b></a><br><sub>&#64;yuschick</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">19</td>
+<td><sub>Helsinki, FI</sub></td>
 </tr>
 <tr>
 <td align="right">671</td>
@@ -6533,492 +6533,492 @@
 </tr>
 <tr>
 <td align="right">931</td>
+<td><a href="https://github.com/JenniNiku"><img src="https://avatars.githubusercontent.com/u/28625495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JenniNiku"><b>Jenni Niku</b></a><br><sub>&#64;JenniNiku</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">0</td>
+<td><sub>Finland</sub></td>
+</tr>
+<tr>
+<td align="right">932</td>
 <td><a href="https://github.com/ojarva"><img src="https://avatars.githubusercontent.com/u/1177797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ojarva"><b>Olli Jarva</b></a><br><sub>&#64;ojarva</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">932</td>
+<td align="right">933</td>
 <td><a href="https://github.com/sgofferj"><img src="https://avatars.githubusercontent.com/u/3258466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgofferj"><b>Stefan Gofferje</b></a><br><sub>&#64;sgofferj</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Valkeakoski</sub></td>
 </tr>
 <tr>
-<td align="right">933</td>
+<td align="right">934</td>
 <td><a href="https://github.com/theikkila"><img src="https://avatars.githubusercontent.com/u/608642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theikkila"><b>Teemu Heikkilä</b></a><br><sub>&#64;theikkila</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">934</td>
+<td align="right">935</td>
 <td><a href="https://github.com/Soft"><img src="https://avatars.githubusercontent.com/u/40366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Soft"><b>Samuel Laurén</b></a><br><sub>&#64;Soft</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">55</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">935</td>
+<td align="right">936</td>
 <td><a href="https://github.com/jussikinnula"><img src="https://avatars.githubusercontent.com/u/7287118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jussikinnula"><b>Jussi Kinnula</b></a><br><sub>&#64;jussikinnula</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">48</td>
 <td><sub>Helsinki</sub></td>
 </tr>
 <tr>
-<td align="right">936</td>
+<td align="right">937</td>
 <td><a href="https://github.com/veeti"><img src="https://avatars.githubusercontent.com/u/124223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veeti"><b>Veeti Paananen</b></a><br><sub>&#64;veeti</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">34</td>
 <td><sub>Oulu, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">937</td>
+<td align="right">938</td>
 <td><a href="https://github.com/fador"><img src="https://avatars.githubusercontent.com/u/196490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fador"><b>Marko Viitanen</b></a><br><sub>&#64;fador</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">32</td>
 <td><sub>Tampere, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">938</td>
+<td align="right">939</td>
 <td><a href="https://github.com/MarkusSintonen"><img src="https://avatars.githubusercontent.com/u/12939780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarkusSintonen"><b>MarkusSintonen</b></a><br><sub>&#64;MarkusSintonen</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">20</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">939</td>
+<td align="right">940</td>
 <td><a href="https://github.com/tml1024"><img src="https://avatars.githubusercontent.com/u/310731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tml1024"><b>Tor Lillqvist</b></a><br><sub>&#64;tml1024</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">11</td>
 <td><sub>Helsinki, FI</sub></td>
 </tr>
 <tr>
-<td align="right">940</td>
+<td align="right">941</td>
 <td><a href="https://github.com/paulilaaso"><img src="https://avatars.githubusercontent.com/u/225475693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulilaaso"><b>pauli</b></a><br><sub>&#64;paulilaaso</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">6</td>
 <td><sub>helsinki, finland</sub></td>
 </tr>
 <tr>
-<td align="right">941</td>
+<td align="right">942</td>
 <td><a href="https://github.com/andrei7c4"><img src="https://avatars.githubusercontent.com/u/20026426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrei7c4"><b>Andrei Mehiläinen</b></a><br><sub>&#64;andrei7c4</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">3</td>
 <td><sub>Tampere, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">942</td>
+<td align="right">943</td>
 <td><a href="https://github.com/AnttiKurittu"><img src="https://avatars.githubusercontent.com/u/16835129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnttiKurittu"><b>Antti Kurittu</b></a><br><sub>&#64;AnttiKurittu</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">943</td>
+<td align="right">944</td>
 <td><a href="https://github.com/mikahama"><img src="https://avatars.githubusercontent.com/u/1543680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikahama"><b>Mika Hämäläinen</b></a><br><sub>&#64;mikahama</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td><sub>Helsinki</sub></td>
 </tr>
 <tr>
-<td align="right">944</td>
+<td align="right">945</td>
 <td><a href="https://github.com/SopiMlab"><img src="https://avatars.githubusercontent.com/u/3072266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SopiMlab"><b>Koray Tahiroglu</b></a><br><sub>&#64;SopiMlab</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td><sub>Espoo Finland</sub></td>
 </tr>
 <tr>
-<td align="right">945</td>
+<td align="right">946</td>
 <td><a href="https://github.com/myrjola"><img src="https://avatars.githubusercontent.com/u/36122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/myrjola"><b>Martin Yrjölä</b></a><br><sub>&#64;myrjola</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">96</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">946</td>
+<td align="right">947</td>
 <td><a href="https://github.com/nyyManni"><img src="https://avatars.githubusercontent.com/u/11259167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyyManni"><b>Henrik Nyman</b></a><br><sub>&#64;nyyManni</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">25</td>
 <td><sub>Tampere, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">947</td>
+<td align="right">948</td>
 <td><a href="https://github.com/arttuka"><img src="https://avatars.githubusercontent.com/u/4964022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arttuka"><b>Arttu Kaipiainen</b></a><br><sub>&#64;arttuka</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">18</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">948</td>
+<td align="right">949</td>
 <td><a href="https://github.com/nurettincoban"><img src="https://avatars.githubusercontent.com/u/5160151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurettincoban"><b>Nurettin Çoban</b></a><br><sub>&#64;nurettincoban</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">14</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">949</td>
+<td align="right">950</td>
 <td><a href="https://github.com/hukkax"><img src="https://avatars.githubusercontent.com/u/26741764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hukkax"><b>hukka</b></a><br><sub>&#64;hukkax</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">950</td>
+<td align="right">951</td>
 <td><a href="https://github.com/aeirola"><img src="https://avatars.githubusercontent.com/u/1143250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aeirola"><b>Axel Havukangas</b></a><br><sub>&#64;aeirola</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">48</td>
 <td><sub>Hämeenlinna, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">951</td>
+<td align="right">952</td>
 <td><a href="https://github.com/Al-Sad"><img src="https://avatars.githubusercontent.com/u/34600523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Al-Sad"><b>Mohammad Al-Sa&#39;d</b></a><br><sub>&#64;Al-Sad</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">10</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">952</td>
+<td align="right">953</td>
 <td><a href="https://github.com/vrubleg"><img src="https://avatars.githubusercontent.com/u/2157439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vrubleg"><b>Evgeny Vrublevsky</b></a><br><sub>&#64;vrubleg</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">9</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">953</td>
+<td align="right">954</td>
 <td><a href="https://github.com/GlebTsereteli"><img src="https://avatars.githubusercontent.com/u/50461722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GlebTsereteli"><b>Gleb Tsereteli</b></a><br><sub>&#64;GlebTsereteli</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">8</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">954</td>
+<td align="right">955</td>
 <td><a href="https://github.com/JIghtuse"><img src="https://avatars.githubusercontent.com/u/908960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JIghtuse"><b>Boris Egorov</b></a><br><sub>&#64;JIghtuse</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">0</td>
 <td><sub>Helsinki</sub></td>
 </tr>
 <tr>
-<td align="right">955</td>
+<td align="right">956</td>
 <td><a href="https://github.com/talmobi"><img src="https://avatars.githubusercontent.com/u/1460615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/talmobi"><b>talmobi</b></a><br><sub>&#64;talmobi</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">0</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">956</td>
+<td align="right">957</td>
 <td><a href="https://github.com/vesavvo"><img src="https://avatars.githubusercontent.com/u/12046920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vesavvo"><b>Vesa Ollikainen</b></a><br><sub>&#64;vesavvo</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">0</td>
 <td><sub>Helsinki</sub></td>
 </tr>
 <tr>
-<td align="right">957</td>
+<td align="right">958</td>
 <td><a href="https://github.com/panuhorsmalahti"><img src="https://avatars.githubusercontent.com/u/2162413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panuhorsmalahti"><b>Panu Horsmalahti</b></a><br><sub>&#64;panuhorsmalahti</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">125</td>
 <td><sub>Espoo, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">958</td>
+<td align="right">959</td>
 <td><a href="https://github.com/edanchenkov"><img src="https://avatars.githubusercontent.com/u/2707765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edanchenkov"><b>Egor Danchenkov</b></a><br><sub>&#64;edanchenkov</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">62</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">959</td>
+<td align="right">960</td>
 <td><a href="https://github.com/adrianyorke"><img src="https://avatars.githubusercontent.com/u/30093433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianyorke"><b>Adrian Yorke</b></a><br><sub>&#64;adrianyorke</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">37</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">960</td>
+<td align="right">961</td>
 <td><a href="https://github.com/TuomoKu"><img src="https://avatars.githubusercontent.com/u/29172317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TuomoKu"><b>Tuomo Kulomaa</b></a><br><sub>&#64;TuomoKu</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">4</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">961</td>
+<td align="right">962</td>
 <td><a href="https://github.com/dzautner"><img src="https://avatars.githubusercontent.com/u/1667679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dzautner"><b>Lord Daniel Zautner</b></a><br><sub>&#64;dzautner</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">962</td>
+<td align="right">963</td>
 <td><a href="https://github.com/jasleon"><img src="https://avatars.githubusercontent.com/u/37006239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasleon"><b>Antonio Sanchez</b></a><br><sub>&#64;jasleon</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">963</td>
+<td align="right">964</td>
 <td><a href="https://github.com/pinkkis"><img src="https://avatars.githubusercontent.com/u/2265961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pinkkis"><b>Kristian Koivisto-Kokko</b></a><br><sub>&#64;pinkkis</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td><sub>Heinola, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">964</td>
+<td align="right">965</td>
 <td><a href="https://github.com/fffx"><img src="https://avatars.githubusercontent.com/u/11586335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fffx"><b>fangxing</b></a><br><sub>&#64;fffx</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">122</td>
 <td><sub>Helsinki</sub></td>
 </tr>
 <tr>
-<td align="right">965</td>
+<td align="right">966</td>
 <td><a href="https://github.com/samisalkosuo"><img src="https://avatars.githubusercontent.com/u/2252765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samisalkosuo"><b>Sami Salkosuo</b></a><br><sub>&#64;samisalkosuo</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">98</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">966</td>
+<td align="right">967</td>
 <td><a href="https://github.com/svsool"><img src="https://avatars.githubusercontent.com/u/1452141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svsool"><b>Svyat</b></a><br><sub>&#64;svsool</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">88</td>
 <td><sub>Helsinki</sub></td>
 </tr>
 <tr>
-<td align="right">967</td>
+<td align="right">968</td>
 <td><a href="https://github.com/Macroz"><img src="https://avatars.githubusercontent.com/u/823661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Macroz"><b>Markku Rontu</b></a><br><sub>&#64;Macroz</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">65</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">968</td>
+<td align="right">969</td>
 <td><a href="https://github.com/jonnenauha"><img src="https://avatars.githubusercontent.com/u/157519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonnenauha"><b>Jonne Nauha</b></a><br><sub>&#64;jonnenauha</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">22</td>
 <td><sub>Oulu, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">969</td>
+<td align="right">970</td>
 <td><a href="https://github.com/ethangreen-dev"><img src="https://avatars.githubusercontent.com/u/70916930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethangreen-dev"><b>Ethan Green</b></a><br><sub>&#64;ethangreen-dev</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">17</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">970</td>
+<td align="right">971</td>
 <td><a href="https://github.com/trenutoo"><img src="https://avatars.githubusercontent.com/u/10975908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trenutoo"><b>Alex</b></a><br><sub>&#64;trenutoo</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">6</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">971</td>
+<td align="right">972</td>
 <td><a href="https://github.com/ktuukkan"><img src="https://avatars.githubusercontent.com/u/853379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ktuukkan"><b>Kimmo Tuukkanen</b></a><br><sub>&#64;ktuukkan</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">5</td>
 <td><sub>Helsinki</sub></td>
 </tr>
 <tr>
-<td align="right">972</td>
+<td align="right">973</td>
 <td><a href="https://github.com/timoh6"><img src="https://avatars.githubusercontent.com/u/851306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timoh6"><b>timoh</b></a><br><sub>&#64;timoh6</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">4</td>
 <td><sub>Tampere, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">973</td>
+<td align="right">974</td>
 <td><a href="https://github.com/aaqibmehrban"><img src="https://avatars.githubusercontent.com/u/46885712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaqibmehrban"><b>Aaqib Mehrban</b></a><br><sub>&#64;aaqibmehrban</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td><sub>Espoo Finland</sub></td>
 </tr>
 <tr>
-<td align="right">974</td>
+<td align="right">975</td>
+<td><a href="https://github.com/mukhortov"><img src="https://avatars.githubusercontent.com/u/770278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mukhortov"><b>Peter Mukhortov</b></a><br><sub>&#64;mukhortov</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">0</td>
+<td><sub>Helsinki, Finland</sub></td>
+</tr>
+<tr>
+<td align="right">976</td>
 <td><a href="https://github.com/sonninnos"><img src="https://avatars.githubusercontent.com/u/45124675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sonninnos"><b>sonninnos</b></a><br><sub>&#64;sonninnos</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">975</td>
+<td align="right">977</td>
 <td><a href="https://github.com/tomimick"><img src="https://avatars.githubusercontent.com/u/1139183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomimick"><b>Tomi Mickelsson</b></a><br><sub>&#64;tomimick</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td><sub>Europe, Helsinki</sub></td>
 </tr>
 <tr>
-<td align="right">976</td>
+<td align="right">978</td>
 <td><a href="https://github.com/tpisto"><img src="https://avatars.githubusercontent.com/u/226244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tpisto"><b>Tommi Pisto</b></a><br><sub>&#64;tpisto</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">97</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">977</td>
+<td align="right">979</td>
 <td><a href="https://github.com/vstirbu"><img src="https://avatars.githubusercontent.com/u/1288047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vstirbu"><b>Vlad Știrbu</b></a><br><sub>&#64;vstirbu</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">63</td>
 <td><sub>Tampere, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">978</td>
+<td align="right">980</td>
 <td><a href="https://github.com/juusaw"><img src="https://avatars.githubusercontent.com/u/13107558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juusaw"><b>Juuso Mikkonen</b></a><br><sub>&#64;juusaw</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">37</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">979</td>
+<td align="right">981</td>
 <td><a href="https://github.com/akusok"><img src="https://avatars.githubusercontent.com/u/2631546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akusok"><b>Anton Akusok</b></a><br><sub>&#64;akusok</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">23</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">980</td>
+<td align="right">982</td>
 <td><a href="https://github.com/hasanirtiza"><img src="https://avatars.githubusercontent.com/u/22005154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasanirtiza"><b>Irtiza Hasan</b></a><br><sub>&#64;hasanirtiza</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">23</td>
 <td><sub>Helsinki, Finland.</sub></td>
 </tr>
 <tr>
-<td align="right">981</td>
+<td align="right">983</td>
 <td><a href="https://github.com/ErfanMo77"><img src="https://avatars.githubusercontent.com/u/70014624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErfanMo77"><b>Erfan Momeni</b></a><br><sub>&#64;ErfanMo77</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">17</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">982</td>
+<td align="right">984</td>
 <td><a href="https://github.com/Tapanila"><img src="https://avatars.githubusercontent.com/u/1529210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tapanila"><b>Teemu Tapanila</b></a><br><sub>&#64;Tapanila</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">17</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">983</td>
+<td align="right">985</td>
 <td><a href="https://github.com/lmparppei"><img src="https://avatars.githubusercontent.com/u/20226704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmparppei"><b>L-M Parppei</b></a><br><sub>&#64;lmparppei</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">16</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">984</td>
+<td align="right">986</td>
 <td><a href="https://github.com/lukapiskorec"><img src="https://avatars.githubusercontent.com/u/13149424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukapiskorec"><b>Luka Piskorec</b></a><br><sub>&#64;lukapiskorec</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">14</td>
 <td><sub>Helsinki</sub></td>
 </tr>
 <tr>
-<td align="right">985</td>
+<td align="right">987</td>
 <td><a href="https://github.com/juerkkil"><img src="https://avatars.githubusercontent.com/u/1032280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juerkkil"><b>Jussi-Pekka Erkkila</b></a><br><sub>&#64;juerkkil</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">986</td>
+<td align="right">988</td>
 <td><a href="https://github.com/Lodin"><img src="https://avatars.githubusercontent.com/u/8037479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lodin"><b>Vladimir Rindevich</b></a><br><sub>&#64;Lodin</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">87</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">987</td>
+<td align="right">989</td>
 <td><a href="https://github.com/Ape"><img src="https://avatars.githubusercontent.com/u/156318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ape"><b>Lauri Niskanen</b></a><br><sub>&#64;Ape</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">79</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">988</td>
+<td align="right">990</td>
 <td><a href="https://github.com/ndaniel"><img src="https://avatars.githubusercontent.com/u/161419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndaniel"><b>Daniel Nicorici</b></a><br><sub>&#64;ndaniel</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">72</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">989</td>
+<td align="right">991</td>
 <td><a href="https://github.com/mjaakko"><img src="https://avatars.githubusercontent.com/u/32361480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjaakko"><b>Jaakko Malkki</b></a><br><sub>&#64;mjaakko</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">37</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">990</td>
+<td align="right">992</td>
 <td><a href="https://github.com/paulirotta"><img src="https://avatars.githubusercontent.com/u/3486467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulirotta"><b>Paul Houghton</b></a><br><sub>&#64;paulirotta</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">12</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">991</td>
+<td align="right">993</td>
 <td><a href="https://github.com/jbjorne"><img src="https://avatars.githubusercontent.com/u/1045421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbjorne"><b>Jari Björne</b></a><br><sub>&#64;jbjorne</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">11</td>
 <td><sub>Turku, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">992</td>
+<td align="right">994</td>
 <td><a href="https://github.com/freema"><img src="https://avatars.githubusercontent.com/u/2912985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freema"><b>Tomas Grasl</b></a><br><sub>&#64;freema</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td><sub>Espoo, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">993</td>
+<td align="right">995</td>
 <td><a href="https://github.com/joonas-fi"><img src="https://avatars.githubusercontent.com/u/630151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joonas-fi"><b>joonas.fi</b></a><br><sub>&#64;joonas-fi</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">994</td>
+<td align="right">996</td>
 <td><a href="https://github.com/S4mpsa"><img src="https://avatars.githubusercontent.com/u/69092953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/S4mpsa"><b>Sampsa</b></a><br><sub>&#64;S4mpsa</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td><sub>Espoo, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">995</td>
+<td align="right">997</td>
 <td><a href="https://github.com/Serpentiel"><img src="https://avatars.githubusercontent.com/u/18222223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Serpentiel"><b>Aleksandr Zaruchevskiĭ</b></a><br><sub>&#64;Serpentiel</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">996</td>
+<td align="right">998</td>
 <td><a href="https://github.com/WilliamTuominiemi"><img src="https://avatars.githubusercontent.com/u/71189153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WilliamTuominiemi"><b>William Tuominiemi</b></a><br><sub>&#64;WilliamTuominiemi</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td><sub>Espoo, Finland</sub></td>
 </tr>
 <tr>
-<td align="right">997</td>
+<td align="right">999</td>
 <td><a href="https://github.com/zboulkenafet"><img src="https://avatars.githubusercontent.com/u/20224439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zboulkenafet"><b>Zinelabidine Boulkenafet</b></a><br><sub>&#64;zboulkenafet</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
-<td align="right">998</td>
+<td align="right">1000</td>
 <td><a href="https://github.com/a1ien"><img src="https://avatars.githubusercontent.com/u/280794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a1ien"><b>Ilya Averyanov</b></a><br><sub>&#64;a1ien</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">56</td>
-<td><sub>Finland</sub></td>
-</tr>
-<tr>
-<td align="right">999</td>
-<td><a href="https://github.com/JuhaKiili"><img src="https://avatars.githubusercontent.com/u/1525350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuhaKiili"><b>Juha Kiili</b></a><br><sub>&#64;JuhaKiili</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">29</td>
-<td><sub>Finland</sub></td>
-</tr>
-<tr>
-<td align="right">1000</td>
-<td><a href="https://github.com/Jarzka"><img src="https://avatars.githubusercontent.com/u/5528061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jarzka"><b>Jari Hanhela</b></a><br><sub>&#64;Jarzka</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">25</td>
 <td><sub>Finland</sub></td>
 </tr>
 </tbody>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,342 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 1,343 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/eimg"><img src="https://avatars.githubusercontent.com/u/339304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eimg"><b>Ei Maung</b></a><br><sub>&#64;eimg</sub></td>
-<td align="right"><b>4,407</b></td>
+<td align="right"><b>4,408</b></td>
 <td align="right">111</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -38,7 +38,7 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sannlynnhtun-coding"><b>Sann Lynn Htun</b></a><br><sub>&#64;sannlynnhtun-coding</sub></td>
-<td align="right"><b>1,085</b></td>
+<td align="right"><b>1,086</b></td>
 <td align="right">462</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -73,7 +73,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/august-rainn-dev"><img src="https://avatars.githubusercontent.com/u/121974333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/august-rainn-dev"><b>august rainn</b></a><br><sub>&#64;august-rainn-dev</sub></td>
-<td align="right"><b>524</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">0</td>
 <td><sub>Myanmar</sub></td>
 </tr>
@@ -149,37 +149,37 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/Hsuzarnimaung"><img src="https://avatars.githubusercontent.com/u/34119132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hsuzarnimaung"><b>Hsu Zarni Maung</b></a><br><sub>&#64;Hsuzarnimaung</sub></td>
+<td align="right"><b>266</b></td>
+<td align="right">24</td>
+<td><sub>Tamu, Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/trhura"><img src="https://avatars.githubusercontent.com/u/420541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trhura"><b>Thura Hlaing</b></a><br><sub>&#64;trhura</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">74</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
+<td><a href="https://github.com/tharhtetsan"><img src="https://avatars.githubusercontent.com/u/25545264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tharhtetsan"><b>Thar Htet San</b></a><br><sub>&#64;tharhtetsan</sub></td>
+<td align="right"><b>262</b></td>
+<td align="right">88</td>
+<td><sub>Yangon, Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/AungWinnHtut"><img src="https://avatars.githubusercontent.com/u/12848180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AungWinnHtut"><b>Dr. Aung Win Htut</b></a><br><sub>&#64;AungWinnHtut</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">231</td>
 <td><sub>Pyin Oo Lwin</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
-<td><a href="https://github.com/tharhtetsan"><img src="https://avatars.githubusercontent.com/u/25545264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tharhtetsan"><b>Thar Htet San</b></a><br><sub>&#64;tharhtetsan</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">88</td>
-<td><sub>Yangon, Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/Hsuzarnimaung"><img src="https://avatars.githubusercontent.com/u/34119132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hsuzarnimaung"><b>Hsu Zarni Maung</b></a><br><sub>&#64;Hsuzarnimaung</sub></td>
-<td align="right"><b>255</b></td>
-<td align="right">24</td>
-<td><sub>Tamu, Myanmar</sub></td>
-</tr>
-<tr>
 <td align="right">23</td>
 <td><a href="https://github.com/theaungmyatmoe"><img src="https://avatars.githubusercontent.com/u/65492233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theaungmyatmoe"><b>Aung Myat Moe</b></a><br><sub>&#64;theaungmyatmoe</sub></td>
 <td align="right"><b>234</b></td>
-<td align="right">343</td>
+<td align="right">341</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **20** | 13 Dec 2026 | <a href="../data/EH.json">JSON</a> |
 
-> **Not yet re-verified.** 16 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 13 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -60,14 +60,14 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/Brahim-Ezzahraoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brahim-Ezzahraoui/Java-Lp2I-SMI"><b>Brahim-Ezzahraoui/Java-Lp2I-SMI</b></a></td>
+<td><img src="https://github.com/Brahim-Ezzahraoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Brahim-Ezzahraoui/Java-Lp2I-SMI"><b>Brahim-Ezzahraoui/Java-Lp2I-SMI</b></a><br><sub>Programs and Applications By Brahim Ezzahraoui</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/Ithavollr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ithavollr/PacMan"><b>Ithavollr/PacMan</b></a></td>
+<td><img src="https://github.com/Ithavollr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ithavollr/PacMan"><b>Ithavollr/PacMan</b></a><br><sub>Merge all the Minecraft packs :package:</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>mcfunction</td>
@@ -172,7 +172,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 20 attributed candidates are tracked.
-- 16 entries were carried over from the previous dataset and are pending revalidation.
+- 13 entries were carried over from the previous dataset and are pending revalidation.
 - 26 multi-repository owners are queued for expansion.
 - **Location discovery:** term 6 of 35 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

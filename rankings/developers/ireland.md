@@ -24,7 +24,7 @@
 <tr>
 <td align="right">1</td>
 <td><a href="https://github.com/xcontcom"><img src="https://avatars.githubusercontent.com/u/209551153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcontcom"><b>Serhii Herasymov</b></a><br><sub>&#64;xcontcom</sub></td>
-<td align="right"><b>13,340</b></td>
+<td align="right"><b>13,342</b></td>
 <td align="right">18</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -858,7 +858,7 @@
 <td align="right">120</td>
 <td><a href="https://github.com/barak"><img src="https://avatars.githubusercontent.com/u/41826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barak"><b>Barak A. Pearlmutter</b></a><br><sub>&#64;barak</sub></td>
 <td align="right"><b>258</b></td>
-<td align="right">253</td>
+<td align="right">254</td>
 <td><sub>Ireland</sub></td>
 </tr>
 <tr>
@@ -6939,87 +6939,87 @@
 </tr>
 <tr>
 <td align="right">989</td>
+<td><a href="https://github.com/jburgess-r7"><img src="https://avatars.githubusercontent.com/u/260676638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jburgess-r7"><b>Jonah Burgess</b></a><br><sub>&#64;jburgess-r7</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">0</td>
+<td><sub>Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">990</td>
+<td><a href="https://github.com/linhnt31"><img src="https://avatars.githubusercontent.com/u/33242919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linhnt31"><b>Linh Nguyen</b></a><br><sub>&#64;linhnt31</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">0</td>
+<td><sub>Dublin</sub></td>
+</tr>
+<tr>
+<td align="right">991</td>
 <td><a href="https://github.com/namilus"><img src="https://avatars.githubusercontent.com/u/25137746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/namilus"><b>Mohamed Suliman</b></a><br><sub>&#64;namilus</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
-<td align="right">990</td>
+<td align="right">992</td>
 <td><a href="https://github.com/ncbdrck"><img src="https://avatars.githubusercontent.com/u/14373193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ncbdrck"><b>Jayasekara Kapukotuwa</b></a><br><sub>&#64;ncbdrck</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td><sub>Athlone, Ireland</sub></td>
 </tr>
 <tr>
-<td align="right">991</td>
+<td align="right">993</td>
 <td><a href="https://github.com/voieducode"><img src="https://avatars.githubusercontent.com/u/999472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voieducode"><b>Dinh Doan Van Bien</b></a><br><sub>&#64;voieducode</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
-<td align="right">992</td>
+<td align="right">994</td>
 <td><a href="https://github.com/stefano-lupo"><img src="https://avatars.githubusercontent.com/u/23197247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefano-lupo"><b>Stefano Lupo</b></a><br><sub>&#64;stefano-lupo</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">78</td>
 <td><sub>Dublin</sub></td>
 </tr>
 <tr>
-<td align="right">993</td>
+<td align="right">995</td>
 <td><a href="https://github.com/omnichronous"><img src="https://avatars.githubusercontent.com/u/8319869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omnichronous"><b>Mitko Georgiev</b></a><br><sub>&#64;omnichronous</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">28</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
-<td align="right">994</td>
+<td align="right">996</td>
 <td><a href="https://github.com/markhorgan"><img src="https://avatars.githubusercontent.com/u/1472553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markhorgan"><b>Mark Horgan</b></a><br><sub>&#64;markhorgan</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">22</td>
 <td><sub>Cork, Ireland</sub></td>
 </tr>
 <tr>
-<td align="right">995</td>
+<td align="right">997</td>
+<td><a href="https://github.com/LazyHatGuy"><img src="https://avatars.githubusercontent.com/u/1010359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LazyHatGuy"><b>Cameron</b></a><br><sub>&#64;LazyHatGuy</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">0</td>
+<td><sub>Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">998</td>
 <td><a href="https://github.com/lkev"><img src="https://avatars.githubusercontent.com/u/3269734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lkev"><b>Kevin Leahy</b></a><br><sub>&#64;lkev</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Ireland</sub></td>
 </tr>
 <tr>
-<td align="right">996</td>
+<td align="right">999</td>
 <td><a href="https://github.com/lucasasselli"><img src="https://avatars.githubusercontent.com/u/11899876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucasasselli"><b>Luca Sasselli</b></a><br><sub>&#64;lucasasselli</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Cork</sub></td>
 </tr>
 <tr>
-<td align="right">997</td>
+<td align="right">1000</td>
 <td><a href="https://github.com/mmaarij"><img src="https://avatars.githubusercontent.com/u/84127728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmaarij"><b>Muhammad Maarij</b></a><br><sub>&#64;mmaarij</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td><sub>Galway, Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">998</td>
-<td><a href="https://github.com/NikkelM"><img src="https://avatars.githubusercontent.com/u/57323886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikkelM"><b>Nikkel Mollenhauer</b></a><br><sub>&#64;NikkelM</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">0</td>
-<td><sub>Dublin, Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">999</td>
-<td><a href="https://github.com/robbielynch"><img src="https://avatars.githubusercontent.com/u/2027290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robbielynch"><b>Robbie Lynch</b></a><br><sub>&#64;robbielynch</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">15</td>
-<td><sub>Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">1000</td>
-<td><a href="https://github.com/new-coke"><img src="https://avatars.githubusercontent.com/u/325998550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/new-coke"><b>new-coke</b></a><br><sub>&#64;new-coke</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">6</td>
-<td><sub>Ireland</sub></td>
 </tr>
 </tbody>
 </table>
@@ -7029,7 +7029,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 19 followers.
+- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

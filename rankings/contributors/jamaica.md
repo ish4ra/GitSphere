@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **126** | 24 Nov 2026 | <a href="../../data/contributors/JM.json">JSON</a> |
+| 🟡 Provisional | **126** | 26 Nov 2026 | <a href="../../data/contributors/JM.json">JSON</a> |
 
 </div>
 
@@ -188,9 +188,9 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/michaelmior"><img src="https://avatars.githubusercontent.com/u/82501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelmior"><b>Michael Mior</b></a><br><sub>&#64;michaelmior · 196 followers</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">265</td>
-<td align="right">11</td>
+<td align="right"><b>295</b></td>
+<td align="right">257</td>
+<td align="right">9</td>
 <td align="right">4</td>
 <td align="right">20</td>
 </tr>

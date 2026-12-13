@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **127** | 24 Nov 2026 | <a href="../../data/contributors/SK.json">JSON</a> |
+| 🟡 Provisional | **127** | 26 Nov 2026 | <a href="../../data/contributors/SK.json">JSON</a> |
 
 </div>
 
@@ -62,9 +62,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mrshu"><img src="https://avatars.githubusercontent.com/u/461491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrshu"><b>Marek Šuppa</b></a><br><sub>&#64;mrshu · 202 followers</sub></td>
-<td align="right"><b>2,391</b></td>
-<td align="right">2,018</td>
-<td align="right">236</td>
+<td align="right"><b>2,504</b></td>
+<td align="right">2,029</td>
+<td align="right">336</td>
 <td align="right">65</td>
 <td align="right">26</td>
 </tr>
@@ -520,6 +520,15 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/ivanahuckova"><img src="https://avatars.githubusercontent.com/u/30407135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanahuckova"><b>Ivana Huckova</b></a><br><sub>&#64;ivanahuckova · 257 followers</sub></td>
+<td align="right"><b>268</b></td>
+<td align="right">94</td>
+<td align="right">75</td>
+<td align="right">97</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/valasek"><img src="https://avatars.githubusercontent.com/u/1046787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valasek"><b>Stanislav Valasek</b></a><br><sub>&#64;valasek · 24 followers</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">257</td>
@@ -528,7 +537,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/VendelinSlezak"><img src="https://avatars.githubusercontent.com/u/43180618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VendelinSlezak"><b>Vendelín Slezák</b></a><br><sub>&#64;VendelinSlezak · 26 followers</sub></td>
 <td align="right"><b>258</b></td>
 <td align="right">185</td>
@@ -537,7 +546,7 @@
 <td align="right">70</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/mrhead"><img src="https://avatars.githubusercontent.com/u/522375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrhead"><b>Patrik Bóna</b></a><br><sub>&#64;mrhead · 50 followers</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">206</td>
@@ -546,21 +555,12 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/inetic"><img src="https://avatars.githubusercontent.com/u/40127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inetic"><b>inetic</b></a><br><sub>&#64;inetic · 61 followers</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">253</td>
 <td align="right">0</td>
 <td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/ivanahuckova"><img src="https://avatars.githubusercontent.com/u/30407135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanahuckova"><b>Ivana Huckova</b></a><br><sub>&#64;ivanahuckova · 257 followers</sub></td>
-<td align="right"><b>251</b></td>
-<td align="right">87</td>
-<td align="right">68</td>
-<td align="right">94</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -925,15 +925,6 @@
 </tr>
 <tr>
 <td align="right">101</td>
-<td><a href="https://github.com/mareksuscak"><img src="https://avatars.githubusercontent.com/u/613647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareksuscak"><b>Marek Suscak</b></a><br><sub>&#64;mareksuscak · 250 followers</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">23</td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">102</td>
 <td><a href="https://github.com/alabama11"><img src="https://avatars.githubusercontent.com/u/14953091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alabama11"><b>Patrik Voštinár</b></a><br><sub>&#64;alabama11 · 0 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">13</td>
@@ -942,7 +933,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">103</td>
+<td align="right">102</td>
 <td><a href="https://github.com/amosbastian"><img src="https://avatars.githubusercontent.com/u/9199433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosbastian"><b>Amos Bastian</b></a><br><sub>&#64;amosbastian · 155 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">14</td>
@@ -951,7 +942,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">104</td>
+<td align="right">103</td>
 <td><a href="https://github.com/itsgoingd"><img src="https://avatars.githubusercontent.com/u/821582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsgoingd"><b>its</b></a><br><sub>&#64;itsgoingd · 215 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">19</td>
@@ -960,12 +951,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">104</td>
 <td><a href="https://github.com/skiselkov"><img src="https://avatars.githubusercontent.com/u/3300688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skiselkov"><b>Saso Kiselkov</b></a><br><sub>&#64;skiselkov · 187 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">18</td>
 <td align="right">2</td>
 <td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">105</td>
+<td><a href="https://github.com/mareksuscak"><img src="https://avatars.githubusercontent.com/u/613647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareksuscak"><b>Marek Suscak</b></a><br><sub>&#64;mareksuscak · 250 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">14</td>
+<td align="right">1</td>
+<td align="right">1</td>
 <td align="right">1</td>
 </tr>
 <tr>

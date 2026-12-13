@@ -151,7 +151,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/FeezyHendrix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FeezyHendrix/Insta-mass-account-creator"><b>FeezyHendrix/Insta-mass-account-creator</b></a> <sub>archived</sub><br><sub>Instagram Account Creator 2024 - Not Maintained</sub></td>
 <td align="right"><b>1,198</b></td>
-<td align="right">367</td>
+<td align="right">366</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -164,7 +164,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/OpesanyaAdebayo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpesanyaAdebayo/systems-design"><b>OpesanyaAdebayo/systems-design</b></a><br><sub>All things systems design. Resources, Interview questions, e.t.c</sub></td>
-<td align="right"><b>1,060</b></td>
+<td align="right"><b>1,061</b></td>
 <td align="right">221</td>
 <td>—</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 174 stars; 150 attributed candidates are tracked.
-- 139 multi-repository owners are queued for expansion.
+- 135 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -14,26 +14,17 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **85** | 24 Nov 2026 | <a href="../../data/contributors/MC.json">JSON</a> |
+| 🟡 Provisional | **85** | 26 Nov 2026 | <a href="../../data/contributors/MC.json">JSON</a> |
 
 </div>
 
-<p align="center"><sub>Public contributions from <b>25 Nov 2025</b> to <b>25 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>04 Dec 2025</b> to <b>04 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/LovelessCodes"><img src="https://avatars.githubusercontent.com/u/45143926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LovelessCodes"><b>LovelessCodes</b></a><br><sub>&#64;LovelessCodes · 22 followers</sub></td>
-<td align="right"><b>2,493</b></td>
-<td align="right">2,155</td>
-<td align="right">249</td>
-<td align="right">10</td>
-<td align="right">47</td>
-</tr>
-<tr>
-<td align="right">2</td>
 <td><a href="https://github.com/kiminmonaco"><img src="https://avatars.githubusercontent.com/u/106341436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiminmonaco"><b>Kim Dachung</b></a><br><sub>&#64;kiminmonaco · 0 followers</sub></td>
 <td align="right"><b>1,787</b></td>
 <td align="right">1,786</td>
@@ -42,7 +33,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">2</td>
 <td><a href="https://github.com/KristofM854"><img src="https://avatars.githubusercontent.com/u/144924265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KristofM854"><b>Kristof Moeller</b></a><br><sub>&#64;KristofM854 · 1 followers</sub></td>
 <td align="right"><b>1,786</b></td>
 <td align="right">1,239</td>
@@ -51,12 +42,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">3</td>
 <td><a href="https://github.com/laurentqro"><img src="https://avatars.githubusercontent.com/u/3141541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurentqro"><b>Laurent Curau</b></a><br><sub>&#64;laurentqro · 39 followers</sub></td>
 <td align="right"><b>824</b></td>
 <td align="right">724</td>
 <td align="right">40</td>
 <td align="right">0</td>
+<td align="right">50</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td><a href="https://github.com/LovelessCodes"><img src="https://avatars.githubusercontent.com/u/45143926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LovelessCodes"><b>LovelessCodes</b></a><br><sub>&#64;LovelessCodes · 22 followers</sub></td>
+<td align="right"><b>774</b></td>
+<td align="right">427</td>
+<td align="right">254</td>
+<td align="right">10</td>
 <td align="right">50</td>
 </tr>
 <tr>
@@ -798,7 +798,7 @@
 - **Measured:** 164 of 384 discovered developers (220 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 19 of 23 in round 1.
+- **Location discovery:** term 22 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

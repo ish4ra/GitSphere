@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **108** | 24 Nov 2026 | <a href="../../data/contributors/KW.json">JSON</a> |
+| 🟡 Provisional | **108** | 26 Nov 2026 | <a href="../../data/contributors/KW.json">JSON</a> |
 
 </div>
 
@@ -394,6 +394,15 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/tareqsultan"><img src="https://avatars.githubusercontent.com/u/4695087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tareqsultan"><b>tareq</b></a><br><sub>&#64;tareqsultan · 0 followers</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">57</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/zahedshareef"><img src="https://avatars.githubusercontent.com/u/1624394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zahedshareef"><b>ザヘド</b></a><br><sub>&#64;zahedshareef · 45 followers</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">50</td>
@@ -402,7 +411,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/MoathOthman"><img src="https://avatars.githubusercontent.com/u/1166727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoathOthman"><b>Moath othman</b></a><br><sub>&#64;MoathOthman · 82 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">34</td>
@@ -411,7 +420,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/abin63"><img src="https://avatars.githubusercontent.com/u/120137545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abin63"><b>Abin Sasi</b></a><br><sub>&#64;abin63 · 0 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">57</td>
@@ -420,7 +429,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/AbdulKhaderS"><img src="https://avatars.githubusercontent.com/u/70846432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulKhaderS"><b>Abdul Khader</b></a><br><sub>&#64;AbdulKhaderS · 0 followers</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">45</td>
@@ -429,7 +438,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/mhdFoaad"><img src="https://avatars.githubusercontent.com/u/294302202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhdFoaad"><b>MhdFoaad</b></a><br><sub>&#64;mhdFoaad · 0 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">47</td>
@@ -438,20 +447,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/shihanshaj"><img src="https://avatars.githubusercontent.com/u/162331352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihanshaj"><b>Shihan Shajahan</b></a><br><sub>&#64;shihanshaj · 1 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">51</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/tareqsultan"><img src="https://avatars.githubusercontent.com/u/4695087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tareqsultan"><b>tareq</b></a><br><sub>&#64;tareqsultan · 0 followers</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">38</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -565,19 +565,19 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/dmakwt"><img src="https://avatars.githubusercontent.com/u/24327781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmakwt"><b>Dhari</b></a><br><sub>&#64;dmakwt · 127 followers</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">20</td>
-<td align="right">3</td>
+<td><a href="https://github.com/zalahu"><img src="https://avatars.githubusercontent.com/u/203696948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zalahu"><b>Salahudeen Muhammed</b></a><br><sub>&#64;zalahu · 3 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">27</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/zalahu"><img src="https://avatars.githubusercontent.com/u/203696948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zalahu"><b>Salahudeen Muhammed</b></a><br><sub>&#64;zalahu · 3 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">27</td>
-<td align="right">0</td>
+<td><a href="https://github.com/dmakwt"><img src="https://avatars.githubusercontent.com/u/24327781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmakwt"><b>Dhari</b></a><br><sub>&#64;dmakwt · 127 followers</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">16</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1002,7 +1002,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 166 of 427 discovered developers (261 awaiting measurement).
+- **Measured:** 166 of 580 discovered developers (414 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 32 in round 1.

@@ -72,17 +72,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/0xfff0800.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xfff0800/Brute-force-Instagram-2025"><b>0xfff0800/Brute-force-Instagram-2025</b></a><br><sub>Brute force Instagram 2025 insTof 8.4v</sub></td>
-<td align="right"><b>917</b></td>
-<td align="right">224</td>
-<td>Python</td>
+<td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/stremio-enhanced"><b>REVENGE977/stremio-enhanced</b></a><br><sub>Electron-based Stremio desktop client with support for plugins and themes. This is a community project and is not affil…</sub></td>
+<td align="right"><b>923</b></td>
+<td align="right">52</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/stremio-enhanced"><b>REVENGE977/stremio-enhanced</b></a><br><sub>Electron-based Stremio desktop client with support for plugins and themes. This is a community project and is not affil…</sub></td>
-<td align="right"><b>917</b></td>
-<td align="right">52</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/0xfff0800.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xfff0800/Brute-force-Instagram-2025"><b>0xfff0800/Brute-force-Instagram-2025</b></a><br><sub>Brute force Instagram 2025 insTof 8.4v</sub></td>
+<td align="right"><b>919</b></td>
+<td align="right">224</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 142 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

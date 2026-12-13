@@ -270,7 +270,7 @@
 <td align="right">36</td>
 <td><a href="https://github.com/osama-maree"><img src="https://avatars.githubusercontent.com/u/108696087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osama-maree"><b>Osama Maree</b></a><br><sub>&#64;osama-maree</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><sub>Salfit</sub></td>
 </tr>
 <tr>

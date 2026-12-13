@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **87** | 24 Nov 2026 | <a href="../../data/contributors/GT.json">JSON</a> |
+| 🟡 Provisional | **87** | 25 Nov 2026 | <a href="../../data/contributors/GT.json">JSON</a> |
 
 </div>
 
@@ -214,7 +214,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/ArielMejiaDev"><img src="https://avatars.githubusercontent.com/u/31971074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielMejiaDev"><b>ArielMejiaDev</b></a><br><sub>&#64;ArielMejiaDev · 99 followers</sub></td>
+<td><a href="https://github.com/ArielMejiaDev"><img src="https://avatars.githubusercontent.com/u/31971074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielMejiaDev"><b>ArielMejiaDev</b></a><br><sub>&#64;ArielMejiaDev · 100 followers</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">132</td>
 <td align="right">17</td>
@@ -251,8 +251,8 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/tuxtor"><img src="https://avatars.githubusercontent.com/u/126580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuxtor"><b>Víctor Orozco</b></a><br><sub>&#64;tuxtor · 299 followers</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">122</td>
+<td align="right"><b>113</b></td>
+<td align="right">99</td>
 <td align="right">5</td>
 <td align="right">1</td>
 <td align="right">3</td>
@@ -395,8 +395,8 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/elmergustavo"><img src="https://avatars.githubusercontent.com/u/42653934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmergustavo"><b>Gustavo (tavcode)</b></a><br><sub>&#64;elmergustavo · 116 followers</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">35</td>
+<td align="right"><b>43</b></td>
+<td align="right">36</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>

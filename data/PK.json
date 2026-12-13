@@ -5,7 +5,7 @@
 "country": {"code":"PK","name":"Pakistan","slug":"pakistan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":577,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":141,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":577,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":140,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQM0_hQ","name":"claude-code-best-practice","nameWithOwner":"shanraisshan/claude-code-best-practice","url":"https://github.com/shanraisshan/claude-code-best-practice","description":"from vibe coding to agentic engineering - practice makes claude perfect","stars":69844,"forks":6915,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2025-10-31T14:15:28Z","pushedAt":"2026-12-13T03:37:40Z","archived":false,"owner":{"login":"shanraisshan","name":"Shayan Rais","type":"User","url":"https://github.com/shanraisshan","location":"Karachi, Pakistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOI0jS4A","name":"90DaysOfCyberSecurity","nameWithOwner":"farhanashrafdev/90DaysOfCyberSecurity","url":"https://github.com/farhanashrafdev/90DaysOfCyberSecurity","description":"This repository contains a 90-day cybersecurity study plan, along with resources and materials for learning various cybersecurity concepts and technologies. Th…","stars":22085,"forks":2649,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2023-01-22T14:42:29Z","pushedAt":"2026-09-06T13:02:09Z","archived":false,"owner":{"login":"farhanashrafdev","name":"Farhan Ashraf","type":"User","url":"https://github.com/farhanashrafdev","location":"Lahore, Pakistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyOTEwNzA5NTM=","name":"Python-Projects","nameWithOwner":"Shahrayar123/Python-Projects","url":"https://github.com/Shahrayar123/Python-Projects","description":"A comprehensive list of Python projects","stars":598,"forks":443,"primaryLanguage":"Python","license":null,"createdAt":"2020-08-28T14:44:45Z","pushedAt":"2026-09-17T06:48:44Z","archived":false,"owner":{"login":"Shahrayar123","name":"Muhammad Shahrayar","type":"User","url":"https://github.com/Shahrayar123","location":"Pakistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":100,"id":"R_kgDOQPmIfA","name":"claude-code-hooks","nameWithOwner":"shanraisshan/claude-code-hooks","url":"https://github.com/shanraisshan/claude-code-hooks","description":"claude code hooks - adding voice on each hook","stars":577,"forks":62,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2025-11-05T08:06:15Z","pushedAt":"2026-06-04T18:35:14Z","archived":false,"owner":{"login":"shanraisshan","name":"Shayan Rais","type":"User","url":"https://github.com/shanraisshan","location":"Karachi, Pakistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"}
 ],
-"contentHash": "e0e6cdc6ccd0dcf8",
-"updatedAt": "2026-12-13T07:22:06.545Z",
+"contentHash": "90f47cd57e3c5617",
+"updatedAt": "2026-12-13T08:06:23.782Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T07:22:06.545Z"
+"generatedAt": "2026-12-13T08:06:23.782Z"
 }

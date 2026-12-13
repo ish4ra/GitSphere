@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **153** | 24 Nov 2026 | <a href="../../data/contributors/PT.json">JSON</a> |
+| 🟡 Provisional | **153** | 26 Nov 2026 | <a href="../../data/contributors/PT.json">JSON</a> |
 
 </div>
 
@@ -115,7 +115,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/motanelson"><img src="https://avatars.githubusercontent.com/u/118323821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/motanelson"><b>nelson jr mota</b></a><br><sub>&#64;motanelson · 9,566 followers</sub></td>
+<td><a href="https://github.com/motanelson"><img src="https://avatars.githubusercontent.com/u/118323821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/motanelson"><b>nelson jr mota</b></a><br><sub>&#64;motanelson · 9,565 followers</sub></td>
 <td align="right"><b>5,607</b></td>
 <td align="right">5,497</td>
 <td align="right">0</td>
@@ -160,6 +160,15 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/nelsonic"><img src="https://avatars.githubusercontent.com/u/194400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelsonic"><b>Nelson</b></a><br><sub>&#64;nelsonic · 3,431 followers</sub></td>
+<td align="right"><b>3,941</b></td>
+<td align="right">1,867</td>
+<td align="right">43</td>
+<td align="right">1,798</td>
+<td align="right">232</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/nflaig"><img src="https://avatars.githubusercontent.com/u/38436224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nflaig"><b>Nico Flaig</b></a><br><sub>&#64;nflaig · 134 followers</sub></td>
 <td align="right"><b>3,895</b></td>
 <td align="right">1,498</td>
@@ -168,22 +177,13 @@
 <td align="right">138</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><a href="https://github.com/nelsonic"><img src="https://avatars.githubusercontent.com/u/194400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelsonic"><b>Nelson</b></a><br><sub>&#64;nelsonic · 3,429 followers</sub></td>
-<td align="right"><b>3,740</b></td>
-<td align="right">1,772</td>
-<td align="right">43</td>
-<td align="right">1,695</td>
-<td align="right">229</td>
-</tr>
-<tr>
 <td align="right">18</td>
 <td><a href="https://github.com/nunomaduro"><img src="https://avatars.githubusercontent.com/u/5457236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nunomaduro"><b>nunomaduro</b></a><br><sub>&#64;nunomaduro · 9,554 followers</sub></td>
-<td align="right"><b>3,376</b></td>
-<td align="right">2,869</td>
-<td align="right">440</td>
-<td align="right">12</td>
-<td align="right">16</td>
+<td align="right"><b>3,866</b></td>
+<td align="right">3,325</td>
+<td align="right">465</td>
+<td align="right">14</td>
+<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -1407,7 +1407,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 1,294 discovered developers (1,135 awaiting measurement).
+- **Measured:** 159 of 1,300 discovered developers (1,141 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 108 in round 1.

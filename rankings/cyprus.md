@@ -178,7 +178,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/polterguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/polterguy/magic"><b>polterguy/magic</b></a><br><sub>Instant SECURE Full Stack Apps and AI Agents</sub></td>
-<td align="right"><b>1,258</b></td>
+<td align="right"><b>1,261</b></td>
 <td align="right">184</td>
 <td>C#</td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/sudoguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudoguy/tiktokpy"><b>sudoguy/tiktokpy</b></a><br><sub>Tool for automated TikTok interactions</sub></td>
-<td align="right"><b>884</b></td>
+<td align="right"><b>886</b></td>
 <td align="right">164</td>
 <td>Python</td>
 </tr>
@@ -255,7 +255,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/alexmic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmic/filtrr"><b>alexmic/filtrr</b></a><br><sub>Instagram-like image filters in pure JavaScript.</sub></td>
-<td align="right"><b>823</b></td>
+<td align="right"><b>822</b></td>
 <td align="right">86</td>
 <td>JavaScript</td>
 </tr>
@@ -640,7 +640,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/dotfiles"><b>protesilaos/dotfiles</b></a><br><sub>Configuration files for Emacs, tiling window managers, and related for Linux. Managed with GNU Stow.</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>358</b></td>
 <td align="right">27</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 331 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- 135 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

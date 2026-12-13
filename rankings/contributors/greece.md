@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **159** | 24 Nov 2026 | <a href="../../data/contributors/GR.json">JSON</a> |
+| 🟡 Provisional | **159** | 25 Nov 2026 | <a href="../../data/contributors/GR.json">JSON</a> |
 
 </div>
 
@@ -25,7 +25,7 @@
 <tbody>
 <tr>
 <td align="right">1</td>
-<td><a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gakonst"><b>Georgios Konstantopoulos</b></a><br><sub>&#64;gakonst · 5,730 followers</sub></td>
+<td><a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gakonst"><b>Georgios Konstantopoulos</b></a><br><sub>&#64;gakonst · 5,731 followers</sub></td>
 <td align="right"><b>24,210</b></td>
 <td align="right">20,499</td>
 <td align="right">3,432</td>
@@ -197,11 +197,11 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/annakrystalli"><img src="https://avatars.githubusercontent.com/u/5583057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annakrystalli"><b>Anna Krystalli</b></a><br><sub>&#64;annakrystalli · 294 followers</sub></td>
-<td align="right"><b>2,343</b></td>
-<td align="right">1,477</td>
-<td align="right">346</td>
-<td align="right">142</td>
-<td align="right">368</td>
+<td align="right"><b>2,291</b></td>
+<td align="right">1,423</td>
+<td align="right">340</td>
+<td align="right">149</td>
+<td align="right">370</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -305,11 +305,11 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/ArjixWasTaken"><img src="https://avatars.githubusercontent.com/u/53124886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArjixWasTaken"><b>Angelos Bouklis</b></a><br><sub>&#64;ArjixWasTaken · 220 followers</sub></td>
-<td align="right"><b>1,442</b></td>
-<td align="right">1,358</td>
-<td align="right">33</td>
-<td align="right">16</td>
-<td align="right">8</td>
+<td align="right"><b>1,436</b></td>
+<td align="right">1,336</td>
+<td align="right">30</td>
+<td align="right">14</td>
+<td align="right">32</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -583,7 +583,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/GeopJr"><img src="https://avatars.githubusercontent.com/u/18014039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeopJr"><b>Evangelos &quot;GeopJr&quot; Paterakis</b></a><br><sub>&#64;GeopJr · 228 followers</sub></td>
+<td><a href="https://github.com/GeopJr"><img src="https://avatars.githubusercontent.com/u/18014039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeopJr"><b>Evangelos &quot;GeopJr&quot; Paterakis</b></a><br><sub>&#64;GeopJr · 227 followers</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">304</td>
 <td align="right">46</td>
@@ -745,7 +745,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/maldevel"><img src="https://avatars.githubusercontent.com/u/3490557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maldevel"><b>maldevel</b></a><br><sub>&#64;maldevel · 1,409 followers</sub></td>
+<td><a href="https://github.com/maldevel"><img src="https://avatars.githubusercontent.com/u/3490557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maldevel"><b>maldevel</b></a><br><sub>&#64;maldevel · 1,408 followers</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">183</td>
 <td align="right">41</td>
@@ -835,15 +835,6 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/thanpolas"><img src="https://avatars.githubusercontent.com/u/458813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thanpolas"><b>Thanos Polychronakis</b></a><br><sub>&#64;thanpolas · 345 followers</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">164</td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/michaelkolesidis"><img src="https://avatars.githubusercontent.com/u/15524442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelkolesidis"><b>Michael Kolesidis</b></a><br><sub>&#64;michaelkolesidis · 113 followers</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">163</td>
@@ -852,7 +843,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/gkampitakis"><img src="https://avatars.githubusercontent.com/u/50364739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gkampitakis"><b>Georgios Kampitakis</b></a><br><sub>&#64;gkampitakis · 49 followers</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">70</td>
@@ -861,7 +852,7 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/kongr45gpen"><img src="https://avatars.githubusercontent.com/u/720678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kongr45gpen"><b>Konstantinos Kanavouras</b></a><br><sub>&#64;kongr45gpen · 118 followers</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">140</td>
@@ -870,7 +861,7 @@
 <td align="right">21</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/petrosagg"><img src="https://avatars.githubusercontent.com/u/939420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrosagg"><b>Petros Angelatos</b></a><br><sub>&#64;petrosagg · 191 followers</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">44</td>
@@ -879,7 +870,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/mgogoulos"><img src="https://avatars.githubusercontent.com/u/1027116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgogoulos"><b>Markos Gogoulos</b></a><br><sub>&#64;mgogoulos · 123 followers</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">74</td>
@@ -888,13 +879,22 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/edisleka"><img src="https://avatars.githubusercontent.com/u/88153881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edisleka"><b>Edis Leka</b></a><br><sub>&#64;edisleka · 547 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">117</td>
 <td align="right">31</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/thanpolas"><img src="https://avatars.githubusercontent.com/u/458813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thanpolas"><b>Thanos Polychronakis</b></a><br><sub>&#64;thanpolas · 345 followers</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">139</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -961,7 +961,7 @@
 </tr>
 <tr>
 <td align="right">105</td>
-<td><a href="https://github.com/dioptx"><img src="https://avatars.githubusercontent.com/u/20043465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dioptx"><b>Dennis P</b></a><br><sub>&#64;dioptx · 3,621 followers</sub></td>
+<td><a href="https://github.com/dioptx"><img src="https://avatars.githubusercontent.com/u/20043465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dioptx"><b>Dennis P</b></a><br><sub>&#64;dioptx · 3,614 followers</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">72</td>
 <td align="right">27</td>
@@ -1461,7 +1461,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 173 of 1,202 discovered developers (1,029 awaiting measurement).
+- **Measured:** 173 of 1,208 discovered developers (1,035 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 149 in round 1.

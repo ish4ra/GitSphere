@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **171** | 24 Nov 2026 | <a href="../../data/contributors/DE.json">JSON</a> |
+| 🟡 Provisional | **171** | 25 Nov 2026 | <a href="../../data/contributors/DE.json">JSON</a> |
 
 </div>
 
@@ -241,21 +241,21 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/razzeee"><img src="https://avatars.githubusercontent.com/u/5943908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/razzeee"><b>Kolja</b></a><br><sub>&#64;razzeee · 223 followers</sub></td>
+<td align="right"><b>4,432</b></td>
+<td align="right">2,698</td>
+<td align="right">1,503</td>
+<td align="right">41</td>
+<td align="right">96</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/orhun"><img src="https://avatars.githubusercontent.com/u/24392180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orhun"><b>Orhun Parmaksız</b></a><br><sub>&#64;orhun · 5,594 followers</sub></td>
 <td align="right"><b>4,382</b></td>
 <td align="right">2,849</td>
 <td align="right">271</td>
 <td align="right">1,103</td>
 <td align="right">99</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/razzeee"><img src="https://avatars.githubusercontent.com/u/5943908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/razzeee"><b>Kolja</b></a><br><sub>&#64;razzeee · 221 followers</sub></td>
-<td align="right"><b>4,241</b></td>
-<td align="right">2,505</td>
-<td align="right">1,501</td>
-<td align="right">43</td>
-<td align="right">91</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -1087,21 +1087,21 @@
 </tr>
 <tr>
 <td align="right">119</td>
-<td><a href="https://github.com/hasantayyar"><img src="https://avatars.githubusercontent.com/u/88295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasantayyar"><b>Hasan Tayyar Beşik</b></a><br><sub>&#64;hasantayyar · 208 followers</sub></td>
-<td align="right"><b>379</b></td>
-<td align="right">314</td>
-<td align="right">20</td>
-<td align="right">1</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">120</td>
 <td><a href="https://github.com/DivineDominion"><img src="https://avatars.githubusercontent.com/u/59080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DivineDominion"><b>Christian Tietze</b></a><br><sub>&#64;DivineDominion · 476 followers</sub></td>
 <td align="right"><b>378</b></td>
 <td align="right">249</td>
 <td align="right">35</td>
 <td align="right">5</td>
 <td align="right">68</td>
+</tr>
+<tr>
+<td align="right">120</td>
+<td><a href="https://github.com/hasantayyar"><img src="https://avatars.githubusercontent.com/u/88295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasantayyar"><b>Hasan Tayyar Beşik</b></a><br><sub>&#64;hasantayyar · 208 followers</sub></td>
+<td align="right"><b>367</b></td>
+<td align="right">302</td>
+<td align="right">20</td>
+<td align="right">1</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">121</td>
@@ -1339,7 +1339,7 @@
 </tr>
 <tr>
 <td align="right">147</td>
-<td><a href="https://github.com/saurabhnemade"><img src="https://avatars.githubusercontent.com/u/17445338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saurabhnemade"><b>Saurabh Nemade</b></a><br><sub>&#64;saurabhnemade · 103 followers</sub></td>
+<td><a href="https://github.com/saurabhnemade"><img src="https://avatars.githubusercontent.com/u/17445338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saurabhnemade"><b>Saurabh Nemade</b></a><br><sub>&#64;saurabhnemade · 102 followers</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">40</td>
 <td align="right">6</td>

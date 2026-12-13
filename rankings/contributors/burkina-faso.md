@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **162** | 24 Nov 2026 | <a href="../../data/contributors/BF.json">JSON</a> |
+| 🟡 Provisional | **162** | 26 Nov 2026 | <a href="../../data/contributors/BF.json">JSON</a> |
 
 </div>
 
@@ -44,11 +44,11 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/tky0065"><img src="https://avatars.githubusercontent.com/u/90393229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tky0065"><b>Enokdev</b></a><br><sub>&#64;tky0065 · 5 followers</sub></td>
-<td align="right"><b>2,643</b></td>
-<td align="right">2,503</td>
-<td align="right">29</td>
+<td align="right"><b>2,688</b></td>
+<td align="right">2,505</td>
+<td align="right">31</td>
 <td align="right">0</td>
-<td align="right">92</td>
+<td align="right">131</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -1024,19 +1024,19 @@
 </tr>
 <tr>
 <td align="right">112</td>
-<td><a href="https://github.com/Yonaba"><img src="https://avatars.githubusercontent.com/u/884058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yonaba"><b>Roland</b></a><br><sub>&#64;Yonaba · 378 followers</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">18</td>
-<td align="right">0</td>
+<td><a href="https://github.com/djemila-programmer"><img src="https://avatars.githubusercontent.com/u/204590017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djemila-programmer"><b>BONKOUNGOU Djemilatou</b></a><br><sub>&#64;djemila-programmer · 0 followers</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">11</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">113</td>
-<td><a href="https://github.com/djemila-programmer"><img src="https://avatars.githubusercontent.com/u/204590017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djemila-programmer"><b>BONKOUNGOU Djemilatou</b></a><br><sub>&#64;djemila-programmer · 0 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">11</td>
-<td align="right">2</td>
+<td><a href="https://github.com/Yonaba"><img src="https://avatars.githubusercontent.com/u/884058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yonaba"><b>Roland</b></a><br><sub>&#64;Yonaba · 378 followers</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">17</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

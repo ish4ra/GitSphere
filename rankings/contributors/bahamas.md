@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **74** | 24 Nov 2026 | <a href="../../data/contributors/BS.json">JSON</a> |
+| 🟡 Provisional | **74** | 26 Nov 2026 | <a href="../../data/contributors/BS.json">JSON</a> |
 
 </div>
 
@@ -52,19 +52,19 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/ivoinestrachan"><img src="https://avatars.githubusercontent.com/u/70272280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivoinestrachan"><b>Ivoine Strachan</b></a><br><sub>&#64;ivoinestrachan · 66 followers</sub></td>
-<td align="right"><b>392</b></td>
-<td align="right">375</td>
-<td align="right">0</td>
+<td><a href="https://github.com/gtsbahamas"><img src="https://avatars.githubusercontent.com/u/164244816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gtsbahamas"><b>Ty Wells</b></a><br><sub>&#64;gtsbahamas · 6 followers</sub></td>
+<td align="right"><b>430</b></td>
+<td align="right">400</td>
+<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/gtsbahamas"><img src="https://avatars.githubusercontent.com/u/164244816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gtsbahamas"><b>Ty Wells</b></a><br><sub>&#64;gtsbahamas · 6 followers</sub></td>
-<td align="right"><b>376</b></td>
-<td align="right">346</td>
-<td align="right">20</td>
+<td><a href="https://github.com/ivoinestrachan"><img src="https://avatars.githubusercontent.com/u/70272280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivoinestrachan"><b>Ivoine Strachan</b></a><br><sub>&#64;ivoinestrachan · 66 followers</sub></td>
+<td align="right"><b>392</b></td>
+<td align="right">375</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -484,7 +484,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/Azuregold22"><img src="https://avatars.githubusercontent.com/u/99828951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azuregold22"><b>Christopher Oliver</b></a><br><sub>&#64;Azuregold22 · 9 followers</sub></td>
+<td><a href="https://github.com/Azuregold22"><img src="https://avatars.githubusercontent.com/u/99828951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azuregold22"><b>Christopher Oliver</b></a><br><sub>&#64;Azuregold22 · 10 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -511,7 +511,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/btcwoot"><img src="https://avatars.githubusercontent.com/u/221912156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/btcwoot"><b>btcwoot</b></a><br><sub>&#64;btcwoot · 51 followers</sub></td>
+<td><a href="https://github.com/btcwoot"><img src="https://avatars.githubusercontent.com/u/221912156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/btcwoot"><b>btcwoot</b></a><br><sub>&#64;btcwoot · 60 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td align="right">0</td>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **156** | 24 Nov 2026 | <a href="../../data/contributors/HU.json">JSON</a> |
+| 🟡 Provisional | **156** | 25 Nov 2026 | <a href="../../data/contributors/HU.json">JSON</a> |
 
 </div>
 
@@ -511,6 +511,15 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/jabbalaci"><img src="https://avatars.githubusercontent.com/u/694081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jabbalaci"><b>Laszlo Szathmary</b></a><br><sub>&#64;jabbalaci · 205 followers</sub></td>
+<td align="right"><b>338</b></td>
+<td align="right">285</td>
+<td align="right">14</td>
+<td align="right">0</td>
+<td align="right">29</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/Jackneill"><img src="https://avatars.githubusercontent.com/u/451076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jackneill"><b>Márk Bartos</b></a><br><sub>&#64;Jackneill · 196 followers</sub></td>
 <td align="right"><b>336</b></td>
 <td align="right">321</td>
@@ -519,7 +528,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/ferenci-tamas"><img src="https://avatars.githubusercontent.com/u/25476790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ferenci-tamas"><b>Tamás Ferenci</b></a><br><sub>&#64;ferenci-tamas · 96 followers</sub></td>
 <td align="right"><b>336</b></td>
 <td align="right">319</td>
@@ -528,22 +537,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/pgj"><img src="https://avatars.githubusercontent.com/u/277835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pgj"><b>PÁLI Gábor János</b></a><br><sub>&#64;pgj · 58 followers</sub></td>
 <td align="right"><b>336</b></td>
 <td align="right">157</td>
 <td align="right">107</td>
 <td align="right">68</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/jabbalaci"><img src="https://avatars.githubusercontent.com/u/694081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jabbalaci"><b>Laszlo Szathmary</b></a><br><sub>&#64;jabbalaci · 205 followers</sub></td>
-<td align="right"><b>334</b></td>
-<td align="right">283</td>
-<td align="right">14</td>
-<td align="right">0</td>
-<td align="right">28</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -592,7 +592,7 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/Jones-6199"><img src="https://avatars.githubusercontent.com/u/225714054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jones-6199"><b>𝐘𝐨𝐮𝐧𝐞𝐬 𝐁𝐄𝐍𝐙𝐈𝐀𝐍𝐄</b></a><br><sub>&#64;Jones-6199 · 5,446 followers</sub></td>
+<td><a href="https://github.com/Jones-6199"><img src="https://avatars.githubusercontent.com/u/225714054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jones-6199"><b>𝐘𝐨𝐮𝐧𝐞𝐬 𝐁𝐄𝐍𝐙𝐈𝐀𝐍𝐄</b></a><br><sub>&#64;Jones-6199 · 5,457 followers</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">224</td>
 <td align="right">3</td>
@@ -655,21 +655,21 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/csabika98"><img src="https://avatars.githubusercontent.com/u/68144659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csabika98"><b>Csaba Sallai</b></a><br><sub>&#64;csabika98 · 230 followers</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">159</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/morcibacsi"><img src="https://avatars.githubusercontent.com/u/6507173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morcibacsi"><b>Peter Pinter</b></a><br><sub>&#64;morcibacsi · 175 followers</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">193</td>
 <td align="right">29</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/csabika98"><img src="https://avatars.githubusercontent.com/u/68144659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csabika98"><b>Csaba Sallai</b></a><br><sub>&#64;csabika98 · 230 followers</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">156</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -701,9 +701,9 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/icebob"><img src="https://avatars.githubusercontent.com/u/306521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icebob"><b>Icebob</b></a><br><sub>&#64;icebob · 831 followers</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">188</td>
-<td align="right">13</td>
+<td align="right"><b>208</b></td>
+<td align="right">189</td>
+<td align="right">11</td>
 <td align="right">5</td>
 <td align="right">1</td>
 </tr>
@@ -871,7 +871,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/osvaldlaszlo"><img src="https://avatars.githubusercontent.com/u/24758036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osvaldlaszlo"><b>OSVALD LÁSZLÓ</b></a><br><sub>&#64;osvaldlaszlo · 99 followers</sub></td>
+<td><a href="https://github.com/osvaldlaszlo"><img src="https://avatars.githubusercontent.com/u/24758036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osvaldlaszlo"><b>OSVALD LÁSZLÓ</b></a><br><sub>&#64;osvaldlaszlo · 101 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1434,7 +1434,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 1,201 discovered developers (1,031 awaiting measurement).
+- **Measured:** 170 of 1,207 discovered developers (1,037 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **119** | 24 Nov 2026 | <a href="../../data/contributors/OM.json">JSON</a> |
+| 🟡 Provisional | **119** | 26 Nov 2026 | <a href="../../data/contributors/OM.json">JSON</a> |
 
 </div>
 
@@ -44,11 +44,11 @@
 <tr>
 <td align="right">3</td>
 <td><a href="https://github.com/dhyabi2"><img src="https://avatars.githubusercontent.com/u/32069256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhyabi2"><b>dhyabi2</b></a><br><sub>&#64;dhyabi2 · 7 followers</sub></td>
-<td align="right"><b>5,329</b></td>
-<td align="right">2,751</td>
-<td align="right">1,170</td>
+<td align="right"><b>5,506</b></td>
+<td align="right">2,831</td>
+<td align="right">1,273</td>
 <td align="right">4</td>
-<td align="right">1,309</td>
+<td align="right">1,300</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -133,6 +133,15 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/foxoman"><img src="https://avatars.githubusercontent.com/u/5356677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foxoman"><b>Sultan Al Isaiee</b></a><br><sub>&#64;foxoman · 106 followers</sub></td>
+<td align="right"><b>772</b></td>
+<td align="right">765</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/AhmedTheNetCoder"><img src="https://avatars.githubusercontent.com/u/182951581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedTheNetCoder"><b>Ahmed Al-Khaldi</b></a><br><sub>&#64;AhmedTheNetCoder · 4 followers</sub></td>
 <td align="right"><b>753</b></td>
 <td align="right">432</td>
@@ -141,22 +150,13 @@
 <td align="right">14</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/lqji"><img src="https://avatars.githubusercontent.com/u/60099089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lqji"><b>Ahmed Abdullah</b></a><br><sub>&#64;lqji · 8 followers</sub></td>
 <td align="right"><b>669</b></td>
 <td align="right">510</td>
 <td align="right">59</td>
 <td align="right">36</td>
 <td align="right">30</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/foxoman"><img src="https://avatars.githubusercontent.com/u/5356677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foxoman"><b>Sultan Al Isaiee</b></a><br><sub>&#64;foxoman · 106 followers</sub></td>
-<td align="right"><b>657</b></td>
-<td align="right">651</td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -844,7 +844,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/123usef"><img src="https://avatars.githubusercontent.com/u/37602197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/123usef"><b>Yousif Mohamed</b></a><br><sub>&#64;123usef · 88 followers</sub></td>
+<td><a href="https://github.com/123usef"><img src="https://avatars.githubusercontent.com/u/37602197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/123usef"><b>Yousif Mohamed</b></a><br><sub>&#64;123usef · 89 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">13</td>
 <td align="right">0</td>

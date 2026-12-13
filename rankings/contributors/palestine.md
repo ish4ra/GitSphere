@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **107** | 24 Nov 2026 | <a href="../../data/contributors/PS.json">JSON</a> |
+| 🟡 Provisional | **107** | 26 Nov 2026 | <a href="../../data/contributors/PS.json">JSON</a> |
 
 </div>
 
@@ -35,11 +35,11 @@
 <tr>
 <td align="right">2</td>
 <td><a href="https://github.com/hayasam"><img src="https://avatars.githubusercontent.com/u/7658783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hayasam"><b>Haya Samaana</b></a><br><sub>&#64;hayasam · 225 followers</sub></td>
-<td align="right"><b>832</b></td>
-<td align="right">45</td>
-<td align="right">756</td>
+<td align="right"><b>667</b></td>
+<td align="right">46</td>
+<td align="right">592</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">3</td>

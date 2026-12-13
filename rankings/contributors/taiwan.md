@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **145** | 24 Nov 2026 | <a href="../../data/contributors/TW.json">JSON</a> |
+| 🟡 Provisional | **145** | 26 Nov 2026 | <a href="../../data/contributors/TW.json">JSON</a> |
 
 </div>
 
@@ -511,21 +511,21 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/c9s"><img src="https://avatars.githubusercontent.com/u/50894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c9s"><b>c9s</b></a><br><sub>&#64;c9s · 2,775 followers</sub></td>
+<td align="right"><b>1,024</b></td>
+<td align="right">490</td>
+<td align="right">127</td>
+<td align="right">401</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/isdaniel"><img src="https://avatars.githubusercontent.com/u/9159452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isdaniel"><b>石秉修(PING-HSIU SHIH)</b></a><br><sub>&#64;isdaniel · 152 followers</sub></td>
 <td align="right"><b>970</b></td>
 <td align="right">614</td>
 <td align="right">324</td>
 <td align="right">6</td>
 <td align="right">12</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/c9s"><img src="https://avatars.githubusercontent.com/u/50894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c9s"><b>c9s</b></a><br><sub>&#64;c9s · 2,775 followers</sub></td>
-<td align="right"><b>962</b></td>
-<td align="right">471</td>
-<td align="right">112</td>
-<td align="right">373</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -979,12 +979,12 @@
 </tr>
 <tr>
 <td align="right">107</td>
-<td><a href="https://github.com/imrehg"><img src="https://avatars.githubusercontent.com/u/38863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imrehg"><b>Gergely Imreh</b></a><br><sub>&#64;imrehg · 241 followers</sub></td>
-<td align="right"><b>129</b></td>
+<td><a href="https://github.com/imrehg"><img src="https://avatars.githubusercontent.com/u/38863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imrehg"><b>Gergely Imreh</b></a><br><sub>&#64;imrehg · 242 followers</sub></td>
+<td align="right"><b>130</b></td>
 <td align="right">52</td>
 <td align="right">12</td>
 <td align="right">1</td>
-<td align="right">52</td>
+<td align="right">53</td>
 </tr>
 <tr>
 <td align="right">108</td>
@@ -1133,7 +1133,7 @@
 <tr>
 <td align="right">124</td>
 <td><a href="https://github.com/mingderwang"><img src="https://avatars.githubusercontent.com/u/47238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mingderwang"><b>Ming-der Wang</b></a><br><sub>&#64;mingderwang · 205 followers</sub></td>
-<td align="right"><b>45</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>

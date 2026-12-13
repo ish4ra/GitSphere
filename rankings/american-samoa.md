@@ -14,9 +14,7 @@
 
 | Status | Repositories | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **48** | 10 Dec 2026 | <a href="../data/AS.json">JSON</a> |
-
-> **Not yet re-verified.** 3 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+| 🟡 Provisional | **67** | 10 Dec 2026 | <a href="../data/AS.json">JSON</a> |
 
 </div>
 
@@ -312,49 +310,182 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/breepinkpiggys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/breepinkpiggys/breepinkpiggys"><b>breepinkpiggys/breepinkpiggys</b></a></td>
+<td><img src="https://github.com/gowvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gowvp/gb28181_web"><b>gowvp/gb28181&#95;web</b></a><br><sub>GB28181 - 2022 NVR &#124; ONVIF/RTMP/RTSP &#124; ZLMediaKit &#124; 本地 YOLO 检测 &#124; 私有部署支持 &#124; 这是网页版客户端。</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">29</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/pageforge"><b>devlive-community/pageforge</b></a><br><sub>PageForge 是一款现代化的静态页面生成与部署平台，为用户提供从创建到部署的一站式解决方案。通过 PageForge，您可以轻松构建并部署各类静态网站到 GitHub Pages。</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">7</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/knowforge"><b>devlive-community/knowforge</b></a><br><sub>An open-source, self-hosted platform for knowledge management and collaborative documentation</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">4</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/bucketforge"><b>devlive-community/bucketforge</b></a><br><sub>Cross-platform (desktop) multi-cloud storage manager — manage multiple cloud storage services such as Alibaba Cloud OSS…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">4</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/toolforge"><b>devlive-community/toolforge</b></a><br><sub>A fast, secure, lightweight and pluggable desktop toolbox for developers and power users</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">6</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/gowvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gowvp/onvif"><b>gowvp/onvif</b></a><br><sub>full and enhanced onvif protocol stack in golang.</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">4</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/lightcall"><b>devlive-community/lightcall</b></a><br><sub>LightCall 是一个轻量级的声明式服务调用框架，让服务调用像写接口一样简单。通过简洁的注解方式，帮助开发者以最小的代价实现优雅的服务访问。</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">2</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/DockMaster-Pro"><b>devlive-community/DockMaster-Pro</b></a><br><sub>DockMaster Pro is a macOS Dock bar enhancement tool, aiming to upgrade the native Dock from an &quot;application launcher&quot; t…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/mockaroo"><b>devlive-community/mockaroo</b></a><br><sub>一个轻量级的 HTTP Mock 服务器，用于快速构建模拟数据接口，适用于前后端开发和接口测试场景。</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/signalforge"><b>devlive-community/signalforge</b></a><br><sub>A 股市场公告 + AI 解析 + 风险评分 + 量化交易建议平台。</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/claude"><b>devlive-community/claude</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/pipeforge"><b>devlive-community/pipeforge</b></a><br><sub>Pluggable distributed data integration platform</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><img src="https://github.com/breepinkpiggys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/breepinkpiggys/breepinkpiggys"><b>breepinkpiggys/breepinkpiggys</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">55</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/.github"><b>devlive-community/.github</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/devforge"><b>devlive-community/devforge</b></a><br><sub>DevForge: a cross-platform IDE with a Rust core where every capability is a plugin. Java first.</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/DockMasterPro"><b>devlive-community/DockMasterPro</b></a><br><sub>DockMaster Pro 是一款 macOS Dock 栏增强工具，目标是将原生 Dock 从「应用启动器」升级为「生产力中枢」。</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/playground.view-shadcn-ui.devlive.org"><b>devlive-community/playground.view-shadcn-ui.devlive.org</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/skills"><b>devlive-community/skills</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/studioforge"><b>devlive-community/studioforge</b></a><br><sub>基于 Schema 驱动的低代码平台。Figma 风格画布 + Ant Design 5.x 语义包装。</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/yuanmingyuan"><b>devlive-community/yuanmingyuan</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fulling-runtimes"><b>FullAgent/fulling-runtimes</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">63</td>
 <td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fulling-skills"><b>FullAgent/fulling-skills</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">64</td>
 <td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fullstack-runtime-builder"><b>FullAgent/fullstack-runtime-builder</b></a><br><sub>To build the fullstack Docker runtime</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">65</td>
 <td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/homepage"><b>FullAgent/homepage</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
-<td><img src="https://github.com/https-example.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/https-example/sturdy-octo-tribble"><b>https-example/sturdy-octo-tribble</b></a></td>
+<td align="right">66</td>
+<td><img src="https://github.com/https-example.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/https-example/sturdy-octo-tribble"><b>https-example/sturdy-octo-tribble</b></a><br><sub>sturdy-octo-tribble</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><img src="https://github.com/sweetypieredhulk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sweetypieredhulk/sweetypieredhulk"><b>sweetypieredhulk/sweetypieredhulk</b></a></td>
+<td align="right">67</td>
+<td><img src="https://github.com/sweetypieredhulk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sweetypieredhulk/sweetypieredhulk"><b>sweetypieredhulk/sweetypieredhulk</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -367,9 +498,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 48 attributed candidates are tracked.
-- 3 entries were carried over from the previous dataset and are pending revalidation.
-- 60 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 67 attributed candidates are tracked.
+- 58 multi-repository owners are queued for expansion.
 - **Location discovery:** term 25 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

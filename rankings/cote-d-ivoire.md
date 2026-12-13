@@ -93,633 +93,633 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/ledtwo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ledtwo/studentCoursesSystem"><b>ledtwo/studentCoursesSystem</b></a><br><sub>学生课程信息管理系统，本系统基于vue+element-UI搭建，配合面试题库中后端服务开发，具有学生信息管理、课程信息管理、选课表管理、学生选课等多种功能。将功能区域划分为组件，数据处理迅速，并提供严谨的校验及友好的交互操作</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">15</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/franckalain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franckalain/financial-machine-learning"><b>franckalain/financial-machine-learning</b></a></td>
 <td align="right"><b>63</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/lomiafrica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lomiafrica/lomi."><b>lomiafrica/lomi.</b></a><br><sub>We help businesses in Africa get paid.</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">9</td>
 <td>MDX</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/agnamc9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agnamc9/ArcsView"><b>agnamc9/ArcsView</b></a><br><sub>A Google Fit ArcsView Clone</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/Mr-KAM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mr-KAM/cartograpy"><b>Mr-KAM/cartograpy</b></a><br><sub>A Python library for easily loading, processing, and mapping geographic data in just a few lines of code.</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">7</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/kkstar34.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kkstar34/momoapi"><b>kkstar34/momoapi</b></a><br><sub>Un package simple en php pour l&#39;integration de l&#39;api MTN Mobile Money</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">15</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/sinuoslabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sinuoslabs/nestjs-notification"><b>sinuoslabs/nestjs-notification</b></a><br><sub>NestJS notification system like laravel notification</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/daoudaDiallo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daoudaDiallo/ng2-acl"><b>daoudaDiallo/ng2-acl</b></a><br><sub>Role based permissions for Angular v2++</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/lilasgs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lilasgs/canopy"><b>lilasgs/canopy</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/ske-ci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ske-ci/vite"><b>ske-ci/vite</b></a><br><sub>A &#64;Vlang module to integrate Veb applications with &#64;ViteJS, providing seamless frontend adaptation.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>V</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/Ko0ler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ko0ler/HomeLab"><b>Ko0ler/HomeLab</b></a><br><sub>My playground homelab - GNS3 cybersecurity &amp; Active Directory pentesting lab with Cisco ASAv, DMZ, and Kali/Exegol</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/Ofceab-Studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ofceab-Studio/dart_pgmq"><b>Ofceab-Studio/dart&#95;pgmq</b></a><br><sub>A dart client for Postgres Message Queue (PGMQ).</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/pmkod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pmkod/waka-ui"><b>pmkod/waka-ui</b></a><br><sub>A React UI library inspired by shadcn/ui, built with &#64;ark-ui/react. Beautifully designed, accessible components you can…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/Kjeanclaude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kjeanclaude/CADL-I-FinalPoject"><b>Kjeanclaude/CADL-I-FinalPoject</b></a><br><sub>My Final project for the Creative Applications of Deep Learning with Google&#39;s Tensorflow &#124; Parag K. Mital &#124; Kadenze, In…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">6</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/Nehonix-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nehonix-Team/XyPriss"><b>Nehonix-Team/XyPriss</b></a><br><sub>XyPriss is a Hybrid Enterprise-Grade Web Framework that bridges the power of Go with the flexibility of TypeScript.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/gabeta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabeta/Ivoiro.js"><b>gabeta/Ivoiro.js</b></a><br><sub>Librairie Javascript pour la gestion des format des montants et numéro de téléphone à la ivoirienne.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Ahnset.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahnset/movieapp"><b>Ahnset/movieapp</b></a><br><sub>A multi-modules clean architecture sample using MVI (with state machine), dagger hilt, coroutines / flow., jetpack navi…</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Ano2225.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ano2225/go-h2m-cli-convertor"><b>Ano2225/go-h2m-cli-convertor</b></a><br><sub>H2M is a (CLI) that allow users to convert a Markdown file to HTML and an HTML file to Markdown.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/toukea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toukea/android-IstatSms"><b>toukea/android-IstatSms</b></a><br><sub>An Android Library which make Sms manipulation easy -Send SMS, Receive SMS and Query them from SmSProvider using and ea…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/alzeph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alzeph/django-forge-log"><b>alzeph/django-forge-log</b></a><br><sub>Audit trail léger et automatique (Qui/Quoi/Quand/Où/Diff) pour les vues Django, DRF et l&#39;Admin</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/codivoire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codivoire/cordova-framework7-react"><b>codivoire/cordova-framework7-react</b></a> <sub>archived</sub><br><sub>Starter template for Framework7 + React + Redux + Webpack + Cordova + Ionic Native</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/stphdenis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stphdenis/meteor-webpack-client"><b>stphdenis/meteor-webpack-client</b></a><br><sub>Use Meteor&#39;s native client packages in a non Meteor project</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/sanayasfp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanayasfp/WirelessAudioStream"><b>sanayasfp/WirelessAudioStream</b></a><br><sub>Real-time audio streaming project using WebSocket for ESP32-S3 microcontroller (XIAO ESP32-S3)</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/lordkkjmix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordkkjmix/parse-server-starter-ts"><b>lordkkjmix/parse-server-starter-ts</b></a><br><sub>Parse server starter pack in typescrypt</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/sidikfaha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidikfaha/nestjs-paginate-mongo"><b>sidikfaha/nestjs-paginate-mongo</b></a><br><sub>A simple and fast way to paginate your mongoose query results on Nestjs</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/horizom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/horizom/var-dumper"><b>horizom/var-dumper</b></a><br><sub>A better alternative to print&#95;r / var&#95;dump</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/inputstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputstudio/nuxt3-starter"><b>inputstudio/nuxt3-starter</b></a><br><sub>Starter template for Nuxt 3 (Nuxt 4 ready)</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Tostenn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tostenn/TechCard"><b>Tostenn/TechCard</b></a><br><sub>Affichez votre identité tech avec élégance.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Bleu-Yves-Sopoude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bleu-Yves-Sopoude/ToDoList"><b>Bleu-Yves-Sopoude/ToDoList</b></a><br><sub>A to-do list is a simple and effective tool used for organizing and prioritizing tasks and activities that need to be c…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/dmbJack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmbJack/Wave-apps-clone"><b>dmbJack/Wave-apps-clone</b></a><br><sub>Wave Money apps clone</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/guindosaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guindosaros/permission_drf"><b>guindosaros/permission&#95;drf</b></a><br><sub>permission de django rest framework</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/JeanStephDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JeanStephDev/LORD_OBITO_XMD"><b>JeanStephDev/LORD&#95;OBITO&#95;XMD</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/flavien-hugs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flavien-hugs/dj-example-authentication"><b>flavien-hugs/dj-example-authentication</b></a><br><sub>Django authentication made easy – example project showcasing login, registration, and user management</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/AngeTia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeTia/CheckUACBypass"><b>AngeTia/CheckUACBypass</b></a><br><sub>CheckUACBypass.ps1 is a PowerShell script designed to test if certain executables can be used to bypass User Account Co…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/a-little-srdjan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-little-srdjan/grapher"><b>a-little-srdjan/grapher</b></a><br><sub>Graph analysis of Go dependencies</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/codecaiine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codecaiine/codecaiine"><b>codecaiine/codecaiine</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/kanian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kanian/ts-decorator-validation"><b>kanian/ts-decorator-validation</b></a><br><sub>Ensure your typescript objects are always valid using decorators</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/momostifler96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/momostifler96/omarchy-cleaner"><b>momostifler96/omarchy-cleaner</b></a><br><sub>Find and reclaim disk space on Omarchy: caches, pacman cache, logs, crash dumps, trash, dev caches, Docker leftovers, l…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/sovmulax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sovmulax/Django-PostGres-Docker"><b>sovmulax/Django-PostGres-Docker</b></a><br><sub>Don&#39;t forget stars ⭐</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/baudoliver7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baudoliver7/lightweight-db"><b>baudoliver7/lightweight-db</b></a><br><sub>Databases for fast uses in Java</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Langageneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Langageneo/cv-parfait-guiri"><b>Langageneo/cv-parfait-guiri</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/codescooper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codescooper/afrocodeurs"><b>codescooper/afrocodeurs</b></a><br><sub>Plateforme communautaire open source des makers tech panafricains — Build Before Consume.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/ferdikam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ferdikam/location-vehicule"><b>ferdikam/location-vehicule</b></a><br><sub>Application laravel de location de véhicule et de gestion de parc automobile</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/mowamed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mowamed/go-admin"><b>mowamed/go-admin</b></a><br><sub>REST Backend for an React admin(ecommerce dashboard) build with go and fiber framework</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/fidelewa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fidelewa/courrier"><b>fidelewa/courrier</b></a><br><sub>Application web de gestion des courriers physiques envoyés et reçus</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Sedrickgael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sedrickgael/Sedrickgael"><b>Sedrickgael/Sedrickgael</b></a><br><sub>Faisons connaissance 😀😀😀</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/cinetpay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cinetpay/cinetpay-android-sdk"><b>cinetpay/cinetpay-android-sdk</b></a> <sub>archived</sub><br><sub>&#91;OBSOLETE&#93; SDK CinetPay pour Android</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/YADAMSS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YADAMSS/Matemasie-Font"><b>YADAMSS/Matemasie-Font</b></a><br><sub>This is a display face that is planned to have about 330–350 glyphs when it is fully done.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/modalaiso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/modalaiso/csm-niangon"><b>modalaiso/csm-niangon</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/alexispondo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexispondo/ScanPlus"><b>alexispondo/ScanPlus</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/CedrickOka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CedrickOka/pagination-bundle"><b>CedrickOka/pagination-bundle</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/juslin03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juslin03/svelte-mongo-express-app"><b>juslin03/svelte-mongo-express-app</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/karimalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karimalik/telegram-bot"><b>karimalik/telegram-bot</b></a><br><sub>telegram bot</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Laravel-CI-Dev-Space.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laravel-CI-Dev-Space/laravel-ci-platform"><b>Laravel-CI-Dev-Space/laravel-ci-platform</b></a><br><sub>Plateforme communautaire officielle de Laravel Côte d&#39;Ivoire — Forum, Blog, Événements, Job Board et Espace Admin. Buil…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Ultimatu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ultimatu/school_manager"><b>Ultimatu/school&#95;manager</b></a><br><sub>This is a school management system that allows the management of the school&#39;s actors such as the administration, teache…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/moussaDoumbia9219.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moussaDoumbia9219/privia-academy"><b>moussaDoumbia9219/privia-academy</b></a><br><sub>a simple project that give you learning path to become a software engineer that can build apps like signal</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/rolandassale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rolandassale/laravel-cinetpay"><b>rolandassale/laravel-cinetpay</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/travyyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/travyyx/DailySparkles"><b>travyyx/DailySparkles</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/XpertizeOfficiel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XpertizeOfficiel/LOGIN_EP1"><b>XpertizeOfficiel/LOGIN&#95;EP1</b></a><br><sub>Ionic login ui</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/adrielzimbril.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrielzimbril/folio-landing"><b>adrielzimbril/folio-landing</b></a><br><sub>Day 12/30 of the AI-Generated Landing Page Challenge. Folio Landing is a conceptual creative director portfolio that pr…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/almamydev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almamydev/DORM"><b>almamydev/DORM</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/cetic-group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cetic-group/terraform-provider-mailu"><b>cetic-group/terraform-provider-mailu</b></a><br><sub>Mailu terraform provider</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Donutson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Donutson/Parkinson-dataset-analysis"><b>Donutson/Parkinson-dataset-analysis</b></a><br><sub>Simple analysis of parkinson disease for prediction (classification)</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/houssenedao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/houssenedao/upload-service"><b>houssenedao/upload-service</b></a><br><sub>Laravel service to upload, update and delete a file storage</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/legraxieux53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/legraxieux53/clever-ts-utilities"><b>legraxieux53/clever-ts-utilities</b></a><br><sub>This library is a set of typescript utilities to save time</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/mmddevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmddevs/yourhome"><b>mmddevs/yourhome</b></a><br><sub>Premium real estate agency website built with Next.js, React and TypeScript, featuring smooth GSAP scroll animations.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/toure5013.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toure5013/token_economy"><b>toure5013/token&#95;economy</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/yobright.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yobright/aws-architecture-examples"><b>yobright/aws-architecture-examples</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/hverby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hverby/piscine-go"><b>hverby/piscine-go</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">9</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Boanerges7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boanerges7/school_timetable"><b>Boanerges7/school&#95;timetable</b></a><br><sub>A script to create a school timetable.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Centonni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Centonni/kpakpato-api"><b>Centonni/kpakpato-api</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/fadex022.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadex022/k8s_on_prem_shell_script"><b>fadex022/k8s&#95;on&#95;prem&#95;shell&#95;script</b></a><br><sub>Mise en place d&#39;un cluster Kubernetes on-prem avec des scripts Shell (Ubuntu)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/GDGMiageGiLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GDGMiageGiLab/CAN-2015"><b>GDGMiageGiLab/CAN-2015</b></a><br><sub>La Coupe d&#39;Afrique des nations, couramment abrégée en CAN, est la plus importante compétition internationale de footbal…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/lambirou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lambirou/git-auto-deploy"><b>lambirou/git-auto-deploy</b></a><br><sub>CI/CD : Automatic deployment with Github Actions</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/papacandco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/papacandco/pac-app-bowphp"><b>papacandco/pac-app-bowphp</b></a><br><sub>#pac-app</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/philemongloblehi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/philemongloblehi/ecommerce-microservice"><b>philemongloblehi/ecommerce-microservice</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/stephanecoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephanecoder/mql5-panel-doc"><b>stephanecoder/mql5-panel-doc</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/aives81.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aives81/opencode-swarm-multi-agent"><b>aives81/opencode-swarm-multi-agent</b></a><br><sub>AI Agent Swarm — Global Multi-Agent Development System</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/by-danmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/by-danmo/eve-tools-cli"><b>by-danmo/eve-tools-cli</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/esacodebj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esacodebj/odoo-16-template"><b>esacodebj/odoo-16-template</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/EtienneBel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EtienneBel/kyc-agent"><b>EtienneBel/kyc-agent</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/felver-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/felver-dev/whatsapp_clone_mobile_version"><b>felver-dev/whatsapp&#95;clone&#95;mobile&#95;version</b></a><br><sub>This is a clone of one of the most popular social medias app from Facebook Meta. This has been done using React Native…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/gerard-ks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerard-ks/ApiReservationServiceDomicile"><b>gerard-ks/ApiReservationServiceDomicile</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Innocentkonan93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Innocentkonan93/ui_practice"><b>Innocentkonan93/ui&#95;practice</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/JaphetSamuel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JaphetSamuel/vsash"><b>JaphetSamuel/vsash</b></a><br><sub>A simple SSH host manager for V.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>V</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/jfs111.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jfs111/WordWeaveWeb"><b>jfs111/WordWeaveWeb</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/mansasidibe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mansasidibe/laravel-codebar-codeqr"><b>mansasidibe/laravel-codebar-codeqr</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/moasko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moasko/calculatrice"><b>moasko/calculatrice</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/mooosmad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mooosmad/Nictusfoodly"><b>mooosmad/Nictusfoodly</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/mvnuel9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvnuel9/lucky-scripts"><b>mvnuel9/lucky-scripts</b></a><br><sub>Scripts de configuration et d&#39;installation d&#39;un environnement dev</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/new-devto-project-management.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/new-devto-project-management/project_management"><b>new-devto-project-management/project&#95;management</b></a><br><sub>How to create a software assistant project management .</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **152** | 24 Nov 2026 | <a href="../../data/contributors/PH.json">JSON</a> |
+| 🟡 Provisional | **152** | 26 Nov 2026 | <a href="../../data/contributors/PH.json">JSON</a> |
 
 </div>
 
@@ -133,7 +133,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/warengonzaga"><img src="https://avatars.githubusercontent.com/u/15052701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/warengonzaga"><b>Waren Gonzaga</b></a><br><sub>&#64;warengonzaga · 1,348 followers</sub></td>
+<td><a href="https://github.com/warengonzaga"><img src="https://avatars.githubusercontent.com/u/15052701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/warengonzaga"><b>Waren Gonzaga</b></a><br><sub>&#64;warengonzaga · 1,350 followers</sub></td>
 <td align="right"><b>3,777</b></td>
 <td align="right">2,712</td>
 <td align="right">711</td>
@@ -448,21 +448,21 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/uncomfyhalomacro"><img src="https://avatars.githubusercontent.com/u/66054069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uncomfyhalomacro"><b>Soc Virnyl S. Estela</b></a><br><sub>&#64;uncomfyhalomacro · 230 followers</sub></td>
+<td align="right"><b>746</b></td>
+<td align="right">697</td>
+<td align="right">22</td>
+<td align="right">2</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/cliffamadeus"><img src="https://avatars.githubusercontent.com/u/16995636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cliffamadeus"><b>Cliff Amadeus F. Evangelio</b></a><br><sub>&#64;cliffamadeus · 139 followers</sub></td>
 <td align="right"><b>743</b></td>
 <td align="right">507</td>
 <td align="right">120</td>
 <td align="right">1</td>
 <td align="right">83</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/uncomfyhalomacro"><img src="https://avatars.githubusercontent.com/u/66054069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uncomfyhalomacro"><b>Soc Virnyl S. Estela</b></a><br><sub>&#64;uncomfyhalomacro · 230 followers</sub></td>
-<td align="right"><b>706</b></td>
-<td align="right">660</td>
-<td align="right">21</td>
-<td align="right">2</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -566,9 +566,9 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/zakame"><img src="https://avatars.githubusercontent.com/u/110625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakame"><b>Zak B. Elep</b></a><br><sub>&#64;zakame · 307 followers</sub></td>
-<td align="right"><b>458</b></td>
-<td align="right">333</td>
-<td align="right">102</td>
+<td align="right"><b>452</b></td>
+<td align="right">330</td>
+<td align="right">99</td>
 <td align="right">4</td>
 <td align="right">13</td>
 </tr>
@@ -772,7 +772,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/angelofallars"><img src="https://avatars.githubusercontent.com/u/39676098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelofallars"><b>angelo</b></a><br><sub>&#64;angelofallars · 290 followers</sub></td>
+<td><a href="https://github.com/angelofallars"><img src="https://avatars.githubusercontent.com/u/39676098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelofallars"><b>angelo</b></a><br><sub>&#64;angelofallars · 288 followers</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">109</td>
 <td align="right">35</td>
@@ -917,8 +917,8 @@
 <tr>
 <td align="right">100</td>
 <td><a href="https://github.com/stormwild"><img src="https://avatars.githubusercontent.com/u/657249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stormwild"><b>Alexander R Torrijos</b></a><br><sub>&#64;stormwild · 224 followers</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">11</td>
+<td align="right"><b>86</b></td>
+<td align="right">5</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -1398,7 +1398,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 1,008 discovered developers (849 awaiting measurement).
+- **Measured:** 159 of 1,011 discovered developers (852 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 210 in round 1.

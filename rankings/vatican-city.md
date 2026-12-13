@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **58** | 12 Dec 2026 | <a href="../data/VA.json">JSON</a> |
 
-> **Not yet re-verified.** 45 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 35 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -95,56 +95,56 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/Difficulty-Immersion-Quality.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality"><b>Difficulty-Immersion-Quality/Difficulty-Immersion-Quality</b></a></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/Cosmic-Stars-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cosmic-Stars-Team/rebound-rs"><b>Cosmic-Stars-Team/rebound-rs</b></a><br><sub>A wrapper of rebound.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/PadrePioUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PadrePioUI/android_packages_apps_HolyBiblePrebuilt"><b>PadrePioUI/android&#95;packages&#95;apps&#95;HolyBiblePrebuilt</b></a><br><sub>The Holy Bible (with audio!)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/stanlin21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stanlin21/8b8tSMP"><b>stanlin21/8b8tSMP</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/B00Mjack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B00Mjack/PyVanguard"><b>B00Mjack/PyVanguard</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">15</td>
-<td><img src="https://github.com/Difficulty-Immersion-Quality.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality"><b>Difficulty-Immersion-Quality/Difficulty-Immersion-Quality</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">16</td>
-<td><img src="https://github.com/dru91ce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dru91ce/EmailClient"><b>dru91ce/EmailClient</b></a></td>
+<td><img src="https://github.com/dru91ce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dru91ce/EmailClient"><b>dru91ce/EmailClient</b></a><br><sub>Name isn&#39;t final</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/EddCova11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EddCova11/Solidity-Ideas"><b>EddCova11/Solidity-Ideas</b></a></td>
+<td><img src="https://github.com/EddCova11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EddCova11/Solidity-Ideas"><b>EddCova11/Solidity-Ideas</b></a><br><sub>Simple ideas in solidity</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/facilitative.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facilitative/github-label-presets"><b>facilitative/github-label-presets</b></a> <sub>archived</sub></td>
+<td><img src="https://github.com/facilitative.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facilitative/github-label-presets"><b>facilitative/github-label-presets</b></a> <sub>archived</sub><br><sub>Preset labels curated for: https://github.com/Financial-Times/github-label-sync</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -158,7 +158,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/gadhra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gadhra/php-barebones"><b>gadhra/php-barebones</b></a></td>
+<td><img src="https://github.com/gadhra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gadhra/php-barebones"><b>gadhra/php-barebones</b></a><br><sub>barebones website using Flight, mvp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
@@ -172,14 +172,14 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/MVerseZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MVerseZ/cerera"><b>MVerseZ/cerera</b></a></td>
+<td><img src="https://github.com/MVerseZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MVerseZ/cerera"><b>MVerseZ/cerera</b></a><br><sub>cerera network</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/tuviella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuviella/tuviella-contract"><b>tuviella/tuviella-contract</b></a></td>
+<td><img src="https://github.com/tuviella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuviella/tuviella-contract"><b>tuviella/tuviella-contract</b></a><br><sub>Tuviella solidity contracts</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -438,7 +438,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 58 attributed candidates are tracked.
-- 45 entries were carried over from the previous dataset and are pending revalidation.
+- 35 entries were carried over from the previous dataset and are pending revalidation.
 - 74 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 10 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

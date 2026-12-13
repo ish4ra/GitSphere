@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **133** | 24 Nov 2026 | <a href="../../data/contributors/UA.json">JSON</a> |
+| 🟡 Provisional | **133** | 26 Nov 2026 | <a href="../../data/contributors/UA.json">JSON</a> |
 
 </div>
 
@@ -142,7 +142,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/NaikSoftware"><img src="https://avatars.githubusercontent.com/u/4218994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NaikSoftware"><b>Nickolay Savchenko</b></a><br><sub>&#64;NaikSoftware · 87 followers</sub></td>
+<td><a href="https://github.com/NaikSoftware"><img src="https://avatars.githubusercontent.com/u/4218994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NaikSoftware"><b>Nickolay Savchenko</b></a><br><sub>&#64;NaikSoftware · 88 followers</sub></td>
 <td align="right"><b>2,200</b></td>
 <td align="right">1,920</td>
 <td align="right">251</td>
@@ -412,7 +412,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/n0madic"><img src="https://avatars.githubusercontent.com/u/800462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n0madic"><b>Nomadic</b></a><br><sub>&#64;n0madic · 102 followers</sub></td>
+<td><a href="https://github.com/n0madic"><img src="https://avatars.githubusercontent.com/u/800462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n0madic"><b>Nomadic</b></a><br><sub>&#64;n0madic · 103 followers</sub></td>
 <td align="right"><b>548</b></td>
 <td align="right">375</td>
 <td align="right">85</td>
@@ -439,15 +439,6 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/maksimKorzh"><img src="https://avatars.githubusercontent.com/u/34242153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksimKorzh"><b>Code Monkey King</b></a><br><sub>&#64;maksimKorzh · 377 followers</sub></td>
-<td align="right"><b>518</b></td>
-<td align="right">493</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/eugenepyvovarov"><img src="https://avatars.githubusercontent.com/u/39050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eugenepyvovarov"><b>Eugene Pyvovarov</b></a><br><sub>&#64;eugenepyvovarov · 59 followers</sub></td>
 <td align="right"><b>505</b></td>
 <td align="right">461</td>
@@ -456,13 +447,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Demivan"><img src="https://avatars.githubusercontent.com/u/2339406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Demivan"><b>Ivan Demchuk</b></a><br><sub>&#64;Demivan · 104 followers</sub></td>
 <td align="right"><b>498</b></td>
 <td align="right">336</td>
 <td align="right">97</td>
 <td align="right">0</td>
 <td align="right">41</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/maksimKorzh"><img src="https://avatars.githubusercontent.com/u/34242153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksimKorzh"><b>Code Monkey King</b></a><br><sub>&#64;maksimKorzh · 381 followers</sub></td>
+<td align="right"><b>493</b></td>
+<td align="right">467</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -745,15 +745,6 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/bocharsky-bw"><img src="https://avatars.githubusercontent.com/u/3317635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bocharsky-bw"><b>Victor Bocharsky</b></a><br><sub>&#64;bocharsky-bw · 318 followers</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">76</td>
-<td align="right">33</td>
-<td align="right">73</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/pelya"><img src="https://avatars.githubusercontent.com/u/155328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pelya"><b>Sergii Pylypenko</b></a><br><sub>&#64;pelya · 467 followers</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">136</td>
@@ -762,13 +753,22 @@
 <td align="right">2</td>
 </tr>
 <tr>
+<td align="right">82</td>
+<td><a href="https://github.com/bocharsky-bw"><img src="https://avatars.githubusercontent.com/u/3317635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bocharsky-bw"><b>Victor Bocharsky</b></a><br><sub>&#64;bocharsky-bw · 319 followers</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">68</td>
+<td align="right">23</td>
+<td align="right">65</td>
+<td align="right">2</td>
+</tr>
+<tr>
 <td align="right">83</td>
 <td><a href="https://github.com/mervick"><img src="https://avatars.githubusercontent.com/u/2429298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mervick"><b>Andrey Izman</b></a><br><sub>&#64;mervick · 613 followers</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">148</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -1227,7 +1227,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 146 of 1,353 discovered developers (1,207 awaiting measurement).
+- **Measured:** 146 of 1,369 discovered developers (1,223 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 2.

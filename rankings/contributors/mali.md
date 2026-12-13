@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **126** | 24 Nov 2026 | <a href="../../data/contributors/ML.json">JSON</a> |
+| 🟡 Provisional | **126** | 26 Nov 2026 | <a href="../../data/contributors/ML.json">JSON</a> |
 
 </div>
 
@@ -43,21 +43,21 @@
 </tr>
 <tr>
 <td align="right">3</td>
+<td><a href="https://github.com/sudoping01"><img src="https://avatars.githubusercontent.com/u/84201601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudoping01"><b>sed</b></a><br><sub>&#64;sudoping01 · 41 followers</sub></td>
+<td align="right"><b>1,303</b></td>
+<td align="right">1,158</td>
+<td align="right">72</td>
+<td align="right">14</td>
+<td align="right">27</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/rgaudin"><img src="https://avatars.githubusercontent.com/u/57929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rgaudin"><b>rgaudin</b></a><br><sub>&#64;rgaudin · 132 followers</sub></td>
 <td align="right"><b>1,197</b></td>
 <td align="right">821</td>
 <td align="right">25</td>
 <td align="right">85</td>
 <td align="right">264</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/sudoping01"><img src="https://avatars.githubusercontent.com/u/84201601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudoping01"><b>sed</b></a><br><sub>&#64;sudoping01 · 41 followers</sub></td>
-<td align="right"><b>1,107</b></td>
-<td align="right">965</td>
-<td align="right">71</td>
-<td align="right">13</td>
-<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -143,8 +143,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/SekouSallah"><img src="https://avatars.githubusercontent.com/u/125995875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SekouSallah"><b>Sékou Sow</b></a><br><sub>&#64;SekouSallah · 7 followers</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">151</td>
+<td align="right"><b>214</b></td>
+<td align="right">156</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -943,15 +943,6 @@
 </tr>
 <tr>
 <td align="right">103</td>
-<td><a href="https://github.com/diackbuaer"><img src="https://avatars.githubusercontent.com/u/66320391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diackbuaer"><b>DIAKARIDIA KANTE</b></a><br><sub>&#64;diackbuaer · 2 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">104</td>
 <td><a href="https://github.com/ddicko"><img src="https://avatars.githubusercontent.com/u/27320352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ddicko"><b>Ibrahim Bilaly Dicko</b></a><br><sub>&#64;ddicko · 3 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
@@ -960,10 +951,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">105</td>
+<td align="right">104</td>
 <td><a href="https://github.com/fombasouleymane"><img src="https://avatars.githubusercontent.com/u/158289500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fombasouleymane"><b>Souleymane Fomba</b></a><br><sub>&#64;fombasouleymane · 2 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">105</td>
+<td><a href="https://github.com/diackbuaer"><img src="https://avatars.githubusercontent.com/u/66320391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diackbuaer"><b>DIAKARIDIA KANTE</b></a><br><sub>&#64;diackbuaer · 2 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1164,10 +1164,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 742 discovered developers (578 awaiting measurement).
+- **Measured:** 164 of 746 discovered developers (582 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 12 of 80 in round 1.
+- **Location discovery:** term 15 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

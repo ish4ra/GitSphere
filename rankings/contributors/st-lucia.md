@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **66** | 24 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
+| 🟡 Provisional | **66** | 26 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
 
 </div>
 
@@ -70,6 +70,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/wilsonwolf"><img src="https://avatars.githubusercontent.com/u/9029443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilsonwolf"><b>wilsonwolf</b></a><br><sub>&#64;wilsonwolf · 5 followers</sub></td>
+<td align="right"><b>667</b></td>
+<td align="right">650</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/k-alphonse"><img src="https://avatars.githubusercontent.com/u/236825907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k-alphonse"><b>Kaitlyn Alphonse</b></a><br><sub>&#64;k-alphonse · 1 followers</sub></td>
 <td align="right"><b>456</b></td>
 <td align="right">173</td>
@@ -78,7 +87,7 @@
 <td align="right">111</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/n0dal"><img src="https://avatars.githubusercontent.com/u/81403084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n0dal"><b>H</b></a><br><sub>&#64;n0dal · 3 followers</sub></td>
 <td align="right"><b>352</b></td>
 <td align="right">345</td>
@@ -87,7 +96,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/Mac-Nishiura"><img src="https://avatars.githubusercontent.com/u/136400151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mac-Nishiura"><b>Mac-Nishiura</b></a><br><sub>&#64;Mac-Nishiura · 0 followers</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">212</td>
@@ -96,7 +105,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/cmbengue-ec-intl"><img src="https://avatars.githubusercontent.com/u/97647866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmbengue-ec-intl"><b>Cheikh Mbengue</b></a><br><sub>&#64;cmbengue-ec-intl · 13 followers</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">33</td>
@@ -105,7 +114,7 @@
 <td align="right">26</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/dortizbarrientos"><img src="https://avatars.githubusercontent.com/u/12888901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dortizbarrientos"><b>Daniel Ortiz-Barrientos</b></a><br><sub>&#64;dortizbarrientos · 2 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">132</td>
@@ -114,7 +123,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/fontius"><img src="https://avatars.githubusercontent.com/u/19306760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fontius"><b>fontius</b></a><br><sub>&#64;fontius · 2 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">79</td>
@@ -123,7 +132,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/Ojasva77"><img src="https://avatars.githubusercontent.com/u/205378595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ojasva77"><b>Ojasva Pandey</b></a><br><sub>&#64;Ojasva77 · 0 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">111</td>
@@ -132,21 +141,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/johnsBeharry"><img src="https://avatars.githubusercontent.com/u/183140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsBeharry"><b>Johns Beharry</b></a><br><sub>&#64;johnsBeharry · 142 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">53</td>
 <td align="right">9</td>
 <td align="right">4</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/wilsonwolf"><img src="https://avatars.githubusercontent.com/u/9029443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilsonwolf"><b>wilsonwolf</b></a><br><sub>&#64;wilsonwolf · 5 followers</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">43</td>
-<td align="right">2</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -627,7 +627,7 @@
 - **Measured:** 155 of 206 discovered developers (51 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 21 of 30 in round 1.
+- **Location discovery:** term 24 of 30 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

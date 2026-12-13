@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **111** | 24 Nov 2026 | <a href="../../data/contributors/KG.json">JSON</a> |
+| 🟡 Provisional | **111** | 26 Nov 2026 | <a href="../../data/contributors/KG.json">JSON</a> |
 
 </div>
 
@@ -223,6 +223,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/songhee24"><img src="https://avatars.githubusercontent.com/u/44497623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/songhee24"><b>Azamat</b></a><br><sub>&#64;songhee24 · 135 followers</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">156</td>
+<td align="right">14</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/s0b0lev"><img src="https://avatars.githubusercontent.com/u/2613381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s0b0lev"><b>Aleksandr Sobolev</b></a><br><sub>&#64;s0b0lev · 87 followers</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">192</td>
@@ -231,7 +240,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/eszdman"><img src="https://avatars.githubusercontent.com/u/45270494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eszdman"><b>eszdman</b></a><br><sub>&#64;eszdman · 103 followers</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">197</td>
@@ -240,7 +249,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/edzen12"><img src="https://avatars.githubusercontent.com/u/45586276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edzen12"><b>EDZEN OICHIEV</b></a><br><sub>&#64;edzen12 · 63 followers</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">174</td>
@@ -249,7 +258,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/alvina1104"><img src="https://avatars.githubusercontent.com/u/237740777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvina1104"><b>Алвина Токтосунова</b></a><br><sub>&#64;alvina1104 · 4 followers</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">133</td>
@@ -258,7 +267,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/soffokl"><img src="https://avatars.githubusercontent.com/u/8612618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soffokl"><b>Dmitry Shihovtsev</b></a><br><sub>&#64;soffokl · 49 followers</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">118</td>
@@ -267,7 +276,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Dasakami"><img src="https://avatars.githubusercontent.com/u/185661299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dasakami"><b>Dan</b></a><br><sub>&#64;Dasakami · 4 followers</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">110</td>
@@ -276,20 +285,11 @@
 <td align="right">16</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/kalybekovanurai"><img src="https://avatars.githubusercontent.com/u/228897886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalybekovanurai"><b>Nurai</b></a><br><sub>&#64;kalybekovanurai · 3 followers</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">115</td>
 <td align="right">30</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/songhee24"><img src="https://avatars.githubusercontent.com/u/44497623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/songhee24"><b>Azamat</b></a><br><sub>&#64;songhee24 · 135 followers</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">89</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1029,7 +1029,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 168 of 584 discovered developers (416 awaiting measurement).
+- **Measured:** 168 of 796 discovered developers (628 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 89 in round 1.

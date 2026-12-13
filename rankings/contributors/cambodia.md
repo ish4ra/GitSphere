@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **144** | 24 Nov 2026 | <a href="../../data/contributors/KH.json">JSON</a> |
+| 🟡 Provisional | **144** | 26 Nov 2026 | <a href="../../data/contributors/KH.json">JSON</a> |
 
 </div>
 
@@ -152,9 +152,9 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/PisethMao"><img src="https://avatars.githubusercontent.com/u/126128991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PisethMao"><b>PisethMao</b></a><br><sub>&#64;PisethMao · 236 followers</sub></td>
-<td align="right"><b>755</b></td>
-<td align="right">619</td>
-<td align="right">76</td>
+<td align="right"><b>693</b></td>
+<td align="right">595</td>
+<td align="right">36</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -178,15 +178,6 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/theachoem"><img src="https://avatars.githubusercontent.com/u/29684683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theachoem"><b>Thea Choem</b></a><br><sub>&#64;theachoem · 144 followers</sub></td>
-<td align="right"><b>657</b></td>
-<td align="right">448</td>
-<td align="right">167</td>
-<td align="right">3</td>
-<td align="right">34</td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/viirak"><img src="https://avatars.githubusercontent.com/u/14965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viirak"><b>Virak</b></a><br><sub>&#64;viirak · 53 followers</sub></td>
 <td align="right"><b>624</b></td>
 <td align="right">599</td>
@@ -195,13 +186,22 @@
 <td align="right">17</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/seanghay"><img src="https://avatars.githubusercontent.com/u/15277233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seanghay"><b>Seanghay Yath</b></a><br><sub>&#64;seanghay · 411 followers</sub></td>
 <td align="right"><b>575</b></td>
 <td align="right">534</td>
 <td align="right">14</td>
 <td align="right">7</td>
 <td align="right">3</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/theachoem"><img src="https://avatars.githubusercontent.com/u/29684683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theachoem"><b>Thea Choem</b></a><br><sub>&#64;theachoem · 144 followers</sub></td>
+<td align="right"><b>549</b></td>
+<td align="right">347</td>
+<td align="right">159</td>
+<td align="right">4</td>
+<td align="right">34</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -907,7 +907,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/tfd-ed"><img src="https://avatars.githubusercontent.com/u/88570637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfd-ed"><b>tfd-ed</b></a><br><sub>&#64;tfd-ed · 227 followers</sub></td>
+<td><a href="https://github.com/tfd-ed"><img src="https://avatars.githubusercontent.com/u/88570637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfd-ed"><b>tfd-ed</b></a><br><sub>&#64;tfd-ed · 226 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">25</td>
 <td align="right">1</td>
@@ -1105,15 +1105,6 @@
 </tr>
 <tr>
 <td align="right">121</td>
-<td><a href="https://github.com/JessicaaSun"><img src="https://avatars.githubusercontent.com/u/111196908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JessicaaSun"><b>Jessica Sun</b></a><br><sub>&#64;JessicaaSun · 214 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">122</td>
 <td><a href="https://github.com/NyLyhuo"><img src="https://avatars.githubusercontent.com/u/92215591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NyLyhuo"><b>Lyhour Ny</b></a><br><sub>&#64;NyLyhuo · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -1122,10 +1113,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">123</td>
+<td align="right">122</td>
 <td><a href="https://github.com/TaiNgonheng"><img src="https://avatars.githubusercontent.com/u/141310795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaiNgonheng"><b>Marine</b></a><br><sub>&#64;TaiNgonheng · 113 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">123</td>
+<td><a href="https://github.com/JessicaaSun"><img src="https://avatars.githubusercontent.com/u/111196908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JessicaaSun"><b>Jessica Sun</b></a><br><sub>&#64;JessicaaSun · 214 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1303,7 +1303,7 @@
 </tr>
 <tr>
 <td align="right">143</td>
-<td><a href="https://github.com/nouenthary"><img src="https://avatars.githubusercontent.com/u/54056498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nouenthary"><b>Nouen Thary</b></a><br><sub>&#64;nouenthary · 231 followers</sub></td>
+<td><a href="https://github.com/nouenthary"><img src="https://avatars.githubusercontent.com/u/54056498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nouenthary"><b>Nouen Thary</b></a><br><sub>&#64;nouenthary · 239 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

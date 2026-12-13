@@ -108,8 +108,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/raycastly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raycastly/texture-ripper"><b>raycastly/texture-ripper</b></a><br><sub>Extract and flatten textures from perspective images.</sub></td>
-<td align="right"><b>328</b></td>
-<td align="right">19</td>
+<td align="right"><b>330</b></td>
+<td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -177,7 +177,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/goshi-goruma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goshi-goruma/charybdis"><b>goshi-goruma/charybdis</b></a><br><sub>Rust ORM for ScyllaDB and Apache Cassandra</sub></td>
+<td><img src="https://github.com/GoranBrkuljan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoranBrkuljan/charybdis"><b>GoranBrkuljan/charybdis</b></a><br><sub>Rust ORM for ScyllaDB and Apache Cassandra</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">13</td>
 <td>Rust</td>
@@ -730,7 +730,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 20 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

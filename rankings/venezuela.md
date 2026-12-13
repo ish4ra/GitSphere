@@ -59,15 +59,15 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/marsidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marsidev/react-turnstile"><b>marsidev/react-turnstile</b></a><br><sub>Cloudflare Turnstile integration for React.</sub></td>
-<td align="right"><b>878</b></td>
+<td align="right"><b>879</b></td>
 <td align="right">49</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/maxsteeel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxsteeel/nomount"><b>maxsteeel/nomount</b></a><br><sub>NoMount is a VFS (Virtual File System) path redirection framework for Android kernels.</sub></td>
-<td align="right"><b>822</b></td>
-<td align="right">105</td>
+<td align="right"><b>832</b></td>
+<td align="right">104</td>
 <td>C</td>
 </tr>
 <tr>
@@ -541,185 +541,185 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/newmanls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newmanls/dotfiles"><b>newmanls/dotfiles</b></a><br><sub>My personal dotfiles for linux</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">2</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/night-owl-sublime-scheme"><b>VonHeikemen/night-owl-sublime-scheme</b></a><br><sub>A Sublime Text color scheme based on Sarah Drasner&#39;s Night Owl VSCode theme</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/jsantanders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsantanders/modular-monolith-nestjs"><b>jsantanders/modular-monolith-nestjs</b></a><br><sub>A Modular Monolith application with Domain-Driven Design approach. Using NestJS as a backend framework.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">6</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/argenisosorio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/argenisosorio/GuiasLenguajes"><b>argenisosorio/GuiasLenguajes</b></a><br><sub>Guías y Códigos de C, C++, HTML, PHP, Python, Ruby, Django, JavaScript, Jquery, MySQL, PostgreSQL, Nginx, Apache, Larav…</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">15</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
+<td><img src="https://github.com/newmanls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newmanls/mintab"><b>newmanls/mintab</b></a><br><sub>A minimal, elegant, easy to configure startpage</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">41</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/JellyBitz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JellyBitz/vSRO-ServerAddon"><b>JellyBitz/vSRO-ServerAddon</b></a> <sub>archived</sub><br><sub>Customize Silkroad Online server files (v1.188) through DLL injection.</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">36</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/danielzespitia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danielzespitia/curso_programacion_basica"><b>danielzespitia/curso&#95;programacion&#95;basica</b></a><br><sub>Bienvenido/a al repositorio del Curso de Programación. Aquí encontrarás todos los materiales, ejemplos, ejercicios y re…</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">18</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/EdinsonRequena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdinsonRequena/computer-sicence-topics"><b>EdinsonRequena/computer-sicence-topics</b></a><br><sub>Este repositorio esta basado principalmente en el contenido de mis dos carreras universitarias y en las carreras de mac…</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">12</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/mreduar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mreduar/laravel-phpcs"><b>mreduar/laravel-phpcs</b></a><br><sub>PHP Codesniffer ruleset to follow Laravel&#39;s coding style</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
+<td><img src="https://github.com/maxsteeel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxsteeel/NeoZygisk-fork"><b>maxsteeel/NeoZygisk-fork</b></a> <sub>archived</sub><br><sub>A experimental fork of NeoZygisk.</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">2</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/Juanperias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Juanperias/motion"><b>Juanperias/motion</b></a><br><sub>Motion is a bare metal physics engine</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/diangogav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diangogav/EDOpro-server-ts"><b>diangogav/EDOpro-server-ts</b></a><br><sub>Welcome to Evolution Server, a versatile platform for creating Yu-Gi-Oh! matches, fully compatible with EDOPro, Koishi,…</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/sinfallas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sinfallas/opendevin-docker"><b>sinfallas/opendevin-docker</b></a><br><sub>Run OpenDevin inside Docker</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">10</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/samuelmarina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samuelmarina/useless-calculator"><b>samuelmarina/useless-calculator</b></a><br><sub>A calculator that doesn&#39;t work 66% of the time</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/lazy-template"><b>VonHeikemen/lazy-template</b></a><br><sub>An example of how you can use lazy.nvim to split your configuration in modules.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/ts-enable.nvim"><b>VonHeikemen/ts-enable.nvim</b></a><br><sub>An easy way to enable treesitter based features</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/libredesarrollo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libredesarrollo/android"><b>libredesarrollo/android</b></a></td>
 <td align="right"><b>28</b></td>
 <td align="right">108</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/angel-rey-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angel-rey-dev/Cryptocurrency-landing-page"><b>angel-rey-dev/Cryptocurrency-landing-page</b></a><br><sub>Landing page concept for Cryptocurrency company</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">19</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/xiul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiul/ejemplos-clases-compiladores-e-interpretes"><b>xiul/ejemplos-clases-compiladores-e-interpretes</b></a><br><sub>Ejemplos clases compiladores e interpretes de la UNET</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">28</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/LuisAlejandro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuisAlejandro/movie-box"><b>LuisAlejandro/movie-box</b></a><br><sub>📺 Get your last watched movies and shows (+more) report from trakt.tv in a GitHub Gist.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/dennysjmarquez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dennysjmarquez/awesome-javascript-libraries"><b>dennysjmarquez/awesome-javascript-libraries</b></a><br><sub>A curated list of awesome JavaScript frameworks, libraries and software.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/little-wonder"><b>VonHeikemen/little-wonder</b></a><br><sub>A collection of extensible color schemes with minimal amount of highlighting for Neovim.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/omarcresp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarcresp/cursor-flake"><b>omarcresp/cursor-flake</b></a><br><sub>Nix flake for Cursor - The AI Code editor</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">8</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/sodomon2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sodomon2/moonterm"><b>sodomon2/moonterm</b></a><br><sub>A minimalist and customizable terminal in lua</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/nvim-lsp-sans-plugins"><b>VonHeikemen/nvim-lsp-sans-plugins</b></a><br><sub>Half decent (example) neovim configuration showing how to setup the builtin lsp client without plugins</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/josealvaradoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josealvaradoo/flutter-todolist"><b>josealvaradoo/flutter-todolist</b></a><br><sub>To Do List built on Flutter</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">8</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/map0logo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/map0logo/intro_python_viz"><b>map0logo/intro&#95;python&#95;viz</b></a><br><sub>Introduction to Python Visualization</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">6</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/TheElegantCoding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheElegantCoding/astro-template-webpage"><b>TheElegantCoding/astro-template-webpage</b></a><br><sub>📦️ This repository that contains an Astro template ready for any website you can imagine. Offering pre-built modules a…</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">4</td>
-<td>SCSS</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/carabalapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carabalapp/carabalapp"><b>carabalapp/carabalapp</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -729,8 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 23 stars; 150 attributed candidates are tracked.
+- 145 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

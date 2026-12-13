@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **35** | 13 Dec 2026 | <a href="../data/VC.json">JSON</a> |
 
-> **Not yet re-verified.** 27 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 23 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -81,14 +81,14 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/azeldaniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azeldaniel/automarker"><b>azeldaniel/automarker</b></a></td>
+<td><img src="https://github.com/azeldaniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azeldaniel/automarker"><b>azeldaniel/automarker</b></a><br><sub>Java automarker for OOP</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/GoPeanutGames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoPeanutGames/sol-bot"><b>GoPeanutGames/sol-bot</b></a></td>
+<td><img src="https://github.com/GoPeanutGames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoPeanutGames/sol-bot"><b>GoPeanutGames/sol-bot</b></a><br><sub>Solana meme token buying bot</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -277,7 +277,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 35 attributed candidates are tracked.
-- 27 entries were carried over from the previous dataset and are pending revalidation.
+- 23 entries were carried over from the previous dataset and are pending revalidation.
 - 41 multi-repository owners are queued for expansion.
 - **Location discovery:** term 23 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

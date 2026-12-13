@@ -569,156 +569,156 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/azawawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azawawi/SwiftyZeroMQ"><b>azawawi/SwiftyZeroMQ</b></a><br><sub>ZeroMQ Swift Bindings for iOS, macOS, tvOS and watchOS</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">43</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><img src="https://github.com/malkouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malkouz/youtube-ios-player-helper-swift"><b>malkouz/youtube-ios-player-helper-swift</b></a><br><sub>A full swift implementation of https://github.com/youtube/youtube-ios-player-helper. Helper library for iOS developers…</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">22</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/msfasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msfasha/Arabic-Deep-Learning-OCR"><b>msfasha/Arabic-Deep-Learning-OCR</b></a></td>
+<td align="right"><b>66</b></td>
+<td align="right">17</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/AngularJSTwoFactorAuthentication"><b>tjoudeh/AngularJSTwoFactorAuthentication</b></a><br><sub>Tutorial shows how to enable Two Factor Authentication using AngularJS, ASP.NET Web API, and Google Authenticator</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">24</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/orpc-shield"><b>omar-dulaimi/orpc-shield</b></a><br><sub>🛡 An oRPC tool to ease the creation of permission layer</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/Natshah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Natshah/bootstrap-print"><b>Natshah/bootstrap-print</b></a><br><sub>To manage print media for Twitter Bootstrap v3.</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">23</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">85</td>
+<td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-yup-generator"><b>omar-dulaimi/prisma-yup-generator</b></a><br><sub>Prisma 2+ generator to emit Yup schemas from your Prisma schema</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">3</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/IbraheemTuffaha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IbraheemTuffaha/python-fastapi-template"><b>IbraheemTuffaha/python-fastapi-template</b></a><br><sub>A template for a Python FastAPI service with uv &amp; Devcontainer</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">87</td>
 <td><img src="https://github.com/mohaidr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohaidr/lps-tool"><b>mohaidr/lps-tool</b></a><br><sub>Load Performance Stress Testing Tool</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">88</td>
+<td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-trpc-shield-generator"><b>omar-dulaimi/prisma-trpc-shield-generator</b></a><br><sub>Prisma +2 generator to emit a tRPC shield from your Prisma schema</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/TasksTracker.ContainerApps"><b>tjoudeh/TasksTracker.ContainerApps</b></a><br><sub>Sample repository to cover Azure Container Apps and Dapr Integration. Detailed tutorial can be found on the link below</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">25</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/muayyad-alsadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muayyad-alsadi/containerized-xorg-spice"><b>muayyad-alsadi/containerized-xorg-spice</b></a><br><sub>containerized remote xorg using spice, can be accessed using included html5 client</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">8</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">91</td>
 <td><img src="https://github.com/zAbuQasem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zAbuQasem/MyNotes"><b>zAbuQasem/MyNotes</b></a><br><sub>My notes from courses,books ..etc</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">92</td>
 <td><img src="https://github.com/MohammadShehadeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohammadShehadeh/hirael"><b>MohammadShehadeh/hirael</b></a><br><sub>A collection of shadcn/ui components, blocks and page templates for building modern, fast and beautiful websites. Built…</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">93</td>
+<td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/json-to-prisma-schema-convertor"><b>omar-dulaimi/json-to-prisma-schema-convertor</b></a><br><sub>Converts a Json schema to a Prisma schema</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-joi-generator"><b>omar-dulaimi/prisma-joi-generator</b></a><br><sub>Prisma 2+ generator to emit Joi schemas from your Prisma schema</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/tatwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tatwan/Linear-Regression-Implementation-in-Python"><b>tatwan/Linear-Regression-Implementation-in-Python</b></a><br><sub>Machine Learning Course in Python</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">29</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">96</td>
 <td><img src="https://github.com/xdcode2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xdcode2/dashboard-ui-design"><b>xdcode2/dashboard-ui-design</b></a><br><sub>Build a Modern Dashboard UI Design</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">97</td>
+<td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/JumpStart-MVC6WebApi"><b>tjoudeh/JumpStart-MVC6WebApi</b></a><br><sub>Sample project for building RESTful API using ASP.NET 5 - MVC 6 Web API &amp; Entity Framework 7</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">32</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/afaneh92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afaneh92/USACanadaSamsungBootloaderUnlock"><b>afaneh92/USACanadaSamsungBootloaderUnlock</b></a><br><sub>USA/Canada - Samsung Bootloader Unlock</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/moayadnajd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moayadnajd/nativescript-filter-select"><b>moayadnajd/nativescript-filter-select</b></a><br><sub>A NativeScript plugin to provide an listview widget to select AND filter items</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">19</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/anasjaber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anasjaber/mongo-explorer"><b>anasjaber/mongo-explorer</b></a><br><sub>MongoDB database explorer and optimizer with AI-assisted analysis. Provides data insights and performance improvement s…</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/sinantaifour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sinantaifour/arabic-letter-connector"><b>sinantaifour/arabic-letter-connector</b></a><br><sub>A tool to replace generic disconnected Arabic letters with their connected counterparts, for the Ruby programming langu…</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">17</td>
-<td>Ruby</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/Eng-Mohamed-Elsayed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Mohamed-Elsayed/Course-Dart"><b>Eng-Mohamed-Elsayed/Course-Dart</b></a><br><sub>Learn Dart language from zero to hero 2023</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">4</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/nancyalaswad90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nancyalaswad90/Become-a-Digital-Marketing-Specialist"><b>nancyalaswad90/Become-a-Digital-Marketing-Specialist</b></a><br><sub>Use your analytical and tactical skills to help grow and develop new opportunities for businesses as a digital marketin…</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">2</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/ezzabuzaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ezzabuzaid/pwa-icon-generator"><b>ezzabuzaid/pwa-icon-generator</b></a><br><sub>A simple script to generate PWA icons and tags</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">15</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/MKAbuMattar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MKAbuMattar/archived-devicons-react"><b>MKAbuMattar/archived-devicons-react</b></a> <sub>archived</sub><br><sub>ARCHIVED — moved to MKAbuMattar/devicons-pack</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Ammarnassar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ammarnassar/laravel-maker"><b>Ammarnassar/laravel-maker</b></a><br><sub>A Laravel Development Package for Creating Enums, Traits, Services Classes and more .</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">2</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/nawras92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nawras92/the-complete-javascript-tutorial"><b>nawras92/the-complete-javascript-tutorial</b></a><br><sub>A simple and easy method to learn JavaScript concepts</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">25</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/abuaboud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abuaboud/jordan-cp"><b>abuaboud/jordan-cp</b></a><br><sub>This repository is dedicated to collect all the efforts and videos of jordan competitive programming community and make…</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">4</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/rabee2050.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rabee2050/esp32-kit"><b>rabee2050/esp32-kit</b></a></td>
-<td align="right"><b>22</b></td>
-<td align="right">7</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/eqbal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eqbal/crystal_coin"><b>eqbal/crystal&#95;coin</b></a><br><sub>Building blockchain from scratch using crystal for Toptal Blog (https://www.toptal.com/blockchain/crystal-programming-l…</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">2</td>
-<td>Crystal</td>
+<td><img src="https://github.com/Abdallah-Alwarawreh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdallah-Alwarawreh/HexiumOS"><b>Abdallah-Alwarawreh/HexiumOS</b></a><br><sub>Custom OS made from scratch</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">11</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/itshakemd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itshakemd/DocUp"><b>itshakemd/DocUp</b></a><br><sub>DocUp is a lightweight personal blog and knowledge base built with Next.js, React, and Notion.</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">1</td>
+<td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-orpc-generator"><b>omar-dulaimi/prisma-orpc-generator</b></a><br><sub>Prisma generator that creates fully-featured oRPC routers</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 </tbody>
@@ -729,8 +729,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 17 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 38 stars; 150 attributed candidates are tracked.
+- 143 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

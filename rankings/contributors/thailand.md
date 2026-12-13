@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **140** | 24 Nov 2026 | <a href="../../data/contributors/TH.json">JSON</a> |
+| 🟡 Provisional | **140** | 26 Nov 2026 | <a href="../../data/contributors/TH.json">JSON</a> |
 
 </div>
 
@@ -124,7 +124,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/chatman-media"><img src="https://avatars.githubusercontent.com/u/883279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chatman-media"><b>Alexander Kireyev</b></a><br><sub>&#64;chatman-media · 3,397 followers</sub></td>
+<td><a href="https://github.com/chatman-media"><img src="https://avatars.githubusercontent.com/u/883279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chatman-media"><b>Alexander Kireyev</b></a><br><sub>&#64;chatman-media · 3,406 followers</sub></td>
 <td align="right"><b>4,247</b></td>
 <td align="right">2,703</td>
 <td align="right">1,150</td>
@@ -197,9 +197,9 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/marttp"><img src="https://avatars.githubusercontent.com/u/34801905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marttp"><b>Thanaphoom Babparn</b></a><br><sub>&#64;marttp · 282 followers</sub></td>
-<td align="right"><b>2,394</b></td>
-<td align="right">2,181</td>
-<td align="right">174</td>
+<td align="right"><b>2,337</b></td>
+<td align="right">2,122</td>
+<td align="right">178</td>
 <td align="right">6</td>
 <td align="right">0</td>
 </tr>
@@ -341,11 +341,11 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/koson"><img src="https://avatars.githubusercontent.com/u/567256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koson"><b>Koson Trachu</b></a><br><sub>&#64;koson · 204 followers</sub></td>
-<td align="right"><b>1,211</b></td>
-<td align="right">649</td>
-<td align="right">13</td>
+<td align="right"><b>1,193</b></td>
+<td align="right">633</td>
+<td align="right">12</td>
 <td align="right">464</td>
-<td align="right">3</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -484,7 +484,7 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/Celesca"><img src="https://avatars.githubusercontent.com/u/121187906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Celesca"><b>Sawit Koseeyaumporn</b></a><br><sub>&#64;Celesca · 100 followers</sub></td>
+<td><a href="https://github.com/Celesca"><img src="https://avatars.githubusercontent.com/u/121187906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Celesca"><b>Sawit Koseeyaumporn</b></a><br><sub>&#64;Celesca · 102 followers</sub></td>
 <td align="right"><b>597</b></td>
 <td align="right">513</td>
 <td align="right">47</td>
@@ -665,11 +665,11 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/iamsamitdev"><img src="https://avatars.githubusercontent.com/u/10924924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamsamitdev"><b>Samit Koyom</b></a><br><sub>&#64;iamsamitdev · 246 followers</sub></td>
-<td align="right"><b>341</b></td>
-<td align="right">260</td>
+<td align="right"><b>334</b></td>
+<td align="right">241</td>
+<td align="right">10</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -880,7 +880,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/jukbot"><img src="https://avatars.githubusercontent.com/u/7373631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jukbot"><b>Juk - Chukkrit V.</b></a><br><sub>&#64;jukbot · 155 followers</sub></td>
+<td><a href="https://github.com/jukbot"><img src="https://avatars.githubusercontent.com/u/7373631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jukbot"><b>Juk - Chukkrit V.</b></a><br><sub>&#64;jukbot · 156 followers</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">152</td>
 <td align="right">3</td>
@@ -925,7 +925,7 @@
 </tr>
 <tr>
 <td align="right">101</td>
-<td><a href="https://github.com/thuraaungjune"><img src="https://avatars.githubusercontent.com/u/53138240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thuraaungjune"><b>June</b></a><br><sub>&#64;thuraaungjune · 101 followers</sub></td>
+<td><a href="https://github.com/thuraaungjune"><img src="https://avatars.githubusercontent.com/u/53138240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thuraaungjune"><b>June</b></a><br><sub>&#64;thuraaungjune · 102 followers</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">95</td>
 <td align="right">0</td>
@@ -1290,7 +1290,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 1,023 discovered developers (870 awaiting measurement).
+- **Measured:** 153 of 1,026 discovered developers (873 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

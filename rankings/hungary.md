@@ -331,31 +331,31 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/hisorange.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hisorange/browser-detect"><b>hisorange/browser-detect</b></a><br><sub>Browser Detection for Laravel by hisorange!</sub></td>
-<td align="right"><b>1,141</b></td>
-<td align="right">142</td>
-<td>PHP</td>
+<td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
+<td align="right"><b>1,143</b></td>
+<td align="right">154</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/hisorange.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hisorange/browser-detect"><b>hisorange/browser-detect</b></a><br><sub>Browser Detection for Laravel by hisorange!</sub></td>
+<td align="right"><b>1,141</b></td>
+<td align="right">141</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/fsbolero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fsbolero/Bolero"><b>fsbolero/Bolero</b></a><br><sub>Bolero brings Blazor to F# developers with an easy to use Model-View-Update architecture, HTML combinators, hot reloade…</sub></td>
 <td align="right"><b>1,139</b></td>
 <td align="right">58</td>
 <td>F#</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/finnhvman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finnhvman/matter"><b>finnhvman/matter</b></a><br><sub>Material Design Components in Pure CSS. Materializing HTML at just one class per component 🍰</sub></td>
 <td align="right"><b>1,135</b></td>
 <td align="right">80</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
-<td align="right"><b>1,126</b></td>
-<td align="right">154</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -388,7 +388,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/soyersoyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyersoyer/cameractrls"><b>soyersoyer/cameractrls</b></a><br><sub>Camera controls for Linux</sub></td>
-<td align="right"><b>968</b></td>
+<td align="right"><b>969</b></td>
 <td align="right">54</td>
 <td>Python</td>
 </tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 599 stars; 150 attributed candidates are tracked.
-- 130 multi-repository owners are queued for expansion.
+- 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

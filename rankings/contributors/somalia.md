@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **120** | 24 Nov 2026 | <a href="../../data/contributors/SO.json">JSON</a> |
+| 🟡 Provisional | **119** | 26 Nov 2026 | <a href="../../data/contributors/SO.json">JSON</a> |
 
 </div>
 
@@ -826,15 +826,6 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/munniomer"><img src="https://avatars.githubusercontent.com/u/42119461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munniomer"><b>Munira Omar</b></a><br><sub>&#64;munniomer · 242 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/imran-Hashi"><img src="https://avatars.githubusercontent.com/u/189599232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imran-Hashi"><b>Imran hashi abdullahi</b></a><br><sub>&#64;imran-Hashi · 10 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
@@ -843,7 +834,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/hanad124"><img src="https://avatars.githubusercontent.com/u/77287775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hanad124"><b>Hanad Mohamed Dahir</b></a><br><sub>&#64;hanad124 · 116 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
@@ -852,11 +843,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/MDahirAbdi"><img src="https://avatars.githubusercontent.com/u/157202248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MDahirAbdi"><b>Mohamud Dahir Abdi</b></a><br><sub>&#64;MDahirAbdi · 15 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/munniomer"><img src="https://avatars.githubusercontent.com/u/42119461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munniomer"><b>Munira Omar</b></a><br><sub>&#64;munniomer · 242 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1060,15 +1060,6 @@
 </tr>
 <tr>
 <td align="right">116</td>
-<td><a href="https://github.com/baaslaawe"><img src="https://avatars.githubusercontent.com/u/13794466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baaslaawe"><b>Abdalla Hassan Awale</b></a><br><sub>&#64;baaslaawe · 49 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">117</td>
 <td><a href="https://github.com/fahad-albasrawie"><img src="https://avatars.githubusercontent.com/u/95483010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fahad-albasrawie"><b>Fahad M. A. Albasrawie</b></a><br><sub>&#64;fahad-albasrawie · 17 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1077,7 +1068,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">118</td>
+<td align="right">117</td>
 <td><a href="https://github.com/ameinabdi"><img src="https://avatars.githubusercontent.com/u/31644919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameinabdi"><b>amein abdi</b></a><br><sub>&#64;ameinabdi · 14 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1086,7 +1077,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">119</td>
+<td align="right">118</td>
 <td><a href="https://github.com/HindaAbdullahi"><img src="https://avatars.githubusercontent.com/u/99586014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HindaAbdullahi"><b>Hinda-Abdullahi</b></a><br><sub>&#64;HindaAbdullahi · 10 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -1095,7 +1086,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">120</td>
+<td align="right">119</td>
 <td><a href="https://github.com/Hajiabdi213"><img src="https://avatars.githubusercontent.com/u/71955591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hajiabdi213"><b>Abdillahi Osman</b></a><br><sub>&#64;Hajiabdi213 · 6 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

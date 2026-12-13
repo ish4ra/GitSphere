@@ -396,13 +396,13 @@
 <td align="right">54</td>
 <td><img src="https://github.com/MarcosMeli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarcosMeli/FileHelpers"><b>MarcosMeli/FileHelpers</b></a><br><sub>The FileHelpers are a free and easy to use .NET library to read/write data from fixed length or delimited records in fi…</sub></td>
 <td align="right"><b>1,151</b></td>
-<td align="right">339</td>
+<td align="right">340</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/juancarlospaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juancarlospaco/faster-than-requests"><b>juancarlospaco/faster-than-requests</b></a><br><sub>Faster requests on Python 3</sub></td>
-<td align="right"><b>1,133</b></td>
+<td align="right"><b>1,132</b></td>
 <td align="right">87</td>
 <td>Nim</td>
 </tr>
@@ -416,8 +416,8 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/asternic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asternic/wuzapi"><b>asternic/wuzapi</b></a><br><sub>Simple RESTful API for WhatsApp in Golang (using the Whatsmeow multi device library)</sub></td>
-<td align="right"><b>1,079</b></td>
-<td align="right">506</td>
+<td align="right"><b>1,080</b></td>
+<td align="right">507</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -445,7 +445,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/lucperkins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucperkins/colossus"><b>lucperkins/colossus</b></a><br><sub>Colossus — An example microservice architecture for Kubernetes using Bazel, Go, Java, Docker, Kubernetes, Minikube, Gaz…</sub></td>
 <td align="right"><b>1,046</b></td>
-<td align="right">67</td>
+<td align="right">68</td>
 <td>Starlark</td>
 </tr>
 <tr>
@@ -458,21 +458,21 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/ronibandini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronibandini/reggaetonBeGone"><b>ronibandini/reggaetonBeGone</b></a><br><sub>Detects reggaeton genre with Machine Learning and sends packets to disable BT speakers (hopefully)</sub></td>
-<td align="right"><b>1,023</b></td>
+<td align="right"><b>1,024</b></td>
 <td align="right">121</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/soyHenry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyHenry/Python-Prep"><b>soyHenry/Python-Prep</b></a></td>
-<td align="right"><b>1,001</b></td>
-<td align="right">15,190</td>
+<td align="right"><b>1,006</b></td>
+<td align="right">15,191</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/fportantier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fportantier/habu"><b>fportantier/habu</b></a><br><sub>Hacking Toolkit</sub></td>
-<td align="right"><b>997</b></td>
+<td align="right"><b>998</b></td>
 <td align="right">162</td>
 <td>Python</td>
 </tr>
@@ -550,7 +550,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/lambdaclass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lambdaclass/ethrex"><b>lambdaclass/ethrex</b></a><br><sub>Minimalist, stable, modular, fast, and ZK native implementation of the Ethereum protocol in Rust. L1 and L2 execution c…</sub></td>
 <td align="right"><b>918</b></td>
-<td align="right">268</td>
+<td align="right">270</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -611,17 +611,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/lucasromerodb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucasromerodb/liquid-glass-effect-macos"><b>lucasromerodb/liquid-glass-effect-macos</b></a><br><sub>Demo here</sub></td>
+<td align="right"><b>833</b></td>
+<td align="right">55</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/chinoogawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinoogawa/instaBrute"><b>chinoogawa/instaBrute</b></a><br><sub>Instagram bruteforce exploit module</sub></td>
 <td align="right"><b>832</b></td>
 <td align="right">182</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/lucasromerodb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucasromerodb/liquid-glass-effect-macos"><b>lucasromerodb/liquid-glass-effect-macos</b></a><br><sub>Demo here</sub></td>
-<td align="right"><b>832</b></td>
-<td align="right">56</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -633,7 +633,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/enzonotario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzonotario/dolarapi.com"><b>enzonotario/dolarapi.com</b></a><br><sub>API desarrollada en EsJS para las diferentes cotizaciones de Dólar en Argentina, Chile, Venezuela, Uruguay, México, Bol…</sub></td>
-<td align="right"><b>776</b></td>
+<td align="right"><b>777</b></td>
 <td align="right">62</td>
 <td>JavaScript</td>
 </tr>
@@ -690,7 +690,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/lambdaclass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lambdaclass/lambdaworks"><b>lambdaclass/lambdaworks</b></a><br><sub>lambdaworks offers implementations for both SNARKs and STARKs provers, along with the flexibility to leverage their ind…</sub></td>
 <td align="right"><b>740</b></td>
-<td align="right">194</td>
+<td align="right">195</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 707 stars; 150 attributed candidates are tracked.
-- 125 multi-repository owners are queued for expansion.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

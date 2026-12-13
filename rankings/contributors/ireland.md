@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **162** | 24 Nov 2026 | <a href="../../data/contributors/IE.json">JSON</a> |
+| 🟡 Provisional | **162** | 26 Nov 2026 | <a href="../../data/contributors/IE.json">JSON</a> |
 
 </div>
 
@@ -80,11 +80,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/pjfanning"><img src="https://avatars.githubusercontent.com/u/11783444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjfanning"><b>PJ Fanning</b></a><br><sub>&#64;pjfanning · 235 followers</sub></td>
-<td align="right"><b>8,662</b></td>
+<td align="right"><b>9,632</b></td>
+<td align="right">2,712</td>
 <td align="right">2,632</td>
-<td align="right">2,477</td>
-<td align="right">3,162</td>
-<td align="right">332</td>
+<td align="right">3,888</td>
+<td align="right">344</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -664,21 +664,21 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/barak"><img src="https://avatars.githubusercontent.com/u/41826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barak"><b>Barak A. Pearlmutter</b></a><br><sub>&#64;barak · 258 followers</sub></td>
+<td align="right"><b>372</b></td>
+<td align="right">304</td>
+<td align="right">38</td>
+<td align="right">1</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/tsee"><img src="https://avatars.githubusercontent.com/u/87995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsee"><b>Steffen Müller</b></a><br><sub>&#64;tsee · 161 followers</sub></td>
 <td align="right"><b>364</b></td>
 <td align="right">357</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/barak"><img src="https://avatars.githubusercontent.com/u/41826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barak"><b>Barak A. Pearlmutter</b></a><br><sub>&#64;barak · 258 followers</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">290</td>
-<td align="right">35</td>
-<td align="right">1</td>
-<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -1348,15 +1348,6 @@
 </tr>
 <tr>
 <td align="right">148</td>
-<td><a href="https://github.com/No9"><img src="https://avatars.githubusercontent.com/u/130940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/No9"><b>Anton Whalley</b></a><br><sub>&#64;No9 · 208 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">7</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">149</td>
 <td><a href="https://github.com/godcrampy"><img src="https://avatars.githubusercontent.com/u/42311546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/godcrampy"><b>Sahil Bondre</b></a><br><sub>&#64;godcrampy · 264 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
@@ -1365,11 +1356,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">150</td>
+<td align="right">149</td>
 <td><a href="https://github.com/HunaidV"><img src="https://avatars.githubusercontent.com/u/31166049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HunaidV"><b>HunaidV</b></a><br><sub>&#64;HunaidV · 2 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">150</td>
+<td><a href="https://github.com/No9"><img src="https://avatars.githubusercontent.com/u/130940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/No9"><b>Anton Whalley</b></a><br><sub>&#64;No9 · 208 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">6</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

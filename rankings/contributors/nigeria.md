@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **150** | 24 Nov 2026 | <a href="../../data/contributors/NG.json">JSON</a> |
+| 🟡 Provisional | **150** | 26 Nov 2026 | <a href="../../data/contributors/NG.json">JSON</a> |
 
 </div>
 
@@ -241,10 +241,10 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/LifeJiggy"><img src="https://avatars.githubusercontent.com/u/141562589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LifeJiggy"><b>ArkhAngelLifeJiggy</b></a><br><sub>&#64;LifeJiggy · 194 followers</sub></td>
-<td align="right"><b>933</b></td>
+<td><a href="https://github.com/LifeJiggy"><img src="https://avatars.githubusercontent.com/u/141562589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LifeJiggy"><b>ArkhAngelLifeJiggy</b></a><br><sub>&#64;LifeJiggy · 196 followers</sub></td>
+<td align="right"><b>932</b></td>
 <td align="right">667</td>
-<td align="right">157</td>
+<td align="right">156</td>
 <td align="right">0</td>
 <td align="right">7</td>
 </tr>
@@ -988,15 +988,6 @@
 </tr>
 <tr>
 <td align="right">108</td>
-<td><a href="https://github.com/Samadeen"><img src="https://avatars.githubusercontent.com/u/85469034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samadeen"><b>Abdul.tsx</b></a><br><sub>&#64;Samadeen · 269 followers</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">72</td>
-<td align="right">8</td>
-<td align="right">6</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">109</td>
 <td><a href="https://github.com/cscoderr"><img src="https://avatars.githubusercontent.com/u/51103897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cscoderr"><b>Tomiwa Idowu</b></a><br><sub>&#64;cscoderr · 201 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">73</td>
@@ -1005,7 +996,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">110</td>
+<td align="right">109</td>
 <td><a href="https://github.com/Innocent9712"><img src="https://avatars.githubusercontent.com/u/46821948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Innocent9712"><b>Innocent Chukwuemeka</b></a><br><sub>&#64;Innocent9712 · 134 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">69</td>
@@ -1014,12 +1005,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">111</td>
+<td align="right">110</td>
 <td><a href="https://github.com/njokdan"><img src="https://avatars.githubusercontent.com/u/14214330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njokdan"><b>Daniel Njoku</b></a><br><sub>&#64;njokdan · 242 followers</sub></td>
-<td align="right"><b>80</b></td>
+<td align="right"><b>84</b></td>
 <td align="right">60</td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">111</td>
+<td><a href="https://github.com/Samadeen"><img src="https://avatars.githubusercontent.com/u/85469034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samadeen"><b>Abdul.tsx</b></a><br><sub>&#64;Samadeen · 269 followers</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">63</td>
+<td align="right">8</td>
+<td align="right">6</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1159,7 +1159,7 @@
 </tr>
 <tr>
 <td align="right">127</td>
-<td><a href="https://github.com/Emmanuel-umeh"><img src="https://avatars.githubusercontent.com/u/40989414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanuel-umeh"><b>Emmanuel Umeh</b></a><br><sub>&#64;Emmanuel-umeh · 104 followers</sub></td>
+<td><a href="https://github.com/Emmanuel-umeh"><img src="https://avatars.githubusercontent.com/u/40989414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanuel-umeh"><b>Emmanuel Umeh</b></a><br><sub>&#64;Emmanuel-umeh · 103 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">19</td>
 <td align="right">13</td>

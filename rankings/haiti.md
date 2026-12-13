@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/HT.json">JSON</a> |
 
-> **Not yet re-verified.** 34 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -487,31 +485,31 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/labou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labou/foo_jscript_panel"><b>labou/foo&#95;jscript&#95;panel</b></a></td>
+<td><img src="https://github.com/labou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labou/foo_jscript_panel"><b>labou/foo&#95;jscript&#95;panel</b></a><br><sub>JScript Panel v2</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/KazuDante89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KazuDante89/SR-Kernel"><b>KazuDante89/SR-Kernel</b></a></td>
+<td><img src="https://github.com/KazuDante89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KazuDante89/SR-Kernel"><b>KazuDante89/SR-Kernel</b></a><br><sub>SuperRyzen Kernel Source sdm660 {EAS}</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/jnermano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jnermano/Sms-android-app"><b>jnermano/Sms-android-app</b></a></td>
+<td><img src="https://github.com/josnys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josnys/cms-blog"><b>josnys/cms-blog</b></a><br><sub>CMS / Blog with Laravel, Inertia / ReactJS and TailwindCSS</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td>Java</td>
+<td align="right">3</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/josnys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josnys/cms-blog"><b>josnys/cms-blog</b></a></td>
+<td><img src="https://github.com/jnermano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jnermano/Sms-android-app"><b>jnermano/Sms-android-app</b></a><br><sub>Send and receive SMS on Tablet like LG G Pad 7.0 LTE</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
-<td>JavaScript</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -522,21 +520,21 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/ashiuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ashiuo/iuo-retail"><b>ashiuo/iuo-retail</b></a></td>
+<td><img src="https://github.com/ashiuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ashiuo/iuo-retail"><b>ashiuo/iuo-retail</b></a><br><sub>A web app for &quot;Gestion de stock&quot;</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/HaiDevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HaiDevs/haidevs-website"><b>HaiDevs/haidevs-website</b></a></td>
+<td><img src="https://github.com/HaiDevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HaiDevs/haidevs-website"><b>HaiDevs/haidevs-website</b></a><br><sub>Our official website - currently accessible from https://haidevs.alawonn.com</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/66662000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/66662000/DropDownMenu"><b>66662000/DropDownMenu</b></a></td>
+<td><img src="https://github.com/66662000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/66662000/DropDownMenu"><b>66662000/DropDownMenu</b></a><br><sub>RickyTech</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
@@ -550,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/adfhaiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adfhaiti/ai-skill-packages"><b>adfhaiti/ai-skill-packages</b></a></td>
+<td><img src="https://github.com/adfhaiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adfhaiti/ai-skill-packages"><b>adfhaiti/ai-skill-packages</b></a><br><sub>ZIP and SKILL files</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
@@ -571,133 +569,133 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/allevoice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allevoice/ITCGroup_Good"><b>allevoice/ITCGroup&#95;Good</b></a></td>
+<td><img src="https://github.com/allevoice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allevoice/ITCGroup_Good"><b>allevoice/ITCGroup&#95;Good</b></a><br><sub>Projet Adapter au domaine....valable pour la version 7 de php</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/baddest-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baddest-dev/sidebar"><b>baddest-dev/sidebar</b></a></td>
+<td><img src="https://github.com/Arcangellegrandbrotherswagg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arcangellegrandbrotherswagg/BSR-"><b>Arcangellegrandbrotherswagg/BSR-</b></a><br><sub>&quot;Welcome to BrotherswaggStudioRecords 🎶 (BSR) on Github! We&#39;re a leading record label in the Haitian music industry, p…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/baddest-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baddest-dev/sidebar"><b>baddest-dev/sidebar</b></a><br><sub>Sidebar Ui project using local storage.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">81</td>
-<td><img src="https://github.com/Balthazar-02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Balthazar-02/ETbrowser"><b>Balthazar-02/ETbrowser</b></a></td>
+<td align="right">82</td>
+<td><img src="https://github.com/Balthazar-02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Balthazar-02/ETbrowser"><b>Balthazar-02/ETbrowser</b></a><br><sub>ETbrowser is a simple application to search everything that you want like image, video and photo The user can share the…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/beaucicotduchelinfresnel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beaucicotduchelinfresnel/Syntecxhub_Encrypted-Android-Chat"><b>beaucicotduchelinfresnel/Syntecxhub&#95;Encrypted-Android-Chat</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">83</td>
-<td><img src="https://github.com/ben4you2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ben4you2/SoftwareApp"><b>ben4you2/SoftwareApp</b></a></td>
+<td align="right">84</td>
+<td><img src="https://github.com/ben4you2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ben4you2/SoftwareApp"><b>ben4you2/SoftwareApp</b></a><br><sub>That is to keep software running</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/benitosuprien11-ui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benitosuprien11-ui/Ben-reportApp"><b>benitosuprien11-ui/Ben-reportApp</b></a></td>
+<td align="right">85</td>
+<td><img src="https://github.com/benitosuprien11-ui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benitosuprien11-ui/Ben-reportApp"><b>benitosuprien11-ui/Ben-reportApp</b></a><br><sub>This is a repository for development app and emergency app report</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/bogosla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bogosla/testvaap"><b>bogosla/testvaap</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Bretius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bretius/Bootcamp"><b>Bretius/Bootcamp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><img src="https://github.com/BrotherswaggStudioRecords.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrotherswaggStudioRecords/BSR-"><b>BrotherswaggStudioRecords/BSR-</b></a></td>
+<td align="right">88</td>
+<td><img src="https://github.com/Cadet-JK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cadet-JK/Web-Scrapper"><b>Cadet-JK/Web-Scrapper</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/CALIXTE2k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CALIXTE2k/testgit"><b>CALIXTE2k/testgit</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/cbaja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cbaja/FlashCardAppKotlin"><b>cbaja/FlashCardAppKotlin</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/ChasnickDesir1995.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChasnickDesir1995/Capstone-AyitiAnalytics"><b>ChasnickDesir1995/Capstone-AyitiAnalytics</b></a></td>
+<td align="right">91</td>
+<td><img src="https://github.com/ChasnickDesir1995.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChasnickDesir1995/Capstone-AyitiAnalytics"><b>ChasnickDesir1995/Capstone-AyitiAnalytics</b></a><br><sub>Inflation Rate Forecasting with Machine Learning Approach. Variables are : Inflation Rate- Policies Rate- Change Rate.e…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><img src="https://github.com/christopherantoine773-prog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christopherantoine773-prog/DPSTORE"><b>christopherantoine773-prog/DPSTORE</b></a></td>
+<td align="right">92</td>
+<td><img src="https://github.com/christopherantoine773-prog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christopherantoine773-prog/DPSTORE"><b>christopherantoine773-prog/DPSTORE</b></a><br><sub>Votre boutique en ligne pour produits numériques et services innovants. Achetez facilement, sécurisez vos transactions…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Claudin0305.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Claudin0305/brunch-ui"><b>Claudin0305/brunch-ui</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><img src="https://github.com/clinton-01616.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clinton-01616/Clintok"><b>clinton-01616/Clintok</b></a></td>
+<td align="right">94</td>
+<td><img src="https://github.com/clinton-01616.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clinton-01616/Clintok"><b>clinton-01616/Clintok</b></a><br><sub>Un résplateforme où les utilisateurs peuvent partager de courtes vidéos créatives, souvent accompagnées de musique, d&#39;e…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Cobrapacedel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cobrapacedel/gestion_vehicule"><b>Cobrapacedel/gestion&#95;vehicule</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/cornets28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cornets28/city_and_capital"><b>cornets28/city&#95;and&#95;capital</b></a></td>
+<td align="right">96</td>
+<td><img src="https://github.com/cornets28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cornets28/city_and_capital"><b>cornets28/city&#95;and&#95;capital</b></a><br><sub>This is a ruby gem app. It allows its users to find cities/Countries with their respective capitals. For instance, Hait…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/csjpl19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/csjpl19/school-system-management"><b>csjpl19/school-system-management</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">97</td>
-<td><img src="https://github.com/Cyberboyht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyberboyht/Montissol-Stevens"><b>Cyberboyht/Montissol-Stevens</b></a></td>
+<td><img src="https://github.com/Cyberboyht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyberboyht/Montissol-Stevens"><b>Cyberboyht/Montissol-Stevens</b></a><br><sub>Résumé de mon profil et Mes passions</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -718,7 +716,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/davidsonluma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidsonluma/Davidson"><b>davidsonluma/Davidson</b></a></td>
+<td><img src="https://github.com/davidsonluma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidsonluma/Davidson"><b>davidsonluma/Davidson</b></a><br><sub>I am a kids</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -731,8 +729,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 34 entries were carried over from the previous dataset and are pending revalidation.
+- **Cutoff:** the last listed repository has 1 stars; 149 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -14,7 +14,7 @@
 
 | Status | Contributors | Oldest verification | Data |
 | :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 24 Nov 2026 | <a href="../../data/contributors/TL.json">JSON</a> |
+| 🟡 Provisional | **65** | 26 Nov 2026 | <a href="../../data/contributors/TL.json">JSON</a> |
 
 </div>
 
@@ -53,11 +53,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/joshbrooks"><img src="https://avatars.githubusercontent.com/u/4409570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshbrooks"><b>Joshua Brooks</b></a><br><sub>&#64;joshbrooks · 6 followers</sub></td>
-<td align="right"><b>1,231</b></td>
-<td align="right">649</td>
-<td align="right">356</td>
+<td align="right"><b>1,316</b></td>
+<td align="right">679</td>
+<td align="right">387</td>
 <td align="right">13</td>
-<td align="right">210</td>
+<td align="right">234</td>
 </tr>
 <tr>
 <td align="right">5</td>

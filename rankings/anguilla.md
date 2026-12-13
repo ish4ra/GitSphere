@@ -16,8 +16,6 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **24** | 13 Dec 2026 | <a href="../data/AI.json">JSON</a> |
 
-> **Not yet re-verified.** 14 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
-
 </div>
 
 <table>
@@ -95,14 +93,14 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/autarkai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autarkai/autark-hermes-provider"><b>autarkai/autark-hermes-provider</b></a></td>
+<td><img src="https://github.com/autarkai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autarkai/autark-hermes-provider"><b>autarkai/autark-hermes-provider</b></a><br><sub>Autark provider for Hermes Agent: agent, pro and deep contracts with a 1M context window</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/Axaipay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axaipay/trade-bot-smart-account"><b>Axaipay/trade-bot-smart-account</b></a></td>
+<td><img src="https://github.com/Axaipay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axaipay/trade-bot-smart-account"><b>Axaipay/trade-bot-smart-account</b></a><br><sub>Trading bot smart contract</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -116,14 +114,14 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/chrismbrock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrismbrock/hello-world"><b>chrismbrock/hello-world</b></a></td>
+<td><img src="https://github.com/chrismbrock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrismbrock/hello-world"><b>chrismbrock/hello-world</b></a><br><sub>Following along with the welcome guide</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/delonbs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/delonbs/github-slideshow"><b>delonbs/github-slideshow</b></a></td>
+<td><img src="https://github.com/delonbs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/delonbs/github-slideshow"><b>delonbs/github-slideshow</b></a><br><sub>A robot powered training repository :robot:</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
@@ -137,14 +135,14 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/eastjachento.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eastjachento/eastjachento"><b>eastjachento/eastjachento</b></a></td>
+<td><img src="https://github.com/eastjachento.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eastjachento/eastjachento"><b>eastjachento/eastjachento</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/kissandfly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kissandfly/test"><b>kissandfly/test</b></a></td>
+<td><img src="https://github.com/kissandfly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kissandfly/test"><b>kissandfly/test</b></a><br><sub>just testing</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -165,21 +163,21 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><img src="https://github.com/otadmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/otadmin/hello-world"><b>otadmin/hello-world</b></a></td>
+<td><img src="https://github.com/otadmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/otadmin/hello-world"><b>otadmin/hello-world</b></a><br><sub>hello world</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>ApacheConf</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/rinderalkach.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rinderalkach/rinderalkach"><b>rinderalkach/rinderalkach</b></a></td>
+<td><img src="https://github.com/rinderalkach.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rinderalkach/rinderalkach"><b>rinderalkach/rinderalkach</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/shawnpjennings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shawnpjennings/monovision"><b>shawnpjennings/monovision</b></a></td>
+<td><img src="https://github.com/shawnpjennings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shawnpjennings/monovision"><b>shawnpjennings/monovision</b></a><br><sub>MONOvision — standalone sample project (docs, Python skeleton, beads) for Thumper demos</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
@@ -200,7 +198,6 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 24 attributed candidates are tracked.
-- 14 entries were carried over from the previous dataset and are pending revalidation.
 - 25 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 11 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

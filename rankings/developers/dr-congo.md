@@ -143,7 +143,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/IronOnet"><img src="https://avatars.githubusercontent.com/u/17996611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IronOnet"><b>Arnaud Wanet</b></a><br><sub>&#64;IronOnet</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">456</td>
 <td><sub>Kinshasa</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/ljoboy"><img src="https://avatars.githubusercontent.com/u/17916412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ljoboy"><b>Jonathan Yombo Bosemwa</b></a><br><sub>&#64;ljoboy</sub></td>
 <td align="right"><b>98</b></td>
-<td align="right">149</td>
+<td align="right">150</td>
 <td><sub>Lubumbashi-DRC</sub></td>
 </tr>
 <tr>

@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **8** | 13 Dec 2026 | <a href="../data/UM.json">JSON</a> |
 
-> **Not yet re-verified.** 5 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 3 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -46,7 +46,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/OgJAkFy8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OgJAkFy8/Mad-Libs"><b>OgJAkFy8/Mad-Libs</b></a></td>
+<td><img src="https://github.com/OgJAkFy8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OgJAkFy8/Mad-Libs"><b>OgJAkFy8/Mad-Libs</b></a><br><sub>A Python program that is based on the old paper Mad-Libs</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
@@ -88,7 +88,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 8 attributed candidates are tracked.
-- 5 entries were carried over from the previous dataset and are pending revalidation.
+- 3 entries were carried over from the previous dataset and are pending revalidation.
 - 26 multi-repository owners are queued for expansion.
 - **Location discovery:** term 23 of 29 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

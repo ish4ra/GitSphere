@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **27** | 11 Dec 2026 | <a href="../data/HM.json">JSON</a> |
 
-> **Not yet re-verified.** 23 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 19 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -53,21 +53,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/B9JagoNgadpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B9JagoNgadpro/PencarianFiltrasi"><b>B9JagoNgadpro/PencarianFiltrasi</b></a></td>
+<td><img src="https://github.com/B9JagoNgadpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B9JagoNgadpro/PencarianFiltrasi"><b>B9JagoNgadpro/PencarianFiltrasi</b></a><br><sub>Microservice Pencarian dan Filtrasi Game</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/SHOGGOTH-SECTOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHOGGOTH-SECTOR/sica-fondt"><b>SHOGGOTH-SECTOR/sica-fondt</b></a></td>
+<td><img src="https://github.com/SHOGGOTH-SECTOR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SHOGGOTH-SECTOR/sica-fondt"><b>SHOGGOTH-SECTOR/sica-fondt</b></a><br><sub>vereiner</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/DuLeGroup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DuLeGroup/DuLeHTTPD"><b>DuLeGroup/DuLeHTTPD</b></a></td>
+<td><img src="https://github.com/DuLeGroup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DuLeGroup/DuLeHTTPD"><b>DuLeGroup/DuLeHTTPD</b></a><br><sub>Simple httpd server written in C</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C</td>
@@ -221,7 +221,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 27 attributed candidates are tracked.
-- 23 entries were carried over from the previous dataset and are pending revalidation.
+- 19 entries were carried over from the previous dataset and are pending revalidation.
 - 28 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

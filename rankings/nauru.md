@@ -16,7 +16,7 @@
 | :---: | :---: | :---: | :---: |
 | 🟡 Provisional | **14** | 13 Dec 2026 | <a href="../data/NR.json">JSON</a> |
 
-> **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
+> **Not yet re-verified.** 10 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
@@ -46,7 +46,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/nutsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nutsi/rust-mysql"><b>nutsi/rust-mysql</b></a></td>
+<td><img src="https://github.com/nutsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nutsi/rust-mysql"><b>nutsi/rust-mysql</b></a><br><sub>mysql binding for rust language</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Rust</td>
@@ -130,7 +130,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 14 attributed candidates are tracked.
-- 11 entries were carried over from the previous dataset and are pending revalidation.
+- 10 entries were carried over from the previous dataset and are pending revalidation.
 - 16 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 13 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

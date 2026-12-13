@@ -199,7 +199,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/jjsantos01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jjsantos01/qgis_mcp"><b>jjsantos01/qgis&#95;mcp</b></a><br><sub>Model Context Protocol (MCP) that allows LLMs to use QGIS Desktop</sub></td>
-<td align="right"><b>1,181</b></td>
+<td align="right"><b>1,183</b></td>
 <td align="right">193</td>
 <td>Python</td>
 </tr>
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/okhosting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okhosting/awesome-storage"><b>okhosting/awesome-storage</b></a><br><sub>A curated list of storage open source tools. Backups, redundancy, sharing, distribution, encryption, etc.</sub></td>
-<td align="right"><b>1,040</b></td>
+<td align="right"><b>1,039</b></td>
 <td align="right">70</td>
 <td>—</td>
 </tr>
@@ -296,17 +296,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/BrunoSobrino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrunoSobrino/TheMystic-Bot-MD"><b>BrunoSobrino/TheMystic-Bot-MD</b></a><br><sub>Version 2027 · 𝙷𝚎𝚢!! 𝙷𝚘𝚕𝚊 👋, 𝚎𝚜 𝚞𝚗 𝚐𝚞𝚜𝚝𝚘 𝚝𝚎𝚗𝚎𝚛𝚝𝚎 𝚊𝚚𝚞í 𝚎𝚗 𝚎𝚜𝚝𝚎 𝚛𝚎𝚙𝚘𝚜𝚒𝚝𝚘𝚛𝚒𝚘 ¿…</sub></td>
+<td align="right"><b>900</b></td>
+<td align="right">1,960</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/christianroman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christianroman/CRGradientNavigationBar"><b>christianroman/CRGradientNavigationBar</b></a><br><sub>Custom UINavigationBar subclass which allows gradient coloured navigation bar on iOS 7.</sub></td>
 <td align="right"><b>900</b></td>
 <td align="right">111</td>
 <td>Objective-C</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/BrunoSobrino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrunoSobrino/TheMystic-Bot-MD"><b>BrunoSobrino/TheMystic-Bot-MD</b></a><br><sub>Version 2027 · 𝙷𝚎𝚢!! 𝙷𝚘𝚕𝚊 👋, 𝚎𝚜 𝚞𝚗 𝚐𝚞𝚜𝚝𝚘 𝚝𝚎𝚗𝚎𝚛𝚝𝚎 𝚊𝚚𝚞í 𝚎𝚗 𝚎𝚜𝚝𝚎 𝚛𝚎𝚙𝚘𝚜𝚒𝚝𝚘𝚛𝚒𝚘 ¿…</sub></td>
-<td align="right"><b>898</b></td>
-<td align="right">1,959</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -339,23 +339,23 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/obie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obie/claude-on-rails"><b>obie/claude-on-rails</b></a><br><sub>A development framework for Ruby on Rails developers using Claude Code, inspired by SuperClaude</sub></td>
-<td align="right"><b>818</b></td>
+<td align="right"><b>819</b></td>
 <td align="right">47</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/okhosting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okhosting/awesome-cyber-security"><b>okhosting/awesome-cyber-security</b></a><br><sub>A curated list of cyber security resources and tools.</sub></td>
-<td align="right"><b>816</b></td>
-<td align="right">170</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><img src="https://github.com/ableev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ableev/Zabbix-in-Telegram"><b>ableev/Zabbix-in-Telegram</b></a><br><sub>Zabbix Notifications with graphs in Telegram</sub></td>
 <td align="right"><b>815</b></td>
 <td align="right">237</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><img src="https://github.com/okhosting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okhosting/awesome-cyber-security"><b>okhosting/awesome-cyber-security</b></a><br><sub>A curated list of cyber security resources and tools.</sub></td>
+<td align="right"><b>815</b></td>
+<td align="right">169</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -424,7 +424,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/vicenteguerra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vicenteguerra/git-deploy"><b>vicenteguerra/git-deploy</b></a><br><sub>Php Script for Auto-Pull in server (Using WebHook from GitLab, GitHub and Bitbucket)</sub></td>
 <td align="right"><b>644</b></td>
-<td align="right">229</td>
+<td align="right">230</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -730,7 +730,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 395 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 136 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
