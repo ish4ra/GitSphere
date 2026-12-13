@@ -4,39 +4,40 @@
 
 # 🇹🇬 Togo
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/togo.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/togo.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟡 412</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 128</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/TG.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TG.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Is-Daouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Is-Daouda/is-Engine"><b>Is-Daouda/is-Engine</b></a><br><sub>C++, SDL 2 and SFML game engine that allows to create games on Nintendo Switch, Web (HTML 5), Mobile and PC.</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">22</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/JeanKouss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JeanKouss/godot-third-person-camera"><b>JeanKouss/godot-third-person-camera</b></a><br><sub>A Third Person Camera for Godot Engine</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">10</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/HACKER2025998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HACKER2025998/cvedeck"><b>HACKER2025998/cvedeck</b></a><br><sub>Every public vulnerability, exploit and patch in one offline desktop library for CTF players and pentesters: NVD, KEV,…</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">17</td>
@@ -724,6 +725,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by Dart (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Dart | 17 | ████████ | 141 | #15 <a href="https://github.com/gausoft/flutter-mvc-s-riverpod-example">gausoft/flutter-mvc-s-riverpod-example</a> |
+| JavaScript | 16 | ███████▌ | 155 | #7 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
+| TypeScript | 15 | ███████ | 165 | #12 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
+| Python | 11 | █████▏ | 194 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
+| Java | 6 | ██▉ | 100 | #6 <a href="https://github.com/HackermanMe/spring-flashapi">HackermanMe/spring-flashapi</a> |
+| PHP | 5 | ██▍ | 30 | #32 <a href="https://github.com/maxolex/Facemash">maxolex/Facemash</a> |
+| Rust | 4 | █▉ | 110 | #3 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |
+| HTML | 4 | █▉ | 78 | #9 <a href="https://github.com/tchagau/Introduction-to-Data-Science-in-Python">tchagau/Introduction-to-Data-Science-in…</a> |
+| No language detected | 4 | █▉ | 24 | #34 <a href="https://github.com/skpassegna/USSD-Togo">skpassegna/USSD-Togo</a> |
+| Shell | 3 | █▍ | 59 | #8 <a href="https://github.com/gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN">gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-…</a> |
+| Kotlin | 2 | █ | 39 | #11 <a href="https://github.com/Godark14/coroutine-leak-detector">Godark14/coroutine-leak-detector</a> |
+| CSS | 2 | █ | 10 | #41 <a href="https://github.com/Matthieu96Code/portfolio-setup-mobile-first">Matthieu96Code/portfolio-setup-mobile-f…</a> |
+| Vue | 2 | █ | 7 | #75 <a href="https://github.com/digino/pikro">digino/pikro</a> |
+| C | 1 | ▌ | 236 | #1 <a href="https://github.com/Is-Daouda/is-Engine">Is-Daouda/is-Engine</a> |
+| GDScript | 1 | ▌ | 186 | #2 <a href="https://github.com/JeanKouss/godot-third-person-camera">JeanKouss/godot-third-person-camera</a> |
+| QML | 1 | ▌ | 73 | #5 <a href="https://github.com/Einswilli/KivymdStudio">Einswilli/KivymdStudio</a> |
+| C++ | 1 | ▌ | 14 | #24 <a href="https://github.com/MaximeKELI/AFRILANG">MaximeKELI/AFRILANG</a> |
+| Go | 1 | ▌ | 14 | #23 <a href="https://github.com/Godwinh19/gotorch">Godwinh19/gotorch</a> |
+| Blade | 1 | ▌ | 6 | #45 <a href="https://github.com/Marshall-IronSide/covoiturage">Marshall-IronSide/covoiturage</a> |
+| Jupyter Notebook | 1 | ▌ | 4 | #66 <a href="https://github.com/Pre-Abalo/QuantumLearningTDL">Pre-Abalo/QuantumLearningTDL</a> |
+| TSQL | 1 | ▌ | 4 | #69 <a href="https://github.com/yawoayite/SIAD-DATAWAREHOUSE-PROJECT">yawoayite/SIAD-DATAWAREHOUSE-PROJECT</a> |
+| Pascal | 1 | ▌ | 3 | #86 <a href="https://github.com/ahjoel/redevance-surete-portuaire">ahjoel/redevance-surete-portuaire</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./timor-leste.md">← 🇹🇱 Timor-Leste</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./tokelau.md">🇹🇰 Tokelau →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

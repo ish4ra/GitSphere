@@ -4,19 +4,20 @@
 
 # 🇸🇨 Seychelles
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><a href="../seychelles.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/seychelles.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../seychelles.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/seychelles.md">👥<br><sub>Developers</sub><br><sub>🟡 195</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 49</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **49** | 26 Nov 2026 | <a href="../../data/contributors/SC.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>49</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;5.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SC.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/chairmanoftheboardeg"><img src="https://avatars.githubusercontent.com/u/217366707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chairmanoftheboardeg"><b>Tyler Nicholas</b></a><br><sub>&#64;chairmanoftheboardeg · 0 followers</sub></td>
 <td align="right"><b>1,833</b></td>
 <td align="right">1,810</td>
@@ -33,7 +34,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/Sambbg"><img src="https://avatars.githubusercontent.com/u/182613547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sambbg"><b>Samuel Gonzalves</b></a><br><sub>&#64;Sambbg · 0 followers</sub></td>
 <td align="right"><b>684</b></td>
 <td align="right">682</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/BernardSeychelles"><img src="https://avatars.githubusercontent.com/u/157277780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BernardSeychelles"><b>Bernard</b></a><br><sub>&#64;BernardSeychelles · 1 followers</sub></td>
 <td align="right"><b>360</b></td>
 <td align="right">360</td>
@@ -467,6 +468,55 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [websphera](https://github.com/neowebsphere) <sub>&#64;neowebsphere</sub> | **82** | #6 |
+| 🥈 | [Masayoshi](https://github.com/0xMasayoshi) <sub>&#64;0xMasayoshi</sub> | **33** | #8 |
+| 🥉 | [Spartan117](https://github.com/bobnautic) <sub>&#64;bobnautic</sub> | **20** | #15 |
+| 4 | [Julien Lebranchu](https://github.com/JulienLebranchu) <sub>&#64;JulienLebranchu</sub> | **12** | #13 |
+| 5 | [Olivier Cornu](https://github.com/ocornu) <sub>&#64;ocornu</sub> | **8** | #18 |
+| 6 | [Garry Mounac](https://github.com/Attica-oss) <sub>&#64;Attica-oss</sub> | **5** | #7 |
+| 7 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **3** | #21 |
+| 8 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
+| 9 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **2** | #22 |
+| 10 | [VertEXchange.pro - Crypto Exchange](https://github.com/vertexchange-pro) <sub>&#64;vertexchange-pro</sub> | **2** | #33 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Masayoshi](https://github.com/0xMasayoshi) <sub>&#64;0xMasayoshi</sub> | **16** | #8 |
+| 🥈 | [Olivier Cornu](https://github.com/ocornu) <sub>&#64;ocornu</sub> | **3** | #18 |
+| 🥉 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [websphera](https://github.com/neowebsphere) <sub>&#64;neowebsphere</sub> | **25** | #6 |
+| 🥈 | [Interra](https://github.com/InterraMedia) <sub>&#64;InterraMedia</sub> | **19** | #20 |
+| 🥉 | [Olivier Cornu](https://github.com/ocornu) <sub>&#64;ocornu</sub> | **11** | #18 |
+| 4 | [Julien Lebranchu](https://github.com/JulienLebranchu) <sub>&#64;JulienLebranchu</sub> | **8** | #13 |
+| 5 | [Christoph Konrad](https://github.com/ChrKo1) <sub>&#64;ChrKo1</sub> | **4** | #22 |
+| 6 | [nidhogg-1](https://github.com/nidhogg-1) <sub>&#64;nidhogg-1</sub> | **4** | #36 |
+| 7 | [Kei](https://github.com/Azahir21) <sub>&#64;Azahir21</sub> | **2** | #17 |
+| 8 | [Impreza Host](https://github.com/imprezahost) <sub>&#64;imprezahost</sub> | **2** | #21 |
+| 9 | [VertEXchange.pro - Crypto Exchange](https://github.com/vertexchange-pro) <sub>&#64;vertexchange-pro</sub> | **1** | #33 |
+| 10 | [Sebastian Michalowski](https://github.com/smichalowski) <sub>&#64;smichalowski</sub> | **1** | #39 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -479,7 +529,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./serbia.md">← 🇷🇸 Serbia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./sierra-leone.md">🇸🇱 Sierra Leone →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

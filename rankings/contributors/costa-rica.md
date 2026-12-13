@@ -4,19 +4,20 @@
 
 # 🇨🇷 Costa Rica
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-<sub><a href="../costa-rica.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/costa-rica.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 920</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 113</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **113** | 26 Nov 2026 | <a href="../../data/contributors/CR.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>113</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CR.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/skylartaylor"><img src="https://avatars.githubusercontent.com/u/26588250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylartaylor"><b>skylar taylor</b></a><br><sub>&#64;skylartaylor · 116 followers</sub></td>
 <td align="right"><b>10,377</b></td>
 <td align="right">9,543</td>
@@ -33,7 +34,7 @@
 <td align="right">26</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/madprops"><img src="https://avatars.githubusercontent.com/u/206498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madprops"><b>madprops</b></a><br><sub>&#64;madprops · 78 followers</sub></td>
 <td align="right"><b>5,495</b></td>
 <td align="right">5,466</td>
@@ -42,7 +43,7 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/salazarsebas"><img src="https://avatars.githubusercontent.com/u/112297389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salazarsebas"><b>Sebastián Salazar Solano</b></a><br><sub>&#64;salazarsebas · 78 followers</sub></td>
 <td align="right"><b>4,919</b></td>
 <td align="right">2,361</td>
@@ -923,125 +924,87 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/cesararvi"><img src="https://avatars.githubusercontent.com/u/11807574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cesararvi"><b>Cesar Arroyo Victor</b></a><br><sub>&#64;cesararvi · 0 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/reichelmorav"><img src="https://avatars.githubusercontent.com/u/41088686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reichelmorav"><b>Reichel Mora-Villegas</b></a><br><sub>&#64;reichelmorav · 0 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/carlfm01"><img src="https://avatars.githubusercontent.com/u/32177100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlfm01"><b>Carlos Fonseca</b></a><br><sub>&#64;carlfm01 · 91 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/acorderor"><img src="https://avatars.githubusercontent.com/u/5758266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acorderor"><b>Alvaro Cordero Retana</b></a><br><sub>&#64;acorderor · 0 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/armandoBalladares"><img src="https://avatars.githubusercontent.com/u/162214224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armandoBalladares"><b>armandoSandino</b></a><br><sub>&#64;armandoBalladares · 0 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/MrAlex6204"><img src="https://avatars.githubusercontent.com/u/8126962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrAlex6204"><b>Alex Vera</b></a><br><sub>&#64;MrAlex6204 · 259 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/itsmichaeldiego"><img src="https://avatars.githubusercontent.com/u/6419886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsmichaeldiego"><b>Michael D</b></a><br><sub>&#64;itsmichaeldiego · 78 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/acostajoma"><img src="https://avatars.githubusercontent.com/u/87622709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acostajoma"><b>Jose Martín Acosta</b></a><br><sub>&#64;acostajoma · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/andresdalolio"><img src="https://avatars.githubusercontent.com/u/17995323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresdalolio"><b>Andres Dalolio</b></a><br><sub>&#64;andresdalolio · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/andresramirez88"><img src="https://avatars.githubusercontent.com/u/2753347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andresramirez88"><b>JOSE ANDRES</b></a><br><sub>&#64;andresramirez88 · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/assemble-dev"><img src="https://avatars.githubusercontent.com/u/83458253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assemble-dev"><b>Assemble Development Admin Account</b></a><br><sub>&#64;assemble-dev · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/chandyalexcr"><img src="https://avatars.githubusercontent.com/u/10508937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chandyalexcr"><b>Alexander Chavarria</b></a><br><sub>&#64;chandyalexcr · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/stevalsoto"><img src="https://avatars.githubusercontent.com/u/57242495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevalsoto"><b>Steven Soto</b></a><br><sub>&#64;stevalsoto · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–113
+
+<details>
+<summary><b>Ranks 101–113</b></summary>
+
+| # | Developer | Contributions | Commits | PRs | Reviews | Issues |
+| --: | :-- | --: | --: | --: | --: | --: |
+| 101 | [Cesar Arroyo Victor](https://github.com/cesararvi) <sub>&#64;cesararvi</sub> | **3** | 2 | 0 | 0 | 0 |
+| 102 | [Reichel Mora-Villegas](https://github.com/reichelmorav) <sub>&#64;reichelmorav</sub> | **3** | 1 | 0 | 0 | 0 |
+| 103 | [Carlos Fonseca](https://github.com/carlfm01) <sub>&#64;carlfm01</sub> | **3** | 0 | 0 | 0 | 0 |
+| 104 | [Alvaro Cordero Retana](https://github.com/acorderor) <sub>&#64;acorderor</sub> | **3** | 0 | 0 | 0 | 3 |
+| 105 | [armandoSandino](https://github.com/armandoBalladares) <sub>&#64;armandoBalladares</sub> | **3** | 0 | 0 | 0 | 0 |
+| 106 | [Alex Vera](https://github.com/MrAlex6204) <sub>&#64;MrAlex6204</sub> | **2** | 1 | 0 | 0 | 0 |
+| 107 | [Michael D](https://github.com/itsmichaeldiego) <sub>&#64;itsmichaeldiego</sub> | **1** | 0 | 0 | 0 | 0 |
+| 108 | [Jose Martín Acosta](https://github.com/acostajoma) <sub>&#64;acostajoma</sub> | **1** | 0 | 0 | 0 | 0 |
+| 109 | [Andres Dalolio](https://github.com/andresdalolio) <sub>&#64;andresdalolio</sub> | **1** | 0 | 0 | 0 | 0 |
+| 110 | [JOSE ANDRES](https://github.com/andresramirez88) <sub>&#64;andresramirez88</sub> | **1** | 0 | 0 | 0 | 0 |
+| 111 | [Assemble Development Admin Account](https://github.com/assemble-dev) <sub>&#64;assemble-dev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 112 | [Alexander Chavarria](https://github.com/chandyalexcr) <sub>&#64;chandyalexcr</sub> | **1** | 0 | 0 | 0 | 0 |
+| 113 | [Steven Soto](https://github.com/stevalsoto) <sub>&#64;stevalsoto</sub> | **1** | 0 | 0 | 0 | 0 |
+
+</details>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **1,344** | #6 |
+| 🥈 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **913** | #3 |
+| 🥉 | [TÂCHES](https://github.com/glittercowboy) <sub>&#64;glittercowboy</sub> | **742** | #5 |
+| 4 | [Eduardo Silva Pereira](https://github.com/edsiper) <sub>&#64;edsiper</sub> | **568** | #7 |
+| 5 | [skylar taylor](https://github.com/skylartaylor) <sub>&#64;skylartaylor</sub> | **510** | #1 |
+| 6 | [Javier Tia](https://github.com/jetm) <sub>&#64;jetm</sub> | **439** | #4 |
+| 7 | [Manuel Vargas](https://github.com/mfvargas) <sub>&#64;mfvargas</sub> | **212** | #11 |
+| 8 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **167** | #9 |
+| 9 | [Alfredo Navas Fernandini](https://github.com/elpuas) <sub>&#64;elpuas</sub> | **155** | #18 |
+| 10 | [Angel Montenegro](https://github.com/amontenegro) <sub>&#64;amontenegro</sub> | **151** | #10 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **521** | #3 |
+| 🥈 | [Javier Tia](https://github.com/jetm) <sub>&#64;jetm</sub> | **361** | #4 |
+| 🥉 | [Angel Montenegro](https://github.com/amontenegro) <sub>&#64;amontenegro</sub> | **303** | #10 |
+| 4 | [skylar taylor](https://github.com/skylartaylor) <sub>&#64;skylartaylor</sub> | **264** | #1 |
+| 5 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **130** | #6 |
+| 6 | [TÂCHES](https://github.com/glittercowboy) <sub>&#64;glittercowboy</sub> | **117** | #5 |
+| 7 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **107** | #9 |
+| 8 | [Kevin Porras](https://github.com/kporras07) <sub>&#64;kporras07</sub> | **91** | #30 |
+| 9 | [Andrés González Chavarría](https://github.com/AndresGC89) <sub>&#64;AndresGC89</sub> | **65** | #46 |
+| 10 | [Mathieu Virbel](https://github.com/tito) <sub>&#64;tito</sub> | **60** | #20 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **1,059** | #3 |
+| 🥈 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **920** | #6 |
+| 🥉 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **182** | #9 |
+| 4 | [TÂCHES](https://github.com/glittercowboy) <sub>&#64;glittercowboy</sub> | **76** | #5 |
+| 5 | [Kevin Wolf](https://github.com/kvnwolf) <sub>&#64;kvnwolf</sub> | **73** | #26 |
+| 6 | [Leonardo Arias Fonseca](https://github.com/come-maiz) <sub>&#64;come-maiz</sub> | **51** | #50 |
+| 7 | [Javier Tia](https://github.com/jetm) <sub>&#64;jetm</sub> | **50** | #4 |
+| 8 | [Ronny Freites](https://github.com/ronnycoding) <sub>&#64;ronnycoding</sub> | **47** | #44 |
+| 9 | [Dmitriy Ryajov](https://github.com/dryajov) <sub>&#64;dryajov</sub> | **42** | #19 |
+| 10 | [Erick Andrés Obregón Fonseca](https://github.com/ErickOF) <sub>&#64;ErickOF</sub> | **32** | #15 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -1055,7 +1018,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central America:</b> 🇧🇿 <a href="./belize.md">Belize</a> · 🇸🇻 <a href="./el-salvador.md">El Salvador</a> · 🇬🇹 <a href="./guatemala.md">Guatemala</a> · 🇭🇳 <a href="./honduras.md">Honduras</a> · 🇲🇽 <a href="./mexico.md">Mexico</a> · 🇳🇮 <a href="./nicaragua.md">Nicaragua</a> · 🇵🇦 <a href="./panama.md">Panama</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./cook-islands.md">← 🇨🇰 Cook Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./cote-d-ivoire.md">🇨🇮 Côte d&#39;Ivoire →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

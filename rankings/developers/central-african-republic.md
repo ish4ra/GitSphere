@@ -4,39 +4,40 @@
 
 # 🇨🇫 Central African Republic
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><a href="../central-african-republic.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/central-african-republic.md">Top Contributors</a></sub>
+| <a href="../central-african-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟡 26</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 33</sub> | <a href="../contributors/central-african-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 12</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 06 Dec 2026 | <a href="../../data/developers/CF.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>33</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;141 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CF.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/xusenlin"><img src="https://avatars.githubusercontent.com/u/14531906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xusenlin"><b>Selwyn</b></a><br><sub>&#64;xusenlin</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">196</td>
 <td><sub>HS</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/ikouecode"><img src="https://avatars.githubusercontent.com/u/152781883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikouecode"><b>ikouecode</b></a><br><sub>&#64;ikouecode</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Central African Republic</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/yadiOs-a-darel"><img src="https://avatars.githubusercontent.com/u/174064804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yadiOs-a-darel"><b>Alphonso Darel</b></a><br><sub>&#64;yadiOs-a-darel</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">9</td>
@@ -255,6 +256,20 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 2 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Bangui | 9 | ████████ | #3 <a href="https://github.com/yadiOs-a-darel">&#64;yadiOs-a-darel</a> |
+| République centrafricaine | 4 | ███▌ | #22 <a href="https://github.com/badalkibienvenu300">&#64;badalkibienvenu300</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -266,7 +281,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇶 <a href="./equatorial-guinea.md">Equatorial Guinea</a> · 🇬🇦 <a href="./gabon.md">Gabon</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a> · 🇸🇹 <a href="./sao-tome-principe.md">São Tomé &amp; Príncipe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./cayman-islands.md">← 🇰🇾 Cayman Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./chad.md">🇹🇩 Chad →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

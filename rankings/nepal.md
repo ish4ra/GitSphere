@@ -4,39 +4,40 @@
 
 # 🇳🇵 Nepal
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/nepal.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/nepal.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 868</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/NP.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;58k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NP.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/lohanidamodar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lohanidamodar/flutter_ui_challenges"><b>lohanidamodar/flutter&#95;ui&#95;challenges</b></a> <sub>archived</sub><br><sub>Updated for Flutter 3.x &#42;&#42; 100+ Professional UI implementations with Code in Flutter. Available in Android, iOS, Linux…</sub></td>
 <td align="right"><b>4,738</b></td>
 <td align="right">1,379</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/waydroid_script"><b>casualsnek/waydroid&#95;script</b></a><br><sub>Python Script to add OpenGapps, Magisk, libhoudini translation library and libndk translation library to waydroid !</sub></td>
 <td align="right"><b>3,942</b></td>
 <td align="right">291</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/cassowary"><b>casualsnek/cassowary</b></a><br><sub>Run Windows Applications on Linux as if they are native, Use linux applications to launch files files located in window…</sub></td>
 <td align="right"><b>3,588</b></td>
 <td align="right">104</td>
@@ -724,6 +725,35 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>19 languages</b> — led by Python (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 18 | ████████ | 15k | #2 <a href="https://github.com/casualsnek/waydroid_script">casualsnek/waydroid&#95;script</a> |
+| JavaScript | 16 | ███████▏ | 5.3k | #8 <a href="https://github.com/Subash/Prepros">Subash/Prepros</a> |
+| Dart | 15 | ██████▋ | 12k | #1 <a href="https://github.com/lohanidamodar/flutter_ui_challenges">lohanidamodar/flutter&#95;ui&#95;challenges</a> |
+| TypeScript | 12 | █████▍ | 8.4k | #4 <a href="https://github.com/codse/animata">codse/animata</a> |
+| No language detected | 12 | █████▍ | 5.2k | #10 <a href="https://github.com/bishwaghimire/ai-learning-roadmaps">bishwaghimire/ai-learning-roadmaps</a> |
+| HTML | 4 | █▊ | 1.4k | #24 <a href="https://github.com/NischalDawadi/Hyprlust">NischalDawadi/Hyprlust</a> |
+| Kotlin | 3 | █▍ | 2.8k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |
+| Java | 3 | █▍ | 1.1k | #31 <a href="https://github.com/gtiwari333/spring-boot-real-world-web-application-example">gtiwari333/spring-boot-real-world-web-a…</a> |
+| Rust | 3 | █▍ | 1.0k | #33 <a href="https://github.com/AbhishekBarali/SpeakoFlow">AbhishekBarali/SpeakoFlow</a> |
+| PHP | 3 | █▍ | 731 | #41 <a href="https://github.com/TheBinitGhimire/Web-Shells">TheBinitGhimire/Web-Shells</a> |
+| Go | 2 | ▉ | 967 | #23 <a href="https://github.com/dipeshdulal/clean-gin">dipeshdulal/clean-gin</a> |
+| Jupyter Notebook | 2 | ▉ | 899 | #17 <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing">ghimiresunil/LLM-PowerHouse-A-Curated-G…</a> |
+| Shell | 1 | ▌ | 1.1k | #11 <a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough">QaidVoid/Complete-Single-GPU-Passthrough</a> |
+| Blade | 1 | ▌ | 1.0k | #12 <a href="https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10">Prajwal100/Complete-Ecommerce-in-larave…</a> |
+| PowerShell | 1 | ▌ | 446 | #25 <a href="https://github.com/shishir0x/GoogleUnlimited">shishir0x/GoogleUnlimited</a> |
+| Svelte | 1 | ▌ | 433 | #29 <a href="https://github.com/friendofsvelte/tipex">friendofsvelte/tipex</a> |
+| CSS | 1 | ▌ | 218 | #69 <a href="https://github.com/roopaish/CSS-RoadMap">roopaish/CSS-RoadMap</a> |
+| Zig | 1 | ▌ | 207 | #72 <a href="https://github.com/prajwalch/yazap">prajwalch/yazap</a> |
+| C# | 1 | ▌ | 172 | #87 <a href="https://github.com/exendahal/ecommerce_maui">exendahal/ecommerce&#95;maui</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +766,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Asia:</b> 🇦🇫 <a href="./afghanistan.md">Afghanistan</a> · 🇧🇩 <a href="./bangladesh.md">Bangladesh</a> · 🇧🇹 <a href="./bhutan.md">Bhutan</a> · 🇮🇳 <a href="./india.md">India</a> · 🇮🇷 <a href="./iran.md">Iran</a> · 🇲🇻 <a href="./maldives.md">Maldives</a> · 🇵🇰 <a href="./pakistan.md">Pakistan</a> · 🇱🇰 <a href="./sri-lanka.md">Sri Lanka</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./nauru.md">← 🇳🇷 Nauru</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./netherlands.md">🇳🇱 Netherlands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

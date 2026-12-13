@@ -4,39 +4,40 @@
 
 # 🇷🇸 Serbia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/serbia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/serbia.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 408</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/RS.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;164k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DevOps-Roadmap"><b>milanm/DevOps-Roadmap</b></a><br><sub>DevOps Roadmap for 2026. with learning resources</sub></td>
 <td align="right"><b>21,105</b></td>
 <td align="right">3,579</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox"><b>morhetz/gruvbox</b></a><br><sub>Retro groove color scheme for Vim</sub></td>
 <td align="right"><b>15,867</b></td>
 <td align="right">1,122</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/semaphoreui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semaphoreui/semaphore"><b>semaphoreui/semaphore</b></a><br><sub>Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.</sub></td>
 <td align="right"><b>14,544</b></td>
 <td align="right">1,366</td>
@@ -724,6 +725,42 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>26 languages</b> — led by JavaScript (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 17 | ████████ | 18k | #8 <a href="https://github.com/slevithan/xregexp">slevithan/xregexp</a> |
+| Python | 13 | ██████▏ | 13k | #11 <a href="https://github.com/s3rius/FastAPI-template">s3rius/FastAPI-template</a> |
+| Go | 10 | ████▊ | 23k | #3 <a href="https://github.com/semaphoreui/semaphore">semaphoreui/semaphore</a> |
+| No language detected | 8 | ███▊ | 29k | #1 <a href="https://github.com/milanm/DevOps-Roadmap">milanm/DevOps-Roadmap</a> |
+| C++ | 6 | ██▉ | 4.9k | #21 <a href="https://github.com/wiresock/proxifyre">wiresock/proxifyre</a> |
+| TypeScript | 6 | ██▉ | 4.0k | #49 <a href="https://github.com/gemini-testing/testplane">gemini-testing/testplane</a> |
+| Vim Script | 4 | █▉ | 19k | #2 <a href="https://github.com/morhetz/gruvbox">morhetz/gruvbox</a> |
+| C# | 4 | █▉ | 6.6k | #9 <a href="https://github.com/ClusterM/hakchi2">ClusterM/hakchi2</a> |
+| Java | 4 | █▉ | 6.1k | #5 <a href="https://github.com/oblac/jodd">oblac/jodd</a> |
+| Swift | 4 | █▉ | 3.8k | #30 <a href="https://github.com/AlexeyBelezeko/TBIconTransitionKit">AlexeyBelezeko/TBIconTransitionKit</a> |
+| Shell | 3 | █▍ | 5.5k | #6 <a href="https://github.com/milanm/DotNet-Developer-Roadmap">milanm/DotNet-Developer-Roadmap</a> |
+| PHP | 3 | █▍ | 5.3k | #10 <a href="https://github.com/orangehill/iseed">orangehill/iseed</a> |
+| C | 3 | █▍ | 4.3k | #12 <a href="https://github.com/gen2brain/raylib-go">gen2brain/raylib-go</a> |
+| HTML | 2 | █ | 5.8k | #4 <a href="https://github.com/umpirsky/country-list">umpirsky/country-list</a> |
+| Rust | 2 | █ | 5.3k | #7 <a href="https://github.com/pamburus/hl">pamburus/hl</a> |
+| Jupyter Notebook | 1 | ▌ | 1.9k | #18 <a href="https://github.com/Arturus/kaggle-web-traffic">Arturus/kaggle-web-traffic</a> |
+| SCSS | 1 | ▌ | 1.8k | #19 <a href="https://github.com/morhetz/gruvbox-contrib">morhetz/gruvbox-contrib</a> |
+| Common Lisp | 1 | ▌ | 1.5k | #26 <a href="https://github.com/vydd/sketch">vydd/sketch</a> |
+| Ruby | 1 | ▌ | 1.1k | #35 <a href="https://github.com/nikolalsvk/render_async">nikolalsvk/render&#95;async</a> |
+| Vue | 1 | ▌ | 975 | #39 <a href="https://github.com/Wlada/vue-carousel-3d">Wlada/vue-carousel-3d</a> |
+| Nix | 1 | ▌ | 894 | #46 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
+| GDScript | 1 | ▌ | 848 | #48 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
+| CSS | 1 | ▌ | 705 | #64 <a href="https://github.com/StefanKovac/flex-layout-attribute">StefanKovac/flex-layout-attribute</a> |
+| Markdown | 1 | ▌ | 575 | #79 <a href="https://github.com/stn1slv/awesome-integration">stn1slv/awesome-integration</a> |
+| Lua | 1 | ▌ | 475 | #97 <a href="https://github.com/saxon1964/neovim-tips">saxon1964/neovim-tips</a> |
+| ShaderLab | 1 | ▌ | 474 | #98 <a href="https://github.com/Delt06/urp-toon-shader">Delt06/urp-toon-shader</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +773,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./senegal.md">← 🇸🇳 Senegal</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./seychelles.md">🇸🇨 Seychelles →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

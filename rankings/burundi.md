@@ -4,39 +4,40 @@
 
 # 🇧🇮 Burundi
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/burundi.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/burundi.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟡 592</sub></a> | <a href="./contributors/burundi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/BI.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;307 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BI.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/srugano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/srugano/kivy_watsapp"><b>srugano/kivy&#95;watsapp</b></a><br><sub>A WhatsApp like clone using Python: XMPP app as a Kivy application using this tutorial from Dusty&#39;s Diverse Domain</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Ijwi-ry-Ikirundi-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ijwi-ry-Ikirundi-AI/burundi-geo-data"><b>Ijwi-ry-Ikirundi-AI/burundi-geo-data</b></a><br><sub>Données JSON de la nouvelle subdivision administrative du Burundi : 5 provinces, communes, zones et collines/quartiers.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/INGANZAMARUMPU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/INGANZAMARUMPU/ZKTeco-API"><b>INGANZAMARUMPU/ZKTeco-API</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
@@ -724,6 +725,35 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>19 languages</b> — led by No language detected (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 18 | ████████ | 50 | #2 <a href="https://github.com/Ijwi-ry-Ikirundi-AI/burundi-geo-data">Ijwi-ry-Ikirundi-AI/burundi-geo-data</a> |
+| Python | 17 | ███████▌ | 65 | #1 <a href="https://github.com/srugano/kivy_watsapp">srugano/kivy&#95;watsapp</a> |
+| JavaScript | 14 | ██████▎ | 49 | #5 <a href="https://github.com/joffreynk/loaderboard">joffreynk/loaderboard</a> |
+| HTML | 10 | ████▌ | 32 | #4 <a href="https://github.com/Ace7260/vente_tickets">Ace7260/vente&#95;tickets</a> |
+| Dart | 8 | ███▌ | 22 | #12 <a href="https://github.com/Janeirohurley/umuragizi">Janeirohurley/umuragizi</a> |
+| Java | 7 | ███▏ | 17 | #35 <a href="https://github.com/angelokezimana/spring-boot-angular-starter-kit">angelokezimana/spring-boot-angular-star…</a> |
+| TypeScript | 6 | ██▋ | 19 | #7 <a href="https://github.com/muco-rolle/mucotresor.com">muco-rolle/mucotresor.com</a> |
+| Vue | 4 | █▊ | 10 | #26 <a href="https://github.com/JovinMtl/GeFar">JovinMtl/GeFar</a> |
+| PHP | 4 | █▊ | 7 | #51 <a href="https://github.com/Akanyaburunga/kazinduzi_backend">Akanyaburunga/kazinduzi&#95;backend</a> |
+| CSS | 2 | ▉ | 7 | #18 <a href="https://github.com/ntzwilly/capstone-html-css-javascript">ntzwilly/capstone-html-css-javascript</a> |
+| Blade | 2 | ▉ | 3 | #52 <a href="https://github.com/Ambaza-Marcelo/hotel-management-system">Ambaza-Marcelo/hotel-management-system</a> |
+| Ruby | 1 | ▌ | 7 | #8 <a href="https://github.com/Guy-Gustave/cap-twitter">Guy-Gustave/cap-twitter</a> |
+| MATLAB | 1 | ▌ | 6 | #15 <a href="https://github.com/TonyBimenyi/MFASMC-Containmemnt-Control">TonyBimenyi/MFASMC-Containmemnt-Control</a> |
+| C++ | 1 | ▌ | 4 | #22 <a href="https://github.com/low-quality-pasta/neutron-nation-has-scammed-gaby">low-quality-pasta/neutron-nation-has-sc…</a> |
+| Rust | 1 | ▌ | 4 | #20 <a href="https://github.com/XPTOOLS/clawcode">XPTOOLS/clawcode</a> |
+| Kotlin | 1 | ▌ | 2 | #62 <a href="https://github.com/GDSC-Bujumbura-International-University/Recyclr-Draft">GDSC-Bujumbura-International-University…</a> |
+| C# | 1 | ▌ | 1 | #94 <a href="https://github.com/AngeFlower/gestion-enseignants">AngeFlower/gestion-enseignants</a> |
+| Hack | 1 | ▌ | 1 | #85 <a href="https://github.com/72worthyTh/crud_ajax">72worthyTh/crud&#95;ajax</a> |
+| SCSS | 1 | ▌ | 1 | #76 <a href="https://github.com/dukizwe/darcyDev">dukizwe/darcyDev</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +766,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./burkina-faso.md">← 🇧🇫 Burkina Faso</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./cambodia.md">🇰🇭 Cambodia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

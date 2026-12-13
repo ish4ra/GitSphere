@@ -4,39 +4,40 @@
 
 # 🇹🇫 French Southern Territories
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-<sub><a href="../french-southern-territories.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/french-southern-territories.md">Top Contributors</a></sub>
+| <a href="../french-southern-territories.md">⭐<br><sub>Repositories</sub><br><sub>🟡 9</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 16</sub> | <a href="../contributors/french-southern-territories.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 07 Dec 2026 | <a href="../../data/developers/TF.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TF.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/litmus-ritten"><img src="https://avatars.githubusercontent.com/u/62781197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/litmus-ritten"><b>litmus-ritten</b></a><br><sub>&#64;litmus-ritten</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">7</td>
 <td><sub>Kerguelen Islands</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/xlfrog"><img src="https://avatars.githubusercontent.com/u/148295792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xlfrog"><b>Fang Xuli</b></a><br><sub>&#64;xlfrog</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">21</td>
 <td><sub>Kerguelen Islands</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Zzl-0"><img src="https://avatars.githubusercontent.com/u/74591947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zzl-0"><b>Zzl&#95;like</b></a><br><sub>&#64;Zzl-0</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
@@ -136,6 +137,20 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 2 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Kerguelen Islands | 6 | ████████ | #1 <a href="https://github.com/litmus-ritten">&#64;litmus-ritten</a> |
+| French Southern Territories (TF) | 3 | ████ | #7 <a href="https://github.com/mubokoxbrutalking">&#64;mubokoxbrutalking</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -147,7 +162,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Antarctica and sub-Antarctic islands:</b> 🇦🇶 <a href="./antarctica.md">Antarctica</a> · 🇧🇻 <a href="./bouvet-island.md">Bouvet Island</a> · 🇭🇲 <a href="./heard-mcdonald-islands.md">Heard &amp; McDonald Islands</a> · 🇬🇸 <a href="./south-georgia-south-sandwich-islands.md">South Georgia &amp; South Sandwich Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./french-polynesia.md">← 🇵🇫 French Polynesia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/antarctica.md">🧊 Antarctica</a> &nbsp;·&nbsp; <a href="./gabon.md">🇬🇦 Gabon →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

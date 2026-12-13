@@ -4,41 +4,42 @@
 
 # 🇸🇯 Svalbard &amp; Jan Mayen
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/svalbard-jan-mayen.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/svalbard-jan-mayen.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 32</sub> | <a href="./developers/svalbard-jan-mayen.md">👥<br><sub>Developers</sub><br><sub>🟢 61</sub></a> | <a href="./contributors/svalbard-jan-mayen.md">🔥<br><sub>Contributors</sub><br><sub>🟢 27</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **32** | 10 Dec 2026 | <a href="../data/SJ.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>32</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SJ.json">JSON</a>
 
 > **Not yet re-verified.** 16 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/PrinsFrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrinsFrank/standards"><b>PrinsFrank/standards</b></a><br><sub>A collection of standards as PHP Enums: ISO3166, ISO4217, ISO639...</sub></td>
 <td align="right"><b>489</b></td>
 <td align="right">17</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/PrinsFrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrinsFrank/pdfparser"><b>PrinsFrank/pdfparser</b></a><br><sub>PHP library to read and extract text, markdown &amp; images from PDFs - Fast &amp; Low memory - Built from scratch</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">20</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/PrinsFrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrinsFrank/php-geo-svg"><b>PrinsFrank/php-geo-svg</b></a><br><sub>Generate and display maps without external services or compromising on privacy.</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">4</td>
@@ -250,6 +251,28 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>12 languages</b> — led by No language detected (8 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 8 | ████████ | 1 | #15 <a href="https://github.com/SantiChoped/IIN_Practica_CV">SantiChoped/IIN&#95;Practica&#95;CV</a> |
+| Python | 5 | █████ | 31 | #6 <a href="https://github.com/sunnyerteit/crackDesignStudy">sunnyerteit/crackDesignStudy</a> |
+| PHP | 4 | ████ | 831 | #1 <a href="https://github.com/PrinsFrank/standards">PrinsFrank/standards</a> |
+| HTML | 4 | ████ | 69 | #4 <a href="https://github.com/adventure-js/arcticjs.club">adventure-js/arcticjs.club</a> |
+| Java | 2 | ██ | 20 | #7 <a href="https://github.com/milkdrinkers/Minecraft-Plugin-Template">milkdrinkers/Minecraft-Plugin-Template</a> |
+| C++ | 2 | ██ | 0 | #24 <a href="https://github.com/ngvrnd/esp32_rgbw_panel_test">ngvrnd/esp32&#95;rgbw&#95;panel&#95;test</a> |
+| JavaScript | 2 | ██ | 0 | #17 <a href="https://github.com/galdhopiggen/kandlekeel">galdhopiggen/kandlekeel</a> |
+| KoLMafia ASH | 1 | █ | 54 | #5 <a href="https://github.com/loathers/autoscend">loathers/autoscend</a> |
+| C | 1 | █ | 8 | #8 <a href="https://github.com/encrize/fukOS">encrize/fukOS</a> |
+| Dart | 1 | █ | 1 | #13 <a href="https://github.com/elden-l0rd/blood-glucose">elden-l0rd/blood-glucose</a> |
+| Rust | 1 | █ | 0 | #29 <a href="https://github.com/Rang-du-fond/aura-seeker-api">Rang-du-fond/aura-seeker-api</a> |
+| Shell | 1 | █ | 0 | #27 <a href="https://github.com/PintCoders/lazarus">PintCoders/lazarus</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -263,7 +286,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./suriname.md">← 🇸🇷 Suriname</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./sweden.md">🇸🇪 Sweden →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

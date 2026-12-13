@@ -4,41 +4,42 @@
 
 # 🇬🇵 Guadeloupe
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/guadeloupe.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/guadeloupe.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guadeloupe.md">👥<br><sub>Developers</sub><br><sub>🟡 271</sub></a> | <a href="./contributors/guadeloupe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 69</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GP.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GP.json">JSON</a>
 
 > **Not yet re-verified.** 46 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/iamcryptoki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamcryptoki/snowden-archive"><b>iamcryptoki/snowden-archive</b></a><br><sub>💥 A collection of all documents leaked by former NSA contractor and whistleblower Edward Snowden.</sub></td>
 <td align="right"><b>1,446</b></td>
 <td align="right">203</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/sboli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sboli/twmn"><b>sboli/twmn</b></a><br><sub>A notification system for tiling window managers</sub></td>
 <td align="right"><b>533</b></td>
 <td align="right">46</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/DanielAbalde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanielAbalde/NFT-On-Chain-Metadata"><b>DanielAbalde/NFT-On-Chain-Metadata</b></a><br><sub>ERC721 and ERC1155 with on-chain metadata for SVG and HTML based NFTs</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">15</td>
@@ -726,6 +727,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by No language detected (29 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 29 | ████████ | 1.5k | #1 <a href="https://github.com/iamcryptoki/snowden-archive">iamcryptoki/snowden-archive</a> |
+| Python | 13 | ███▋ | 72 | #6 <a href="https://github.com/GwadaLUG/pico-read-speaker">GwadaLUG/pico-read-speaker</a> |
+| JavaScript | 9 | ██▌ | 8 | #21 <a href="https://github.com/GwadaKing/codinGame">GwadaKing/codinGame</a> |
+| HTML | 9 | ██▌ | 2 | #33 <a href="https://github.com/astridjonathan/discorverMyIsland">astridjonathan/discorverMyIsland</a> |
+| TypeScript | 7 | █▉ | 7 | #25 <a href="https://github.com/macojaune/pani-limye">macojaune/pani-limye</a> |
+| PHP | 6 | █▋ | 30 | #5 <a href="https://github.com/teddy-dubal/weez-zpl">teddy-dubal/weez-zpl</a> |
+| Shell | 5 | █▍ | 19 | #10 <a href="https://github.com/ipeos-and-co/docker-spip">ipeos-and-co/docker-spip</a> |
+| C# | 3 | ▉ | 12 | #12 <a href="https://github.com/D0wzy/AudioDGPatch">D0wzy/AudioDGPatch</a> |
+| Java | 3 | ▉ | 0 | #58 <a href="https://github.com/AlbertKloster/AntiFraudSystem-SpringSecurityForJavaBackendDevelopers">AlbertKloster/AntiFraudSystem-SpringSec…</a> |
+| C++ | 2 | ▌ | 537 | #2 <a href="https://github.com/sboli/twmn">sboli/twmn</a> |
+| OpenSCAD | 2 | ▌ | 33 | #4 <a href="https://github.com/sarinkhan/openWheel">sarinkhan/openWheel</a> |
+| Solidity | 1 | ▎ | 69 | #3 <a href="https://github.com/DanielAbalde/NFT-On-Chain-Metadata">DanielAbalde/NFT-On-Chain-Metadata</a> |
+| Dart | 1 | ▎ | 16 | #7 <a href="https://github.com/gbaccetta/flutter_navigation_tutorial">gbaccetta/flutter&#95;navigation&#95;tutorial</a> |
+| AppleScript | 1 | ▎ | 2 | #26 <a href="https://github.com/nicolas-vedrine/Script-Libraries">nicolas-vedrine/Script-Libraries</a> |
+| Dockerfile | 1 | ▎ | 2 | #22 <a href="https://github.com/iamcryptoki/docker-git">iamcryptoki/docker-git</a> |
+| Ruby | 1 | ▎ | 2 | #20 <a href="https://github.com/gillesmathurin/location">gillesmathurin/location</a> |
+| Astro | 1 | ▎ | 1 | #47 <a href="https://github.com/seyken971/pxlc-site">seyken971/pxlc-site</a> |
+| C | 1 | ▎ | 1 | #41 <a href="https://github.com/leho971/Portfolio">leho971/Portfolio</a> |
+| CSS | 1 | ▎ | 1 | #35 <a href="https://github.com/Floraline/Saint-Valentin">Floraline/Saint-Valentin</a> |
+| Go | 1 | ▎ | 1 | #38 <a href="https://github.com/iamcryptoki/lavaboom-pgp-manifest-go">iamcryptoki/lavaboom-pgp-manifest-go</a> |
+| Blade | 1 | ▎ | 0 | #95 <a href="https://github.com/Gamo971/cconseil_app">Gamo971/cconseil&#95;app</a> |
+| TeX | 1 | ▎ | 0 | #69 <a href="https://github.com/BBIITS/pv-de-livraison">BBIITS/pv-de-livraison</a> |
+| Vim Script | 1 | ▎ | 0 | #63 <a href="https://github.com/AndsumNerd/P5">AndsumNerd/P5</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +773,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./grenada.md">← 🇬🇩 Grenada</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./guam.md">🇬🇺 Guam →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

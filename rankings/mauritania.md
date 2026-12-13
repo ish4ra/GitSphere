@@ -4,41 +4,42 @@
 
 # 🇲🇷 Mauritania
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/mauritania.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/mauritania.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mauritania.md">👥<br><sub>Developers</sub><br><sub>🟡 365</sub></a> | <a href="./contributors/mauritania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 121</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MR.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;519 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MR.json">JSON</a>
 
 > **Not yet re-verified.** 24 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Ziyadsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ziyadsk/scc"><b>Ziyadsk/scc</b></a><br><sub>An Offline cheat sheet and a quick reference command line tool for HTML, CSS and JS .</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/medmahmoudhdaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medmahmoudhdaya/laravel-deadlock"><b>medmahmoudhdaya/laravel-deadlock</b></a><br><sub>Make temporary Laravel workarounds expire and fail CI when ignored.</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/aziz0x00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aziz0x00/agent.sh"><b>aziz0x00/agent.sh</b></a><br><sub>minimalist/toy terminal agent harness written in bash</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">3</td>
@@ -726,6 +727,41 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>25 languages</b> — led by No language detected (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 16 | ████████ | 10 | #30 <a href="https://github.com/drBenanyMM/python-calcul-scientifique-ed2-2025">drBenanyMM/python-calcul-scientifique-e…</a> |
+| HTML | 11 | █████▌ | 15 | #13 <a href="https://github.com/Mauritania-Programmers-Community/demo-repository">Mauritania-Programmers-Community/demo-r…</a> |
+| JavaScript | 10 | █████ | 23 | #12 <a href="https://github.com/medbbh/vizo">medbbh/vizo</a> |
+| TypeScript | 10 | █████ | 9 | #20 <a href="https://github.com/beillahi/smart-contract-simulation-data">beillahi/smart-contract-simulation-data</a> |
+| Python | 8 | ████ | 136 | #1 <a href="https://github.com/Ziyadsk/scc">Ziyadsk/scc</a> |
+| CSS | 7 | ███▌ | 12 | #15 <a href="https://github.com/leloufadel/capstone-1">leloufadel/capstone-1</a> |
+| Dart | 6 | ███ | 10 | #21 <a href="https://github.com/Chemsdine223/neu_social">Chemsdine223/neu&#95;social</a> |
+| PHP | 5 | ██▌ | 125 | #2 <a href="https://github.com/medmahmoudhdaya/laravel-deadlock">medmahmoudhdaya/laravel-deadlock</a> |
+| Jupyter Notebook | 5 | ██▌ | 16 | #10 <a href="https://github.com/SmellyArmure/pandas_exercices_guipsamora">SmellyArmure/pandas&#95;exercices&#95;guipsamora</a> |
+| Shell | 3 | █▌ | 83 | #3 <a href="https://github.com/aziz0x00/agent.sh">aziz0x00/agent.sh</a> |
+| Rust | 3 | █▌ | 17 | #6 <a href="https://github.com/LeminEly/supnum-scan">LeminEly/supnum-scan</a> |
+| Assembly | 2 | █ | 17 | #5 <a href="https://github.com/Mohamed-94/Group-of-Assembly-Programs-Samples--8086-85-Processors-family-">Mohamed-94/Group-of-Assembly-Programs-S…</a> |
+| Java | 2 | █ | 1 | #51 <a href="https://github.com/cheikh-sadbouh/Bug-Fixer-Plugin">cheikh-sadbouh/Bug-Fixer-Plugin</a> |
+| C | 1 | ▌ | 15 | #7 <a href="https://github.com/OussamaTeyib/HelloWorld">OussamaTeyib/HelloWorld</a> |
+| Kotlin | 1 | ▌ | 13 | #9 <a href="https://github.com/LhacenMed/Sona">LhacenMed/Sona</a> |
+| Jinja | 1 | ▌ | 6 | #14 <a href="https://github.com/mbareck7/server_hardening">mbareck7/server&#95;hardening</a> |
+| C++ | 1 | ▌ | 3 | #26 <a href="https://github.com/Saleck07/codeforces_problem_solving">Saleck07/codeforces&#95;problem&#95;solving</a> |
+| Vue | 1 | ▌ | 3 | #27 <a href="https://github.com/SheikhElMoctarG/shortly-link">SheikhElMoctarG/shortly-link</a> |
+| EJS | 1 | ▌ | 1 | #55 <a href="https://github.com/hmd0x1/cnc_clone-">hmd0x1/cnc&#95;clone-</a> |
+| Go | 1 | ▌ | 1 | #50 <a href="https://github.com/CatoSystems/rim-pay">CatoSystems/rim-pay</a> |
+| HCL | 1 | ▌ | 1 | #42 <a href="https://github.com/ahmed-devsecops/devsecops-aws">ahmed-devsecops/devsecops-aws</a> |
+| PLSQL | 1 | ▌ | 1 | #46 <a href="https://github.com/athiemohamed/apex">athiemohamed/apex</a> |
+| Zig | 1 | ▌ | 1 | #72 <a href="https://github.com/sons-of-titus/Zig-Data-Structures">sons-of-titus/Zig-Data-Structures</a> |
+| Astro | 1 | ▌ | 0 | #97 <a href="https://github.com/ajbarly/market">ajbarly/market</a> |
+| Blade | 1 | ▌ | 0 | #83 <a href="https://github.com/2houne-Entreprise/piam-web">2houne-Entreprise/piam-web</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +775,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./martinique.md">← 🇲🇶 Martinique</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./mauritius.md">🇲🇺 Mauritius →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

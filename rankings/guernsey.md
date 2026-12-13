@@ -4,41 +4,42 @@
 
 # 🇬🇬 Guernsey
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/guernsey.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/guernsey.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guernsey.md">👥<br><sub>Developers</sub><br><sub>🟡 149</sub></a> | <a href="./contributors/guernsey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 50</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GG.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GG.json">JSON</a>
 
 > **Not yet re-verified.** 56 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/tris203.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tris203/precognition.nvim"><b>tris203/precognition.nvim</b></a><br><sub>💭👀precognition.nvim - Precognition uses virtual text and gutter signs to show available motions.</sub></td>
 <td align="right"><b>1,392</b></td>
 <td align="right">18</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/DamienGKit"><b>damieng/DamienGKit</b></a><br><sub>Useful utility classes and helpers from DamienG.com</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">159</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/tris203.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tris203/hawtkeys.nvim"><b>tris203/hawtkeys.nvim</b></a><br><sub>⌨️🔥 Suggest new easy to hit keymaps and find issues with your current key map configurations</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">6</td>
@@ -726,6 +727,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by No language detected (34 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 34 | ████████ | 241 | #4 <a href="https://github.com/patsytau/anki_german_a1_vocab">patsytau/anki&#95;german&#95;a1&#95;vocab</a> |
+| HTML | 11 | ██▋ | 4 | #25 <a href="https://github.com/cortexGG/BlazorWindowsAuth">cortexGG/BlazorWindowsAuth</a> |
+| Python | 10 | ██▍ | 6 | #17 <a href="https://github.com/laked0601/CompaniesHouseGPT-Public">laked0601/CompaniesHouseGPT-Public</a> |
+| C# | 9 | ██▏ | 368 | #2 <a href="https://github.com/damieng/DamienGKit">damieng/DamienGKit</a> |
+| Lua | 5 | █▏ | 1.9k | #1 <a href="https://github.com/tris203/precognition.nvim">tris203/precognition.nvim</a> |
+| TypeScript | 5 | █▏ | 11 | #13 <a href="https://github.com/tris203/disftp">tris203/disftp</a> |
+| C | 4 | █ | 192 | #6 <a href="https://github.com/damieng/setledsmac">damieng/setledsmac</a> |
+| C++ | 3 | ▊ | 6 | #14 <a href="https://github.com/ormermodular/shoal">ormermodular/shoal</a> |
+| JavaScript | 3 | ▊ | 3 | #18 <a href="https://github.com/wooki/nuisancevalue">wooki/nuisancevalue</a> |
+| CSS | 3 | ▊ | 1 | #26 <a href="https://github.com/TheCodingCarlson/flexbox-templates">TheCodingCarlson/flexbox-templates</a> |
+| PHP | 2 | ▌ | 82 | #9 <a href="https://github.com/RicLeP/laravel-storyblok">RicLeP/laravel-storyblok</a> |
+| Go | 2 | ▌ | 4 | #21 <a href="https://github.com/tris203/htmxx">tris203/htmxx</a> |
+| Shell | 2 | ▌ | 2 | #27 <a href="https://github.com/adrianritchie/K8sTraefikAuth">adrianritchie/K8sTraefikAuth</a> |
+| Pascal | 1 | ▎ | 90 | #7 <a href="https://github.com/damieng-zx/DiskImageManager">damieng-zx/DiskImageManager</a> |
+| Dart | 1 | ▎ | 3 | #19 <a href="https://github.com/YuriGuernsey/godot-launchpad">YuriGuernsey/godot-launchpad</a> |
+| Visual Basic | 1 | ▎ | 1 | #24 <a href="https://github.com/CoffeeSlave/FixAPix">CoffeeSlave/FixAPix</a> |
+| Astro | 1 | ▎ | 0 | #47 <a href="https://github.com/Aevear-Inc/blue-bar">Aevear-Inc/blue-bar</a> |
+| Elixir | 1 | ▎ | 0 | #64 <a href="https://github.com/gilbertbw/pdf_tools">gilbertbw/pdf&#95;tools</a> |
+| Java | 1 | ▎ | 0 | #56 <a href="https://github.com/CharlieBru/Airdrop">CharlieBru/Airdrop</a> |
+| PowerShell | 1 | ▎ | 0 | #88 <a href="https://github.com/Resolution-IT/AzureGreenfieldSetup">Resolution-IT/AzureGreenfieldSetup</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./guatemala.md">← 🇬🇹 Guatemala</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./guinea.md">🇬🇳 Guinea →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

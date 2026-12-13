@@ -4,39 +4,40 @@
 
 # 🇬🇩 Grenada
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/grenada.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/grenada.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟡 217</sub></a> | <a href="./contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 40</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GD.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;17k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GD.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/rubenlagus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubenlagus/TelegramBots"><b>rubenlagus/TelegramBots</b></a><br><sub>Java library to create bots using Telegram Bots API</sub></td>
 <td align="right"><b>5,574</b></td>
 <td align="right">1,369</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/bukosabino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bukosabino/ta"><b>bukosabino/ta</b></a><br><sub>Technical Analysis Library using Pandas and Numpy</sub></td>
 <td align="right"><b>5,284</b></td>
 <td align="right">1,163</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/voghDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voghDev/PdfViewPager"><b>voghDev/PdfViewPager</b></a><br><sub>Android widget that can render PDF documents stored on SD card, linked as assets, or downloaded from a remote URL.</sub></td>
 <td align="right"><b>1,712</b></td>
 <td align="right">333</td>
@@ -724,6 +725,43 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>27 languages</b> — led by Python (14 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 14 | ████████ | 459 | #13 <a href="https://github.com/Jerry-Master/KAN-benchmarking">Jerry-Master/KAN-benchmarking</a> |
+| Java | 13 | ███████▍ | 8.5k | #1 <a href="https://github.com/rubenlagus/TelegramBots">rubenlagus/TelegramBots</a> |
+| Jupyter Notebook | 7 | ████ | 5.5k | #2 <a href="https://github.com/bukosabino/ta">bukosabino/ta</a> |
+| C# | 7 | ████ | 811 | #4 <a href="https://github.com/lupidan/apple-signin-unity">lupidan/apple-signin-unity</a> |
+| No language detected | 7 | ████ | 492 | #6 <a href="https://github.com/voghDev/git-pushdemont">voghDev/git-pushdemont</a> |
+| HTML | 5 | ██▉ | 161 | #11 <a href="https://github.com/bukosabino/justicio">bukosabino/justicio</a> |
+| JavaScript | 5 | ██▉ | 123 | #19 <a href="https://github.com/bukosabino/truffle-voting-dapp">bukosabino/truffle-voting-dapp</a> |
+| C++ | 5 | ██▉ | 53 | #36 <a href="https://github.com/JuanjoMrt/Graph-Coloring">JuanjoMrt/Graph-Coloring</a> |
+| TypeScript | 4 | ██▎ | 190 | #12 <a href="https://github.com/SalmeronDevZone/azure-lab">SalmeronDevZone/azure-lab</a> |
+| Kotlin | 4 | ██▎ | 45 | #34 <a href="https://github.com/voghDev/ChuckNorrisJokes">voghDev/ChuckNorrisJokes</a> |
+| Dart | 3 | █▊ | 55 | #31 <a href="https://github.com/kerrongordon/covid19">kerrongordon/covid19</a> |
+| PHP | 3 | █▊ | 53 | #21 <a href="https://github.com/Surt/Granada">Surt/Granada</a> |
+| TeX | 3 | █▊ | 12 | #73 <a href="https://github.com/JAntonioVR/Geometria-Fractal">JAntonioVR/Geometria-Fractal</a> |
+| Julia | 2 | █▏ | 309 | #8 <a href="https://github.com/dmolina/DaemonMode.jl">dmolina/DaemonMode.jl</a> |
+| Objective-C | 2 | █▏ | 50 | #23 <a href="https://github.com/lupidan/UIKeyboardCoView">lupidan/UIKeyboardCoView</a> |
+| C | 2 | █▏ | 42 | #28 <a href="https://github.com/rubenlagus/Tsupport">rubenlagus/Tsupport</a> |
+| Lua | 2 | █▏ | 17 | #46 <a href="https://github.com/Miguevrgo/cppdoc">Miguevrgo/cppdoc</a> |
+| Shell | 2 | █▏ | 8 | #71 <a href="https://github.com/rcarrillocruz/infra-ansible">rcarrillocruz/infra-ansible</a> |
+| R | 2 | █▏ | 7 | #74 <a href="https://github.com/jhmigueles/stepmetrics">jhmigueles/stepmetrics</a> |
+| Swift | 1 | ▋ | 81 | #15 <a href="https://github.com/toupper/Wyler">toupper/Wyler</a> |
+| MATLAB | 1 | ▋ | 36 | #26 <a href="https://github.com/josecamachop/MEDA-Toolbox">josecamachop/MEDA-Toolbox</a> |
+| ANTLR | 1 | ▋ | 13 | #42 <a href="https://github.com/klyone/HDLObf">klyone/HDLObf</a> |
+| Scala | 1 | ▋ | 9 | #49 <a href="https://github.com/saradelrio/Imb-sampling-ROS_and_RUS">saradelrio/Imb-sampling-ROS&#95;and&#95;RUS</a> |
+| Makefile | 1 | ▋ | 8 | #57 <a href="https://github.com/bukosabino/python-good-practices">bukosabino/python-good-practices</a> |
+| FreeMarker | 1 | ▋ | 5 | #65 <a href="https://github.com/voghDev/Android-Studio-Templates">voghDev/Android-Studio-Templates</a> |
+| Dockerfile | 1 | ▋ | 4 | #79 <a href="https://github.com/Zenidd/DockerMinecraft">Zenidd/DockerMinecraft</a> |
+| Go | 1 | ▋ | 4 | #70 <a href="https://github.com/jlgallego99/TropesToGo">jlgallego99/TropesToGo</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +774,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./greenland.md">← 🇬🇱 Greenland</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./guadeloupe.md">🇬🇵 Guadeloupe →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

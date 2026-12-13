@@ -4,39 +4,40 @@
 
 # 🇦🇽 Åland Islands
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/aland-islands.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/aland-islands.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 64</sub> | <a href="./developers/aland-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 136</sub></a> | <a href="./contributors/aland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 56</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **64** | 10 Dec 2026 | <a href="../data/AX.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>64</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AX.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/mayabot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mayabot/mynlp"><b>mayabot/mynlp</b></a> <sub>archived</sub><br><sub>一个生产级、高性能、模块化、可扩展的中文NLP工具包。（中文分词、平均感知机、fastText、拼音、新词发现、分词纠错、BM25、人名识别、命名实体、自定义词典）</sub></td>
 <td align="right"><b>686</b></td>
 <td align="right">86</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/namnlos-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namnlos-io/choc_keycaps"><b>namnlos-io/choc&#95;keycaps</b></a><br><sub>Collected keycaps for Choc switches.</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">29</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/jesjos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesjos/active_record_upsert"><b>jesjos/active&#95;record&#95;upsert</b></a><br><sub>Upsert for Rails 5 / Active Record 5</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">49</td>
@@ -472,6 +473,35 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>19 languages</b> — led by No language detected (13 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 13 | ████████ | 519 | #2 <a href="https://github.com/namnlos-io/choc_keycaps">namnlos-io/choc&#95;keycaps</a> |
+| Python | 11 | ██████▊ | 267 | #6 <a href="https://github.com/Serendipity-Theme/vs-code">Serendipity-Theme/vs-code</a> |
+| TypeScript | 6 | ███▊ | 5 | #14 <a href="https://github.com/tvntvn13/wolt-calculator">tvntvn13/wolt-calculator</a> |
+| Java | 5 | ███▏ | 689 | #1 <a href="https://github.com/mayabot/mynlp">mayabot/mynlp</a> |
+| JavaScript | 5 | ███▏ | 5 | #16 <a href="https://github.com/viktor-sarge/koha-hacks">viktor-sarge/koha-hacks</a> |
+| HTML | 4 | ██▌ | 0 | #48 <a href="https://github.com/Johanils/johanils.github.io">Johanils/johanils.github.io</a> |
+| Dart | 3 | █▉ | 3 | #18 <a href="https://github.com/mareerray/secure-messenger">mareerray/secure-messenger</a> |
+| Go | 3 | █▉ | 1 | #26 <a href="https://github.com/olegamobile/forum">olegamobile/forum</a> |
+| HCL | 2 | █▎ | 277 | #4 <a href="https://github.com/rahulwagh/Terraform-Topics">rahulwagh/Terraform-Topics</a> |
+| PHP | 2 | █▎ | 105 | #9 <a href="https://github.com/hkarlstrom/openapi-validation-middleware">hkarlstrom/openapi-validation-middleware</a> |
+| Lua | 2 | █▎ | 0 | #40 <a href="https://github.com/demonboat/dotfiles">demonboat/dotfiles</a> |
+| Ruby | 1 | ▋ | 208 | #3 <a href="https://github.com/jesjos/active_record_upsert">jesjos/active&#95;record&#95;upsert</a> |
+| Jinja | 1 | ▋ | 117 | #7 <a href="https://github.com/rahulwagh/ansible-examples">rahulwagh/ansible-examples</a> |
+| Haskell | 1 | ▋ | 87 | #10 <a href="https://github.com/weeezes/plot">weeezes/plot</a> |
+| GDScript | 1 | ▋ | 8 | #13 <a href="https://github.com/JerryMalmstrom/no-bullshit-drifting">JerryMalmstrom/no-bullshit-drifting</a> |
+| Pure Data | 1 | ▋ | 2 | #19 <a href="https://github.com/niklasekman/Petterniklas-patches">niklasekman/Petterniklas-patches</a> |
+| C# | 1 | ▋ | 1 | #20 <a href="https://github.com/Muamaidbengt/SeqrUs">Muamaidbengt/SeqrUs</a> |
+| C++ | 1 | ▋ | 1 | #29 <a href="https://github.com/pophaax/coursecalculation">pophaax/coursecalculation</a> |
+| CSS | 1 | ▋ | 0 | #62 <a href="https://github.com/websnabb/movebyjemie">websnabb/movebyjemie</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -484,7 +514,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./afghanistan.md">← 🇦🇫 Afghanistan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./albania.md">🇦🇱 Albania →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

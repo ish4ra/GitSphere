@@ -4,41 +4,42 @@
 
 # 🇾🇹 Mayotte
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/mayotte.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/mayotte.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 50</sub> | <a href="./developers/mayotte.md">👥<br><sub>Developers</sub><br><sub>🟡 66</sub></a> | <a href="./contributors/mayotte.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **50** | 13 Dec 2026 | <a href="../data/YT.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>50</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;35 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/YT.json">JSON</a>
 
 > **Not yet re-verified.** 38 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/ssrb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssrb/mega-structure"><b>ssrb/mega-structure</b></a><br><sub>A web based structure synthesizer</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/nuthered.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nuthered/contrib-pool-3-984"><b>nuthered/contrib-pool-3-984</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/nykopol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nykopol/gpsd-client"><b>nykopol/gpsd-client</b></a><br><sub>PHP Client for GPSD service</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -376,6 +377,28 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>12 languages</b> — led by No language detected (21 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 21 | ████████ | 6 | #2 <a href="https://github.com/nuthered/contrib-pool-3-984">nuthered/contrib-pool-3-984</a> |
+| HTML | 10 | ███▊ | 5 | #4 <a href="https://github.com/beeraw/beeraw-hex">beeraw/beeraw-hex</a> |
+| JavaScript | 5 | █▉ | 1 | #6 <a href="https://github.com/bacardeveloper/BOTPREF">bacardeveloper/BOTPREF</a> |
+| TypeScript | 2 | ▊ | 18 | #1 <a href="https://github.com/ssrb/mega-structure">ssrb/mega-structure</a> |
+| PHP | 2 | ▊ | 4 | #3 <a href="https://github.com/nykopol/gpsd-client">nykopol/gpsd-client</a> |
+| CSS | 2 | ▊ | 1 | #8 <a href="https://github.com/Kavu-Dechet/Kavu-Front">Kavu-Dechet/Kavu-Front</a> |
+| Python | 2 | ▊ | 0 | #15 <a href="https://github.com/ardani37/hetsi">ardani37/hetsi</a> |
+| Ruby | 2 | ▊ | 0 | #14 <a href="https://github.com/anniou21/blog">anniou21/blog</a> |
+| C++ | 1 | ▍ | 0 | #19 <a href="https://github.com/Dronego/ValidationSystem">Dronego/ValidationSystem</a> |
+| PLpgSQL | 1 | ▍ | 0 | #45 <a href="https://github.com/Thanane15M/telegram-agent-router">Thanane15M/telegram-agent-router</a> |
+| R | 1 | ▍ | 0 | #26 <a href="https://github.com/Gepomay/petit_duc">Gepomay/petit&#95;duc</a> |
+| Vue | 1 | ▍ | 0 | #47 <a href="https://github.com/tuthur9A/aggregatorvue">tuthur9A/aggregatorvue</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -389,7 +412,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./mauritius.md">← 🇲🇺 Mauritius</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./mexico.md">🇲🇽 Mexico →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

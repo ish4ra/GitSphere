@@ -4,19 +4,20 @@
 
 # 🇪🇨 Ecuador
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><a href="../ecuador.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/ecuador.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 912</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 100</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 26 Nov 2026 | <a href="../../data/contributors/EC.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;48k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EC.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>28 Nov 2025</b> to <b>28 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/rowanseymour"><img src="https://avatars.githubusercontent.com/u/675558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rowanseymour"><b>Rowan Seymour</b></a><br><sub>&#64;rowanseymour · 86 followers</sub></td>
 <td align="right"><b>6,998</b></td>
 <td align="right">4,253</td>
@@ -33,7 +34,7 @@
 <td align="right">63</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/jxlarrea"><img src="https://avatars.githubusercontent.com/u/309902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxlarrea"><b>Xavier Larrea</b></a><br><sub>&#64;jxlarrea · 196 followers</sub></td>
 <td align="right"><b>5,678</b></td>
 <td align="right">5,542</td>
@@ -42,7 +43,7 @@
 <td align="right">14</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Patogol35"><img src="https://avatars.githubusercontent.com/u/128660919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patogol35"><b>Jorge Patricio Santamaría Cherrez</b></a><br><sub>&#64;Patogol35 · 65 followers</sub></td>
 <td align="right"><b>5,025</b></td>
 <td align="right">5,009</td>
@@ -926,6 +927,62 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Rowan Seymour](https://github.com/rowanseymour) <sub>&#64;rowanseymour</sub> | **2,550** | #1 |
+| 🥈 | [Mike Hardy](https://github.com/mikehardy) <sub>&#64;mikehardy</sub> | **323** | #6 |
+| 🥉 | [Saúl Piña](https://github.com/sauljabin) <sub>&#64;sauljabin</sub> | **315** | #13 |
+| 4 | [Santos Gallegos](https://github.com/stsewd) <sub>&#64;stsewd</sub> | **218** | #15 |
+| 5 | [Diego Medardo Saavedra García](https://github.com/statick88) <sub>&#64;statick88</sub> | **176** | #5 |
+| 6 | [Patricio Palacios](https://github.com/ppalacios92) <sub>&#64;ppalacios92</sub> | **98** | #11 |
+| 7 | [Cristopher Coronado](https://github.com/cristofima) <sub>&#64;cristofima</sub> | **92** | #10 |
+| 8 | [Ramón Chancay Ortega](https://github.com/devrchancay) <sub>&#64;devrchancay</sub> | **92** | #25 |
+| 9 | [Jonathan Vargas](https://github.com/vargasjona) <sub>&#64;vargasjona</sub> | **86** | #22 |
+| 10 | [Nico Serrano](https://github.com/NicoSerranoP) <sub>&#64;NicoSerranoP</sub> | **80** | #19 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Mike Hardy](https://github.com/mikehardy) <sub>&#64;mikehardy</sub> | **957** | #6 |
+| 🥈 | [Santos Gallegos](https://github.com/stsewd) <sub>&#64;stsewd</sub> | **254** | #15 |
+| 🥉 | [Rowan Seymour](https://github.com/rowanseymour) <sub>&#64;rowanseymour</sub> | **125** | #1 |
+| 4 | [Nico Serrano](https://github.com/NicoSerranoP) <sub>&#64;NicoSerranoP</sub> | **123** | #19 |
+| 5 | [Saúl Piña](https://github.com/sauljabin) <sub>&#64;sauljabin</sub> | **62** | #13 |
+| 6 | [Eythan David](https://github.com/eythaann) <sub>&#64;eythaann</sub> | **21** | #14 |
+| 7 | [Sebastián Estrella](https://github.com/sestrella) <sub>&#64;sestrella</sub> | **14** | #23 |
+| 8 | [David Ruiz](https://github.com/Davichobits) <sub>&#64;Davichobits</sub> | **13** | #30 |
+| 9 | [Fernando Miño](https://github.com/fernandor777) <sub>&#64;fernandor777</sub> | **8** | #43 |
+| 10 | [Xavier Larrea](https://github.com/jxlarrea) <sub>&#64;jxlarrea</sub> | **7** | #2 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Diego Medardo Saavedra García](https://github.com/statick88) <sub>&#64;statick88</sub> | **246** | #5 |
+| 🥈 | [Saúl Piña](https://github.com/sauljabin) <sub>&#64;sauljabin</sub> | **114** | #13 |
+| 🥉 | [Cristopher Coronado](https://github.com/cristofima) <sub>&#64;cristofima</sub> | **69** | #10 |
+| 4 | [Rowan Seymour](https://github.com/rowanseymour) <sub>&#64;rowanseymour</sub> | **63** | #1 |
+| 5 | [David H. Caycedo Blum.](https://github.com/davidcoachdev) <sub>&#64;davidcoachdev</sub> | **58** | #12 |
+| 6 | [Nico Serrano](https://github.com/NicoSerranoP) <sub>&#64;NicoSerranoP</sub> | **48** | #19 |
+| 7 | [Santiago Gonzalez Toral](https://github.com/santteegt) <sub>&#64;santteegt</sub> | **45** | #16 |
+| 8 | [Santos Gallegos](https://github.com/stsewd) <sub>&#64;stsewd</sub> | **42** | #15 |
+| 9 | [Ramón Chancay Ortega](https://github.com/devrchancay) <sub>&#64;devrchancay</sub> | **24** | #25 |
+| 10 | [Mike Hardy](https://github.com/mikehardy) <sub>&#64;mikehardy</sub> | **19** | #6 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -938,7 +995,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./dr-congo.md">← 🇨🇩 DR Congo</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./egypt.md">🇪🇬 Egypt →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

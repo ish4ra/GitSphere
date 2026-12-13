@@ -4,41 +4,42 @@
 
 # 🇸🇿 Eswatini
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/eswatini.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/eswatini.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/eswatini.md">👥<br><sub>Developers</sub><br><sub>🟡 363</sub></a> | <a href="./contributors/eswatini.md">🔥<br><sub>Contributors</sub><br><sub>🟡 99</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/SZ.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;175 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SZ.json">JSON</a>
 
 > **Not yet re-verified.** 14 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Njabulo240.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Njabulo240/InventorySystem"><b>Njabulo240/InventorySystem</b></a><br><sub>An advanced Inventory Management System for managing IT assets, providing features such as inventory tracking, user man…</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">23</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/crypto-jobs-fyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crypto-jobs-fyi/crawler"><b>crypto-jobs-fyi/crawler</b></a><br><sub>The idea is to collect existing jobs directly from Web3 companies and aggregate them for future use and analysis</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/allGhostAnon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allGhostAnon/wifi-hacker-advanced"><b>allGhostAnon/wifi-hacker-advanced</b></a><br><sub>Using your Linux OS, now you can run this script on your terminal, and hack wifi anywhere. Simple and very fast, 100% w…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
@@ -726,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by No language detected (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 19 | ████████ | 13 | #29 <a href="https://github.com/Bheki-Freeman/ATM-System">Bheki-Freeman/ATM-System</a> |
+| Python | 12 | █████ | 22 | #2 <a href="https://github.com/crypto-jobs-fyi/crawler">crypto-jobs-fyi/crawler</a> |
+| HTML | 10 | ████▎ | 9 | #20 <a href="https://github.com/Dalubuhle-Dlamini/Diagnosis-App-Incomplete-">Dalubuhle-Dlamini/Diagnosis-App-Incompl…</a> |
+| PHP | 9 | ███▊ | 10 | #8 <a href="https://github.com/nigeljohnson73/gStation">nigeljohnson73/gStation</a> |
+| Jupyter Notebook | 8 | ███▍ | 12 | #7 <a href="https://github.com/Mtsetfosisekelo/Variance-Gamma-Model-Calibration">Mtsetfosisekelo/Variance-Gamma-Model-Ca…</a> |
+| JavaScript | 8 | ███▍ | 10 | #11 <a href="https://github.com/TheFaro/TheFaro.github.io">TheFaro/TheFaro.github.io</a> |
+| C++ | 6 | ██▌ | 6 | #26 <a href="https://github.com/umuntfunje/Quiet">umuntfunje/Quiet</a> |
+| Java | 5 | ██▏ | 8 | #14 <a href="https://github.com/opensourcedlife/book_app">opensourcedlife/book&#95;app</a> |
+| CSS | 4 | █▋ | 11 | #4 <a href="https://github.com/SiveMdluli/My-Portfolio">SiveMdluli/My-Portfolio</a> |
+| TypeScript | 4 | █▋ | 5 | #15 <a href="https://github.com/rapthar/sync">rapthar/sync</a> |
+| C# | 2 | ▉ | 40 | #1 <a href="https://github.com/Njabulo240/InventorySystem">Njabulo240/InventorySystem</a> |
+| Shell | 2 | ▉ | 8 | #3 <a href="https://github.com/allGhostAnon/wifi-hacker-advanced">allGhostAnon/wifi-hacker-advanced</a> |
+| Ruby | 2 | ▉ | 3 | #13 <a href="https://github.com/KDlamini/Recipe-app">KDlamini/Recipe-app</a> |
+| Go | 2 | ▉ | 2 | #37 <a href="https://github.com/blueberryorg/public">blueberryorg/public</a> |
+| MDX | 1 | ▍ | 6 | #5 <a href="https://github.com/Addis-AI-Org/addis-ai-docs">Addis-AI-Org/addis-ai-docs</a> |
+| Vue | 1 | ▍ | 4 | #6 <a href="https://github.com/patiesoft/Law-Of-Contract">patiesoft/Law-Of-Contract</a> |
+| C | 1 | ▍ | 2 | #24 <a href="https://github.com/MikeMalindzisa/printf-test">MikeMalindzisa/printf-test</a> |
+| Astro | 1 | ▍ | 1 | #46 <a href="https://github.com/KJM80/falling-scene-ff64">KJM80/falling-scene-ff64</a> |
+| Dart | 1 | ▍ | 1 | #48 <a href="https://github.com/lihleronaldofakudze/sikolwa">lihleronaldofakudze/sikolwa</a> |
+| Hack | 1 | ▍ | 1 | #72 <a href="https://github.com/Sindvokhumalo/student-information-system-demo">Sindvokhumalo/student-information-syste…</a> |
+| Kotlin | 1 | ▍ | 1 | #61 <a href="https://github.com/Nimzas/Nimza-AI">Nimzas/Nimza-AI</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Africa:</b> 🇧🇼 <a href="./botswana.md">Botswana</a> · 🇱🇸 <a href="./lesotho.md">Lesotho</a> · 🇳🇦 <a href="./namibia.md">Namibia</a> · 🇿🇦 <a href="./south-africa.md">South Africa</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./estonia.md">← 🇪🇪 Estonia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./ethiopia.md">🇪🇹 Ethiopia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

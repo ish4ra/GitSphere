@@ -4,19 +4,20 @@
 
 # 🇬🇦 Gabon
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><a href="../gabon.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/gabon.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟡 361</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 109</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **109** | 25 Nov 2026 | <a href="../../data/contributors/GA.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>109</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>25 Nov 2025</b> to <b>25 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Ggboykxz"><img src="https://avatars.githubusercontent.com/u/178436499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ggboykxz"><b>Mr. ROBOT</b></a><br><sub>&#64;Ggboykxz · 30 followers</sub></td>
 <td align="right"><b>4,643</b></td>
 <td align="right">2,926</td>
@@ -33,7 +34,7 @@
 <td align="right">54</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/Kezayi"><img src="https://avatars.githubusercontent.com/u/154622084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kezayi"><b>Michel NGWA AYI</b></a><br><sub>&#64;Kezayi · 2 followers</sub></td>
 <td align="right"><b>1,139</b></td>
 <td align="right">1,135</td>
@@ -42,7 +43,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Crazynotdev"><img src="https://avatars.githubusercontent.com/u/186198574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crazynotdev"><b>ZynXx</b></a><br><sub>&#64;Crazynotdev · 16 followers</sub></td>
 <td align="right"><b>755</b></td>
 <td align="right">699</td>
@@ -923,89 +924,78 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/davcode92"><img src="https://avatars.githubusercontent.com/u/146979485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davcode92"><b>Davy Methe Nzeng</b></a><br><sub>&#64;davcode92 · 108 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/waltysama"><img src="https://avatars.githubusercontent.com/u/29609768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waltysama"><b>Menany Walty</b></a><br><sub>&#64;waltysama · 1 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/hamiltondarryl"><img src="https://avatars.githubusercontent.com/u/44721587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamiltondarryl"><b>MAHANGA BOULINGUI Hamilton Darryl</b></a><br><sub>&#64;hamiltondarryl · 27 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/StrikeG2"><img src="https://avatars.githubusercontent.com/u/97973752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StrikeG2"><b>Jérémie M.</b></a><br><sub>&#64;StrikeG2 · 5 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/Symphori"><img src="https://avatars.githubusercontent.com/u/139792048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Symphori"><b>NGOUA BEKALE Symphorien</b></a><br><sub>&#64;Symphori · 2 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/Arthur241g"><img src="https://avatars.githubusercontent.com/u/139811684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arthur241g"><b>Arthur Crown</b></a><br><sub>&#64;Arthur241g · 2 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/EbamcoDjatto"><img src="https://avatars.githubusercontent.com/u/20635097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EbamcoDjatto"><b>Ebamco Djatto</b></a><br><sub>&#64;EbamcoDjatto · 3 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/esperanceengineer"><img src="https://avatars.githubusercontent.com/u/40761920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esperanceengineer"><b>Espérance Engineer</b></a><br><sub>&#64;esperanceengineer · 3 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/Sevan1110"><img src="https://avatars.githubusercontent.com/u/205206964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sevan1110"><b>Sevan Kedesh IKISSA PENDY</b></a><br><sub>&#64;Sevan1110 · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–109
+
+<details>
+<summary><b>Ranks 101–109</b></summary>
+
+| # | Developer | Contributions | Commits | PRs | Reviews | Issues |
+| --: | :-- | --: | --: | --: | --: | --: |
+| 101 | [Davy Methe Nzeng](https://github.com/davcode92) <sub>&#64;davcode92</sub> | **2** | 1 | 0 | 0 | 0 |
+| 102 | [Menany Walty](https://github.com/waltysama) <sub>&#64;waltysama</sub> | **2** | 1 | 0 | 0 | 0 |
+| 103 | [MAHANGA BOULINGUI Hamilton Darryl](https://github.com/hamiltondarryl) <sub>&#64;hamiltondarryl</sub> | **2** | 0 | 0 | 0 | 0 |
+| 104 | [Jérémie M.](https://github.com/StrikeG2) <sub>&#64;StrikeG2</sub> | **2** | 0 | 0 | 0 | 0 |
+| 105 | [NGOUA BEKALE Symphorien](https://github.com/Symphori) <sub>&#64;Symphori</sub> | **2** | 0 | 0 | 0 | 1 |
+| 106 | [Arthur Crown](https://github.com/Arthur241g) <sub>&#64;Arthur241g</sub> | **1** | 1 | 0 | 0 | 0 |
+| 107 | [Ebamco Djatto](https://github.com/EbamcoDjatto) <sub>&#64;EbamcoDjatto</sub> | **1** | 0 | 0 | 0 | 0 |
+| 108 | [Espérance Engineer](https://github.com/esperanceengineer) <sub>&#64;esperanceengineer</sub> | **1** | 0 | 0 | 0 | 0 |
+| 109 | [Sevan Kedesh IKISSA PENDY](https://github.com/Sevan1110) <sub>&#64;Sevan1110</sub> | **1** | 0 | 0 | 0 | 0 |
+
+</details>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Mr. ROBOT](https://github.com/Ggboykxz) <sub>&#64;Ggboykxz</sub> | **1,470** | #1 |
+| 🥈 | [Sevan Kedesh IKISSA PENDY](https://github.com/Kedesh11) <sub>&#64;Kedesh11</sub> | **109** | #9 |
+| 🥉 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **104** | #5 |
+| 4 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **100** | #4 |
+| 5 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **69** | #20 |
+| 6 | [waly le dev](https://github.com/waly2020) <sub>&#64;waly2020</sub> | **45** | #22 |
+| 7 | [Glenn Ntoutoume](https://github.com/glennNTM) <sub>&#64;glennNTM</sub> | **41** | #10 |
+| 8 | [Youssouf ⚜️](https://github.com/Yusufibin) <sub>&#64;Yusufibin</sub> | **30** | #16 |
+| 9 | [WORA SOUAMY Louis Martin](https://github.com/lmlouis) <sub>&#64;lmlouis</sub> | **29** | #25 |
+| 10 | [Roger-241](https://github.com/Roger-237) <sub>&#64;Roger-237</sub> | **29** | #35 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Mr. ROBOT](https://github.com/Ggboykxz) <sub>&#64;Ggboykxz</sub> | **23** | #1 |
+| 🥈 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **17** | #4 |
+| 🥉 | [Dylan ONDO](https://github.com/Dylan245-droid) <sub>&#64;Dylan245-droid</sub> | **3** | #18 |
+| 4 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **3** | #20 |
+| 5 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **2** | #5 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Mr. ROBOT](https://github.com/Ggboykxz) <sub>&#64;Ggboykxz</sub> | **54** | #1 |
+| 🥈 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **37** | #20 |
+| 🥉 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **26** | #4 |
+| 4 | [WORA SOUAMY Louis Martin](https://github.com/lmlouis) <sub>&#64;lmlouis</sub> | **15** | #25 |
+| 5 | [Auclair Arnold](https://github.com/SHOOMY-241) <sub>&#64;SHOOMY-241</sub> | **2** | #85 |
+| 6 | [WillmoCode](https://github.com/wilfried-maurice) <sub>&#64;wilfried-maurice</sub> | **2** | #90 |
+| 7 | [Michel NGWA AYI](https://github.com/Kezayi) <sub>&#64;Kezayi</sub> | **1** | #2 |
+| 8 | [Youssouf ⚜️](https://github.com/Yusufibin) <sub>&#64;Yusufibin</sub> | **1** | #16 |
+| 9 | [Cedric Megnie N.](https://github.com/stoneC0der) <sub>&#64;stoneC0der</sub> | **1** | #46 |
+| 10 | [Nospi Nick](https://github.com/nospi510) <sub>&#64;nospi510</sub> | **1** | #50 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -1019,7 +1009,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇨🇫 <a href="./central-african-republic.md">Central African Republic</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇶 <a href="./equatorial-guinea.md">Equatorial Guinea</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a> · 🇸🇹 <a href="./sao-tome-principe.md">São Tomé &amp; Príncipe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./french-southern-territories.md">← 🇹🇫 French Southern Territories</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./gambia.md">🇬🇲 Gambia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,19 +4,20 @@
 
 # 🇰🇮 Kiribati
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><a href="../kiribati.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/kiribati.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟡 24</sub></a> | <a href="../developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟡 39</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 16</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **16** | 04 Dec 2026 | <a href="../../data/contributors/KI.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KI.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Lambdius"><img src="https://avatars.githubusercontent.com/u/108626255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lambdius"><b>Daniil</b></a><br><sub>&#64;Lambdius · 31 followers</sub></td>
 <td align="right"><b>1,341</b></td>
 <td align="right">1,137</td>
@@ -33,7 +34,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/bekarakaranabutae-oss"><img src="https://avatars.githubusercontent.com/u/246492569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekarakaranabutae-oss"><b>KEVIN TAAKE</b></a><br><sub>&#64;bekarakaranabutae-oss · 4 followers</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">138</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Aj-Kazza"><img src="https://avatars.githubusercontent.com/u/97129023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aj-Kazza"><b>Ari-John Katia</b></a><br><sub>&#64;Aj-Kazza · 0 followers</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">134</td>
@@ -170,6 +171,33 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Daniil](https://github.com/Lambdius) <sub>&#64;Lambdius</sub> | **197** | #1 |
+| 🥈 | [Ari-John Katia](https://github.com/Aj-Kazza) <sub>&#64;Aj-Kazza</sub> | **8** | #3 |
+| 🥉 | [Mote Nakau](https://github.com/MoteNakau) <sub>&#64;MoteNakau</sub> | **2** | #7 |
+| 4 | [WhyTho?](https://github.com/James1348) <sub>&#64;James1348</sub> | **1** | #8 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Riteta Rimon](https://github.com/riteta-rimon) <sub>&#64;riteta-rimon</sub> | **5** | #11 |
+| 🥈 | [Daniil](https://github.com/Lambdius) <sub>&#64;Lambdius</sub> | **1** | #1 |
+| 🥉 | [hellopir2](https://github.com/hellopir2) <sub>&#64;hellopir2</sub> | **1** | #6 |
+| 4 | [truneosprinter](https://github.com/truneosprinter) <sub>&#64;truneosprinter</sub> | **1** | #9 |
+| 5 | [Aleksandr](https://github.com/marukiyoko) <sub>&#64;marukiyoko</sub> | **1** | #16 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -182,7 +210,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇬🇺 <a href="./guam.md">Guam</a> · 🇲🇭 <a href="./marshall-islands.md">Marshall Islands</a> · 🇫🇲 <a href="./micronesia.md">Micronesia</a> · 🇳🇷 <a href="./nauru.md">Nauru</a> · 🇲🇵 <a href="./northern-mariana-islands.md">Northern Mariana Islands</a> · 🇵🇼 <a href="./palau.md">Palau</a> · 🇺🇲 <a href="./u-s-outlying-islands.md">U.S. Outlying Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./kenya.md">← 🇰🇪 Kenya</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./kosovo.md">🇽🇰 Kosovo →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

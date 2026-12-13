@@ -4,41 +4,42 @@
 
 # 🇼🇸 Samoa
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/samoa.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/samoa.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 38</sub> | <a href="./developers/samoa.md">👥<br><sub>Developers</sub><br><sub>🟡 45</sub></a> | <a href="./contributors/samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 13 Dec 2026 | <a href="../data/WS.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;43 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/WS.json">JSON</a>
 
 > **Not yet re-verified.** 24 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/njustup70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/njustup70/Reactor70"><b>njustup70/Reactor70</b></a><br><sub>南京理工大学 ROBOCON-Up70 机器人队 嵌入式电控框架仓库 REACTOR70框架</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">14</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/sita-samoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sita-samoa/sita-membership"><b>sita-samoa/sita-membership</b></a><br><sub>VILT (Vue.js, Inertia.js, Laravel, Tailwind CSS) repo for SITA Membership Database</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/SamoaCodeHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamoaCodeHub/website"><b>SamoaCodeHub/website</b></a><br><sub>Samoa Code Hub Website built with Svelte-Kit by local developers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -292,6 +293,26 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>10 languages</b> — led by No language detected (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 18 | ████████ | 4 | #7 <a href="https://github.com/ainsofs/presentations">ainsofs/presentations</a> |
+| JavaScript | 5 | ██▎ | 9 | #4 <a href="https://github.com/Green-Ranger11/toloa-ui">Green-Ranger11/toloa-ui</a> |
+| C++ | 3 | █▍ | 9 | #1 <a href="https://github.com/njustup70/Reactor70">njustup70/Reactor70</a> |
+| Python | 3 | █▍ | 2 | #8 <a href="https://github.com/Radr443/SSLChecker">Radr443/SSLChecker</a> |
+| HTML | 3 | █▍ | 0 | #16 <a href="https://github.com/ahkeewan/ahkeewan.github.io">ahkeewan/ahkeewan.github.io</a> |
+| Shell | 2 | ▉ | 4 | #5 <a href="https://github.com/genebarker/frontaccounting">genebarker/frontaccounting</a> |
+| PHP | 1 | ▌ | 7 | #2 <a href="https://github.com/sita-samoa/sita-membership">sita-samoa/sita-membership</a> |
+| Svelte | 1 | ▌ | 7 | #3 <a href="https://github.com/SamoaCodeHub/website">SamoaCodeHub/website</a> |
+| Dart | 1 | ▌ | 1 | #9 <a href="https://github.com/SPREP/tms-mobile">SPREP/tms-mobile</a> |
+| TypeScript | 1 | ▌ | 0 | #24 <a href="https://github.com/Hamobcdev/pacific-commerce-node">Hamobcdev/pacific-commerce-node</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -305,7 +326,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./rwanda.md">← 🇷🇼 Rwanda</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./san-marino.md">🇸🇲 San Marino →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,41 +4,42 @@
 
 # 🇬🇾 Guyana
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/guyana.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/guyana.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guyana.md">👥<br><sub>Developers</sub><br><sub>🟡 281</sub></a> | <a href="./contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 82</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GY.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GY.json">JSON</a>
 
 > **Not yet re-verified.** 45 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/LUCKYS1NGHH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell"><b>LUCKYS1NGHH/ChillPill-Shell</b></a><br><sub>A Lightweight and feature-rich dynamic pill bar made for No Dedicated GPU machines for Hyprland</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">26</td>
 <td>QML</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/Kademlia"><b>JoshuaKissoon/Kademlia</b></a><br><sub>A Java implementation of Kademlia Routing Protocol and DHT</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">71</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/panoply.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panoply/vscode-liquid"><b>panoply/vscode-liquid</b></a><br><sub>💧Liquid language support for VS Code</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">26</td>
@@ -726,6 +727,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by No language detected (36 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 36 | ████████ | 31 | #15 <a href="https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5">zer0bytz/Beelink-SER5-Pro-MacOS15.5</a> |
+| HTML | 13 | ██▉ | 7 | #20 <a href="https://github.com/codedbychavez/react-docker-live-reload">codedbychavez/react-docker-live-reload</a> |
+| Python | 8 | █▊ | 19 | #17 <a href="https://github.com/vorsocom/mugen">vorsocom/mugen</a> |
+| JavaScript | 7 | █▌ | 25 | #13 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
+| Java | 6 | █▍ | 201 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
+| TypeScript | 5 | █▏ | 342 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
+| PHP | 4 | ▉ | 34 | #10 <a href="https://github.com/MichaelATang/CSE2102">MichaelATang/CSE2102</a> |
+| Dart | 3 | ▋ | 5 | #22 <a href="https://github.com/racMart00/patch_d2lod_1-14d">racMart00/patch&#95;d2lod&#95;1-14d</a> |
+| R | 3 | ▋ | 0 | #55 <a href="https://github.com/NMelville2000/Shein_Data_Cleaning_Assignment">NMelville2000/Shein&#95;Data&#95;Cleaning&#95;Assig…</a> |
+| QML | 2 | ▌ | 263 | #1 <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell">LUCKYS1NGHH/ChillPill-Shell</a> |
+| C | 2 | ▌ | 67 | #8 <a href="https://github.com/WebPlatformForEmbedded/libwpe">WebPlatformForEmbedded/libwpe</a> |
+| CSS | 2 | ▌ | 3 | #31 <a href="https://github.com/DSTitan/E621-E926-Themes">DSTitan/E621-E926-Themes</a> |
+| Liquid | 1 | ▎ | 149 | #4 <a href="https://github.com/panoply/syncify">panoply/syncify</a> |
+| BitBake | 1 | ▎ | 85 | #6 <a href="https://github.com/WebPlatformForEmbedded/meta-wpe">WebPlatformForEmbedded/meta-wpe</a> |
+| Objective-C | 1 | ▎ | 48 | #9 <a href="https://github.com/rob-miller/rTracker">rob-miller/rTracker</a> |
+| Logtalk | 1 | ▎ | 12 | #12 <a href="https://github.com/sandogeorge/webtalk">sandogeorge/webtalk</a> |
+| Batchfile | 1 | ▎ | 1 | #35 <a href="https://github.com/Devon-Wintz/PythonExtensionInstaller">Devon-Wintz/PythonExtensionInstaller</a> |
+| Hack | 1 | ▎ | 1 | #46 <a href="https://github.com/kaiserxtrm/innerbagotvillecdc">kaiserxtrm/innerbagotvillecdc</a> |
+| GDScript | 1 | ▎ | 0 | #87 <a href="https://github.com/devsalt-png/pilgrimage">devsalt-png/pilgrimage</a> |
+| Lua | 1 | ▎ | 0 | #98 <a href="https://github.com/Gopmyc973/Inudaris_Error_Versions">Gopmyc973/Inudaris&#95;Error&#95;Versions</a> |
+| Shell | 1 | ▎ | 0 | #100 <a href="https://github.com/Invernisoft-Inc/neovim-conf">Invernisoft-Inc/neovim-conf</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./guinea-bissau.md">← 🇬🇼 Guinea-Bissau</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./haiti.md">🇭🇹 Haiti →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

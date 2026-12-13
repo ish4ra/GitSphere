@@ -4,39 +4,40 @@
 
 # 🇱🇷 Liberia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/liberia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/liberia.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/liberia.md">👥<br><sub>Developers</sub><br><sub>🟡 830</sub></a> | <a href="./contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 112</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LR.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LR.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/JimmyLiang-lzm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JimmyLiang-lzm/biliDownloader_GUI"><b>JimmyLiang-lzm/biliDownloader&#95;GUI</b></a><br><sub>B站视频下载程序，BiliBili视频下载器，支持下载B站视频、交互\互动视频，支持下载区域限制视频资源。Bili Downloader GUI Program for Stable.😊</sub></td>
 <td align="right"><b>867</b></td>
 <td align="right">73</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/livingstyleguide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/livingstyleguide/livingstyleguide"><b>livingstyleguide/livingstyleguide</b></a><br><sub>Easily create front-end style guides with Markdown and Sass/SCSS.</sub></td>
 <td align="right"><b>866</b></td>
 <td align="right">81</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/RobertWeijie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertWeijie/IS-KnowledgeBase"><b>RobertWeijie/IS-KnowledgeBase</b></a><br><sub>来华留学生共享库 Foreign Students in China</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">0</td>
@@ -724,6 +725,35 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>19 languages</b> — led by No language detected (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 23 | ████████ | 143 | #3 <a href="https://github.com/RobertWeijie/IS-KnowledgeBase">RobertWeijie/IS-KnowledgeBase</a> |
+| HTML | 18 | ██████▎ | 24 | #15 <a href="https://github.com/Kwagei/week-1-portfolio-website-Mark1993Monger">Kwagei/week-1-portfolio-website-Mark199…</a> |
+| Python | 13 | ████▌ | 972 | #1 <a href="https://github.com/JimmyLiang-lzm/biliDownloader_GUI">JimmyLiang-lzm/biliDownloader&#95;GUI</a> |
+| TypeScript | 12 | ████▏ | 17 | #12 <a href="https://github.com/RA9/tan-compose">RA9/tan-compose</a> |
+| CSS | 7 | ██▍ | 8 | #23 <a href="https://github.com/eNyanforh/mycampus.io">eNyanforh/mycampus.io</a> |
+| JavaScript | 5 | █▊ | 9 | #11 <a href="https://github.com/mdsomah/nir-statistic-webapp">mdsomah/nir-statistic-webapp</a> |
+| Shell | 4 | █▍ | 114 | #4 <a href="https://github.com/ryanmsartor/RGXX-Custom-MinUI-Paks">ryanmsartor/RGXX-Custom-MinUI-Paks</a> |
+| PHP | 4 | █▍ | 39 | #7 <a href="https://github.com/fhteam/laravel-amqp">fhteam/laravel-amqp</a> |
+| C# | 3 | █ | 4 | #19 <a href="https://github.com/holderj-dev/Maui.CircularProgress.Net">holderj-dev/Maui.CircularProgress.Net</a> |
+| C | 2 | ▊ | 6 | #13 <a href="https://github.com/timtjoe/tokenizer">timtjoe/tokenizer</a> |
+| Ruby | 1 | ▍ | 866 | #2 <a href="https://github.com/livingstyleguide/livingstyleguide">livingstyleguide/livingstyleguide</a> |
+| Objective-C | 1 | ▍ | 77 | #6 <a href="https://github.com/midnightchip/SnapBack">midnightchip/SnapBack</a> |
+| Java | 1 | ▍ | 3 | #14 <a href="https://github.com/Last-Mile-Health/Palm-Kiosk">Last-Mile-Health/Palm-Kiosk</a> |
+| Blade | 1 | ▍ | 2 | #30 <a href="https://github.com/tangaye/schoolmate">tangaye/schoolmate</a> |
+| LLVM | 1 | ▍ | 2 | #18 <a href="https://github.com/cruso003/conduit">cruso003/conduit</a> |
+| Batchfile | 1 | ▍ | 1 | #90 <a href="https://github.com/OrangeLiberia/DataDictionary">OrangeLiberia/DataDictionary</a> |
+| Dart | 1 | ▍ | 1 | #38 <a href="https://github.com/ashford232/dkdocs">ashford232/dkdocs</a> |
+| Lua | 1 | ▍ | 1 | #63 <a href="https://github.com/galakpaigates/flappy_bird">galakpaigates/flappy&#95;bird</a> |
+| Stata | 1 | ▍ | 1 | #32 <a href="https://github.com/ddolo/ipachecksetup">ddolo/ipachecksetup</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +766,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./lesotho.md">← 🇱🇸 Lesotho</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./libya.md">🇱🇾 Libya →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

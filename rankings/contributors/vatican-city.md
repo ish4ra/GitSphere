@@ -4,19 +4,20 @@
 
 # 🇻🇦 Vatican City
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><a href="../vatican-city.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/vatican-city.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../vatican-city.md">⭐<br><sub>Repositories</sub><br><sub>🟡 58</sub></a> | <a href="../developers/vatican-city.md">👥<br><sub>Developers</sub><br><sub>🟢 100</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 42</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **42** | 05 Dec 2026 | <a href="../../data/contributors/VA.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VA.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/mateitheking"><img src="https://avatars.githubusercontent.com/u/97748235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mateitheking"><b>Ami</b></a><br><sub>&#64;mateitheking · 0 followers</sub></td>
 <td align="right"><b>646</b></td>
 <td align="right">632</td>
@@ -33,7 +34,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/halavah"><img src="https://avatars.githubusercontent.com/u/55541070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halavah"><b>halavah</b></a><br><sub>&#64;halavah · 36 followers</sub></td>
 <td align="right"><b>624</b></td>
 <td align="right">570</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Ventexx"><img src="https://avatars.githubusercontent.com/u/65915321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ventexx"><b>Ventex</b></a><br><sub>&#64;Ventexx · 5 followers</sub></td>
 <td align="right"><b>317</b></td>
 <td align="right">314</td>
@@ -404,6 +405,34 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [pdasilva11](https://github.com/pdasilva11) <sub>&#64;pdasilva11</sub> | **24** | #4 |
+| 🥈 | [Ami](https://github.com/mateitheking) <sub>&#64;mateitheking</sub> | **7** | #1 |
+| 🥉 | [amogus](https://github.com/Czuowuek-SOS) <sub>&#64;Czuowuek-SOS</sub> | **1** | #5 |
+| 4 | [Lorenzo Breda](https://github.com/LBreda) <sub>&#64;LBreda</sub> | **1** | #10 |
+| 5 | [Ayan The Alpha 2655](https://github.com/game-web-maker) <sub>&#64;game-web-maker</sub> | **1** | #20 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Ami](https://github.com/mateitheking) <sub>&#64;mateitheking</sub> | **1** | #1 |
+| 🥈 | [amogus](https://github.com/Czuowuek-SOS) <sub>&#64;Czuowuek-SOS</sub> | **1** | #5 |
+| 🥉 | [NOPR9D ☄️](https://github.com/NOPR9D) <sub>&#64;NOPR9D</sub> | **1** | #14 |
+| 4 | [dru91ce](https://github.com/dru91ce) <sub>&#64;dru91ce</sub> | **1** | #23 |
+| 5 | [TAST](https://github.com/TAST114) <sub>&#64;TAST114</sub> | **1** | #30 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -416,7 +445,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./vanuatu.md">← 🇻🇺 Vanuatu</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./venezuela.md">🇻🇪 Venezuela →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,40 @@
 
 # 🇯🇪 Jersey
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><a href="../jersey.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/jersey.md">Top Contributors</a></sub>
+| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 89</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 89</sub> | <a href="../contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 23</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **89** | 06 Dec 2026 | <a href="../../data/developers/JE.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>89</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JE.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/digitalbuddha"><img src="https://avatars.githubusercontent.com/u/4528092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitalbuddha"><b>Mike Nakhimovich</b></a><br><sub>&#64;digitalbuddha</sub></td>
 <td align="right"><b>792</b></td>
 <td align="right">84</td>
 <td><sub>The dirty (jersey)</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/simonbrowndotje"><img src="https://avatars.githubusercontent.com/u/1009874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonbrowndotje"><b>Simon Brown</b></a><br><sub>&#64;simonbrowndotje</sub></td>
 <td align="right"><b>766</b></td>
 <td align="right">5</td>
 <td><sub>Jersey, Channel Islands</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/acjay"><img src="https://avatars.githubusercontent.com/u/1256382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acjay"><b>Alan Johnson</b></a><br><sub>&#64;acjay</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">77</td>
@@ -647,6 +648,23 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 5 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| South Jersey | 11 | ████████ | #6 <a href="https://github.com/chrisbraddock">&#64;chrisbraddock</a> |
+| Northern New Jersey | 6 | ████▍ | #24 <a href="https://github.com/Monkman06">&#64;Monkman06</a> |
+| Central Jersey | 5 | ███▋ | #3 <a href="https://github.com/acjay">&#64;acjay</a> |
+| Central New Jersey | 5 | ███▋ | #13 <a href="https://github.com/dmnapolitano">&#64;dmnapolitano</a> |
+| North Jersey | 3 | ██▏ | #53 <a href="https://github.com/ggibson2371">&#64;ggibson2371</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -658,7 +676,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./japan.md">← 🇯🇵 Japan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./jordan.md">🇯🇴 Jordan →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

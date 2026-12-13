@@ -4,39 +4,40 @@
 
 # 🇦🇮 Anguilla
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/anguilla.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/anguilla.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 24</sub> | <a href="./developers/anguilla.md">👥<br><sub>Developers</sub><br><sub>🟢 25</sub></a> | <a href="./contributors/anguilla.md">🔥<br><sub>Contributors</sub><br><sub>🟢 10</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 13 Dec 2026 | <a href="../data/AI.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>24</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;43 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AI.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/datahaven-net.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/datahaven-net/epp-python-client"><b>datahaven-net/epp-python-client</b></a><br><sub>Python-based Extensible Provisioning Protocol (EPP) client</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/KarmaApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KarmaApp/eos-karma-tokens"><b>KarmaApp/eos-karma-tokens</b></a><br><sub>eosio.token for KARMA</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/LandslideNetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LandslideNetwork/slide-sdk"><b>LandslideNetwork/slide-sdk</b></a><br><sub>SLIDE SDK: Seamless IBC integration for Avalanche. Connect AVAX ecosystem to IBC-enabled chains effortlessly. Build cro…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
@@ -192,6 +193,27 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>11 languages</b> — led by No language detected (11 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 11 | ████████ | 1 | #7 <a href="https://github.com/EdithmarTorres/My-UCC-App">EdithmarTorres/My-UCC-App</a> |
+| Python | 4 | ██▉ | 23 | #1 <a href="https://github.com/datahaven-net/epp-python-client">datahaven-net/epp-python-client</a> |
+| C++ | 1 | ▊ | 7 | #2 <a href="https://github.com/KarmaApp/eos-karma-tokens">KarmaApp/eos-karma-tokens</a> |
+| Go | 1 | ▊ | 6 | #3 <a href="https://github.com/LandslideNetwork/slide-sdk">LandslideNetwork/slide-sdk</a> |
+| Objective-C | 1 | ▊ | 3 | #4 <a href="https://github.com/Ideora2026/CrashTools">Ideora2026/CrashTools</a> |
+| JavaScript | 1 | ▊ | 1 | #10 <a href="https://github.com/warte-kurz/relica-engine">warte-kurz/relica-engine</a> |
+| Makefile | 1 | ▊ | 1 | #9 <a href="https://github.com/ttalkkag/i-got-fired">ttalkkag/i-got-fired</a> |
+| TypeScript | 1 | ▊ | 1 | #6 <a href="https://github.com/KleinKodes/IntelliVerse">KleinKodes/IntelliVerse</a> |
+| ApacheConf | 1 | ▊ | 0 | #21 <a href="https://github.com/otadmin/hello-world">otadmin/hello-world</a> |
+| Ruby | 1 | ▊ | 0 | #15 <a href="https://github.com/delonbs/github-slideshow">delonbs/github-slideshow</a> |
+| Shell | 1 | ▊ | 0 | #23 <a href="https://github.com/shawnpjennings/monovision">shawnpjennings/monovision</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -204,7 +226,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./angola.md">← 🇦🇴 Angola</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./antarctica.md">🇦🇶 Antarctica →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

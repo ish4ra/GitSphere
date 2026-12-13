@@ -4,39 +4,40 @@
 
 # 🇨🇷 Costa Rica
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/costa-rica.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/costa-rica.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 920</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 113</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/CR.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;22k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CR.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/glittercowboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glittercowboy/taches-cc-resources"><b>glittercowboy/taches-cc-resources</b></a><br><sub>A collection of my favorite custom Claude Code resources to make life easier.</sub></td>
 <td align="right"><b>1,987</b></td>
 <td align="right">393</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Alpaca"><b>Jeffser/Alpaca</b></a><br><sub>🦙 Local and online AI hub</sub></td>
 <td align="right"><b>1,676</b></td>
 <td align="right">152</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/crsolver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crsolver/claude-pxl"><b>crsolver/claude-pxl</b></a></td>
 <td align="right"><b>781</b></td>
 <td align="right">101</td>
@@ -724,6 +725,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by Python (21 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 21 | ████████ | 4.4k | #2 <a href="https://github.com/Jeffser/Alpaca">Jeffser/Alpaca</a> |
+| No language detected | 17 | ██████▌ | 2.6k | #8 <a href="https://github.com/r0r0x-xx/AeroSpace-Cybersecurity">r0r0x-xx/AeroSpace-Cybersecurity</a> |
+| TypeScript | 11 | ████▎ | 4.4k | #1 <a href="https://github.com/glittercowboy/taches-cc-resources">glittercowboy/taches-cc-resources</a> |
+| JavaScript | 8 | ███ | 1.7k | #4 <a href="https://github.com/Klerith/mas-talento">Klerith/mas-talento</a> |
+| Java | 5 | █▉ | 1.9k | #5 <a href="https://github.com/labexp/osmtracker-android">labexp/osmtracker-android</a> |
+| Dart | 5 | █▉ | 907 | #16 <a href="https://github.com/Klerith/animate_do_package">Klerith/animate&#95;do&#95;package</a> |
+| HTML | 5 | █▉ | 716 | #27 <a href="https://github.com/glittercowboy/plugin-freedom-system">glittercowboy/plugin-freedom-system</a> |
+| Shell | 4 | █▌ | 999 | #11 <a href="https://github.com/Klerith/fernando-skills">Klerith/fernando-skills</a> |
+| C++ | 3 | █▏ | 737 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
+| PHP | 3 | █▏ | 730 | #15 <a href="https://github.com/Orphail/laravel-ddd">Orphail/laravel-ddd</a> |
+| Ruby | 3 | █▏ | 563 | #20 <a href="https://github.com/apokalipto/devise_saml_authenticatable">apokalipto/devise&#95;saml&#95;authenticatable</a> |
+| Jupyter Notebook | 2 | ▊ | 545 | #12 <a href="https://github.com/improbabilidades/PyX">improbabilidades/PyX</a> |
+| Go | 2 | ▊ | 435 | #28 <a href="https://github.com/ctreminiom/go-atlassian">ctreminiom/go-atlassian</a> |
+| CSS | 2 | ▊ | 388 | #23 <a href="https://github.com/Klerith/curso-VSCode">Klerith/curso-VSCode</a> |
+| Lua | 2 | ▊ | 290 | #33 <a href="https://github.com/datwaft/bubbly.nvim">datwaft/bubbly.nvim</a> |
+| Vue | 2 | ▊ | 179 | #85 <a href="https://github.com/simovilab/infobus-web">simovilab/infobus-web</a> |
+| CoffeeScript | 1 | ▍ | 492 | #7 <a href="https://github.com/darkguy2008/parallelshell">darkguy2008/parallelshell</a> |
+| Rust | 1 | ▍ | 139 | #41 <a href="https://github.com/ixpantia/faucet">ixpantia/faucet</a> |
+| C# | 1 | ▍ | 96 | #74 <a href="https://github.com/ElNinjaGaiden/Dapper.DataRepositories">ElNinjaGaiden/Dapper.DataRepositories</a> |
+| Zig | 1 | ▍ | 93 | #80 <a href="https://github.com/gruebite/zzz">gruebite/zzz</a> |
+| Kotlin | 1 | ▍ | 83 | #97 <a href="https://github.com/pencelab/CollapsingToolbarInCompose">pencelab/CollapsingToolbarInCompose</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +768,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central America:</b> 🇧🇿 <a href="./belize.md">Belize</a> · 🇸🇻 <a href="./el-salvador.md">El Salvador</a> · 🇬🇹 <a href="./guatemala.md">Guatemala</a> · 🇭🇳 <a href="./honduras.md">Honduras</a> · 🇲🇽 <a href="./mexico.md">Mexico</a> · 🇳🇮 <a href="./nicaragua.md">Nicaragua</a> · 🇵🇦 <a href="./panama.md">Panama</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./cook-islands.md">← 🇨🇰 Cook Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./cote-d-ivoire.md">🇨🇮 Côte d&#39;Ivoire →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,40 @@
 
 # 🇲🇱 Mali
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/mali.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/mali.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟡 746</sub></a> | <a href="./contributors/mali.md">🔥<br><sub>Contributors</sub><br><sub>🟡 126</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/ML.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;340 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ML.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/mkantem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkantem/tikzedt"><b>mkantem/tikzedt</b></a><br><sub>TikzEdt is a combined WYSIWYG/text editor designed for editing Tikz code.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/minato223.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minato223/journey_world"><b>minato223/journey&#95;world</b></a></td>
 <td align="right"><b>24</b></td>
 <td align="right">4</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Dayifour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dayifour/video_downloader"><b>Dayifour/video&#95;downloader</b></a><br><sub>Next.js web application for downloading YouTube videos by specifying the URL and desired quality, using yt-dlp to fetch…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">7</td>
@@ -724,6 +725,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by Python (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 17 | ████████ | 46 | #7 <a href="https://github.com/yeleman/nosms">yeleman/nosms</a> |
+| TypeScript | 14 | ██████▋ | 27 | #24 <a href="https://github.com/SEPTA-DEV/FlashForge">SEPTA-DEV/FlashForge</a> |
+| No language detected | 12 | █████▋ | 24 | #17 <a href="https://github.com/user0000111222sey/Morse_translator-TERMUX">user0000111222sey/Morse&#95;translator-TERM…</a> |
+| JavaScript | 10 | ████▊ | 57 | #3 <a href="https://github.com/Dayifour/video_downloader">Dayifour/video&#95;downloader</a> |
+| HTML | 8 | ███▊ | 21 | #9 <a href="https://github.com/RobotsMali-AI/datasets">RobotsMali-AI/datasets</a> |
+| PHP | 7 | ███▎ | 25 | #5 <a href="https://github.com/Ibracilinks/OrangeMoney">Ibracilinks/OrangeMoney</a> |
+| Java | 7 | ███▎ | 14 | #34 <a href="https://github.com/kdiawara96/gateWay">kdiawara96/gateWay</a> |
+| Dart | 6 | ██▉ | 43 | #2 <a href="https://github.com/minato223/journey_world">minato223/journey&#95;world</a> |
+| C | 3 | █▍ | 16 | #6 <a href="https://github.com/sudoping01/aws-kvs-webrtc-stream-dockerised">sudoping01/aws-kvs-webrtc-stream-docker…</a> |
+| CSS | 3 | █▍ | 4 | #63 <a href="https://github.com/Yt027/simple-login-form">Yt027/simple-login-form</a> |
+| Jupyter Notebook | 2 | █ | 6 | #15 <a href="https://github.com/Lex-corp-crypto/bambara-pos-tagging">Lex-corp-crypto/bambara-pos-tagging</a> |
+| Shell | 2 | █ | 4 | #42 <a href="https://github.com/diarray-hub/ubuntu-sway">diarray-hub/ubuntu-sway</a> |
+| Blade | 2 | █ | 3 | #55 <a href="https://github.com/GUIND0/kononkoulou">GUIND0/kononkoulou</a> |
+| C# | 1 | ▌ | 26 | #1 <a href="https://github.com/mkantem/tikzedt">mkantem/tikzedt</a> |
+| Rust | 1 | ▌ | 9 | #8 <a href="https://github.com/Ifiboys/rust-envsafe-cli">Ifiboys/rust-envsafe-cli</a> |
+| MATLAB | 1 | ▌ | 5 | #13 <a href="https://github.com/esch3r/Matlab-Proj">esch3r/Matlab-Proj</a> |
+| Kotlin | 1 | ▌ | 4 | #23 <a href="https://github.com/mohdiop/finkup-rest-api">mohdiop/finkup-rest-api</a> |
+| Ruby | 1 | ▌ | 3 | #40 <a href="https://github.com/touredri/blog">touredri/blog</a> |
+| HLSL | 1 | ▌ | 2 | #48 <a href="https://github.com/African-Dawn-Remaster-Team/african-dawn-remastered">African-Dawn-Remaster-Team/african-dawn…</a> |
+| R | 1 | ▌ | 1 | #90 <a href="https://github.com/BrainInSilico/ISIS">BrainInSilico/ISIS</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +767,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./maldives.md">← 🇲🇻 Maldives</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./malta.md">🇲🇹 Malta →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

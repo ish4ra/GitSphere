@@ -4,41 +4,42 @@
 
 # 🇵🇬 Papua New Guinea
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/papua-new-guinea.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/papua-new-guinea.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 554</sub></a> | <a href="./contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 92</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/PG.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;14 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PG.json">JSON</a>
 
 > **Not yet re-verified.** 6 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Kialakun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kialakun/RUL-estimation-using-CVAE-and-UKF"><b>Kialakun/RUL-estimation-using-CVAE-and-UKF</b></a><br><sub>Remaining Useful Life estimation using Convolutional Variation Autoencoder and Unscented Kalman Filter</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/aiposnem400-Candycruz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiposnem400-Candycruz/bakeysalce"><b>aiposnem400-Candycruz/bakeysalce</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/bambeul.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bambeul/Brainwave_Matrix_Intern"><b>bambeul/Brainwave&#95;Matrix&#95;Intern</b></a><br><sub>Task 1</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -726,6 +727,30 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>14 languages</b> — led by No language detected (43 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 43 | ████████ | 4 | #3 <a href="https://github.com/bambeul/Brainwave_Matrix_Intern">bambeul/Brainwave&#95;Matrix&#95;Intern</a> |
+| HTML | 24 | ████▌ | 2 | #2 <a href="https://github.com/aiposnem400-Candycruz/bakeysalce">aiposnem400-Candycruz/bakeysalce</a> |
+| TypeScript | 8 | █▌ | 4 | #6 <a href="https://github.com/ggi20244966-web/placepoint">ggi20244966-web/placepoint</a> |
+| JavaScript | 7 | █▎ | 0 | #17 <a href="https://github.com/23400473wemo/2026_GI423_FYP_An_Interactive_GIS-Web_Application_23400473">23400473wemo/2026&#95;GI423&#95;FYP&#95;An&#95;Interact…</a> |
+| Python | 5 | ▉ | 0 | #18 <a href="https://github.com/26250322kiwi-debug/huon-shop">26250322kiwi-debug/huon-shop</a> |
+| Jupyter Notebook | 3 | ▌ | 3 | #1 <a href="https://github.com/Kialakun/RUL-estimation-using-CVAE-and-UKF">Kialakun/RUL-estimation-using-CVAE-and-…</a> |
+| PHP | 3 | ▌ | 1 | #5 <a href="https://github.com/Ellieza/emba-application">Ellieza/emba-application</a> |
+| C++ | 1 | ▏ | 0 | #93 <a href="https://github.com/mroai/my-harness">mroai/my-harness</a> |
+| CSS | 1 | ▏ | 0 | #34 <a href="https://github.com/Beecay21/Websites">Beecay21/Websites</a> |
+| Dart | 1 | ▏ | 0 | #36 <a href="https://github.com/bninkama/kumu-klinik">bninkama/kumu-klinik</a> |
+| Kotlin | 1 | ▏ | 0 | #20 <a href="https://github.com/Ablegka/Paywise-PNG">Ablegka/Paywise-PNG</a> |
+| Ruby | 1 | ▏ | 0 | #31 <a href="https://github.com/Anassah/TRU_AVE">Anassah/TRU&#95;AVE</a> |
+| SCSS | 1 | ▏ | 0 | #79 <a href="https://github.com/kimgeita/kimberlygeita">kimgeita/kimberlygeita</a> |
+| Shell | 1 | ▏ | 0 | #25 <a href="https://github.com/Alisha-O/github-final-project">Alisha-O/github-final-project</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +764,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Melanesia:</b> 🇫🇯 <a href="./fiji.md">Fiji</a> · 🇳🇨 <a href="./new-caledonia.md">New Caledonia</a> · 🇸🇧 <a href="./solomon-islands.md">Solomon Islands</a> · 🇻🇺 <a href="./vanuatu.md">Vanuatu</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./panama.md">← 🇵🇦 Panama</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./paraguay.md">🇵🇾 Paraguay →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,41 +4,42 @@
 
 # 🇸🇹 São Tomé &amp; Príncipe
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/sao-tome-principe.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/sao-tome-principe.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 18</sub> | <a href="./developers/sao-tome-principe.md">👥<br><sub>Developers</sub><br><sub>🟡 21</sub></a> | <a href="./contributors/sao-tome-principe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 7</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 13 Dec 2026 | <a href="../data/ST.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ST.json">JSON</a>
 
 > **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/benildebonfim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benildebonfim/Proj_Apresentacao"><b>benildebonfim/Proj&#95;Apresentacao</b></a><br><sub>Projecto1</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/denisquintasluiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denisquintasluiz/consumidor-situacao-escolar"><b>denisquintasluiz/consumidor-situacao-escolar</b></a><br><sub>App Web que consome os serviços do meu WebService que tem o endereço eletronico: https://gestor-situacao-escolar-alunos…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/abdulay-cusodio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdulay-cusodio/abdulay-cusodio"><b>abdulay-cusodio/abdulay-cusodio</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -152,6 +153,23 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>7 languages</b> — led by No language detected (10 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 10 | ████████ | 2 | #3 <a href="https://github.com/abdulay-cusodio/abdulay-cusodio">abdulay-cusodio/abdulay-cusodio</a> |
+| HTML | 2 | █▋ | 2 | #1 <a href="https://github.com/benildebonfim/Proj_Apresentacao">benildebonfim/Proj&#95;Apresentacao</a> |
+| JavaScript | 2 | █▋ | 2 | #2 <a href="https://github.com/denisquintasluiz/consumidor-situacao-escolar">denisquintasluiz/consumidor-situacao-es…</a> |
+| C# | 1 | ▊ | 1 | #7 <a href="https://github.com/nevesade/app-bank-transfert">nevesade/app-bank-transfert</a> |
+| CSS | 1 | ▊ | 1 | #6 <a href="https://github.com/JoelGraca/calculadoraIMC">JoelGraca/calculadoraIMC</a> |
+| PHP | 1 | ▊ | 1 | #5 <a href="https://github.com/henilcioterras/Padr_mvc_php">henilcioterras/Padr&#95;mvc&#95;php</a> |
+| TypeScript | 1 | ▊ | 0 | #13 <a href="https://github.com/JoaoNoel/admin-tempalte">JoaoNoel/admin-tempalte</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -165,7 +183,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇨🇫 <a href="./central-african-republic.md">Central African Republic</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇶 <a href="./equatorial-guinea.md">Equatorial Guinea</a> · 🇬🇦 <a href="./gabon.md">Gabon</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./san-marino.md">← 🇸🇲 San Marino</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./saudi-arabia.md">🇸🇦 Saudi Arabia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

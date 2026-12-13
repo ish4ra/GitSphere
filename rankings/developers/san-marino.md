@@ -4,39 +4,40 @@
 
 # 🇸🇲 San Marino
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><a href="../san-marino.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/san-marino.md">Top Contributors</a></sub>
+| <a href="../san-marino.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 129</sub> | <a href="../contributors/san-marino.md">🔥<br><sub>Contributors</sub><br><sub>🟢 58</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **129** | 06 Dec 2026 | <a href="../../data/developers/SM.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>129</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;580 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SM.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/agustingianni"><img src="https://avatars.githubusercontent.com/u/102623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agustingianni"><b>Agustin Gianni</b></a><br><sub>&#64;agustingianni</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">60</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/nicorsm"><img src="https://avatars.githubusercontent.com/u/2906234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicorsm"><b>Nicola Giancecchi</b></a><br><sub>&#64;nicorsm</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">49</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/AleRiccardi"><img src="https://avatars.githubusercontent.com/u/9944310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleRiccardi"><b>Alessandro Riccardi</b></a><br><sub>&#64;AleRiccardi</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">15</td>
@@ -721,211 +722,62 @@
 <td align="right">0</td>
 <td><sub>San Marino</sub></td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/Giuseppe-lo-russo"><img src="https://avatars.githubusercontent.com/u/258239255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giuseppe-lo-russo"><b>Giuseppe-lo-russo</b></a><br><sub>&#64;Giuseppe-lo-russo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/gqndalfthewise"><img src="https://avatars.githubusercontent.com/u/104402863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gqndalfthewise"><b>Gqndalf</b></a><br><sub>&#64;gqndalfthewise</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino, San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/imconsulting"><img src="https://avatars.githubusercontent.com/u/18735838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imconsulting"><b>I. M. Consulting srl</b></a><br><sub>&#64;imconsulting</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/infinitai-srl"><img src="https://avatars.githubusercontent.com/u/278913444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infinitai-srl"><b>Infinit AI</b></a><br><sub>&#64;infinitai-srl</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/lorenzo0994"><img src="https://avatars.githubusercontent.com/u/205326063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lorenzo0994"><b>Lorenzo Ridolfi</b></a><br><sub>&#64;lorenzo0994</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/luca-mussoni-extera"><img src="https://avatars.githubusercontent.com/u/56717120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luca-mussoni-extera"><b>Luca Mussoni</b></a><br><sub>&#64;luca-mussoni-extera</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Rovereta, San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/lucaesposito67"><img src="https://avatars.githubusercontent.com/u/323539549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucaesposito67"><b>Luca Esposito</b></a><br><sub>&#64;lucaesposito67</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/madmarco"><img src="https://avatars.githubusercontent.com/u/3135434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madmarco"><b>Marco</b></a><br><sub>&#64;madmarco</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/MarcoBinazzini"><img src="https://avatars.githubusercontent.com/u/182207429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcoBinazzini"><b>Marco Binazzini</b></a><br><sub>&#64;MarcoBinazzini</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/marcomacari"><img src="https://avatars.githubusercontent.com/u/8246070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcomacari"><b>Marco Macari</b></a><br><sub>&#64;marcomacari</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/MarcomariaTommyMiniero"><img src="https://avatars.githubusercontent.com/u/308778813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcomariaTommyMiniero"><b>MarcomariaTommyMiniero</b></a><br><sub>&#64;MarcomariaTommyMiniero</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/massimo-venturini"><img src="https://avatars.githubusercontent.com/u/76160773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/massimo-venturini"><b>Massimo Venturini</b></a><br><sub>&#64;massimo-venturini</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/MBWIRYPAY"><img src="https://avatars.githubusercontent.com/u/97457544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MBWIRYPAY"><b>MBWIRYPAY</b></a><br><sub>&#64;MBWIRYPAY</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/mdb-extera"><img src="https://avatars.githubusercontent.com/u/197268775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdb-extera"><b>Marco Del Bianco</b></a><br><sub>&#64;mdb-extera</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino. SM</sub></td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/MindClock"><img src="https://avatars.githubusercontent.com/u/33698326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MindClock"><b>MindClock</b></a><br><sub>&#64;MindClock</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/mirconardini"><img src="https://avatars.githubusercontent.com/u/11003854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirconardini"><b>Mirco Nardini</b></a><br><sub>&#64;mirconardini</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/mirkoleardini"><img src="https://avatars.githubusercontent.com/u/42940511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirkoleardini"><b>Mirko Leardini</b></a><br><sub>&#64;mirkoleardini</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/Mozzardella"><img src="https://avatars.githubusercontent.com/u/15719369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mozzardella"><b>Gennaro Formicola</b></a><br><sub>&#64;Mozzardella</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/Netgenetic"><img src="https://avatars.githubusercontent.com/u/149372945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Netgenetic"><b>Netgenetic S.r.l.</b></a><br><sub>&#64;Netgenetic</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>san marino</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/orione1974"><img src="https://avatars.githubusercontent.com/u/1917307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orione1974"><b>Fabrizio Ciavatta</b></a><br><sub>&#64;orione1974</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Republic of San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">121</td>
-<td><a href="https://github.com/passepartout-spa-sistemi"><img src="https://avatars.githubusercontent.com/u/164530652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/passepartout-spa-sistemi"><b>passepartout-spa-sistemi</b></a><br><sub>&#64;passepartout-spa-sistemi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">122</td>
-<td><a href="https://github.com/PasswebDev"><img src="https://avatars.githubusercontent.com/u/72686182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PasswebDev"><b>PasswebDev</b></a><br><sub>&#64;PasswebDev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/PerpetualSrl"><img src="https://avatars.githubusercontent.com/u/360198700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerpetualSrl"><b>Perpetual Srl</b></a><br><sub>&#64;PerpetualSrl</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Via IV Giugno 82/A 47899 Serravalle San Marino…</sub></td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/rbianchi-ittweb"><img src="https://avatars.githubusercontent.com/u/61662860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbianchi-ittweb"><b>Roberto Bianchi</b></a><br><sub>&#64;rbianchi-ittweb</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/sandroragazzo"><img src="https://avatars.githubusercontent.com/u/12120380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandroragazzo"><b>Sandro Ragazzo</b></a><br><sub>&#64;sandroragazzo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>SAN MARINO</sub></td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/simonegiardi"><img src="https://avatars.githubusercontent.com/u/42679948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonegiardi"><b>Simone Giardi</b></a><br><sub>&#64;simonegiardi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">127</td>
-<td><a href="https://github.com/sviluppo-adp"><img src="https://avatars.githubusercontent.com/u/109157776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sviluppo-adp"><b>Sviluppo Adp</b></a><br><sub>&#64;sviluppo-adp</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Repubblica di San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/TaraNico"><img src="https://avatars.githubusercontent.com/u/31731900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaraNico"><b>Nicola Lazzari</b></a><br><sub>&#64;TaraNico</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">129</td>
-<td><a href="https://github.com/willysm"><img src="https://avatars.githubusercontent.com/u/13884049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willysm"><b>William</b></a><br><sub>&#64;willysm</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Marino</sub></td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–129
+
+<details>
+<summary><b>Ranks 101–129</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 101 | [Giuseppe-lo-russo](https://github.com/Giuseppe-lo-russo) <sub>&#64;Giuseppe-lo-russo</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 102 | [Gqndalf](https://github.com/gqndalfthewise) <sub>&#64;gqndalfthewise</sub> | **0** | 0 | <sub>San Marino, San Marino</sub> |
+| 103 | [I. M. Consulting srl](https://github.com/imconsulting) <sub>&#64;imconsulting</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 104 | [Infinit AI](https://github.com/infinitai-srl) <sub>&#64;infinitai-srl</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 105 | [Lorenzo Ridolfi](https://github.com/lorenzo0994) <sub>&#64;lorenzo0994</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 106 | [Luca Mussoni](https://github.com/luca-mussoni-extera) <sub>&#64;luca-mussoni-extera</sub> | **0** | 0 | <sub>Rovereta, San Marino</sub> |
+| 107 | [Luca Esposito](https://github.com/lucaesposito67) <sub>&#64;lucaesposito67</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 108 | [Marco](https://github.com/madmarco) <sub>&#64;madmarco</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 109 | [Marco Binazzini](https://github.com/MarcoBinazzini) <sub>&#64;MarcoBinazzini</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 110 | [Marco Macari](https://github.com/marcomacari) <sub>&#64;marcomacari</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 111 | [MarcomariaTommyMiniero](https://github.com/MarcomariaTommyMiniero) <sub>&#64;MarcomariaTommyMiniero</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 112 | [Massimo Venturini](https://github.com/massimo-venturini) <sub>&#64;massimo-venturini</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 113 | [MBWIRYPAY](https://github.com/MBWIRYPAY) <sub>&#64;MBWIRYPAY</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 114 | [Marco Del Bianco](https://github.com/mdb-extera) <sub>&#64;mdb-extera</sub> | **0** | 0 | <sub>San Marino. SM</sub> |
+| 115 | [MindClock](https://github.com/MindClock) <sub>&#64;MindClock</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 116 | [Mirco Nardini](https://github.com/mirconardini) <sub>&#64;mirconardini</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 117 | [Mirko Leardini](https://github.com/mirkoleardini) <sub>&#64;mirkoleardini</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 118 | [Gennaro Formicola](https://github.com/Mozzardella) <sub>&#64;Mozzardella</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 119 | [Netgenetic S.r.l.](https://github.com/Netgenetic) <sub>&#64;Netgenetic</sub> | **0** | 0 | <sub>san marino</sub> |
+| 120 | [Fabrizio Ciavatta](https://github.com/orione1974) <sub>&#64;orione1974</sub> | **0** | 0 | <sub>Republic of San Marino</sub> |
+| 121 | [passepartout-spa-sistemi](https://github.com/passepartout-spa-sistemi) <sub>&#64;passepartout-spa-sistemi</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 122 | [PasswebDev](https://github.com/PasswebDev) <sub>&#64;PasswebDev</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 123 | [Perpetual Srl](https://github.com/PerpetualSrl) <sub>&#64;PerpetualSrl</sub> | **0** | 0 | <sub>Via IV Giugno 82/A 47899 Serrav…</sub> |
+| 124 | [Roberto Bianchi](https://github.com/rbianchi-ittweb) <sub>&#64;rbianchi-ittweb</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 125 | [Sandro Ragazzo](https://github.com/sandroragazzo) <sub>&#64;sandroragazzo</sub> | **0** | 0 | <sub>SAN MARINO</sub> |
+| 126 | [Simone Giardi](https://github.com/simonegiardi) <sub>&#64;simonegiardi</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 127 | [Sviluppo Adp](https://github.com/sviluppo-adp) <sub>&#64;sviluppo-adp</sub> | **0** | 0 | <sub>Repubblica di San Marino</sub> |
+| 128 | [Nicola Lazzari](https://github.com/TaraNico) <sub>&#64;TaraNico</sub> | **0** | 0 | <sub>San Marino</sub> |
+| 129 | [William](https://github.com/willysm) <sub>&#64;willysm</sub> | **0** | 0 | <sub>San Marino</sub> |
+
+</details>
+
+## 📍 By city
+
+<details>
+<summary><b>Top 3 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Repubblica di San Marino | 4 | ████████ | #13 <a href="https://github.com/N1K0232">&#64;N1K0232</a> |
+| Republic of San Marino | 3 | ██████ | #8 <a href="https://github.com/gcardi">&#64;gcardi</a> |
+| San Marino (SM) | 3 | ██████ | #62 <a href="https://github.com/tailerilluminator">&#64;tailerilluminator</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -938,7 +790,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./samoa.md">← 🇼🇸 Samoa</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./sao-tome-principe.md">🇸🇹 São Tomé &amp; Príncipe →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,40 @@
 
 # 🇹🇹 Trinidad &amp; Tobago
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/trinidad-tobago.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/trinidad-tobago.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟡 825</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟡 100</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/TT.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;63k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TT.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/echo"><b>labstack/echo</b></a><br><sub>High performance, minimalist Go web framework</sub></td>
 <td align="right"><b>32,968</b></td>
 <td align="right">2,810</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/toniblyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toniblyx/my-arsenal-of-aws-security-tools"><b>toniblyx/my-arsenal-of-aws-security-tools</b></a><br><sub>List of open source tools for AWS security: defensive, offensive, auditing, DFIR, etc.</sub></td>
 <td align="right"><b>9,545</b></td>
 <td align="right">1,585</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/Linux-Bash-Commands"><b>trinib/Linux-Bash-Commands</b></a><br><sub>:godmode: Ultimate list of Linux bash commands, cheatsheets and resources</sub></td>
 <td align="right"><b>4,194</b></td>
 <td align="right">316</td>
@@ -724,6 +725,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by Python (22 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 22 | ████████ | 2.1k | #8 <a href="https://github.com/chrisdev/django-pandas">chrisdev/django-pandas</a> |
+| JavaScript | 14 | █████▏ | 710 | #17 <a href="https://github.com/nimit95/Real-world-Design-Patterns-Node-JS">nimit95/Real-world-Design-Patterns-Node…</a> |
+| CSS | 9 | ███▎ | 1.6k | #13 <a href="https://github.com/callmenick/Animating-Hamburger-Icons">callmenick/Animating-Hamburger-Icons</a> |
+| Go | 8 | ██▉ | 36k | #1 <a href="https://github.com/labstack/echo">labstack/echo</a> |
+| TypeScript | 5 | █▉ | 434 | #21 <a href="https://github.com/hyusap/deconstructor">hyusap/deconstructor</a> |
+| Jupyter Notebook | 5 | █▉ | 111 | #48 <a href="https://github.com/aaanthonyyy/CircuitNet">aaanthonyyy/CircuitNet</a> |
+| Swift | 4 | █▌ | 2.4k | #4 <a href="https://github.com/inket/MacSymbolicator">inket/MacSymbolicator</a> |
+| Lua | 4 | █▌ | 491 | #19 <a href="https://github.com/creativenull/efmls-configs-nvim">creativenull/efmls-configs-nvim</a> |
+| Shell | 3 | █▏ | 9.6k | #2 <a href="https://github.com/toniblyx/my-arsenal-of-aws-security-tools">toniblyx/my-arsenal-of-aws-security-too…</a> |
+| C | 3 | █▏ | 188 | #37 <a href="https://github.com/ArmstrongSubero/PIC16-Projects">ArmstrongSubero/PIC16-Projects</a> |
+| C# | 3 | █▏ | 180 | #32 <a href="https://github.com/foohyfooh/PKHeXPluginPile">foohyfooh/PKHeXPluginPile</a> |
+| HTML | 3 | █▏ | 104 | #46 <a href="https://github.com/fromdev/tools">fromdev/tools</a> |
+| Dart | 3 | █▏ | 19 | #76 <a href="https://github.com/trinib/Flutter-Knowledge">trinib/Flutter-Knowledge</a> |
+| No language detected | 2 | ▊ | 4.5k | #3 <a href="https://github.com/trinib/Linux-Bash-Commands">trinib/Linux-Bash-Commands</a> |
+| Ruby | 2 | ▊ | 1.2k | #6 <a href="https://github.com/inket/update_xcode_plugins">inket/update&#95;xcode&#95;plugins</a> |
+| C++ | 2 | ▊ | 10 | #92 <a href="https://github.com/Dn2/AStarGridPaths">Dn2/AStarGridPaths</a> |
+| YAML | 1 | ▍ | 908 | #7 <a href="https://github.com/trinib/AdGuard-WireGuard-Unbound-DNScrypt">trinib/AdGuard-WireGuard-Unbound-DNScry…</a> |
+| Objective-C | 1 | ▍ | 619 | #9 <a href="https://github.com/inket/Autoclick">inket/Autoclick</a> |
+| Markdown | 1 | ▍ | 519 | #12 <a href="https://github.com/trinib/trinib">trinib/trinib</a> |
+| MDX | 1 | ▍ | 439 | #16 <a href="https://github.com/labstack/echox">labstack/echox</a> |
+| Haskell | 1 | ▍ | 93 | #34 <a href="https://github.com/dwayne/haskell-programming">dwayne/haskell-programming</a> |
+| Solidity | 1 | ▍ | 31 | #54 <a href="https://github.com/itstargetconfirmed/flash-loan-sample">itstargetconfirmed/flash-loan-sample</a> |
+| PHP | 1 | ▍ | 25 | #60 <a href="https://github.com/wyntonfranklin/simple-file-server">wyntonfranklin/simple-file-server</a> |
+| Rust | 1 | ▍ | 12 | #70 <a href="https://github.com/martial-plains/rust-macios">martial-plains/rust-macios</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./tonga.md">← 🇹🇴 Tonga</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./tunisia.md">🇹🇳 Tunisia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

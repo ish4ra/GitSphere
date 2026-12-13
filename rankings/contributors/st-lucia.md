@@ -4,19 +4,20 @@
 
 # 🇱🇨 St. Lucia
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../st-lucia.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/st-lucia.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../st-lucia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 54</sub></a> | <a href="../developers/st-lucia.md">👥<br><sub>Developers</sub><br><sub>🟡 206</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 66</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **66** | 26 Nov 2026 | <a href="../../data/contributors/LC.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/MrFixITslu"><img src="https://avatars.githubusercontent.com/u/64741013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrFixITslu"><b>Vision79</b></a><br><sub>&#64;MrFixITslu · 2 followers</sub></td>
 <td align="right"><b>3,480</b></td>
 <td align="right">2,850</td>
@@ -33,7 +34,7 @@
 <td align="right">47</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/Euchie23"><img src="https://avatars.githubusercontent.com/u/113702536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Euchie23"><b>Euchie Jn Pierre</b></a><br><sub>&#64;Euchie23 · 0 followers</sub></td>
 <td align="right"><b>1,212</b></td>
 <td align="right">1,210</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/jamalss"><img src="https://avatars.githubusercontent.com/u/24252609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamalss"><b>Jamal Samuel</b></a><br><sub>&#64;jamalss · 1 followers</sub></td>
 <td align="right"><b>1,109</b></td>
 <td align="right">1,093</td>
@@ -620,6 +621,54 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **562** | #1 |
+| 🥈 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **166** | #7 |
+| 🥉 | [fontius](https://github.com/fontius) <sub>&#64;fontius</sub> | **62** | #12 |
+| 4 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **37** | #10 |
+| 5 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **9** | #14 |
+| 6 | [Calixte](https://github.com/Calixte-Williams) <sub>&#64;Calixte-Williams</sub> | **8** | #17 |
+| 7 | [wilsonwolf](https://github.com/wilsonwolf) <sub>&#64;wilsonwolf</sub> | **5** | #6 |
+| 8 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **4** | #16 |
+| 9 | [Lidia St](https://github.com/granges0storage) <sub>&#64;granges0storage</sub> | **2** | #35 |
+| 10 | [Yapeng Lang](https://github.com/YapengLang) <sub>&#64;YapengLang</sub> | **2** | #39 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **109** | #10 |
+| 🥈 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **9** | #1 |
+| 🥉 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **6** | #7 |
+| 4 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **4** | #14 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **111** | #7 |
+| 🥈 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **47** | #1 |
+| 🥉 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **26** | #10 |
+| 4 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **8** | #16 |
+| 5 | [H](https://github.com/n0dal) <sub>&#64;n0dal</sub> | **2** | #8 |
+| 6 | [Lidia St](https://github.com/granges0storage) <sub>&#64;granges0storage</sub> | **2** | #35 |
+| 7 | [jarnickae](https://github.com/jarnickae) <sub>&#64;jarnickae</sub> | **1** | #46 |
+| 8 | [Joshua Hartmann](https://github.com/uqjohart) <sub>&#64;uqjohart</sub> | **1** | #66 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -632,7 +681,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./st-kitts-nevis.md">← 🇰🇳 St. Kitts &amp; Nevis</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./st-martin.md">🇲🇫 St. Martin →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

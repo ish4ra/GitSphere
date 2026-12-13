@@ -4,39 +4,40 @@
 
 # 🇸🇬 Singapore
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/singapore.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/singapore.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/singapore.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/singapore.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 12 Dec 2026 | <a href="../data/SG.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.9M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SG.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/rustdesk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustdesk/rustdesk"><b>rustdesk/rustdesk</b></a><br><sub>An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.</sub></td>
 <td align="right"><b>134,964</b></td>
 <td align="right">22,173</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/unclecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unclecode/crawl4ai"><b>unclecode/crawl4ai</b></a><br><sub>Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a…</sub></td>
 <td align="right"><b>88,921</b></td>
 <td align="right">9,311</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/bytedance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytedance/deer-flow"><b>bytedance/deer-flow</b></a><br><sub>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memorie…</sub></td>
 <td align="right"><b>86,402</b></td>
 <td align="right">12,238</td>
@@ -724,6 +725,30 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>14 languages</b> — led by TypeScript (24 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 24 | ████████ | 418k | #5 <a href="https://github.com/toeverything/AFFiNE">toeverything/AFFiNE</a> |
+| Python | 17 | █████▋ | 444k | #2 <a href="https://github.com/unclecode/crawl4ai">unclecode/crawl4ai</a> |
+| JavaScript | 15 | █████ | 251k | #4 <a href="https://github.com/cloudflare/security-audit-skill">cloudflare/security-audit-skill</a> |
+| No language detected | 12 | ████ | 212k | #7 <a href="https://github.com/NanmiCoder/MediaCrawler">NanmiCoder/MediaCrawler</a> |
+| Rust | 8 | ██▋ | 238k | #1 <a href="https://github.com/rustdesk/rustdesk">rustdesk/rustdesk</a> |
+| Go | 8 | ██▋ | 97k | #23 <a href="https://github.com/larksuite/cli">larksuite/cli</a> |
+| C++ | 5 | █▋ | 56k | #27 <a href="https://github.com/OrcaSlicer/OrcaSlicer">OrcaSlicer/OrcaSlicer</a> |
+| C | 3 | █ | 41k | #25 <a href="https://github.com/ffmpegwasm/ffmpeg.wasm">ffmpegwasm/ffmpeg.wasm</a> |
+| Java | 2 | ▋ | 38k | #13 <a href="https://github.com/OtterMind/Chat2DB">OtterMind/Chat2DB</a> |
+| HTML | 2 | ▋ | 18k | #47 <a href="https://github.com/averygan/reclip">averygan/reclip</a> |
+| Solidity | 1 | ▍ | 14k | #34 <a href="https://github.com/AmazingAng/WTF-Solidity">AmazingAng/WTF-Solidity</a> |
+| C# | 1 | ▍ | 11k | #46 <a href="https://github.com/JamesNK/Newtonsoft.Json">JamesNK/Newtonsoft.Json</a> |
+| Objective-C | 1 | ▍ | 8.0k | #77 <a href="https://github.com/path/FastImageCache">path/FastImageCache</a> |
+| PHP | 1 | ▍ | 6.4k | #96 <a href="https://github.com/aisingapore/TagUI">aisingapore/TagUI</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +761,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South-eastern Asia:</b> 🇧🇳 <a href="./brunei.md">Brunei</a> · 🇰🇭 <a href="./cambodia.md">Cambodia</a> · 🇮🇩 <a href="./indonesia.md">Indonesia</a> · 🇱🇦 <a href="./laos.md">Laos</a> · 🇲🇾 <a href="./malaysia.md">Malaysia</a> · 🇲🇲 <a href="./myanmar-burma.md">Myanmar (Burma)</a> · 🇵🇭 <a href="./philippines.md">Philippines</a> · 🇹🇭 <a href="./thailand.md">Thailand</a> · 🇹🇱 <a href="./timor-leste.md">Timor-Leste</a> · 🇻🇳 <a href="./vietnam.md">Vietnam</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./sierra-leone.md">← 🇸🇱 Sierra Leone</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./sint-maarten.md">🇸🇽 Sint Maarten →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

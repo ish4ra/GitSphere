@@ -4,19 +4,20 @@
 
 # 🇦🇽 Åland Islands
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><a href="../aland-islands.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/aland-islands.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../aland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 64</sub></a> | <a href="../developers/aland-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 136</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 56</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **56** | 04 Dec 2026 | <a href="../../data/contributors/AX.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>56</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AX.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>07 Dec 2025</b> to <b>07 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/TestingWithEdd"><img src="https://avatars.githubusercontent.com/u/174048667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TestingWithEdd"><b>TestingWithEdd</b></a><br><sub>&#64;TestingWithEdd · 0 followers</sub></td>
 <td align="right"><b>7,330</b></td>
 <td align="right">7,330</td>
@@ -33,7 +34,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/DanielssonThomas"><img src="https://avatars.githubusercontent.com/u/69715206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielssonThomas"><b>Thomas Danielsson</b></a><br><sub>&#64;DanielssonThomas · 6 followers</sub></td>
 <td align="right"><b>1,886</b></td>
 <td align="right">1,037</td>
@@ -42,7 +43,7 @@
 <td align="right">412</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/mareerray"><img src="https://avatars.githubusercontent.com/u/61106679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareerray"><b>Mayuree Reunsati</b></a><br><sub>&#64;mareerray · 16 followers</sub></td>
 <td align="right"><b>1,189</b></td>
 <td align="right">1,038</td>
@@ -530,6 +531,62 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Thomas Danielsson](https://github.com/DanielssonThomas) <sub>&#64;DanielssonThomas</sub> | **411** | #2 |
+| 🥈 | [Samuel Lindblom](https://github.com/rutinerad) <sub>&#64;rutinerad</sub> | **275** | #6 |
+| 🥉 | [Mayuree Reunsati](https://github.com/mareerray) <sub>&#64;mareerray</sub> | **126** | #3 |
+| 4 | [Jerry Malmström](https://github.com/JerryMalmstrom) <sub>&#64;JerryMalmstrom</sub> | **90** | #5 |
+| 5 | [Kjell Hansen](https://github.com/kejpa) <sub>&#64;kejpa</sub> | **73** | #7 |
+| 6 | [Kim Halavakoski](https://github.com/khalavak) <sub>&#64;khalavak</sub> | **59** | #14 |
+| 7 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **36** | #9 |
+| 8 | [Sergei Budaev](https://github.com/srbudaev) <sub>&#64;srbudaev</sub> | **11** | #17 |
+| 9 | [Geraldine Addamo](https://github.com/giAddams) <sub>&#64;giAddams</sub> | **10** | #16 |
+| 10 | [Demonboat](https://github.com/demonboat) <sub>&#64;demonboat</sub> | **10** | #24 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Jerry Malmström](https://github.com/JerryMalmstrom) <sub>&#64;JerryMalmstrom</sub> | **85** | #5 |
+| 🥈 | [Thomas Danielsson](https://github.com/DanielssonThomas) <sub>&#64;DanielssonThomas</sub> | **21** | #2 |
+| 🥉 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **19** | #9 |
+| 4 | [Maris Karu](https://github.com/karusmari) <sub>&#64;karusmari</sub> | **15** | #10 |
+| 5 | [Mayuree Reunsati](https://github.com/mareerray) <sub>&#64;mareerray</sub> | **7** | #3 |
+| 6 | [Sergei Budaev](https://github.com/srbudaev) <sub>&#64;srbudaev</sub> | **7** | #17 |
+| 7 | [Fatemeh](https://github.com/fatemekh78) <sub>&#64;fatemekh78</sub> | **4** | #13 |
+| 8 | [Geraldine Addamo](https://github.com/giAddams) <sub>&#64;giAddams</sub> | **4** | #16 |
+| 9 | [Jesper Josefsson](https://github.com/jesjos) <sub>&#64;jesjos</sub> | **4** | #44 |
+| 10 | [Kateryna Ovsiienko](https://github.com/mavka1207) <sub>&#64;mavka1207</sub> | **3** | #19 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Thomas Danielsson](https://github.com/DanielssonThomas) <sub>&#64;DanielssonThomas</sub> | **412** | #2 |
+| 🥈 | [Jerry Malmström](https://github.com/JerryMalmstrom) <sub>&#64;JerryMalmstrom</sub> | **133** | #5 |
+| 🥉 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **46** | #9 |
+| 4 | [Kjell Hansen](https://github.com/kejpa) <sub>&#64;kejpa</sub> | **22** | #7 |
+| 5 | [Samuel Lindblom](https://github.com/rutinerad) <sub>&#64;rutinerad</sub> | **16** | #6 |
+| 6 | [Emil Stenström](https://github.com/Dropkickx86) <sub>&#64;Dropkickx86</sub> | **3** | #12 |
+| 7 | [Jonas Schubert Erlandsson](https://github.com/d-Pixie) <sub>&#64;d-Pixie</sub> | **2** | #11 |
+| 8 | [Kim Halavakoski](https://github.com/khalavak) <sub>&#64;khalavak</sub> | **2** | #14 |
+| 9 | [antoneJansson](https://github.com/antoneJansson) <sub>&#64;antoneJansson</sub> | **2** | #48 |
+| 10 | [Maris Karu](https://github.com/karusmari) <sub>&#64;karusmari</sub> | **1** | #10 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -542,7 +599,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./afghanistan.md">← 🇦🇫 Afghanistan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./albania.md">🇦🇱 Albania →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

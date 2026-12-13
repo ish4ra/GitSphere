@@ -4,39 +4,40 @@
 
 # 🇲🇪 Montenegro
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/montenegro.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/montenegro.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟡 527</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/ME.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;28k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ME.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/Whisper"><b>Const-me/Whisper</b></a><br><sub>High-performance GPGPU inference of OpenAI&#39;s Whisper automatic speech recognition (ASR) model</sub></td>
 <td align="right"><b>10,724</b></td>
 <td align="right">986</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/captcha"><b>dchest/captcha</b></a><br><sub>Go package captcha implements generation and verification of image and audio CAPTCHAs.</sub></td>
 <td align="right"><b>2,067</b></td>
 <td align="right">306</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/tweetnacl-js"><b>dchest/tweetnacl-js</b></a><br><sub>Port of TweetNaCl cryptographic library to JavaScript</sub></td>
 <td align="right"><b>1,924</b></td>
 <td align="right">296</td>
@@ -724,6 +725,41 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>25 languages</b> — led by JavaScript (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 19 | ████████ | 3.8k | #3 <a href="https://github.com/dchest/tweetnacl-js">dchest/tweetnacl-js</a> |
+| Go | 15 | ██████▍ | 4.2k | #2 <a href="https://github.com/dchest/captcha">dchest/captcha</a> |
+| C++ | 11 | ████▋ | 12k | #1 <a href="https://github.com/Const-me/Whisper">Const-me/Whisper</a> |
+| Python | 9 | ███▊ | 2.4k | #4 <a href="https://github.com/mifth/mifthtools">mifth/mifthtools</a> |
+| Java | 6 | ██▌ | 736 | #17 <a href="https://github.com/amelentev/java-oo">amelentev/java-oo</a> |
+| C# | 6 | ██▌ | 306 | #35 <a href="https://github.com/Const-me/Vrmac">Const-me/Vrmac</a> |
+| TypeScript | 5 | ██▏ | 997 | #7 <a href="https://github.com/gornostay25/svelte-adapter-bun">gornostay25/svelte-adapter-bun</a> |
+| Shell | 4 | █▋ | 884 | #8 <a href="https://github.com/cblp/yaml-sucks">cblp/yaml-sucks</a> |
+| C | 3 | █▎ | 484 | #16 <a href="https://github.com/dchest/webp-quicklook">dchest/webp-quicklook</a> |
+| Kotlin | 3 | █▎ | 291 | #21 <a href="https://github.com/mladenrakonjac/ModernAndroidApp">mladenrakonjac/ModernAndroidApp</a> |
+| PHP | 2 | ▉ | 493 | #11 <a href="https://github.com/olegkoval/magento2-regenerate_url_rewrites">olegkoval/magento2-regenerate&#95;url&#95;rewri…</a> |
+| HTML | 2 | ▉ | 252 | #19 <a href="https://github.com/vladignatyev/crx-extractor">vladignatyev/crx-extractor</a> |
+| Rust | 2 | ▉ | 229 | #23 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
+| No language detected | 2 | ▉ | 154 | #33 <a href="https://github.com/ArthurGareginyan/privacy-policy-template">ArthurGareginyan/privacy-policy-template</a> |
+| Clojure | 1 | ▍ | 322 | #14 <a href="https://github.com/kostafey/ejc-sql">kostafey/ejc-sql</a> |
+| Swift | 1 | ▍ | 141 | #31 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
+| MQL5 | 1 | ▍ | 100 | #44 <a href="https://github.com/mikha-dev/mt5-rest">mikha-dev/mt5-rest</a> |
+| Lua | 1 | ▍ | 72 | #53 <a href="https://github.com/ivansergeev/gfxp">ivansergeev/gfxp</a> |
+| Objective-C | 1 | ▍ | 70 | #54 <a href="https://github.com/dchest/ellipticlicense">dchest/ellipticlicense</a> |
+| Rebol | 1 | ▍ | 53 | #67 <a href="https://github.com/dockimbel/cheyenne">dockimbel/cheyenne</a> |
+| Racket | 1 | ▍ | 43 | #77 <a href="https://github.com/lockie/racket-sdl2">lockie/racket-sdl2</a> |
+| Dart | 1 | ▍ | 32 | #82 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
+| Jinja | 1 | ▍ | 30 | #83 <a href="https://github.com/ak4nv/mkb10">ak4nv/mkb10</a> |
+| TeX | 1 | ▍ | 26 | #87 <a href="https://github.com/krstopro/quantum-computing-cheat-sheet">krstopro/quantum-computing-cheat-sheet</a> |
+| AutoHotkey | 1 | ▍ | 22 | #92 <a href="https://github.com/SlowsieNT/Genshin-Impact">SlowsieNT/Genshin-Impact</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./mongolia.md">← 🇲🇳 Mongolia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./montserrat.md">🇲🇸 Montserrat →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

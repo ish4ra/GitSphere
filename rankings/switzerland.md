@@ -4,39 +4,40 @@
 
 # 🇨🇭 Switzerland
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/switzerland.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/switzerland.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/switzerland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/CH.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;838k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CH.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/docling-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/docling-project/docling"><b>docling-project/docling</b></a><br><sub>Get your documents ready for gen AI</sub></td>
 <td align="right"><b>71,895</b></td>
 <td align="right">5,603</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/WerWolv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WerWolv/ImHex"><b>WerWolv/ImHex</b></a><br><sub>🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.</sub></td>
 <td align="right"><b>56,293</b></td>
 <td align="right">2,666</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/romkatv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romkatv/powerlevel10k"><b>romkatv/powerlevel10k</b></a><br><sub>A Zsh theme</sub></td>
 <td align="right"><b>55,452</b></td>
 <td align="right">2,446</td>
@@ -724,6 +725,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by Python (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 16 | ████████ | 195k | #1 <a href="https://github.com/docling-project/docling">docling-project/docling</a> |
+| TypeScript | 13 | ██████▌ | 94k | #8 <a href="https://github.com/paperjs/paper.js">paperjs/paper.js</a> |
+| C++ | 12 | ██████ | 109k | #2 <a href="https://github.com/WerWolv/ImHex">WerWolv/ImHex</a> |
+| JavaScript | 9 | ████▌ | 65k | #12 <a href="https://github.com/jwagner/smartcrop.js">jwagner/smartcrop.js</a> |
+| Rust | 8 | ████ | 59k | #13 <a href="https://github.com/CyberTimon/RapidRAW">CyberTimon/RapidRAW</a> |
+| Go | 5 | ██▌ | 55k | #5 <a href="https://github.com/twpayne/chezmoi">twpayne/chezmoi</a> |
+| No language detected | 5 | ██▌ | 26k | #42 <a href="https://github.com/hobby-kube/guide">hobby-kube/guide</a> |
+| Shell | 4 | ██ | 68k | #3 <a href="https://github.com/romkatv/powerlevel10k">romkatv/powerlevel10k</a> |
+| Java | 4 | ██ | 26k | #14 <a href="https://github.com/SonarSource/sonarqube">SonarSource/sonarqube</a> |
+| C | 4 | ██ | 20k | #28 <a href="https://github.com/yarrick/iodine">yarrick/iodine</a> |
+| HTML | 3 | █▌ | 13k | #47 <a href="https://github.com/datarhei/restreamer">datarhei/restreamer</a> |
+| Scala | 2 | █ | 21k | #9 <a href="https://github.com/scala/scala">scala/scala</a> |
+| Objective-C | 2 | █ | 12k | #30 <a href="https://github.com/nst/iOS-Runtime-Headers">nst/iOS-Runtime-Headers</a> |
+| C# | 2 | █ | 12k | #33 <a href="https://github.com/RicoSuter/NSwag">RicoSuter/NSwag</a> |
+| Lua | 2 | █ | 7.0k | #80 <a href="https://github.com/scipag/vulscan">scipag/vulscan</a> |
+| PHP | 1 | ▌ | 21k | #6 <a href="https://github.com/Seldaek/monolog">Seldaek/monolog</a> |
+| PowerShell | 1 | ▌ | 5.4k | #43 <a href="https://github.com/janikvonrotz/awesome-powershell">janikvonrotz/awesome-powershell</a> |
+| SCSS | 1 | ▌ | 4.9k | #53 <a href="https://github.com/BafS/Gutenberg">BafS/Gutenberg</a> |
+| TeX | 1 | ▌ | 4.9k | #54 <a href="https://github.com/riscv/riscv-isa-manual">riscv/riscv-isa-manual</a> |
+| Swift | 1 | ▌ | 4.6k | #60 <a href="https://github.com/NMAC427/SwiftOCR">NMAC427/SwiftOCR</a> |
+| Kotlin | 1 | ▌ | 4.4k | #66 <a href="https://github.com/ProtonVPN/android-app">ProtonVPN/android-app</a> |
+| Jupyter Notebook | 1 | ▌ | 4.3k | #68 <a href="https://github.com/SysCV/sam-hq">SysCV/sam-hq</a> |
+| Clojure | 1 | ▌ | 4.0k | #76 <a href="https://github.com/status-im/status-legacy">status-im/status-legacy</a> |
+| Erlang | 1 | ▌ | 3.7k | #84 <a href="https://github.com/vernemq/vernemq">vernemq/vernemq</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Europe:</b> 🇦🇹 <a href="./austria.md">Austria</a> · 🇧🇪 <a href="./belgium.md">Belgium</a> · 🇫🇷 <a href="./france.md">France</a> · 🇩🇪 <a href="./germany.md">Germany</a> · 🇱🇮 <a href="./liechtenstein.md">Liechtenstein</a> · 🇱🇺 <a href="./luxembourg.md">Luxembourg</a> · 🇲🇨 <a href="./monaco.md">Monaco</a> · 🇳🇱 <a href="./netherlands.md">Netherlands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./sweden.md">← 🇸🇪 Sweden</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./syria.md">🇸🇾 Syria →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

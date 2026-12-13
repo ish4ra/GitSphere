@@ -4,41 +4,42 @@
 
 # 🇸🇷 Suriname
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/suriname.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/suriname.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/suriname.md">👥<br><sub>Developers</sub><br><sub>🟡 268</sub></a> | <a href="./contributors/suriname.md">🔥<br><sub>Contributors</sub><br><sub>🟡 73</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 12 Dec 2026 | <a href="../data/SR.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;791 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SR.json">JSON</a>
 
 > **Not yet re-verified.** 28 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/giannisanni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giannisanni/pulsar"><b>giannisanni/pulsar</b></a><br><sub>SSD-streaming inference engine for giant MoE models (Rust + CUDA). GLM 5.2 743B at 2 tok/s and Hy3 295B at 7 tok/s on t…</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">32</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/kareldonk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kareldonk/QuantumGate"><b>kareldonk/QuantumGate</b></a><br><sub>QuantumGate is a peer-to-peer (P2P) communications protocol, library and API written in C++.</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">22</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/extensionsapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/extensionsapp/translatte"><b>extensionsapp/translatte</b></a><br><sub>A free and unlimited translate for NodeJS.</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">13</td>
@@ -726,6 +727,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by No language detected (27 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 27 | ████████ | 38 | #7 <a href="https://github.com/CreativeYudai/yudai-h-twitter-threads">CreativeYudai/yudai-h-twitter-threads</a> |
+| JavaScript | 14 | ████▏ | 127 | #3 <a href="https://github.com/extensionsapp/translatte">extensionsapp/translatte</a> |
+| TypeScript | 8 | ██▍ | 23 | #9 <a href="https://github.com/nerkarso/directus-extensions">nerkarso/directus-extensions</a> |
+| Python | 7 | ██▏ | 37 | #6 <a href="https://github.com/lheijst/weewx-rtldavis">lheijst/weewx-rtldavis</a> |
+| Java | 7 | ██▏ | 10 | #27 <a href="https://github.com/Alleyanto/VerkeersSimulatieUnasat">Alleyanto/VerkeersSimulatieUnasat</a> |
+| PHP | 6 | █▊ | 39 | #5 <a href="https://github.com/divengine/div">divengine/div</a> |
+| HTML | 6 | █▊ | 11 | #15 <a href="https://github.com/dcruz1990/django-misclientes">dcruz1990/django-misclientes</a> |
+| C# | 4 | █▏ | 7 | #19 <a href="https://github.com/SynoSoftware/TinyTorrent2">SynoSoftware/TinyTorrent2</a> |
+| C++ | 3 | ▉ | 191 | #2 <a href="https://github.com/kareldonk/QuantumGate">kareldonk/QuantumGate</a> |
+| Shell | 2 | ▋ | 16 | #10 <a href="https://github.com/Fuseteam/systemd-service-files">Fuseteam/systemd-service-files</a> |
+| Vue | 2 | ▋ | 6 | #21 <a href="https://github.com/divergentvisiontechnologies/swarv">divergentvisiontechnologies/swarv</a> |
+| C | 2 | ▋ | 3 | #25 <a href="https://github.com/dwnity/dfuse">dwnity/dfuse</a> |
+| CSS | 2 | ▋ | 3 | #36 <a href="https://github.com/nathaniel123x3rd/shooting-stars">nathaniel123x3rd/shooting-stars</a> |
+| Jupyter Notebook | 2 | ▋ | 1 | #48 <a href="https://github.com/devbravo/EEG-BMI">devbravo/EEG-BMI</a> |
+| Rust | 1 | ▎ | 242 | #1 <a href="https://github.com/giannisanni/pulsar">giannisanni/pulsar</a> |
+| Lua | 1 | ▎ | 22 | #8 <a href="https://github.com/ragnarok22/whereami.nvim">ragnarok22/whereami.nvim</a> |
+| Pawn | 1 | ▎ | 9 | #12 <a href="https://github.com/JhonatanJavierDev/SampDixRP">JhonatanJavierDev/SampDixRP</a> |
+| VBScript | 1 | ▎ | 4 | #17 <a href="https://github.com/eSaniello/MT4-Batch-Backtester">eSaniello/MT4-Batch-Backtester</a> |
+| Pascal | 1 | ▎ | 1 | #62 <a href="https://github.com/mkoendjbiharie/studadminC-">mkoendjbiharie/studadminC-</a> |
+| PowerShell | 1 | ▎ | 1 | #50 <a href="https://github.com/DustinVII/context-menu-edits">DustinVII/context-menu-edits</a> |
+| Astro | 1 | ▎ | 0 | #76 <a href="https://github.com/addiellucena94/addevnv">addiellucena94/addevnv</a> |
+| Ren&#39;Py | 1 | ▎ | 0 | #86 <a href="https://github.com/BeVeeVee/renpy-chess-engine">BeVeeVee/renpy-chess-engine</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./sudan.md">← 🇸🇩 Sudan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./svalbard-jan-mayen.md">🇸🇯 Svalbard &amp; Jan Mayen →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

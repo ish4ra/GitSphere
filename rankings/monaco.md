@@ -4,41 +4,42 @@
 
 # 🇲🇨 Monaco
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/monaco.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/monaco.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟡 384</sub></a> | <a href="./contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 85</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MC.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MC.json">JSON</a>
 
 > **Not yet re-verified.** 15 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/flowkeeper-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowkeeper-org/fk-desktop"><b>flowkeeper-org/fk-desktop</b></a><br><sub>Flowkeeper desktop application</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/openrasta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openrasta/archived-openrasta-legacy"><b>openrasta/archived-openrasta-legacy</b></a><br><sub>A historical repository no longer maintained</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">48</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/jz222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jz222/logowl"><b>jz222/logowl</b></a><br><sub>Collects logs to monitor and analyse web applications.</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">14</td>
@@ -726,6 +727,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by No language detected (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 19 | ████████ | 112 | #8 <a href="https://github.com/openrasta/openrasta">openrasta/openrasta</a> |
+| Python | 14 | █████▉ | 513 | #1 <a href="https://github.com/flowkeeper-org/fk-desktop">flowkeeper-org/fk-desktop</a> |
+| HTML | 11 | ████▋ | 10 | #38 <a href="https://github.com/brighteyekid/Pavitra-OS">brighteyekid/Pavitra-OS</a> |
+| JavaScript | 9 | ███▊ | 252 | #5 <a href="https://github.com/Orion98MC/node_rrd">Orion98MC/node&#95;rrd</a> |
+| TypeScript | 5 | ██▏ | 99 | #6 <a href="https://github.com/LovelessCodes/hono-better-auth">LovelessCodes/hono-better-auth</a> |
+| Shell | 5 | ██▏ | 29 | #15 <a href="https://github.com/JohannWojciech/Prolog">JohannWojciech/Prolog</a> |
+| PHP | 5 | ██▏ | 17 | #18 <a href="https://github.com/RelevanceDigital/wp-bs-starter-theme">RelevanceDigital/wp-bs-starter-theme</a> |
+| Go | 4 | █▋ | 164 | #3 <a href="https://github.com/jz222/logowl">jz222/logowl</a> |
+| C++ | 4 | █▋ | 19 | #19 <a href="https://github.com/RouquinBlanc/ArduinOregon">RouquinBlanc/ArduinOregon</a> |
+| Lua | 3 | █▎ | 63 | #11 <a href="https://github.com/iho-ohi/S-101_Portrayal-Catalogue">iho-ohi/S-101&#95;Portrayal-Catalogue</a> |
+| CSS | 3 | █▎ | 13 | #16 <a href="https://github.com/axgmc/formalize.css">axgmc/formalize.css</a> |
+| Ruby | 3 | █▎ | 3 | #45 <a href="https://github.com/antoinebahri/kecomo">antoinebahri/kecomo</a> |
+| C# | 2 | ▉ | 269 | #2 <a href="https://github.com/openrasta/archived-openrasta-legacy">openrasta/archived-openrasta-legacy</a> |
+| Swift | 2 | ▉ | 10 | #21 <a href="https://github.com/kiminmonaco/ClaudeBar">kiminmonaco/ClaudeBar</a> |
+| Java | 2 | ▉ | 8 | #23 <a href="https://github.com/bait-archived/ExploitsX">bait-archived/ExploitsX</a> |
+| Perl | 1 | ▍ | 16 | #14 <a href="https://github.com/vjandrea/php-qt">vjandrea/php-qt</a> |
+| Visual Basic | 1 | ▍ | 7 | #24 <a href="https://github.com/co-stig/jira-vba">co-stig/jira-vba</a> |
+| Vue | 1 | ▍ | 6 | #26 <a href="https://github.com/NicoBocq/cvite">NicoBocq/cvite</a> |
+| HCL | 1 | ▍ | 3 | #37 <a href="https://github.com/alekzandev/mlflow-aws-terraform">alekzandev/mlflow-aws-terraform</a> |
+| QML | 1 | ▍ | 3 | #35 <a href="https://github.com/matteodevenuto/omarchy-calendar-clock">matteodevenuto/omarchy-calendar-clock</a> |
+| Solidity | 1 | ▍ | 1 | #78 <a href="https://github.com/pug-despite/quarry-moonwell-cantilever">pug-despite/quarry-moonwell-cantilever</a> |
+| Vim Script | 1 | ▍ | 1 | #83 <a href="https://github.com/toddoli/bashPrefs">toddoli/bashPrefs</a> |
+| Jupyter Notebook | 1 | ▍ | 0 | #98 <a href="https://github.com/Adair3/python-project">Adair3/python-project</a> |
+| Kotlin | 1 | ▍ | 0 | #96 <a href="https://github.com/41lalindblad33mvverstappen-design/summer-project-for-english">41lalindblad33mvverstappen-design/summe…</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +774,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Europe:</b> 🇦🇹 <a href="./austria.md">Austria</a> · 🇧🇪 <a href="./belgium.md">Belgium</a> · 🇫🇷 <a href="./france.md">France</a> · 🇩🇪 <a href="./germany.md">Germany</a> · 🇱🇮 <a href="./liechtenstein.md">Liechtenstein</a> · 🇱🇺 <a href="./luxembourg.md">Luxembourg</a> · 🇳🇱 <a href="./netherlands.md">Netherlands</a> · 🇨🇭 <a href="./switzerland.md">Switzerland</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./moldova.md">← 🇲🇩 Moldova</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./mongolia.md">🇲🇳 Mongolia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

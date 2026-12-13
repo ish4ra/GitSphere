@@ -4,39 +4,40 @@
 
 # 🇱🇻 Latvia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/latvia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/latvia.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 894</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 116</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/LV.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LV.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/AdminLTE"><b>ColorlibHQ/AdminLTE</b></a><br><sub>AdminLTE - Free admin dashboard template based on Bootstrap 5</sub></td>
 <td align="right"><b>45,722</b></td>
 <td align="right">18,055</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/gentelella"><b>ColorlibHQ/gentelella</b></a><br><sub>Free admin dashboard template — vanilla JS, SCSS, Vite 8. No Bootstrap, no jQuery.</sub></td>
 <td align="right"><b>21,597</b></td>
 <td align="right">6,816</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/wonderwhy-er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP"><b>wonderwhy-er/DesktopCommanderMCP</b></a><br><sub>This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities</sub></td>
 <td align="right"><b>10,612</b></td>
 <td align="right">1,332</td>
@@ -724,6 +725,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by HTML (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| HTML | 15 | ████████ | 37k | #2 <a href="https://github.com/ColorlibHQ/gentelella">ColorlibHQ/gentelella</a> |
+| JavaScript | 13 | ██████▉ | 17k | #3 <a href="https://github.com/wonderwhy-er/DesktopCommanderMCP">wonderwhy-er/DesktopCommanderMCP</a> |
+| Python | 9 | ████▊ | 27k | #4 <a href="https://github.com/healthchecks/healthchecks">healthchecks/healthchecks</a> |
+| No language detected | 9 | ████▊ | 9.2k | #7 <a href="https://github.com/ONLYOFFICE/DesktopEditors">ONLYOFFICE/DesktopEditors</a> |
+| Shell | 8 | ████▎ | 13k | #6 <a href="https://github.com/ONLYOFFICE/DocumentServer">ONLYOFFICE/DocumentServer</a> |
+| PHP | 7 | ███▊ | 6.0k | #14 <a href="https://github.com/YahnisElsts/plugin-update-checker">YahnisElsts/plugin-update-checker</a> |
+| C++ | 6 | ███▎ | 3.5k | #27 <a href="https://github.com/elnormous/ouzel">elnormous/ouzel</a> |
+| Go | 6 | ███▎ | 3.1k | #19 <a href="https://github.com/joomcode/errorx">joomcode/errorx</a> |
+| Swift | 5 | ██▋ | 4.7k | #9 <a href="https://github.com/ChiliLabs/CHIPageControl">ChiliLabs/CHIPageControl</a> |
+| C | 3 | █▋ | 5.3k | #13 <a href="https://github.com/tostercx/GTAO_Booster_PoC">tostercx/GTAO&#95;Booster&#95;PoC</a> |
+| C# | 3 | █▋ | 4.5k | #10 <a href="https://github.com/ONLYOFFICE/CommunityServer">ONLYOFFICE/CommunityServer</a> |
+| TypeScript | 3 | █▋ | 1.8k | #29 <a href="https://github.com/Marcisbee/radi">Marcisbee/radi</a> |
+| Java | 3 | █▋ | 1.5k | #38 <a href="https://github.com/attenzione/android-ColorPickerPreference">attenzione/android-ColorPickerPreference</a> |
+| Astro | 1 | ▌ | 46k | #1 <a href="https://github.com/ColorlibHQ/AdminLTE">ColorlibHQ/AdminLTE</a> |
+| GDScript | 1 | ▌ | 1.7k | #16 <a href="https://github.com/nezvers/Godot-GameTemplate">nezvers/Godot-GameTemplate</a> |
+| Smarty | 1 | ▌ | 716 | #37 <a href="https://github.com/containerum/containerum">containerum/containerum</a> |
+| Ruby | 1 | ▌ | 569 | #48 <a href="https://github.com/rsim/oracle-enhanced">rsim/oracle-enhanced</a> |
+| PowerShell | 1 | ▌ | 454 | #53 <a href="https://github.com/Crypt32/PSPKI">Crypt32/PSPKI</a> |
+| Rust | 1 | ▌ | 444 | #54 <a href="https://github.com/bakape/shamichan">bakape/shamichan</a> |
+| Kotlin | 1 | ▌ | 407 | #60 <a href="https://github.com/ChiliLabs/ChiliPhotoPicker">ChiliLabs/ChiliPhotoPicker</a> |
+| Batchfile | 1 | ▌ | 389 | #64 <a href="https://github.com/denis-g/windows10-latency-optimization">denis-g/windows10-latency-optimization</a> |
+| Handlebars | 1 | ▌ | 337 | #70 <a href="https://github.com/DashboardPack/architectui-html-theme-free">DashboardPack/architectui-html-theme-fr…</a> |
+| Objective-C | 1 | ▌ | 299 | #79 <a href="https://github.com/emoRaivis/MacMorpheus">emoRaivis/MacMorpheus</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./laos.md">← 🇱🇦 Laos</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./lebanon.md">🇱🇧 Lebanon →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

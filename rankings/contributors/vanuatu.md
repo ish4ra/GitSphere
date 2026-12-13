@@ -4,19 +4,20 @@
 
 # 🇻🇺 Vanuatu
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-<sub><a href="../vanuatu.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/vanuatu.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../vanuatu.md">⭐<br><sub>Repositories</sub><br><sub>🟡 56</sub></a> | <a href="../developers/vanuatu.md">👥<br><sub>Developers</sub><br><sub>🟡 80</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 20</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 04 Dec 2026 | <a href="../../data/contributors/VU.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>20</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VU.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>12 Dec 2025</b> to <b>12 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/jah-ky"><img src="https://avatars.githubusercontent.com/u/66281541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jah-ky"><b>Jackson</b></a><br><sub>&#64;jah-ky · 3 followers</sub></td>
 <td align="right"><b>479</b></td>
 <td align="right">363</td>
@@ -33,7 +34,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/alfnitacoder"><img src="https://avatars.githubusercontent.com/u/10040170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfnitacoder"><b>AlffieGeorge</b></a><br><sub>&#64;alfnitacoder · 16 followers</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">164</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/yjulio"><img src="https://avatars.githubusercontent.com/u/186765808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yjulio"><b>Julio Yaruel</b></a><br><sub>&#64;yjulio · 0 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">135</td>
@@ -206,6 +207,30 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Jackson](https://github.com/jah-ky) <sub>&#64;jah-ky</sub> | **115** | #1 |
+| 🥈 | [AlffieGeorge](https://github.com/alfnitacoder) <sub>&#64;alfnitacoder</sub> | **37** | #2 |
+| 🥉 | [Brown-tamata](https://github.com/Brown-tamata) <sub>&#64;Brown-tamata</sub> | **19** | #4 |
+| 4 | [Griffith Kalpokas](https://github.com/Kalztar) <sub>&#64;Kalztar</sub> | **5** | #8 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Polina](https://github.com/Polinarium) <sub>&#64;Polinarium</sub> | **2** | #13 |
+| 🥈 | [Chris Lombardo](https://github.com/chrislombardoau) <sub>&#64;chrislombardoau</sub> | **1** | #15 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -218,7 +243,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Melanesia:</b> 🇫🇯 <a href="./fiji.md">Fiji</a> · 🇳🇨 <a href="./new-caledonia.md">New Caledonia</a> · 🇵🇬 <a href="./papua-new-guinea.md">Papua New Guinea</a> · 🇸🇧 <a href="./solomon-islands.md">Solomon Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./uzbekistan.md">← 🇺🇿 Uzbekistan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./vatican-city.md">🇻🇦 Vatican City →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

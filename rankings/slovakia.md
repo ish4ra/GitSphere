@@ -4,39 +4,40 @@
 
 # 🇸🇰 Slovakia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/slovakia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/slovakia.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 800</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/SK.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;113k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Kotlin &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SK.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/haad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haad/proxychains"><b>haad/proxychains</b></a><br><sub>proxychains - a tool that forces any TCP connection made by any given application to follow through proxy like TOR or a…</sub></td>
 <td align="right"><b>8,010</b></td>
 <td align="right">681</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/ondrajz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondrajz/go-callvis"><b>ondrajz/go-callvis</b></a><br><sub>Visualize call graph of a Go program using Graphviz</sub></td>
 <td align="right"><b>6,527</b></td>
 <td align="right">430</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/itsgoingd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsgoingd/clockwork"><b>itsgoingd/clockwork</b></a><br><sub>Clockwork - php dev tools in your browser - server-side component</sub></td>
 <td align="right"><b>5,942</b></td>
 <td align="right">330</td>
@@ -724,6 +725,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by Kotlin (22 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Kotlin | 22 | ████████ | 22k | #6 <a href="https://github.com/SimpleMobileTools/Simple-Gallery">SimpleMobileTools/Simple-Gallery</a> |
+| JavaScript | 10 | ███▋ | 12k | #5 <a href="https://github.com/totaljs/framework">totaljs/framework</a> |
+| Python | 10 | ███▋ | 7.5k | #12 <a href="https://github.com/JurajNyiri/HomeAssistant-Tapo-Control">JurajNyiri/HomeAssistant-Tapo-Control</a> |
+| C | 8 | ██▉ | 13k | #1 <a href="https://github.com/haad/proxychains">haad/proxychains</a> |
+| C++ | 8 | ██▉ | 12k | #4 <a href="https://github.com/JakubVojvoda/design-patterns-cpp">JakubVojvoda/design-patterns-cpp</a> |
+| No language detected | 8 | ██▉ | 8.5k | #13 <a href="https://github.com/michalmalik/linux-re-101">michalmalik/linux-re-101</a> |
+| TypeScript | 6 | ██▏ | 6.6k | #10 <a href="https://github.com/dorny/paths-filter">dorny/paths-filter</a> |
+| Go | 3 | █▏ | 7.6k | #2 <a href="https://github.com/ondrajz/go-callvis">ondrajz/go-callvis</a> |
+| PHP | 3 | █▏ | 6.9k | #3 <a href="https://github.com/itsgoingd/clockwork">itsgoingd/clockwork</a> |
+| Java | 3 | █▏ | 2.4k | #21 <a href="https://github.com/mauron85/react-native-background-geolocation">mauron85/react-native-background-geoloc…</a> |
+| HTML | 3 | █▏ | 1.7k | #44 <a href="https://github.com/ckissi/kinetics">ckissi/kinetics</a> |
+| Rust | 3 | █▏ | 1.7k | #35 <a href="https://github.com/obeli-sk/obelisk">obeli-sk/obelisk</a> |
+| C# | 3 | █▏ | 1.4k | #49 <a href="https://github.com/jlucansky/Quartzmin">jlucansky/Quartzmin</a> |
+| Makefile | 2 | ▊ | 1.5k | #28 <a href="https://github.com/MartinHeinz/python-project-blueprint">MartinHeinz/python-project-blueprint</a> |
+| CSS | 2 | ▊ | 808 | #84 <a href="https://github.com/itsgoingd/clockwork-chrome">itsgoingd/clockwork-chrome</a> |
+| Lua | 1 | ▍ | 3.6k | #9 <a href="https://github.com/tomasklaen/uosc">tomasklaen/uosc</a> |
+| Ruby | 1 | ▍ | 1.6k | #16 <a href="https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver">adrianmihalko/ch340g-ch34g-ch34x-mac-os…</a> |
+| Zig | 1 | ▍ | 716 | #39 <a href="https://github.com/lalinsky/zio">lalinsky/zio</a> |
+| Shell | 1 | ▍ | 553 | #54 <a href="https://github.com/bielikb/xcframeworks">bielikb/xcframeworks</a> |
+| Assembly | 1 | ▍ | 475 | #70 <a href="https://github.com/z00m128/sjasmplus">z00m128/sjasmplus</a> |
+| Objective-C | 1 | ▍ | 396 | #87 <a href="https://github.com/peterpaulis/StaticDataTableViewController">peterpaulis/StaticDataTableViewControll…</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +768,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Europe:</b> 🇧🇾 <a href="./belarus.md">Belarus</a> · 🇧🇬 <a href="./bulgaria.md">Bulgaria</a> · 🇨🇿 <a href="./czechia.md">Czechia</a> · 🇭🇺 <a href="./hungary.md">Hungary</a> · 🇲🇩 <a href="./moldova.md">Moldova</a> · 🇵🇱 <a href="./poland.md">Poland</a> · 🇷🇴 <a href="./romania.md">Romania</a> · 🇷🇺 <a href="./russia.md">Russia</a> · 🇺🇦 <a href="./ukraine.md">Ukraine</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./sint-maarten.md">← 🇸🇽 Sint Maarten</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./slovenia.md">🇸🇮 Slovenia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

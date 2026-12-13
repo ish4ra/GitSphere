@@ -4,19 +4,20 @@
 
 # 🇩🇯 Djibouti
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><a href="../djibouti.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/djibouti.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../djibouti.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/djibouti.md">👥<br><sub>Developers</sub><br><sub>🟡 203</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 79</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **79** | 26 Nov 2026 | <a href="../../data/contributors/DJ.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DJ.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/djama77"><img src="https://avatars.githubusercontent.com/u/218698209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djama77"><b>Djama Ali Houssein</b></a><br><sub>&#64;djama77 · 4 followers</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">321</td>
@@ -33,7 +34,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/Naeemalis"><img src="https://avatars.githubusercontent.com/u/43855018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naeemalis"><b>Naeemali</b></a><br><sub>&#64;Naeemalis · 10 followers</sub></td>
 <td align="right"><b>303</b></td>
 <td align="right">274</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/hamoudabass"><img src="https://avatars.githubusercontent.com/u/137313862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamoudabass"><b>Hamoud Abass</b></a><br><sub>&#64;hamoudabass · 12 followers</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">272</td>
@@ -737,6 +738,50 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Djama Ali Houssein](https://github.com/djama77) <sub>&#64;djama77</sub> | **85** | #1 |
+| 🥈 | [Amadou Bah](https://github.com/Ama-dou) <sub>&#64;Ama-dou</sub> | **37** | #23 |
+| 🥉 | [Naeemali](https://github.com/Naeemalis) <sub>&#64;Naeemalis</sub> | **25** | #2 |
+| 4 | [YACIN YOUSSOUF](https://github.com/YACIN-DEV-100) <sub>&#64;YACIN-DEV-100</sub> | **22** | #24 |
+| 5 | [fathia abdourahman mohamed](https://github.com/fathia09) <sub>&#64;fathia09</sub> | **15** | #17 |
+| 6 | [Mohamed Cheikh](https://github.com/jibo-zz) <sub>&#64;jibo-zz</sub> | **9** | #10 |
+| 7 | [Ahmed Mohamed Ismael](https://github.com/AhmedMedIsmael) <sub>&#64;AhmedMedIsmael</sub> | **4** | #44 |
+| 8 | [Abdihakim Mohamed](https://github.com/Abdoul-Hakim101) <sub>&#64;Abdoul-Hakim101</sub> | **2** | #7 |
+| 9 | [MOUSTAPHA ADEN DIRIYEH](https://github.com/moustapha-aden) <sub>&#64;moustapha-aden</sub> | **2** | #12 |
+| 10 | [Abdoulrazak](https://github.com/Obelisk999) <sub>&#64;Obelisk999</sub> | **1** | #4 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Abdoulrazak](https://github.com/Obelisk999) <sub>&#64;Obelisk999</sub> | **1** | #4 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Mohamed Cheikh](https://github.com/jibo-zz) <sub>&#64;jibo-zz</sub> | **5** | #10 |
+| 🥈 | [Abdourahman A.Daher](https://github.com/LuxusIX) <sub>&#64;LuxusIX</sub> | **4** | #27 |
+| 🥉 | [Hamoud Abass](https://github.com/hamoudabass) <sub>&#64;hamoudabass</sub> | **2** | #3 |
+| 4 | [Captain iiro (Abdourahman)](https://github.com/Captain-iiro) <sub>&#64;Captain-iiro</sub> | **2** | #11 |
+| 5 | [YAHYA IDRISS IBRAHIM](https://github.com/yahyaidrissibrahim-cell) <sub>&#64;yahyaidrissibrahim-cell</sub> | **2** | #33 |
+| 6 | [Yacoub Ibrahim](https://github.com/yacoubibrahim0979-lang) <sub>&#64;yacoubibrahim0979-lang</sub> | **1** | #49 |
+| 7 | [Abdougani MA](https://github.com/avaneymoud-alt) <sub>&#64;avaneymoud-alt</sub> | **1** | #58 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -749,7 +794,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./denmark.md">← 🇩🇰 Denmark</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./dominica.md">🇩🇲 Dominica →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

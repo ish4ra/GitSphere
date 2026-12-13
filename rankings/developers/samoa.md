@@ -4,39 +4,40 @@
 
 # 🇼🇸 Samoa
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><a href="../samoa.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/samoa.md">Top Contributors</a></sub>
+| <a href="../samoa.md">⭐<br><sub>Repositories</sub><br><sub>🟡 38</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 45</sub> | <a href="../contributors/samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **45** | 06 Dec 2026 | <a href="../../data/developers/WS.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>45</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;108 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/WS.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Green-Ranger11"><img src="https://avatars.githubusercontent.com/u/39209557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Green-Ranger11"><b>Alesana Eteuati Jr</b></a><br><sub>&#64;Green-Ranger11</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">26</td>
 <td><sub>Samoa</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/ainsofs"><img src="https://avatars.githubusercontent.com/u/11662399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ainsofs"><b>Ainsof So&#39;o</b></a><br><sub>&#64;ainsofs</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">73</td>
 <td><sub>Samoa</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/iwtem"><img src="https://avatars.githubusercontent.com/u/76606053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iwtem"><b>Iwtem</b></a><br><sub>&#64;iwtem</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">27</td>
@@ -339,6 +340,21 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 3 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Apia | 13 | ████████ | #4 <a href="https://github.com/genebarker">&#64;genebarker</a> |
+| Samoa (WS) | 4 | ██▌ | #21 <a href="https://github.com/fallenangelpoka">&#64;fallenangelpoka</a> |
+| america samoa | 3 | █▉ | #23 <a href="https://github.com/sameasther123-source">&#64;sameasther123-source</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -350,7 +366,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./rwanda.md">← 🇷🇼 Rwanda</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./san-marino.md">🇸🇲 San Marino →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

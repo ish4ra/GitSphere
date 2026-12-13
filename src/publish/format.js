@@ -13,6 +13,8 @@ export const STATUS_LABELS = Object.freeze({
 export const MODE_META = Object.freeze({
   repositories: {
     title: 'Top Repositories',
+    short: 'Repositories',
+    emoji: '⭐',
     noun: 'repositories',
     tagline: 'Discover the most-starred GitHub repositories by country.',
     directory: 'rankings/README.md',
@@ -22,6 +24,8 @@ export const MODE_META = Object.freeze({
   },
   developers: {
     title: 'Top Developers',
+    short: 'Developers',
+    emoji: '👥',
     noun: 'developers',
     tagline: 'Discover GitHub users ranked by followers.',
     directory: 'rankings/developers/README.md',
@@ -31,6 +35,8 @@ export const MODE_META = Object.freeze({
   },
   contributors: {
     title: 'Top Contributors',
+    short: 'Contributors',
+    emoji: '🔥',
     noun: 'contributors',
     tagline: 'Discover GitHub users ranked by public contribution activity.',
     directory: 'rankings/contributors/README.md',

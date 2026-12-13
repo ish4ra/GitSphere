@@ -4,19 +4,20 @@
 
 # 🇳🇪 Niger
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><a href="../niger.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/niger.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../niger.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/niger.md">👥<br><sub>Developers</sub><br><sub>🟡 504</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 106</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **106** | 26 Nov 2026 | <a href="../../data/contributors/NE.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>106</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NE.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Yacine-ai-tech"><img src="https://avatars.githubusercontent.com/u/146183381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yacine-ai-tech"><b>Seybou Siddo Yacine</b></a><br><sub>&#64;Yacine-ai-tech · 5 followers</sub></td>
 <td align="right"><b>7,028</b></td>
 <td align="right">6,161</td>
@@ -33,7 +34,7 @@
 <td align="right">288</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/akaletekoffilevis"><img src="https://avatars.githubusercontent.com/u/194287490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akaletekoffilevis"><b>akaletekoffilevis</b></a><br><sub>&#64;akaletekoffilevis · 62 followers</sub></td>
 <td align="right"><b>2,047</b></td>
 <td align="right">1,857</td>
@@ -42,7 +43,7 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/FadelMamar"><img src="https://avatars.githubusercontent.com/u/52602628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FadelMamar"><b>Fadel</b></a><br><sub>&#64;FadelMamar · 11 followers</sub></td>
 <td align="right"><b>1,118</b></td>
 <td align="right">1,071</td>
@@ -923,62 +924,75 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/CS-IMMS"><img src="https://avatars.githubusercontent.com/u/64371436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CS-IMMS"><b>Ismael Mahamadou Moussa</b></a><br><sub>&#64;CS-IMMS · 9 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/Benminoungou"><img src="https://avatars.githubusercontent.com/u/14221110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benminoungou"><b>Bernard</b></a><br><sub>&#64;Benminoungou · 7 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/barayaa"><img src="https://avatars.githubusercontent.com/u/57943808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barayaa"><b>barayaa</b></a><br><sub>&#64;barayaa · 5 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/MantionJO"><img src="https://avatars.githubusercontent.com/u/70534712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MantionJO"><b>Boube Koudous</b></a><br><sub>&#64;MantionJO · 4 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/Habs257"><img src="https://avatars.githubusercontent.com/u/124499610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Habs257"><b>Yonli Aoussi Yonli Habiboulaye</b></a><br><sub>&#64;Habs257 · 2 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/boubacarbetto"><img src="https://avatars.githubusercontent.com/u/76633863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boubacarbetto"><b>SOUMANA BETTO BOUBACAR</b></a><br><sub>&#64;boubacarbetto · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–106
+
+<details>
+<summary><b>Ranks 101–106</b></summary>
+
+| # | Developer | Contributions | Commits | PRs | Reviews | Issues |
+| --: | :-- | --: | --: | --: | --: | --: |
+| 101 | [Ismael Mahamadou Moussa](https://github.com/CS-IMMS) <sub>&#64;CS-IMMS</sub> | **1** | 0 | 0 | 0 | 0 |
+| 102 | [Bernard](https://github.com/Benminoungou) <sub>&#64;Benminoungou</sub> | **1** | 0 | 0 | 0 | 0 |
+| 103 | [barayaa](https://github.com/barayaa) <sub>&#64;barayaa</sub> | **1** | 0 | 0 | 0 | 0 |
+| 104 | [Boube Koudous](https://github.com/MantionJO) <sub>&#64;MantionJO</sub> | **1** | 0 | 1 | 0 | 0 |
+| 105 | [Yonli Aoussi Yonli Habiboulaye](https://github.com/Habs257) <sub>&#64;Habs257</sub> | **1** | 0 | 0 | 0 | 0 |
+| 106 | [SOUMANA BETTO BOUBACAR](https://github.com/boubacarbetto) <sub>&#64;boubacarbetto</sub> | **1** | 0 | 0 | 0 | 0 |
+
+</details>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **499** | #1 |
+| 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **166** | #7 |
+| 🥉 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **88** | #2 |
+| 4 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **76** | #6 |
+| 5 | [Mahamane Sani Adamou Mahamane](https://github.com/SaniAdamou14) <sub>&#64;SaniAdamou14</sub> | **56** | #5 |
+| 6 | [Fadel](https://github.com/FadelMamar) <sub>&#64;FadelMamar</sub> | **41** | #3 |
+| 7 | [Farida](https://github.com/faridabachir769-code) <sub>&#64;faridabachir769-code</sub> | **17** | #22 |
+| 8 | [Ayomide Olajide](https://github.com/debugAyo) <sub>&#64;debugAyo</sub> | **11** | #8 |
+| 9 | [Abdoul-Nasser](https://github.com/abdoulNassr) <sub>&#64;abdoulNassr</sub> | **8** | #37 |
+| 10 | [ABBA](https://github.com/abbuss11) <sub>&#64;abbuss11</sub> | **7** | #14 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **42** | #1 |
+| 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **26** | #7 |
+| 🥉 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **3** | #2 |
+| 4 | [Moustapha Kodjo Amadou](https://github.com/kodjodevf) <sub>&#64;kodjodevf</sub> | **2** | #12 |
+| 5 | [Djibo ismael](https://github.com/Idjibo33) <sub>&#64;Idjibo33</sub> | **1** | #6 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Seybou Siddo Yacine](https://github.com/Yacine-ai-tech) <sub>&#64;Yacine-ai-tech</sub> | **288** | #1 |
+| 🥈 | [Collins Asega Amadala](https://github.com/Transega) <sub>&#64;Transega</sub> | **20** | #7 |
+| 🥉 | [Mahamadou Nouridine](https://github.com/Mahamadou-Nouridine) <sub>&#64;Mahamadou-Nouridine</sub> | **16** | #26 |
+| 4 | [akaletekoffilevis](https://github.com/akaletekoffilevis) <sub>&#64;akaletekoffilevis</sub> | **15** | #2 |
+| 5 | [Pint](https://github.com/redactedontop) <sub>&#64;redactedontop</sub> | **7** | #44 |
+| 6 | [pirazzz](https://github.com/pirazz12) <sub>&#64;pirazz12</sub> | **4** | #28 |
+| 7 | [Fadel](https://github.com/FadelMamar) <sub>&#64;FadelMamar</sub> | **3** | #3 |
+| 8 | [saturn is hell.. 🪐](https://github.com/enfp7w6) <sub>&#64;enfp7w6</sub> | **2** | #33 |
+| 9 | [Ajayi Adekunle Michael](https://github.com/AjayiMike) <sub>&#64;AjayiMike</sub> | **2** | #34 |
+| 10 | [Dillon Witcher](https://github.com/sunnyforge) <sub>&#64;sunnyforge</sub> | **2** | #36 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -992,7 +1006,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./nicaragua.md">← 🇳🇮 Nicaragua</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./nigeria.md">🇳🇬 Nigeria →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

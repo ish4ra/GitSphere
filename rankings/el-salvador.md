@@ -4,39 +4,40 @@
 
 # 🇸🇻 El Salvador
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/el-salvador.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/el-salvador.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 646</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 130</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/SV.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;92k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SV.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/pyspider"><b>binux/pyspider</b></a> <sub>archived</sub><br><sub>A Powerful Spider(Web Crawler) System in Python.</sub></td>
 <td align="right"><b>16,734</b></td>
 <td align="right">3,600</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/pgweb"><b>sosedoff/pgweb</b></a><br><sub>Cross-platform client for PostgreSQL databases</sub></td>
 <td align="right"><b>9,574</b></td>
 <td align="right">880</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/zhm-real.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhm-real/PathPlanning"><b>zhm-real/PathPlanning</b></a><br><sub>Common used path planning algorithms with animations.</sub></td>
 <td align="right"><b>9,396</b></td>
 <td align="right">1,766</td>
@@ -724,6 +725,41 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>25 languages</b> — led by JavaScript (12 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 12 | ████████ | 12k | #4 <a href="https://github.com/binux/qiandao">binux/qiandao</a> |
+| Java | 12 | ████████ | 7.2k | #7 <a href="https://github.com/WindySha/Xpatch">WindySha/Xpatch</a> |
+| Python | 10 | ██████▋ | 33k | #1 <a href="https://github.com/binux/pyspider">binux/pyspider</a> |
+| No language detected | 8 | █████▍ | 3.1k | #12 <a href="https://github.com/gokceneraslan/awesome-deepbio">gokceneraslan/awesome-deepbio</a> |
+| TypeScript | 8 | █████▍ | 2.9k | #24 <a href="https://github.com/Androz2091/discord-player">Androz2091/discord-player</a> |
+| Ruby | 8 | █████▍ | 1.9k | #35 <a href="https://github.com/grempe/amazon-ec2">grempe/amazon-ec2</a> |
+| Rust | 6 | ████ | 3.3k | #13 <a href="https://github.com/huytd/kanban-app">huytd/kanban-app</a> |
+| Go | 5 | ███▍ | 11k | #2 <a href="https://github.com/sosedoff/pgweb">sosedoff/pgweb</a> |
+| Swift | 5 | ███▍ | 1.9k | #21 <a href="https://github.com/honghaoz/Ji">honghaoz/Ji</a> |
+| C | 3 | ██ | 4.8k | #8 <a href="https://github.com/mvp/uhubctl">mvp/uhubctl</a> |
+| HTML | 3 | ██ | 1.4k | #19 <a href="https://github.com/mars/heroku-cra-node">mars/heroku-cra-node</a> |
+| C# | 3 | ██ | 768 | #42 <a href="https://github.com/jesseward/jellyfin-plugin-lastfm">jesseward/jellyfin-plugin-lastfm</a> |
+| Shell | 2 | █▍ | 3.4k | #6 <a href="https://github.com/mars/create-react-app-buildpack">mars/create-react-app-buildpack</a> |
+| Liquid | 2 | █▍ | 722 | #30 <a href="https://github.com/allejo/jekyll-toc">allejo/jekyll-toc</a> |
+| Vue | 2 | █▍ | 489 | #40 <a href="https://github.com/Androz2091/scratch-for-discord">Androz2091/scratch-for-discord</a> |
+| CSS | 2 | █▍ | 398 | #61 <a href="https://github.com/huytd/azeroth-js">huytd/azeroth-js</a> |
+| Less | 1 | ▋ | 919 | #18 <a href="https://github.com/Androz2091/AtlantaBot">Androz2091/AtlantaBot</a> |
+| Svelte | 1 | ▋ | 866 | #20 <a href="https://github.com/Androz2091/discord-data-package-explorer">Androz2091/discord-data-package-explorer</a> |
+| Vim Script | 1 | ▋ | 738 | #23 <a href="https://github.com/liangxianzhe/oh-my-vim">liangxianzhe/oh-my-vim</a> |
+| Elixir | 1 | ▋ | 458 | #33 <a href="https://github.com/grempe/ex_rated">grempe/ex&#95;rated</a> |
+| Elm | 1 | ▋ | 308 | #44 <a href="https://github.com/huytd/kanelm">huytd/kanelm</a> |
+| Dart | 1 | ▋ | 211 | #62 <a href="https://github.com/liangxianzhe/creator">liangxianzhe/creator</a> |
+| Assembly | 1 | ▋ | 200 | #65 <a href="https://github.com/jmwilson/oshw-active-probe">jmwilson/oshw-active-probe</a> |
+| C++ | 1 | ▋ | 138 | #89 <a href="https://github.com/WindySha/bypassHiddenApiRestriction">WindySha/bypassHiddenApiRestriction</a> |
+| Perl | 1 | ▋ | 119 | #100 <a href="https://github.com/calio/form-input-nginx-module">calio/form-input-nginx-module</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central America:</b> 🇧🇿 <a href="./belize.md">Belize</a> · 🇨🇷 <a href="./costa-rica.md">Costa Rica</a> · 🇬🇹 <a href="./guatemala.md">Guatemala</a> · 🇭🇳 <a href="./honduras.md">Honduras</a> · 🇲🇽 <a href="./mexico.md">Mexico</a> · 🇳🇮 <a href="./nicaragua.md">Nicaragua</a> · 🇵🇦 <a href="./panama.md">Panama</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./egypt.md">← 🇪🇬 Egypt</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./equatorial-guinea.md">🇬🇶 Equatorial Guinea →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,19 +4,20 @@
 
 # 🇺🇲 U.S. Outlying Islands
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><a href="../u-s-outlying-islands.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/u-s-outlying-islands.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../u-s-outlying-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 8</sub></a> | <a href="../developers/u-s-outlying-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 16</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 3</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **3** | 07 Dec 2026 | <a href="../../data/contributors/UM.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;209 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UM.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/realjarvis69"><img src="https://avatars.githubusercontent.com/u/225076576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realjarvis69"><b>real&#95;jarvis</b></a><br><sub>&#64;realjarvis69 · 3 followers</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">134</td>
@@ -33,7 +34,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/BakingLiberteZ"><img src="https://avatars.githubusercontent.com/u/107503362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BakingLiberteZ"><b>LibertéZ Baker</b></a><br><sub>&#64;BakingLiberteZ · 4 followers</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">55</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/OgJAkFy8"><img src="https://avatars.githubusercontent.com/u/7261888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OgJAkFy8"><b>Erik JA</b></a><br><sub>&#64;OgJAkFy8 · 4 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
@@ -52,6 +53,27 @@
 </tr>
 </tbody>
 </table>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [LibertéZ Baker](https://github.com/BakingLiberteZ) <sub>&#64;BakingLiberteZ</sub> | **6** | #2 |
+| 🥈 | [Erik JA](https://github.com/OgJAkFy8) <sub>&#64;OgJAkFy8</sub> | **3** | #3 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [real&#95;jarvis](https://github.com/realjarvis69) <sub>&#64;realjarvis69</sub> | **1** | #1 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -65,7 +87,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇬🇺 <a href="./guam.md">Guam</a> · 🇰🇮 <a href="./kiribati.md">Kiribati</a> · 🇲🇭 <a href="./marshall-islands.md">Marshall Islands</a> · 🇫🇲 <a href="./micronesia.md">Micronesia</a> · 🇳🇷 <a href="./nauru.md">Nauru</a> · 🇲🇵 <a href="./northern-mariana-islands.md">Northern Mariana Islands</a> · 🇵🇼 <a href="./palau.md">Palau</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./tuvalu.md">← 🇹🇻 Tuvalu</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./u-s-virgin-islands.md">🇻🇮 U.S. Virgin Islands →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

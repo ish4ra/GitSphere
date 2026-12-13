@@ -4,41 +4,42 @@
 
 # 🇧🇻 Bouvet Island
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/bouvet-island.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/bouvet-island.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 18</sub> | <a href="./developers/bouvet-island.md">👥<br><sub>Developers</sub><br><sub>🟢 18</sub></a> | <a href="./contributors/bouvet-island.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 11 Dec 2026 | <a href="../data/BV.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;113 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BV.json">JSON</a>
 
 > **Not yet re-verified.** 13 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/KirarinSnow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KirarinSnow/Google-Code-Jam"><b>KirarinSnow/Google-Code-Jam</b></a><br><sub>Collected solutions to Google Code Jam problems by KirarinSnow</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/nightwatchjs-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nightwatchjs-community/nightwatch-slack-reporter"><b>nightwatchjs-community/nightwatch-slack-reporter</b></a><br><sub>A &#64;nightwatchjs reporter that notifies results to Slack</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/PythonshellDebugwindow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PythonshellDebugwindow/esolangs"><b>PythonshellDebugwindow/esolangs</b></a><br><sub>Interpreters for esolangs.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
@@ -152,6 +153,26 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>10 languages</b> — led by No language detected (8 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 8 | ████████ | 1 | #5 <a href="https://github.com/bijaybartaula/The-Optional-Disappointment">bijaybartaula/The-Optional-Disappointme…</a> |
+| JavaScript | 2 | ██ | 26 | #2 <a href="https://github.com/nightwatchjs-community/nightwatch-slack-reporter">nightwatchjs-community/nightwatch-slack…</a> |
+| Python | 1 | █ | 82 | #1 <a href="https://github.com/KirarinSnow/Google-Code-Jam">KirarinSnow/Google-Code-Jam</a> |
+| Go | 1 | █ | 4 | #4 <a href="https://github.com/hexahigh/yapc">hexahigh/yapc</a> |
+| C | 1 | █ | 0 | #14 <a href="https://github.com/N844AA/Stuxnet-Source-main">N844AA/Stuxnet-Source-main</a> |
+| C# | 1 | █ | 0 | #8 <a href="https://github.com/Blockchain707/SharpPusher1">Blockchain707/SharpPusher1</a> |
+| C++ | 1 | █ | 0 | #17 <a href="https://github.com/PixelTracksAlpaka/trackingRecHitChanges">PixelTracksAlpaka/trackingRecHitChanges</a> |
+| HTML | 1 | █ | 0 | #7 <a href="https://github.com/atomicmaildev/chat0006y4">atomicmaildev/chat0006y4</a> |
+| Objective-C | 1 | █ | 0 | #9 <a href="https://github.com/bode35210/500px-iOS-api">bode35210/500px-iOS-api</a> |
+| Solidity | 1 | █ | 0 | #18 <a href="https://github.com/st3v3ballm3r/bobo-finance">st3v3ballm3r/bobo-finance</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -165,7 +186,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Antarctica and sub-Antarctic islands:</b> 🇦🇶 <a href="./antarctica.md">Antarctica</a> · 🇹🇫 <a href="./french-southern-territories.md">French Southern Territories</a> · 🇭🇲 <a href="./heard-mcdonald-islands.md">Heard &amp; McDonald Islands</a> · 🇬🇸 <a href="./south-georgia-south-sandwich-islands.md">South Georgia &amp; South Sandwich Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./botswana.md">← 🇧🇼 Botswana</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/antarctica.md">🧊 Antarctica</a> &nbsp;·&nbsp; <a href="./brazil.md">🇧🇷 Brazil →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

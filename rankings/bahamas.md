@@ -4,39 +4,40 @@
 
 # 🇧🇸 Bahamas
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/bahamas.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/bahamas.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahamas.md">👥<br><sub>Developers</sub><br><sub>🟡 413</sub></a> | <a href="./contributors/bahamas.md">🔥<br><sub>Contributors</sub><br><sub>🟡 74</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 13 Dec 2026 | <a href="../data/BS.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;537 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BS.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/XileHUD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XileHUD/poe_overlay"><b>XileHUD/poe&#95;overlay</b></a><br><sub>XileHUD is an advanced Path of Exile overlay with instant access to modifiers, bases, uniques, crafting currencies, gem…</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Storm-WG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Storm-WG/storm-spec"><b>Storm-WG/storm-spec</b></a><br><sub>Specification for Storm: L2/L3 distributed storage and messaging with economic incentivisation leveraging LNP/BP ecosys…</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/ItsSim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ItsSim/fsolauncher"><b>ItsSim/fsolauncher</b></a> <sub>archived</sub><br><sub>Official FreeSO Launcher made with Electron</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">15</td>
@@ -724,6 +725,41 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>25 languages</b> — led by No language detected (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 16 | ████████ | 98 | #2 <a href="https://github.com/Storm-WG/storm-spec">Storm-WG/storm-spec</a> |
+| Python | 15 | ███████▌ | 34 | #10 <a href="https://github.com/JarriqTheTechie/flask_fs_router">JarriqTheTechie/flask&#95;fs&#95;router</a> |
+| TypeScript | 12 | ██████ | 200 | #1 <a href="https://github.com/XileHUD/poe_overlay">XileHUD/poe&#95;overlay</a> |
+| JavaScript | 11 | █████▌ | 58 | #3 <a href="https://github.com/ItsSim/fsolauncher">ItsSim/fsolauncher</a> |
+| HTML | 7 | ███▌ | 9 | #14 <a href="https://github.com/jsphpndr/covid-api-bahamas">jsphpndr/covid-api-bahamas</a> |
+| C# | 5 | ██▌ | 7 | #26 <a href="https://github.com/itzzzryze/MeowRice-win11">itzzzryze/MeowRice-win11</a> |
+| CSS | 4 | ██ | 25 | #4 <a href="https://github.com/steveWDamesJr/html-css-js-capstone">steveWDamesJr/html-css-js-capstone</a> |
+| Ruby | 3 | █▌ | 10 | #11 <a href="https://github.com/snsmith92/blogit">snsmith92/blogit</a> |
+| Java | 3 | █▌ | 7 | #22 <a href="https://github.com/M3gaPixel/Berry-Bobus-Public-BBP-mhm">M3gaPixel/Berry-Bobus-Public-BBP-mhm</a> |
+| C++ | 3 | █▌ | 6 | #18 <a href="https://github.com/tdro/android_device_kobo_macallan">tdro/android&#95;device&#95;kobo&#95;macallan</a> |
+| Solidity | 3 | █▌ | 2 | #65 <a href="https://github.com/dreamrsunite/DreamrPlatformToken">dreamrsunite/DreamrPlatformToken</a> |
+| Makefile | 2 | █ | 11 | #9 <a href="https://github.com/scott-mackenzie/Ubuntu2004-CIS">scott-mackenzie/Ubuntu2004-CIS</a> |
+| PowerShell | 2 | █ | 5 | #33 <a href="https://github.com/lmayorga1980/packer-puppet">lmayorga1980/packer-puppet</a> |
+| Dart | 2 | █ | 4 | #31 <a href="https://github.com/CrystalNetwork/dart_mnemonic">CrystalNetwork/dart&#95;mnemonic</a> |
+| Swift | 2 | █ | 3 | #51 <a href="https://github.com/vmmie/MacOS-RobloxAccountManager">vmmie/MacOS-RobloxAccountManager</a> |
+| Wolfram Language | 1 | ▌ | 19 | #5 <a href="https://github.com/SubTropica/SubTropica">SubTropica/SubTropica</a> |
+| EJS | 1 | ▌ | 10 | #8 <a href="https://github.com/PinePlatforms/Palladium">PinePlatforms/Palladium</a> |
+| Perl | 1 | ▌ | 7 | #12 <a href="https://github.com/lucayepa/electrum-hashcash">lucayepa/electrum-hashcash</a> |
+| Dockerfile | 1 | ▌ | 6 | #15 <a href="https://github.com/Clearwood/grin-mining-docker">Clearwood/grin-mining-docker</a> |
+| Mathematica | 1 | ▌ | 5 | #21 <a href="https://github.com/dbraganca/python-integer-powers">dbraganca/python-integer-powers</a> |
+| PHP | 1 | ▌ | 3 | #34 <a href="https://github.com/PingPaid/main">PingPaid/main</a> |
+| Valve Data Format | 1 | ▌ | 3 | #29 <a href="https://github.com/I-103-66-7/default">I-103-66-7/default</a> |
+| Game Maker Language | 1 | ▌ | 2 | #39 <a href="https://github.com/BahamaGames/GoogleAccountsRestApi">BahamaGames/GoogleAccountsRestApi</a> |
+| Shell | 1 | ▌ | 2 | #40 <a href="https://github.com/emajeru/wordpress-devcontainer-starter">emajeru/wordpress-devcontainer-starter</a> |
+| Go | 1 | ▌ | 1 | #83 <a href="https://github.com/Stanico-Knowles/go-url-shortener-api">Stanico-Knowles/go-url-shortener-api</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./azerbaijan.md">← 🇦🇿 Azerbaijan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./bahrain.md">🇧🇭 Bahrain →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

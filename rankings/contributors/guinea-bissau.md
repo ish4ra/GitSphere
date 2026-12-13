@@ -4,19 +4,20 @@
 
 # 🇬🇼 Guinea-Bissau
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><a href="../guinea-bissau.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/guinea-bissau.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../guinea-bissau.md">⭐<br><sub>Repositories</sub><br><sub>🟡 16</sub></a> | <a href="../developers/guinea-bissau.md">👥<br><sub>Developers</sub><br><sub>🟡 57</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 23</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 04 Dec 2026 | <a href="../../data/contributors/GW.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GW.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/atchutchi"><img src="https://avatars.githubusercontent.com/u/127081619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atchutchi"><b>Atchutchi B Ferreira</b></a><br><sub>&#64;atchutchi · 8 followers</sub></td>
 <td align="right"><b>814</b></td>
 <td align="right">682</td>
@@ -33,7 +34,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/diolindo14"><img src="https://avatars.githubusercontent.com/u/223294234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diolindo14"><b>Diosives Pedro Nunes Crobute</b></a><br><sub>&#64;diolindo14 · 0 followers</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">209</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/USFCodes"><img src="https://avatars.githubusercontent.com/u/256746257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/USFCodes"><b>Yusuf O. Yisa</b></a><br><sub>&#64;USFCodes · 1 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">96</td>
@@ -233,6 +234,28 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Atchutchi B Ferreira](https://github.com/atchutchi) <sub>&#64;atchutchi</sub> | **110** | #1 |
+| 🥈 | [Yusuf O. Yisa](https://github.com/USFCodes) <sub>&#64;USFCodes</sub> | **1** | #3 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Atchutchi B Ferreira](https://github.com/atchutchi) <sub>&#64;atchutchi</sub> | **5** | #1 |
+| 🥈 | [Mamadu Darame](https://github.com/mamadudarame) <sub>&#64;mamadudarame</sub> | **1** | #12 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -245,7 +268,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./guinea.md">← 🇬🇳 Guinea</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./guyana.md">🇬🇾 Guyana →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

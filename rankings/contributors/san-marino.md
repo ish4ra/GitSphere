@@ -4,19 +4,20 @@
 
 # 🇸🇲 San Marino
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><a href="../san-marino.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/san-marino.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../san-marino.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/san-marino.md">👥<br><sub>Developers</sub><br><sub>🟢 129</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 58</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **58** | 27 Nov 2026 | <a href="../../data/contributors/SM.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/andreafabbri97"><img src="https://avatars.githubusercontent.com/u/209250101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreafabbri97"><b>Andrea Fabbri</b></a><br><sub>&#64;andreafabbri97 · 1 followers</sub></td>
 <td align="right"><b>1,408</b></td>
 <td align="right">1,399</td>
@@ -33,7 +34,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/agustingianni"><img src="https://avatars.githubusercontent.com/u/102623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agustingianni"><b>Agustin Gianni</b></a><br><sub>&#64;agustingianni · 219 followers</sub></td>
 <td align="right"><b>1,324</b></td>
 <td align="right">575</td>
@@ -42,7 +43,7 @@
 <td align="right">319</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/alessandrorebosio"><img src="https://avatars.githubusercontent.com/u/117686165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alessandrorebosio"><b>Rebo</b></a><br><sub>&#64;alessandrorebosio · 9 followers</sub></td>
 <td align="right"><b>970</b></td>
 <td align="right">942</td>
@@ -548,6 +549,56 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **426** | #2 |
+| 🥈 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **22** | #11 |
+| 🥉 | [Rebo](https://github.com/alessandrorebosio) <sub>&#64;alessandrorebosio</sub> | **18** | #3 |
+| 4 | [Elena Sarti](https://github.com/elena-sarti) <sub>&#64;elena-sarti</sub> | **11** | #8 |
+| 5 | [Luca](https://github.com/lucabio) <sub>&#64;lucabio</sub> | **4** | #13 |
+| 6 | [Mirko Leardini](https://github.com/mirkoleardini) <sub>&#64;mirkoleardini</sub> | **4** | #29 |
+| 7 | [GioeEng](https://github.com/GioeEng) <sub>&#64;GioeEng</sub> | **3** | #32 |
+| 8 | [Giuliano Cardinali](https://github.com/gcardi) <sub>&#64;gcardi</sub> | **2** | #4 |
+| 9 | [Salugea](https://github.com/salugea) <sub>&#64;salugea</sub> | **2** | #25 |
+| 10 | [Andrea Cecchini](https://github.com/agavss) <sub>&#64;agavss</sub> | **2** | #40 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **37** | #11 |
+| 🥈 | [Mattia Mularoni](https://github.com/Matt2309) <sub>&#64;Matt2309</sub> | **2** | #7 |
+| 🥉 | [Chris](https://github.com/CastFX) <sub>&#64;CastFX</sub> | **2** | #22 |
+| 4 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **1** | #2 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **319** | #2 |
+| 🥈 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **5** | #11 |
+| 🥉 | [Marco Biordi](https://github.com/bio71) <sub>&#64;bio71</sub> | **4** | #31 |
+| 4 | [Simone Gennari](https://github.com/gennaris) <sub>&#64;gennaris</sub> | **2** | #36 |
+| 5 | [Simone](https://github.com/simonefalcini) <sub>&#64;simonefalcini</sub> | **2** | #42 |
+| 6 | [Max Monterumisi](https://github.com/maxmonterumisi) <sub>&#64;maxmonterumisi</sub> | **2** | #44 |
+| 7 | [Andrea Fabbri](https://github.com/andreafabbri97) <sub>&#64;andreafabbri97</sub> | **1** | #1 |
+| 8 | [Rebo](https://github.com/alessandrorebosio) <sub>&#64;alessandrorebosio</sub> | **1** | #3 |
+| 9 | [Giuliano Cardinali](https://github.com/gcardi) <sub>&#64;gcardi</sub> | **1** | #4 |
+| 10 | [dodo](https://github.com/damiandominella) <sub>&#64;damiandominella</sub> | **1** | #14 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -560,7 +611,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./samoa.md">← 🇼🇸 Samoa</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./sao-tome-principe.md">🇸🇹 São Tomé &amp; Príncipe →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

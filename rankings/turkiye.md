@@ -4,39 +4,40 @@
 
 # 🇹🇷 Türkiye
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/turkiye.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/turkiye.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/TR.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;689k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TR.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/prompts.chat"><b>f/prompts.chat</b></a><br><sub>f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-ho…</sub></td>
 <td align="right"><b>179,863</b></td>
 <td align="right">22,842</td>
 <td>MDX</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/AykutSarac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AykutSarac/jsoncrack.com"><b>AykutSarac/jsoncrack.com</b></a><br><sub>✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML an…</sub></td>
 <td align="right"><b>44,716</b></td>
 <td align="right">3,588</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/saadeghi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saadeghi/daisyui"><b>saadeghi/daisyui</b></a><br><sub>🌼 🌼 🌼 🌼 🌼 The most popular, free and open-source Tailwind CSS component library</sub></td>
 <td align="right"><b>43,179</b></td>
 <td align="right">1,751</td>
@@ -724,6 +725,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by JavaScript (21 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 21 | ████████ | 109k | #3 <a href="https://github.com/saadeghi/daisyui">saadeghi/daisyui</a> |
+| TypeScript | 13 | █████ | 92k | #2 <a href="https://github.com/AykutSarac/jsoncrack.com">AykutSarac/jsoncrack.com</a> |
+| Python | 13 | █████ | 38k | #22 <a href="https://github.com/obss/sahi">obss/sahi</a> |
+| Go | 8 | ███ | 42k | #11 <a href="https://github.com/gokcehan/lf">gokcehan/lf</a> |
+| No language detected | 7 | ██▋ | 54k | #4 <a href="https://github.com/academic/awesome-datascience">academic/awesome-datascience</a> |
+| C# | 5 | █▉ | 17k | #18 <a href="https://github.com/sharpemu/sharpemu">sharpemu/sharpemu</a> |
+| Java | 5 | █▉ | 11k | #42 <a href="https://github.com/iammert/ScalingLayout">iammert/ScalingLayout</a> |
+| Rust | 4 | █▌ | 24k | #7 <a href="https://github.com/erkamyaman/rust-anything">erkamyaman/rust-anything</a> |
+| HTML | 3 | █▏ | 30k | #5 <a href="https://github.com/hasaneyldrm/exercises-dataset">hasaneyldrm/exercises-dataset</a> |
+| Kotlin | 3 | █▏ | 8.7k | #27 <a href="https://github.com/frknkrc44/HMA-OSS">frknkrc44/HMA-OSS</a> |
+| Vim Script | 2 | ▊ | 18k | #6 <a href="https://github.com/fatih/vim-go">fatih/vim-go</a> |
+| C++ | 2 | ▊ | 14k | #12 <a href="https://github.com/oguzhaninan/Stacer">oguzhaninan/Stacer</a> |
+| Jupyter Notebook | 2 | ▊ | 4.8k | #48 <a href="https://github.com/FurkanGozukara/Stable-Diffusion">FurkanGozukara/Stable-Diffusion</a> |
+| PHP | 2 | ▊ | 4.6k | #52 <a href="https://github.com/mewebstudio/captcha">mewebstudio/captcha</a> |
+| C | 2 | ▊ | 4.2k | #53 <a href="https://github.com/tezc/sc">tezc/sc</a> |
+| MDX | 1 | ▍ | 180k | #1 <a href="https://github.com/f/prompts.chat">f/prompts.chat</a> |
+| Vue | 1 | ▍ | 14k | #8 <a href="https://github.com/primefaces/primevue">primefaces/primevue</a> |
+| CSS | 1 | ▍ | 8.3k | #14 <a href="https://github.com/primefaces/primereact">primefaces/primereact</a> |
+| Swift | 1 | ▍ | 4.5k | #28 <a href="https://github.com/f/textream">f/textream</a> |
+| Ruby | 1 | ▍ | 4.5k | #29 <a href="https://github.com/seyhunak/twitter-bootstrap-rails">seyhunak/twitter-bootstrap-rails</a> |
+| Dart | 1 | ▍ | 1.8k | #88 <a href="https://github.com/Milad-Akarie/auto_route_library">Milad-Akarie/auto&#95;route&#95;library</a> |
+| Shell | 1 | ▍ | 1.6k | #99 <a href="https://github.com/cancng/fonts">cancng/fonts</a> |
+| GLSL | 1 | ▍ | 1.5k | #100 <a href="https://github.com/smkplus/ShaderMan">smkplus/ShaderMan</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇰🇼 <a href="./kuwait.md">Kuwait</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./tunisia.md">← 🇹🇳 Tunisia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./turkmenistan.md">🇹🇲 Turkmenistan →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

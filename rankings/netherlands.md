@@ -4,39 +4,40 @@
 
 # 🇳🇱 Netherlands
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/netherlands.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/netherlands.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/netherlands.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 12 Dec 2026 | <a href="../data/NL.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.5M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NL.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/JuliusBrussee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuliusBrussee/caveman"><b>JuliusBrussee/caveman</b></a><br><sub>why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output…</sub></td>
 <td align="right"><b>126,418</b></td>
 <td align="right">7,391</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/nvbn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvbn/thefuck"><b>nvbn/thefuck</b></a><br><sub>Magnificent app which corrects your previous console command.</sub></td>
 <td align="right"><b>98,221</b></td>
 <td align="right">3,975</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Raphire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raphire/Win11Debloat"><b>Raphire/Win11Debloat</b></a><br><sub>A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as per…</sub></td>
 <td align="right"><b>65,404</b></td>
 <td align="right">2,929</td>
@@ -724,6 +725,35 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>19 languages</b> — led by Python (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 18 | ████████ | 292k | #2 <a href="https://github.com/nvbn/thefuck">nvbn/thefuck</a> |
+| JavaScript | 11 | ████▉ | 121k | #12 <a href="https://github.com/ajaxorg/ace">ajaxorg/ace</a> |
+| Go | 10 | ████▌ | 253k | #1 <a href="https://github.com/JuliusBrussee/caveman">JuliusBrussee/caveman</a> |
+| TypeScript | 10 | ████▌ | 163k | #9 <a href="https://github.com/can1357/oh-my-pi">can1357/oh-my-pi</a> |
+| PHP | 8 | ███▌ | 79k | #22 <a href="https://github.com/fruitcake/laravel-debugbar">fruitcake/laravel-debugbar</a> |
+| Kotlin | 7 | ███▏ | 125k | #4 <a href="https://github.com/JetBrains/kotlin">JetBrains/kotlin</a> |
+| No language detected | 6 | ██▋ | 57k | #20 <a href="https://github.com/MoienTajik/AspNetCore-Developer-Roadmap">MoienTajik/AspNetCore-Developer-Roadmap</a> |
+| C++ | 5 | ██▎ | 73k | #6 <a href="https://github.com/duckdb/duckdb">duckdb/duckdb</a> |
+| Rust | 5 | ██▎ | 68k | #10 <a href="https://github.com/pola-rs/polars">pola-rs/polars</a> |
+| Java | 5 | ██▎ | 47k | #23 <a href="https://github.com/Baseflow/PhotoView">Baseflow/PhotoView</a> |
+| Shell | 4 | █▊ | 66k | #13 <a href="https://github.com/nvie/gitflow">nvie/gitflow</a> |
+| Swift | 2 | ▉ | 34k | #17 <a href="https://github.com/nikitabobko/AeroSpace">nikitabobko/AeroSpace</a> |
+| C | 2 | ▉ | 30k | #15 <a href="https://github.com/arendst/Tasmota">arendst/Tasmota</a> |
+| C# | 2 | ▉ | 23k | #26 <a href="https://github.com/seerge/g-helper">seerge/g-helper</a> |
+| PowerShell | 1 | ▌ | 65k | #3 <a href="https://github.com/Raphire/Win11Debloat">Raphire/Win11Debloat</a> |
+| TeX | 1 | ▌ | 25k | #14 <a href="https://github.com/HarisIqbal88/PlotNeuralNet">HarisIqbal88/PlotNeuralNet</a> |
+| Visual Basic .NET | 1 | ▌ | 8.0k | #55 <a href="https://github.com/ChrisAnd1998/TaskbarX">ChrisAnd1998/TaskbarX</a> |
+| Objective-C | 1 | ▌ | 6.3k | #67 <a href="https://github.com/noodlewerk/NWPusher">noodlewerk/NWPusher</a> |
+| Ruby | 1 | ▌ | 5.7k | #75 <a href="https://github.com/mislav/will_paginate">mislav/will&#95;paginate</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +766,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Europe:</b> 🇦🇹 <a href="./austria.md">Austria</a> · 🇧🇪 <a href="./belgium.md">Belgium</a> · 🇫🇷 <a href="./france.md">France</a> · 🇩🇪 <a href="./germany.md">Germany</a> · 🇱🇮 <a href="./liechtenstein.md">Liechtenstein</a> · 🇱🇺 <a href="./luxembourg.md">Luxembourg</a> · 🇲🇨 <a href="./monaco.md">Monaco</a> · 🇨🇭 <a href="./switzerland.md">Switzerland</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./nepal.md">← 🇳🇵 Nepal</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./new-caledonia.md">🇳🇨 New Caledonia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

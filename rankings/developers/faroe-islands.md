@@ -4,39 +4,40 @@
 
 # 🇫🇴 Faroe Islands
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><a href="../faroe-islands.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/faroe-islands.md">Top Contributors</a></sub>
+| <a href="../faroe-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 99</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 120</sub> | <a href="../contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 55</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **120** | 06 Dec 2026 | <a href="../../data/developers/FO.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>120</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;666 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/kruseio"><img src="https://avatars.githubusercontent.com/u/46799551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kruseio"><b>Ragnar Kruse</b></a><br><sub>&#64;kruseio</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">22</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/TimonPeng"><img src="https://avatars.githubusercontent.com/u/8691151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TimonPeng"><b>Timon Peng</b></a><br><sub>&#64;TimonPeng</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">37</td>
 <td><sub>Føroyar</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/ahjohannessen"><img src="https://avatars.githubusercontent.com/u/153607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahjohannessen"><b>Alex Henning Johannessen</b></a><br><sub>&#64;ahjohannessen</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">206</td>
@@ -721,148 +722,53 @@
 <td align="right">0</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/ETVDesign"><img src="https://avatars.githubusercontent.com/u/131344303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ETVDesign"><b>ETV Design</b></a><br><sub>&#64;ETVDesign</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>The Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/eydunjacobsen"><img src="https://avatars.githubusercontent.com/u/18097295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eydunjacobsen"><b>eydunjacobsen</b></a><br><sub>&#64;eydunjacobsen</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Tórshavn, Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/gaman-games"><img src="https://avatars.githubusercontent.com/u/52466600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaman-games"><b>gaman-games</b></a><br><sub>&#64;gaman-games</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/helgiwo"><img src="https://avatars.githubusercontent.com/u/154878379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helgiwo"><b>Helgi</b></a><br><sub>&#64;helgiwo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/Hererijeg"><img src="https://avatars.githubusercontent.com/u/52851323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hererijeg"><b>Kári Djurhuus</b></a><br><sub>&#64;Hererijeg</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/Hvidtfeldt-Group"><img src="https://avatars.githubusercontent.com/u/282678460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hvidtfeldt-Group"><b>Kari&#95;Hvidtfeldt</b></a><br><sub>&#64;Hvidtfeldt-Group</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/Jakalintel"><img src="https://avatars.githubusercontent.com/u/122527102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jakalintel"><b>jakal</b></a><br><sub>&#64;Jakalintel</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>faroe islands</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/Juan-Joya-Borja"><img src="https://avatars.githubusercontent.com/u/113737322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juan-Joya-Borja"><b>Juan Joya Borja</b></a><br><sub>&#64;Juan-Joya-Borja</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/justdriverental"><img src="https://avatars.githubusercontent.com/u/216531746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justdriverental"><b>Just Drive Car Rental</b></a><br><sub>&#64;justdriverental</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>20 Rundingurin, Tórshavn 100, Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/Khaliqhey"><img src="https://avatars.githubusercontent.com/u/22518596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khaliqhey"><b>Khaliqhey</b></a><br><sub>&#64;Khaliqhey</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/lazarus347"><img src="https://avatars.githubusercontent.com/u/129740648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazarus347"><b>lazarus347</b></a><br><sub>&#64;lazarus347</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/MariaJacobsen"><img src="https://avatars.githubusercontent.com/u/79316522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MariaJacobsen"><b>MariaJacobsen</b></a><br><sub>&#64;MariaJacobsen</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/marsiczin"><img src="https://avatars.githubusercontent.com/u/327019687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marsiczin"><b>czin.</b></a><br><sub>&#64;marsiczin</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/ModafiniI"><img src="https://avatars.githubusercontent.com/u/83155512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ModafiniI"><b>bjorn</b></a><br><sub>&#64;ModafiniI</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/olihansb"><img src="https://avatars.githubusercontent.com/u/7649900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olihansb"><b>Oli Hans Biskopstø</b></a><br><sub>&#64;olihansb</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/pjo-klintra"><img src="https://avatars.githubusercontent.com/u/26064803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjo-klintra"><b>Poul Jóhannes Østerø</b></a><br><sub>&#64;pjo-klintra</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/Reservoir83"><img src="https://avatars.githubusercontent.com/u/26489950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Reservoir83"><b>Runi Djurhuus</b></a><br><sub>&#64;Reservoir83</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/runieliasen"><img src="https://avatars.githubusercontent.com/u/286595853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/runieliasen"><b>Rúni Eliasen</b></a><br><sub>&#64;runieliasen</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/shadhahn"><img src="https://avatars.githubusercontent.com/u/22414354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadhahn"><b>Joanny</b></a><br><sub>&#64;shadhahn</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/TorbjornN"><img src="https://avatars.githubusercontent.com/u/18717358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TorbjornN"><b>Torbjörn Nyström</b></a><br><sub>&#64;TorbjornN</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–120
+
+<details>
+<summary><b>Ranks 101–120</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 101 | [ETV Design](https://github.com/ETVDesign) <sub>&#64;ETVDesign</sub> | **0** | 0 | <sub>The Faroe Islands</sub> |
+| 102 | [eydunjacobsen](https://github.com/eydunjacobsen) <sub>&#64;eydunjacobsen</sub> | **0** | 0 | <sub>Tórshavn, Faroe Islands</sub> |
+| 103 | [gaman-games](https://github.com/gaman-games) <sub>&#64;gaman-games</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 104 | [Helgi](https://github.com/helgiwo) <sub>&#64;helgiwo</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 105 | [Kári Djurhuus](https://github.com/Hererijeg) <sub>&#64;Hererijeg</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 106 | [Kari&#95;Hvidtfeldt](https://github.com/Hvidtfeldt-Group) <sub>&#64;Hvidtfeldt-Group</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 107 | [jakal](https://github.com/Jakalintel) <sub>&#64;Jakalintel</sub> | **0** | 0 | <sub>faroe islands</sub> |
+| 108 | [Juan Joya Borja](https://github.com/Juan-Joya-Borja) <sub>&#64;Juan-Joya-Borja</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 109 | [Just Drive Car Rental](https://github.com/justdriverental) <sub>&#64;justdriverental</sub> | **0** | 0 | <sub>20 Rundingurin, Tórshavn 100, F…</sub> |
+| 110 | [Khaliqhey](https://github.com/Khaliqhey) <sub>&#64;Khaliqhey</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 111 | [lazarus347](https://github.com/lazarus347) <sub>&#64;lazarus347</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 112 | [MariaJacobsen](https://github.com/MariaJacobsen) <sub>&#64;MariaJacobsen</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 113 | [czin.](https://github.com/marsiczin) <sub>&#64;marsiczin</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 114 | [bjorn](https://github.com/ModafiniI) <sub>&#64;ModafiniI</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 115 | [Oli Hans Biskopstø](https://github.com/olihansb) <sub>&#64;olihansb</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 116 | [Poul Jóhannes Østerø](https://github.com/pjo-klintra) <sub>&#64;pjo-klintra</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 117 | [Runi Djurhuus](https://github.com/Reservoir83) <sub>&#64;Reservoir83</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 118 | [Rúni Eliasen](https://github.com/runieliasen) <sub>&#64;runieliasen</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 119 | [Joanny](https://github.com/shadhahn) <sub>&#64;shadhahn</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+| 120 | [Torbjörn Nyström](https://github.com/TorbjornN) <sub>&#64;TorbjornN</sub> | **0** | 0 | <sub>Faroe Islands</sub> |
+
+</details>
+
+## 📍 By city
+
+<details>
+<summary><b>Top 3 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Tórshavn | 13 | ████████ | #7 <a href="https://github.com/samal-rasmussen">&#64;samal-rasmussen</a> |
+| Føroyar | 3 | █▉ | #2 <a href="https://github.com/TimonPeng">&#64;TimonPeng</a> |
+| The Faroe Islands | 3 | █▉ | #53 <a href="https://github.com/heiniovason">&#64;heiniovason</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -875,7 +781,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./falkland-islands.md">← 🇫🇰 Falkland Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./fiji.md">🇫🇯 Fiji →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,19 +4,20 @@
 
 # 🇻🇨 St. Vincent &amp; Grenadines
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../st-vincent-grenadines.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/st-vincent-grenadines.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../st-vincent-grenadines.md">⭐<br><sub>Repositories</sub><br><sub>🟡 35</sub></a> | <a href="../developers/st-vincent-grenadines.md">👥<br><sub>Developers</sub><br><sub>🟡 44</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 15</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 05 Dec 2026 | <a href="../../data/contributors/VC.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;848 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VC.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/2Remus"><img src="https://avatars.githubusercontent.com/u/180607482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2Remus"><b>human#23416</b></a><br><sub>&#64;2Remus · 3 followers</sub></td>
 <td align="right"><b>298</b></td>
 <td align="right">275</td>
@@ -33,7 +34,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/livecoded"><img src="https://avatars.githubusercontent.com/u/152079282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/livecoded"><b>Roshan Andrews</b></a><br><sub>&#64;livecoded · 0 followers</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">249</td>
@@ -42,7 +43,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/karimcambridge"><img src="https://avatars.githubusercontent.com/u/4283893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karimcambridge"><b>Karim Cambridge</b></a><br><sub>&#64;karimcambridge · 147 followers</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">115</td>
@@ -161,6 +162,44 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Roshan Andrews](https://github.com/livecoded) <sub>&#64;livecoded</sub> | **15** | #2 |
+| 🥈 | [Rasheed King](https://github.com/Quartie99) <sub>&#64;Quartie99</sub> | **4** | #6 |
+| 🥉 | [human#23416](https://github.com/2Remus) <sub>&#64;2Remus</sub> | **3** | #1 |
+| 4 | [Karim Cambridge](https://github.com/karimcambridge) <sub>&#64;karimcambridge</sub> | **2** | #3 |
+| 5 | [aku](https://github.com/aku1234567890) <sub>&#64;aku1234567890</sub> | **1** | #4 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Karim Cambridge](https://github.com/karimcambridge) <sub>&#64;karimcambridge</sub> | **3** | #3 |
+| 🥈 | [Roshan Andrews](https://github.com/livecoded) <sub>&#64;livecoded</sub> | **1** | #2 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Karim Cambridge](https://github.com/karimcambridge) <sub>&#64;karimcambridge</sub> | **6** | #3 |
+| 🥈 | [Roshan Andrews](https://github.com/livecoded) <sub>&#64;livecoded</sub> | **5** | #2 |
+| 🥉 | [human#23416](https://github.com/2Remus) <sub>&#64;2Remus</sub> | **3** | #1 |
+| 4 | [Roache](https://github.com/seanaeroache) <sub>&#64;seanaeroache</sub> | **1** | #8 |
+| 5 | [StealthEX](https://github.com/StealthEX-crypto) <sub>&#64;StealthEX-crypto</sub> | **1** | #11 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -173,7 +212,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./st-pierre-miquelon.md">← 🇵🇲 St. Pierre &amp; Miquelon</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./sudan.md">🇸🇩 Sudan →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,40 @@
 
 # 🇱🇧 Lebanon
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/lebanon.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/lebanon.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 806</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LB.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;18k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LB.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/anasty17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anasty17/mirror-leech-telegram-bot"><b>anasty17/mirror-leech-telegram-bot</b></a><br><sub>Official Repository: Telegram bot which can download direct links, torrents, nzb, google drive, telegram document, any…</sub></td>
 <td align="right"><b>4,387</b></td>
 <td align="right">5,135</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp"><b>FouadRaheb/Watusi-for-WhatsApp</b></a><br><sub>Your all-in-one tweak for WhatsApp Messenger!</sub></td>
 <td align="right"><b>2,044</b></td>
 <td align="right">189</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/shahednasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahednasser/awesome-resources"><b>shahednasser/awesome-resources</b></a><br><sub>:sunglasses: List of helpful resources added by the community for the community!</sub></td>
 <td align="right"><b>1,976</b></td>
 <td align="right">616</td>
@@ -724,6 +725,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by JavaScript (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 18 | ████████ | 902 | #24 <a href="https://github.com/shahednasser/cross-post">shahednasser/cross-post</a> |
+| TypeScript | 16 | ███████▏ | 1.4k | #4 <a href="https://github.com/KABBOUCHI/vue-tippy">KABBOUCHI/vue-tippy</a> |
+| No language detected | 11 | ████▉ | 3.3k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
+| Python | 8 | ███▌ | 5.5k | #1 <a href="https://github.com/anasty17/mirror-leech-telegram-bot">anasty17/mirror-leech-telegram-bot</a> |
+| PHP | 8 | ███▌ | 847 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
+| C++ | 5 | ██▎ | 571 | #12 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
+| HTML | 4 | █▊ | 2.2k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |
+| Dart | 4 | █▊ | 263 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
+| Swift | 3 | █▍ | 745 | #6 <a href="https://github.com/RaffiKian/RKCalendar">RaffiKian/RKCalendar</a> |
+| Rust | 3 | █▍ | 336 | #16 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
+| Objective-C | 3 | █▍ | 310 | #9 <a href="https://github.com/FouadRaheb/AppData">FouadRaheb/AppData</a> |
+| Jupyter Notebook | 3 | █▍ | 148 | #51 <a href="https://github.com/AmmarMohanna/oreilly-ai-engineering">AmmarMohanna/oreilly-ai-engineering</a> |
+| PowerShell | 2 | ▉ | 460 | #8 <a href="https://github.com/V-i-x-x/AMSI-WRITE-RAID-BYPASS">V-i-x-x/AMSI-WRITE-RAID-BYPASS</a> |
+| C | 2 | ▉ | 225 | #21 <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample">abbood/Learning-Core-Audio-Book-Code-Sa…</a> |
+| Vue | 2 | ▉ | 223 | #20 <a href="https://github.com/netvariant/workflow-designer">netvariant/workflow-designer</a> |
+| Go | 2 | ▉ | 150 | #23 <a href="https://github.com/hrtsegv/gitcs">hrtsegv/gitcs</a> |
+| Java | 1 | ▌ | 247 | #10 <a href="https://github.com/hadiidbouk/ChartProgressBar-Android">hadiidbouk/ChartProgressBar-Android</a> |
+| C# | 1 | ▌ | 180 | #17 <a href="https://github.com/jihadkhawaja/Egroo">jihadkhawaja/Egroo</a> |
+| Hack | 1 | ▌ | 71 | #49 <a href="https://github.com/NFSHubster/PS-Vita-Data-Files">NFSHubster/PS-Vita-Data-Files</a> |
+| RouterOS Script | 1 | ▌ | 68 | #50 <a href="https://github.com/mhdhaidarah/RouterOS-Library">mhdhaidarah/RouterOS-Library</a> |
+| EJS | 1 | ▌ | 18 | #84 <a href="https://github.com/shahednasser/node-2fa-tutorial">shahednasser/node-2fa-tutorial</a> |
+| MATLAB | 1 | ▌ | 17 | #87 <a href="https://github.com/KouraniMEKA/Quadrotor-LQR">KouraniMEKA/Quadrotor-LQR</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇰🇼 <a href="./kuwait.md">Kuwait</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./latvia.md">← 🇱🇻 Latvia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./lesotho.md">🇱🇸 Lesotho →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

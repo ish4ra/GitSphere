@@ -4,19 +4,20 @@
 
 # 🇾🇹 Mayotte
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><a href="../mayotte.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/mayotte.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../mayotte.md">⭐<br><sub>Repositories</sub><br><sub>🟡 50</sub></a> | <a href="../developers/mayotte.md">👥<br><sub>Developers</sub><br><sub>🟡 66</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 18</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 05 Dec 2026 | <a href="../../data/contributors/YT.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/YT.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>11 Dec 2025</b> to <b>11 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/beeraw"><img src="https://avatars.githubusercontent.com/u/3447138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beeraw"><b>Jean-Luc Petit</b></a><br><sub>&#64;beeraw · 34 followers</sub></td>
 <td align="right"><b>632</b></td>
 <td align="right">614</td>
@@ -33,7 +34,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/feycoil"><img src="https://avatars.githubusercontent.com/u/774948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/feycoil"><b>Feyçoil Mouhoussoune</b></a><br><sub>&#64;feycoil · 4 followers</sub></td>
 <td align="right"><b>327</b></td>
 <td align="right">132</td>
@@ -42,7 +43,7 @@
 <td align="right">192</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/TechNerdSam"><img src="https://avatars.githubusercontent.com/u/127604727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TechNerdSam"><b>Samyn-Antoy ABASSE</b></a><br><sub>&#64;TechNerdSam · 1 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">138</td>
@@ -188,6 +189,35 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Thanane Mamou](https://github.com/Thanane15M) <sub>&#64;Thanane15M</sub> | **30** | #4 |
+| 🥈 | [Symbä HALIFA](https://github.com/Izoros) <sub>&#64;Izoros</sub> | **8** | #5 |
+| 🥉 | [Jean-Luc Petit](https://github.com/beeraw) <sub>&#64;beeraw</sub> | **7** | #1 |
+| 4 | [Feyçoil Mouhoussoune](https://github.com/feycoil) <sub>&#64;feycoil</sub> | **2** | #2 |
+| 5 | [Samyn-Antoy ABASSE](https://github.com/TechNerdSam) <sub>&#64;TechNerdSam</sub> | **1** | #3 |
+| 6 | [Mathey Jerome](https://github.com/Dronego) <sub>&#64;Dronego</sub> | **1** | #6 |
+| 7 | [Mogthesh](https://github.com/Mickthesh) <sub>&#64;Mickthesh</sub> | **1** | #9 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Feyçoil Mouhoussoune](https://github.com/feycoil) <sub>&#64;feycoil</sub> | **192** | #2 |
+| 🥈 | [Thanane Mamou](https://github.com/Thanane15M) <sub>&#64;Thanane15M</sub> | **9** | #4 |
+| 🥉 | [Manar Noman](https://github.com/Manar308263) <sub>&#64;Manar308263</sub> | **1** | #11 |
+| 4 | [Sebastian](https://github.com/ssrb) <sub>&#64;ssrb</sub> | **1** | #16 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -200,7 +230,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./mauritius.md">← 🇲🇺 Mauritius</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./mexico.md">🇲🇽 Mexico →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

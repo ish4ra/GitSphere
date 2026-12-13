@@ -4,39 +4,40 @@
 
 # 🇦🇼 Aruba
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/aruba.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/aruba.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 96</sub> | <a href="./developers/aruba.md">👥<br><sub>Developers</sub><br><sub>🟢 156</sub></a> | <a href="./contributors/aruba.md">🔥<br><sub>Contributors</sub><br><sub>🟢 52</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **96** | 12 Dec 2026 | <a href="../data/AW.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;285 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AW.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/heavenaruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heavenaruba/codified-prompt-rule-engine"><b>heavenaruba/codified-prompt-rule-engine</b></a><br><sub>Top 10 Claude Prompt Optimization Frameworks 2026</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/flacle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flacle/truegitcodechurn"><b>flacle/truegitcodechurn</b></a><br><sub>Python script to compute &quot;true&quot; code churn of a Git repository.</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Vortex93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vortex93/gatekeeper"><b>Vortex93/gatekeeper</b></a><br><sub>GateKeeper is a Go package providing advanced concurrency control with features like selective unlocking, priority-base…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
@@ -696,6 +697,33 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>17 languages</b> — led by No language detected (41 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 41 | ████████ | 23 | #7 <a href="https://github.com/awsaruba/awsaruba">awsaruba/awsaruba</a> |
+| JavaScript | 13 | ██▌ | 3 | #16 <a href="https://github.com/brenchies/surfsideGEE">brenchies/surfsideGEE</a> |
+| HTML | 12 | ██▍ | 134 | #1 <a href="https://github.com/heavenaruba/codified-prompt-rule-engine">heavenaruba/codified-prompt-rule-engine</a> |
+| TypeScript | 7 | █▍ | 1 | #27 <a href="https://github.com/ivanfeli/statement-conversion">ivanfeli/statement-conversion</a> |
+| Python | 6 | █▏ | 80 | #2 <a href="https://github.com/flacle/truegitcodechurn">flacle/truegitcodechurn</a> |
+| C++ | 3 | ▋ | 0 | #42 <a href="https://github.com/BrandonFister/Remote-controlled-robot">BrandonFister/Remote-controlled-robot</a> |
+| CSS | 2 | ▍ | 5 | #14 <a href="https://github.com/osoarubatours/osoarubatours.github.io">osoarubatours/osoarubatours.github.io</a> |
+| PHP | 2 | ▍ | 5 | #12 <a href="https://github.com/blonkm/schoology-improved">blonkm/schoology-improved</a> |
+| C# | 2 | ▍ | 0 | #43 <a href="https://github.com/btcaruba/btcpay-allinvoices-plugin">btcaruba/btcpay-allinvoices-plugin</a> |
+| Go | 1 | ▎ | 15 | #3 <a href="https://github.com/Vortex93/gatekeeper">Vortex93/gatekeeper</a> |
+| Dockerfile | 1 | ▎ | 8 | #5 <a href="https://github.com/waterkip/connectiq-sdk-docker">waterkip/connectiq-sdk-docker</a> |
+| Makefile | 1 | ▎ | 6 | #8 <a href="https://github.com/ihate-work/beancount-fava-starter">ihate-work/beancount-fava-starter</a> |
+| Jupyter Notebook | 1 | ▎ | 3 | #15 <a href="https://github.com/University-of-Aruba/papiamento-keyword-spotting">University-of-Aruba/papiamento-keyword-…</a> |
+| C | 1 | ▎ | 1 | #17 <a href="https://github.com/rendell/machine_tourism">rendell/machine&#95;tourism</a> |
+| Shell | 1 | ▎ | 1 | #19 <a href="https://github.com/authomate/odoo18_install_script">authomate/odoo18&#95;install&#95;script</a> |
+| Java | 1 | ▎ | 0 | #64 <a href="https://github.com/IzaroHH/CGB2102">IzaroHH/CGB2102</a> |
+| Ruby | 1 | ▎ | 0 | #38 <a href="https://github.com/AMDiego/sorcerers-code">AMDiego/sorcerers-code</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -708,7 +736,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./armenia.md">← 🇦🇲 Armenia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./australia.md">🇦🇺 Australia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

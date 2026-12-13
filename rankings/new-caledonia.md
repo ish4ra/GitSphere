@@ -4,41 +4,42 @@
 
 # 🇳🇨 New Caledonia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/new-caledonia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/new-caledonia.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/new-caledonia.md">👥<br><sub>Developers</sub><br><sub>🟡 247</sub></a> | <a href="./contributors/new-caledonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 83</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/NC.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NC.json">JSON</a>
 
 > **Not yet re-verified.** 41 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/darwiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwiin/yaac-another-awesome-cv"><b>darwiin/yaac-another-awesome-cv</b></a><br><sub>YAAC: Another Awesome CV is a template using Font Awesome and Adobe Source Font.</sub></td>
 <td align="right"><b>1,056</b></td>
 <td align="right">286</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/ellisp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellisp/forecastxgb-r-package"><b>ellisp/forecastxgb-r-package</b></a><br><sub>An R package for time series models and forecasts with xgboost compatible with {forecast} S3 classes</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">39</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/ellisp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellisp/forecastHybrid"><b>ellisp/forecastHybrid</b></a><br><sub>Convenient functions for ensemble forecasts in R combining approaches from the {forecast} package</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">26</td>
@@ -726,6 +727,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by No language detected (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 23 | ████████ | 53 | #11 <a href="https://github.com/adriens/ollama-models">adriens/ollama-models</a> |
+| Python | 11 | ███▉ | 117 | #5 <a href="https://github.com/opt-nc/yamlfixer">opt-nc/yamlfixer</a> |
+| JavaScript | 11 | ███▉ | 73 | #8 <a href="https://github.com/magis-nc/esri-webappbuilder-widget-eDraw">magis-nc/esri-webappbuilder-widget-eDraw</a> |
+| HTML | 10 | ███▌ | 180 | #2 <a href="https://github.com/ellisp/forecastxgb-r-package">ellisp/forecastxgb-r-package</a> |
+| Java | 7 | ██▍ | 4 | #33 <a href="https://github.com/Heywir/annodiffract">Heywir/annodiffract</a> |
+| Shell | 6 | ██▏ | 32 | #9 <a href="https://github.com/pmietlicki/docker-rustdesk-web-client">pmietlicki/docker-rustdesk-web-client</a> |
+| R | 5 | █▊ | 164 | #3 <a href="https://github.com/ellisp/forecastHybrid">ellisp/forecastHybrid</a> |
+| TypeScript | 5 | █▊ | 1 | #42 <a href="https://github.com/bpouzet/nc-domain-finder">bpouzet/nc-domain-finder</a> |
+| C++ | 3 | █ | 23 | #13 <a href="https://github.com/loxK/android_device_htc_hero">loxK/android&#95;device&#95;htc&#95;hero</a> |
+| PHP | 3 | █ | 9 | #18 <a href="https://github.com/Gecka-Apps/Gecka-Terms-Ordering">Gecka-Apps/Gecka-Terms-Ordering</a> |
+| TeX | 2 | ▊ | 1.1k | #1 <a href="https://github.com/darwiin/yaac-another-awesome-cv">darwiin/yaac-another-awesome-cv</a> |
+| Jupyter Notebook | 2 | ▊ | 12 | #17 <a href="https://github.com/digitalearthpacific/depal">digitalearthpacific/depal</a> |
+| Dart | 2 | ▊ | 8 | #21 <a href="https://github.com/lschaeffer313/domaine-nc-mobile">lschaeffer313/domaine-nc-mobile</a> |
+| Ruby | 2 | ▊ | 4 | #27 <a href="https://github.com/darwiin/darwiin.github.com">darwiin/darwiin.github.com</a> |
+| PowerShell | 1 | ▍ | 12 | #15 <a href="https://github.com/sschorgen/PowerShell">sschorgen/PowerShell</a> |
+| C | 1 | ▍ | 6 | #23 <a href="https://github.com/Nem0oo/Flipper-zero---Bluetooth-camera-trigger">Nem0oo/Flipper-zero---Bluetooth-camera-…</a> |
+| Go | 1 | ▍ | 4 | #26 <a href="https://github.com/120dev/ElasticSearch-postgres">120dev/ElasticSearch-postgres</a> |
+| Dockerfile | 1 | ▍ | 3 | #30 <a href="https://github.com/xfouloux/docker-jackett">xfouloux/docker-jackett</a> |
+| CSS | 1 | ▍ | 1 | #52 <a href="https://github.com/soanakolokimoana/soanakolokimoana.github.io">soanakolokimoana/soanakolokimoana.githu…</a> |
+| Vue | 1 | ▍ | 1 | #51 <a href="https://github.com/pijunhuis/yx-2109b">pijunhuis/yx-2109b</a> |
+| Assembly | 1 | ▍ | 0 | #65 <a href="https://github.com/AviMcCartney/password_manager_in_assembly">AviMcCartney/password&#95;manager&#95;in&#95;assemb…</a> |
+| Stata | 1 | ▍ | 0 | #57 <a href="https://github.com/roly97/statasdmx">roly97/statasdmx</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Melanesia:</b> 🇫🇯 <a href="./fiji.md">Fiji</a> · 🇵🇬 <a href="./papua-new-guinea.md">Papua New Guinea</a> · 🇸🇧 <a href="./solomon-islands.md">Solomon Islands</a> · 🇻🇺 <a href="./vanuatu.md">Vanuatu</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./netherlands.md">← 🇳🇱 Netherlands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./new-zealand.md">🇳🇿 New Zealand →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

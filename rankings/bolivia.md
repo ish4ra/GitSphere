@@ -4,39 +4,40 @@
 
 # 🇧🇴 Bolivia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/bolivia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/bolivia.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 800</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BO.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BO.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/ospfranco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ospfranco/sol"><b>ospfranco/sol</b></a><br><sub>MacOS launcher &amp; command palette</sub></td>
 <td align="right"><b>3,250</b></td>
 <td align="right">200</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/vitiko98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitiko98/qobuz-dl"><b>vitiko98/qobuz-dl</b></a><br><sub>A complete Lossless and Hi-Res music downloader for Qobuz</sub></td>
 <td align="right"><b>2,440</b></td>
 <td align="right">320</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/mariocesar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariocesar/sorl-thumbnail"><b>mariocesar/sorl-thumbnail</b></a><br><sub>Thumbnails for Django: resize, crop and convert images in templates with Pillow, libvips or ImageMagick, on any storage…</sub></td>
 <td align="right"><b>1,796</b></td>
 <td align="right">495</td>
@@ -724,6 +725,45 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>29 languages</b> — led by Python (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 23 | ████████ | 6.8k | #2 <a href="https://github.com/vitiko98/qobuz-dl">vitiko98/qobuz-dl</a> |
+| No language detected | 9 | ███▏ | 736 | #7 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
+| TypeScript | 6 | ██▏ | 3.4k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
+| Ruby | 6 | ██▏ | 1.3k | #4 <a href="https://github.com/owen2345/camaleon-cms">owen2345/camaleon-cms</a> |
+| HTML | 6 | ██▏ | 99 | #35 <a href="https://github.com/uabarahona/blazor-tailwindcss-template">uabarahona/blazor-tailwindcss-template</a> |
+| Lua | 4 | █▍ | 263 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
+| Swift | 4 | █▍ | 132 | #27 <a href="https://github.com/SamuelRioTz/SimpleDisplay">SamuelRioTz/SimpleDisplay</a> |
+| JavaScript | 4 | █▍ | 78 | #38 <a href="https://github.com/parduccinward/qr-ticket-management-system">parduccinward/qr-ticket-management-syst…</a> |
+| PHP | 4 | █▍ | 51 | #39 <a href="https://github.com/edsonmgoz/asignaciones">edsonmgoz/asignaciones</a> |
+| Dart | 3 | █ | 327 | #12 <a href="https://github.com/VictorRancesCode/flutter_dialogflow">VictorRancesCode/flutter&#95;dialogflow</a> |
+| Rust | 3 | █ | 298 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
+| Shell | 3 | █ | 70 | #32 <a href="https://github.com/ospfranco/react-native-bump-version">ospfranco/react-native-bump-version</a> |
+| Java | 3 | █ | 27 | #63 <a href="https://github.com/vecalciskay/javabits">vecalciskay/javabits</a> |
+| C++ | 2 | ▊ | 531 | #6 <a href="https://github.com/alphaonex86/Ultracopier">alphaonex86/Ultracopier</a> |
+| Go | 2 | ▊ | 147 | #20 <a href="https://github.com/ron86i/go-siat">ron86i/go-siat</a> |
+| C# | 2 | ▊ | 95 | #26 <a href="https://github.com/jamerbi/Taskban">jamerbi/Taskban</a> |
+| TeX | 2 | ▊ | 46 | #34 <a href="https://github.com/cr0wg4n/plantilla-latex-tesis-proyecto-de-grado">cr0wg4n/plantilla-latex-tesis-proyecto-…</a> |
+| Jupyter Notebook | 2 | ▊ | 27 | #49 <a href="https://github.com/jknaudt21/Option-Scraper-BlackScholes">jknaudt21/Option-Scraper-BlackScholes</a> |
+| CSS | 2 | ▊ | 21 | #58 <a href="https://github.com/lizarragadev/android-labs-git-github">lizarragadev/android-labs-git-github</a> |
+| Smali | 1 | ▍ | 155 | #13 <a href="https://github.com/Pericena/Droidjack">Pericena/Droidjack</a> |
+| Haskell | 1 | ▍ | 38 | #37 <a href="https://github.com/carliros/Simple-San-Simon-Functional-Web-Browser">carliros/Simple-San-Simon-Functional-We…</a> |
+| C | 1 | ▍ | 32 | #40 <a href="https://github.com/mauriciobarroso/mtcnn_esp32s3">mauriciobarroso/mtcnn&#95;esp32s3</a> |
+| Yacc | 1 | ▍ | 17 | #53 <a href="https://github.com/razorrazo/Pacman-Game---GameMaker-Studio-2">razorrazo/Pacman-Game---GameMaker-Studi…</a> |
+| Go Template | 1 | ▍ | 13 | #61 <a href="https://github.com/ospfranco/rn-skills">ospfranco/rn-skills</a> |
+| CMake | 1 | ▍ | 11 | #64 <a href="https://github.com/mariocesar/pomodoro-elementary">mariocesar/pomodoro-elementary</a> |
+| Dockerfile | 1 | ▍ | 8 | #76 <a href="https://github.com/owen2345/rails_app_containerization">owen2345/rails&#95;app&#95;containerization</a> |
+| Vue | 1 | ▍ | 8 | #73 <a href="https://github.com/dheeyi/goowil">dheeyi/goowil</a> |
+| Groovy | 1 | ▍ | 5 | #97 <a href="https://github.com/nardhar/codigo_control">nardhar/codigo&#95;control</a> |
+| SCSS | 1 | ▍ | 5 | #96 <a href="https://github.com/owen2345/camaleon-cms-seo">owen2345/camaleon-cms-seo</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +776,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./bhutan.md">← 🇧🇹 Bhutan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./bosnia-herzegovina.md">🇧🇦 Bosnia &amp; Herzegovina →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

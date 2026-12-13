@@ -4,41 +4,42 @@
 
 # 🇭🇲 Heard &amp; McDonald Islands
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/heard-mcdonald-islands.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/heard-mcdonald-islands.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 27</sub> | <a href="./developers/heard-mcdonald-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 13</sub></a> | <a href="./contributors/heard-mcdonald-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 8</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **27** | 11 Dec 2026 | <a href="../data/HM.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>27</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;216 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HM.json">JSON</a>
 
 > **Not yet re-verified.** 19 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/WildChickenUniversity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WildChickenUniversity/WildChickenUniversity"><b>WildChickenUniversity/WildChickenUniversity</b></a><br><sub>The official repo for Wild Chicken University</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/4wi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4wi/php_server_mapper"><b>4wi/php&#95;server&#95;mapper</b></a><br><sub>Win32 PE (dll, sys, exe) remote manual mapper written on PHP with injector-client written on C++20</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">12</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/ilikeshiny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilikeshiny/CHATAFT"><b>ilikeshiny/CHATAFT</b></a><br><sub>A multi-modular, multi-platform bridging bot for shitposters &amp; niche communities alike!</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -215,6 +216,28 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>12 languages</b> — led by No language detected (10 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 10 | ████████ | 0 | #9 <a href="https://github.com/AnvilTweaks/.github">AnvilTweaks/.github</a> |
+| Python | 4 | ███▎ | 3 | #3 <a href="https://github.com/ilikeshiny/CHATAFT">ilikeshiny/CHATAFT</a> |
+| TypeScript | 2 | █▋ | 127 | #1 <a href="https://github.com/WildChickenUniversity/WildChickenUniversity">WildChickenUniversity/WildChickenUniver…</a> |
+| C++ | 2 | █▋ | 81 | #2 <a href="https://github.com/4wi/php_server_mapper">4wi/php&#95;server&#95;mapper</a> |
+| HTML | 2 | █▋ | 0 | #19 <a href="https://github.com/MM-Industries/demo-repository">MM-Industries/demo-repository</a> |
+| Dart | 1 | ▊ | 2 | #4 <a href="https://github.com/ygbnocap/HEAR-ME-">ygbnocap/HEAR-ME-</a> |
+| C | 1 | ▊ | 1 | #7 <a href="https://github.com/DuLeGroup/DuLeHTTPD">DuLeGroup/DuLeHTTPD</a> |
+| Java | 1 | ▊ | 1 | #5 <a href="https://github.com/B9JagoNgadpro/PencarianFiltrasi">B9JagoNgadpro/PencarianFiltrasi</a> |
+| R | 1 | ▊ | 1 | #6 <a href="https://github.com/SHOGGOTH-SECTOR/sica-fondt">SHOGGOTH-SECTOR/sica-fondt</a> |
+| CSS | 1 | ▊ | 0 | #21 <a href="https://github.com/R-Pax/dev">R-Pax/dev</a> |
+| JavaScript | 1 | ▊ | 0 | #23 <a href="https://github.com/shruubsspoons/do-not-use-byet-host">shruubsspoons/do-not-use-byet-host</a> |
+| Jupyter Notebook | 1 | ▊ | 0 | #17 <a href="https://github.com/Iguana-Team/data-related">Iguana-Team/data-related</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -228,7 +251,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Antarctica and sub-Antarctic islands:</b> 🇦🇶 <a href="./antarctica.md">Antarctica</a> · 🇧🇻 <a href="./bouvet-island.md">Bouvet Island</a> · 🇹🇫 <a href="./french-southern-territories.md">French Southern Territories</a> · 🇬🇸 <a href="./south-georgia-south-sandwich-islands.md">South Georgia &amp; South Sandwich Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./haiti.md">← 🇭🇹 Haiti</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/antarctica.md">🧊 Antarctica</a> &nbsp;·&nbsp; <a href="./honduras.md">🇭🇳 Honduras →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,40 @@
 
 # 🇱🇦 Laos
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/laos.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/laos.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/laos.md">👥<br><sub>Developers</sub><br><sub>🟡 615</sub></a> | <a href="./contributors/laos.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/LA.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LA.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/opensoldat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opensoldat/opensoldat"><b>opensoldat/opensoldat</b></a><br><sub>OpenSoldat is a unique 2D (side-view) multiplayer action game</sub></td>
 <td align="right"><b>1,472</b></td>
 <td align="right">99</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/topser9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/topser9/kernel_samsung_universal7885"><b>topser9/kernel&#95;samsung&#95;universal7885</b></a><br><sub>Kernel source for the Samsung Galaxy A10/A10e/A20/A20e/A30/A30s/A40/M10s/M20/M30/Tab A 8.0 universal7885 ONEUI3 Overclo…</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">17</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/dekitproject.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dekitproject/ux-ui-promax-skill"><b>dekitproject/ux-ui-promax-skill</b></a></td>
 <td align="right"><b>28</b></td>
 <td align="right">3</td>
@@ -724,6 +725,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by No language detected (24 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 24 | ████████ | 34 | #12 <a href="https://github.com/loma/NTU-Final-Year-Project-Template--LATEX-">loma/NTU-Final-Year-Project-Template--L…</a> |
+| Dart | 14 | ████▋ | 50 | #6 <a href="https://github.com/Jackk-Doe/Basic_AUTH_with_Flutter_FastAPI">Jackk-Doe/Basic&#95;AUTH&#95;with&#95;Flutter&#95;FastA…</a> |
+| JavaScript | 10 | ███▍ | 20 | #10 <a href="https://github.com/Phoudthavisack/nodejs-hack-wifi">Phoudthavisack/nodejs-hack-wifi</a> |
+| Python | 8 | ██▋ | 48 | #3 <a href="https://github.com/dekitproject/ux-ui-promax-skill">dekitproject/ux-ui-promax-skill</a> |
+| HTML | 8 | ██▋ | 11 | #23 <a href="https://github.com/geek-ni/sup">geek-ni/sup</a> |
+| TypeScript | 6 | ██ | 14 | #8 <a href="https://github.com/vilasone455/vscode-context-mcp">vilasone455/vscode-context-mcp</a> |
+| PHP | 5 | █▋ | 13 | #11 <a href="https://github.com/SaiHtetWaiYan/admin-dashboard">SaiHtetWaiYan/admin-dashboard</a> |
+| Java | 5 | █▋ | 10 | #13 <a href="https://github.com/Z0NEN/Slide_Menu">Z0NEN/Slide&#95;Menu</a> |
+| Jupyter Notebook | 3 | █ | 6 | #25 <a href="https://github.com/mindset-tt/Lao_Text-to-Speech">mindset-tt/Lao&#95;Text-to-Speech</a> |
+| Go | 3 | █ | 5 | #16 <a href="https://github.com/BounkhongDev/go-generator">BounkhongDev/go-generator</a> |
+| C++ | 3 | █ | 4 | #22 <a href="https://github.com/bytoum/flutter_clean_architecture">bytoum/flutter&#95;clean&#95;architecture</a> |
+| R | 2 | ▋ | 4 | #18 <a href="https://github.com/drquackky/global-amr-burden-analysis">drquackky/global-amr-burden-analysis</a> |
+| Shell | 2 | ▋ | 4 | #15 <a href="https://github.com/frankxayachack/strapi-mysql-docker">frankxayachack/strapi-mysql-docker</a> |
+| Pascal | 1 | ▍ | 1.5k | #1 <a href="https://github.com/opensoldat/opensoldat">opensoldat/opensoldat</a> |
+| C | 1 | ▍ | 31 | #2 <a href="https://github.com/topser9/kernel_samsung_universal7885">topser9/kernel&#95;samsung&#95;universal7885</a> |
+| TSQL | 1 | ▍ | 16 | #4 <a href="https://github.com/os555/lao-province-district-villages-sql">os555/lao-province-district-villages-sql</a> |
+| MDX | 1 | ▍ | 2 | #40 <a href="https://github.com/soulinmaikadua/nkauj-astrojs">soulinmaikadua/nkauj-astrojs</a> |
+| PLpgSQL | 1 | ▍ | 2 | #27 <a href="https://github.com/tibeemts/laos_province_district_village">tibeemts/laos&#95;province&#95;district&#95;village</a> |
+| Solidity | 1 | ▍ | 2 | #28 <a href="https://github.com/Welnance/smart-contract">Welnance/smart-contract</a> |
+| SCSS | 1 | ▍ | 1 | #86 <a href="https://github.com/MaiphanBK/NFT-preview-card-component">MaiphanBK/NFT-preview-card-component</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +767,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South-eastern Asia:</b> 🇧🇳 <a href="./brunei.md">Brunei</a> · 🇰🇭 <a href="./cambodia.md">Cambodia</a> · 🇮🇩 <a href="./indonesia.md">Indonesia</a> · 🇲🇾 <a href="./malaysia.md">Malaysia</a> · 🇲🇲 <a href="./myanmar-burma.md">Myanmar (Burma)</a> · 🇵🇭 <a href="./philippines.md">Philippines</a> · 🇸🇬 <a href="./singapore.md">Singapore</a> · 🇹🇭 <a href="./thailand.md">Thailand</a> · 🇹🇱 <a href="./timor-leste.md">Timor-Leste</a> · 🇻🇳 <a href="./vietnam.md">Vietnam</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./kyrgyzstan.md">← 🇰🇬 Kyrgyzstan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./latvia.md">🇱🇻 Latvia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

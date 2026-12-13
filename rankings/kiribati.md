@@ -4,41 +4,42 @@
 
 # 🇰🇮 Kiribati
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/kiribati.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/kiribati.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 24</sub> | <a href="./developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟡 39</sub></a> | <a href="./contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟡 16</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **24** | 13 Dec 2026 | <a href="../data/KI.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>24</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KI.json">JSON</a>
 
 > **Not yet re-verified.** 17 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/PAJO-egg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PAJO-egg/ancient_defense"><b>PAJO-egg/ancient&#95;defense</b></a><br><sub>A strategic tower defense game where players must build, upgrade, and defend against waves of enemies.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/MY-PORTFOLIO"><b>bekarakaranabutae-oss/MY-PORTFOLIO</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/abonteman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abonteman/wdd230"><b>abonteman/wdd230</b></a><br><sub>Web Frontend Development I</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -194,6 +195,26 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>10 languages</b> — led by No language detected (11 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 11 | ████████ | 0 | #10 <a href="https://github.com/cl6x/6vhda">cl6x/6vhda</a> |
+| HTML | 5 | ███▋ | 3 | #2 <a href="https://github.com/bekarakaranabutae-oss/MY-PORTFOLIO">bekarakaranabutae-oss/MY-PORTFOLIO</a> |
+| C# | 1 | ▊ | 4 | #1 <a href="https://github.com/PAJO-egg/ancient_defense">PAJO-egg/ancient&#95;defense</a> |
+| Assembly | 1 | ▊ | 1 | #7 <a href="https://github.com/truneosprinter/tetros">truneosprinter/tetros</a> |
+| C | 1 | ▊ | 1 | #6 <a href="https://github.com/Minecraft-COMiC/COMiC">Minecraft-COMiC/COMiC</a> |
+| Jupyter Notebook | 1 | ▊ | 1 | #5 <a href="https://github.com/jinxing150/urbanSoundsCnn">jinxing150/urbanSoundsCnn</a> |
+| JavaScript | 1 | ▊ | 0 | #15 <a href="https://github.com/lepatriinukast/kandlekeel">lepatriinukast/kandlekeel</a> |
+| Python | 1 | ▊ | 0 | #24 <a href="https://github.com/XxFulecoxX/UnicaScr">XxFulecoxX/UnicaScr</a> |
+| Shell | 1 | ▊ | 0 | #23 <a href="https://github.com/wreiher/zsh-setup">wreiher/zsh-setup</a> |
+| TypeScript | 1 | ▊ | 0 | #18 <a href="https://github.com/MoteNakau/mhms-dental-screening">MoteNakau/mhms-dental-screening</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -207,7 +228,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇬🇺 <a href="./guam.md">Guam</a> · 🇲🇭 <a href="./marshall-islands.md">Marshall Islands</a> · 🇫🇲 <a href="./micronesia.md">Micronesia</a> · 🇳🇷 <a href="./nauru.md">Nauru</a> · 🇲🇵 <a href="./northern-mariana-islands.md">Northern Mariana Islands</a> · 🇵🇼 <a href="./palau.md">Palau</a> · 🇺🇲 <a href="./u-s-outlying-islands.md">U.S. Outlying Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./kenya.md">← 🇰🇪 Kenya</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./kosovo.md">🇽🇰 Kosovo →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

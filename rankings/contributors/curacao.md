@@ -4,19 +4,20 @@
 
 # 🇨🇼 Curaçao
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../curacao.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/curacao.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../curacao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 72</sub></a> | <a href="../developers/curacao.md">👥<br><sub>Developers</sub><br><sub>🟢 84</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 37</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **37** | 04 Dec 2026 | <a href="../../data/contributors/CW.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>37</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/BalusC"><img src="https://avatars.githubusercontent.com/u/173372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BalusC"><b>Bauke Scholtz</b></a><br><sub>&#64;BalusC · 448 followers</sub></td>
 <td align="right"><b>4,194</b></td>
 <td align="right">3,296</td>
@@ -33,7 +34,7 @@
 <td align="right">227</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/kloostermanw"><img src="https://avatars.githubusercontent.com/u/50216197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kloostermanw"><b>Wiebe</b></a><br><sub>&#64;kloostermanw · 2 followers</sub></td>
 <td align="right"><b>960</b></td>
 <td align="right">754</td>
@@ -42,7 +43,7 @@
 <td align="right">79</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10 · 5 followers</sub></td>
 <td align="right"><b>721</b></td>
 <td align="right">619</td>
@@ -359,6 +360,55 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **618** | #1 |
+| 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **114** | #2 |
+| 🥉 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **78** | #3 |
+| 4 | [Mauro van der Gun](https://github.com/mvdgun) <sub>&#64;mvdgun</sub> | **7** | #13 |
+| 5 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **6** | #6 |
+| 6 | [Anibal Ojeda](https://github.com/anibalojeda) <sub>&#64;anibalojeda</sub> | **5** | #9 |
+| 7 | [marc hoffman](https://github.com/dwarfland) <sub>&#64;dwarfland</sub> | **3** | #4 |
+| 8 | [Shaquil Maria](https://github.com/theowlsden) <sub>&#64;theowlsden</sub> | **3** | #5 |
+| 9 | [Richard Scoop](https://github.com/rscoopcur) <sub>&#64;rscoopcur</sub> | **3** | #14 |
+| 10 | [Jentan Bernardus](https://github.com/jentanbernardus) <sub>&#64;jentanbernardus</sub> | **2** | #24 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **38** | #1 |
+| 🥈 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **10** | #6 |
+| 🥉 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **1** | #2 |
+| 4 | [Dale Roger Cannegieter](https://github.com/dalecannegie-commits) <sub>&#64;dalecannegie-commits</sub> | **1** | #7 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **227** | #1 |
+| 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **79** | #2 |
+| 🥉 | [schroef](https://github.com/schroef) <sub>&#64;schroef</sub> | **19** | #8 |
+| 4 | [Dale Roger Cannegieter](https://github.com/dalecannegie-commits) <sub>&#64;dalecannegie-commits</sub> | **11** | #7 |
+| 5 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **2** | #6 |
+| 6 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **1** | #3 |
+| 7 | [marc hoffman](https://github.com/dwarfland) <sub>&#64;dwarfland</sub> | **1** | #4 |
+| 8 | [Vlad Verheij](https://github.com/05v) <sub>&#64;05v</sub> | **1** | #17 |
+| 9 | [Joscelin Trouwborst](https://github.com/JoscTr) <sub>&#64;JoscTr</sub> | **1** | #32 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -371,7 +421,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./cuba.md">← 🇨🇺 Cuba</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./cyprus.md">🇨🇾 Cyprus →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

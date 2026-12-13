@@ -4,39 +4,40 @@
 
 # 🇦🇸 American Samoa
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/american-samoa.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/american-samoa.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 67</sub> | <a href="./developers/american-samoa.md">👥<br><sub>Developers</sub><br><sub>🟡 29</sub></a> | <a href="./contributors/american-samoa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 13</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **67** | 10 Dec 2026 | <a href="../data/AS.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>67</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;40k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AS.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc.nvim"><b>neoclide/coc.nvim</b></a><br><sub>Nodejs extension host for vim &amp; neovim, load extensions like VSCode and host language servers.</sub></td>
 <td align="right"><b>25,133</b></td>
 <td align="right">946</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fulling"><b>FullAgent/fulling</b></a><br><sub>Fulling is an AI-powered Full-stack Engineer Agent. Built with Next.js, Claude, shadcn/ui, and PostgreSQL. Use kubernet…</sub></td>
 <td align="right"><b>2,446</b></td>
 <td align="right">233</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-tsserver"><b>neoclide/coc-tsserver</b></a><br><sub>Tsserver extension for coc.nvim that provide rich features like VSCode for javascript &amp; typescript</sub></td>
 <td align="right"><b>1,076</b></td>
 <td align="right">69</td>
@@ -493,6 +494,29 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>13 languages</b> — led by TypeScript (31 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 31 | ████████ | 36k | #1 <a href="https://github.com/neoclide/coc.nvim">neoclide/coc.nvim</a> |
+| Java | 6 | █▌ | 1.4k | #4 <a href="https://github.com/devlive-community/metaforge">devlive-community/metaforge</a> |
+| JavaScript | 6 | █▌ | 617 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
+| No language detected | 6 | █▌ | 0 | #54 <a href="https://github.com/breepinkpiggys/breepinkpiggys">breepinkpiggys/breepinkpiggys</a> |
+| Python | 4 | █ | 128 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
+| Go | 3 | ▊ | 876 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |
+| Rust | 3 | ▊ | 43 | #45 <a href="https://github.com/devlive-community/bucketforge">devlive-community/bucketforge</a> |
+| Vim Script | 2 | ▌ | 344 | #17 <a href="https://github.com/neoclide/vim-jsx-improve">neoclide/vim-jsx-improve</a> |
+| Vue | 2 | ▌ | 303 | #30 <a href="https://github.com/devlive-community/view-shadcn-ui">devlive-community/view-shadcn-ui</a> |
+| C++ | 1 | ▎ | 457 | #10 <a href="https://github.com/NLPOptimize/flash-tokenizer">NLPOptimize/flash-tokenizer</a> |
+| HTML | 1 | ▎ | 5 | #49 <a href="https://github.com/devlive-community/DockMaster-Pro">devlive-community/DockMaster-Pro</a> |
+| Shell | 1 | ▎ | 0 | #64 <a href="https://github.com/FullAgent/fullstack-runtime-builder">FullAgent/fullstack-runtime-builder</a> |
+| Swift | 1 | ▎ | 0 | #57 <a href="https://github.com/devlive-community/DockMasterPro">devlive-community/DockMasterPro</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -505,7 +529,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./algeria.md">← 🇩🇿 Algeria</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./andorra.md">🇦🇩 Andorra →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

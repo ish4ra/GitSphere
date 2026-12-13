@@ -4,39 +4,40 @@
 
 # 🇲🇲 Myanmar (Burma)
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/myanmar-burma.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/myanmar-burma.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 291</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 103</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MM.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MM.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/ADB-OTG"><b>KhunHtetzNaing/ADB-OTG</b></a><br><sub>Android Debug Bridge On The Go.</sub></td>
 <td align="right"><b>1,010</b></td>
 <td align="right">429</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/netgoat-xyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netgoat-xyz/netgoat"><b>netgoat-xyz/netgoat</b></a><br><sub>A Cloudflare alternative for local and cloud use, can be used ontop of cloudflare for cloudflares paid features, but fo…</sub></td>
 <td align="right"><b>904</b></td>
 <td align="right">51</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/ronaldaug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronaldaug/gramateria"><b>ronaldaug/gramateria</b></a> <sub>archived</sub><br><sub>Drag and drop web builder with Grapes js, Bootstrap 5, Electron js and Netlify deployment.</sub></td>
 <td align="right"><b>679</b></td>
 <td align="right">197</td>
@@ -724,6 +725,34 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>18 languages</b> — led by Java (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Java | 19 | ████████ | 1.4k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |
+| No language detected | 14 | █████▉ | 962 | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
+| Python | 10 | ████▎ | 500 | #14 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
+| JavaScript | 9 | ███▊ | 1.4k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
+| HTML | 7 | ███ | 210 | #30 <a href="https://github.com/lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook">lwinmoepaing/html-and-css-beginner-to-s…</a> |
+| C | 6 | ██▌ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
+| PHP | 6 | ██▌ | 588 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
+| TypeScript | 6 | ██▌ | 466 | #20 <a href="https://github.com/myanmar-software-engineers/myanmar-software-engineers.github.io">myanmar-software-engineers/myanmar-soft…</a> |
+| Dart | 5 | ██▏ | 198 | #27 <a href="https://github.com/ko-htut/yoyo-player">ko-htut/yoyo-player</a> |
+| Kotlin | 4 | █▋ | 244 | #22 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
+| C++ | 3 | █▎ | 598 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
+| Shell | 3 | █▎ | 153 | #36 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
+| Go | 2 | ▉ | 912 | #2 <a href="https://github.com/netgoat-xyz/netgoat">netgoat-xyz/netgoat</a> |
+| PowerShell | 2 | ▉ | 306 | #17 <a href="https://github.com/sailay1996/cve-2020-1337-poc">sailay1996/cve-2020-1337-poc</a> |
+| VBScript | 1 | ▍ | 604 | #5 <a href="https://github.com/sailay1996/awesome_windows_logical_bugs">sailay1996/awesome&#95;windows&#95;logical&#95;bugs</a> |
+| Clojure | 1 | ▍ | 65 | #45 <a href="https://github.com/trhura/clojure-term-colors">trhura/clojure-term-colors</a> |
+| Jupyter Notebook | 1 | ▍ | 51 | #47 <a href="https://github.com/tharhtetsan/ML-in-Prod-batch-1">tharhtetsan/ML-in-Prod-batch-1</a> |
+| Solidity | 1 | ▍ | 2 | #97 <a href="https://github.com/heinzawaung-hack/BEP-20-Standard-Token">heinzawaung-hack/BEP-20-Standard-Token</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +765,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South-eastern Asia:</b> 🇧🇳 <a href="./brunei.md">Brunei</a> · 🇰🇭 <a href="./cambodia.md">Cambodia</a> · 🇮🇩 <a href="./indonesia.md">Indonesia</a> · 🇱🇦 <a href="./laos.md">Laos</a> · 🇲🇾 <a href="./malaysia.md">Malaysia</a> · 🇵🇭 <a href="./philippines.md">Philippines</a> · 🇸🇬 <a href="./singapore.md">Singapore</a> · 🇹🇭 <a href="./thailand.md">Thailand</a> · 🇹🇱 <a href="./timor-leste.md">Timor-Leste</a> · 🇻🇳 <a href="./vietnam.md">Vietnam</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./mozambique.md">← 🇲🇿 Mozambique</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./namibia.md">🇳🇦 Namibia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

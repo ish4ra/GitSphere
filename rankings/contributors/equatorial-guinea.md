@@ -4,19 +4,20 @@
 
 # 🇬🇶 Equatorial Guinea
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><a href="../equatorial-guinea.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/equatorial-guinea.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../equatorial-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 57</sub></a> | <a href="../developers/equatorial-guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 88</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 42</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **42** | 04 Dec 2026 | <a href="../../data/contributors/GQ.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GQ.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>11 Dec 2025</b> to <b>11 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/lajay-faith"><img src="https://avatars.githubusercontent.com/u/275560238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lajay-faith"><b>Lajay Faith</b></a><br><sub>&#64;lajay-faith · 0 followers</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">88</td>
@@ -33,7 +34,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/DavidBatton"><img src="https://avatars.githubusercontent.com/u/189167234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidBatton"><b>Francisco Ngua IWANGOU AYINGONO</b></a><br><sub>&#64;DavidBatton · 0 followers</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">138</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/barsie"><img src="https://avatars.githubusercontent.com/u/62159229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barsie"><b>Sirineo Barila</b></a><br><sub>&#64;barsie · 0 followers</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">79</td>
@@ -404,6 +405,44 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Lajay Faith](https://github.com/lajay-faith) <sub>&#64;lajay-faith</sub> | **91** | #1 |
+| 🥈 | [Sirineo Barila](https://github.com/barsie) <sub>&#64;barsie</sub> | **8** | #3 |
+| 🥉 | [VIcente Hugo Mba](https://github.com/vicentehmba) <sub>&#64;vicentehmba</sub> | **4** | #10 |
+| 4 | [Carlos Daniel Ondo Angue](https://github.com/cdoaweb) <sub>&#64;cdoaweb</sub> | **2** | #4 |
+| 5 | [Tranquilino Mba ncogo Andeme](https://github.com/Tranquilino1) <sub>&#64;Tranquilino1</sub> | **1** | #9 |
+| 6 | [Dorac](https://github.com/belsa) <sub>&#64;belsa</sub> | **1** | #25 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [VIcente Hugo Mba](https://github.com/vicentehmba) <sub>&#64;vicentehmba</sub> | **1** | #10 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Sirineo Barila](https://github.com/barsie) <sub>&#64;barsie</sub> | **24** | #3 |
+| 🥈 | [Miguel A. NAT](https://github.com/mbueule97) <sub>&#64;mbueule97</sub> | **5** | #18 |
+| 🥉 | [Lajay Faith](https://github.com/lajay-faith) <sub>&#64;lajay-faith</sub> | **1** | #1 |
+| 4 | [Pedro Fabian Owono](https://github.com/Owono2001) <sub>&#64;Owono2001</sub> | **1** | #14 |
+| 5 | [Meliton Pablo Mangue Mañana](https://github.com/melitonio) <sub>&#64;melitonio</sub> | **1** | #33 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -416,7 +455,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇨🇫 <a href="./central-african-republic.md">Central African Republic</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇦 <a href="./gabon.md">Gabon</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a> · 🇸🇹 <a href="./sao-tome-principe.md">São Tomé &amp; Príncipe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./el-salvador.md">← 🇸🇻 El Salvador</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./eritrea.md">🇪🇷 Eritrea →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

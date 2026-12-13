@@ -4,41 +4,42 @@
 
 # 🇹🇩 Chad
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/chad.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/chad.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/chad.md">👥<br><sub>Developers</sub><br><sub>🟡 287</sub></a> | <a href="./contributors/chad.md">🔥<br><sub>Contributors</sub><br><sub>🟡 93</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/TD.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;658 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TD.json">JSON</a>
 
 > **Not yet re-verified.** 48 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/rust-book-es"><b>RustLangES/rust-book-es</b></a><br><sub>Libro oficial de Rust en traducido al Español por la comunidad!</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">50</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/0xIntuition.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xIntuition/chrome-extension"><b>0xIntuition/chrome-extension</b></a><br><sub>Building a Safer Web, Together</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/black-roland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/black-roland/homeassistant-microsoft-todo"><b>black-roland/homeassistant-microsoft-todo</b></a> <sub>archived</sub><br><sub>The integration allows you to create tasks in Microsoft To Do from Home Assistant.</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">6</td>
@@ -726,6 +727,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by No language detected (38 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 38 | ████████ | 19 | #10 <a href="https://github.com/KrunkerKA/KrunkerHack">KrunkerKA/KrunkerHack</a> |
+| JavaScript | 10 | ██▏ | 69 | #4 <a href="https://github.com/fundingrate/tradingview-webhooks">fundingrate/tradingview-webhooks</a> |
+| HTML | 9 | █▉ | 11 | #14 <a href="https://github.com/ProdigyMathGameHacking/old-prodigypnp-website">ProdigyMathGameHacking/old-prodigypnp-w…</a> |
+| TypeScript | 7 | █▌ | 175 | #2 <a href="https://github.com/0xIntuition/chrome-extension">0xIntuition/chrome-extension</a> |
+| Java | 6 | █▎ | 11 | #12 <a href="https://github.com/Floppinqq/floppaHack-src-git">Floppinqq/floppaHack-src-git</a> |
+| Python | 5 | █ | 119 | #3 <a href="https://github.com/black-roland/homeassistant-microsoft-todo">black-roland/homeassistant-microsoft-to…</a> |
+| Dart | 4 | ▉ | 14 | #8 <a href="https://github.com/malachieborohoul/mbschool">malachieborohoul/mbschool</a> |
+| C++ | 3 | ▋ | 20 | #5 <a href="https://github.com/SwirlLang/Swirl">SwirlLang/Swirl</a> |
+| Jupyter Notebook | 3 | ▋ | 3 | #19 <a href="https://github.com/koubra-gaby/Translate_Chadian_Arabic-French">koubra-gaby/Translate&#95;Chadian&#95;Arabic-Fr…</a> |
+| Rust | 2 | ▍ | 192 | #1 <a href="https://github.com/RustLangES/rust-book-es">RustLangES/rust-book-es</a> |
+| C# | 2 | ▍ | 2 | #38 <a href="https://github.com/Jens7388/SocialMedia">Jens7388/SocialMedia</a> |
+| Pawn | 1 | ▎ | 9 | #9 <a href="https://github.com/leScythekill/samp-anti-airbreak">leScythekill/samp-anti-airbreak</a> |
+| Shell | 1 | ▎ | 5 | #15 <a href="https://github.com/adoumouangnamouemmanuel/alx-system_engineering-devops">adoumouangnamouemmanuel/alx-system&#95;engi…</a> |
+| C | 1 | ▎ | 3 | #21 <a href="https://github.com/FIT-prasata/IFJ-2022">FIT-prasata/IFJ-2022</a> |
+| Go | 1 | ▎ | 2 | #28 <a href="https://github.com/Moles-LLC/gohut">Moles-LLC/gohut</a> |
+| Kotlin | 1 | ▎ | 2 | #29 <a href="https://github.com/SanaaBH7/Anime-Quiz_Android-Kotlin-Game">SanaaBH7/Anime-Quiz&#95;Android-Kotlin-Game</a> |
+| MDX | 1 | ▎ | 2 | #27 <a href="https://github.com/kisaigo/TDGS">kisaigo/TDGS</a> |
+| CSS | 1 | ▎ | 0 | #83 <a href="https://github.com/ericbaouro/web_page">ericbaouro/web&#95;page</a> |
+| Lua | 1 | ▎ | 0 | #73 <a href="https://github.com/chupacker/cpprunner.nvim">chupacker/cpprunner.nvim</a> |
+| PowerShell | 1 | ▎ | 0 | #53 <a href="https://github.com/CanadianJesus1/win10harderning">CanadianJesus1/win10harderning</a> |
+| Svelte | 1 | ▎ | 0 | #56 <a href="https://github.com/22TIKO2D/website">22TIKO2D/website</a> |
+| Vue | 1 | ▎ | 0 | #99 <a href="https://github.com/jibaleysolution/ui-kit">jibaleysolution/ui-kit</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇨🇫 <a href="./central-african-republic.md">Central African Republic</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇶 <a href="./equatorial-guinea.md">Equatorial Guinea</a> · 🇬🇦 <a href="./gabon.md">Gabon</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a> · 🇸🇹 <a href="./sao-tome-principe.md">São Tomé &amp; Príncipe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./central-african-republic.md">← 🇨🇫 Central African Republic</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./chile.md">🇨🇱 Chile →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,19 +4,20 @@
 
 # 🇹🇱 Timor-Leste
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-<sub><a href="../timor-leste.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/timor-leste.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 16</sub></a> | <a href="../developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 216</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 65</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **65** | 26 Nov 2026 | <a href="../../data/contributors/TL.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>65</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Akokonunes"><img src="https://avatars.githubusercontent.com/u/46332131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akokonunes"><b>Roberto Nunes</b></a><br><sub>&#64;Akokonunes · 77 followers</sub></td>
 <td align="right"><b>2,309</b></td>
 <td align="right">1,385</td>
@@ -33,7 +34,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/juliaomartins"><img src="https://avatars.githubusercontent.com/u/240831788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliaomartins"><b>Julião Martins</b></a><br><sub>&#64;juliaomartins · 3 followers</sub></td>
 <td align="right"><b>2,059</b></td>
 <td align="right">2,028</td>
@@ -42,7 +43,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Noro18"><img src="https://avatars.githubusercontent.com/u/162452103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noro18"><b>Ezequiel Vieira Gonzaga Macedo</b></a><br><sub>&#64;Noro18 · 35 followers</sub></td>
 <td align="right"><b>1,566</b></td>
 <td align="right">1,159</td>
@@ -611,6 +612,57 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **387** | #4 |
+| 🥈 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **344** | #1 |
+| 🥉 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **173** | #3 |
+| 4 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **169** | #5 |
+| 5 | [Florentino Pinto](https://github.com/Floren-pinto) <sub>&#64;Floren-pinto</sub> | **38** | #12 |
+| 6 | [Onorio de Jesus Afonso](https://github.com/marobo) <sub>&#64;marobo</sub> | **36** | #8 |
+| 7 | [Hugo Moniz do Rego](https://github.com/hugomonizdorego) <sub>&#64;hugomonizdorego</sub> | **32** | #15 |
+| 8 | [Onósio Aleixo da Conceição](https://github.com/Odoly23) <sub>&#64;Odoly23</sub> | **30** | #13 |
+| 9 | [Geovannio Frederico de Jesus Vinhas](https://github.com/zemalay) <sub>&#64;zemalay</sub> | **28** | #9 |
+| 10 | [Julião Martins](https://github.com/juliaomartins) <sub>&#64;juliaomartins</sub> | **13** | #2 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **570** | #1 |
+| 🥈 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **86** | #5 |
+| 🥉 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **63** | #3 |
+| 4 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **13** | #4 |
+| 5 | [Noe Ferreira](https://github.com/codeferrel) <sub>&#64;codeferrel</sub> | **1** | #7 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Joshua Brooks](https://github.com/joshbrooks) <sub>&#64;joshbrooks</sub> | **234** | #4 |
+| 🥈 | [Ezequiel Vieira Gonzaga Macedo](https://github.com/Noro18) <sub>&#64;Noro18</sub> | **126** | #3 |
+| 🥉 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **53** | #5 |
+| 4 | [Aersida](https://github.com/aersida) <sub>&#64;aersida</sub> | **10** | #20 |
+| 5 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **4** | #1 |
+| 6 | [Onósio Aleixo da Conceição](https://github.com/Odoly23) <sub>&#64;Odoly23</sub> | **2** | #13 |
+| 7 | [Antonio Sarmento](https://github.com/antoniosarmento093-rgb) <sub>&#64;antoniosarmento093-rgb</sub> | **2** | #48 |
+| 8 | [Julião Martins](https://github.com/juliaomartins) <sub>&#64;juliaomartins</sub> | **1** | #2 |
+| 9 | [Guevara Viana](https://github.com/Dhax0311) <sub>&#64;Dhax0311</sub> | **1** | #42 |
+| 10 | [Celes Amaral](https://github.com/celesamaral) <sub>&#64;celesamaral</sub> | **1** | #65 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -623,7 +675,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South-eastern Asia:</b> 🇧🇳 <a href="./brunei.md">Brunei</a> · 🇰🇭 <a href="./cambodia.md">Cambodia</a> · 🇮🇩 <a href="./indonesia.md">Indonesia</a> · 🇱🇦 <a href="./laos.md">Laos</a> · 🇲🇾 <a href="./malaysia.md">Malaysia</a> · 🇲🇲 <a href="./myanmar-burma.md">Myanmar (Burma)</a> · 🇵🇭 <a href="./philippines.md">Philippines</a> · 🇸🇬 <a href="./singapore.md">Singapore</a> · 🇹🇭 <a href="./thailand.md">Thailand</a> · 🇻🇳 <a href="./vietnam.md">Vietnam</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./thailand.md">← 🇹🇭 Thailand</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./togo.md">🇹🇬 Togo →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

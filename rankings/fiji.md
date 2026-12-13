@@ -4,39 +4,40 @@
 
 # 🇫🇯 Fiji
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/fiji.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/fiji.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟡 478</sub></a> | <a href="./contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 117</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/FJ.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FJ.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/ppt-agent-workflow-san"><b>mucsbr/ppt-agent-workflow-san</b></a><br><sub>渐进交互式ppt生成skill</sub></td>
 <td align="right"><b>663</b></td>
 <td align="right">68</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/GeekTR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeekTR/PrivacySpace"><b>GeekTR/PrivacySpace</b></a><br><sub>隐秘空间/PrivacySpace</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">35</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/JonGates.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonGates/jon"><b>JonGates/jon</b></a><br><sub>jon 是一款LINUX系统攻防工具箱，包含扫描，入侵，痕迹清理，木马，网站测试等各种黑客工具。Jon is a toolbox of Linux, including scanning, intrusion, trace cleanin…</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">50</td>
@@ -724,6 +725,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by Python (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 18 | ████████ | 478 | #4 <a href="https://github.com/mucsbr/amq2api">mucsbr/amq2api</a> |
+| Java | 12 | █████▍ | 148 | #7 <a href="https://github.com/LPTim/Stop-master">LPTim/Stop-master</a> |
+| No language detected | 12 | █████▍ | 48 | #30 <a href="https://github.com/magician-Jackson/kaoyan.skill">magician-Jackson/kaoyan.skill</a> |
+| JavaScript | 9 | ████ | 685 | #1 <a href="https://github.com/mucsbr/ppt-agent-workflow-san">mucsbr/ppt-agent-workflow-san</a> |
+| TypeScript | 8 | ███▌ | 60 | #15 <a href="https://github.com/rht-fsang/ai-blog-public">rht-fsang/ai-blog-public</a> |
+| C# | 7 | ███▏ | 120 | #8 <a href="https://github.com/188867052/MatrixAdmin">188867052/MatrixAdmin</a> |
+| CSS | 4 | █▊ | 26 | #17 <a href="https://github.com/LangfordKuo/HomePage">LangfordKuo/HomePage</a> |
+| Vue | 4 | █▊ | 6 | #58 <a href="https://github.com/DavidAndersonZhao/v3-vite-ts">DavidAndersonZhao/v3-vite-ts</a> |
+| C | 3 | █▍ | 269 | #3 <a href="https://github.com/JonGates/jon">JonGates/jon</a> |
+| Jupyter Notebook | 3 | █▍ | 26 | #13 <a href="https://github.com/lb290/TYD_machine_learning">lb290/TYD&#95;machine&#95;learning</a> |
+| PHP | 3 | █▍ | 9 | #40 <a href="https://github.com/gurlan/dream">gurlan/dream</a> |
+| Rust | 2 | ▉ | 46 | #9 <a href="https://github.com/open-source-force/dyrah">open-source-force/dyrah</a> |
+| MATLAB | 2 | ▉ | 15 | #28 <a href="https://github.com/ShiuKumar/OPTICAL">ShiuKumar/OPTICAL</a> |
+| C++ | 2 | ▉ | 13 | #26 <a href="https://github.com/Geekmaxxer/ScriptHookV-NX">Geekmaxxer/ScriptHookV-NX</a> |
+| Go | 2 | ▉ | 5 | #59 <a href="https://github.com/jumeng/einox">jumeng/einox</a> |
+| Kotlin | 1 | ▌ | 272 | #2 <a href="https://github.com/GeekTR/PrivacySpace">GeekTR/PrivacySpace</a> |
+| Astro | 1 | ▌ | 17 | #18 <a href="https://github.com/anav5704/CS000">anav5704/CS000</a> |
+| Elixir | 1 | ▌ | 14 | #22 <a href="https://github.com/rsgrafx/TestingTalk">rsgrafx/TestingTalk</a> |
+| Lua | 1 | ▌ | 13 | #23 <a href="https://github.com/Supercca/Twitter_autoSignUp">Supercca/Twitter&#95;autoSignUp</a> |
+| Dart | 1 | ▌ | 9 | #25 <a href="https://github.com/coderlfm/luckin-coffee">coderlfm/luckin-coffee</a> |
+| Objective-C | 1 | ▌ | 3 | #56 <a href="https://github.com/yangqingshan0402/LXMPageVIew">yangqingshan0402/LXMPageVIew</a> |
+| HTML | 1 | ▌ | 2 | #86 <a href="https://github.com/xiamulo/sql_agent">xiamulo/sql&#95;agent</a> |
+| Shell | 1 | ▌ | 2 | #65 <a href="https://github.com/w854155226/Install-libpcap">w854155226/Install-libpcap</a> |
+| Swift | 1 | ▌ | 2 | #78 <a href="https://github.com/mengzhilan1197/AR_CoreML">mengzhilan1197/AR&#95;CoreML</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Melanesia:</b> 🇳🇨 <a href="./new-caledonia.md">New Caledonia</a> · 🇵🇬 <a href="./papua-new-guinea.md">Papua New Guinea</a> · 🇸🇧 <a href="./solomon-islands.md">Solomon Islands</a> · 🇻🇺 <a href="./vanuatu.md">Vanuatu</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./faroe-islands.md">← 🇫🇴 Faroe Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./finland.md">🇫🇮 Finland →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

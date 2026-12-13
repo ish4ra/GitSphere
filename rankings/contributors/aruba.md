@@ -4,19 +4,20 @@
 
 # 🇦🇼 Aruba
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../aruba.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/aruba.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../aruba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 96</sub></a> | <a href="../developers/aruba.md">👥<br><sub>Developers</sub><br><sub>🟢 156</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 52</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **52** | 26 Nov 2026 | <a href="../../data/contributors/AW.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AW.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Miernixmarnix"><img src="https://avatars.githubusercontent.com/u/166621958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miernixmarnix"><b>Marnix</b></a><br><sub>&#64;Miernixmarnix · 0 followers</sub></td>
 <td align="right"><b>681</b></td>
 <td align="right">679</td>
@@ -33,7 +34,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/rendell"><img src="https://avatars.githubusercontent.com/u/10668732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rendell"><b>Rendell de Kort</b></a><br><sub>&#64;rendell · 9 followers</sub></td>
 <td align="right"><b>515</b></td>
 <td align="right">510</td>
@@ -42,7 +43,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/willem4130"><img src="https://avatars.githubusercontent.com/u/138158260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willem4130"><b>Willem4130</b></a><br><sub>&#64;willem4130 · 4 followers</sub></td>
 <td align="right"><b>480</b></td>
 <td align="right">433</td>
@@ -494,6 +495,55 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **22** | #4 |
+| 🥈 | [Wesley Schwengle](https://github.com/waterkip) <sub>&#64;waterkip</sub> | **12** | #9 |
+| 🥉 | [Willem4130](https://github.com/willem4130) <sub>&#64;willem4130</sub> | **9** | #3 |
+| 4 | [Cristian Soto Garcia](https://github.com/cristiansotogarciaxatech) <sub>&#64;cristiansotogarciaxatech</sub> | **8** | #15 |
+| 5 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **4** | #7 |
+| 6 | [Brewyn Frederick Espinal Mercado](https://github.com/XBrewyn) <sub>&#64;XBrewyn</sub> | **2** | #16 |
+| 7 | [Alan A.](https://github.com/aarends) <sub>&#64;aarends</sub> | **2** | #35 |
+| 8 | [Aqua](https://github.com/AquaPEaches) <sub>&#64;AquaPEaches</sub> | **1** | #6 |
+| 9 | [Michiel van der Blonk](https://github.com/blonkm) <sub>&#64;blonkm</sub> | **1** | #8 |
+| 10 | [Derwin Tromp](https://github.com/Vortex93) <sub>&#64;Vortex93</sub> | **1** | #10 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **21** | #4 |
+| 🥈 | [Wesley Schwengle](https://github.com/waterkip) <sub>&#64;waterkip</sub> | **10** | #9 |
+| 🥉 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **1** | #7 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Wesley Schwengle](https://github.com/waterkip) <sub>&#64;waterkip</sub> | **15** | #9 |
+| 🥈 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **6** | #4 |
+| 🥉 | [Cristian Soto Garcia](https://github.com/cristiansotogarciaxatech) <sub>&#64;cristiansotogarciaxatech</sub> | **6** | #15 |
+| 4 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **5** | #7 |
+| 5 | [Stephan Zaat](https://github.com/StephanZaat) <sub>&#64;StephanZaat</sub> | **3** | #30 |
+| 6 | [N21](https://github.com/Antoine0823) <sub>&#64;Antoine0823</sub> | **3** | #31 |
+| 7 | [Gabriel Arturo Machado Sanchez](https://github.com/gams007) <sub>&#64;gams007</sub> | **3** | #32 |
+| 8 | [Francis Laclé](https://github.com/flacle) <sub>&#64;flacle</sub> | **2** | #12 |
+| 9 | [f3sa](https://github.com/f3sa) <sub>&#64;f3sa</sub> | **2** | #38 |
+| 10 | [Rendell de Kort](https://github.com/rendell) <sub>&#64;rendell</sub> | **1** | #2 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -506,7 +556,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./armenia.md">← 🇦🇲 Armenia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./australia.md">🇦🇺 Australia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

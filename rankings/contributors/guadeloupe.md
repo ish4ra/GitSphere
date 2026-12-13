@@ -4,19 +4,20 @@
 
 # 🇬🇵 Guadeloupe
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../guadeloupe.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/guadeloupe.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../guadeloupe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guadeloupe.md">👥<br><sub>Developers</sub><br><sub>🟡 271</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 69</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **69** | 26 Nov 2026 | <a href="../../data/contributors/GP.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>69</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GP.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/teetee971"><img src="https://avatars.githubusercontent.com/u/95961170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teetee971"><b>teetee971</b></a><br><sub>&#64;teetee971 · 1 followers</sub></td>
 <td align="right"><b>9,300</b></td>
 <td align="right">6,690</td>
@@ -33,7 +34,7 @@
 <td align="right">148</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/xgueret"><img src="https://avatars.githubusercontent.com/u/4532413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xgueret"><b>GUERET Xavier(HIX)</b></a><br><sub>&#64;xgueret · 11 followers</sub></td>
 <td align="right"><b>3,186</b></td>
 <td align="right">2,624</td>
@@ -42,7 +43,7 @@
 <td align="right">48</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Gaelle-charles"><img src="https://avatars.githubusercontent.com/u/54911761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gaelle-charles"><b>Gaëlle CHARLES-BELAMOUR</b></a><br><sub>&#64;Gaelle-charles · 7 followers</sub></td>
 <td align="right"><b>1,396</b></td>
 <td align="right">1,374</td>
@@ -647,6 +648,58 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **1,928** | #1 |
+| 🥈 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **493** | #2 |
+| 🥉 | [macojaune](https://github.com/macojaune) <sub>&#64;macojaune</sub> | **241** | #5 |
+| 4 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **237** | #8 |
+| 5 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **120** | #6 |
+| 6 | [Nobody](https://github.com/TearsOfCloud) <sub>&#64;TearsOfCloud</sub> | **81** | #11 |
+| 7 | [Sebastien Pincemail](https://github.com/sype) <sub>&#64;sype</sub> | **21** | #22 |
+| 8 | [FWICSS](https://github.com/FWICSS) <sub>&#64;FWICSS</sub> | **19** | #4 |
+| 9 | [Gaëlle CHARLES-BELAMOUR](https://github.com/Gaelle-charles) <sub>&#64;Gaelle-charles</sub> | **18** | #3 |
+| 10 | [Tomy DACALOR](https://github.com/Tomc1x) <sub>&#64;Tomc1x</sub> | **18** | #20 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **531** | #1 |
+| 🥈 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **30** | #6 |
+| 🥉 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **15** | #2 |
+| 4 | [Thomas Fontaine](https://github.com/totopsy) <sub>&#64;totopsy</sub> | **8** | #38 |
+| 5 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **1** | #8 |
+| 6 | [Naïgel](https://github.com/SuperNours7) <sub>&#64;SuperNours7</sub> | **1** | #63 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **148** | #1 |
+| 🥈 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **68** | #6 |
+| 🥉 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **48** | #2 |
+| 4 | [Julie Galendo](https://github.com/juliegalendo-cpu) <sub>&#64;juliegalendo-cpu</sub> | **7** | #39 |
+| 5 | [Sébastien Guyader](https://github.com/sguyader) <sub>&#64;sguyader</sub> | **5** | #36 |
+| 6 | [Sebastien Pincemail](https://github.com/sype) <sub>&#64;sype</sub> | **3** | #22 |
+| 7 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **2** | #8 |
+| 8 | [Romain LAURENT](https://github.com/RomainLAU) <sub>&#64;RomainLAU</sub> | **2** | #21 |
+| 9 | [FWICSS](https://github.com/FWICSS) <sub>&#64;FWICSS</sub> | **1** | #4 |
+| 10 | [Selbonne](https://github.com/Sion971) <sub>&#64;Sion971</sub> | **1** | #7 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -659,7 +712,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./grenada.md">← 🇬🇩 Grenada</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./guam.md">🇬🇺 Guam →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

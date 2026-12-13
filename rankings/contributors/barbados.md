@@ -4,19 +4,20 @@
 
 # 🇧🇧 Barbados
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../barbados.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/barbados.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/barbados.md">👥<br><sub>Developers</sub><br><sub>🟢 367</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 96</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **96** | 26 Nov 2026 | <a href="../../data/contributors/BB.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>96</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>26 Nov 2025</b> to <b>26 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/ianhambleton"><img src="https://avatars.githubusercontent.com/u/14220962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianhambleton"><b>Ian Hambleton</b></a><br><sub>&#64;ianhambleton · 3 followers</sub></td>
 <td align="right"><b>643</b></td>
 <td align="right">436</td>
@@ -33,7 +34,7 @@
 <td align="right">183</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/whashby"><img src="https://avatars.githubusercontent.com/u/848241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whashby"><b>Wafiq Harris-Ashby</b></a><br><sub>&#64;whashby · 0 followers</sub></td>
 <td align="right"><b>503</b></td>
 <td align="right">492</td>
@@ -42,7 +43,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/hammertoe"><img src="https://avatars.githubusercontent.com/u/1651303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hammertoe"><b>Matt Hamilton</b></a><br><sub>&#64;hammertoe · 84 followers</sub></td>
 <td align="right"><b>483</b></td>
 <td align="right">452</td>
@@ -890,6 +891,62 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [caritechsolutions](https://github.com/caritechsolutions) <sub>&#64;caritechsolutions</sub> | **90** | #5 |
+| 🥈 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **71** | #4 |
+| 🥉 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **49** | #10 |
+| 4 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **41** | #7 |
+| 5 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **36** | #17 |
+| 6 | [cgoodridge](https://github.com/cgoodridge) <sub>&#64;cgoodridge</sub> | **36** | #19 |
+| 7 | [NexusPlatform](https://github.com/BobbyCave246) <sub>&#64;BobbyCave246</sub> | **36** | #23 |
+| 8 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **27** | #25 |
+| 9 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **26** | #9 |
+| 10 | [Ian Hambleton](https://github.com/ianhambleton) <sub>&#64;ianhambleton</sub> | **24** | #1 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **126** | #4 |
+| 🥈 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **53** | #7 |
+| 🥉 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **4** | #25 |
+| 4 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **3** | #6 |
+| 5 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **1** | #9 |
+| 6 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **1** | #13 |
+| 7 | [Shamar Kellman](https://github.com/ShamarKellman) <sub>&#64;ShamarKellman</sub> | **1** | #18 |
+| 8 | [Adde Defreitas](https://github.com/adefreitas246) <sub>&#64;adefreitas246</sub> | **1** | #30 |
+| 9 | [Paul Miu](https://github.com/paulmiu) <sub>&#64;paulmiu</sub> | **1** | #33 |
+| 10 | [Keemar Haynes](https://github.com/Keemar246) <sub>&#64;Keemar246</sub> | **1** | #36 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Ian Hambleton](https://github.com/ianhambleton) <sub>&#64;ianhambleton</sub> | **183** | #1 |
+| 🥈 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **35** | #6 |
+| 🥉 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **20** | #10 |
+| 4 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **20** | #13 |
+| 5 | [Luke Hefson](https://github.com/lukehefson) <sub>&#64;lukehefson</sub> | **16** | #9 |
+| 6 | [Matt Hamilton](https://github.com/hammertoe) <sub>&#64;hammertoe</sub> | **15** | #3 |
+| 7 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **15** | #7 |
+| 8 | [Shankar Ramharack](https://github.com/sramharack) <sub>&#64;sramharack</sub> | **11** | #15 |
+| 9 | [Brian Branch](https://github.com/baebranch) <sub>&#64;baebranch</sub> | **4** | #20 |
+| 10 | [Loki Clarke](https://github.com/badtothebone430) <sub>&#64;badtothebone430</sub> | **2** | #35 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -902,7 +959,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./bangladesh.md">← 🇧🇩 Bangladesh</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./belarus.md">🇧🇾 Belarus →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

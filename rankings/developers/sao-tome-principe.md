@@ -4,39 +4,40 @@
 
 # 🇸🇹 São Tomé &amp; Príncipe
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><a href="../sao-tome-principe.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/sao-tome-principe.md">Top Contributors</a></sub>
+| <a href="../sao-tome-principe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 18</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 21</sub> | <a href="../contributors/sao-tome-principe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 7</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 08 Dec 2026 | <a href="../../data/developers/ST.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;135 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ST.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/benildebonfim"><img src="https://avatars.githubusercontent.com/u/93544583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benildebonfim"><b>Benilde</b></a><br><sub>&#64;benildebonfim</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">14</td>
 <td><sub>São Tomé e Príncipe</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/denisquintasluiz"><img src="https://avatars.githubusercontent.com/u/91437820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denisquintasluiz"><b>Denis Luiz</b></a><br><sub>&#64;denisquintasluiz</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">22</td>
 <td><sub>São Gabriel, São Tomé e Príncipe</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/JoelGraca"><img src="https://avatars.githubusercontent.com/u/142855289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoelGraca"><b>Joel da Graça</b></a><br><sub>&#64;JoelGraca</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">19</td>
@@ -171,6 +172,20 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 2 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| São Tomé e Príncipe | 12 | ████████ | #1 <a href="https://github.com/benildebonfim">&#64;benildebonfim</a> |
+| São Tomé &amp; Príncipe (ST) | 4 | ██▋ | #10 <a href="https://github.com/kotvnaskefunmaker">&#64;kotvnaskefunmaker</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -182,7 +197,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇨🇫 <a href="./central-african-republic.md">Central African Republic</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇶 <a href="./equatorial-guinea.md">Equatorial Guinea</a> · 🇬🇦 <a href="./gabon.md">Gabon</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./san-marino.md">← 🇸🇲 San Marino</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./saudi-arabia.md">🇸🇦 Saudi Arabia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

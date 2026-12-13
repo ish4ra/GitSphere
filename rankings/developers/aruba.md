@@ -4,39 +4,40 @@
 
 # 🇦🇼 Aruba
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../aruba.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/aruba.md">Top Contributors</a></sub>
+| <a href="../aruba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 96</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 156</sub> | <a href="../contributors/aruba.md">🔥<br><sub>Contributors</sub><br><sub>🟢 52</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **156** | 06 Dec 2026 | <a href="../../data/developers/AW.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;242 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AW.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/EstherPlomp"><img src="https://avatars.githubusercontent.com/u/46314469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EstherPlomp"><b>Esther Plomp</b></a><br><sub>&#64;EstherPlomp</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">66</td>
 <td><sub>Aruba</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/waterkip"><img src="https://avatars.githubusercontent.com/u/6317502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waterkip"><b>Wesley Schwengle</b></a><br><sub>&#64;waterkip</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">161</td>
 <td><sub>Aruba</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/JunTechWebSolutions"><img src="https://avatars.githubusercontent.com/u/87913699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JunTechWebSolutions"><b>Juny Engelhart (AWS Aruba)</b></a><br><sub>&#64;JunTechWebSolutions</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
@@ -721,400 +722,74 @@
 <td align="right">1</td>
 <td><sub>Aruba</sub></td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/Sajon53"><img src="https://avatars.githubusercontent.com/u/26117980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sajon53"><b>Edward</b></a><br><sub>&#64;Sajon53</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>San Nicolas, Aruba.</sub></td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/SasaHae"><img src="https://avatars.githubusercontent.com/u/46166736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SasaHae"><b>SasaHae</b></a><br><sub>&#64;SasaHae</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/Souvenirs"><img src="https://avatars.githubusercontent.com/u/1072495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Souvenirs"><b>Dushi Tera Souvenirs</b></a><br><sub>&#64;Souvenirs</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Aruba, Oranjestad</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/sweetttea"><img src="https://avatars.githubusercontent.com/u/16995887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweetttea"><b>Sweettea</b></a><br><sub>&#64;sweetttea</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/vrolijkk"><img src="https://avatars.githubusercontent.com/u/42317823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vrolijkk"><b>Karl</b></a><br><sub>&#64;vrolijkk</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/YahuampiGMB"><img src="https://avatars.githubusercontent.com/u/96785044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YahuampiGMB"><b>YahuampiGMB</b></a><br><sub>&#64;YahuampiGMB</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/zarco22"><img src="https://avatars.githubusercontent.com/u/107962401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zarco22"><b>Felipe Fonseca</b></a><br><sub>&#64;zarco22</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Oranjestad, Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/0xthedude"><img src="https://avatars.githubusercontent.com/u/43016120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xthedude"><b>0xthedude</b></a><br><sub>&#64;0xthedude</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/14bsiaruba"><img src="https://avatars.githubusercontent.com/u/16188080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/14bsiaruba"><b>14 BIS MARKETPLACE RESTAURANT</b></a><br><sub>&#64;14bsiaruba</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>aruba</sub></td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/amDeLT"><img src="https://avatars.githubusercontent.com/u/84999099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amDeLT"><b>amDeLT</b></a><br><sub>&#64;amDeLT</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/Annamgl"><img src="https://avatars.githubusercontent.com/u/111702642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Annamgl"><b>Anna M Geerman</b></a><br><sub>&#64;Annamgl</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/AruCarnation"><img src="https://avatars.githubusercontent.com/u/24556848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AruCarnation"><b>DJ</b></a><br><sub>&#64;AruCarnation</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/arwenale"><img src="https://avatars.githubusercontent.com/u/115157900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arwenale"><b>Alexandra Ulacio</b></a><br><sub>&#64;arwenale</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/ayxelkock"><img src="https://avatars.githubusercontent.com/u/17250409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayxelkock"><b>Ayxel Kock</b></a><br><sub>&#64;ayxelkock</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/beforwardaruba"><img src="https://avatars.githubusercontent.com/u/218861537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beforwardaruba"><b>BE FORWARD Aruba</b></a><br><sub>&#64;beforwardaruba</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/Brianl1980"><img src="https://avatars.githubusercontent.com/u/119877219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brianl1980"><b>Brian Larmonie</b></a><br><sub>&#64;Brianl1980</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/broskianoniem7-pixel"><img src="https://avatars.githubusercontent.com/u/286280167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/broskianoniem7-pixel"><b>Liam</b></a><br><sub>&#64;broskianoniem7-pixel</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/burgerdrunken"><img src="https://avatars.githubusercontent.com/u/293079077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burgerdrunken"><b>Drunken Burger</b></a><br><sub>&#64;burgerdrunken</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>The Cove Mall, J.E. Irausquin Blvd 384-A, Noord…</sub></td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/CamiloSteenen"><img src="https://avatars.githubusercontent.com/u/187618257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CamiloSteenen"><b>Camilo</b></a><br><sub>&#64;CamiloSteenen</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/centropystudios"><img src="https://avatars.githubusercontent.com/u/35075174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/centropystudios"><b>Garrick Oduber</b></a><br><sub>&#64;centropystudios</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">121</td>
-<td><a href="https://github.com/ChAaGgYy"><img src="https://avatars.githubusercontent.com/u/24543615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChAaGgYy"><b>ChAaGgYy</b></a><br><sub>&#64;ChAaGgYy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">122</td>
-<td><a href="https://github.com/chomyrobot"><img src="https://avatars.githubusercontent.com/u/214894540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chomyrobot"><b>ChomBot</b></a><br><sub>&#64;chomyrobot</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Ponton, Oranjestad, Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/dararidigital"><img src="https://avatars.githubusercontent.com/u/220446840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dararidigital"><b>DD</b></a><br><sub>&#64;dararidigital</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>aruba</sub></td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/DollsofAruba"><img src="https://avatars.githubusercontent.com/u/192541799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DollsofAruba"><b>Dolls of Aruba</b></a><br><sub>&#64;DollsofAruba</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Oranjestad, Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/drunkenfisharuba"><img src="https://avatars.githubusercontent.com/u/295835298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drunkenfisharuba"><b>Drunken Fish Aruba</b></a><br><sub>&#64;drunkenfisharuba</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>JE Irausquin Blvd 370, Oranjestad, Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/drunkentacos"><img src="https://avatars.githubusercontent.com/u/307081198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drunkentacos"><b>Drunken Tacos</b></a><br><sub>&#64;drunkentacos</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>J.E. Irausquin Blvd 384 A, Noord, Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">127</td>
-<td><a href="https://github.com/elgiel"><img src="https://avatars.githubusercontent.com/u/22241204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elgiel"><b>Erny Giel</b></a><br><sub>&#64;elgiel</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/elreydelanillo"><img src="https://avatars.githubusercontent.com/u/93813921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elreydelanillo"><b>Jean Carlos Winterdaal</b></a><br><sub>&#64;elreydelanillo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>ARUBA</sub></td>
-</tr>
-<tr>
-<td align="right">129</td>
-<td><a href="https://github.com/ELREYDELUNIVERSO"><img src="https://avatars.githubusercontent.com/u/91575212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ELREYDELUNIVERSO"><b>Jean Carlos Winterdaal</b></a><br><sub>&#64;ELREYDELUNIVERSO</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">130</td>
-<td><a href="https://github.com/Eonich"><img src="https://avatars.githubusercontent.com/u/112982208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eonich"><b>Eonich</b></a><br><sub>&#64;Eonich</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/f3sa"><img src="https://avatars.githubusercontent.com/u/20438424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f3sa"><b>f3sa</b></a><br><sub>&#64;f3sa</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">132</td>
-<td><a href="https://github.com/frankterry"><img src="https://avatars.githubusercontent.com/u/30772094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankterry"><b>frank terry</b></a><br><sub>&#64;frankterry</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Am in aruba</sub></td>
-</tr>
-<tr>
-<td align="right">133</td>
-<td><a href="https://github.com/GITS-JJ"><img src="https://avatars.githubusercontent.com/u/170742027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GITS-JJ"><b>Jose de Jesus</b></a><br><sub>&#64;GITS-JJ</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">134</td>
-<td><a href="https://github.com/Gr4vitysouth"><img src="https://avatars.githubusercontent.com/u/172081072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gr4vitysouth"><b>Derrick</b></a><br><sub>&#64;Gr4vitysouth</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">135</td>
-<td><a href="https://github.com/gwester-gamma"><img src="https://avatars.githubusercontent.com/u/323176320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gwester-gamma"><b>Giovanni Wester</b></a><br><sub>&#64;gwester-gamma</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">136</td>
-<td><a href="https://github.com/holacomoestoy"><img src="https://avatars.githubusercontent.com/u/29554831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holacomoestoy"><b>Jazz</b></a><br><sub>&#64;holacomoestoy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">137</td>
-<td><a href="https://github.com/jairusbarry"><img src="https://avatars.githubusercontent.com/u/301033789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jairusbarry"><b>Jai&#39;rus Barry</b></a><br><sub>&#64;jairusbarry</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>San Nicolas, Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">138</td>
-<td><a href="https://github.com/kermitaruba"><img src="https://avatars.githubusercontent.com/u/296376290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kermitaruba"><b>Kermit Real Estate</b></a><br><sub>&#64;kermitaruba</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>L.G Smith Boulevard nr.330, Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">139</td>
-<td><a href="https://github.com/Kitirumba"><img src="https://avatars.githubusercontent.com/u/27436062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kitirumba"><b>Kitirumba</b></a><br><sub>&#64;Kitirumba</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">140</td>
-<td><a href="https://github.com/KiwanisPB"><img src="https://avatars.githubusercontent.com/u/56210918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KiwanisPB"><b>KiwanisPB</b></a><br><sub>&#64;KiwanisPB</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">141</td>
-<td><a href="https://github.com/korotheredpanda"><img src="https://avatars.githubusercontent.com/u/71566965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korotheredpanda"><b>korotheredpanda</b></a><br><sub>&#64;korotheredpanda</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">142</td>
-<td><a href="https://github.com/MBO-LOI"><img src="https://avatars.githubusercontent.com/u/196670104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MBO-LOI"><b>Kim Jeremy Franklin Lue</b></a><br><sub>&#64;MBO-LOI</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">143</td>
-<td><a href="https://github.com/michael-growthapp"><img src="https://avatars.githubusercontent.com/u/183043193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michael-growthapp"><b>Michael Victor Lance</b></a><br><sub>&#64;michael-growthapp</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">144</td>
-<td><a href="https://github.com/mjbalza"><img src="https://avatars.githubusercontent.com/u/212932770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjbalza"><b>Manuel Balza</b></a><br><sub>&#64;mjbalza</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">145</td>
-<td><a href="https://github.com/MKMfzanv"><img src="https://avatars.githubusercontent.com/u/216589535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MKMfzanv"><b>MKM</b></a><br><sub>&#64;MKMfzanv</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">146</td>
-<td><a href="https://github.com/proitzehn"><img src="https://avatars.githubusercontent.com/u/56211582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/proitzehn"><b>proitzehn</b></a><br><sub>&#64;proitzehn</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">147</td>
-<td><a href="https://github.com/PS-Aruba"><img src="https://avatars.githubusercontent.com/u/170642871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PS-Aruba"><b>Power Systems Website Design</b></a><br><sub>&#64;PS-Aruba</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">148</td>
-<td><a href="https://github.com/savdmi"><img src="https://avatars.githubusercontent.com/u/53147773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/savdmi"><b>Dima</b></a><br><sub>&#64;savdmi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">149</td>
-<td><a href="https://github.com/shivas-gold-gems"><img src="https://avatars.githubusercontent.com/u/250078925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shivas-gold-gems"><b>Shiva&#39;s Gold and Gems</b></a><br><sub>&#64;shivas-gold-gems</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>L.G. Smith Blvd (Sasakiweg) 94, Oranjestad, Aru…</sub></td>
-</tr>
-<tr>
-<td align="right">150</td>
-<td><a href="https://github.com/Shuciel"><img src="https://avatars.githubusercontent.com/u/212224501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shuciel"><b>Shuciel</b></a><br><sub>&#64;Shuciel</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">151</td>
-<td><a href="https://github.com/tatatromp"><img src="https://avatars.githubusercontent.com/u/109431820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatatromp"><b>tatatromp</b></a><br><sub>&#64;tatatromp</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">152</td>
-<td><a href="https://github.com/Unknown-1208"><img src="https://avatars.githubusercontent.com/u/152922596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unknown-1208"><b>Unknown-1208</b></a><br><sub>&#64;Unknown-1208</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">153</td>
-<td><a href="https://github.com/vivinastrachan"><img src="https://avatars.githubusercontent.com/u/12224632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vivinastrachan"><b>vivinastrachan</b></a><br><sub>&#64;vivinastrachan</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">154</td>
-<td><a href="https://github.com/whl842667976"><img src="https://avatars.githubusercontent.com/u/87105600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whl842667976"><b>Rachele Friesen</b></a><br><sub>&#64;whl842667976</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>071 ,Ernser Haven ,Millerland ,Delaware ,Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">155</td>
-<td><a href="https://github.com/xXhanxy"><img src="https://avatars.githubusercontent.com/u/47291941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xXhanxy"><b>MrOxygen</b></a><br><sub>&#64;xXhanxy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">156</td>
-<td><a href="https://github.com/yjaruba"><img src="https://avatars.githubusercontent.com/u/16923910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yjaruba"><b>Geert van Mil</b></a><br><sub>&#64;yjaruba</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Aruba</sub></td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–156
+
+<details>
+<summary><b>Ranks 101–156</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 101 | [Edward](https://github.com/Sajon53) <sub>&#64;Sajon53</sub> | **0** | 1 | <sub>San Nicolas, Aruba.</sub> |
+| 102 | [SasaHae](https://github.com/SasaHae) <sub>&#64;SasaHae</sub> | **0** | 1 | <sub>Aruba</sub> |
+| 103 | [Dushi Tera Souvenirs](https://github.com/Souvenirs) <sub>&#64;Souvenirs</sub> | **0** | 1 | <sub>Aruba, Oranjestad</sub> |
+| 104 | [Sweettea](https://github.com/sweetttea) <sub>&#64;sweetttea</sub> | **0** | 1 | <sub>Aruba</sub> |
+| 105 | [Karl](https://github.com/vrolijkk) <sub>&#64;vrolijkk</sub> | **0** | 1 | <sub>Aruba</sub> |
+| 106 | [YahuampiGMB](https://github.com/YahuampiGMB) <sub>&#64;YahuampiGMB</sub> | **0** | 1 | <sub>Aruba</sub> |
+| 107 | [Felipe Fonseca](https://github.com/zarco22) <sub>&#64;zarco22</sub> | **0** | 1 | <sub>Oranjestad, Aruba</sub> |
+| 108 | [0xthedude](https://github.com/0xthedude) <sub>&#64;0xthedude</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 109 | [14 BIS MARKETPLACE RESTAURANT](https://github.com/14bsiaruba) <sub>&#64;14bsiaruba</sub> | **0** | 0 | <sub>aruba</sub> |
+| 110 | [amDeLT](https://github.com/amDeLT) <sub>&#64;amDeLT</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 111 | [Anna M Geerman](https://github.com/Annamgl) <sub>&#64;Annamgl</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 112 | [DJ](https://github.com/AruCarnation) <sub>&#64;AruCarnation</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 113 | [Alexandra Ulacio](https://github.com/arwenale) <sub>&#64;arwenale</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 114 | [Ayxel Kock](https://github.com/ayxelkock) <sub>&#64;ayxelkock</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 115 | [BE FORWARD Aruba](https://github.com/beforwardaruba) <sub>&#64;beforwardaruba</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 116 | [Brian Larmonie](https://github.com/Brianl1980) <sub>&#64;Brianl1980</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 117 | [Liam](https://github.com/broskianoniem7-pixel) <sub>&#64;broskianoniem7-pixel</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 118 | [Drunken Burger](https://github.com/burgerdrunken) <sub>&#64;burgerdrunken</sub> | **0** | 0 | <sub>The Cove Mall, J.E. Irausquin B…</sub> |
+| 119 | [Camilo](https://github.com/CamiloSteenen) <sub>&#64;CamiloSteenen</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 120 | [Garrick Oduber](https://github.com/centropystudios) <sub>&#64;centropystudios</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 121 | [ChAaGgYy](https://github.com/ChAaGgYy) <sub>&#64;ChAaGgYy</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 122 | [ChomBot](https://github.com/chomyrobot) <sub>&#64;chomyrobot</sub> | **0** | 0 | <sub>Ponton, Oranjestad, Aruba</sub> |
+| 123 | [DD](https://github.com/dararidigital) <sub>&#64;dararidigital</sub> | **0** | 0 | <sub>aruba</sub> |
+| 124 | [Dolls of Aruba](https://github.com/DollsofAruba) <sub>&#64;DollsofAruba</sub> | **0** | 0 | <sub>Oranjestad, Aruba</sub> |
+| 125 | [Drunken Fish Aruba](https://github.com/drunkenfisharuba) <sub>&#64;drunkenfisharuba</sub> | **0** | 0 | <sub>JE Irausquin Blvd 370, Oranjest…</sub> |
+| 126 | [Drunken Tacos](https://github.com/drunkentacos) <sub>&#64;drunkentacos</sub> | **0** | 0 | <sub>J.E. Irausquin Blvd 384 A, Noor…</sub> |
+| 127 | [Erny Giel](https://github.com/elgiel) <sub>&#64;elgiel</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 128 | [Jean Carlos Winterdaal](https://github.com/elreydelanillo) <sub>&#64;elreydelanillo</sub> | **0** | 0 | <sub>ARUBA</sub> |
+| 129 | [Jean Carlos Winterdaal](https://github.com/ELREYDELUNIVERSO) <sub>&#64;ELREYDELUNIVERSO</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 130 | [Eonich](https://github.com/Eonich) <sub>&#64;Eonich</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 131 | [f3sa](https://github.com/f3sa) <sub>&#64;f3sa</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 132 | [frank terry](https://github.com/frankterry) <sub>&#64;frankterry</sub> | **0** | 0 | <sub>Am in aruba</sub> |
+| 133 | [Jose de Jesus](https://github.com/GITS-JJ) <sub>&#64;GITS-JJ</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 134 | [Derrick](https://github.com/Gr4vitysouth) <sub>&#64;Gr4vitysouth</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 135 | [Giovanni Wester](https://github.com/gwester-gamma) <sub>&#64;gwester-gamma</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 136 | [Jazz](https://github.com/holacomoestoy) <sub>&#64;holacomoestoy</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 137 | [Jai&#39;rus Barry](https://github.com/jairusbarry) <sub>&#64;jairusbarry</sub> | **0** | 0 | <sub>San Nicolas, Aruba</sub> |
+| 138 | [Kermit Real Estate](https://github.com/kermitaruba) <sub>&#64;kermitaruba</sub> | **0** | 0 | <sub>L.G Smith Boulevard nr.330, Aru…</sub> |
+| 139 | [Kitirumba](https://github.com/Kitirumba) <sub>&#64;Kitirumba</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 140 | [KiwanisPB](https://github.com/KiwanisPB) <sub>&#64;KiwanisPB</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 141 | [korotheredpanda](https://github.com/korotheredpanda) <sub>&#64;korotheredpanda</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 142 | [Kim Jeremy Franklin Lue](https://github.com/MBO-LOI) <sub>&#64;MBO-LOI</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 143 | [Michael Victor Lance](https://github.com/michael-growthapp) <sub>&#64;michael-growthapp</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 144 | [Manuel Balza](https://github.com/mjbalza) <sub>&#64;mjbalza</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 145 | [MKM](https://github.com/MKMfzanv) <sub>&#64;MKMfzanv</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 146 | [proitzehn](https://github.com/proitzehn) <sub>&#64;proitzehn</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 147 | [Power Systems Website Design](https://github.com/PS-Aruba) <sub>&#64;PS-Aruba</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 148 | [Dima](https://github.com/savdmi) <sub>&#64;savdmi</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 149 | [Shiva&#39;s Gold and Gems](https://github.com/shivas-gold-gems) <sub>&#64;shivas-gold-gems</sub> | **0** | 0 | <sub>L.G. Smith Blvd (Sasakiweg) 94,…</sub> |
+| 150 | [Shuciel](https://github.com/Shuciel) <sub>&#64;Shuciel</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 151 | [tatatromp](https://github.com/tatatromp) <sub>&#64;tatatromp</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 152 | [Unknown-1208](https://github.com/Unknown-1208) <sub>&#64;Unknown-1208</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 153 | [vivinastrachan](https://github.com/vivinastrachan) <sub>&#64;vivinastrachan</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 154 | [Rachele Friesen](https://github.com/whl842667976) <sub>&#64;whl842667976</sub> | **0** | 0 | <sub>071 ,Ernser Haven ,Millerland ,…</sub> |
+| 155 | [MrOxygen](https://github.com/xXhanxy) <sub>&#64;xXhanxy</sub> | **0** | 0 | <sub>Aruba</sub> |
+| 156 | [Geert van Mil](https://github.com/yjaruba) <sub>&#64;yjaruba</sub> | **0** | 0 | <sub>Aruba</sub> |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -1127,7 +802,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./armenia.md">← 🇦🇲 Armenia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./australia.md">🇦🇺 Australia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

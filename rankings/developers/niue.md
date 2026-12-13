@@ -4,39 +4,40 @@
 
 # 🇳🇺 Niue
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><a href="../niue.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/niue.md">Top Contributors</a></sub>
+| <a href="../niue.md">⭐<br><sub>Repositories</sub><br><sub>🟡 10</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 15</sub> | <a href="../contributors/niue.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **15** | 08 Dec 2026 | <a href="../../data/developers/NU.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;143 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NU.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Muchiachio"><img src="https://avatars.githubusercontent.com/u/6647444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muchiachio"><b>Muchiachio</b></a><br><sub>&#64;Muchiachio</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">0</td>
 <td><sub>Niue</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/duckls"><img src="https://avatars.githubusercontent.com/u/17420479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duckls"><b>zhouyou xiang</b></a><br><sub>&#64;duckls</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">29</td>
 <td><sub>0487 ,Jewell Locks ,Ardistown ,Arkansas ,Niue</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/ggai3"><img src="https://avatars.githubusercontent.com/u/150024081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggai3"><b>Mark Caldwell</b></a><br><sub>&#64;ggai3</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">15</td>
@@ -140,7 +141,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./nigeria.md">← 🇳🇬 Nigeria</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./norfolk-island.md">🇳🇫 Norfolk Island →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

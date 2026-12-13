@@ -4,19 +4,20 @@
 
 # 🇬🇮 Gibraltar
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><a href="../gibraltar.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/gibraltar.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../gibraltar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gibraltar.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 64</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **64** | 25 Nov 2026 | <a href="../../data/contributors/GI.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>64</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>13 Dec 2025</b> to <b>13 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/miohtama"><img src="https://avatars.githubusercontent.com/u/49922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miohtama"><b>Mikko Ohtamaa</b></a><br><sub>&#64;miohtama · 574 followers</sub></td>
 <td align="right"><b>6,349</b></td>
 <td align="right">4,082</td>
@@ -33,7 +34,7 @@
 <td align="right">33</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/Industrial"><img src="https://avatars.githubusercontent.com/u/3317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Industrial"><b>Tom Wieland</b></a><br><sub>&#64;Industrial · 70 followers</sub></td>
 <td align="right"><b>4,341</b></td>
 <td align="right">2,914</td>
@@ -42,7 +43,7 @@
 <td align="right">670</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/sproates"><img src="https://avatars.githubusercontent.com/u/218187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sproates"><b>sproates</b></a><br><sub>&#64;sproates · 4 followers</sub></td>
 <td align="right"><b>2,060</b></td>
 <td align="right">942</td>
@@ -602,6 +603,57 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **2,224** | #1 |
+| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **965** | #3 |
+| 🥉 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **743** | #2 |
+| 4 | [Harry Northam](https://github.com/harrynortham) <sub>&#64;harrynortham</sub> | **453** | #4 |
+| 5 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **80** | #8 |
+| 6 | [Artem Soldatkin](https://github.com/ArtemSoldatkin) <sub>&#64;ArtemSoldatkin</sub> | **73** | #6 |
+| 7 | [ZedsArcade](https://github.com/ZedsArcade) <sub>&#64;ZedsArcade</sub> | **72** | #12 |
+| 8 | [Lluis Mora](https://github.com/llmora) <sub>&#64;llmora</sub> | **15** | #14 |
+| 9 | [Duane Licudi](https://github.com/dlicudi) <sub>&#64;dlicudi</sub> | **12** | #7 |
+| 10 | [Aaron Baw](https://github.com/vizcosity) <sub>&#64;vizcosity</sub> | **10** | #17 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **27** | #3 |
+| 🥈 | [Natalie Mclaren](https://github.com/nats12) <sub>&#64;nats12</sub> | **19** | #22 |
+| 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **7** | #1 |
+| 4 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **2** | #8 |
+| 5 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **1** | #2 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **670** | #2 |
+| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **115** | #3 |
+| 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **33** | #1 |
+| 4 | [Kieren](https://github.com/kierennicolas) <sub>&#64;kierennicolas</sub> | **13** | #20 |
+| 5 | [James Caruana](https://github.com/jcaruana09) <sub>&#64;jcaruana09</sub> | **11** | #25 |
+| 6 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **8** | #8 |
+| 7 | [Aaron Baw](https://github.com/vizcosity) <sub>&#64;vizcosity</sub> | **8** | #17 |
+| 8 | [Cesar Rosa Polanco](https://github.com/crpol) <sub>&#64;crpol</sub> | **5** | #9 |
+| 9 | [Marco Scholz](https://github.com/marcoscholz) <sub>&#64;marcoscholz</sub> | **5** | #33 |
+| 10 | [Simon](https://github.com/nutmix) <sub>&#64;nutmix</sub> | **4** | #34 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -614,7 +666,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./ghana.md">← 🇬🇭 Ghana</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./greece.md">🇬🇷 Greece →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

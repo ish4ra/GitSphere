@@ -4,39 +4,40 @@
 
 # 🇧🇹 Bhutan
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/bhutan.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/bhutan.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟡 765</sub></a> | <a href="./contributors/bhutan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 12 Dec 2026 | <a href="../data/BT.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;446 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BT.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/bhutanio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhutanio/anon.to"><b>bhutanio/anon.to</b></a><br><sub>Anonymous url redirector and shortener</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">38</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Joi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Joi/phd-dissertation"><b>Joi/phd-dissertation</b></a><br><sub>The Practice of Change - PhD Dissertation by Joichi Ito for Keio University Graduate School of Media and Governance</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">8</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/dorji-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorji-dev/next_app"><b>dorji-dev/next&#95;app</b></a><br><sub>Features that leverages server components, server actions and of course NextJs App router.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
@@ -724,6 +725,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by JavaScript (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 18 | ████████ | 53 | #7 <a href="https://github.com/devdgna/didcomm-mediator-artillery">devdgna/didcomm-mediator-artillery</a> |
+| TypeScript | 17 | ███████▌ | 88 | #3 <a href="https://github.com/dorji-dev/next_app">dorji-dev/next&#95;app</a> |
+| No language detected | 12 | █████▍ | 26 | #9 <a href="https://github.com/kashgurung/drukyul-themes">kashgurung/drukyul-themes</a> |
+| Python | 9 | ████ | 16 | #16 <a href="https://github.com/KarmaCST/dzoseg">KarmaCST/dzoseg</a> |
+| HTML | 8 | ███▌ | 10 | #37 <a href="https://github.com/jygcen05/jygcen05.github.io">jygcen05/jygcen05.github.io</a> |
+| Jupyter Notebook | 6 | ██▋ | 14 | #17 <a href="https://github.com/kinley2-glitch/face-detection">kinley2-glitch/face-detection</a> |
+| Dart | 5 | ██▎ | 14 | #6 <a href="https://github.com/cybertronbaka/loki">cybertronbaka/loki</a> |
+| PHP | 5 | ██▎ | 5 | #61 <a href="https://github.com/bikram1234/Human-Resource-Management-System-laravel-Filament">bikram1234/Human-Resource-Management-Sy…</a> |
+| C++ | 3 | █▍ | 6 | #23 <a href="https://github.com/buildyourownstuff/VeloxDB">buildyourownstuff/VeloxDB</a> |
+| Java | 3 | █▍ | 4 | #47 <a href="https://github.com/ThuktenSingye/User-Management">ThuktenSingye/User-Management</a> |
+| Blade | 2 | ▉ | 120 | #1 <a href="https://github.com/bhutanio/anon.to">bhutanio/anon.to</a> |
+| Ruby | 2 | ▉ | 9 | #14 <a href="https://github.com/lakikishorsubba/rails_api">lakikishorsubba/rails&#95;api</a> |
+| TeX | 1 | ▌ | 49 | #2 <a href="https://github.com/Joi/phd-dissertation">Joi/phd-dissertation</a> |
+| Shell | 1 | ▌ | 19 | #5 <a href="https://github.com/yesheytenzin/live-wallpaper">yesheytenzin/live-wallpaper</a> |
+| Rust | 1 | ▌ | 3 | #24 <a href="https://github.com/imthatgin/gmsv_neo4j">imthatgin/gmsv&#95;neo4j</a> |
+| C# | 1 | ▌ | 2 | #32 <a href="https://github.com/CoderKiLe/KMusiKPlayer-Cli">CoderKiLe/KMusiKPlayer-Cli</a> |
+| Svelte | 1 | ▌ | 2 | #39 <a href="https://github.com/Kzoeps/zummo-fe">Kzoeps/zummo-fe</a> |
+| Swift | 1 | ▌ | 2 | #45 <a href="https://github.com/sviceman/controll">sviceman/controll</a> |
+| Astro | 1 | ▌ | 1 | #65 <a href="https://github.com/ChimiGit/gmc-tourism">ChimiGit/gmc-tourism</a> |
+| Go | 1 | ▌ | 1 | #55 <a href="https://github.com/douglasswmcst/swe302_assignments">douglasswmcst/swe302&#95;assignments</a> |
+| ShaderLab | 1 | ▌ | 1 | #75 <a href="https://github.com/Floorspaces/FloorSpaces-Public">Floorspaces/FloorSpaces-Public</a> |
+| Solidity | 1 | ▌ | 1 | #83 <a href="https://github.com/kuenzang24/Rental">kuenzang24/Rental</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Asia:</b> 🇦🇫 <a href="./afghanistan.md">Afghanistan</a> · 🇧🇩 <a href="./bangladesh.md">Bangladesh</a> · 🇮🇳 <a href="./india.md">India</a> · 🇮🇷 <a href="./iran.md">Iran</a> · 🇲🇻 <a href="./maldives.md">Maldives</a> · 🇳🇵 <a href="./nepal.md">Nepal</a> · 🇵🇰 <a href="./pakistan.md">Pakistan</a> · 🇱🇰 <a href="./sri-lanka.md">Sri Lanka</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./bermuda.md">← 🇧🇲 Bermuda</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./bolivia.md">🇧🇴 Bolivia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

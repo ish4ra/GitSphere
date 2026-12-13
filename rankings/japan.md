@@ -4,39 +4,40 @@
 
 # 🇯🇵 Japan
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/japan.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/japan.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/japan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 167</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 12 Dec 2026 | <a href="../data/JP.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.2M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JP.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/TapXWorld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TapXWorld/ChinaTextbook"><b>TapXWorld/ChinaTextbook</b></a><br><sub>所有小初高、大学PDF教材。</sub></td>
 <td align="right"><b>85,752</b></td>
 <td align="right">19,511</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/wasabeef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasabeef/awesome-android-ui"><b>wasabeef/awesome-android-ui</b></a><br><sub>A curated list of awesome Android UI/UX libraries</sub></td>
 <td align="right"><b>58,926</b></td>
 <td align="right">10,233</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/DayuanJiang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DayuanJiang/next-ai-draw-io"><b>DayuanJiang/next-ai-draw-io</b></a><br><sub>Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor,…</sub></td>
 <td align="right"><b>37,513</b></td>
 <td align="right">3,866</td>
@@ -724,6 +725,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by TypeScript (13 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 13 | ████████ | 179k | #3 <a href="https://github.com/DayuanJiang/next-ai-draw-io">DayuanJiang/next-ai-draw-io</a> |
+| Python | 12 | ███████▍ | 137k | #4 <a href="https://github.com/AtsushiSakai/PythonRobotics">AtsushiSakai/PythonRobotics</a> |
+| Rust | 9 | █████▌ | 115k | #11 <a href="https://github.com/bee-san/Ciphey">bee-san/Ciphey</a> |
+| Java | 7 | ████▎ | 69k | #12 <a href="https://github.com/brettwooldridge/HikariCP">brettwooldridge/HikariCP</a> |
+| JavaScript | 7 | ████▎ | 52k | #22 <a href="https://github.com/openstf/stf">openstf/stf</a> |
+| C# | 7 | ████▎ | 52k | #35 <a href="https://github.com/Cysharp/UniTask">Cysharp/UniTask</a> |
+| No language detected | 6 | ███▊ | 183k | #1 <a href="https://github.com/TapXWorld/ChinaTextbook">TapXWorld/ChinaTextbook</a> |
+| C | 6 | ███▊ | 60k | #23 <a href="https://github.com/SoftEtherVPN/SoftEtherVPN">SoftEtherVPN/SoftEtherVPN</a> |
+| Go | 4 | ██▌ | 40k | #24 <a href="https://github.com/hajimehoshi/ebiten">hajimehoshi/ebiten</a> |
+| Swift | 4 | ██▌ | 32k | #48 <a href="https://github.com/Clipy/Clipy">Clipy/Clipy</a> |
+| Jupyter Notebook | 3 | █▉ | 49k | #9 <a href="https://github.com/dennybritz/reinforcement-learning">dennybritz/reinforcement-learning</a> |
+| Lua | 3 | █▉ | 45k | #7 <a href="https://github.com/nagadomi/waifu2x">nagadomi/waifu2x</a> |
+| Kotlin | 3 | █▉ | 27k | #34 <a href="https://github.com/wasabeef/recyclerview-animators">wasabeef/recyclerview-animators</a> |
+| Vim Script | 3 | █▉ | 19k | #72 <a href="https://github.com/itchyny/lightline.vim">itchyny/lightline.vim</a> |
+| Ruby | 2 | █▎ | 39k | #8 <a href="https://github.com/ruby/ruby">ruby/ruby</a> |
+| PHP | 2 | █▎ | 37k | #5 <a href="https://github.com/blueimp/jQuery-File-Upload">blueimp/jQuery-File-Upload</a> |
+| Makefile | 2 | █▎ | 15k | #54 <a href="https://github.com/foostan/crkbd">foostan/crkbd</a> |
+| Vue | 2 | █▎ | 14k | #58 <a href="https://github.com/MoeKoeMusic/MoeKoeMusic">MoeKoeMusic/MoeKoeMusic</a> |
+| PostScript | 1 | ▋ | 22k | #10 <a href="https://github.com/kenjihiranabe/The-Art-of-Linear-Algebra">kenjihiranabe/The-Art-of-Linear-Algebra</a> |
+| CSS | 1 | ▋ | 13k | #27 <a href="https://github.com/XiaomingX/ai-money-maker-handbook">XiaomingX/ai-money-maker-handbook</a> |
+| Objective-C | 1 | ▋ | 9.6k | #42 <a href="https://github.com/kevinzhow/PNChart">kevinzhow/PNChart</a> |
+| Shell | 1 | ▋ | 7.3k | #62 <a href="https://github.com/marcan/takeover.sh">marcan/takeover.sh</a> |
+| C++ | 1 | ▋ | 6.8k | #74 <a href="https://github.com/Tatsu-syo/noMeiryoUI">Tatsu-syo/noMeiryoUI</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Asia:</b> 🇨🇳 <a href="./china.md">China</a> · 🇭🇰 <a href="./hong-kong.md">Hong Kong</a> · 🇲🇴 <a href="./macao.md">Macao</a> · 🇲🇳 <a href="./mongolia.md">Mongolia</a> · 🇰🇵 <a href="./north-korea.md">North Korea</a> · 🇰🇷 <a href="./south-korea.md">South Korea</a> · 🇹🇼 <a href="./taiwan.md">Taiwan</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./jamaica.md">← 🇯🇲 Jamaica</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./jersey.md">🇯🇪 Jersey →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

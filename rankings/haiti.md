@@ -4,39 +4,40 @@
 
 # 🇭🇹 Haiti
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/haiti.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/haiti.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/haiti.md">👥<br><sub>Developers</sub><br><sub>🟡 737</sub></a> | <a href="./contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/HT.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HT.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/drgullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drgullin/icheck"><b>drgullin/icheck</b></a><br><sub>Highly customizable checkboxes and radio buttons (jQuery &amp; Zepto)</sub></td>
 <td align="right"><b>7,272</b></td>
 <td align="right">1,570</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/chengsokdara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chengsokdara/use-whisper"><b>chengsokdara/use-whisper</b></a><br><sub>React hook for OpenAI Whisper with speech recorder, real-time transcription, and silence removal built-in</sub></td>
 <td align="right"><b>784</b></td>
 <td align="right">139</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/creaturefeaturelarry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creaturefeaturelarry/casualties-together"><b>creaturefeaturelarry/casualties-together</b></a><br><sub>Online Multiplayer Co-op mod for game &quot;Casualties: Unknown&quot;</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">47</td>
@@ -724,6 +725,34 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>18 languages</b> — led by No language detected (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 16 | ████████ | 49 | #8 <a href="https://github.com/jecode93/rails-learning-roadmap">jecode93/rails-learning-roadmap</a> |
+| TypeScript | 13 | ██████▌ | 810 | #2 <a href="https://github.com/chengsokdara/use-whisper">chengsokdara/use-whisper</a> |
+| Python | 13 | ██████▌ | 158 | #4 <a href="https://github.com/perjayro/Facebook_brute">perjayro/Facebook&#95;brute</a> |
+| JavaScript | 13 | ██████▌ | 65 | #7 <a href="https://github.com/jsbeaudry/react-native-card-ui">jsbeaudry/react-native-card-ui</a> |
+| CSS | 8 | ████ | 7.3k | #1 <a href="https://github.com/drgullin/icheck">drgullin/icheck</a> |
+| Java | 7 | ███▌ | 13 | #19 <a href="https://github.com/IsantePlus/openmrs-module-isanteplus-old">IsantePlus/openmrs-module-isanteplus-old</a> |
+| Jupyter Notebook | 6 | ███ | 11 | #34 <a href="https://github.com/MarvelAmazon/couresa-ibm-capstone-project">MarvelAmazon/couresa-ibm-capstone-proje…</a> |
+| C++ | 4 | ██ | 10 | #23 <a href="https://github.com/brucy34/Petite-Caisse">brucy34/Petite-Caisse</a> |
+| PHP | 4 | ██ | 10 | #32 <a href="https://github.com/DevBeneymar/gestion_tache_premium_standard">DevBeneymar/gestion&#95;tache&#95;premium&#95;stand…</a> |
+| HTML | 4 | ██ | 6 | #49 <a href="https://github.com/dowpm/upcoming-movies-tracker">dowpm/upcoming-movies-tracker</a> |
+| C# | 2 | █ | 574 | #3 <a href="https://github.com/creaturefeaturelarry/casualties-together">creaturefeaturelarry/casualties-together</a> |
+| C | 2 | █ | 77 | #5 <a href="https://github.com/uael/sv">uael/sv</a> |
+| Ruby | 2 | █ | 8 | #17 <a href="https://github.com/certilremy/moncash_ruby">certilremy/moncash&#95;ruby</a> |
+| Kotlin | 2 | █ | 2 | #83 <a href="https://github.com/beaucicotduchelinfresnel/Syntecxhub_Encrypted-Android-Chat">beaucicotduchelinfresnel/Syntecxhub&#95;Enc…</a> |
+| Eagle | 1 | ▌ | 36 | #6 <a href="https://github.com/gpoteau/CommLinkUSB">gpoteau/CommLinkUSB</a> |
+| Rust | 1 | ▌ | 8 | #15 <a href="https://github.com/KodekoStudios/trackerx">KodekoStudios/trackerx</a> |
+| Shell | 1 | ▌ | 2 | #58 <a href="https://github.com/ledidi04/Sogo-Dovecot-Postfix-install">ledidi04/Sogo-Dovecot-Postfix-install</a> |
+| SCSS | 1 | ▌ | 1 | #81 <a href="https://github.com/baddest-dev/sidebar">baddest-dev/sidebar</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +765,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./guyana.md">← 🇬🇾 Guyana</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./heard-mcdonald-islands.md">🇭🇲 Heard &amp; McDonald Islands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

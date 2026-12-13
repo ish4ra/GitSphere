@@ -4,39 +4,40 @@
 
 # 🇾🇪 Yemen
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/yemen.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/yemen.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/yemen.md">👥<br><sub>Developers</sub><br><sub>🟡 616</sub></a> | <a href="./contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 115</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/YE.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/YE.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/AhmedSaadi0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedSaadi0/NibrasShell"><b>AhmedSaadi0/NibrasShell</b></a><br><sub>AI‑integrated shell.</sub></td>
 <td align="right"><b>786</b></td>
 <td align="right">43</td>
 <td>QML</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/aymanalhattami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aymanalhattami/filament-page-with-sidebar"><b>aymanalhattami/filament-page-with-sidebar</b></a><br><sub>Organize pages in the sidebar in order to make navigation between pages more comfortable.</sub></td>
 <td align="right"><b>273</b></td>
 <td align="right">33</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/malzariey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malzariey/filament-daterangepicker-filter"><b>malzariey/filament-daterangepicker-filter</b></a></td>
 <td align="right"><b>177</b></td>
 <td align="right">86</td>
@@ -724,6 +725,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by PHP (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| PHP | 17 | ████████ | 980 | #2 <a href="https://github.com/aymanalhattami/filament-page-with-sidebar">aymanalhattami/filament-page-with-sideb…</a> |
+| Python | 17 | ████████ | 543 | #11 <a href="https://github.com/YemenOpenSource/Yemen-info">YemenOpenSource/Yemen-info</a> |
+| TypeScript | 9 | ████▎ | 137 | #24 <a href="https://github.com/HamzaAmir97/saas_ai_website_builder">HamzaAmir97/saas&#95;ai&#95;website&#95;builder</a> |
+| JavaScript | 8 | ███▊ | 323 | #3 <a href="https://github.com/malzariey/filament-daterangepicker-filter">malzariey/filament-daterangepicker-filt…</a> |
+| No language detected | 7 | ███▎ | 230 | #7 <a href="https://github.com/O2sa/CCNA-Labs">O2sa/CCNA-Labs</a> |
+| Dart | 7 | ███▎ | 159 | #20 <a href="https://github.com/moatasem-alhilali/qurani-master">moatasem-alhilali/qurani-master</a> |
+| C# | 5 | ██▍ | 166 | #6 <a href="https://github.com/hishamco/My.Extensions.Localization.Json">hishamco/My.Extensions.Localization.Json</a> |
+| CSS | 4 | █▉ | 71 | #30 <a href="https://github.com/Al-shwaib/OSENT-Search">Al-shwaib/OSENT-Search</a> |
+| Kotlin | 3 | █▍ | 193 | #8 <a href="https://github.com/arduia/ProExpense">arduia/ProExpense</a> |
+| C++ | 3 | █▍ | 60 | #31 <a href="https://github.com/tareq-alomari/ArabicCompiler">tareq-alomari/ArabicCompiler</a> |
+| HTML | 3 | █▍ | 40 | #37 <a href="https://github.com/TareqAlKushari/Flutter-Doctor-Appointment-App">TareqAlKushari/Flutter-Doctor-Appointme…</a> |
+| Java | 3 | █▍ | 27 | #61 <a href="https://github.com/suaad997/suaad997-DataStructure_Labs_CYN_G2_M">suaad997/suaad997-DataStructure&#95;Labs&#95;CY…</a> |
+| Vue | 2 | █ | 151 | #5 <a href="https://github.com/hetari/portfolio">hetari/portfolio</a> |
+| Lua | 2 | █ | 55 | #21 <a href="https://github.com/AhmedSaadi0/MyAwesomeConfig">AhmedSaadi0/MyAwesomeConfig</a> |
+| Shell | 2 | █ | 51 | #26 <a href="https://github.com/hnjm/WhatsApp-Noob-Hackers-Help">hnjm/WhatsApp-Noob-Hackers-Help</a> |
+| QML | 1 | ▌ | 786 | #1 <a href="https://github.com/AhmedSaadi0/NibrasShell">AhmedSaadi0/NibrasShell</a> |
+| Cuda | 1 | ▌ | 23 | #36 <a href="https://github.com/w3ntao/pbrt-minus">w3ntao/pbrt-minus</a> |
+| RouterOS Script | 1 | ▌ | 22 | #38 <a href="https://github.com/osamahfarhan/mikrotik">osamahfarhan/mikrotik</a> |
+| Objective-C | 1 | ▌ | 14 | #56 <a href="https://github.com/disini/sample-code">disini/sample-code</a> |
+| PowerShell | 1 | ▌ | 14 | #58 <a href="https://github.com/ramiKahmed/Cloud-Penetration-Testing-and-Red-Teaming">ramiKahmed/Cloud-Penetration-Testing-an…</a> |
+| Ring | 1 | ▌ | 9 | #72 <a href="https://github.com/MajdiSobain/WinStartupManager">MajdiSobain/WinStartupManager</a> |
+| Blade | 1 | ▌ | 7 | #80 <a href="https://github.com/yassinds22/ecommerce-perfumes">yassinds22/ecommerce-perfumes</a> |
+| Go | 1 | ▌ | 7 | #87 <a href="https://github.com/taihen/dns-benchmark">taihen/dns-benchmark</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇰🇼 <a href="./kuwait.md">Kuwait</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./western-sahara.md">← 🇪🇭 Western Sahara</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./zambia.md">🇿🇲 Zambia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

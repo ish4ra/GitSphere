@@ -4,19 +4,20 @@
 
 # 🇯🇲 Jamaica
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../jamaica.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/jamaica.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟡 538</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 126</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **126** | 26 Nov 2026 | <a href="../../data/contributors/JM.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JM.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>29 Nov 2025</b> to <b>29 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/erskingardner"><img src="https://avatars.githubusercontent.com/u/202880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erskingardner"><b>JeffG</b></a><br><sub>&#64;erskingardner · 290 followers</sub></td>
 <td align="right"><b>13,259</b></td>
 <td align="right">5,655</td>
@@ -33,7 +34,7 @@
 <td align="right">3,547</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/olusiekwin"><img src="https://avatars.githubusercontent.com/u/85841088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olusiekwin"><b>Gramm</b></a><br><sub>&#64;olusiekwin · 108 followers</sub></td>
 <td align="right"><b>6,500</b></td>
 <td align="right">6,493</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Frulko"><img src="https://avatars.githubusercontent.com/u/1645157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frulko"><b>Guillaume Dumoulin</b></a><br><sub>&#64;Frulko · 175 followers</sub></td>
 <td align="right"><b>5,008</b></td>
 <td align="right">4,982</td>
@@ -923,242 +924,100 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/marcamillion"><img src="https://avatars.githubusercontent.com/u/137772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcamillion"><b>Marc Gayle</b></a><br><sub>&#64;marcamillion · 36 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/yerodin"><img src="https://avatars.githubusercontent.com/u/9205071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yerodin"><b>Yerodin</b></a><br><sub>&#64;yerodin · 14 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/heyjordn"><img src="https://avatars.githubusercontent.com/u/4820517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heyjordn"><b>Jordan Jones</b></a><br><sub>&#64;heyjordn · 82 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/Dadadon"><img src="https://avatars.githubusercontent.com/u/30298520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dadadon"><b>Davian Beroni</b></a><br><sub>&#64;Dadadon · 18 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/andrepiper"><img src="https://avatars.githubusercontent.com/u/3706993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrepiper"><b>Andre Piper</b></a><br><sub>&#64;andrepiper · 14 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/klasikcorp30"><img src="https://avatars.githubusercontent.com/u/32335856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klasikcorp30"><b>Raniel Brown</b></a><br><sub>&#64;klasikcorp30 · 11 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/RaheemWilson"><img src="https://avatars.githubusercontent.com/u/71507875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaheemWilson"><b>Raheem Wilson</b></a><br><sub>&#64;RaheemWilson · 9 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/TheHazeEffect"><img src="https://avatars.githubusercontent.com/u/33005486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheHazeEffect"><b>Troy Anderson</b></a><br><sub>&#64;TheHazeEffect · 22 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/shaecodes"><img src="https://avatars.githubusercontent.com/u/114318452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaecodes"><b>Roshae</b></a><br><sub>&#64;shaecodes · 4 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/Rift3000"><img src="https://avatars.githubusercontent.com/u/29235971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rift3000"><b>Jason Williams</b></a><br><sub>&#64;Rift3000 · 9 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/the-catalystmc"><img src="https://avatars.githubusercontent.com/u/72412404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-catalystmc"><b>Rhyine Stewart</b></a><br><sub>&#64;the-catalystmc · 56 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/htkcodes"><img src="https://avatars.githubusercontent.com/u/26159611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/htkcodes"><b>BL/VCK</b></a><br><sub>&#64;htkcodes · 28 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/JordanMicahBennett"><img src="https://avatars.githubusercontent.com/u/3666405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JordanMicahBennett"><b>Cosmos Bennett</b></a><br><sub>&#64;JordanMicahBennett · 93 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/tahj-scott"><img src="https://avatars.githubusercontent.com/u/32252145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tahj-scott"><b>Tahj Scott</b></a><br><sub>&#64;tahj-scott · 14 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/lewiking"><img src="https://avatars.githubusercontent.com/u/9387134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lewiking"><b>Lewiking</b></a><br><sub>&#64;lewiking · 13 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/Aaliyah-Reid"><img src="https://avatars.githubusercontent.com/u/122208440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aaliyah-Reid"><b>Aaliyah Reid</b></a><br><sub>&#64;Aaliyah-Reid · 2 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/landocodes"><img src="https://avatars.githubusercontent.com/u/55598819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/landocodes"><b>Orlando Blagrove</b></a><br><sub>&#64;landocodes · 1 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/DangaRanga"><img src="https://avatars.githubusercontent.com/u/55003601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DangaRanga"><b>Jason Gayle</b></a><br><sub>&#64;DangaRanga · 40 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/kareypowell"><img src="https://avatars.githubusercontent.com/u/1640789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kareypowell"><b>Karey H. Powell</b></a><br><sub>&#64;kareypowell · 31 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/OrandiH"><img src="https://avatars.githubusercontent.com/u/12148595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OrandiH"><b>Orandi Harris</b></a><br><sub>&#64;OrandiH · 24 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">121</td>
-<td><a href="https://github.com/enahsor"><img src="https://avatars.githubusercontent.com/u/35748031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enahsor"><b>Dowen Robinson</b></a><br><sub>&#64;enahsor · 12 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">122</td>
-<td><a href="https://github.com/sgtcadet"><img src="https://avatars.githubusercontent.com/u/11513958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgtcadet"><b>sgtcadet</b></a><br><sub>&#64;sgtcadet · 9 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/CLOUGH"><img src="https://avatars.githubusercontent.com/u/1144415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CLOUGH"><b>Warren Clough</b></a><br><sub>&#64;CLOUGH · 5 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/moyanich"><img src="https://avatars.githubusercontent.com/u/11672418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moyanich"><b>Amoy N.</b></a><br><sub>&#64;moyanich · 5 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/forxnives"><img src="https://avatars.githubusercontent.com/u/53276787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/forxnives"><b>Marc Robotham</b></a><br><sub>&#64;forxnives · 2 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/lemargray"><img src="https://avatars.githubusercontent.com/u/5560298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemargray"><b>Lemar Gray</b></a><br><sub>&#64;lemargray · 1 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–126
+
+<details>
+<summary><b>Ranks 101–126</b></summary>
+
+| # | Developer | Contributions | Commits | PRs | Reviews | Issues |
+| --: | :-- | --: | --: | --: | --: | --: |
+| 101 | [Marc Gayle](https://github.com/marcamillion) <sub>&#64;marcamillion</sub> | **4** | 0 | 1 | 0 | 2 |
+| 102 | [Yerodin](https://github.com/yerodin) <sub>&#64;yerodin</sub> | **4** | 0 | 2 | 0 | 0 |
+| 103 | [Jordan Jones](https://github.com/heyjordn) <sub>&#64;heyjordn</sub> | **3** | 2 | 0 | 0 | 0 |
+| 104 | [Davian Beroni](https://github.com/Dadadon) <sub>&#64;Dadadon</sub> | **3** | 2 | 0 | 0 | 0 |
+| 105 | [Andre Piper](https://github.com/andrepiper) <sub>&#64;andrepiper</sub> | **3** | 2 | 0 | 0 | 0 |
+| 106 | [Raniel Brown](https://github.com/klasikcorp30) <sub>&#64;klasikcorp30</sub> | **3** | 2 | 0 | 0 | 0 |
+| 107 | [Raheem Wilson](https://github.com/RaheemWilson) <sub>&#64;RaheemWilson</sub> | **3** | 2 | 0 | 0 | 0 |
+| 108 | [Troy Anderson](https://github.com/TheHazeEffect) <sub>&#64;TheHazeEffect</sub> | **3** | 1 | 0 | 0 | 0 |
+| 109 | [Roshae](https://github.com/shaecodes) <sub>&#64;shaecodes</sub> | **3** | 1 | 0 | 0 | 0 |
+| 110 | [Jason Williams](https://github.com/Rift3000) <sub>&#64;Rift3000</sub> | **2** | 2 | 0 | 0 | 0 |
+| 111 | [Rhyine Stewart](https://github.com/the-catalystmc) <sub>&#64;the-catalystmc</sub> | **2** | 1 | 0 | 0 | 0 |
+| 112 | [BL/VCK](https://github.com/htkcodes) <sub>&#64;htkcodes</sub> | **2** | 0 | 0 | 0 | 1 |
+| 113 | [Cosmos Bennett](https://github.com/JordanMicahBennett) <sub>&#64;JordanMicahBennett</sub> | **1** | 1 | 0 | 0 | 0 |
+| 114 | [Tahj Scott](https://github.com/tahj-scott) <sub>&#64;tahj-scott</sub> | **1** | 1 | 0 | 0 | 0 |
+| 115 | [Lewiking](https://github.com/lewiking) <sub>&#64;lewiking</sub> | **1** | 1 | 0 | 0 | 0 |
+| 116 | [Aaliyah Reid](https://github.com/Aaliyah-Reid) <sub>&#64;Aaliyah-Reid</sub> | **1** | 1 | 0 | 0 | 0 |
+| 117 | [Orlando Blagrove](https://github.com/landocodes) <sub>&#64;landocodes</sub> | **1** | 1 | 0 | 0 | 0 |
+| 118 | [Jason Gayle](https://github.com/DangaRanga) <sub>&#64;DangaRanga</sub> | **1** | 0 | 1 | 0 | 0 |
+| 119 | [Karey H. Powell](https://github.com/kareypowell) <sub>&#64;kareypowell</sub> | **1** | 0 | 0 | 0 | 0 |
+| 120 | [Orandi Harris](https://github.com/OrandiH) <sub>&#64;OrandiH</sub> | **1** | 0 | 0 | 0 | 0 |
+| 121 | [Dowen Robinson](https://github.com/enahsor) <sub>&#64;enahsor</sub> | **1** | 0 | 0 | 0 | 0 |
+| 122 | [sgtcadet](https://github.com/sgtcadet) <sub>&#64;sgtcadet</sub> | **1** | 0 | 0 | 0 | 0 |
+| 123 | [Warren Clough](https://github.com/CLOUGH) <sub>&#64;CLOUGH</sub> | **1** | 0 | 0 | 0 | 0 |
+| 124 | [Amoy N.](https://github.com/moyanich) <sub>&#64;moyanich</sub> | **1** | 0 | 0 | 0 | 1 |
+| 125 | [Marc Robotham](https://github.com/forxnives) <sub>&#64;forxnives</sub> | **1** | 0 | 0 | 0 | 0 |
+| 126 | [Lemar Gray](https://github.com/lemargray) <sub>&#64;lemargray</sub> | **1** | 0 | 0 | 0 | 0 |
+
+</details>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **2,624** | #1 |
+| 🥈 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **343** | #4 |
+| 🥉 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **284** | #6 |
+| 4 | [JonCooperWorks](https://github.com/JonCooperWorks) <sub>&#64;JonCooperWorks</sub> | **122** | #7 |
+| 5 | [Romario Fitzgerald](https://github.com/SirFitz) <sub>&#64;SirFitz</sub> | **115** | #8 |
+| 6 | [Daryn Brown](https://github.com/daryn-brown) <sub>&#64;daryn-brown</sub> | **92** | #10 |
+| 7 | [Yannick Lyn Fatt](https://github.com/ylynfatt) <sub>&#64;ylynfatt</sub> | **72** | #17 |
+| 8 | [Stefano Cudini](https://github.com/stefanocudini) <sub>&#64;stefanocudini</sub> | **70** | #20 |
+| 9 | [Trevoir Williams](https://github.com/trevoirwilliams) <sub>&#64;trevoirwilliams</sub> | **69** | #13 |
+| 10 | [Marc R. Hoffmann](https://github.com/marchof) <sub>&#64;marchof</sub> | **54** | #5 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **1,414** | #1 |
+| 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **155** | #6 |
+| 🥉 | [Marc R. Hoffmann](https://github.com/marchof) <sub>&#64;marchof</sub> | **106** | #5 |
+| 4 | [Stefano Cudini](https://github.com/stefanocudini) <sub>&#64;stefanocudini</sub> | **62** | #20 |
+| 5 | [Roujel Williams](https://github.com/SIsilicon) <sub>&#64;SIsilicon</sub> | **7** | #45 |
+| 6 | [chant(ψαλμός)](https://github.com/theonlychant) <sub>&#64;theonlychant</sub> | **5** | #11 |
+| 7 | [Michael Mior](https://github.com/michaelmior) <sub>&#64;michaelmior</sub> | **4** | #19 |
+| 8 | [Adrian Thompson](https://github.com/emperorjm) <sub>&#64;emperorjm</sub> | **3** | #41 |
+| 9 | [Jamel Noel Reid](https://github.com/MrJnrman) <sub>&#64;MrJnrman</sub> | **3** | #56 |
+| 10 | [Jason Clarke](https://github.com/devJasonClarke) <sub>&#64;devJasonClarke</sub> | **3** | #60 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,547** | #1 |
+| 🥈 | [Keneil Samms](https://github.com/keneil2) <sub>&#64;keneil2</sub> | **164** | #25 |
+| 🥉 | [Vantol Bennett](https://github.com/titan-65) <sub>&#64;titan-65</sub> | **46** | #9 |
+| 4 | [Stefano Cudini](https://github.com/stefanocudini) <sub>&#64;stefanocudini</sub> | **42** | #20 |
+| 5 | [Yannick Lyn Fatt](https://github.com/ylynfatt) <sub>&#64;ylynfatt</sub> | **25** | #17 |
+| 6 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **24** | #6 |
+| 7 | [Michael Mior](https://github.com/michaelmior) <sub>&#64;michaelmior</sub> | **20** | #19 |
+| 8 | [Marc R. Hoffmann](https://github.com/marchof) <sub>&#64;marchof</sub> | **13** | #5 |
+| 9 | [Steve Anderson / Steve Ronuken](https://github.com/fuzzysteve) <sub>&#64;fuzzysteve</sub> | **9** | #12 |
+| 10 | [chant(ψαλμός)](https://github.com/theonlychant) <sub>&#64;theonlychant</sub> | **6** | #11 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -1172,7 +1031,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./italy.md">← 🇮🇹 Italy</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./japan.md">🇯🇵 Japan →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,40 @@
 
 # 🇧🇯 Benin
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/benin.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/benin.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 270</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 46</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/BJ.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;14k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BJ.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterEbookApp"><b>JideGuru/FlutterEbookApp</b></a><br><sub>A simple Flutter app to Read and Download eBooks.</sub></td>
 <td align="right"><b>3,332</b></td>
 <td align="right">917</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterSocialAppUIKit"><b>JideGuru/FlutterSocialAppUIKit</b></a><br><sub>Flutter representation of a Social App Concept.</sub></td>
 <td align="right"><b>1,977</b></td>
 <td align="right">501</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterFoodybite"><b>JideGuru/FlutterFoodybite</b></a><br><sub>Flutter representation of a Restaurant app UI.</sub></td>
 <td align="right"><b>1,716</b></td>
 <td align="right">475</td>
@@ -724,6 +725,33 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>17 languages</b> — led by Dart (34 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Dart | 34 | ████████ | 11k | #1 <a href="https://github.com/JideGuru/FlutterEbookApp">JideGuru/FlutterEbookApp</a> |
+| TypeScript | 15 | ███▌ | 1.5k | #5 <a href="https://github.com/onesine/react-tailwindcss-datepicker">onesine/react-tailwindcss-datepicker</a> |
+| Python | 14 | ███▎ | 128 | #23 <a href="https://github.com/5uru/Discute">5uru/Discute</a> |
+| JavaScript | 7 | █▋ | 210 | #13 <a href="https://github.com/kamhix/todoist-linux">kamhix/todoist-linux</a> |
+| HTML | 6 | █▍ | 82 | #29 <a href="https://github.com/AnalyticAce/myresumo">AnalyticAce/myresumo</a> |
+| PHP | 5 | █▏ | 97 | #25 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
+| No language detected | 5 | █▏ | 20 | #48 <a href="https://github.com/Souraka229/-founders-kit-fr">Souraka229/-founders-kit-fr</a> |
+| Java | 3 | ▊ | 163 | #18 <a href="https://github.com/JideGuru/epub_viewer">JideGuru/epub&#95;viewer</a> |
+| Jupyter Notebook | 2 | ▌ | 98 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
+| C | 2 | ▌ | 11 | #47 <a href="https://github.com/orace-github/ebpf-coupled-congestion-controler">orace-github/ebpf-coupled-congestion-co…</a> |
+| QML | 1 | ▎ | 412 | #8 <a href="https://github.com/brexis/qml-bootstrap">brexis/qml-bootstrap</a> |
+| Vue | 1 | ▎ | 85 | #24 <a href="https://github.com/lbgm/vue-pro-calendar">lbgm/vue-pro-calendar</a> |
+| Svelte | 1 | ▎ | 75 | #27 <a href="https://github.com/nazifbara/repos-timeline">nazifbara/repos-timeline</a> |
+| Rust | 1 | ▎ | 5 | #55 <a href="https://github.com/AresGn/Breathly">AresGn/Breathly</a> |
+| MATLAB | 1 | ▎ | 4 | #63 <a href="https://github.com/osiastossou/finite_volume_project">osiastossou/finite&#95;volume&#95;project</a> |
+| Shell | 1 | ▎ | 3 | #66 <a href="https://github.com/Hop-Syder/Dexty-agent-skills-2026">Hop-Syder/Dexty-agent-skills-2026</a> |
+| Blade | 1 | ▎ | 2 | #91 <a href="https://github.com/GangloUlrich/dematerialisation-appels-d-offres">GangloUlrich/dematerialisation-appels-d…</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +764,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./belize.md">← 🇧🇿 Belize</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./bermuda.md">🇧🇲 Bermuda →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

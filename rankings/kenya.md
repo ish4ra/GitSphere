@@ -4,39 +4,40 @@
 
 # 🇰🇪 Kenya
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/kenya.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/kenya.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/KE.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;71k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KE.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/maxwellito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxwellito/vivus"><b>maxwellito/vivus</b></a><br><sub>JavaScript library to make drawing animation on SVG</sub></td>
 <td align="right"><b>15,507</b></td>
 <td align="right">1,127</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/dan1471.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dan1471/FREE-openai-api-keys"><b>dan1471/FREE-openai-api-keys</b></a><br><sub>collection for free openai keys to use in your projects</sub></td>
 <td align="right"><b>5,965</b></td>
 <td align="right">604</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX"><b>Dark-Xploit/CypherX</b></a><br><sub>𝙏𝙃𝙀 𝙊𝙁𝙁𝙄𝘾𝙄𝘼𝙇 𝘾𝙔𝙋𝙃𝙀𝙍 𝙓 𝙍𝙀𝙋𝙊𝙎𝙄𝙏𝙊𝙍𝙔.</sub></td>
 <td align="right"><b>2,981</b></td>
 <td align="right">7,842</td>
@@ -724,6 +725,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by JavaScript (14 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 14 | ████████ | 21k | #1 <a href="https://github.com/maxwellito/vivus">maxwellito/vivus</a> |
+| TypeScript | 13 | ███████▍ | 6.9k | #4 <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition">st3v3nmw/obsidian-spaced-repetition</a> |
+| Python | 12 | ██████▉ | 6.2k | #10 <a href="https://github.com/ranjian0/building_tools">ranjian0/building&#95;tools</a> |
+| No language detected | 11 | ██████▎ | 12k | #2 <a href="https://github.com/dan1471/FREE-openai-api-keys">dan1471/FREE-openai-api-keys</a> |
+| Kotlin | 10 | █████▊ | 3.3k | #18 <a href="https://github.com/VictorKabata/Notflix">VictorKabata/Notflix</a> |
+| PHP | 6 | ███▍ | 3.3k | #7 <a href="https://github.com/JohnTroony/php-webshells">JohnTroony/php-webshells</a> |
+| Rust | 6 | ███▍ | 2.0k | #26 <a href="https://github.com/etemesi254/zune-image">etemesi254/zune-image</a> |
+| C# | 4 | ██▎ | 928 | #64 <a href="https://github.com/MeshackMusundi/SignalChat">MeshackMusundi/SignalChat</a> |
+| Dart | 3 | █▊ | 1.1k | #21 <a href="https://github.com/jama5262/jiffy">jama5262/jiffy</a> |
+| C++ | 3 | █▊ | 738 | #57 <a href="https://github.com/fbiego/ESP32_BLE_OTA_Arduino">fbiego/ESP32&#95;BLE&#95;OTA&#95;Arduino</a> |
+| Shell | 2 | █▏ | 1.9k | #9 <a href="https://github.com/Benexl/yt-x">Benexl/yt-x</a> |
+| HTML | 2 | █▏ | 473 | #62 <a href="https://github.com/peter-kimanzi/food-ecommerce">peter-kimanzi/food-ecommerce</a> |
+| CSS | 2 | █▏ | 417 | #80 <a href="https://github.com/Rogendo/Mental-health-Chatbot">Rogendo/Mental-health-Chatbot</a> |
+| Ruby | 2 | █▏ | 383 | #87 <a href="https://github.com/akabiru/faker-bot">akabiru/faker-bot</a> |
+| Dockerfile | 1 | ▋ | 3.0k | #3 <a href="https://github.com/Dark-Xploit/CypherX">Dark-Xploit/CypherX</a> |
+| Jupyter Notebook | 1 | ▋ | 2.5k | #5 <a href="https://github.com/larymak/Python-project-Scripts">larymak/Python-project-Scripts</a> |
+| Assembly | 1 | ▋ | 1.2k | #11 <a href="https://github.com/alvin-tosh/Malware-Exhibit">alvin-tosh/Malware-Exhibit</a> |
+| PowerShell | 1 | ▋ | 788 | #15 <a href="https://github.com/Bananz0/GalaxyBookEnabler">Bananz0/GalaxyBookEnabler</a> |
+| Swift | 1 | ▋ | 725 | #16 <a href="https://github.com/merlos/iOS-Open-GPX-Tracker">merlos/iOS-Open-GPX-Tracker</a> |
+| C | 1 | ▋ | 562 | #24 <a href="https://github.com/fbiego/esp32-c3-mini">fbiego/esp32-c3-mini</a> |
+| AutoIt | 1 | ▋ | 449 | #29 <a href="https://github.com/V1V1/OffensiveAutoIt">V1V1/OffensiveAutoIt</a> |
+| Go | 1 | ▋ | 273 | #60 <a href="https://github.com/TralahM/blackhat-go">TralahM/blackhat-go</a> |
+| Java | 1 | ▋ | 230 | #73 <a href="https://github.com/jama5262/CarouselView">jama5262/CarouselView</a> |
+| Blade | 1 | ▋ | 210 | #83 <a href="https://github.com/sammymwangangi/TALL-Dashboard">sammymwangangi/TALL-Dashboard</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./kazakhstan.md">← 🇰🇿 Kazakhstan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./kiribati.md">🇰🇮 Kiribati →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

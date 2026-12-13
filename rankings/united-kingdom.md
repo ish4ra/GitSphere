@@ -4,39 +4,40 @@
 
 # 🇬🇧 United Kingdom
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/united-kingdom.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/united-kingdom.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-kingdom.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 140</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 12 Dec 2026 | <a href="../data/GB.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.1M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GB.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/nilbuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nilbuild/developer-roadmap"><b>nilbuild/developer-roadmap</b></a><br><sub>Interactive roadmaps, guides and other educational content to help developers grow in their careers.</sub></td>
 <td align="right"><b>373,758</b></td>
 <td align="right">45,508</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/mattpocock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattpocock/skills"><b>mattpocock/skills</b></a><br><sub>Skills for Real Engineers. Straight from my .agents directory.</sub></td>
 <td align="right"><b>345,097</b></td>
 <td align="right">29,331</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Significant-Gravitas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Significant-Gravitas/AutoGPT"><b>Significant-Gravitas/AutoGPT</b></a><br><sub>AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-h…</sub></td>
 <td align="right"><b>188,462</b></td>
 <td align="right">45,799</td>
@@ -724,6 +725,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by TypeScript (24 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 24 | ████████ | 921k | #1 <a href="https://github.com/nilbuild/developer-roadmap">nilbuild/developer-roadmap</a> |
+| JavaScript | 17 | █████▋ | 433k | #6 <a href="https://github.com/jgraph/drawio-desktop">jgraph/drawio-desktop</a> |
+| Python | 14 | ████▋ | 534k | #3 <a href="https://github.com/Significant-Gravitas/AutoGPT">Significant-Gravitas/AutoGPT</a> |
+| No language detected | 10 | ███▍ | 223k | #10 <a href="https://github.com/nilbuild/design-patterns-for-humans">nilbuild/design-patterns-for-humans</a> |
+| Rust | 7 | ██▍ | 155k | #12 <a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit</a> |
+| Go | 7 | ██▍ | 117k | #37 <a href="https://github.com/openfaas/faas">openfaas/faas</a> |
+| PHP | 4 | █▍ | 60k | #46 <a href="https://github.com/BookStackApp/BookStack">BookStackApp/BookStack</a> |
+| Shell | 3 | █ | 389k | #2 <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
+| HTML | 2 | ▋ | 46k | #30 <a href="https://github.com/dwmkerr/hacker-laws">dwmkerr/hacker-laws</a> |
+| C | 2 | ▋ | 25k | #70 <a href="https://github.com/raspberrypi/linux">raspberrypi/linux</a> |
+| CSS | 1 | ▍ | 50k | #9 <a href="https://github.com/jgthms/bulma">jgthms/bulma</a> |
+| Ruby | 1 | ▍ | 34k | #17 <a href="https://github.com/bayandin/awesome-awesomeness">bayandin/awesome-awesomeness</a> |
+| SCSS | 1 | ▍ | 29k | #26 <a href="https://github.com/IanLunn/Hover">IanLunn/Hover</a> |
+| Vue | 1 | ▍ | 27k | #33 <a href="https://github.com/lissy93/dashy">lissy93/dashy</a> |
+| Java | 1 | ▍ | 24k | #38 <a href="https://github.com/kunal-kushwaha/DSA-Bootcamp-Java">kunal-kushwaha/DSA-Bootcamp-Java</a> |
+| Kotlin | 1 | ▍ | 16k | #56 <a href="https://github.com/nickbutcher/plaid">nickbutcher/plaid</a> |
+| Jupyter Notebook | 1 | ▍ | 16k | #58 <a href="https://github.com/Stability-AI/StableLM">Stability-AI/StableLM</a> |
+| Scala | 1 | ▍ | 12k | #81 <a href="https://github.com/rtyley/bfg-repo-cleaner">rtyley/bfg-repo-cleaner</a> |
+| Objective-C | 1 | ▍ | 12k | #84 <a href="https://github.com/nicklockwood/iCarousel">nicklockwood/iCarousel</a> |
+| Astro | 1 | ▍ | 10k | #99 <a href="https://github.com/lissy93/awesome-privacy">lissy93/awesome-privacy</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +767,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./united-arab-emirates.md">← 🇦🇪 United Arab Emirates</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./united-states.md">🇺🇸 United States →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

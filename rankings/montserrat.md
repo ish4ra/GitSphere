@@ -4,41 +4,42 @@
 
 # 🇲🇸 Montserrat
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/montserrat.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/montserrat.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 68</sub> | <a href="./developers/montserrat.md">👥<br><sub>Developers</sub><br><sub>🟢 20</sub></a> | <a href="./contributors/montserrat.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **68** | 13 Dec 2026 | <a href="../data/MS.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>68</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;MoonScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MS.json">JSON</a>
 
 > **Not yet re-verified.** 38 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/m3f157O.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m3f157O/combine_harvester"><b>m3f157O/combine&#95;harvester</b></a><br><sub>Rust in-memory dumper</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">17</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/MagicStarTrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MagicStarTrace/xiaomi_cloud"><b>MagicStarTrace/xiaomi&#95;cloud</b></a><br><sub>小米云 GPS 同步服务（Home Assistant 定位集成）</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/MagicStarTrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MagicStarTrace/huawei_cloud"><b>MagicStarTrace/huawei&#95;cloud</b></a><br><sub>华为云 GPS 同步服务（Home Assistant 定位集成）</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">1</td>
@@ -502,6 +503,28 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>12 languages</b> — led by MoonScript (24 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| MoonScript | 24 | ████████ | 13 | #7 <a href="https://github.com/Belkworks/quick">Belkworks/quick</a> |
+| TypeScript | 15 | █████ | 15 | #4 <a href="https://github.com/Belkworks/tape">Belkworks/tape</a> |
+| No language detected | 12 | ████ | 11 | #9 <a href="https://github.com/gtgbr6t/contrib-pool-3-844">gtgbr6t/contrib-pool-3-844</a> |
+| Python | 4 | █▍ | 53 | #2 <a href="https://github.com/MagicStarTrace/xiaomi_cloud">MagicStarTrace/xiaomi&#95;cloud</a> |
+| Ruby | 3 | █ | 8 | #6 <a href="https://github.com/manishval/pearl">manishval/pearl</a> |
+| HTML | 3 | █ | 0 | #25 <a href="https://github.com/SpicePayne/set08801">SpicePayne/set08801</a> |
+| Shell | 2 | ▋ | 2 | #14 <a href="https://github.com/MagicStarTrace/ubuntu-xrdp-chrom">MagicStarTrace/ubuntu-xrdp-chrom</a> |
+| Rust | 1 | ▍ | 109 | #1 <a href="https://github.com/m3f157O/combine_harvester">m3f157O/combine&#95;harvester</a> |
+| Astro | 1 | ▍ | 1 | #15 <a href="https://github.com/Become-Trainsgender-today/blog">Become-Trainsgender-today/blog</a> |
+| Lua | 1 | ▍ | 1 | #20 <a href="https://github.com/copcaress/LocalAction">copcaress/LocalAction</a> |
+| Java | 1 | ▍ | 0 | #24 <a href="https://github.com/SpicePayne/devops-group18">SpicePayne/devops-group18</a> |
+| Luau | 1 | ▍ | 0 | #40 <a href="https://github.com/Belkworks/flipt-roblox">Belkworks/flipt-roblox</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -515,7 +538,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./montenegro.md">← 🇲🇪 Montenegro</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./morocco.md">🇲🇦 Morocco →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

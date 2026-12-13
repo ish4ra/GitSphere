@@ -4,39 +4,40 @@
 
 # 🇰🇳 St. Kitts &amp; Nevis
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../st-kitts-nevis.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/st-kitts-nevis.md">Top Contributors</a></sub>
+| <a href="../st-kitts-nevis.md">⭐<br><sub>Repositories</sub><br><sub>🟡 86</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 58</sub> | <a href="../contributors/st-kitts-nevis.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **58** | 12 Dec 2026 | <a href="../../data/developers/KN.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;286 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KN.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Allisterh"><img src="https://avatars.githubusercontent.com/u/21012392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allisterh"><b>Allister Hodge</b></a><br><sub>&#64;Allisterh</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">4,400</td>
 <td><sub>St Kitts and Nevis</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/haydenjames"><img src="https://avatars.githubusercontent.com/u/6467408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haydenjames"><b>Hayden James</b></a><br><sub>&#64;haydenjames</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">20</td>
 <td><sub>Saint Kitts</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/typebrook"><img src="https://avatars.githubusercontent.com/u/19887090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/typebrook"><b>Hsieh Chin Fan</b></a><br><sub>&#64;typebrook</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">35</td>
@@ -430,6 +431,26 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 8 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Saint Kitts and Nevis | 12 | ████████ | #8 <a href="https://github.com/Volene">&#64;Volene</a> |
+| Nevis | 8 | █████▍ | #6 <a href="https://github.com/apheliontoken">&#64;apheliontoken</a> |
+| St. Kitts &amp; Nevis (KN) | 6 | ████ | #22 <a href="https://github.com/boesequeenie">&#64;boesequeenie</a> |
+| St Kitts and Nevis | 5 | ███▍ | #1 <a href="https://github.com/Allisterh">&#64;Allisterh</a> |
+| Basseterre | 5 | ███▍ | #30 <a href="https://github.com/GabriellaLaPlace">&#64;GabriellaLaPlace</a> |
+| Saint Kitts | 4 | ██▋ | #2 <a href="https://github.com/haydenjames">&#64;haydenjames</a> |
+| St. Kitts and Nevis | 4 | ██▋ | #9 <a href="https://github.com/PatcharaGun">&#64;PatcharaGun</a> |
+| Saint Kitts &amp; Nevis | 3 | ██ | #7 <a href="https://github.com/VeniGroup">&#64;VeniGroup</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -441,7 +462,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./st-helena.md">← 🇸🇭 St. Helena</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./st-lucia.md">🇱🇨 St. Lucia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

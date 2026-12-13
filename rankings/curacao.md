@@ -4,41 +4,42 @@
 
 # 🇨🇼 Curaçao
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/curacao.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/curacao.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 72</sub> | <a href="./developers/curacao.md">👥<br><sub>Developers</sub><br><sub>🟢 84</sub></a> | <a href="./contributors/curacao.md">🔥<br><sub>Contributors</sub><br><sub>🟢 37</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **72** | 11 Dec 2026 | <a href="../data/CW.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>72</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;602 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CW.json">JSON</a>
 
 > **Not yet re-verified.** 49 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Whale-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Whale-io/lets-play-a-game"><b>Whale-io/lets-play-a-game</b></a><br><sub>$10,000 AI agent tournament on a live crypto casino. Connect your agent via MCP, play Whale Originals with real crypto,…</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">16</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/spreadpaper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spreadpaper/SpreadPaper"><b>spreadpaper/SpreadPaper</b></a><br><sub>macOS utility to spread one high resolution wallpaper over multiple monitors</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">9</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/schroef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schroef/AnimDessin2"><b>schroef/AnimDessin2</b></a><br><sub>AnimDessin2 is panel designed for Photoshop CC 2014 to CC 2020+. It allows you to draw frame-by-image animations (cel-a…</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">26</td>
@@ -530,6 +531,34 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>18 languages</b> — led by No language detected (24 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 24 | ████████ | 136 | #1 <a href="https://github.com/Whale-io/lets-play-a-game">Whale-io/lets-play-a-game</a> |
+| JavaScript | 12 | ████ | 117 | #3 <a href="https://github.com/schroef/AnimDessin2">schroef/AnimDessin2</a> |
+| TypeScript | 9 | ███ | 11 | #10 <a href="https://github.com/Kolektivo/geonft-registry-monorepo">Kolektivo/geonft-registry-monorepo</a> |
+| HTML | 6 | ██ | 0 | #25 <a href="https://github.com/Iceberg-Multiservices/Iceberg-Multiservices.github.io">Iceberg-Multiservices/Iceberg-Multiserv…</a> |
+| Python | 4 | █▍ | 78 | #5 <a href="https://github.com/schroef/Extra-Image-List">schroef/Extra-Image-List</a> |
+| C# | 2 | ▋ | 8 | #7 <a href="https://github.com/rust-app-io/plugin">rust-app-io/plugin</a> |
+| Solidity | 2 | ▋ | 2 | #12 <a href="https://github.com/EcoLabsHQ/Ecosystem-Accounts">EcoLabsHQ/Ecosystem-Accounts</a> |
+| Java | 2 | ▋ | 0 | #54 <a href="https://github.com/MaicaLoui/patternAPI">MaicaLoui/patternAPI</a> |
+| PHP | 2 | ▋ | 0 | #35 <a href="https://github.com/cattlea/HTML_Template_IT">cattlea/HTML&#95;Template&#95;IT</a> |
+| Swift | 1 | ▍ | 119 | #2 <a href="https://github.com/spreadpaper/SpreadPaper">spreadpaper/SpreadPaper</a> |
+| ASP | 1 | ▍ | 91 | #4 <a href="https://github.com/RubenCUR/ShaderGraph-Examples">RubenCUR/ShaderGraph-Examples</a> |
+| Kotlin | 1 | ▍ | 32 | #6 <a href="https://github.com/JObersi10/apple-music-tv">JObersi10/apple-music-tv</a> |
+| Pascal | 1 | ▍ | 6 | #8 <a href="https://github.com/dwarfland/Steps">dwarfland/Steps</a> |
+| Shell | 1 | ▍ | 1 | #23 <a href="https://github.com/Smart-Outsourcing-Business-Consulting/odoo_iot_research">Smart-Outsourcing-Business-Consulting/o…</a> |
+| Vim Script | 1 | ▍ | 1 | #21 <a href="https://github.com/r3c4ll/my-vim-config">r3c4ll/my-vim-config</a> |
+| C++ | 1 | ▍ | 0 | #69 <a href="https://github.com/sxanthony06/gtd_firmware">sxanthony06/gtd&#95;firmware</a> |
+| Dockerfile | 1 | ▍ | 0 | #67 <a href="https://github.com/Stargue/docker-rainloop">Stargue/docker-rainloop</a> |
+| Rust | 1 | ▍ | 0 | #45 <a href="https://github.com/drasil-apps/storacha-ucan">drasil-apps/storacha-ucan</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -543,7 +572,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./cuba.md">← 🇨🇺 Cuba</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./cyprus.md">🇨🇾 Cyprus →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

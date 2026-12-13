@@ -4,19 +4,20 @@
 
 # 🇷🇪 Réunion
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><a href="../reunion.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/reunion.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟡 435</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 102</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **102** | 26 Nov 2026 | <a href="../../data/contributors/RE.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>102</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>01 Dec 2025</b> to <b>01 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/PhilDL"><img src="https://avatars.githubusercontent.com/u/4941205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhilDL"><b>Philippe L&#39;ATTENTION</b></a><br><sub>&#64;PhilDL · 67 followers</sub></td>
 <td align="right"><b>3,311</b></td>
 <td align="right">1,880</td>
@@ -33,7 +34,7 @@
 <td align="right">922</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/edouard-claude"><img src="https://avatars.githubusercontent.com/u/1480035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edouard-claude"><b>Edouard CLAUDE</b></a><br><sub>&#64;edouard-claude · 39 followers</sub></td>
 <td align="right"><b>2,738</b></td>
 <td align="right">2,027</td>
@@ -42,7 +43,7 @@
 <td align="right">372</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/jubasse"><img src="https://avatars.githubusercontent.com/u/9433110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jubasse"><b>Julien Metral</b></a><br><sub>&#64;jubasse · 3 followers</sub></td>
 <td align="right"><b>2,417</b></td>
 <td align="right">1,647</td>
@@ -923,26 +924,76 @@
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/sebtech-run"><img src="https://avatars.githubusercontent.com/u/73827096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebtech-run"><b>Kartié-Connect</b></a><br><sub>&#64;sebtech-run · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/SLB974"><img src="https://avatars.githubusercontent.com/u/52003471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SLB974"><b>Stéphane LE BOURGEOIS</b></a><br><sub>&#64;SLB974 · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–102
+
+<details>
+<summary><b>Ranks 101–102</b></summary>
+
+| # | Developer | Contributions | Commits | PRs | Reviews | Issues |
+| --: | :-- | --: | --: | --: | --: | --: |
+| 101 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
+| 102 | [Stéphane LE BOURGEOIS](https://github.com/SLB974) <sub>&#64;SLB974</sub> | **1** | 0 | 0 | 0 | 0 |
+
+</details>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Julien Metral](https://github.com/jubasse) <sub>&#64;jubasse</sub> | **756** | #3 |
+| 🥈 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **469** | #1 |
+| 🥉 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **265** | #2 |
+| 4 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **188** | #9 |
+| 5 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **183** | #7 |
+| 6 | [Michael](https://github.com/michaelwautier) <sub>&#64;michaelwautier</sub> | **125** | #14 |
+| 7 | [Fiantso Harena](https://github.com/HarenaFiantso) <sub>&#64;HarenaFiantso</sub> | **119** | #5 |
+| 8 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **106** | #8 |
+| 9 | [Marc-André Lureau](https://github.com/elmarco) <sub>&#64;elmarco</sub> | **72** | #4 |
+| 10 | [Florens Verschelde](https://github.com/fvsch) <sub>&#64;fvsch</sub> | **52** | #31 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **272** | #9 |
+| 🥈 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **113** | #20 |
+| 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **41** | #17 |
+| 4 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **39** | #1 |
+| 5 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **20** | #2 |
+| 6 | [Gabriel VILLEMONTE](https://github.com/DrakoGabi) <sub>&#64;DrakoGabi</sub> | **14** | #44 |
+| 7 | [Aymeric Robert](https://github.com/N3ur0sis) <sub>&#64;N3ur0sis</sub> | **10** | #37 |
+| 8 | [Gaël EDMOND](https://github.com/GryphusOneSeven) <sub>&#64;GryphusOneSeven</sub> | **7** | #24 |
+| 9 | [v2f806](https://github.com/vincelhx) <sub>&#64;vincelhx</sub> | **7** | #32 |
+| 10 | [Marc-André Lureau](https://github.com/elmarco) <sub>&#64;elmarco</sub> | **6** | #4 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **922** | #1 |
+| 🥈 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **372** | #2 |
+| 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **179** | #17 |
+| 4 | [Lucien Rivière](https://github.com/Say-Goodbi) <sub>&#64;Say-Goodbi</sub> | **66** | #27 |
+| 5 | [Théo Futol](https://github.com/theo-futol) <sub>&#64;theo-futol</sub> | **39** | #41 |
+| 6 | [Gaël EDMOND](https://github.com/GryphusOneSeven) <sub>&#64;GryphusOneSeven</sub> | **33** | #24 |
+| 7 | [v2f806](https://github.com/vincelhx) <sub>&#64;vincelhx</sub> | **30** | #32 |
+| 8 | [John](https://github.com/John361) <sub>&#64;John361</sub> | **29** | #15 |
+| 9 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **22** | #20 |
+| 10 | [Florens Verschelde](https://github.com/fvsch) <sub>&#64;fvsch</sub> | **22** | #31 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -956,7 +1007,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./republic-of-the-congo.md">← 🇨🇬 Republic of the Congo</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./romania.md">🇷🇴 Romania →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

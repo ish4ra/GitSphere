@@ -4,39 +4,40 @@
 
 # 🇭🇺 Hungary
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/hungary.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/hungary.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 156</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/HU.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HU.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/HelloZeroNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HelloZeroNet/ZeroNet"><b>HelloZeroNet/ZeroNet</b></a><br><sub>ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network</sub></td>
 <td align="right"><b>18,770</b></td>
 <td align="right">2,280</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/wuzz"><b>asciimoo/wuzz</b></a><br><sub>Interactive cli tool for HTTP inspection</sub></td>
 <td align="right"><b>10,773</b></td>
 <td align="right">410</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/pqoqubbw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pqoqubbw/icons"><b>pqoqubbw/icons</b></a><br><sub>beautifully crafted animated icons</sub></td>
 <td align="right"><b>8,358</b></td>
 <td align="right">298</td>
@@ -724,6 +725,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by JavaScript (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 17 | ████████ | 41k | #1 <a href="https://github.com/HelloZeroNet/ZeroNet">HelloZeroNet/ZeroNet</a> |
+| TypeScript | 12 | █████▋ | 26k | #3 <a href="https://github.com/pqoqubbw/icons">pqoqubbw/icons</a> |
+| Go | 11 | █████▏ | 27k | #2 <a href="https://github.com/asciimoo/wuzz">asciimoo/wuzz</a> |
+| No language detected | 7 | ███▎ | 13k | #7 <a href="https://github.com/relatedcode/Messenger">relatedcode/Messenger</a> |
+| Python | 7 | ███▎ | 12k | #9 <a href="https://github.com/arpanghosh8453/garmin-grafana">arpanghosh8453/garmin-grafana</a> |
+| C | 7 | ███▎ | 7.5k | #19 <a href="https://github.com/syslog-ng/syslog-ng">syslog-ng/syslog-ng</a> |
+| Java | 6 | ██▉ | 7.0k | #18 <a href="https://github.com/team-supercharge/ShimmerLayout">team-supercharge/ShimmerLayout</a> |
+| C++ | 6 | ██▉ | 6.2k | #22 <a href="https://github.com/mmatyas/pegasus-frontend">mmatyas/pegasus-frontend</a> |
+| Swift | 5 | ██▍ | 17k | #4 <a href="https://github.com/milanvarady/Applite">milanvarady/Applite</a> |
+| C# | 3 | █▍ | 5.3k | #11 <a href="https://github.com/nxrighthere/UnrealCLR">nxrighthere/UnrealCLR</a> |
+| Tcl | 2 | █ | 3.4k | #17 <a href="https://github.com/rdbende/Sun-Valley-ttk-theme">rdbende/Sun-Valley-ttk-theme</a> |
+| PHP | 2 | █ | 1.8k | #46 <a href="https://github.com/hisorange/browser-detect">hisorange/browser-detect</a> |
+| Shell | 2 | █ | 1.7k | #55 <a href="https://github.com/coderofsalvation/kanban.bash">coderofsalvation/kanban.bash</a> |
+| Kotlin | 2 | █ | 1.5k | #69 <a href="https://github.com/Hexworks/zircon">Hexworks/zircon</a> |
+| CSS | 2 | █ | 1.5k | #74 <a href="https://github.com/asciimoo/cssplot">asciimoo/cssplot</a> |
+| Lua | 1 | ▌ | 3.1k | #14 <a href="https://github.com/Aylur/dotfiles">Aylur/dotfiles</a> |
+| Objective-C | 1 | ▌ | 1.3k | #41 <a href="https://github.com/milgra/macmediakeyforwarder">milgra/macmediakeyforwarder</a> |
+| Dockerfile | 1 | ▌ | 1.2k | #43 <a href="https://github.com/sequenceiq/hadoop-docker">sequenceiq/hadoop-docker</a> |
+| GDScript | 1 | ▌ | 1.2k | #44 <a href="https://github.com/foxssake/netfox">foxssake/netfox</a> |
+| F# | 1 | ▌ | 1.1k | #47 <a href="https://github.com/fsbolero/Bolero">fsbolero/Bolero</a> |
+| Vala | 1 | ▌ | 1.0k | #51 <a href="https://github.com/Aylur/astal">Aylur/astal</a> |
+| Jupyter Notebook | 1 | ▌ | 969 | #52 <a href="https://github.com/vizzuhq/ipyvizzu">vizzuhq/ipyvizzu</a> |
+| Elm | 1 | ▌ | 922 | #58 <a href="https://github.com/gdotdesign/elm-ui">gdotdesign/elm-ui</a> |
+| HTML | 1 | ▌ | 599 | #100 <a href="https://github.com/dr34mhacks/JwtAuditor">dr34mhacks/JwtAuditor</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Europe:</b> 🇧🇾 <a href="./belarus.md">Belarus</a> · 🇧🇬 <a href="./bulgaria.md">Bulgaria</a> · 🇨🇿 <a href="./czechia.md">Czechia</a> · 🇲🇩 <a href="./moldova.md">Moldova</a> · 🇵🇱 <a href="./poland.md">Poland</a> · 🇷🇴 <a href="./romania.md">Romania</a> · 🇷🇺 <a href="./russia.md">Russia</a> · 🇸🇰 <a href="./slovakia.md">Slovakia</a> · 🇺🇦 <a href="./ukraine.md">Ukraine</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./hong-kong.md">← 🇭🇰 Hong Kong</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./iceland.md">🇮🇸 Iceland →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

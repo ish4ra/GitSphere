@@ -4,19 +4,20 @@
 
 # 🇸🇹 São Tomé &amp; Príncipe
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><a href="../sao-tome-principe.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/sao-tome-principe.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../sao-tome-principe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 18</sub></a> | <a href="../developers/sao-tome-principe.md">👥<br><sub>Developers</sub><br><sub>🟡 21</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 7</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 07 Dec 2026 | <a href="../../data/contributors/ST.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>7</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;81 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ST.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>08 Dec 2025</b> to <b>08 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/EdmyPenhor"><img src="https://avatars.githubusercontent.com/u/85233095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdmyPenhor"><b>Edmilson Penhor</b></a><br><sub>&#64;EdmyPenhor · 0 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">40</td>
@@ -33,7 +34,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/pretpo"><img src="https://avatars.githubusercontent.com/u/259558818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pretpo"><b>Manuel &quot;pretpo&quot; Santos</b></a><br><sub>&#64;pretpo · 0 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">12</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/josias-gsd"><img src="https://avatars.githubusercontent.com/u/150050395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josias-gsd"><b>Josias Gentil</b></a><br><sub>&#64;josias-gsd · 1 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
@@ -101,7 +102,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇨🇫 <a href="./central-african-republic.md">Central African Republic</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇶 <a href="./equatorial-guinea.md">Equatorial Guinea</a> · 🇬🇦 <a href="./gabon.md">Gabon</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./san-marino.md">← 🇸🇲 San Marino</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./saudi-arabia.md">🇸🇦 Saudi Arabia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,41 +4,42 @@
 
 # 🇫🇰 Falkland Islands
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/falkland-islands.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/falkland-islands.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 15</sub> | <a href="./developers/falkland-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 18</sub></a> | <a href="./contributors/falkland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 13 Dec 2026 | <a href="../data/FK.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FK.json">JSON</a>
 
 > **Not yet re-verified.** 11 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/hewn-py.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hewn-py/hewn"><b>hewn-py/hewn</b></a><br><sub>Something something</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/trrt54999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trrt54999/notes-winui3"><b>trrt54999/notes-winui3</b></a><br><sub>It&#96;s simple program writing on c# &#124;&#124; WINUI3.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/brian-j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brian-j/BNJs-Liferay-Fragments"><b>brian-j/BNJs-Liferay-Fragments</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -131,6 +132,22 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>6 languages</b> — led by No language detected (9 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 9 | ████████ | 3 | #1 <a href="https://github.com/hewn-py/hewn">hewn-py/hewn</a> |
+| HTML | 2 | █▊ | 0 | #5 <a href="https://github.com/Dunedayl/KNTU-2023">Dunedayl/KNTU-2023</a> |
+| C# | 1 | ▉ | 2 | #2 <a href="https://github.com/trrt54999/notes-winui3">trrt54999/notes-winui3</a> |
+| R | 1 | ▉ | 1 | #4 <a href="https://github.com/toastershock/PDF">toastershock/PDF</a> |
+| JavaScript | 1 | ▉ | 0 | #13 <a href="https://github.com/saeri-ims/1956-aerial-imagery">saeri-ims/1956-aerial-imagery</a> |
+| Python | 1 | ▉ | 0 | #11 <a href="https://github.com/OmaRadio/omaradio-numbers-station">OmaRadio/omaradio-numbers-station</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -144,7 +161,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./ethiopia.md">← 🇪🇹 Ethiopia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./faroe-islands.md">🇫🇴 Faroe Islands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

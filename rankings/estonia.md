@@ -4,39 +4,40 @@
 
 # 🇪🇪 Estonia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/estonia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/estonia.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 958</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/EE.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;223k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EE.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia"><b>AvaloniaUI/Avalonia</b></a><br><sub>Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI</sub></td>
 <td align="right"><b>31,930</b></td>
 <td align="right">2,933</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/nodemailer"><b>nodemailer/nodemailer</b></a><br><sub>✉️ Send e-mails with Node.JS – easy as cake!</sub></td>
 <td align="right"><b>17,723</b></td>
 <td align="right">1,464</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/organicmaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/organicmaps/organicmaps"><b>organicmaps/organicmaps</b></a><br><sub>🍃 Organic Maps is a free Android &amp; iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. I…</sub></td>
 <td align="right"><b>16,313</b></td>
 <td align="right">1,784</td>
@@ -724,6 +725,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by TypeScript (20 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 20 | ████████ | 54k | #2 <a href="https://github.com/nodemailer/nodemailer">nodemailer/nodemailer</a> |
+| JavaScript | 15 | ██████ | 33k | #4 <a href="https://github.com/ersinkoc/phonebox">ersinkoc/phonebox</a> |
+| Java | 9 | ███▋ | 11k | #10 <a href="https://github.com/s4kibs4mi/java-developer-roadmap">s4kibs4mi/java-developer-roadmap</a> |
+| Go | 8 | ███▎ | 23k | #5 <a href="https://github.com/bxcodec/go-clean-arch">bxcodec/go-clean-arch</a> |
+| C# | 7 | ██▊ | 37k | #1 <a href="https://github.com/AvaloniaUI/Avalonia">AvaloniaUI/Avalonia</a> |
+| Python | 7 | ██▊ | 5.9k | #17 <a href="https://github.com/Wirasm/prp">Wirasm/prp</a> |
+| No language detected | 6 | ██▍ | 11k | #8 <a href="https://github.com/Wolg/awesome-swift">Wolg/awesome-swift</a> |
+| C++ | 5 | ██ | 23k | #3 <a href="https://github.com/organicmaps/organicmaps">organicmaps/organicmaps</a> |
+| HTML | 3 | █▎ | 3.3k | #39 <a href="https://github.com/AvaloniaUI/Avalonia.Samples">AvaloniaUI/Avalonia.Samples</a> |
+| Shell | 2 | ▊ | 2.2k | #31 <a href="https://github.com/dockovpn/dockovpn">dockovpn/dockovpn</a> |
+| Dart | 2 | ▊ | 2.1k | #29 <a href="https://github.com/tomialagbe/flutter_ui_challenges">tomialagbe/flutter&#95;ui&#95;challenges</a> |
+| Rust | 2 | ▊ | 2.0k | #36 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
+| Ruby | 2 | ▊ | 1.4k | #61 <a href="https://github.com/moll/vim-node">moll/vim-node</a> |
+| Jupyter Notebook | 2 | ▊ | 1.2k | #78 <a href="https://github.com/daniilrobnikov/vits2">daniilrobnikov/vits2</a> |
+| Objective-C | 1 | ▍ | 3.9k | #11 <a href="https://github.com/2ndalpha/gasmask">2ndalpha/gasmask</a> |
+| PHP | 1 | ▍ | 2.2k | #19 <a href="https://github.com/rebing/graphql-laravel">rebing/graphql-laravel</a> |
+| Kotlin | 1 | ▍ | 1.9k | #24 <a href="https://github.com/carlrobertoh/ProxyAI">carlrobertoh/ProxyAI</a> |
+| Lua | 1 | ▍ | 1.3k | #37 <a href="https://github.com/JoosepAlviste/nvim-ts-context-commentstring">JoosepAlviste/nvim-ts-context-commentst…</a> |
+| Markdown | 1 | ▍ | 1.0k | #46 <a href="https://github.com/emotixco/claude-skills-founder">emotixco/claude-skills-founder</a> |
+| C | 1 | ▍ | 910 | #51 <a href="https://github.com/zendtech/ZendOptimizerPlus">zendtech/ZendOptimizerPlus</a> |
+| Swift | 1 | ▍ | 686 | #68 <a href="https://github.com/rubygarage/collection-view-layouts">rubygarage/collection-view-layouts</a> |
+| Vim Script | 1 | ▍ | 675 | #72 <a href="https://github.com/moll/vim-bbye">moll/vim-bbye</a> |
+| PowerShell | 1 | ▍ | 615 | #82 <a href="https://github.com/teeotsa/windows-11-debloat">teeotsa/windows-11-debloat</a> |
+| CSS | 1 | ▍ | 543 | #91 <a href="https://github.com/usetania/tania">usetania/tania</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./eritrea.md">← 🇪🇷 Eritrea</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./eswatini.md">🇸🇿 Eswatini →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

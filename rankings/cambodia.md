@@ -4,39 +4,40 @@
 
 # 🇰🇭 Cambodia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/cambodia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/cambodia.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 437</sub></a> | <a href="./contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 144</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/KH.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KH.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/nysamnang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet"><b>nysamnang/react-native-raw-bottom-sheet</b></a><br><sub>Add Your Own Component To Bottom Sheet Whatever You Want (Android and iOS)</sub></td>
 <td align="right"><b>1,204</b></td>
 <td align="right">191</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/theachoem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theachoem/storypad"><b>theachoem/storypad</b></a><br><sub>An open source diary &amp; journal app with over 100k downloads 🪴</sub></td>
 <td align="right"><b>1,063</b></td>
 <td align="right">138</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/dwilkie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwilkie/carrierwave_direct"><b>dwilkie/carrierwave&#95;direct</b></a><br><sub>Process your uploads in the background by uploading directly to S3</sub></td>
 <td align="right"><b>836</b></td>
 <td align="right">180</td>
@@ -724,6 +725,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by Python (14 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 14 | ████████ | 1.9k | #4 <a href="https://github.com/amosjyng/langchain-visualizer">amosjyng/langchain-visualizer</a> |
+| TypeScript | 14 | ████████ | 885 | #15 <a href="https://github.com/cheat2001/angkorgit">cheat2001/angkorgit</a> |
+| Ruby | 12 | ██████▉ | 1.4k | #3 <a href="https://github.com/dwilkie/carrierwave_direct">dwilkie/carrierwave&#95;direct</a> |
+| Java | 9 | █████▏ | 1.0k | #11 <a href="https://github.com/newVkDing2/coinc">newVkDing2/coinc</a> |
+| JavaScript | 8 | ████▋ | 2.3k | #1 <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet">nysamnang/react-native-raw-bottom-sheet</a> |
+| No language detected | 7 | ████ | 414 | #22 <a href="https://github.com/rotati/wiki">rotati/wiki</a> |
+| Dart | 6 | ███▍ | 1.5k | #2 <a href="https://github.com/theachoem/storypad">theachoem/storypad</a> |
+| HTML | 5 | ██▉ | 582 | #6 <a href="https://github.com/0x1iii1ii/PPPwn-Luckfox">0x1iii1ii/PPPwn-Luckfox</a> |
+| PHP | 4 | ██▎ | 627 | #5 <a href="https://github.com/angkosal/laravel-pos">angkosal/laravel-pos</a> |
+| Vue | 4 | ██▎ | 372 | #18 <a href="https://github.com/amvstrm/amvstrm">amvstrm/amvstrm</a> |
+| Lua | 3 | █▊ | 276 | #24 <a href="https://github.com/0x1iii1ii/ps4_autoLL">0x1iii1ii/ps4&#95;autoLL</a> |
+| Jupyter Notebook | 2 | █▏ | 283 | #10 <a href="https://github.com/lim-anggun/FgSegNet">lim-anggun/FgSegNet</a> |
+| C++ | 2 | █▏ | 131 | #48 <a href="https://github.com/ggonnella/gfaviz">ggonnella/gfaviz</a> |
+| Go | 2 | █▏ | 44 | #64 <a href="https://github.com/MuyleangIng/MekongTunnel">MuyleangIng/MekongTunnel</a> |
+| C# | 1 | ▋ | 76 | #46 <a href="https://github.com/sophada/IPSW-to-iBoot">sophada/IPSW-to-iBoot</a> |
+| Objective-C | 1 | ▋ | 69 | #54 <a href="https://github.com/rathahin/RHRefreshControl">rathahin/RHRefreshControl</a> |
+| C | 1 | ▋ | 66 | #57 <a href="https://github.com/len/korg-prologue">len/korg-prologue</a> |
+| SCSS | 1 | ▋ | 33 | #68 <a href="https://github.com/JessicaaSun/flower-blooming">JessicaaSun/flower-blooming</a> |
+| Blade | 1 | ▋ | 17 | #76 <a href="https://github.com/StarCodeKh/HR-Management-System-Built-on-Laravel-11">StarCodeKh/HR-Management-System-Built-o…</a> |
+| Makefile | 1 | ▋ | 16 | #77 <a href="https://github.com/socheatsok78/khmer-unicode-keyboard-for-macos">socheatsok78/khmer-unicode-keyboard-for…</a> |
+| Common Lisp | 1 | ▋ | 10 | #85 <a href="https://github.com/amosjyng/nlu">amosjyng/nlu</a> |
+| Shell | 1 | ▋ | 8 | #88 <a href="https://github.com/tochratana/infra-k3s">tochratana/infra-k3s</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South-eastern Asia:</b> 🇧🇳 <a href="./brunei.md">Brunei</a> · 🇮🇩 <a href="./indonesia.md">Indonesia</a> · 🇱🇦 <a href="./laos.md">Laos</a> · 🇲🇾 <a href="./malaysia.md">Malaysia</a> · 🇲🇲 <a href="./myanmar-burma.md">Myanmar (Burma)</a> · 🇵🇭 <a href="./philippines.md">Philippines</a> · 🇸🇬 <a href="./singapore.md">Singapore</a> · 🇹🇭 <a href="./thailand.md">Thailand</a> · 🇹🇱 <a href="./timor-leste.md">Timor-Leste</a> · 🇻🇳 <a href="./vietnam.md">Vietnam</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./burundi.md">← 🇧🇮 Burundi</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./cameroon.md">🇨🇲 Cameroon →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

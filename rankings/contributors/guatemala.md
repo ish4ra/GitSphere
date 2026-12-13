@@ -4,19 +4,20 @@
 
 # 🇬🇹 Guatemala
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-<sub><a href="../guatemala.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/guatemala.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 860</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 87</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **87** | 25 Nov 2026 | <a href="../../data/contributors/GT.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>87</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GT.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/oschrenk"><img src="https://avatars.githubusercontent.com/u/52898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oschrenk"><b>Oliver Schrenk</b></a><br><sub>&#64;oschrenk · 60 followers</sub></td>
 <td align="right"><b>2,323</b></td>
 <td align="right">2,203</td>
@@ -33,7 +34,7 @@
 <td align="right">44</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/ykro"><img src="https://avatars.githubusercontent.com/u/398169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ykro"><b>Adrián Catalán</b></a><br><sub>&#64;ykro · 437 followers</sub></td>
 <td align="right"><b>1,719</b></td>
 <td align="right">1,611</td>
@@ -42,7 +43,7 @@
 <td align="right">39</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/ldonis"><img src="https://avatars.githubusercontent.com/u/2887823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ldonis"><b>Luis Donis</b></a><br><sub>&#64;ldonis · 65 followers</sub></td>
 <td align="right"><b>1,272</b></td>
 <td align="right">1,272</td>
@@ -809,6 +810,62 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Andres Rovira](https://github.com/acwilan) <sub>&#64;acwilan</sub> | **347** | #6 |
+| 🥈 | [Glendy Tuyuc](https://github.com/GlendyT) <sub>&#64;GlendyT</sub> | **232** | #7 |
+| 🥉 | [Javier Batres](https://github.com/fjbatresv) <sub>&#64;fjbatresv</sub> | **141** | #11 |
+| 4 | [Jose Albizures](https://github.com/albizures) <sub>&#64;albizures</sub> | **81** | #5 |
+| 5 | [Jonathan Samines](https://github.com/jonathansamines) <sub>&#64;jonathansamines</sub> | **81** | #21 |
+| 6 | [Edwin Kestler](https://github.com/EdwinKestler) <sub>&#64;EdwinKestler</sub> | **76** | #8 |
+| 7 | [Lili](https://github.com/Guerra24) <sub>&#64;Guerra24</sub> | **62** | #14 |
+| 8 | [Jose Quintero](https://github.com/josejuanqm) <sub>&#64;josejuanqm</sub> | **46** | #12 |
+| 9 | [Oliver Schrenk](https://github.com/oschrenk) <sub>&#64;oschrenk</sub> | **34** | #1 |
+| 10 | [David Vargas](https://github.com/daviddevgt) <sub>&#64;daviddevgt</sub> | **26** | #9 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Lili](https://github.com/Guerra24) <sub>&#64;Guerra24</sub> | **21** | #14 |
+| 🥈 | [Javier Batres](https://github.com/fjbatresv) <sub>&#64;fjbatresv</sub> | **13** | #11 |
+| 🥉 | [Glendy Tuyuc](https://github.com/GlendyT) <sub>&#64;GlendyT</sub> | **8** | #7 |
+| 4 | [Jonathan Samines](https://github.com/jonathansamines) <sub>&#64;jonathansamines</sub> | **8** | #21 |
+| 5 | [Oliver Schrenk](https://github.com/oschrenk) <sub>&#64;oschrenk</sub> | **4** | #1 |
+| 6 | [Edwin Kestler](https://github.com/EdwinKestler) <sub>&#64;EdwinKestler</sub> | **2** | #8 |
+| 7 | [Cesar Hernandez](https://github.com/cesarhernandezgt) <sub>&#64;cesarhernandezgt</sub> | **2** | #54 |
+| 8 | [David Vargas](https://github.com/daviddevgt) <sub>&#64;daviddevgt</sub> | **1** | #9 |
+| 9 | [Jose Quintero](https://github.com/josejuanqm) <sub>&#64;josejuanqm</sub> | **1** | #12 |
+| 10 | [Yoel](https://github.com/yoelfme) <sub>&#64;yoelfme</sub> | **1** | #24 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Jose Albizures](https://github.com/albizures) <sub>&#64;albizures</sub> | **334** | #5 |
+| 🥈 | [Oliver Schrenk](https://github.com/oschrenk) <sub>&#64;oschrenk</sub> | **44** | #1 |
+| 🥉 | [Adrián Catalán](https://github.com/ykro) <sub>&#64;ykro</sub> | **39** | #2 |
+| 4 | [Sebastian Oliva](https://github.com/tian2992) <sub>&#64;tian2992</sub> | **24** | #18 |
+| 5 | [eylles](https://github.com/eylles) <sub>&#64;eylles</sub> | **9** | #4 |
+| 6 | [Douglas Butner 🜛 Gudasol](https://github.com/dougbutner) <sub>&#64;dougbutner</sub> | **6** | #10 |
+| 7 | [Lili](https://github.com/Guerra24) <sub>&#64;Guerra24</sub> | **6** | #14 |
+| 8 | [Daniel Alfredo Rayo Roldán](https://github.com/DanielRasho) <sub>&#64;DanielRasho</sub> | **3** | #13 |
+| 9 | [Víctor Orozco](https://github.com/tuxtor) <sub>&#64;tuxtor</sub> | **3** | #26 |
+| 10 | [Andres Rovira](https://github.com/acwilan) <sub>&#64;acwilan</sub> | **2** | #6 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -821,7 +878,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Central America:</b> 🇧🇿 <a href="./belize.md">Belize</a> · 🇨🇷 <a href="./costa-rica.md">Costa Rica</a> · 🇸🇻 <a href="./el-salvador.md">El Salvador</a> · 🇭🇳 <a href="./honduras.md">Honduras</a> · 🇲🇽 <a href="./mexico.md">Mexico</a> · 🇳🇮 <a href="./nicaragua.md">Nicaragua</a> · 🇵🇦 <a href="./panama.md">Panama</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./guam.md">← 🇬🇺 Guam</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./guernsey.md">🇬🇬 Guernsey →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

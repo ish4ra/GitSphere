@@ -4,19 +4,20 @@
 
 # 🇼🇸 Samoa
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><a href="../samoa.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/samoa.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../samoa.md">⭐<br><sub>Repositories</sub><br><sub>🟡 38</sub></a> | <a href="../developers/samoa.md">👥<br><sub>Developers</sub><br><sub>🟡 45</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 18</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 05 Dec 2026 | <a href="../../data/contributors/WS.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/WS.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>12 Dec 2025</b> to <b>12 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/Hamobcdev"><img src="https://avatars.githubusercontent.com/u/122075996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamobcdev"><b>Anthony George Williams</b></a><br><sub>&#64;Hamobcdev · 2 followers</sub></td>
 <td align="right"><b>1,183</b></td>
 <td align="right">928</td>
@@ -33,7 +34,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/Green-Ranger11"><img src="https://avatars.githubusercontent.com/u/39209557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Green-Ranger11"><b>Alesana Eteuati Jr</b></a><br><sub>&#64;Green-Ranger11 · 33 followers</sub></td>
 <td align="right"><b>442</b></td>
 <td align="right">439</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/genebarker"><img src="https://avatars.githubusercontent.com/u/2686687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/genebarker"><b>Eugene F. Barker</b></a><br><sub>&#64;genebarker · 9 followers</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">273</td>
@@ -188,6 +189,45 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Anthony George Williams](https://github.com/Hamobcdev) <sub>&#64;Hamobcdev</sub> | **247** | #1 |
+| 🥈 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **22** | #5 |
+| 🥉 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **12** | #4 |
+| 4 | [Raharinjatovo Mbolatiana](https://github.com/raharinjatovo) <sub>&#64;raharinjatovo</sub> | **8** | #9 |
+| 5 | [Alesana Eteuati Jr](https://github.com/Green-Ranger11) <sub>&#64;Green-Ranger11</sub> | **1** | #2 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Eugene F. Barker](https://github.com/genebarker) <sub>&#64;genebarker</sub> | **1** | #3 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **28** | #5 |
+| 🥈 | [Eugene F. Barker](https://github.com/genebarker) <sub>&#64;genebarker</sub> | **4** | #3 |
+| 🥉 | [Anthony George Williams](https://github.com/Hamobcdev) <sub>&#64;Hamobcdev</sub> | **1** | #1 |
+| 4 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **1** | #4 |
+| 5 | [Radr](https://github.com/Radr443) <sub>&#64;Radr443</sub> | **1** | #8 |
+| 6 | [Raharinjatovo Mbolatiana](https://github.com/raharinjatovo) <sub>&#64;raharinjatovo</sub> | **1** | #9 |
+| 7 | [duchonic](https://github.com/duchonic) <sub>&#64;duchonic</sub> | **1** | #11 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -200,7 +240,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./rwanda.md">← 🇷🇼 Rwanda</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./san-marino.md">🇸🇲 San Marino →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

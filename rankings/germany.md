@@ -4,39 +4,40 @@
 
 # 🇩🇪 Germany
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/germany.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/germany.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/germany.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 12 Dec 2026 | <a href="../data/DE.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.9M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DE.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/n8n-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n8n-io/n8n"><b>n8n-io/n8n</b></a><br><sub>Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host…</sub></td>
 <td align="right"><b>213,979</b></td>
 <td align="right">61,832</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Leonxlnx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Leonxlnx/taste-skill"><b>Leonxlnx/taste-skill</b></a><br><sub>Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI p…</sub></td>
 <td align="right"><b>128,394</b></td>
 <td align="right">8,719</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/localsend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/localsend/localsend"><b>localsend/localsend</b></a><br><sub>An open-source cross-platform alternative to AirDrop</sub></td>
 <td align="right"><b>103,388</b></td>
 <td align="right">6,034</td>
@@ -724,6 +725,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by Python (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 18 | ████████ | 425k | #18 <a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills">mukul975/Anthropic-Cybersecurity-Skills</a> |
+| Rust | 12 | █████▍ | 350k | #8 <a href="https://github.com/sharkdp/bat">sharkdp/bat</a> |
+| TypeScript | 11 | ████▉ | 487k | #1 <a href="https://github.com/n8n-io/n8n">n8n-io/n8n</a> |
+| JavaScript | 11 | ████▉ | 308k | #2 <a href="https://github.com/Leonxlnx/taste-skill">Leonxlnx/taste-skill</a> |
+| No language detected | 8 | ███▌ | 260k | #4 <a href="https://github.com/mtdvio/every-programmer-should-know">mtdvio/every-programmer-should-know</a> |
+| Java | 7 | ███▏ | 111k | #35 <a href="https://github.com/greenrobot/EventBus">greenrobot/EventBus</a> |
+| Go | 6 | ██▋ | 135k | #15 <a href="https://github.com/photoprism/photoprism">photoprism/photoprism</a> |
+| C++ | 4 | █▊ | 109k | #10 <a href="https://github.com/nlohmann/json">nlohmann/json</a> |
+| PHP | 4 | █▊ | 81k | #28 <a href="https://github.com/composer/composer">composer/composer</a> |
+| Jupyter Notebook | 3 | █▍ | 101k | #7 <a href="https://github.com/CompVis/stable-diffusion">CompVis/stable-diffusion</a> |
+| C | 3 | █▍ | 75k | #12 <a href="https://github.com/DeusData/codebase-memory-mcp">DeusData/codebase-memory-mcp</a> |
+| HTML | 3 | █▍ | 49k | #49 <a href="https://github.com/Prinzhorn/skrollr">Prinzhorn/skrollr</a> |
+| Ruby | 2 | ▉ | 69k | #11 <a href="https://github.com/mastodon/mastodon">mastodon/mastodon</a> |
+| Dart | 1 | ▌ | 103k | #3 <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
+| Clojure | 1 | ▌ | 82k | #5 <a href="https://github.com/tonsky/FiraCode">tonsky/FiraCode</a> |
+| Text | 1 | ▌ | 30k | #27 <a href="https://github.com/hagezi/dns-blocklists">hagezi/dns-blocklists</a> |
+| Shell | 1 | ▌ | 29k | #31 <a href="https://github.com/OthmanAdi/planning-with-files">OthmanAdi/planning-with-files</a> |
+| Fluent | 1 | ▌ | 19k | #48 <a href="https://github.com/janeczku/calibre-web">janeczku/calibre-web</a> |
+| C# | 1 | ▌ | 15k | #68 <a href="https://github.com/srwi/EverythingToolbar">srwi/EverythingToolbar</a> |
+| Swift | 1 | ▌ | 14k | #72 <a href="https://github.com/seemoo-lab/openhaystack">seemoo-lab/openhaystack</a> |
+| Elixir | 1 | ▌ | 13k | #88 <a href="https://github.com/h4cc/awesome-elixir">h4cc/awesome-elixir</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +768,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Europe:</b> 🇦🇹 <a href="./austria.md">Austria</a> · 🇧🇪 <a href="./belgium.md">Belgium</a> · 🇫🇷 <a href="./france.md">France</a> · 🇱🇮 <a href="./liechtenstein.md">Liechtenstein</a> · 🇱🇺 <a href="./luxembourg.md">Luxembourg</a> · 🇲🇨 <a href="./monaco.md">Monaco</a> · 🇳🇱 <a href="./netherlands.md">Netherlands</a> · 🇨🇭 <a href="./switzerland.md">Switzerland</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./georgia.md">← 🇬🇪 Georgia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./ghana.md">🇬🇭 Ghana →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

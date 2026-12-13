@@ -4,39 +4,40 @@
 
 # 🇬🇶 Equatorial Guinea
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><a href="../equatorial-guinea.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/equatorial-guinea.md">Top Contributors</a></sub>
+| <a href="../equatorial-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 57</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 88</sub> | <a href="../contributors/equatorial-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 42</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **88** | 06 Dec 2026 | <a href="../../data/developers/GQ.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;142 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GQ.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/gracycode"><img src="https://avatars.githubusercontent.com/u/150008906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gracycode"><b>Chidimma Grace</b></a><br><sub>&#64;gracycode</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">10</td>
 <td><sub>Malabo, Equatorial Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/Owono2001"><img src="https://avatars.githubusercontent.com/u/94006907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Owono2001"><b>Pedro Fabian Owono</b></a><br><sub>&#64;Owono2001</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">25</td>
 <td><sub>Malabo, Equatorial Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/seamuddin"><img src="https://avatars.githubusercontent.com/u/38663656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seamuddin"><b>Seam uddin</b></a><br><sub>&#64;seamuddin</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">50</td>
@@ -640,6 +641,22 @@
 </tbody>
 </table>
 
+## 📍 By city
+
+<details>
+<summary><b>Top 4 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Malabo | 28 | ████████ | #1 <a href="https://github.com/gracycode">&#64;gracycode</a> |
+| Guinea Ecuatorial | 20 | █████▊ | #10 <a href="https://github.com/cdoaweb">&#64;cdoaweb</a> |
+| Djibloho | 3 | ▉ | #34 <a href="https://github.com/danielengonga">&#64;danielengonga</a> |
+| Equatorial Guinea (GQ) | 3 | ▉ | #36 <a href="https://github.com/nofreshcrisscross">&#64;nofreshcrisscross</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -651,7 +668,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇨🇫 <a href="./central-african-republic.md">Central African Republic</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇦 <a href="./gabon.md">Gabon</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a> · 🇸🇹 <a href="./sao-tome-principe.md">São Tomé &amp; Príncipe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./el-salvador.md">← 🇸🇻 El Salvador</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./eritrea.md">🇪🇷 Eritrea →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

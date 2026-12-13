@@ -4,41 +4,42 @@
 
 # 🇨🇨 Cocos (Keeling) Islands
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/cocos-keeling-islands.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/cocos-keeling-islands.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 7</sub> | <a href="./developers/cocos-keeling-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 3</sub></a> | <a href="./contributors/cocos-keeling-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **7** | 13 Dec 2026 | <a href="../data/CC.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>7</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CC.json">JSON</a>
 
 > **Not yet re-verified.** 3 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/rohwid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohwid/auto-nvidia-cuda-driver"><b>rohwid/auto-nvidia-cuda-driver</b></a><br><sub>Installation script to install Nvidia driver and CUDA automatically in Ubuntu</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Justct.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Justct/justct.github.io"><b>Justct/justct.github.io</b></a><br><sub>Home Page</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/ImminentDisasterTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImminentDisasterTeam/gmtk-jam-2021-project"><b>ImminentDisasterTeam/gmtk-jam-2021-project</b></a><br><sub>Team submission for GMTK-2021</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -75,6 +76,20 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>4 languages</b> — led by No language detected (4 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 4 | ████████ | 2 | #4 <a href="https://github.com/zklaunch-app/data-handler">zklaunch-app/data-handler</a> |
+| Shell | 1 | ██ | 6 | #1 <a href="https://github.com/rohwid/auto-nvidia-cuda-driver">rohwid/auto-nvidia-cuda-driver</a> |
+| HTML | 1 | ██ | 3 | #2 <a href="https://github.com/Justct/justct.github.io">Justct/justct.github.io</a> |
+| C# | 1 | ██ | 2 | #3 <a href="https://github.com/ImminentDisasterTeam/gmtk-jam-2021-project">ImminentDisasterTeam/gmtk-jam-2021-proj…</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -88,7 +103,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Australia and New Zealand:</b> 🇦🇺 <a href="./australia.md">Australia</a> · 🇨🇽 <a href="./christmas-island.md">Christmas Island</a> · 🇳🇿 <a href="./new-zealand.md">New Zealand</a> · 🇳🇫 <a href="./norfolk-island.md">Norfolk Island</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./christmas-island.md">← 🇨🇽 Christmas Island</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./colombia.md">🇨🇴 Colombia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

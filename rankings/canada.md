@@ -4,39 +4,40 @@
 
 # 🇨🇦 Canada
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/canada.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/canada.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 178</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 12 Dec 2026 | <a href="../data/CA.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.1M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CA.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/ultraworkers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultraworkers/claw-code"><b>ultraworkers/claw-code</b></a><br><sub>An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human int…</sub></td>
 <td align="right"><b>194,621</b></td>
 <td align="right">106,759</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/thedaviddias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedaviddias/Front-End-Checklist"><b>thedaviddias/Front-End-Checklist</b></a><br><sub>🗂 The essential checklist for modern web development, for humans and AI agents</sub></td>
 <td align="right"><b>74,998</b></td>
 <td align="right">6,767</td>
 <td>MDX</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/gorhill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gorhill/uBlock"><b>gorhill/uBlock</b></a><br><sub>uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.</sub></td>
 <td align="right"><b>70,187</b></td>
 <td align="right">4,484</td>
@@ -724,6 +725,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by TypeScript (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 19 | ████████ | 296k | #10 <a href="https://github.com/tobi/qmd">tobi/qmd</a> |
+| JavaScript | 16 | ██████▊ | 340k | #3 <a href="https://github.com/gorhill/uBlock">gorhill/uBlock</a> |
+| Python | 14 | █████▉ | 254k | #5 <a href="https://github.com/ziishaned/learn-regex">ziishaned/learn-regex</a> |
+| No language detected | 9 | ███▊ | 180k | #7 <a href="https://github.com/k88hudson/git-flight-rules">k88hudson/git-flight-rules</a> |
+| Go | 9 | ███▊ | 180k | #8 <a href="https://github.com/tailscale/tailscale">tailscale/tailscale</a> |
+| Rust | 6 | ██▌ | 271k | #1 <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
+| Jupyter Notebook | 3 | █▎ | 63k | #17 <a href="https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers">CamDavidsonPilon/Probabilistic-Programm…</a> |
+| C++ | 3 | █▎ | 62k | #13 <a href="https://github.com/ossrs/srs">ossrs/srs</a> |
+| C# | 3 | █▎ | 56k | #18 <a href="https://github.com/Devolutions/UniGetUI">Devolutions/UniGetUI</a> |
+| C | 3 | █▎ | 50k | #31 <a href="https://github.com/ExistentialAudio/BlackHole">ExistentialAudio/BlackHole</a> |
+| Objective-C | 2 | ▉ | 34k | #25 <a href="https://github.com/MustangYM/WeChatExtension-ForMac">MustangYM/WeChatExtension-ForMac</a> |
+| Swift | 2 | ▉ | 21k | #71 <a href="https://github.com/mrkai77/Loop">mrkai77/Loop</a> |
+| MDX | 1 | ▍ | 75k | #2 <a href="https://github.com/thedaviddias/Front-End-Checklist">thedaviddias/Front-End-Checklist</a> |
+| Batchfile | 1 | ▍ | 30k | #12 <a href="https://github.com/realpython/python-guide">realpython/python-guide</a> |
+| HTML | 1 | ▍ | 29k | #15 <a href="https://github.com/wesbos/JavaScript30">wesbos/JavaScript30</a> |
+| Emacs Lisp | 1 | ▍ | 25k | #21 <a href="https://github.com/syl20bnr/spacemacs">syl20bnr/spacemacs</a> |
+| Dart | 1 | ▍ | 23k | #24 <a href="https://github.com/ImranR98/Obtainium">ImranR98/Obtainium</a> |
+| Vue | 1 | ▍ | 17k | #42 <a href="https://github.com/airyland/vux">airyland/vux</a> |
+| PHP | 1 | ▍ | 17k | #46 <a href="https://github.com/briannesbitt/Carbon">briannesbitt/Carbon</a> |
+| TeX | 1 | ▍ | 15k | #54 <a href="https://github.com/vdumoulin/conv_arithmetic">vdumoulin/conv&#95;arithmetic</a> |
+| Shell | 1 | ▍ | 13k | #65 <a href="https://github.com/alex000kim/nsfw_data_scraper">alex000kim/nsfw&#95;data&#95;scraper</a> |
+| Markdown | 1 | ▍ | 12k | #69 <a href="https://github.com/adambard/learnxinyminutes-docs">adambard/learnxinyminutes-docs</a> |
+| Cython | 1 | ▍ | 12k | #73 <a href="https://github.com/MagicStack/uvloop">MagicStack/uvloop</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern America:</b> 🇧🇲 <a href="./bermuda.md">Bermuda</a> · 🇬🇱 <a href="./greenland.md">Greenland</a> · 🇵🇲 <a href="./st-pierre-miquelon.md">St. Pierre &amp; Miquelon</a> · 🇺🇸 <a href="./united-states.md">United States</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./cameroon.md">← 🇨🇲 Cameroon</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./cape-verde.md">🇨🇻 Cape Verde →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

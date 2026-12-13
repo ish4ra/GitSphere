@@ -4,19 +4,20 @@
 
 # 🇸🇳 Senegal
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><a href="../senegal.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/senegal.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 448</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 134</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **134** | 26 Nov 2026 | <a href="../../data/contributors/SN.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SN.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>04 Dec 2025</b> to <b>04 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/traorecheikh"><img src="https://avatars.githubusercontent.com/u/63582071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/traorecheikh"><b>Cheikh Ahmed Tijani Traoré</b></a><br><sub>&#64;traorecheikh · 7 followers</sub></td>
 <td align="right"><b>4,204</b></td>
 <td align="right">4,025</td>
@@ -33,7 +34,7 @@
 <td align="right">52</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/utachicodes"><img src="https://avatars.githubusercontent.com/u/147827751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utachicodes"><b>Abdoullah Ndao</b></a><br><sub>&#64;utachicodes · 25 followers</sub></td>
 <td align="right"><b>3,000</b></td>
 <td align="right">2,683</td>
@@ -42,7 +43,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/iib0011"><img src="https://avatars.githubusercontent.com/u/58892076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iib0011"><b>Ibrahima G. Coulibaly</b></a><br><sub>&#64;iib0011 · 121 followers</sub></td>
 <td align="right"><b>1,900</b></td>
 <td align="right">1,821</td>
@@ -923,314 +924,108 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/ridwanediallo"><img src="https://avatars.githubusercontent.com/u/89228743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ridwanediallo"><b>Ridwan Diallo</b></a><br><sub>&#64;ridwanediallo · 150 followers</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">6</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/adamavip"><img src="https://avatars.githubusercontent.com/u/13820842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamavip"><b>Adama Ndour</b></a><br><sub>&#64;adamavip · 7 followers</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">5</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/kayode-adechinan"><img src="https://avatars.githubusercontent.com/u/28058096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kayode-adechinan"><b>Kayode Adechinan</b></a><br><sub>&#64;kayode-adechinan · 7 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/dmx1254"><img src="https://avatars.githubusercontent.com/u/50179354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmx1254"><b>mamadou SY</b></a><br><sub>&#64;dmx1254 · 19 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/LebzoDev"><img src="https://avatars.githubusercontent.com/u/44217902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LebzoDev"><b>LebzoDev</b></a><br><sub>&#64;LebzoDev · 64 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/xarala221"><img src="https://avatars.githubusercontent.com/u/28984071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xarala221"><b>Ousseynou Diop</b></a><br><sub>&#64;xarala221 · 110 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/BounAbdallah"><img src="https://avatars.githubusercontent.com/u/99214329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BounAbdallah"><b>Bouna Bin Abdallah Dramé</b></a><br><sub>&#64;BounAbdallah · 14 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/assane05"><img src="https://avatars.githubusercontent.com/u/67468542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assane05"><b>#dev2.0</b></a><br><sub>&#64;assane05 · 2 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/syibrahima31"><img src="https://avatars.githubusercontent.com/u/57324028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syibrahima31"><b>Ibrahima SY</b></a><br><sub>&#64;syibrahima31 · 95 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/lamine2000"><img src="https://avatars.githubusercontent.com/u/51838776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lamine2000"><b>Lamine Gueye</b></a><br><sub>&#64;lamine2000 · 40 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">4</td>
-<td align="right">3</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/abdoukhadre-searching"><img src="https://avatars.githubusercontent.com/u/80549619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoukhadre-searching"><b>Gaoussou Abdou Khadre NDIAYE</b></a><br><sub>&#64;abdoukhadre-searching · 7 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/MMG739"><img src="https://avatars.githubusercontent.com/u/107469591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MMG739"><b>Mouhamadou Moustapha Gueye</b></a><br><sub>&#64;MMG739 · 8 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/khadija23"><img src="https://avatars.githubusercontent.com/u/46113859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadija23"><b>Khady Kama</b></a><br><sub>&#64;khadija23 · 7 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/abdoulDaff"><img src="https://avatars.githubusercontent.com/u/69810054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoulDaff"><b>abdoulDaff</b></a><br><sub>&#64;abdoulDaff · 14 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/Ousoka"><img src="https://avatars.githubusercontent.com/u/102234876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ousoka"><b>Ousmane KA</b></a><br><sub>&#64;Ousoka · 27 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/GEORGESMICHELNGOR"><img src="https://avatars.githubusercontent.com/u/158268157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GEORGESMICHELNGOR"><b>GEORGES MICHEL NGOR NDENE</b></a><br><sub>&#64;GEORGESMICHELNGOR · 3 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/diokoutech"><img src="https://avatars.githubusercontent.com/u/46287570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diokoutech"><b>Cheikhou DIOKOU</b></a><br><sub>&#64;diokoutech · 40 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/bambadij"><img src="https://avatars.githubusercontent.com/u/56828901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bambadij"><b>Bambo</b></a><br><sub>&#64;bambadij · 5 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/i2sac"><img src="https://avatars.githubusercontent.com/u/61230778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i2sac"><b>Louis Issac Jean Samba DIOUF</b></a><br><sub>&#64;i2sac · 41 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/ndourbamba18"><img src="https://avatars.githubusercontent.com/u/82464964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndourbamba18"><b>Bamba Ndour</b></a><br><sub>&#64;ndourbamba18 · 3 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">121</td>
-<td><a href="https://github.com/Fallou-Mbengue"><img src="https://avatars.githubusercontent.com/u/83303373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fallou-Mbengue"><b>Fallou Mbengue</b></a><br><sub>&#64;Fallou-Mbengue · 3 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">122</td>
-<td><a href="https://github.com/ManuSquall"><img src="https://avatars.githubusercontent.com/u/29026887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManuSquall"><b>Charles Emmanuel S. Ndiaye</b></a><br><sub>&#64;ManuSquall · 531 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/lappranti"><img src="https://avatars.githubusercontent.com/u/105543557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lappranti"><b>Ndeury Sarré</b></a><br><sub>&#64;lappranti · 5 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/nzomedia"><img src="https://avatars.githubusercontent.com/u/10865283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nzomedia"><b>Youssouf A. TRAORE</b></a><br><sub>&#64;nzomedia · 2 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/Naby-04"><img src="https://avatars.githubusercontent.com/u/111807651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naby-04"><b>Seydina Mohamed Diop</b></a><br><sub>&#64;Naby-04 · 9 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/GasanaElysee12"><img src="https://avatars.githubusercontent.com/u/98966983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GasanaElysee12"><b>MANIMPIRE GASANA Elysee</b></a><br><sub>&#64;GasanaElysee12 · 4 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">127</td>
-<td><a href="https://github.com/ibstelix"><img src="https://avatars.githubusercontent.com/u/11601025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibstelix"><b>Ibrahima Gaye</b></a><br><sub>&#64;ibstelix · 17 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/Muhirwakyeyune"><img src="https://avatars.githubusercontent.com/u/106862929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhirwakyeyune"><b>Muhirwa Salomon</b></a><br><sub>&#64;Muhirwakyeyune · 29 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">129</td>
-<td><a href="https://github.com/orbitturner"><img src="https://avatars.githubusercontent.com/u/39173514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orbitturner"><b>Orbit Turner</b></a><br><sub>&#64;orbitturner · 270 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">130</td>
-<td><a href="https://github.com/ngorseck"><img src="https://avatars.githubusercontent.com/u/34801411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngorseck"><b>Ngor SECK</b></a><br><sub>&#64;ngorseck · 145 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/scicasoft"><img src="https://avatars.githubusercontent.com/u/304336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scicasoft"><b>Cheikh Sidya Camara</b></a><br><sub>&#64;scicasoft · 37 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">132</td>
-<td><a href="https://github.com/diadjii"><img src="https://avatars.githubusercontent.com/u/25727972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diadjii"><b>niijaay&#95;diadji</b></a><br><sub>&#64;diadjii · 35 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">133</td>
-<td><a href="https://github.com/mamadou-wone"><img src="https://avatars.githubusercontent.com/u/63106300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamadou-wone"><b>Mamadou WONE</b></a><br><sub>&#64;mamadou-wone · 27 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">134</td>
-<td><a href="https://github.com/diamil-dev"><img src="https://avatars.githubusercontent.com/u/70403651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diamil-dev"><b>Diam Diallo</b></a><br><sub>&#64;diamil-dev · 6 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–134
+
+<details>
+<summary><b>Ranks 101–134</b></summary>
+
+| # | Developer | Contributions | Commits | PRs | Reviews | Issues |
+| --: | :-- | --: | --: | --: | --: | --: |
+| 101 | [Ridwan Diallo](https://github.com/ridwanediallo) <sub>&#64;ridwanediallo</sub> | **13** | 6 | 3 | 0 | 0 |
+| 102 | [Adama Ndour](https://github.com/adamavip) <sub>&#64;adamavip</sub> | **13** | 5 | 1 | 0 | 0 |
+| 103 | [Kayode Adechinan](https://github.com/kayode-adechinan) <sub>&#64;kayode-adechinan</sub> | **12** | 0 | 0 | 0 | 0 |
+| 104 | [mamadou SY](https://github.com/dmx1254) <sub>&#64;dmx1254</sub> | **11** | 11 | 0 | 0 | 0 |
+| 105 | [LebzoDev](https://github.com/LebzoDev) <sub>&#64;LebzoDev</sub> | **11** | 9 | 0 | 0 | 0 |
+| 106 | [Ousseynou Diop](https://github.com/xarala221) <sub>&#64;xarala221</sub> | **11** | 7 | 0 | 0 | 0 |
+| 107 | [Bouna Bin Abdallah Dramé](https://github.com/BounAbdallah) <sub>&#64;BounAbdallah</sub> | **11** | 5 | 0 | 0 | 0 |
+| 108 | [#dev2.0](https://github.com/assane05) <sub>&#64;assane05</sub> | **11** | 5 | 0 | 0 | 0 |
+| 109 | [Ibrahima SY](https://github.com/syibrahima31) <sub>&#64;syibrahima31</sub> | **11** | 1 | 1 | 0 | 0 |
+| 110 | [Lamine Gueye](https://github.com/lamine2000) <sub>&#64;lamine2000</sub> | **9** | 4 | 3 | 1 | 0 |
+| 111 | [Gaoussou Abdou Khadre NDIAYE](https://github.com/abdoukhadre-searching) <sub>&#64;abdoukhadre-searching</sub> | **9** | 3 | 0 | 0 | 0 |
+| 112 | [Mouhamadou Moustapha Gueye](https://github.com/MMG739) <sub>&#64;MMG739</sub> | **8** | 2 | 0 | 0 | 0 |
+| 113 | [Khady Kama](https://github.com/khadija23) <sub>&#64;khadija23</sub> | **8** | 2 | 0 | 0 | 0 |
+| 114 | [abdoulDaff](https://github.com/abdoulDaff) <sub>&#64;abdoulDaff</sub> | **8** | 1 | 0 | 0 | 0 |
+| 115 | [Ousmane KA](https://github.com/Ousoka) <sub>&#64;Ousoka</sub> | **7** | 6 | 0 | 0 | 0 |
+| 116 | [GEORGES MICHEL NGOR NDENE](https://github.com/GEORGESMICHELNGOR) <sub>&#64;GEORGESMICHELNGOR</sub> | **7** | 4 | 0 | 0 | 0 |
+| 117 | [Cheikhou DIOKOU](https://github.com/diokoutech) <sub>&#64;diokoutech</sub> | **7** | 2 | 0 | 0 | 0 |
+| 118 | [Bambo](https://github.com/bambadij) <sub>&#64;bambadij</sub> | **6** | 5 | 0 | 0 | 0 |
+| 119 | [Louis Issac Jean Samba DIOUF](https://github.com/i2sac) <sub>&#64;i2sac</sub> | **5** | 3 | 0 | 0 | 0 |
+| 120 | [Bamba Ndour](https://github.com/ndourbamba18) <sub>&#64;ndourbamba18</sub> | **5** | 2 | 0 | 0 | 0 |
+| 121 | [Fallou Mbengue](https://github.com/Fallou-Mbengue) <sub>&#64;Fallou-Mbengue</sub> | **5** | 1 | 0 | 0 | 0 |
+| 122 | [Charles Emmanuel S. Ndiaye](https://github.com/ManuSquall) <sub>&#64;ManuSquall</sub> | **4** | 3 | 0 | 0 | 0 |
+| 123 | [Ndeury Sarré](https://github.com/lappranti) <sub>&#64;lappranti</sub> | **4** | 3 | 0 | 0 | 0 |
+| 124 | [Youssouf A. TRAORE](https://github.com/nzomedia) <sub>&#64;nzomedia</sub> | **4** | 0 | 2 | 0 | 0 |
+| 125 | [Seydina Mohamed Diop](https://github.com/Naby-04) <sub>&#64;Naby-04</sub> | **3** | 2 | 0 | 0 | 0 |
+| 126 | [MANIMPIRE GASANA Elysee](https://github.com/GasanaElysee12) <sub>&#64;GasanaElysee12</sub> | **3** | 2 | 0 | 0 | 0 |
+| 127 | [Ibrahima Gaye](https://github.com/ibstelix) <sub>&#64;ibstelix</sub> | **2** | 0 | 2 | 0 | 0 |
+| 128 | [Muhirwa Salomon](https://github.com/Muhirwakyeyune) <sub>&#64;Muhirwakyeyune</sub> | **1** | 1 | 0 | 0 | 0 |
+| 129 | [Orbit Turner](https://github.com/orbitturner) <sub>&#64;orbitturner</sub> | **1** | 0 | 0 | 0 | 0 |
+| 130 | [Ngor SECK](https://github.com/ngorseck) <sub>&#64;ngorseck</sub> | **1** | 0 | 0 | 0 | 0 |
+| 131 | [Cheikh Sidya Camara](https://github.com/scicasoft) <sub>&#64;scicasoft</sub> | **1** | 0 | 0 | 0 | 1 |
+| 132 | [niijaay&#95;diadji](https://github.com/diadjii) <sub>&#64;diadjii</sub> | **1** | 0 | 0 | 0 | 0 |
+| 133 | [Mamadou WONE](https://github.com/mamadou-wone) <sub>&#64;mamadou-wone</sub> | **1** | 0 | 1 | 0 | 0 |
+| 134 | [Diam Diallo](https://github.com/diamil-dev) <sub>&#64;diamil-dev</sub> | **1** | 0 | 0 | 0 | 0 |
+
+</details>
+
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Abdoullah Ndao](https://github.com/utachicodes) <sub>&#64;utachicodes</sub> | **261** | #2 |
+| 🥈 | [Alassane Ndoye](https://github.com/aloundoye) <sub>&#64;aloundoye</sub> | **179** | #6 |
+| 🥉 | [Seydina Mouhamet BANE](https://github.com/SeydinaBANE) <sub>&#64;SeydinaBANE</sub> | **130** | #4 |
+| 4 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **112** | #1 |
+| 5 | [Alpha Diop](https://github.com/khossdev) <sub>&#64;khossdev</sub> | **112** | #7 |
+| 6 | [dofbi.eth](https://github.com/dofbi) <sub>&#64;dofbi</sub> | **102** | #10 |
+| 7 | [Lucien](https://github.com/codeurluce) <sub>&#64;codeurluce</sub> | **92** | #16 |
+| 8 | [Seydina Limamou Laye Yade](https://github.com/seydinalimamoulayeyade) <sub>&#64;seydinalimamoulayeyade</sub> | **77** | #5 |
+| 9 | [Abda Lodj](https://github.com/Abdalodj) <sub>&#64;Abdalodj</sub> | **62** | #50 |
+| 10 | [Jeremie Mabiala](https://github.com/jnlandu) <sub>&#64;jnlandu</sub> | **59** | #28 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Ibrahima G. Coulibaly](https://github.com/iib0011) <sub>&#64;iib0011</sub> | **28** | #3 |
+| 🥈 | [Daouda BA](https://github.com/daoodaba975) <sub>&#64;daoodaba975</sub> | **15** | #29 |
+| 🥉 | [Franchis Janel MOKOMBA](https://github.com/pro12x) <sub>&#64;pro12x</sub> | **9** | #35 |
+| 4 | [Ibrahima Gabar Diop](https://github.com/Gblack98) <sub>&#64;Gblack98</sub> | **8** | #9 |
+| 5 | [El Hadji Malick Seck](https://github.com/takanome-dev) <sub>&#64;takanome-dev</sub> | **3** | #38 |
+| 6 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **1** | #1 |
+| 7 | [Alpha Diop](https://github.com/khossdev) <sub>&#64;khossdev</sub> | **1** | #7 |
+| 8 | [zlorg](https://github.com/zlorgoncho1) <sub>&#64;zlorgoncho1</sub> | **1** | #18 |
+| 9 | [Jukoo](https://github.com/Jukoo) <sub>&#64;Jukoo</sub> | **1** | #24 |
+| 10 | [Até Tougué Aristide](https://github.com/atetheone) <sub>&#64;atetheone</sub> | **1** | #36 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Ibrahima Gabar Diop](https://github.com/Gblack98) <sub>&#64;Gblack98</sub> | **65** | #9 |
+| 🥈 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **52** | #1 |
+| 🥉 | [Ibrahima G. Coulibaly](https://github.com/iib0011) <sub>&#64;iib0011</sub> | **35** | #3 |
+| 4 | [Jonathan Musa NDAO](https://github.com/jmndao) <sub>&#64;jmndao</sub> | **23** | #56 |
+| 5 | [Seydina Limamou Laye Yade](https://github.com/seydinalimamoulayeyade) <sub>&#64;seydinalimamoulayeyade</sub> | **22** | #5 |
+| 6 | [dofbi.eth](https://github.com/dofbi) <sub>&#64;dofbi</sub> | **18** | #10 |
+| 7 | [Até Tougué Aristide](https://github.com/atetheone) <sub>&#64;atetheone</sub> | **12** | #36 |
+| 8 | [Médoune Siby Georges Baldé](https://github.com/MedouneSGB) <sub>&#64;MedouneSGB</sub> | **10** | #12 |
+| 9 | [Lucien](https://github.com/codeurluce) <sub>&#64;codeurluce</sub> | **9** | #16 |
+| 10 | [zlorg](https://github.com/zlorgoncho1) <sub>&#64;zlorgoncho1</sub> | **9** | #18 |
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -1244,7 +1039,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./saudi-arabia.md">← 🇸🇦 Saudi Arabia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./serbia.md">🇷🇸 Serbia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,40 @@
 
 # 🇮🇩 Indonesia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/indonesia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/indonesia.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/ID.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;285k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ID.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/HunxByts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HunxByts/GhostTrack"><b>HunxByts/GhostTrack</b></a> <sub>archived</sub><br><sub>Useful tool to track location or mobile number</sub></td>
 <td align="right"><b>21,145</b></td>
 <td align="right">2,864</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/OpenWA"><b>rmyndharis/OpenWA</b></a><br><sub>Free, Open Source, Self-Hosted WhatsApp API Gateway</sub></td>
 <td align="right"><b>17,827</b></td>
 <td align="right">4,173</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Kristories.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kristories/awesome-guidelines"><b>Kristories/awesome-guidelines</b></a><br><sub>Programming style, best practices, and coding conventions.</sub></td>
 <td align="right"><b>11,331</b></td>
 <td align="right">615</td>
@@ -724,6 +725,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by Python (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 18 | ████████ | 61k | #1 <a href="https://github.com/HunxByts/GhostTrack">HunxByts/GhostTrack</a> |
+| JavaScript | 13 | █████▊ | 36k | #6 <a href="https://github.com/faisalman/ua-parser-js">faisalman/ua-parser-js</a> |
+| TypeScript | 12 | █████▍ | 42k | #2 <a href="https://github.com/rmyndharis/OpenWA">rmyndharis/OpenWA</a> |
+| No language detected | 11 | ████▉ | 46k | #3 <a href="https://github.com/Kristories/awesome-guidelines">Kristories/awesome-guidelines</a> |
+| PHP | 9 | ████ | 12k | #35 <a href="https://github.com/laravolt/avatar">laravolt/avatar</a> |
+| Go | 8 | ███▌ | 19k | #12 <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice">aldinokemal/go-whatsapp-web-multidevice</a> |
+| Shell | 6 | ██▋ | 17k | #7 <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS">alsyundawy/Microsoft-Office-For-MacOS</a> |
+| HTML | 3 | █▍ | 10k | #17 <a href="https://github.com/bangtutorial/bang-motion">bangtutorial/bang-motion</a> |
+| Kotlin | 3 | █▍ | 10k | #8 <a href="https://github.com/zetbaitsu/Compressor">zetbaitsu/Compressor</a> |
+| CSS | 3 | █▍ | 7.3k | #16 <a href="https://github.com/stisla/stisla">stisla/stisla</a> |
+| Java | 2 | ▉ | 5.0k | #18 <a href="https://github.com/anggrayudi/android-hidden-api">anggrayudi/android-hidden-api</a> |
+| Jupyter Notebook | 2 | ▉ | 2.2k | #75 <a href="https://github.com/ardha27/AI-Song-Cover-RVC">ardha27/AI-Song-Cover-RVC</a> |
+| Lua | 1 | ▌ | 3.6k | #19 <a href="https://github.com/raexera/yoru">raexera/yoru</a> |
+| Astro | 1 | ▌ | 2.0k | #34 <a href="https://github.com/hilmanski/freeStuffDev">hilmanski/freeStuffDev</a> |
+| Swift | 1 | ▌ | 1.9k | #42 <a href="https://github.com/kevinhermawan/Ollamac">kevinhermawan/Ollamac</a> |
+| CMake | 1 | ▌ | 1.9k | #44 <a href="https://github.com/ruslo/hunter">ruslo/hunter</a> |
+| Crystal | 1 | ▌ | 1.5k | #55 <a href="https://github.com/hendisantika/List-All-Programming-Telegram-Group">hendisantika/List-All-Programming-Teleg…</a> |
+| SQL | 1 | ▌ | 1.4k | #61 <a href="https://github.com/cahyadsn/wilayah">cahyadsn/wilayah</a> |
+| C# | 1 | ▌ | 1.3k | #66 <a href="https://github.com/go2ismail/Asp.Net-Core-Inventory-Order-Management-System">go2ismail/Asp.Net-Core-Inventory-Order-…</a> |
+| Scala | 1 | ▌ | 1.1k | #83 <a href="https://github.com/raymondchins/Bridgeplay">raymondchins/Bridgeplay</a> |
+| SCSS | 1 | ▌ | 1.1k | #91 <a href="https://github.com/piharpi/jekyll-klise">piharpi/jekyll-klise</a> |
+| Dart | 1 | ▌ | 959 | #96 <a href="https://github.com/sunarya-thito/shadcn_flutter">sunarya-thito/shadcn&#95;flutter</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South-eastern Asia:</b> 🇧🇳 <a href="./brunei.md">Brunei</a> · 🇰🇭 <a href="./cambodia.md">Cambodia</a> · 🇱🇦 <a href="./laos.md">Laos</a> · 🇲🇾 <a href="./malaysia.md">Malaysia</a> · 🇲🇲 <a href="./myanmar-burma.md">Myanmar (Burma)</a> · 🇵🇭 <a href="./philippines.md">Philippines</a> · 🇸🇬 <a href="./singapore.md">Singapore</a> · 🇹🇭 <a href="./thailand.md">Thailand</a> · 🇹🇱 <a href="./timor-leste.md">Timor-Leste</a> · 🇻🇳 <a href="./vietnam.md">Vietnam</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./india.md">← 🇮🇳 India</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./iran.md">🇮🇷 Iran →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

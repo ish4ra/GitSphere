@@ -4,39 +4,40 @@
 
 # 🇧🇬 Bulgaria
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/bulgaria.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/bulgaria.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 168</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/BG.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;251k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BG.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/bobeff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobeff/open-source-games"><b>bobeff/open-source-games</b></a><br><sub>A list of open source games.</sub></td>
 <td align="right"><b>19,060</b></td>
 <td align="right">1,920</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/erusev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erusev/parsedown"><b>erusev/parsedown</b></a><br><sub>Better Markdown Parser in PHP</sub></td>
 <td align="right"><b>15,049</b></td>
 <td align="right">1,132</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/krasimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krasimir/react-in-patterns"><b>krasimir/react-in-patterns</b></a><br><sub>A free book that talks about design patterns/techniques used while developing with React.</sub></td>
 <td align="right"><b>13,570</b></td>
 <td align="right">976</td>
@@ -724,6 +725,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by JavaScript (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 16 | ████████ | 41k | #3 <a href="https://github.com/krasimir/react-in-patterns">krasimir/react-in-patterns</a> |
+| C++ | 11 | █████▌ | 32k | #4 <a href="https://github.com/ggerganov/kbd-audio">ggerganov/kbd-audio</a> |
+| C# | 11 | █████▌ | 19k | #11 <a href="https://github.com/dbrizov/NaughtyAttributes">dbrizov/NaughtyAttributes</a> |
+| TypeScript | 10 | █████ | 23k | #7 <a href="https://github.com/petyosi/react-virtuoso">petyosi/react-virtuoso</a> |
+| Python | 8 | ████ | 32k | #1 <a href="https://github.com/bobeff/open-source-games">bobeff/open-source-games</a> |
+| No language detected | 6 | ███ | 14k | #15 <a href="https://github.com/bbatsov/clojure-style-guide">bbatsov/clojure-style-guide</a> |
+| PHP | 5 | ██▌ | 20k | #2 <a href="https://github.com/erusev/parsedown">erusev/parsedown</a> |
+| Emacs Lisp | 5 | ██▌ | 13k | #10 <a href="https://github.com/bbatsov/prelude">bbatsov/prelude</a> |
+| Java | 5 | ██▌ | 7.1k | #24 <a href="https://github.com/presmihaylov/booknotes">presmihaylov/booknotes</a> |
+| HTML | 4 | ██ | 12k | #8 <a href="https://github.com/bobbyiliev/introduction-to-bash-scripting">bobbyiliev/introduction-to-bash-scripti…</a> |
+| Go | 4 | ██ | 6.6k | #35 <a href="https://github.com/yyyar/gobetween">yyyar/gobetween</a> |
+| Jupyter Notebook | 4 | ██ | 5.8k | #28 <a href="https://github.com/curiousily/Getting-Things-Done-with-Pytorch">curiousily/Getting-Things-Done-with-Pyt…</a> |
+| Kotlin | 2 | █ | 5.2k | #23 <a href="https://github.com/Ivy-Apps/ivy-wallet">Ivy-Apps/ivy-wallet</a> |
+| Jinja | 1 | ▌ | 6.5k | #6 <a href="https://github.com/spantaleev/matrix-docker-ansible-deploy">spantaleev/matrix-docker-ansible-deploy</a> |
+| CSS | 1 | ▌ | 3.9k | #19 <a href="https://github.com/nakov/Practical-Cryptography-for-Developers-Book">nakov/Practical-Cryptography-for-Develo…</a> |
+| Objective-C | 1 | ▌ | 2.3k | #31 <a href="https://github.com/robbdimitrov/RDVTabBarController">robbdimitrov/RDVTabBarController</a> |
+| PowerShell | 1 | ▌ | 2.2k | #33 <a href="https://github.com/Tavris1/ComfyUI-Easy-Install">Tavris1/ComfyUI-Easy-Install</a> |
+| C | 1 | ▌ | 1.5k | #43 <a href="https://github.com/OLIMEX/OLINUXINO">OLIMEX/OLINUXINO</a> |
+| Nim | 1 | ▌ | 1.3k | #52 <a href="https://github.com/metacraft-labs/codetracer">metacraft-labs/codetracer</a> |
+| Batchfile | 1 | ▌ | 1.1k | #65 <a href="https://github.com/npocmaka/batch.scripts">npocmaka/batch.scripts</a> |
+| GDScript | 1 | ▌ | 1.0k | #72 <a href="https://github.com/Whimfoome/godot-FirstPersonStarter">Whimfoome/godot-FirstPersonStarter</a> |
+| Shell | 1 | ▌ | 819 | #86 <a href="https://github.com/hkdobrev/cleanmac">hkdobrev/cleanmac</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Europe:</b> 🇧🇾 <a href="./belarus.md">Belarus</a> · 🇨🇿 <a href="./czechia.md">Czechia</a> · 🇭🇺 <a href="./hungary.md">Hungary</a> · 🇲🇩 <a href="./moldova.md">Moldova</a> · 🇵🇱 <a href="./poland.md">Poland</a> · 🇷🇴 <a href="./romania.md">Romania</a> · 🇷🇺 <a href="./russia.md">Russia</a> · 🇸🇰 <a href="./slovakia.md">Slovakia</a> · 🇺🇦 <a href="./ukraine.md">Ukraine</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./brunei.md">← 🇧🇳 Brunei</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./burkina-faso.md">🇧🇫 Burkina Faso →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

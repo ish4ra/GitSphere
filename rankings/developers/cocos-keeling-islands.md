@@ -4,39 +4,40 @@
 
 # 🇨🇨 Cocos (Keeling) Islands
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-<sub><a href="../cocos-keeling-islands.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/cocos-keeling-islands.md">Top Contributors</a></sub>
+| <a href="../cocos-keeling-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 7</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 3</sub> | <a href="../contributors/cocos-keeling-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **3** | 06 Dec 2026 | <a href="../../data/developers/CC.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;147 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CC.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/rohwid"><img src="https://avatars.githubusercontent.com/u/9447439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohwid"><b>Rohman Widiyanto</b></a><br><sub>&#64;rohwid</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">55</td>
 <td><sub>Cocos (Keeling) Islands</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/epichelloguy"><img src="https://avatars.githubusercontent.com/u/154279315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/epichelloguy"><b>epichelloguy</b></a><br><sub>&#64;epichelloguy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Cocos (Keeling) Islands</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/hotmailcity"><img src="https://avatars.githubusercontent.com/u/23652325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hotmailcity"><b>WEnig WORT</b></a><br><sub>&#64;hotmailcity</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -56,7 +57,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Australia and New Zealand:</b> 🇦🇺 <a href="./australia.md">Australia</a> · 🇨🇽 <a href="./christmas-island.md">Christmas Island</a> · 🇳🇿 <a href="./new-zealand.md">New Zealand</a> · 🇳🇫 <a href="./norfolk-island.md">Norfolk Island</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./christmas-island.md">← 🇨🇽 Christmas Island</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./colombia.md">🇨🇴 Colombia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

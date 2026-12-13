@@ -4,39 +4,40 @@
 
 # 🇴🇲 Oman
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/oman.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/oman.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟡 402</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 119</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/OM.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;25k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/OM.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/DiPlay"><b>shihabal3amri/DiPlay</b></a><br><sub>Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.</sub></td>
 <td align="right"><b>14,658</b></td>
 <td align="right">1,880</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/sanjeed5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanjeed5/awesome-cursor-rules-mdc"><b>sanjeed5/awesome-cursor-rules-mdc</b></a><br><sub>Curated list of awesome Cursor Rules .mdc files</sub></td>
 <td align="right"><b>3,589</b></td>
 <td align="right">456</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Zerx0r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zerx0r/Kage"><b>Zerx0r/Kage</b></a> <sub>archived</sub><br><sub>Kage is Graphical User Interface for Metasploit Meterpreter and Session Handler</sub></td>
 <td align="right"><b>1,235</b></td>
 <td align="right">284</td>
@@ -724,6 +725,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by Python (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 16 | ████████ | 4.5k | #2 <a href="https://github.com/sanjeed5/awesome-cursor-rules-mdc">sanjeed5/awesome-cursor-rules-mdc</a> |
+| TypeScript | 16 | ████████ | 1.4k | #8 <a href="https://github.com/Aslemammad/vitext">Aslemammad/vitext</a> |
+| No language detected | 9 | ████▌ | 1.1k | #4 <a href="https://github.com/AhmedBafkir/DLiPA">AhmedBafkir/DLiPA</a> |
+| JavaScript | 9 | ████▌ | 795 | #5 <a href="https://github.com/HosseinShabani/react-native-modern-datepicker">HosseinShabani/react-native-modern-date…</a> |
+| Jupyter Notebook | 7 | ███▌ | 123 | #18 <a href="https://github.com/prp-e/persian_ocr_project">prp-e/persian&#95;ocr&#95;project</a> |
+| HTML | 7 | ███▌ | 23 | #60 <a href="https://github.com/msd-amoli/highfalutin-lock-637">msd-amoli/highfalutin-lock-637</a> |
+| PHP | 6 | ███ | 62 | #27 <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce">PhazeRoOman/thawani-for-woocommerce</a> |
+| Kotlin | 5 | ██▌ | 15k | #1 <a href="https://github.com/shihabal3amri/DiPlay">shihabal3amri/DiPlay</a> |
+| Vue | 4 | ██ | 1.3k | #3 <a href="https://github.com/Zerx0r/Kage">Zerx0r/Kage</a> |
+| C++ | 3 | █▌ | 335 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
+| Dart | 3 | █▌ | 22 | #38 <a href="https://github.com/abom-me/Lockit">abom-me/Lockit</a> |
+| Java | 2 | █ | 14 | #48 <a href="https://github.com/salim3dd/MPSound_Local">salim3dd/MPSound&#95;Local</a> |
+| Swift | 2 | █ | 10 | #56 <a href="https://github.com/taaa22/Qibla-Swift4">taaa22/Qibla-Swift4</a> |
+| Rust | 2 | █ | 6 | #87 <a href="https://github.com/anamendocoder/FarmForge">anamendocoder/FarmForge</a> |
+| Go | 1 | ▌ | 157 | #12 <a href="https://github.com/Zerx0r/dvenom">Zerx0r/dvenom</a> |
+| Svelte | 1 | ▌ | 76 | #20 <a href="https://github.com/HosseinShabani/svelte-checkbox">HosseinShabani/svelte-checkbox</a> |
+| QML | 1 | ▌ | 59 | #23 <a href="https://github.com/foxoman/pdftoword">foxoman/pdftoword</a> |
+| TeX | 1 | ▌ | 43 | #26 <a href="https://github.com/sweelam/microservices-architecture-talks">sweelam/microservices-architecture-talks</a> |
+| C# | 1 | ▌ | 30 | #29 <a href="https://github.com/nRafinia/Emby.Subtitle.Subscene">nRafinia/Emby.Subtitle.Subscene</a> |
+| Lua | 1 | ▌ | 27 | #30 <a href="https://github.com/zidhuss/neotest-minitest">zidhuss/neotest-minitest</a> |
+| Shell | 1 | ▌ | 24 | #31 <a href="https://github.com/sanjeed5/new-mac-setup">sanjeed5/new-mac-setup</a> |
+| PLpgSQL | 1 | ▌ | 21 | #33 <a href="https://github.com/heydardsm/topn">heydardsm/topn</a> |
+| Prolog | 1 | ▌ | 3 | #79 <a href="https://github.com/codestamp/CUDA-on-Qt-Creator">codestamp/CUDA-on-Qt-Creator</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇰🇼 <a href="./kuwait.md">Kuwait</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./norway.md">← 🇳🇴 Norway</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./pakistan.md">🇵🇰 Pakistan →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

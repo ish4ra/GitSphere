@@ -4,19 +4,20 @@
 
 # 🇨🇽 Christmas Island
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-<sub><a href="../christmas-island.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/christmas-island.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../christmas-island.md">⭐<br><sub>Repositories</sub><br><sub>🟡 86</sub></a> | <a href="../developers/christmas-island.md">👥<br><sub>Developers</sub><br><sub>🟢 67</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 18</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **18** | 06 Dec 2026 | <a href="../../data/contributors/CX.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CX.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>07 Dec 2025</b> to <b>07 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/BiteTheDDDDt"><img src="https://avatars.githubusercontent.com/u/7939630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BiteTheDDDDt"><b>Pxl</b></a><br><sub>&#64;BiteTheDDDDt · 69 followers</sub></td>
 <td align="right"><b>718</b></td>
 <td align="right">331</td>
@@ -33,7 +34,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/ScriptKitKat"><img src="https://avatars.githubusercontent.com/u/34380354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScriptKitKat"><b>Priscilla Y</b></a><br><sub>&#64;ScriptKitKat · 14 followers</sub></td>
 <td align="right"><b>673</b></td>
 <td align="right">583</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/dee-dee-catorce"><img src="https://avatars.githubusercontent.com/u/228148310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dee-dee-catorce"><b>dee-dee-catorce</b></a><br><sub>&#64;dee-dee-catorce · 55 followers</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">198</td>
@@ -188,6 +189,44 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **181** | #1 |
+| 🥈 | [Priscilla Y](https://github.com/ScriptKitKat) <sub>&#64;ScriptKitKat</sub> | **66** | #2 |
+| 🥉 | [Jakob](https://github.com/Altidias) <sub>&#64;Altidias</sub> | **23** | #4 |
+| 4 | [j0nk0](https://github.com/j0nk0) <sub>&#64;j0nk0</sub> | **2** | #9 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **194** | #1 |
+| 🥈 | [dee-dee-catorce](https://github.com/dee-dee-catorce) <sub>&#64;dee-dee-catorce</sub> | **1** | #3 |
+| 🥉 | [Jakob](https://github.com/Altidias) <sub>&#64;Altidias</sub> | **1** | #4 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [dee-dee-catorce](https://github.com/dee-dee-catorce) <sub>&#64;dee-dee-catorce</sub> | **2** | #3 |
+| 🥈 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **1** | #1 |
+| 🥉 | [QQ强](https://github.com/Johnlyq) <sub>&#64;Johnlyq</sub> | **1** | #5 |
+| 4 | [nv4](https://github.com/nv4) <sub>&#64;nv4</sub> | **1** | #14 |
+| 5 | [duckspiders](https://github.com/duckspiders) <sub>&#64;duckspiders</sub> | **1** | #18 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -200,7 +239,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Australia and New Zealand:</b> 🇦🇺 <a href="./australia.md">Australia</a> · 🇨🇨 <a href="./cocos-keeling-islands.md">Cocos (Keeling) Islands</a> · 🇳🇿 <a href="./new-zealand.md">New Zealand</a> · 🇳🇫 <a href="./norfolk-island.md">Norfolk Island</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./china.md">← 🇨🇳 China</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./cocos-keeling-islands.md">🇨🇨 Cocos (Keeling) Islands →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

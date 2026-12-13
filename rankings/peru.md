@@ -4,39 +4,40 @@
 
 # 🇵🇪 Peru
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/peru.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/peru.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 867</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/PE.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;72k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PE.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/hpneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hpneo/gmaps"><b>hpneo/gmaps</b></a> <sub>archived</sub><br><sub>the easiest way to use Google Maps</sub></td>
 <td align="right"><b>6,960</b></td>
 <td align="right">1,232</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/alainm23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alainm23/planify"><b>alainm23/planify</b></a><br><sub>Task manager with Todoist, Nextcloud &amp; CalDAV support designed for GNOME</sub></td>
 <td align="right"><b>5,847</b></td>
 <td align="right">355</td>
 <td>Vala</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/dcajasn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dcajasn/Riskfolio-Lib"><b>dcajasn/Riskfolio-Lib</b></a><br><sub>Portfolio Optimization in Python</sub></td>
 <td align="right"><b>4,662</b></td>
 <td align="right">747</td>
@@ -724,6 +725,41 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>25 languages</b> — led by TypeScript (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 15 | ████████ | 12k | #6 <a href="https://github.com/CristianOlivera1/openvid">CristianOlivera1/openvid</a> |
+| JavaScript | 14 | ███████▌ | 11k | #1 <a href="https://github.com/hpneo/gmaps">hpneo/gmaps</a> |
+| Python | 13 | ██████▉ | 9.2k | #9 <a href="https://github.com/rafaelmardojai/blanket">rafaelmardojai/blanket</a> |
+| Java | 6 | ███▎ | 3.9k | #13 <a href="https://github.com/devaige/DatePicker">devaige/DatePicker</a> |
+| CSS | 5 | ██▋ | 5.0k | #4 <a href="https://github.com/rafaelmardojai/firefox-gnome-theme">rafaelmardojai/firefox-gnome-theme</a> |
+| C | 4 | ██▏ | 1.4k | #30 <a href="https://github.com/CoreyKaylor/Lightning.NET">CoreyKaylor/Lightning.NET</a> |
+| Swift | 4 | ██▏ | 1.2k | #24 <a href="https://github.com/DeluxeAlonso/UpcomingMovies">DeluxeAlonso/UpcomingMovies</a> |
+| No language detected | 4 | ██▏ | 1.2k | #32 <a href="https://github.com/desdelinux/awesome-odoo">desdelinux/awesome-odoo</a> |
+| PHP | 4 | ██▏ | 976 | #31 <a href="https://github.com/mccarlosen/laravel-mpdf">mccarlosen/laravel-mpdf</a> |
+| Dart | 4 | ██▏ | 892 | #44 <a href="https://github.com/Frave07/Flutter-Delivery-App">Frave07/Flutter-Delivery-App</a> |
+| C++ | 3 | █▋ | 8.2k | #3 <a href="https://github.com/dcajasn/Riskfolio-Lib">dcajasn/Riskfolio-Lib</a> |
+| Kotlin | 3 | █▋ | 3.5k | #7 <a href="https://github.com/devaige/WheelPicker">devaige/WheelPicker</a> |
+| HTML | 3 | █▋ | 1.8k | #17 <a href="https://github.com/MineiToshio/CursosPlatzi">MineiToshio/CursosPlatzi</a> |
+| Jupyter Notebook | 3 | █▋ | 1.3k | #18 <a href="https://github.com/DataScienceResearchPeru/OpenSource-RoadMap-DataScience">DataScienceResearchPeru/OpenSource-Road…</a> |
+| Go | 3 | █▋ | 602 | #58 <a href="https://github.com/bregydoc/gtranslate">bregydoc/gtranslate</a> |
+| Handlebars | 2 | █▏ | 1.3k | #21 <a href="https://github.com/godofredoninja/simply">godofredoninja/simply</a> |
+| C# | 2 | █▏ | 914 | #19 <a href="https://github.com/PieroCastillo/Aura.UI">PieroCastillo/Aura.UI</a> |
+| Vala | 1 | ▌ | 5.8k | #2 <a href="https://github.com/alainm23/planify">alainm23/planify</a> |
+| Blade | 1 | ▌ | 378 | #41 <a href="https://github.com/aleckrh/laravel-sb-admin-2">aleckrh/laravel-sb-admin-2</a> |
+| Lua | 1 | ▌ | 363 | #42 <a href="https://github.com/CoreyKaylor/diffbandit.nvim">CoreyKaylor/diffbandit.nvim</a> |
+| Emacs Lisp | 1 | ▌ | 356 | #43 <a href="https://github.com/emacs-pe/docker-tramp.el">emacs-pe/docker-tramp.el</a> |
+| Ruby | 1 | ▌ | 326 | #46 <a href="https://github.com/continuum/active_importer">continuum/active&#95;importer</a> |
+| Pascal | 1 | ▌ | 264 | #53 <a href="https://github.com/elbereth/DragonUnPACKer">elbereth/DragonUnPACKer</a> |
+| RAML | 1 | ▌ | 233 | #59 <a href="https://github.com/jdiegodcp/ramlfications">jdiegodcp/ramlfications</a> |
+| Smali | 1 | ▌ | 184 | #76 <a href="https://github.com/mriscoc/Sparrow-Extended-UI-for-RIGOL-DHO800_DHO900">mriscoc/Sparrow-Extended-UI-for-RIGOL-D…</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./paraguay.md">← 🇵🇾 Paraguay</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./philippines.md">🇵🇭 Philippines →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

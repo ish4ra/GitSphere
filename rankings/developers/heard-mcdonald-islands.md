@@ -4,39 +4,40 @@
 
 # 🇭🇲 Heard &amp; McDonald Islands
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-<sub><a href="../heard-mcdonald-islands.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/heard-mcdonald-islands.md">Top Contributors</a></sub>
+| <a href="../heard-mcdonald-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 27</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 13</sub> | <a href="../contributors/heard-mcdonald-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 8</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **13** | 06 Dec 2026 | <a href="../../data/developers/HM.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;19 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HM.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/R-Pax"><img src="https://avatars.githubusercontent.com/u/341715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R-Pax"><b>pax</b></a><br><sub>&#64;R-Pax</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td><sub>Heard &amp; McDonald Islands</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/zero-width-space"><img src="https://avatars.githubusercontent.com/u/198437315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zero-width-space"><b>zwsp</b></a><br><sub>&#64;zero-width-space</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Heard Island and McDonald Islands</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Augenstern62"><img src="https://avatars.githubusercontent.com/u/93417587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Augenstern62"><b>Lucas</b></a><br><sub>&#64;Augenstern62</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
@@ -126,7 +127,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Antarctica and sub-Antarctic islands:</b> 🇦🇶 <a href="./antarctica.md">Antarctica</a> · 🇧🇻 <a href="./bouvet-island.md">Bouvet Island</a> · 🇹🇫 <a href="./french-southern-territories.md">French Southern Territories</a> · 🇬🇸 <a href="./south-georgia-south-sandwich-islands.md">South Georgia &amp; South Sandwich Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./haiti.md">← 🇭🇹 Haiti</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/antarctica.md">🧊 Antarctica</a> &nbsp;·&nbsp; <a href="./honduras.md">🇭🇳 Honduras →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

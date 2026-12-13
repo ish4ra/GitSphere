@@ -4,41 +4,42 @@
 
 # 🇮🇴 British Indian Ocean Territory
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/british-indian-ocean-territory.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/british-indian-ocean-territory.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 18</sub> | <a href="./developers/british-indian-ocean-territory.md">👥<br><sub>Developers</sub><br><sub>🟢 8</sub></a> | <a href="./contributors/british-indian-ocean-territory.md">🔥<br><sub>Contributors</sub><br><sub>🟢 2</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **18** | 10 Dec 2026 | <a href="../data/IO.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;269 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IO.json">JSON</a>
 
 > **Not yet re-verified.** 12 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/silkjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silkjs/tedis"><b>silkjs/tedis</b></a><br><sub>redis client with typescript and esnext for nodejs</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/LixvYang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LixvYang/Writing-a-Interpreter-in-Go-Translation"><b>LixvYang/Writing-a-Interpreter-in-Go-Translation</b></a><br><sub>Writing a Interpreter in Go翻译</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">26</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/3rd-Stage-ACP-SUE-ABH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3rd-Stage-ACP-SUE-ABH/Java-Rasterizer"><b>3rd-Stage-ACP-SUE-ABH/Java-Rasterizer</b></a><br><sub>This is a simple real-time software rasterizer</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
@@ -152,6 +153,23 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>7 languages</b> — led by No language detected (10 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 10 | ████████ | 102 | #2 <a href="https://github.com/LixvYang/Writing-a-Interpreter-in-Go-Translation">LixvYang/Writing-a-Interpreter-in-Go-Tr…</a> |
+| Java | 3 | ██▍ | 18 | #3 <a href="https://github.com/3rd-Stage-ACP-SUE-ABH/Java-Rasterizer">3rd-Stage-ACP-SUE-ABH/Java-Rasterizer</a> |
+| TypeScript | 1 | ▊ | 147 | #1 <a href="https://github.com/silkjs/tedis">silkjs/tedis</a> |
+| C# | 1 | ▊ | 2 | #5 <a href="https://github.com/Vitorlas-Devs/friendli-or-angri">Vitorlas-Devs/friendli-or-angri</a> |
+| JavaScript | 1 | ▊ | 0 | #9 <a href="https://github.com/inaplanet/inaplanetfoundation">inaplanet/inaplanetfoundation</a> |
+| Python | 1 | ▊ | 0 | #16 <a href="https://github.com/txdywy/yy">txdywy/yy</a> |
+| Solidity | 1 | ▊ | 0 | #7 <a href="https://github.com/ALGOBLOCKS/algoblocks-genesis-config">ALGOBLOCKS/algoblocks-genesis-config</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -165,7 +183,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./brazil.md">← 🇧🇷 Brazil</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./british-virgin-islands.md">🇻🇬 British Virgin Islands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

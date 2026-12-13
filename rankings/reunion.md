@@ -4,39 +4,40 @@
 
 # 🇷🇪 Réunion
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/reunion.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/reunion.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟡 435</sub></a> | <a href="./contributors/reunion.md">🔥<br><sub>Contributors</sub><br><sub>🟡 102</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/RE.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RE.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/snip"><b>edouard-claude/snip</b></a><br><sub>CLI proxy that reduces LLM token usage by 60-90%. Declarative YAML filters for Claude Code, Cursor, Copilot, Gemini. rt…</sub></td>
 <td align="right"><b>491</b></td>
 <td align="right">50</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/PhilDL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilDL/react-router-gospel-stack"><b>PhilDL/react-router-gospel-stack</b></a><br><sub>React Router (7) monorepo template with pnpm, TypeScript and Turborepo. The react-router app deploys to fly.io or build…</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Diablolend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Diablolend/Alternative-A2DP-Driver"><b>Diablolend/Alternative-A2DP-Driver</b></a><br><sub>For informational and research purposes only! Alternative A2DP Driver is a device driver that replaces Windows 10/11 in…</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">13</td>
@@ -724,6 +725,43 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>27 languages</b> — led by Python (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 18 | ████████ | 101 | #13 <a href="https://github.com/USM-CHU-FGuyon/BlendedICU">USM-CHU-FGuyon/BlendedICU</a> |
+| HTML | 10 | ████▌ | 105 | #9 <a href="https://github.com/jonathan-pyt/pepite">jonathan-pyt/pepite</a> |
+| No language detected | 9 | ████ | 347 | #3 <a href="https://github.com/Diablolend/Alternative-A2DP-Driver">Diablolend/Alternative-A2DP-Driver</a> |
+| PHP | 9 | ████ | 251 | #6 <a href="https://github.com/fvsch/kirby-staticbuilder">fvsch/kirby-staticbuilder</a> |
+| JavaScript | 9 | ████ | 18 | #25 <a href="https://github.com/frozar/gdrive-tree">frozar/gdrive-tree</a> |
+| TypeScript | 8 | ███▌ | 238 | #2 <a href="https://github.com/PhilDL/react-router-gospel-stack">PhilDL/react-router-gospel-stack</a> |
+| Java | 6 | ██▋ | 118 | #7 <a href="https://github.com/alwyn974/MinecraftBOT">alwyn974/MinecraftBOT</a> |
+| Ruby | 5 | ██▎ | 28 | #16 <a href="https://github.com/D3nX/raylib-ruby-ffi">D3nX/raylib-ruby-ffi</a> |
+| C++ | 3 | █▍ | 104 | #8 <a href="https://github.com/m1cr0lab-esp32/esp-now-network-and-wifi-gateway">m1cr0lab-esp32/esp-now-network-and-wifi…</a> |
+| Go | 2 | ▉ | 493 | #1 <a href="https://github.com/edouard-claude/snip">edouard-claude/snip</a> |
+| SCSS | 2 | ▉ | 159 | #4 <a href="https://github.com/fvsch/remarkdown">fvsch/remarkdown</a> |
+| C | 2 | ▉ | 11 | #20 <a href="https://github.com/elmarco/coolkey">elmarco/coolkey</a> |
+| Lua | 2 | ▉ | 9 | #21 <a href="https://github.com/theo-futol/xAdminV2">theo-futol/xAdminV2</a> |
+| Dart | 2 | ▉ | 4 | #41 <a href="https://github.com/Strime/luckyblock">Strime/luckyblock</a> |
+| Haskell | 1 | ▌ | 71 | #10 <a href="https://github.com/guibou/PyF">guibou/PyF</a> |
+| Perl | 1 | ▌ | 30 | #15 <a href="https://github.com/DSIMB/SWORD2">DSIMB/SWORD2</a> |
+| TeX | 1 | ▌ | 30 | #14 <a href="https://github.com/pquentin/nnlp">pquentin/nnlp</a> |
+| Objective-C | 1 | ▌ | 11 | #18 <a href="https://github.com/SquirrelMobile/pdfview">SquirrelMobile/pdfview</a> |
+| QML | 1 | ▌ | 6 | #27 <a href="https://github.com/AntoinePetit95/qgis_style_files_extractor">AntoinePetit95/qgis&#95;style&#95;files&#95;extract…</a> |
+| ShaderLab | 1 | ▌ | 6 | #28 <a href="https://github.com/N3ur0sis/JumpBall">N3ur0sis/JumpBall</a> |
+| PLpgSQL | 1 | ▌ | 5 | #29 <a href="https://github.com/arno974/lizmap-altiProfil">arno974/lizmap-altiProfil</a> |
+| Shell | 1 | ▌ | 3 | #38 <a href="https://github.com/Popwers/mini-bun">Popwers/mini-bun</a> |
+| Visual Basic 6.0 | 1 | ▌ | 2 | #44 <a href="https://github.com/Jlr97470/DELTA_API">Jlr97470/DELTA&#95;API</a> |
+| C# | 1 | ▌ | 1 | #79 <a href="https://github.com/GryphusOneSeven/shellTranslator">GryphusOneSeven/shellTranslator</a> |
+| CSS | 1 | ▌ | 1 | #55 <a href="https://github.com/AshvinPainiaye/Digital-OI-Blog">AshvinPainiaye/Digital-OI-Blog</a> |
+| Kotlin | 1 | ▌ | 1 | #98 <a href="https://github.com/RyusAceVA/FragTrackerApp">RyusAceVA/FragTrackerApp</a> |
+| Vue | 1 | ▌ | 1 | #72 <a href="https://github.com/cha-hine/regie-aksin-display">cha-hine/regie-aksin-display</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +774,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./republic-of-the-congo.md">← 🇨🇬 Republic of the Congo</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./romania.md">🇷🇴 Romania →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

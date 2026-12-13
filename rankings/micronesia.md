@@ -4,41 +4,42 @@
 
 # 🇫🇲 Micronesia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/micronesia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/micronesia.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 20</sub> | <a href="./developers/micronesia.md">👥<br><sub>Developers</sub><br><sub>🟡 27</sub></a> | <a href="./contributors/micronesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 6</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **20** | 12 Dec 2026 | <a href="../data/FM.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>20</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;182 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FM.json">JSON</a>
 
 > **Not yet re-verified.** 15 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/MotherSphere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MotherSphere/NIKKE-Launcher-Check"><b>MotherSphere/NIKKE-Launcher-Check</b></a><br><sub>Read-only check for traces of the November 2026 NIKKE PC launcher compromise. Windows, Linux (Proton, Steam Deck) and m…</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/heyesr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyesr/rgraph"><b>heyesr/rgraph</b></a><br><sub>RGraph is an Open Source JavaScript charts library for websites. Started in 2008, it supports over 60 responsive chart…</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Cassonetto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cassonetto/Argoniano"><b>Cassonetto/Argoniano</b></a><br><sub>Visualizzatore backup piattaforma Argo</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -166,6 +167,24 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>8 languages</b> — led by No language detected (11 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 11 | ████████ | 1 | #4 <a href="https://github.com/Digitaltransform/AMHNEWS">Digitaltransform/AMHNEWS</a> |
+| JavaScript | 2 | █▌ | 59 | #2 <a href="https://github.com/heyesr/rgraph">heyesr/rgraph</a> |
+| HTML | 2 | █▌ | 0 | #9 <a href="https://github.com/einsroby/Schedule01">einsroby/Schedule01</a> |
+| Rust | 1 | ▊ | 119 | #1 <a href="https://github.com/MotherSphere/NIKKE-Launcher-Check">MotherSphere/NIKKE-Launcher-Check</a> |
+| Visual Basic .NET | 1 | ▊ | 2 | #3 <a href="https://github.com/Cassonetto/Argoniano">Cassonetto/Argoniano</a> |
+| Java | 1 | ▊ | 1 | #5 <a href="https://github.com/toshioue/TileMatcherGame">toshioue/TileMatcherGame</a> |
+| R | 1 | ▊ | 0 | #16 <a href="https://github.com/R-e-t-r-o-C-l-o-u-d/SALSA-vintergatan-uwu">R-e-t-r-o-C-l-o-u-d/SALSA-vintergatan-u…</a> |
+| Shell | 1 | ▊ | 0 | #15 <a href="https://github.com/micronesianmacarthur/ARR">micronesianmacarthur/ARR</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -179,7 +198,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇬🇺 <a href="./guam.md">Guam</a> · 🇰🇮 <a href="./kiribati.md">Kiribati</a> · 🇲🇭 <a href="./marshall-islands.md">Marshall Islands</a> · 🇳🇷 <a href="./nauru.md">Nauru</a> · 🇲🇵 <a href="./northern-mariana-islands.md">Northern Mariana Islands</a> · 🇵🇼 <a href="./palau.md">Palau</a> · 🇺🇲 <a href="./u-s-outlying-islands.md">U.S. Outlying Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./mexico.md">← 🇲🇽 Mexico</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./moldova.md">🇲🇩 Moldova →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

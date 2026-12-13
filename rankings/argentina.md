@@ -4,39 +4,40 @@
 
 # 🇦🇷 Argentina
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/argentina.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/argentina.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/AR.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;266k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AR.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/aseprite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aseprite/aseprite"><b>aseprite/aseprite</b></a><br><sub>Animated sprite editor &amp; pixel art tool (Windows, macOS, Linux)</sub></td>
 <td align="right"><b>41,529</b></td>
 <td align="right">9,704</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/dragula"><b>bevacqua/dragula</b></a><br><sub>:ok&#95;hand: Drag and drop so simple it hurts</sub></td>
 <td align="right"><b>22,104</b></td>
 <td align="right">1,908</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/maurosoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maurosoria/dirsearch"><b>maurosoria/dirsearch</b></a><br><sub>Web path scanner</sub></td>
 <td align="right"><b>15,167</b></td>
 <td align="right">2,467</td>
@@ -724,6 +725,42 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>26 languages</b> — led by JavaScript (25 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 25 | ████████ | 62k | #2 <a href="https://github.com/bevacqua/dragula">bevacqua/dragula</a> |
+| Python | 20 | ██████▍ | 48k | #3 <a href="https://github.com/maurosoria/dirsearch">maurosoria/dirsearch</a> |
+| No language detected | 7 | ██▎ | 22k | #6 <a href="https://github.com/anaibol/awesome-serverless">anaibol/awesome-serverless</a> |
+| Go | 5 | █▋ | 11k | #11 <a href="https://github.com/sammwyy/MikuMikuBeam">sammwyy/MikuMikuBeam</a> |
+| TypeScript | 5 | █▋ | 10k | #13 <a href="https://github.com/benjamine/jsondiffpatch">benjamine/jsondiffpatch</a> |
+| Rust | 5 | █▋ | 6.1k | #27 <a href="https://github.com/seppo0010/rsedis">seppo0010/rsedis</a> |
+| C++ | 3 | █ | 43k | #1 <a href="https://github.com/aseprite/aseprite">aseprite/aseprite</a> |
+| C# | 3 | █ | 14k | #8 <a href="https://github.com/devlooped/moq">devlooped/moq</a> |
+| C | 3 | █ | 7.7k | #12 <a href="https://github.com/andmarti1424/sc-im">andmarti1424/sc-im</a> |
+| HTML | 3 | █ | 3.7k | #31 <a href="https://github.com/linuxmobile/hyprland-dots">linuxmobile/hyprland-dots</a> |
+| Java | 3 | █ | 3.3k | #36 <a href="https://github.com/jknack/handlebars.java">jknack/handlebars.java</a> |
+| Ruby | 2 | ▋ | 7.7k | #9 <a href="https://github.com/norman/friendly_id">norman/friendly&#95;id</a> |
+| QML | 2 | ▋ | 4.0k | #25 <a href="https://github.com/snowarch/iNiR">snowarch/iNiR</a> |
+| Jupyter Notebook | 2 | ▋ | 1.9k | #64 <a href="https://github.com/soyHenry/Python-Prep">soyHenry/Python-Prep</a> |
+| Shell | 1 | ▍ | 9.1k | #4 <a href="https://github.com/guarinogabriel/Mac-CLI">guarinogabriel/Mac-CLI</a> |
+| Lua | 1 | ▍ | 1.7k | #30 <a href="https://github.com/SpartanJ/ecode">SpartanJ/ecode</a> |
+| PHP | 1 | ▍ | 1.6k | #34 <a href="https://github.com/neitanod/forceutf8">neitanod/forceutf8</a> |
+| MDX | 1 | ▍ | 1.2k | #48 <a href="https://github.com/codedgar/Puppertino">codedgar/Puppertino</a> |
+| Nim | 1 | ▍ | 1.1k | #55 <a href="https://github.com/juancarlospaco/faster-than-requests">juancarlospaco/faster-than-requests</a> |
+| Starlark | 1 | ▍ | 1.0k | #61 <a href="https://github.com/lucperkins/colossus">lucperkins/colossus</a> |
+| Pug | 1 | ▍ | 930 | #71 <a href="https://github.com/frontend-rescue/keep-up-to-date">frontend-rescue/keep-up-to-date</a> |
+| Nix | 1 | ▍ | 888 | #78 <a href="https://github.com/linuxmobile/shin">linuxmobile/shin</a> |
+| Processing | 1 | ▍ | 879 | #81 <a href="https://github.com/manoloide/AllSketchs">manoloide/AllSketchs</a> |
+| CSS | 1 | ▍ | 817 | #87 <a href="https://github.com/atom-material/atom-material-ui">atom-material/atom-material-ui</a> |
+| Dockerfile | 1 | ▍ | 772 | #91 <a href="https://github.com/aaaguirrep/offensive-docker">aaaguirrep/offensive-docker</a> |
+| Elixir | 1 | ▍ | 719 | #99 <a href="https://github.com/valpackett/httpotion">valpackett/httpotion</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +773,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./antigua-barbuda.md">← 🇦🇬 Antigua &amp; Barbuda</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./armenia.md">🇦🇲 Armenia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

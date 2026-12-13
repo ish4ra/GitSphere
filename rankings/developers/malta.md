@@ -4,39 +4,40 @@
 
 # 🇲🇹 Malta
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><a href="../malta.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/malta.md">Top Contributors</a></sub>
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 780</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 114</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **780** | 06 Dec 2026 | <a href="../../data/developers/MT.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>780</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MT.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar</sub></td>
 <td align="right"><b>4,118</b></td>
 <td align="right">138</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/CarlBugeja"><img src="https://avatars.githubusercontent.com/u/49536529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlBugeja"><b>Carl Bugeja</b></a><br><sub>&#64;CarlBugeja</sub></td>
 <td align="right"><b>662</b></td>
 <td align="right">14</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/nothingismagick"><img src="https://avatars.githubusercontent.com/u/35242872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nothingismagick"><b>nothingismagick</b></a><br><sub>&#64;nothingismagick</sub></td>
 <td align="right"><b>608</b></td>
 <td align="right">113</td>
@@ -721,4768 +722,741 @@
 <td align="right">86</td>
 <td><sub>Malta, Sofia, Bucharest</sub></td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/xontab"><img src="https://avatars.githubusercontent.com/u/4987684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xontab"><b>Shaun Tabone</b></a><br><sub>&#64;xontab</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">45</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/ebosetalee"><img src="https://avatars.githubusercontent.com/u/50168112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebosetalee"><b>Emmanuella Esezobor-Tukpe</b></a><br><sub>&#64;ebosetalee</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">39</td>
-<td><sub>Luqa, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/GODrums"><img src="https://avatars.githubusercontent.com/u/21990230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GODrums"><b>GODrums</b></a><br><sub>&#64;GODrums</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">33</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/christopher3242"><img src="https://avatars.githubusercontent.com/u/52284167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christopher3242"><b>Christopher</b></a><br><sub>&#64;christopher3242</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">27</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/adrogin"><img src="https://avatars.githubusercontent.com/u/42849285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrogin"><b>Alexander Drogin</b></a><br><sub>&#64;adrogin</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/migueldingli1997"><img src="https://avatars.githubusercontent.com/u/23614954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/migueldingli1997"><b>Miguel Dingli</b></a><br><sub>&#64;migueldingli1997</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/camilolucena88"><img src="https://avatars.githubusercontent.com/u/56475977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/camilolucena88"><b>Camilo Lucena</b></a><br><sub>&#64;camilolucena88</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">33</td>
-<td><sub>Swieqi, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/emuel-vassallo"><img src="https://avatars.githubusercontent.com/u/61983362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emuel-vassallo"><b>Emuel</b></a><br><sub>&#64;emuel-vassallo</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">21</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/AFLucas-UOM"><img src="https://avatars.githubusercontent.com/u/129380963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AFLucas-UOM"><b>Andrea Filiberto Lucas</b></a><br><sub>&#64;AFLucas-UOM</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">16</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/MrKalister"><img src="https://avatars.githubusercontent.com/u/90730760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrKalister"><b>Novikov Maksim</b></a><br><sub>&#64;MrKalister</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/jpxue"><img src="https://avatars.githubusercontent.com/u/22230478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpxue"><b>Juan Xuereb</b></a><br><sub>&#64;jpxue</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/neilcamilleri"><img src="https://avatars.githubusercontent.com/u/2395602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neilcamilleri"><b>Neil Camilleri</b></a><br><sub>&#64;neilcamilleri</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/motorro"><img src="https://avatars.githubusercontent.com/u/924536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/motorro"><b>Nikolai Kotchetkov</b></a><br><sub>&#64;motorro</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">49</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/le-oasis"><img src="https://avatars.githubusercontent.com/u/64417495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/le-oasis"><b>Mahmud Oyinloye</b></a><br><sub>&#64;le-oasis</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">33</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/smuriana"><img src="https://avatars.githubusercontent.com/u/3493047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smuriana"><b>Sergio Muriana</b></a><br><sub>&#64;smuriana</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">20</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/francoariel1492"><img src="https://avatars.githubusercontent.com/u/109473409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francoariel1492"><b>Franco Ariel Parente</b></a><br><sub>&#64;francoariel1492</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">34</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/articfox62"><img src="https://avatars.githubusercontent.com/u/172172287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/articfox62"><b>articfox62--</b></a><br><sub>&#64;articfox62</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/tailorvj"><img src="https://avatars.githubusercontent.com/u/1202692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tailorvj"><b>Tailor VJ</b></a><br><sub>&#64;tailorvj</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">47</td>
-<td><sub>Valletta, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/danielefavi"><img src="https://avatars.githubusercontent.com/u/7241290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielefavi"><b>Dan</b></a><br><sub>&#64;danielefavi</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">40</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/spyesx"><img src="https://avatars.githubusercontent.com/u/372514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spyesx"><b>spyesx</b></a><br><sub>&#64;spyesx</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">38</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">121</td>
-<td><a href="https://github.com/kashif-se"><img src="https://avatars.githubusercontent.com/u/5568138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kashif-se"><b>Kashif Sohail</b></a><br><sub>&#64;kashif-se</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">34</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">122</td>
-<td><a href="https://github.com/luyaneluiz"><img src="https://avatars.githubusercontent.com/u/97472989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luyaneluiz"><b>Luyane Luiz</b></a><br><sub>&#64;luyaneluiz</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">29</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/SMenigat"><img src="https://avatars.githubusercontent.com/u/7868768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SMenigat"><b>Samuel Menigat</b></a><br><sub>&#64;SMenigat</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">22</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/opheus2"><img src="https://avatars.githubusercontent.com/u/31169044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/opheus2"><b>orpheusohms</b></a><br><sub>&#64;opheus2</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">26</td>
-<td><sub>Zebbug, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/claylaut"><img src="https://avatars.githubusercontent.com/u/1999085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claylaut"><b>Clayton Lautier</b></a><br><sub>&#64;claylaut</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/Digitelektro"><img src="https://avatars.githubusercontent.com/u/32802255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Digitelektro"><b>Digitelektro</b></a><br><sub>&#64;Digitelektro</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">127</td>
-<td><a href="https://github.com/silvandiepen"><img src="https://avatars.githubusercontent.com/u/5363051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silvandiepen"><b>Sil van Diepen</b></a><br><sub>&#64;silvandiepen</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">316</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/onmotion"><img src="https://avatars.githubusercontent.com/u/12899080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onmotion"><b>Alexandr Kozhevnikov</b></a><br><sub>&#64;onmotion</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">71</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">129</td>
-<td><a href="https://github.com/carmelgafa"><img src="https://avatars.githubusercontent.com/u/15346006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carmelgafa"><b>Carmel Gafa</b></a><br><sub>&#64;carmelgafa</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">36</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">130</td>
-<td><a href="https://github.com/mvitor"><img src="https://avatars.githubusercontent.com/u/21732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvitor"><b>Marcio Matos</b></a><br><sub>&#64;mvitor</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">35</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/jakesant"><img src="https://avatars.githubusercontent.com/u/52170119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakesant"><b>Jake Sant</b></a><br><sub>&#64;jakesant</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">22</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">132</td>
-<td><a href="https://github.com/angusgee"><img src="https://avatars.githubusercontent.com/u/108215590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angusgee"><b>Angus Girvan</b></a><br><sub>&#64;angusgee</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">133</td>
-<td><a href="https://github.com/marcolenzo"><img src="https://avatars.githubusercontent.com/u/6007586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcolenzo"><b>Marco Lenzo</b></a><br><sub>&#64;marcolenzo</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">32</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">134</td>
-<td><a href="https://github.com/NazgulCoder"><img src="https://avatars.githubusercontent.com/u/85739956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NazgulCoder"><b>Nazgul</b></a><br><sub>&#64;NazgulCoder</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">28</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">135</td>
-<td><a href="https://github.com/brendofranca"><img src="https://avatars.githubusercontent.com/u/19381212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brendofranca"><b>Brendo França</b></a><br><sub>&#64;brendofranca</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">136</td>
-<td><a href="https://github.com/Introwerks"><img src="https://avatars.githubusercontent.com/u/9982231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Introwerks"><b>Christian Attard</b></a><br><sub>&#64;Introwerks</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">137</td>
-<td><a href="https://github.com/ErenYay"><img src="https://avatars.githubusercontent.com/u/77413537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErenYay"><b>Eren Yay</b></a><br><sub>&#64;ErenYay</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">138</td>
-<td><a href="https://github.com/imohweb"><img src="https://avatars.githubusercontent.com/u/39197873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imohweb"><b>Imoh Etuk</b></a><br><sub>&#64;imohweb</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">233</td>
-<td><sub>Marsa, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">139</td>
-<td><a href="https://github.com/rusiqe"><img src="https://avatars.githubusercontent.com/u/4772140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rusiqe"><b>Taurai. M</b></a><br><sub>&#64;rusiqe</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">136</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">140</td>
-<td><a href="https://github.com/SysPete"><img src="https://avatars.githubusercontent.com/u/6115812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SysPete"><b>Peter Mottram</b></a><br><sub>&#64;SysPete</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">119</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">141</td>
-<td><a href="https://github.com/enderphan94"><img src="https://avatars.githubusercontent.com/u/15033155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enderphan94"><b>Ender Loc Phan</b></a><br><sub>&#64;enderphan94</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">115</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">142</td>
-<td><a href="https://github.com/amrrizk95"><img src="https://avatars.githubusercontent.com/u/47716776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amrrizk95"><b>amrrizk95</b></a><br><sub>&#64;amrrizk95</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">104</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">143</td>
-<td><a href="https://github.com/ENZOboldi87"><img src="https://avatars.githubusercontent.com/u/58086330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ENZOboldi87"><b>Giuseppe</b></a><br><sub>&#64;ENZOboldi87</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">44</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">144</td>
-<td><a href="https://github.com/KPull"><img src="https://avatars.githubusercontent.com/u/5477536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KPull"><b>Kyle Pullicino</b></a><br><sub>&#64;KPull</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">25</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">145</td>
-<td><a href="https://github.com/sandorTuranszky"><img src="https://avatars.githubusercontent.com/u/11644015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandorTuranszky"><b>Sandor</b></a><br><sub>&#64;sandorTuranszky</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">21</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">146</td>
-<td><a href="https://github.com/andreasschroth"><img src="https://avatars.githubusercontent.com/u/13320551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreasschroth"><b>Andreas Schroth</b></a><br><sub>&#64;andreasschroth</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">17</td>
-<td><sub>St. Julians, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">147</td>
-<td><a href="https://github.com/ZaqueuLima3"><img src="https://avatars.githubusercontent.com/u/31195408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZaqueuLima3"><b>Zaqueu Santos</b></a><br><sub>&#64;ZaqueuLima3</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">11</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">148</td>
-<td><a href="https://github.com/jonmifsud"><img src="https://avatars.githubusercontent.com/u/859775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonmifsud"><b>Jonathan Mifsud</b></a><br><sub>&#64;jonmifsud</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">61</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">149</td>
-<td><a href="https://github.com/JeanAzzopardi"><img src="https://avatars.githubusercontent.com/u/5838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeanAzzopardi"><b>Jean Azzopardi</b></a><br><sub>&#64;JeanAzzopardi</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">60</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">150</td>
-<td><a href="https://github.com/ClementGuerin"><img src="https://avatars.githubusercontent.com/u/1357503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ClementGuerin"><b>Clément Guerin</b></a><br><sub>&#64;ClementGuerin</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">58</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">151</td>
-<td><a href="https://github.com/arogan178"><img src="https://avatars.githubusercontent.com/u/25248102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arogan178"><b>Andrea Bugeja</b></a><br><sub>&#64;arogan178</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">29</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">152</td>
-<td><a href="https://github.com/Heini-Maria"><img src="https://avatars.githubusercontent.com/u/115211431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heini-Maria"><b>Heini-Maria Kotipelto</b></a><br><sub>&#64;Heini-Maria</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">24</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">153</td>
-<td><a href="https://github.com/matthewnessworthy"><img src="https://avatars.githubusercontent.com/u/5653887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matthewnessworthy"><b>Matthew Nessworthy</b></a><br><sub>&#64;matthewnessworthy</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">11</td>
-<td><sub>Gozo, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">154</td>
-<td><a href="https://github.com/gianmarcoalberti"><img src="https://avatars.githubusercontent.com/u/8791619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gianmarcoalberti"><b>Gianmarco Alberti</b></a><br><sub>&#64;gianmarcoalberti</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">155</td>
-<td><a href="https://github.com/aonurozcan"><img src="https://avatars.githubusercontent.com/u/7273908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aonurozcan"><b>A.Onur Özcan</b></a><br><sub>&#64;aonurozcan</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">156</td>
-<td><a href="https://github.com/esraspages"><img src="https://avatars.githubusercontent.com/u/47081279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esraspages"><b>Esra A.</b></a><br><sub>&#64;esraspages</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">157</td>
-<td><a href="https://github.com/theryanwalker"><img src="https://avatars.githubusercontent.com/u/56685359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theryanwalker"><b>Ryan Walker</b></a><br><sub>&#64;theryanwalker</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">4</td>
-<td><sub>Valletta, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">158</td>
-<td><a href="https://github.com/Garfield-Chen"><img src="https://avatars.githubusercontent.com/u/1573598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Garfield-Chen"><b>Garfield</b></a><br><sub>&#64;Garfield-Chen</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">605</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">159</td>
-<td><a href="https://github.com/IdotMaster1"><img src="https://avatars.githubusercontent.com/u/48019206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IdotMaster1"><b>IdotMaster1</b></a><br><sub>&#64;IdotMaster1</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">65</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">160</td>
-<td><a href="https://github.com/seanellul"><img src="https://avatars.githubusercontent.com/u/102472328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seanellul"><b>Sean Ellul</b></a><br><sub>&#64;seanellul</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">64</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">161</td>
-<td><a href="https://github.com/SijanC147"><img src="https://avatars.githubusercontent.com/u/13831460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SijanC147"><b>Sean</b></a><br><sub>&#64;SijanC147</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">59</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">162</td>
-<td><a href="https://github.com/ica574"><img src="https://avatars.githubusercontent.com/u/79566933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ica574"><b>Isaac Cilia Attard</b></a><br><sub>&#64;ica574</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">12</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">163</td>
-<td><a href="https://github.com/STASISNET"><img src="https://avatars.githubusercontent.com/u/32874290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/STASISNET"><b>STASIS</b></a><br><sub>&#64;STASISNET</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">164</td>
-<td><a href="https://github.com/giosue-santoro"><img src="https://avatars.githubusercontent.com/u/73885981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giosue-santoro"><b>Giosuè Santoro</b></a><br><sub>&#64;giosue-santoro</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">165</td>
-<td><a href="https://github.com/Oggivulnar"><img src="https://avatars.githubusercontent.com/u/104931351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oggivulnar"><b>Oggivulnar</b></a><br><sub>&#64;Oggivulnar</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">0</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">166</td>
-<td><a href="https://github.com/roderickvella"><img src="https://avatars.githubusercontent.com/u/55999524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roderickvella"><b>Roderick Vella Galea</b></a><br><sub>&#64;roderickvella</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">36</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">167</td>
-<td><a href="https://github.com/matthewkenely"><img src="https://avatars.githubusercontent.com/u/63400705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matthewkenely"><b>Matthew Kenely</b></a><br><sub>&#64;matthewkenely</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">21</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">168</td>
-<td><a href="https://github.com/brandonabela"><img src="https://avatars.githubusercontent.com/u/23166383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandonabela"><b>Brandon Abela</b></a><br><sub>&#64;brandonabela</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">169</td>
-<td><a href="https://github.com/jamesfarrugia"><img src="https://avatars.githubusercontent.com/u/14979341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesfarrugia"><b>James Farrugia</b></a><br><sub>&#64;jamesfarrugia</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">10</td>
-<td><sub>Ħaż-Żebbuġ, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">170</td>
-<td><a href="https://github.com/juansepalacios"><img src="https://avatars.githubusercontent.com/u/246508095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juansepalacios"><b>Juan Palacios</b></a><br><sub>&#64;juansepalacios</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">1</td>
-<td><sub>Msida, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">171</td>
-<td><a href="https://github.com/sotunboolamide"><img src="https://avatars.githubusercontent.com/u/25821835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sotunboolamide"><b>David Sotunbo Ayomide</b></a><br><sub>&#64;sotunboolamide</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">54</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">172</td>
-<td><a href="https://github.com/dwardu"><img src="https://avatars.githubusercontent.com/u/497145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwardu"><b>Edward Grech</b></a><br><sub>&#64;dwardu</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">39</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">173</td>
-<td><a href="https://github.com/dfroberg"><img src="https://avatars.githubusercontent.com/u/285403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dfroberg"><b>Danny Froberg</b></a><br><sub>&#64;dfroberg</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">35</td>
-<td><sub>Gozo, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">174</td>
-<td><a href="https://github.com/ranareehanaslam"><img src="https://avatars.githubusercontent.com/u/19831661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ranareehanaslam"><b>Muhammad Rehan Aslam</b></a><br><sub>&#64;ranareehanaslam</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">34</td>
-<td><sub>Naxxar, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">175</td>
-<td><a href="https://github.com/adalseno"><img src="https://avatars.githubusercontent.com/u/2405291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adalseno"><b>Andrea Dalseno</b></a><br><sub>&#64;adalseno</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">30</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">176</td>
-<td><a href="https://github.com/theomodesto"><img src="https://avatars.githubusercontent.com/u/33163645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theomodesto"><b>Theo Modesto</b></a><br><sub>&#64;theomodesto</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">19</td>
-<td><sub>St Paul&#39;s Bay - Malta</sub></td>
-</tr>
-<tr>
-<td align="right">177</td>
-<td><a href="https://github.com/lostsource"><img src="https://avatars.githubusercontent.com/u/961894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lostsource"><b>Joseph Portelli</b></a><br><sub>&#64;lostsource</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">178</td>
-<td><a href="https://github.com/davidbonnici1984"><img src="https://avatars.githubusercontent.com/u/905774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidbonnici1984"><b>David Bonnici</b></a><br><sub>&#64;davidbonnici1984</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">16</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">179</td>
-<td><a href="https://github.com/mecha"><img src="https://avatars.githubusercontent.com/u/5425482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mecha"><b>Miguel Muscat</b></a><br><sub>&#64;mecha</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">180</td>
-<td><a href="https://github.com/colinvella"><img src="https://avatars.githubusercontent.com/u/1244038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colinvella"><b>Colin Vella</b></a><br><sub>&#64;colinvella</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">12</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">181</td>
-<td><a href="https://github.com/denjell-crabnebula"><img src="https://avatars.githubusercontent.com/u/124795337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denjell-crabnebula"><b>Daniel</b></a><br><sub>&#64;denjell-crabnebula</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">12</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">182</td>
-<td><a href="https://github.com/DanieleGravina"><img src="https://avatars.githubusercontent.com/u/2529291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanieleGravina"><b>Daniele Gravina</b></a><br><sub>&#64;DanieleGravina</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">11</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">183</td>
-<td><a href="https://github.com/robert-abela"><img src="https://avatars.githubusercontent.com/u/7334931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robert-abela"><b>Robert Abela</b></a><br><sub>&#64;robert-abela</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">184</td>
-<td><a href="https://github.com/drmenguin"><img src="https://avatars.githubusercontent.com/u/19354076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drmenguin"><b>Luke Collins</b></a><br><sub>&#64;drmenguin</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">185</td>
-<td><a href="https://github.com/benjie332"><img src="https://avatars.githubusercontent.com/u/3155713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benjie332"><b>Benjie Gatt</b></a><br><sub>&#64;benjie332</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">186</td>
-<td><a href="https://github.com/isaaczara"><img src="https://avatars.githubusercontent.com/u/52116447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaaczara"><b>Isaac Sixtus Chizaram</b></a><br><sub>&#64;isaaczara</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">187</td>
-<td><a href="https://github.com/brumargues"><img src="https://avatars.githubusercontent.com/u/423953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brumargues"><b>Verified Human</b></a><br><sub>&#64;brumargues</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">188</td>
-<td><a href="https://github.com/siradji"><img src="https://avatars.githubusercontent.com/u/57817584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siradji"><b>Suraj Auwal</b></a><br><sub>&#64;siradji</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">80</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">189</td>
-<td><a href="https://github.com/jacquesvcritien"><img src="https://avatars.githubusercontent.com/u/30493486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jacquesvcritien"><b>Jacques Vella Critien</b></a><br><sub>&#64;jacquesvcritien</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">41</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">190</td>
-<td><a href="https://github.com/Avcharov"><img src="https://avatars.githubusercontent.com/u/72924156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Avcharov"><b>Hryhorii (Grig) Avcharov</b></a><br><sub>&#64;Avcharov</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">30</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">191</td>
-<td><a href="https://github.com/pfrendo"><img src="https://avatars.githubusercontent.com/u/13260474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pfrendo"><b>Pawlu Frendo</b></a><br><sub>&#64;pfrendo</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">26</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">192</td>
-<td><a href="https://github.com/kemalunal"><img src="https://avatars.githubusercontent.com/u/3184435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kemalunal"><b>Kemal Ünal</b></a><br><sub>&#64;kemalunal</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">24</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">193</td>
-<td><a href="https://github.com/mohamed-benoba"><img src="https://avatars.githubusercontent.com/u/54261592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamed-benoba"><b>Mohamed Ben Nouba</b></a><br><sub>&#64;mohamed-benoba</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">21</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">194</td>
-<td><a href="https://github.com/fairmutex"><img src="https://avatars.githubusercontent.com/u/4706582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fairmutex"><b>Stephan Galea</b></a><br><sub>&#64;fairmutex</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">195</td>
-<td><a href="https://github.com/LukeVassallo"><img src="https://avatars.githubusercontent.com/u/39440296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LukeVassallo"><b>Luke Vassallo</b></a><br><sub>&#64;LukeVassallo</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">196</td>
-<td><a href="https://github.com/jimjamdev"><img src="https://avatars.githubusercontent.com/u/797547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jimjamdev"><b>Ian Jamieson</b></a><br><sub>&#64;jimjamdev</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">66</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">197</td>
-<td><a href="https://github.com/zimejin"><img src="https://avatars.githubusercontent.com/u/20492430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zimejin"><b>Zim</b></a><br><sub>&#64;zimejin</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">39</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">198</td>
-<td><a href="https://github.com/tiasmt"><img src="https://avatars.githubusercontent.com/u/20759400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiasmt"><b>Matthias Fenech</b></a><br><sub>&#64;tiasmt</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">38</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">199</td>
-<td><a href="https://github.com/K-Winkles"><img src="https://avatars.githubusercontent.com/u/29561925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K-Winkles"><b>Kiana Alessandra Villaera</b></a><br><sub>&#64;K-Winkles</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">200</td>
-<td><a href="https://github.com/einancunlu"><img src="https://avatars.githubusercontent.com/u/1511689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/einancunlu"><b>Emin Inanc Unlu</b></a><br><sub>&#64;einancunlu</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">201</td>
-<td><a href="https://github.com/joaosieben"><img src="https://avatars.githubusercontent.com/u/1076523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joaosieben"><b>João Sieben</b></a><br><sub>&#64;joaosieben</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">202</td>
-<td><a href="https://github.com/DavidScicluna"><img src="https://avatars.githubusercontent.com/u/33456301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidScicluna"><b>David Scicluna</b></a><br><sub>&#64;DavidScicluna</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">203</td>
-<td><a href="https://github.com/maxorlovsky"><img src="https://avatars.githubusercontent.com/u/7931620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxorlovsky"><b>Maxo</b></a><br><sub>&#64;maxorlovsky</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">204</td>
-<td><a href="https://github.com/aliciaparra"><img src="https://avatars.githubusercontent.com/u/23030670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliciaparra"><b>Alicia Parra</b></a><br><sub>&#64;aliciaparra</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">0</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">205</td>
-<td><a href="https://github.com/petermolnar-dev"><img src="https://avatars.githubusercontent.com/u/3090905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petermolnar-dev"><b>Peter Molnar</b></a><br><sub>&#64;petermolnar-dev</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">102</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">206</td>
-<td><a href="https://github.com/pmartelletti"><img src="https://avatars.githubusercontent.com/u/557390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmartelletti"><b>Pablo Maria Martelletti</b></a><br><sub>&#64;pmartelletti</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">88</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">207</td>
-<td><a href="https://github.com/tabone"><img src="https://avatars.githubusercontent.com/u/5364897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tabone"><b>Luca Tabone</b></a><br><sub>&#64;tabone</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">44</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">208</td>
-<td><a href="https://github.com/reubensammut"><img src="https://avatars.githubusercontent.com/u/760324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reubensammut"><b>Reuben Sammut</b></a><br><sub>&#64;reubensammut</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">31</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">209</td>
-<td><a href="https://github.com/hicaku"><img src="https://avatars.githubusercontent.com/u/40501852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hicaku"><b>Hikmet Can Kufteoglu</b></a><br><sub>&#64;hicaku</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">28</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">210</td>
-<td><a href="https://github.com/Gabb1995"><img src="https://avatars.githubusercontent.com/u/20728259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gabb1995"><b>Gabriel Caruana</b></a><br><sub>&#64;Gabb1995</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">25</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">211</td>
-<td><a href="https://github.com/Berkay-Aykose"><img src="https://avatars.githubusercontent.com/u/98065247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Berkay-Aykose"><b>Berkay Mattéo Aykose</b></a><br><sub>&#64;Berkay-Aykose</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">212</td>
-<td><a href="https://github.com/timoye"><img src="https://avatars.githubusercontent.com/u/11269627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timoye"><b>Timothy Soladoye</b></a><br><sub>&#64;timoye</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">213</td>
-<td><a href="https://github.com/NicholasMamo"><img src="https://avatars.githubusercontent.com/u/24480072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NicholasMamo"><b>Nicholas Mamo</b></a><br><sub>&#64;NicholasMamo</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">214</td>
-<td><a href="https://github.com/mattkentz"><img src="https://avatars.githubusercontent.com/u/2864162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattkentz"><b>Matthias Kentzia</b></a><br><sub>&#64;mattkentz</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">215</td>
-<td><a href="https://github.com/raulalmeidatarazona"><img src="https://avatars.githubusercontent.com/u/61455658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raulalmeidatarazona"><b>Raúl Almeida</b></a><br><sub>&#64;raulalmeidatarazona</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">216</td>
-<td><a href="https://github.com/furelid"><img src="https://avatars.githubusercontent.com/u/8422426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/furelid"><b>Johan Furelid</b></a><br><sub>&#64;furelid</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">217</td>
-<td><a href="https://github.com/ccol002"><img src="https://avatars.githubusercontent.com/u/5320508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccol002"><b>Christian Colombo</b></a><br><sub>&#64;ccol002</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">218</td>
-<td><a href="https://github.com/timurzholudev"><img src="https://avatars.githubusercontent.com/u/40488807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timurzholudev"><b>Zholudev Timur</b></a><br><sub>&#64;timurzholudev</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">219</td>
-<td><a href="https://github.com/nilskoppelmann"><img src="https://avatars.githubusercontent.com/u/3009903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nilskoppelmann"><b>Nils Koppelmann</b></a><br><sub>&#64;nilskoppelmann</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">220</td>
-<td><a href="https://github.com/Riocodex"><img src="https://avatars.githubusercontent.com/u/79114676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Riocodex"><b>RiocodeX</b></a><br><sub>&#64;Riocodex</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">150</td>
-<td><sub>Naxxar,Malta</sub></td>
-</tr>
-<tr>
-<td align="right">221</td>
-<td><a href="https://github.com/LLCForge"><img src="https://avatars.githubusercontent.com/u/352104663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LLCForge"><b>LLCForge</b></a><br><sub>&#64;LLCForge</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">108</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">222</td>
-<td><a href="https://github.com/bavly"><img src="https://avatars.githubusercontent.com/u/7056242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bavly"><b>Bavly Morcos</b></a><br><sub>&#64;bavly</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">88</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">223</td>
-<td><a href="https://github.com/georgevella"><img src="https://avatars.githubusercontent.com/u/1698222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgevella"><b>George Vella</b></a><br><sub>&#64;georgevella</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">66</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">224</td>
-<td><a href="https://github.com/DennesTorres"><img src="https://avatars.githubusercontent.com/u/19700918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DennesTorres"><b>Dennes Torres</b></a><br><sub>&#64;DennesTorres</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">58</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">225</td>
-<td><a href="https://github.com/Frank-vdm"><img src="https://avatars.githubusercontent.com/u/26402451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frank-vdm"><b>フランソワ</b></a><br><sub>&#64;Frank-vdm</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">57</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">226</td>
-<td><a href="https://github.com/yish-mael"><img src="https://avatars.githubusercontent.com/u/21696853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yish-mael"><b>Tolu Akinnubi</b></a><br><sub>&#64;yish-mael</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">39</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">227</td>
-<td><a href="https://github.com/michaelgeorgeattard"><img src="https://avatars.githubusercontent.com/u/5755302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelgeorgeattard"><b>Michael George Attard</b></a><br><sub>&#64;michaelgeorgeattard</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">31</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">228</td>
-<td><a href="https://github.com/ArthurSMR"><img src="https://avatars.githubusercontent.com/u/42821179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArthurSMR"><b>Arthur Rodrigues</b></a><br><sub>&#64;ArthurSMR</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">29</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">229</td>
-<td><a href="https://github.com/tssge"><img src="https://avatars.githubusercontent.com/u/2301748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tssge"><b>Teemu Grönqvist</b></a><br><sub>&#64;tssge</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">26</td>
-<td><sub>Msida, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">230</td>
-<td><a href="https://github.com/theWhisk"><img src="https://avatars.githubusercontent.com/u/59413677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theWhisk"><b>William Smallman-Köpf</b></a><br><sub>&#64;theWhisk</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">22</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">231</td>
-<td><a href="https://github.com/dcumbo"><img src="https://avatars.githubusercontent.com/u/80220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcumbo"><b>Daryl Cumbo</b></a><br><sub>&#64;dcumbo</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">232</td>
-<td><a href="https://github.com/aseychell"><img src="https://avatars.githubusercontent.com/u/339626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aseychell"><b>Aldrin Seychell</b></a><br><sub>&#64;aseychell</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">233</td>
-<td><a href="https://github.com/StaticRevo"><img src="https://avatars.githubusercontent.com/u/116385849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StaticRevo"><b>Isaac Attard</b></a><br><sub>&#64;StaticRevo</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">234</td>
-<td><a href="https://github.com/diegomarzo"><img src="https://avatars.githubusercontent.com/u/4606005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegomarzo"><b>Diego Marzo</b></a><br><sub>&#64;diegomarzo</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">235</td>
-<td><a href="https://github.com/ericathedev"><img src="https://avatars.githubusercontent.com/u/18517177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericathedev"><b>Erica Tanti Camilleri</b></a><br><sub>&#64;ericathedev</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">236</td>
-<td><a href="https://github.com/BernardBondin"><img src="https://avatars.githubusercontent.com/u/74627420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BernardBondin"><b>Bernard Bondin</b></a><br><sub>&#64;BernardBondin</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">237</td>
-<td><a href="https://github.com/stas2k"><img src="https://avatars.githubusercontent.com/u/50859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stas2k"><b>Stas</b></a><br><sub>&#64;stas2k</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">238</td>
-<td><a href="https://github.com/schkovich"><img src="https://avatars.githubusercontent.com/u/1050649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schkovich"><b>Goran Mišković</b></a><br><sub>&#64;schkovich</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">65</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">239</td>
-<td><a href="https://github.com/SpirosStampoulis"><img src="https://avatars.githubusercontent.com/u/35004391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpirosStampoulis"><b>Spiros Stampoulis</b></a><br><sub>&#64;SpirosStampoulis</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">49</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">240</td>
-<td><a href="https://github.com/JoaoVictorLiz"><img src="https://avatars.githubusercontent.com/u/81924436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoaoVictorLiz"><b>João Victor Liz</b></a><br><sub>&#64;JoaoVictorLiz</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">45</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">241</td>
-<td><a href="https://github.com/DanielMagro97"><img src="https://avatars.githubusercontent.com/u/14795178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielMagro97"><b>Daniel Magro</b></a><br><sub>&#64;DanielMagro97</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">33</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">242</td>
-<td><a href="https://github.com/viktorchobanov"><img src="https://avatars.githubusercontent.com/u/15705816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viktorchobanov"><b>Viktor Chobanov</b></a><br><sub>&#64;viktorchobanov</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">29</td>
-<td><sub>Sliema, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">243</td>
-<td><a href="https://github.com/JonathanCauchi"><img src="https://avatars.githubusercontent.com/u/33484962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonathanCauchi"><b>JonathanCauchi</b></a><br><sub>&#64;JonathanCauchi</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">27</td>
-<td><sub>Valletta, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">244</td>
-<td><a href="https://github.com/zimejin07"><img src="https://avatars.githubusercontent.com/u/190013089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zimejin07"><b>Zimuzo Ejinkeonye</b></a><br><sub>&#64;zimejin07</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">27</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">245</td>
-<td><a href="https://github.com/mertcaliskanyurek"><img src="https://avatars.githubusercontent.com/u/20882575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mertcaliskanyurek"><b>Mert Çalışkanyürek</b></a><br><sub>&#64;mertcaliskanyurek</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">25</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">246</td>
-<td><a href="https://github.com/DarthTigerson"><img src="https://avatars.githubusercontent.com/u/109550180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarthTigerson"><b>Thomas Bonnici</b></a><br><sub>&#64;DarthTigerson</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">22</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">247</td>
-<td><a href="https://github.com/SylviaEngmann"><img src="https://avatars.githubusercontent.com/u/16797090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SylviaEngmann"><b>Sylvia Engman</b></a><br><sub>&#64;SylviaEngmann</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">22</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">248</td>
-<td><a href="https://github.com/mikhailuliashchenkov"><img src="https://avatars.githubusercontent.com/u/39565146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikhailuliashchenkov"><b>mikhailuliashchenkov</b></a><br><sub>&#64;mikhailuliashchenkov</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">249</td>
-<td><a href="https://github.com/kurtaqui"><img src="https://avatars.githubusercontent.com/u/9292794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurtaqui"><b>Kurt Aquilina</b></a><br><sub>&#64;kurtaqui</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">250</td>
-<td><a href="https://github.com/LuanDc"><img src="https://avatars.githubusercontent.com/u/42556949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuanDc"><b>Luan Fellipe</b></a><br><sub>&#64;LuanDc</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">251</td>
-<td><a href="https://github.com/bekiremretopuz"><img src="https://avatars.githubusercontent.com/u/6181904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekiremretopuz"><b>Bekir Emre Topuz</b></a><br><sub>&#64;bekiremretopuz</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">252</td>
-<td><a href="https://github.com/keithbugeja"><img src="https://avatars.githubusercontent.com/u/10714683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithbugeja"><b>Keith Bugeja</b></a><br><sub>&#64;keithbugeja</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">253</td>
-<td><a href="https://github.com/wecet"><img src="https://avatars.githubusercontent.com/u/73174341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wecet"><b>Owen Agius</b></a><br><sub>&#64;wecet</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">254</td>
-<td><a href="https://github.com/pauldavis"><img src="https://avatars.githubusercontent.com/u/4824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pauldavis"><b>Paul Davis</b></a><br><sub>&#64;pauldavis</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">7</td>
-<td><sub>Valletta, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">255</td>
-<td><a href="https://github.com/bartczyz"><img src="https://avatars.githubusercontent.com/u/1191500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bartczyz"><b>Bart Czyz</b></a><br><sub>&#64;bartczyz</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">256</td>
-<td><a href="https://github.com/cmorales"><img src="https://avatars.githubusercontent.com/u/668993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmorales"><b>Carlos Morales Climent</b></a><br><sub>&#64;cmorales</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">4</td>
-<td><sub>Valletta, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">257</td>
-<td><a href="https://github.com/JonathanCamenzuli"><img src="https://avatars.githubusercontent.com/u/98608900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonathanCamenzuli"><b>Jonathan Camenzuli</b></a><br><sub>&#64;JonathanCamenzuli</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">258</td>
-<td><a href="https://github.com/julian-calleja"><img src="https://avatars.githubusercontent.com/u/18438843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julian-calleja"><b>Julian Calleja</b></a><br><sub>&#64;julian-calleja</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">259</td>
-<td><a href="https://github.com/andrewbuttigieg"><img src="https://avatars.githubusercontent.com/u/5079421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewbuttigieg"><b>Andrew Buttigieg</b></a><br><sub>&#64;andrewbuttigieg</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">71</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">260</td>
-<td><a href="https://github.com/franono"><img src="https://avatars.githubusercontent.com/u/20502751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franono"><b>Francesco Cremona</b></a><br><sub>&#64;franono</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">63</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">261</td>
-<td><a href="https://github.com/fajouri"><img src="https://avatars.githubusercontent.com/u/7399626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fajouri"><b>Yamil Emmanuel Fajouri</b></a><br><sub>&#64;fajouri</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">56</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">262</td>
-<td><a href="https://github.com/ryanvelbon"><img src="https://avatars.githubusercontent.com/u/30857718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryanvelbon"><b>Ryan Vel Bon</b></a><br><sub>&#64;ryanvelbon</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">56</td>
-<td><sub>Malta, EU</sub></td>
-</tr>
-<tr>
-<td align="right">263</td>
-<td><a href="https://github.com/ntulenev"><img src="https://avatars.githubusercontent.com/u/9788909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntulenev"><b>Nikita Tulenev</b></a><br><sub>&#64;ntulenev</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">48</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">264</td>
-<td><a href="https://github.com/DylanZammit"><img src="https://avatars.githubusercontent.com/u/14850740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DylanZammit"><b>Dylan Zammit</b></a><br><sub>&#64;DylanZammit</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">28</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">265</td>
-<td><a href="https://github.com/salitronic"><img src="https://avatars.githubusercontent.com/u/276628962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salitronic"><b>George Saliba</b></a><br><sub>&#64;salitronic</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">27</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">266</td>
-<td><a href="https://github.com/AneWeber"><img src="https://avatars.githubusercontent.com/u/170721538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AneWeber"><b>Ane Marinheiro Weber</b></a><br><sub>&#64;AneWeber</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">26</td>
-<td><sub>Malta - EU</sub></td>
-</tr>
-<tr>
-<td align="right">267</td>
-<td><a href="https://github.com/snipe-dev"><img src="https://avatars.githubusercontent.com/u/108638745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snipe-dev"><b>Aleksandr</b></a><br><sub>&#64;snipe-dev</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">14</td>
-<td><sub>Remote &#124; Malta</sub></td>
-</tr>
-<tr>
-<td align="right">268</td>
-<td><a href="https://github.com/codebangz"><img src="https://avatars.githubusercontent.com/u/29992566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codebangz"><b>Olakunle Michael Bangz</b></a><br><sub>&#64;codebangz</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">269</td>
-<td><a href="https://github.com/cratuki"><img src="https://avatars.githubusercontent.com/u/5275325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cratuki"><b>Craig Turner</b></a><br><sub>&#64;cratuki</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">270</td>
-<td><a href="https://github.com/chiarafsc"><img src="https://avatars.githubusercontent.com/u/5637636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chiarafsc"><b>chiara</b></a><br><sub>&#64;chiarafsc</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">0</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">271</td>
-<td><a href="https://github.com/OmegaGbenga"><img src="https://avatars.githubusercontent.com/u/157497365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmegaGbenga"><b>Olugbenga Olatunde Dareowolabi</b></a><br><sub>&#64;OmegaGbenga</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">63</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">272</td>
-<td><a href="https://github.com/netsamir"><img src="https://avatars.githubusercontent.com/u/1165885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/netsamir"><b>Akasuki Nakamura</b></a><br><sub>&#64;netsamir</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">51</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">273</td>
-<td><a href="https://github.com/VitorTorquato"><img src="https://avatars.githubusercontent.com/u/145038352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VitorTorquato"><b>Vitor</b></a><br><sub>&#64;VitorTorquato</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">51</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">274</td>
-<td><a href="https://github.com/JuanScerriE"><img src="https://avatars.githubusercontent.com/u/29839689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanScerriE"><b>Juan Scerri</b></a><br><sub>&#64;JuanScerriE</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">42</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">275</td>
-<td><a href="https://github.com/jviles"><img src="https://avatars.githubusercontent.com/u/5610230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jviles"><b>Jordi Viles Heras</b></a><br><sub>&#64;jviles</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">42</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">276</td>
-<td><a href="https://github.com/gaucidaniel"><img src="https://avatars.githubusercontent.com/u/4262867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaucidaniel"><b>Daniel Gauci</b></a><br><sub>&#64;gaucidaniel</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">27</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">277</td>
-<td><a href="https://github.com/micahaza"><img src="https://avatars.githubusercontent.com/u/1586808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micahaza"><b>S2D</b></a><br><sub>&#64;micahaza</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">24</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">278</td>
-<td><a href="https://github.com/jhKessler"><img src="https://avatars.githubusercontent.com/u/68814636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhKessler"><b>Johnny Kessler</b></a><br><sub>&#64;jhKessler</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">20</td>
-<td><sub>Sliema, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">279</td>
-<td><a href="https://github.com/ENBYSS"><img src="https://avatars.githubusercontent.com/u/17473983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ENBYSS"><b>ENBYSS</b></a><br><sub>&#64;ENBYSS</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">280</td>
-<td><a href="https://github.com/mixy1"><img src="https://avatars.githubusercontent.com/u/24992851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mixy1"><b>mixy1</b></a><br><sub>&#64;mixy1</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">281</td>
-<td><a href="https://github.com/PaoloBezzina"><img src="https://avatars.githubusercontent.com/u/72805355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaoloBezzina"><b>Paolo Bezzina</b></a><br><sub>&#64;PaoloBezzina</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">282</td>
-<td><a href="https://github.com/MrJerB"><img src="https://avatars.githubusercontent.com/u/1579175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrJerB"><b>Jeremy Borg</b></a><br><sub>&#64;MrJerB</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">283</td>
-<td><a href="https://github.com/mariah-zm"><img src="https://avatars.githubusercontent.com/u/56449087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariah-zm"><b>Mariah Zammit</b></a><br><sub>&#64;mariah-zm</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">284</td>
-<td><a href="https://github.com/ClayC90"><img src="https://avatars.githubusercontent.com/u/8785758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ClayC90"><b>Clayton</b></a><br><sub>&#64;ClayC90</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">12</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">285</td>
-<td><a href="https://github.com/Matt-Barthet"><img src="https://avatars.githubusercontent.com/u/23311754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matt-Barthet"><b>Matthew Barthet</b></a><br><sub>&#64;Matt-Barthet</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">286</td>
-<td><a href="https://github.com/paccator"><img src="https://avatars.githubusercontent.com/u/220622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paccator"><b>Jack</b></a><br><sub>&#64;paccator</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">287</td>
-<td><a href="https://github.com/kurtpa"><img src="https://avatars.githubusercontent.com/u/16136444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurtpa"><b>Kurt Paris</b></a><br><sub>&#64;kurtpa</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">288</td>
-<td><a href="https://github.com/georgecamilleri"><img src="https://avatars.githubusercontent.com/u/25310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgecamilleri"><b>George Camilleri</b></a><br><sub>&#64;georgecamilleri</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">289</td>
-<td><a href="https://github.com/alexbarariu"><img src="https://avatars.githubusercontent.com/u/74686895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexbarariu"><b>Alex Barariu</b></a><br><sub>&#64;alexbarariu</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">290</td>
-<td><a href="https://github.com/billymcintosh"><img src="https://avatars.githubusercontent.com/u/217779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/billymcintosh"><b>Billy McIntosh</b></a><br><sub>&#64;billymcintosh</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">291</td>
-<td><a href="https://github.com/burakaykan"><img src="https://avatars.githubusercontent.com/u/24282652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burakaykan"><b>Burak Aykan ÜRER</b></a><br><sub>&#64;burakaykan</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">0</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">292</td>
-<td><a href="https://github.com/eminavcil"><img src="https://avatars.githubusercontent.com/u/31599363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eminavcil"><b>Mehmet Emin Avcıl</b></a><br><sub>&#64;eminavcil</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">54</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">293</td>
-<td><a href="https://github.com/Kwadz"><img src="https://avatars.githubusercontent.com/u/1472599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kwadz"><b>Richard</b></a><br><sub>&#64;Kwadz</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">52</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">294</td>
-<td><a href="https://github.com/spark8899"><img src="https://avatars.githubusercontent.com/u/1016235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spark8899"><b>spark8899</b></a><br><sub>&#64;spark8899</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">40</td>
-<td><sub>Republic of Malta</sub></td>
-</tr>
-<tr>
-<td align="right">295</td>
-<td><a href="https://github.com/iko2000"><img src="https://avatars.githubusercontent.com/u/123463655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iko2000"><b>Iviko Shengelia</b></a><br><sub>&#64;iko2000</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">37</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">296</td>
-<td><a href="https://github.com/iainmckay"><img src="https://avatars.githubusercontent.com/u/1223726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iainmckay"><b>Iain Mckay</b></a><br><sub>&#64;iainmckay</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">35</td>
-<td><sub>St Julians, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">297</td>
-<td><a href="https://github.com/Hugo-Coutinho"><img src="https://avatars.githubusercontent.com/u/34046395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hugo-Coutinho"><b>Hugo-Coutinho</b></a><br><sub>&#64;Hugo-Coutinho</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">32</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">298</td>
-<td><a href="https://github.com/edwarddamato"><img src="https://avatars.githubusercontent.com/u/19622548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwarddamato"><b>Edward D&#39;Amato</b></a><br><sub>&#64;edwarddamato</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">30</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">299</td>
-<td><a href="https://github.com/scott4dev"><img src="https://avatars.githubusercontent.com/u/108811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scott4dev"><b>Claudio Maccari</b></a><br><sub>&#64;scott4dev</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">28</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">300</td>
-<td><a href="https://github.com/Zoroboak"><img src="https://avatars.githubusercontent.com/u/33763241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zoroboak"><b>Pedro Daniel Pérez Sánchez</b></a><br><sub>&#64;Zoroboak</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">28</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">301</td>
-<td><a href="https://github.com/ijtan"><img src="https://avatars.githubusercontent.com/u/11772153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ijtan"><b>Ethan Zammit</b></a><br><sub>&#64;ijtan</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">26</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">302</td>
-<td><a href="https://github.com/Piroddi"><img src="https://avatars.githubusercontent.com/u/24908789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Piroddi"><b>Kelvin Piroddi</b></a><br><sub>&#64;Piroddi</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">20</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">303</td>
-<td><a href="https://github.com/nezzonarcizo"><img src="https://avatars.githubusercontent.com/u/47010053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nezzonarcizo"><b>Marlon Augusto</b></a><br><sub>&#64;nezzonarcizo</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">19</td>
-<td><sub>Sliema - Malta</sub></td>
-</tr>
-<tr>
-<td align="right">304</td>
-<td><a href="https://github.com/gertab"><img src="https://avatars.githubusercontent.com/u/1523669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gertab"><b>Gerard Tabone</b></a><br><sub>&#64;gertab</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">305</td>
-<td><a href="https://github.com/TykoDev"><img src="https://avatars.githubusercontent.com/u/174830180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TykoDev"><b>LionTech</b></a><br><sub>&#64;TykoDev</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">306</td>
-<td><a href="https://github.com/jerdeb"><img src="https://avatars.githubusercontent.com/u/2737057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerdeb"><b>Jeremy Debattista</b></a><br><sub>&#64;jerdeb</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">16</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">307</td>
-<td><a href="https://github.com/glhrme"><img src="https://avatars.githubusercontent.com/u/43591396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glhrme"><b>Guilherme de Assis dos Santos</b></a><br><sub>&#64;glhrme</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">308</td>
-<td><a href="https://github.com/francescamizzi"><img src="https://avatars.githubusercontent.com/u/72987846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francescamizzi"><b>Francesca Mizzi</b></a><br><sub>&#64;francescamizzi</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">11</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">309</td>
-<td><a href="https://github.com/elhassu"><img src="https://avatars.githubusercontent.com/u/34008729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhassu"><b>Keelan Vella</b></a><br><sub>&#64;elhassu</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">10</td>
-<td><sub>Marsaxlokk, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">310</td>
-<td><a href="https://github.com/rrhvella"><img src="https://avatars.githubusercontent.com/u/678295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rrhvella"><b>Robert Vella</b></a><br><sub>&#64;rrhvella</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">311</td>
-<td><a href="https://github.com/danielvlla"><img src="https://avatars.githubusercontent.com/u/15171580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielvlla"><b>Daniel Vella</b></a><br><sub>&#64;danielvlla</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">312</td>
-<td><a href="https://github.com/phitzi"><img src="https://avatars.githubusercontent.com/u/6391787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phitzi"><b>Phitzi</b></a><br><sub>&#64;phitzi</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">313</td>
-<td><a href="https://github.com/ArxSargos"><img src="https://avatars.githubusercontent.com/u/12034811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArxSargos"><b>Martin Nechvatal</b></a><br><sub>&#64;ArxSargos</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">314</td>
-<td><a href="https://github.com/trv-cs"><img src="https://avatars.githubusercontent.com/u/86597721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trv-cs"><b>Tony Valentine</b></a><br><sub>&#64;trv-cs</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">315</td>
-<td><a href="https://github.com/akinmoroglu"><img src="https://avatars.githubusercontent.com/u/479949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akinmoroglu"><b>akin</b></a><br><sub>&#64;akinmoroglu</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">5</td>
-<td><sub>malta</sub></td>
-</tr>
-<tr>
-<td align="right">316</td>
-<td><a href="https://github.com/lowgunnn"><img src="https://avatars.githubusercontent.com/u/80263970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lowgunnn"><b>Logan Formosa</b></a><br><sub>&#64;lowgunnn</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">317</td>
-<td><a href="https://github.com/STOMACOstudio"><img src="https://avatars.githubusercontent.com/u/69104463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/STOMACOstudio"><b>STOMACO Studio</b></a><br><sub>&#64;STOMACOstudio</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">318</td>
-<td><a href="https://github.com/dmzinc"><img src="https://avatars.githubusercontent.com/u/28094702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmzinc"><b>Oguntuase Afolabi</b></a><br><sub>&#64;dmzinc</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">57</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">319</td>
-<td><a href="https://github.com/aldric"><img src="https://avatars.githubusercontent.com/u/377868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldric"><b>Aldric Gaudinot</b></a><br><sub>&#64;aldric</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">52</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">320</td>
-<td><a href="https://github.com/alecos008"><img src="https://avatars.githubusercontent.com/u/63557860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alecos008"><b>Alejandro Cazorla</b></a><br><sub>&#64;alecos008</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">47</td>
-<td><sub>St. Paul&#39;s Bay, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">321</td>
-<td><a href="https://github.com/davidstellini"><img src="https://avatars.githubusercontent.com/u/4324419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidstellini"><b>David Stellini</b></a><br><sub>&#64;davidstellini</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">35</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">322</td>
-<td><a href="https://github.com/costa911"><img src="https://avatars.githubusercontent.com/u/102555905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/costa911"><b>Costa</b></a><br><sub>&#64;costa911</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">32</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">323</td>
-<td><a href="https://github.com/bolatahmett"><img src="https://avatars.githubusercontent.com/u/11889285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bolatahmett"><b>Ahmet Bolat</b></a><br><sub>&#64;bolatahmett</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">29</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">324</td>
-<td><a href="https://github.com/victorhahncastell"><img src="https://avatars.githubusercontent.com/u/3177019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victorhahncastell"><b>Victor Hahn</b></a><br><sub>&#64;victorhahncastell</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">27</td>
-<td><sub>Mellieħa, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">325</td>
-<td><a href="https://github.com/danielMicallef"><img src="https://avatars.githubusercontent.com/u/6313677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielMicallef"><b>Daniel Micallef</b></a><br><sub>&#64;danielMicallef</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">26</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">326</td>
-<td><a href="https://github.com/benothmen"><img src="https://avatars.githubusercontent.com/u/15376316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benothmen"><b>Zied Ben Othman</b></a><br><sub>&#64;benothmen</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">23</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">327</td>
-<td><a href="https://github.com/davgal27"><img src="https://avatars.githubusercontent.com/u/119041022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davgal27"><b>Dave Galea</b></a><br><sub>&#64;davgal27</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">23</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">328</td>
-<td><a href="https://github.com/jkgatt"><img src="https://avatars.githubusercontent.com/u/6892849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkgatt"><b>Jean Gatt</b></a><br><sub>&#64;jkgatt</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">23</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">329</td>
-<td><a href="https://github.com/AidenWilliams"><img src="https://avatars.githubusercontent.com/u/32042303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AidenWilliams"><b>Aiden Williams</b></a><br><sub>&#64;AidenWilliams</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">21</td>
-<td><sub>Zabbar, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">330</td>
-<td><a href="https://github.com/therealpan"><img src="https://avatars.githubusercontent.com/u/9303371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/therealpan"><b>pan</b></a><br><sub>&#64;therealpan</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">20</td>
-<td><sub>Malta, London</sub></td>
-</tr>
-<tr>
-<td align="right">331</td>
-<td><a href="https://github.com/bgcc93"><img src="https://avatars.githubusercontent.com/u/8963485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgcc93"><b>Bruno Di Giuseppe</b></a><br><sub>&#64;bgcc93</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">332</td>
-<td><a href="https://github.com/firepro20"><img src="https://avatars.githubusercontent.com/u/17837413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/firepro20"><b>firepro20</b></a><br><sub>&#64;firepro20</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">333</td>
-<td><a href="https://github.com/VictorT-GitHub"><img src="https://avatars.githubusercontent.com/u/89510007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VictorT-GitHub"><b>Victor Tardif</b></a><br><sub>&#64;VictorT-GitHub</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">18</td>
-<td><sub>Pieta, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">334</td>
-<td><a href="https://github.com/koljonen"><img src="https://avatars.githubusercontent.com/u/18589234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koljonen"><b>Joakim Koljonen</b></a><br><sub>&#64;koljonen</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">335</td>
-<td><a href="https://github.com/zeppu"><img src="https://avatars.githubusercontent.com/u/7858320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeppu"><b>Joseph DeBono</b></a><br><sub>&#64;zeppu</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">336</td>
-<td><a href="https://github.com/pappbence96"><img src="https://avatars.githubusercontent.com/u/22445736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pappbence96"><b>Bence Papp</b></a><br><sub>&#64;pappbence96</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">16</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">337</td>
-<td><a href="https://github.com/Mallart"><img src="https://avatars.githubusercontent.com/u/147828172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mallart"><b>Mathéo Allart</b></a><br><sub>&#64;Mallart</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">14</td>
-<td><sub>Hal-Tarxien, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">338</td>
-<td><a href="https://github.com/nexuslinkproductions"><img src="https://avatars.githubusercontent.com/u/273246263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nexuslinkproductions"><b>Marcel Spatz</b></a><br><sub>&#64;nexuslinkproductions</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">339</td>
-<td><a href="https://github.com/sasamil"><img src="https://avatars.githubusercontent.com/u/18727169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sasamil"><b>sasamil</b></a><br><sub>&#64;sasamil</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">340</td>
-<td><a href="https://github.com/alex-ant"><img src="https://avatars.githubusercontent.com/u/8091829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alex-ant"><b>Aleksandrs Antonovs</b></a><br><sub>&#64;alex-ant</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">12</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">341</td>
-<td><a href="https://github.com/darylruggier"><img src="https://avatars.githubusercontent.com/u/40217716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darylruggier"><b>Daryl Ruggier</b></a><br><sub>&#64;darylruggier</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">12</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">342</td>
-<td><a href="https://github.com/Expo39"><img src="https://avatars.githubusercontent.com/u/83772836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Expo39"><b>Antonio Galdes</b></a><br><sub>&#64;Expo39</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">12</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">343</td>
-<td><a href="https://github.com/SamuelSammut"><img src="https://avatars.githubusercontent.com/u/110091601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamuelSammut"><b>Samuel Sammut</b></a><br><sub>&#64;SamuelSammut</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">12</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">344</td>
-<td><a href="https://github.com/cadoo"><img src="https://avatars.githubusercontent.com/u/460857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cadoo"><b>Cadoo</b></a><br><sub>&#64;cadoo</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">11</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">345</td>
-<td><a href="https://github.com/SuchBlue"><img src="https://avatars.githubusercontent.com/u/58862188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuchBlue"><b>SuchBlue</b></a><br><sub>&#64;SuchBlue</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">346</td>
-<td><a href="https://github.com/OverGamesDev"><img src="https://avatars.githubusercontent.com/u/30346630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OverGamesDev"><b>OverGames</b></a><br><sub>&#64;OverGamesDev</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">347</td>
-<td><a href="https://github.com/aemresafak"><img src="https://avatars.githubusercontent.com/u/59789023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aemresafak"><b>Emre</b></a><br><sub>&#64;aemresafak</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">348</td>
-<td><a href="https://github.com/SandroBasta"><img src="https://avatars.githubusercontent.com/u/14975744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SandroBasta"><b>Sandro Basta</b></a><br><sub>&#64;SandroBasta</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">349</td>
-<td><a href="https://github.com/seaniboi-prog"><img src="https://avatars.githubusercontent.com/u/73079964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seaniboi-prog"><b>Sean Farrugia</b></a><br><sub>&#64;seaniboi-prog</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">350</td>
-<td><a href="https://github.com/AndreiSaliba"><img src="https://avatars.githubusercontent.com/u/12976708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreiSaliba"><b>Andrei Saliba</b></a><br><sub>&#64;AndreiSaliba</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">351</td>
-<td><a href="https://github.com/DeltSystem32"><img src="https://avatars.githubusercontent.com/u/36564791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeltSystem32"><b>Daniel Cilia</b></a><br><sub>&#64;DeltSystem32</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">352</td>
-<td><a href="https://github.com/ainsley-penza"><img src="https://avatars.githubusercontent.com/u/31831964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ainsley-penza"><b>Ainsley Penza</b></a><br><sub>&#64;ainsley-penza</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">353</td>
-<td><a href="https://github.com/tendon"><img src="https://avatars.githubusercontent.com/u/1058356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tendon"><b>Steve Tendon</b></a><br><sub>&#64;tendon</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">2</td>
-<td><sub>Xghajra, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">354</td>
-<td><a href="https://github.com/saeid-ansarinejad"><img src="https://avatars.githubusercontent.com/u/109089410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saeid-ansarinejad"><b>Saeid Ansarinejad</b></a><br><sub>&#64;saeid-ansarinejad</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td><sub>Malta, Luqa</sub></td>
-</tr>
-<tr>
-<td align="right">355</td>
-<td><a href="https://github.com/andreasmalta1"><img src="https://avatars.githubusercontent.com/u/38852990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreasmalta1"><b>Andreas Calleja</b></a><br><sub>&#64;andreasmalta1</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">145</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">356</td>
-<td><a href="https://github.com/dannydes"><img src="https://avatars.githubusercontent.com/u/4049340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dannydes"><b>Daniel Desira</b></a><br><sub>&#64;dannydes</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">68</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">357</td>
-<td><a href="https://github.com/aklesky"><img src="https://avatars.githubusercontent.com/u/2772790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aklesky"><b>Aleksei Semiglasov</b></a><br><sub>&#64;aklesky</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">51</td>
-<td><sub>Malta, Sliema</sub></td>
-</tr>
-<tr>
-<td align="right">358</td>
-<td><a href="https://github.com/rinrab"><img src="https://avatars.githubusercontent.com/u/64201197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rinrab"><b>Timofei Zhakov</b></a><br><sub>&#64;rinrab</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">50</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">359</td>
-<td><a href="https://github.com/kotoku-code"><img src="https://avatars.githubusercontent.com/u/53125243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kotoku-code"><b>kotoku kennedy</b></a><br><sub>&#64;kotoku-code</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">47</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">360</td>
-<td><a href="https://github.com/schembriaiden"><img src="https://avatars.githubusercontent.com/u/81376423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schembriaiden"><b>Aiden Schembri</b></a><br><sub>&#64;schembriaiden</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">35</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">361</td>
-<td><a href="https://github.com/lucamuscat"><img src="https://avatars.githubusercontent.com/u/18518340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucamuscat"><b>Luca Muscat</b></a><br><sub>&#64;lucamuscat</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">29</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">362</td>
-<td><a href="https://github.com/Cordo-van-Saviour"><img src="https://avatars.githubusercontent.com/u/16446722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cordo-van-Saviour"><b>Uros Radovanovic</b></a><br><sub>&#64;Cordo-van-Saviour</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">28</td>
-<td><sub>Sliema , Malta</sub></td>
-</tr>
-<tr>
-<td align="right">363</td>
-<td><a href="https://github.com/nurres41"><img src="https://avatars.githubusercontent.com/u/88187083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurres41"><b>Nuri Onur</b></a><br><sub>&#64;nurres41</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">28</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">364</td>
-<td><a href="https://github.com/ifeanyianyanwu"><img src="https://avatars.githubusercontent.com/u/75376053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ifeanyianyanwu"><b>Ifeanyi Anyanwu</b></a><br><sub>&#64;ifeanyianyanwu</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">27</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">365</td>
-<td><a href="https://github.com/jkdll"><img src="https://avatars.githubusercontent.com/u/6813255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkdll"><b>Jake Dalli</b></a><br><sub>&#64;jkdll</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">23</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">366</td>
-<td><a href="https://github.com/adrianvellamlt"><img src="https://avatars.githubusercontent.com/u/18593836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianvellamlt"><b>Adrian Vella</b></a><br><sub>&#64;adrianvellamlt</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">367</td>
-<td><a href="https://github.com/axelcurmi"><img src="https://avatars.githubusercontent.com/u/23001923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axelcurmi"><b>Axel Curmi</b></a><br><sub>&#64;axelcurmi</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">368</td>
-<td><a href="https://github.com/RyanRizzo96"><img src="https://avatars.githubusercontent.com/u/31866965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanRizzo96"><b>Ryan Rizzo</b></a><br><sub>&#64;RyanRizzo96</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">369</td>
-<td><a href="https://github.com/seandiacono"><img src="https://avatars.githubusercontent.com/u/20338969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seandiacono"><b>Sean Diacono</b></a><br><sub>&#64;seandiacono</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">370</td>
-<td><a href="https://github.com/Selman-EE"><img src="https://avatars.githubusercontent.com/u/12496520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Selman-EE"><b>Selmanee</b></a><br><sub>&#64;Selman-EE</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">16</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">371</td>
-<td><a href="https://github.com/carlosgauci"><img src="https://avatars.githubusercontent.com/u/53526597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosgauci"><b>Carlos</b></a><br><sub>&#64;carlosgauci</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">372</td>
-<td><a href="https://github.com/JavierLMB"><img src="https://avatars.githubusercontent.com/u/108611890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JavierLMB"><b>Javier Camilleri</b></a><br><sub>&#64;JavierLMB</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">373</td>
-<td><a href="https://github.com/cwebdesign"><img src="https://avatars.githubusercontent.com/u/9461349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cwebdesign"><b>Cweb</b></a><br><sub>&#64;cwebdesign</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">374</td>
-<td><a href="https://github.com/SanthoshHA"><img src="https://avatars.githubusercontent.com/u/24698158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SanthoshHA"><b>Santhosh H A</b></a><br><sub>&#64;SanthoshHA</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">375</td>
-<td><a href="https://github.com/mzaharenkov"><img src="https://avatars.githubusercontent.com/u/6191448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mzaharenkov"><b>Mikhail Zakharenkov</b></a><br><sub>&#64;mzaharenkov</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">376</td>
-<td><a href="https://github.com/AndreBrincat"><img src="https://avatars.githubusercontent.com/u/12204436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndreBrincat"><b>Andre Brincat</b></a><br><sub>&#64;AndreBrincat</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">377</td>
-<td><a href="https://github.com/jeremyscalpello"><img src="https://avatars.githubusercontent.com/u/8858856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeremyscalpello"><b>Jeremy Scalpello</b></a><br><sub>&#64;jeremyscalpello</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">378</td>
-<td><a href="https://github.com/mcianc"><img src="https://avatars.githubusercontent.com/u/97325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcianc"><b>Marco</b></a><br><sub>&#64;mcianc</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">379</td>
-<td><a href="https://github.com/m-fenix2112"><img src="https://avatars.githubusercontent.com/u/14968437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-fenix2112"><b>Muhanned Masoud</b></a><br><sub>&#64;m-fenix2112</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">380</td>
-<td><a href="https://github.com/krt-c"><img src="https://avatars.githubusercontent.com/u/10705768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krt-c"><b>Kurt Cassar</b></a><br><sub>&#64;krt-c</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">381</td>
-<td><a href="https://github.com/ifen"><img src="https://avatars.githubusercontent.com/u/6473483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ifen"><b>Ian Fenech Conti</b></a><br><sub>&#64;ifen</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">382</td>
-<td><a href="https://github.com/pmichailos"><img src="https://avatars.githubusercontent.com/u/13691462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmichailos"><b>Paris</b></a><br><sub>&#64;pmichailos</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">383</td>
-<td><a href="https://github.com/Be2RiC"><img src="https://avatars.githubusercontent.com/u/92177288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Be2RiC"><b>RiC</b></a><br><sub>&#64;Be2RiC</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">384</td>
-<td><a href="https://github.com/dylleb"><img src="https://avatars.githubusercontent.com/u/48321016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dylleb"><b>l3bz</b></a><br><sub>&#64;dylleb</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">385</td>
-<td><a href="https://github.com/llandaluce"><img src="https://avatars.githubusercontent.com/u/35977963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/llandaluce"><b>Lander Landaluce</b></a><br><sub>&#64;llandaluce</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">386</td>
-<td><a href="https://github.com/yevhen-zakharevych"><img src="https://avatars.githubusercontent.com/u/18073284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yevhen-zakharevych"><b>Yevhen Zakharevych</b></a><br><sub>&#64;yevhen-zakharevych</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">120</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">387</td>
-<td><a href="https://github.com/redleafar"><img src="https://avatars.githubusercontent.com/u/7470299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redleafar"><b>Rafael Bermúdez</b></a><br><sub>&#64;redleafar</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">54</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">388</td>
-<td><a href="https://github.com/Juliansv"><img src="https://avatars.githubusercontent.com/u/29905290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juliansv"><b>Julian Suarez Vivas</b></a><br><sub>&#64;Juliansv</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">41</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">389</td>
-<td><a href="https://github.com/SerZhyAle"><img src="https://avatars.githubusercontent.com/u/20929056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SerZhyAle"><b>Serhii Zhyhunenko</b></a><br><sub>&#64;SerZhyAle</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">40</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">390</td>
-<td><a href="https://github.com/liabri"><img src="https://avatars.githubusercontent.com/u/40229335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liabri"><b>liabri</b></a><br><sub>&#64;liabri</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">34</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">391</td>
-<td><a href="https://github.com/nbonavia"><img src="https://avatars.githubusercontent.com/u/5277924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbonavia"><b>Neville Bonavia</b></a><br><sub>&#64;nbonavia</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">31</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">392</td>
-<td><a href="https://github.com/sheldofu"><img src="https://avatars.githubusercontent.com/u/2767714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheldofu"><b>Sheldon Marsh</b></a><br><sub>&#64;sheldofu</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">30</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">393</td>
-<td><a href="https://github.com/etiennegalea"><img src="https://avatars.githubusercontent.com/u/1249886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/etiennegalea"><b>Etienne Galea</b></a><br><sub>&#64;etiennegalea</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">28</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">394</td>
-<td><a href="https://github.com/rossanmol"><img src="https://avatars.githubusercontent.com/u/18351988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rossanmol"><b>Rostislav Dascal</b></a><br><sub>&#64;rossanmol</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">28</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">395</td>
-<td><a href="https://github.com/marshall86"><img src="https://avatars.githubusercontent.com/u/2143736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marshall86"><b>marshall86</b></a><br><sub>&#64;marshall86</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">26</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">396</td>
-<td><a href="https://github.com/mark-vella"><img src="https://avatars.githubusercontent.com/u/16002916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mark-vella"><b>Mark Vella</b></a><br><sub>&#64;mark-vella</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">21</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">397</td>
-<td><a href="https://github.com/theo-sio"><img src="https://avatars.githubusercontent.com/u/90323842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theo-sio"><b>Theo JEAN</b></a><br><sub>&#64;theo-sio</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">398</td>
-<td><a href="https://github.com/michaelstivala"><img src="https://avatars.githubusercontent.com/u/4493561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelstivala"><b>Michael Stivala</b></a><br><sub>&#64;michaelstivala</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">399</td>
-<td><a href="https://github.com/red-game-dev"><img src="https://avatars.githubusercontent.com/u/75917402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/red-game-dev"><b>Redeemer Pace &#124; Goku &#124; Game Dev</b></a><br><sub>&#64;red-game-dev</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">400</td>
-<td><a href="https://github.com/radmilamitrevska"><img src="https://avatars.githubusercontent.com/u/26843141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radmilamitrevska"><b>Radmila Mitrevska</b></a><br><sub>&#64;radmilamitrevska</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">16</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">401</td>
-<td><a href="https://github.com/taboneclayton"><img src="https://avatars.githubusercontent.com/u/937068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taboneclayton"><b>Clayton Tabone</b></a><br><sub>&#64;taboneclayton</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">16</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">402</td>
-<td><a href="https://github.com/DavidF-22"><img src="https://avatars.githubusercontent.com/u/125597226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidF-22"><b>David Farrugia</b></a><br><sub>&#64;DavidF-22</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">403</td>
-<td><a href="https://github.com/ivan-branets"><img src="https://avatars.githubusercontent.com/u/3492323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan-branets"><b>Ivan Branets</b></a><br><sub>&#64;ivan-branets</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">404</td>
-<td><a href="https://github.com/Navito-py"><img src="https://avatars.githubusercontent.com/u/85807097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Navito-py"><b>Ivan Toneatto</b></a><br><sub>&#64;Navito-py</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">405</td>
-<td><a href="https://github.com/Lakistein"><img src="https://avatars.githubusercontent.com/u/9079888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lakistein"><b>Lazar Lazarevic</b></a><br><sub>&#64;Lakistein</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">12</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">406</td>
-<td><a href="https://github.com/banozz0"><img src="https://avatars.githubusercontent.com/u/263121691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banozz0"><b>banozz</b></a><br><sub>&#64;banozz0</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">407</td>
-<td><a href="https://github.com/vella-nicholas"><img src="https://avatars.githubusercontent.com/u/15168760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vella-nicholas"><b>Nicholas Vella</b></a><br><sub>&#64;vella-nicholas</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">408</td>
-<td><a href="https://github.com/bvella"><img src="https://avatars.githubusercontent.com/u/7090236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bvella"><b>Brian Vella</b></a><br><sub>&#64;bvella</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">409</td>
-<td><a href="https://github.com/julianportelli"><img src="https://avatars.githubusercontent.com/u/40712371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julianportelli"><b>Julian</b></a><br><sub>&#64;julianportelli</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">410</td>
-<td><a href="https://github.com/kelsey-um"><img src="https://avatars.githubusercontent.com/u/103369622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelsey-um"><b>Kelsey</b></a><br><sub>&#64;kelsey-um</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">411</td>
-<td><a href="https://github.com/m2ximus"><img src="https://avatars.githubusercontent.com/u/11031458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m2ximus"><b>max—os</b></a><br><sub>&#64;m2ximus</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">412</td>
-<td><a href="https://github.com/oscarfroberg"><img src="https://avatars.githubusercontent.com/u/406449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscarfroberg"><b>oscarfroberg</b></a><br><sub>&#64;oscarfroberg</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">413</td>
-<td><a href="https://github.com/DavidCachiaEnriquez"><img src="https://avatars.githubusercontent.com/u/102987214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidCachiaEnriquez"><b>David Cachia Enriquez</b></a><br><sub>&#64;DavidCachiaEnriquez</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">414</td>
-<td><a href="https://github.com/markdingli18"><img src="https://avatars.githubusercontent.com/u/103255544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markdingli18"><b>Mark Dingli</b></a><br><sub>&#64;markdingli18</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">415</td>
-<td><a href="https://github.com/LungProtocol"><img src="https://avatars.githubusercontent.com/u/64280570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LungProtocol"><b>Lung Protocol (L2P)</b></a><br><sub>&#64;LungProtocol</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">416</td>
-<td><a href="https://github.com/M1HAJA"><img src="https://avatars.githubusercontent.com/u/77331283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M1HAJA"><b>Jan Lawrence Formosa</b></a><br><sub>&#64;M1HAJA</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">417</td>
-<td><a href="https://github.com/stephenriolo"><img src="https://avatars.githubusercontent.com/u/4718298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephenriolo"><b>Stephen Riolo</b></a><br><sub>&#64;stephenriolo</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">418</td>
-<td><a href="https://github.com/6matthias"><img src="https://avatars.githubusercontent.com/u/69079462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/6matthias"><b>Matthias Falzon</b></a><br><sub>&#64;6matthias</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">419</td>
-<td><a href="https://github.com/gonfdez"><img src="https://avatars.githubusercontent.com/u/83967769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gonfdez"><b>Gonzalo Fernández Suárez</b></a><br><sub>&#64;gonfdez</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">420</td>
-<td><a href="https://github.com/oleggrech7"><img src="https://avatars.githubusercontent.com/u/62063371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oleggrech7"><b>Oleg Grech</b></a><br><sub>&#64;oleggrech7</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">421</td>
-<td><a href="https://github.com/deliriousMathematician"><img src="https://avatars.githubusercontent.com/u/153628198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deliriousMathematician"><b>Michael Hall</b></a><br><sub>&#64;deliriousMathematician</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">422</td>
-<td><a href="https://github.com/Decodory"><img src="https://avatars.githubusercontent.com/u/92710341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Decodory"><b>Matthew Schembri</b></a><br><sub>&#64;Decodory</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">423</td>
-<td><a href="https://github.com/mcac0006"><img src="https://avatars.githubusercontent.com/u/3479439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcac0006"><b>Matthew Cachia</b></a><br><sub>&#64;mcac0006</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">2</td>
-<td><sub>Malta, Europe</sub></td>
-</tr>
-<tr>
-<td align="right">424</td>
-<td><a href="https://github.com/Arifi98"><img src="https://avatars.githubusercontent.com/u/56672543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arifi98"><b>Arif Bucpapaj</b></a><br><sub>&#64;Arifi98</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">425</td>
-<td><a href="https://github.com/AtakInjector"><img src="https://avatars.githubusercontent.com/u/138025730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtakInjector"><b>AtakInjector</b></a><br><sub>&#64;AtakInjector</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">426</td>
-<td><a href="https://github.com/Snapparazzi-io"><img src="https://avatars.githubusercontent.com/u/42743092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snapparazzi-io"><b>Snapparazzi</b></a><br><sub>&#64;Snapparazzi-io</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">427</td>
-<td><a href="https://github.com/josefcohen"><img src="https://avatars.githubusercontent.com/u/6715375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josefcohen"><b>Josef Cohen</b></a><br><sub>&#64;josefcohen</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td><sub>Kirkop, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">428</td>
-<td><a href="https://github.com/kscerri"><img src="https://avatars.githubusercontent.com/u/153515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kscerri"><b>Kenneth Scerri</b></a><br><sub>&#64;kscerri</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td><sub>Imsida, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">429</td>
-<td><a href="https://github.com/kamasylvia"><img src="https://avatars.githubusercontent.com/u/9450184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamasylvia"><b>Laniakea Kamasylvia</b></a><br><sub>&#64;kamasylvia</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">81</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">430</td>
-<td><a href="https://github.com/Nicxzmiller"><img src="https://avatars.githubusercontent.com/u/21057939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nicxzmiller"><b>Nicholas Markus</b></a><br><sub>&#64;Nicxzmiller</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">68</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">431</td>
-<td><a href="https://github.com/zachary-cauchi"><img src="https://avatars.githubusercontent.com/u/23012377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zachary-cauchi"><b>Zachary Cauchi</b></a><br><sub>&#64;zachary-cauchi</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">57</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">432</td>
-<td><a href="https://github.com/Magnetika"><img src="https://avatars.githubusercontent.com/u/36668713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Magnetika"><b>Agnes Lilla</b></a><br><sub>&#64;Magnetika</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">49</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">433</td>
-<td><a href="https://github.com/zeitgeistf"><img src="https://avatars.githubusercontent.com/u/11848697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeitgeistf"><b>sf</b></a><br><sub>&#64;zeitgeistf</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">45</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">434</td>
-<td><a href="https://github.com/haniefss"><img src="https://avatars.githubusercontent.com/u/39113199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haniefss"><b>Hanief</b></a><br><sub>&#64;haniefss</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">38</td>
-<td><sub>St. Julian&#39;s, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">435</td>
-<td><a href="https://github.com/936erpl"><img src="https://avatars.githubusercontent.com/u/112661516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/936erpl"><b>639</b></a><br><sub>&#64;936erpl</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">29</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">436</td>
-<td><a href="https://github.com/maqqju"><img src="https://avatars.githubusercontent.com/u/7325216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maqqju"><b>Matthew Croker</b></a><br><sub>&#64;maqqju</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">29</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">437</td>
-<td><a href="https://github.com/yassaasalib"><img src="https://avatars.githubusercontent.com/u/96331908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yassaasalib"><b>Yassa Salib</b></a><br><sub>&#64;yassaasalib</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">25</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">438</td>
-<td><a href="https://github.com/ekm1"><img src="https://avatars.githubusercontent.com/u/16984729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ekm1"><b>Migel Hoxha</b></a><br><sub>&#64;ekm1</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">21</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">439</td>
-<td><a href="https://github.com/mb6792"><img src="https://avatars.githubusercontent.com/u/2950529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mb6792"><b>Mark Bonnici</b></a><br><sub>&#64;mb6792</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">18</td>
-<td><sub>Xaghra, Gozo, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">440</td>
-<td><a href="https://github.com/amifsud02"><img src="https://avatars.githubusercontent.com/u/80411941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amifsud02"><b>Anthony Mifsud</b></a><br><sub>&#64;amifsud02</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">16</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">441</td>
-<td><a href="https://github.com/norbertbonnici"><img src="https://avatars.githubusercontent.com/u/1004378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/norbertbonnici"><b>Norbert Bonnici</b></a><br><sub>&#64;norbertbonnici</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">16</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">442</td>
-<td><a href="https://github.com/Bernard-Borg"><img src="https://avatars.githubusercontent.com/u/35971384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bernard-Borg"><b>Bernard Borg</b></a><br><sub>&#64;Bernard-Borg</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">14</td>
-<td><sub>Qormi, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">443</td>
-<td><a href="https://github.com/Clabiyik"><img src="https://avatars.githubusercontent.com/u/98713471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Clabiyik"><b>Çağatay Palabıyık</b></a><br><sub>&#64;Clabiyik</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">444</td>
-<td><a href="https://github.com/kagius"><img src="https://avatars.githubusercontent.com/u/203545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kagius"><b>Karl Agius</b></a><br><sub>&#64;kagius</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">445</td>
-<td><a href="https://github.com/bokklu"><img src="https://avatars.githubusercontent.com/u/26428189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bokklu"><b>Daniel Buckle</b></a><br><sub>&#64;bokklu</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">446</td>
-<td><a href="https://github.com/chilukuru-saikrishna"><img src="https://avatars.githubusercontent.com/u/64643176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chilukuru-saikrishna"><b>SaiKrishna Chilukuru</b></a><br><sub>&#64;chilukuru-saikrishna</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">12</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">447</td>
-<td><a href="https://github.com/sebbourgeois"><img src="https://avatars.githubusercontent.com/u/1499732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebbourgeois"><b>Sébastien Bourgeois</b></a><br><sub>&#64;sebbourgeois</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">12</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">448</td>
-<td><a href="https://github.com/julnnev"><img src="https://avatars.githubusercontent.com/u/54096586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julnnev"><b>Julianne Vella</b></a><br><sub>&#64;julnnev</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">11</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">449</td>
-<td><a href="https://github.com/lukecardona"><img src="https://avatars.githubusercontent.com/u/102857062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukecardona"><b>Luke Cardona</b></a><br><sub>&#64;lukecardona</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">11</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">450</td>
-<td><a href="https://github.com/zq-xu"><img src="https://avatars.githubusercontent.com/u/46521145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zq-xu"><b>Damon</b></a><br><sub>&#64;zq-xu</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">11</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">451</td>
-<td><a href="https://github.com/sarahgaucimizzi"><img src="https://avatars.githubusercontent.com/u/11066256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarahgaucimizzi"><b>Sarah Gauci Mizzi</b></a><br><sub>&#64;sarahgaucimizzi</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">452</td>
-<td><a href="https://github.com/Ellezon"><img src="https://avatars.githubusercontent.com/u/20472720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ellezon"><b>Michelle Falzon</b></a><br><sub>&#64;Ellezon</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">453</td>
-<td><a href="https://github.com/j3valentin"><img src="https://avatars.githubusercontent.com/u/658379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j3valentin"><b>Johan AR</b></a><br><sub>&#64;j3valentin</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">454</td>
-<td><a href="https://github.com/elisir80"><img src="https://avatars.githubusercontent.com/u/49347991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elisir80"><b>Salvatore Raccampo 9H1SR</b></a><br><sub>&#64;elisir80</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">455</td>
-<td><a href="https://github.com/fabianmuscat"><img src="https://avatars.githubusercontent.com/u/56063935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabianmuscat"><b>Fabian Muscat</b></a><br><sub>&#64;fabianmuscat</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">456</td>
-<td><a href="https://github.com/Fr4ncx"><img src="https://avatars.githubusercontent.com/u/13225406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fr4ncx"><b>Francesco</b></a><br><sub>&#64;Fr4ncx</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">457</td>
-<td><a href="https://github.com/kurtabela"><img src="https://avatars.githubusercontent.com/u/57000611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurtabela"><b>Kurt Abela</b></a><br><sub>&#64;kurtabela</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">458</td>
-<td><a href="https://github.com/nlivori"><img src="https://avatars.githubusercontent.com/u/7957046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nlivori"><b>Nikolai Livori</b></a><br><sub>&#64;nlivori</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">459</td>
-<td><a href="https://github.com/SardarML"><img src="https://avatars.githubusercontent.com/u/116170786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SardarML"><b>Sara Sardar</b></a><br><sub>&#64;SardarML</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">460</td>
-<td><a href="https://github.com/federicolaterra"><img src="https://avatars.githubusercontent.com/u/12574137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/federicolaterra"><b>Federico La Terra</b></a><br><sub>&#64;federicolaterra</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">461</td>
-<td><a href="https://github.com/Trapster"><img src="https://avatars.githubusercontent.com/u/18178611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trapster"><b>Trapster</b></a><br><sub>&#64;Trapster</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">462</td>
-<td><a href="https://github.com/jacob0811"><img src="https://avatars.githubusercontent.com/u/10351380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jacob0811"><b>Jacob El Aida Chaffey</b></a><br><sub>&#64;jacob0811</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">463</td>
-<td><a href="https://github.com/michaelpulis"><img src="https://avatars.githubusercontent.com/u/35961035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelpulis"><b>Michael Pulis</b></a><br><sub>&#64;michaelpulis</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">464</td>
-<td><a href="https://github.com/calvinbriffa"><img src="https://avatars.githubusercontent.com/u/1628396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/calvinbriffa"><b>Calvin Briffa</b></a><br><sub>&#64;calvinbriffa</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">465</td>
-<td><a href="https://github.com/damidoug"><img src="https://avatars.githubusercontent.com/u/75175586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damidoug"><b>DamiDoug</b></a><br><sub>&#64;damidoug</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">466</td>
-<td><a href="https://github.com/kguil"><img src="https://avatars.githubusercontent.com/u/4751880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kguil"><b>Kristian Guillaumier</b></a><br><sub>&#64;kguil</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">467</td>
-<td><a href="https://github.com/Rossadi"><img src="https://avatars.githubusercontent.com/u/102021103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rossadi"><b>Adrian Ross</b></a><br><sub>&#64;Rossadi</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td><sub>Cospicua, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">468</td>
-<td><a href="https://github.com/alexportelli12"><img src="https://avatars.githubusercontent.com/u/27212202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexportelli12"><b>Alex Portelli</b></a><br><sub>&#64;alexportelli12</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">469</td>
-<td><a href="https://github.com/ArjunRAj77"><img src="https://avatars.githubusercontent.com/u/23217592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArjunRAj77"><b>Arjun Raj</b></a><br><sub>&#64;ArjunRAj77</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">66</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">470</td>
-<td><a href="https://github.com/Jingyuan-Zheng"><img src="https://avatars.githubusercontent.com/u/94727401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jingyuan-Zheng"><b>Jingyuan</b></a><br><sub>&#64;Jingyuan-Zheng</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">42</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">471</td>
-<td><a href="https://github.com/tonyputi"><img src="https://avatars.githubusercontent.com/u/8282385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonyputi"><b>Filippo Sallemi</b></a><br><sub>&#64;tonyputi</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">40</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">472</td>
-<td><a href="https://github.com/svanderweele"><img src="https://avatars.githubusercontent.com/u/20213078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svanderweele"><b>Simon van der Weele</b></a><br><sub>&#64;svanderweele</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">34</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">473</td>
-<td><a href="https://github.com/KeithFarrugia"><img src="https://avatars.githubusercontent.com/u/148719589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KeithFarrugia"><b>Keith Farrugia</b></a><br><sub>&#64;KeithFarrugia</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">29</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">474</td>
-<td><a href="https://github.com/KevinBusuttil"><img src="https://avatars.githubusercontent.com/u/28646879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevinBusuttil"><b>Kevin Busuttil</b></a><br><sub>&#64;KevinBusuttil</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">28</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">475</td>
-<td><a href="https://github.com/gregpavl"><img src="https://avatars.githubusercontent.com/u/90420060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gregpavl"><b>Greg</b></a><br><sub>&#64;gregpavl</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">27</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">476</td>
-<td><a href="https://github.com/henriquegaia"><img src="https://avatars.githubusercontent.com/u/7568014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henriquegaia"><b>Henrique Moreira</b></a><br><sub>&#64;henriquegaia</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">27</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">477</td>
-<td><a href="https://github.com/Volfy"><img src="https://avatars.githubusercontent.com/u/33892106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Volfy"><b>sasha</b></a><br><sub>&#64;Volfy</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">24</td>
-<td><sub>malta</sub></td>
-</tr>
-<tr>
-<td align="right">478</td>
-<td><a href="https://github.com/GustavoGarufi"><img src="https://avatars.githubusercontent.com/u/21698991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GustavoGarufi"><b>Gustavo Garufi</b></a><br><sub>&#64;GustavoGarufi</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">23</td>
-<td><sub>Msida, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">479</td>
-<td><a href="https://github.com/andrewabela"><img src="https://avatars.githubusercontent.com/u/37083469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewabela"><b>Andrew Abela</b></a><br><sub>&#64;andrewabela</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">22</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">480</td>
-<td><a href="https://github.com/JhPetter"><img src="https://avatars.githubusercontent.com/u/42043134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JhPetter"><b>Petter Jhunior Garcia Infante</b></a><br><sub>&#64;JhPetter</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">20</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">481</td>
-<td><a href="https://github.com/oskarlh"><img src="https://avatars.githubusercontent.com/u/11921030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oskarlh"><b>Oskar Larsson Högfeldt</b></a><br><sub>&#64;oskarlh</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">20</td>
-<td><sub>Sliema, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">482</td>
-<td><a href="https://github.com/CliveMlt"><img src="https://avatars.githubusercontent.com/u/9218133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CliveMlt"><b>CliveMlt</b></a><br><sub>&#64;CliveMlt</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">483</td>
-<td><a href="https://github.com/Matthias-VP-UoM"><img src="https://avatars.githubusercontent.com/u/129401057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matthias-VP-UoM"><b>Matthias Vassallo Pulis</b></a><br><sub>&#64;Matthias-VP-UoM</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">484</td>
-<td><a href="https://github.com/jerrywang33"><img src="https://avatars.githubusercontent.com/u/252975420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerrywang33"><b>JerryWang</b></a><br><sub>&#64;jerrywang33</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">485</td>
-<td><a href="https://github.com/andrezammit"><img src="https://avatars.githubusercontent.com/u/1511456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrezammit"><b>André Zammit</b></a><br><sub>&#64;andrezammit</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">486</td>
-<td><a href="https://github.com/KennySB-dev"><img src="https://avatars.githubusercontent.com/u/75525014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KennySB-dev"><b>Kenny</b></a><br><sub>&#64;KennySB-dev</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">16</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">487</td>
-<td><a href="https://github.com/hellfull"><img src="https://avatars.githubusercontent.com/u/15839470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellfull"><b>Ilias Fylaktos</b></a><br><sub>&#64;hellfull</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">488</td>
-<td><a href="https://github.com/Cristina0702"><img src="https://avatars.githubusercontent.com/u/81619421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cristina0702"><b>Cristina Cutajar</b></a><br><sub>&#64;Cristina0702</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">489</td>
-<td><a href="https://github.com/jqed-xuereb"><img src="https://avatars.githubusercontent.com/u/26697268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jqed-xuereb"><b>Jake Xuereb</b></a><br><sub>&#64;jqed-xuereb</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">490</td>
-<td><a href="https://github.com/NathanPortelli"><img src="https://avatars.githubusercontent.com/u/61872215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NathanPortelli"><b>Nathan Portelli</b></a><br><sub>&#64;NathanPortelli</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">491</td>
-<td><a href="https://github.com/chrisbartolo"><img src="https://avatars.githubusercontent.com/u/1541616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisbartolo"><b>Christopher Bartolo</b></a><br><sub>&#64;chrisbartolo</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">492</td>
-<td><a href="https://github.com/gdebat"><img src="https://avatars.githubusercontent.com/u/3858201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdebat"><b>Gilbert Debattista</b></a><br><sub>&#64;gdebat</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">493</td>
-<td><a href="https://github.com/pvts"><img src="https://avatars.githubusercontent.com/u/61947293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pvts"><b>George Satyridis</b></a><br><sub>&#64;pvts</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">494</td>
-<td><a href="https://github.com/zulu395"><img src="https://avatars.githubusercontent.com/u/112874864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zulu395"><b>Izuchukwu Nwankwo</b></a><br><sub>&#64;zulu395</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">9</td>
-<td><sub>Naxxar,Malta</sub></td>
-</tr>
-<tr>
-<td align="right">495</td>
-<td><a href="https://github.com/brandbir"><img src="https://avatars.githubusercontent.com/u/6806157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandbir"><b>Brandon</b></a><br><sub>&#64;brandbir</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">496</td>
-<td><a href="https://github.com/DanielAtt2000"><img src="https://avatars.githubusercontent.com/u/59541958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielAtt2000"><b>Daniel Attard</b></a><br><sub>&#64;DanielAtt2000</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">497</td>
-<td><a href="https://github.com/1dimitar"><img src="https://avatars.githubusercontent.com/u/123128446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1dimitar"><b>Dimitar</b></a><br><sub>&#64;1dimitar</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">498</td>
-<td><a href="https://github.com/scermat"><img src="https://avatars.githubusercontent.com/u/32162885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scermat"><b>Matthew Scerri</b></a><br><sub>&#64;scermat</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">499</td>
-<td><a href="https://github.com/clintonmagro"><img src="https://avatars.githubusercontent.com/u/9347779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clintonmagro"><b>Clinton Magro</b></a><br><sub>&#64;clintonmagro</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">500</td>
-<td><a href="https://github.com/Marcon3"><img src="https://avatars.githubusercontent.com/u/104149951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcon3"><b>Marcon Spiteri</b></a><br><sub>&#64;Marcon3</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">501</td>
-<td><a href="https://github.com/mattpri22"><img src="https://avatars.githubusercontent.com/u/183287208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattpri22"><b>Matthew Privitera</b></a><br><sub>&#64;mattpri22</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">502</td>
-<td><a href="https://github.com/DamienSB"><img src="https://avatars.githubusercontent.com/u/48827852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DamienSB"><b>Damien Spiteri Binett</b></a><br><sub>&#64;DamienSB</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">503</td>
-<td><a href="https://github.com/neilcaruana"><img src="https://avatars.githubusercontent.com/u/299606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neilcaruana"><b>Neil</b></a><br><sub>&#64;neilcaruana</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">504</td>
-<td><a href="https://github.com/globalsmartasset"><img src="https://avatars.githubusercontent.com/u/54721811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/globalsmartasset"><b>Global Smart Asset (GSA Coin)</b></a><br><sub>&#64;globalsmartasset</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">505</td>
-<td><a href="https://github.com/quickxprotocol"><img src="https://avatars.githubusercontent.com/u/39314824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quickxprotocol"><b>quickxprotocol</b></a><br><sub>&#64;quickxprotocol</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">506</td>
-<td><a href="https://github.com/AntoineSpiteri2"><img src="https://avatars.githubusercontent.com/u/91940077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntoineSpiteri2"><b>Antoine Spiteri</b></a><br><sub>&#64;AntoineSpiteri2</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">507</td>
-<td><a href="https://github.com/Stefan-Z-Camilleri-zz"><img src="https://avatars.githubusercontent.com/u/4047641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stefan-Z-Camilleri-zz"><b>Stefan Z Camilleri</b></a><br><sub>&#64;Stefan-Z-Camilleri-zz</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">508</td>
-<td><a href="https://github.com/Vectorspace-API"><img src="https://avatars.githubusercontent.com/u/38844268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vectorspace-API"><b>Vectorspace AI</b></a><br><sub>&#64;Vectorspace-API</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">509</td>
-<td><a href="https://github.com/donniewang"><img src="https://avatars.githubusercontent.com/u/3195854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donniewang"><b>Donnie Wang</b></a><br><sub>&#64;donniewang</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">83</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">510</td>
-<td><a href="https://github.com/dipeshchaudhari2908"><img src="https://avatars.githubusercontent.com/u/45564499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dipeshchaudhari2908"><b>Dipesh Chaudhari</b></a><br><sub>&#64;dipeshchaudhari2908</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">62</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">511</td>
-<td><a href="https://github.com/marius-kengne"><img src="https://avatars.githubusercontent.com/u/68014250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marius-kengne"><b>Marius KENGNE</b></a><br><sub>&#64;marius-kengne</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">57</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">512</td>
-<td><a href="https://github.com/stv-io"><img src="https://avatars.githubusercontent.com/u/6401588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stv-io"><b>Stephen Attard</b></a><br><sub>&#64;stv-io</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">52</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">513</td>
-<td><a href="https://github.com/aggads"><img src="https://avatars.githubusercontent.com/u/43170730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aggads"><b>Samy Aggad</b></a><br><sub>&#64;aggads</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">35</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">514</td>
-<td><a href="https://github.com/mgalea"><img src="https://avatars.githubusercontent.com/u/14042836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgalea"><b>Random Systems</b></a><br><sub>&#64;mgalea</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">34</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">515</td>
-<td><a href="https://github.com/mariu6"><img src="https://avatars.githubusercontent.com/u/7752867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariu6"><b>Mariusz Ilijew</b></a><br><sub>&#64;mariu6</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">32</td>
-<td><sub>Marsaxlokk / Malta</sub></td>
-</tr>
-<tr>
-<td align="right">516</td>
-<td><a href="https://github.com/Koshux"><img src="https://avatars.githubusercontent.com/u/21141573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koshux"><b>James</b></a><br><sub>&#64;Koshux</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">31</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">517</td>
-<td><a href="https://github.com/eldrad294"><img src="https://avatars.githubusercontent.com/u/18676578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eldrad294"><b>Gabriel Sammut</b></a><br><sub>&#64;eldrad294</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">30</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">518</td>
-<td><a href="https://github.com/djshababkhan"><img src="https://avatars.githubusercontent.com/u/261331867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djshababkhan"><b>Shabab Khan</b></a><br><sub>&#64;djshababkhan</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">29</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">519</td>
-<td><a href="https://github.com/Sean-Powell"><img src="https://avatars.githubusercontent.com/u/12112672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sean-Powell"><b>Sean Powell</b></a><br><sub>&#64;Sean-Powell</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">27</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">520</td>
-<td><a href="https://github.com/myfender"><img src="https://avatars.githubusercontent.com/u/3018311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/myfender"><b>Carlo Loiacono</b></a><br><sub>&#64;myfender</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">24</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">521</td>
-<td><a href="https://github.com/nerjs"><img src="https://avatars.githubusercontent.com/u/37116054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nerjs"><b>Alex</b></a><br><sub>&#64;nerjs</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">23</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">522</td>
-<td><a href="https://github.com/gustavoflw"><img src="https://avatars.githubusercontent.com/u/59900067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoflw"><b>𝕘𝕦𝕤𝕥𝕒𝕧𝕠</b></a><br><sub>&#64;gustavoflw</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">22</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">523</td>
-<td><a href="https://github.com/DurpDaCrooze"><img src="https://avatars.githubusercontent.com/u/49364788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DurpDaCrooze"><b>Luca Cassar</b></a><br><sub>&#64;DurpDaCrooze</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">524</td>
-<td><a href="https://github.com/dev-git-unix"><img src="https://avatars.githubusercontent.com/u/166314335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-git-unix"><b>Anunay</b></a><br><sub>&#64;dev-git-unix</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">525</td>
-<td><a href="https://github.com/ianmuscat"><img src="https://avatars.githubusercontent.com/u/3533586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianmuscat"><b>Ian Muscat</b></a><br><sub>&#64;ianmuscat</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">526</td>
-<td><a href="https://github.com/thedoctor46super"><img src="https://avatars.githubusercontent.com/u/6594254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedoctor46super"><b>Maurizio Paletti</b></a><br><sub>&#64;thedoctor46super</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">16</td>
-<td><sub>Sliema (Malta)</sub></td>
-</tr>
-<tr>
-<td align="right">527</td>
-<td><a href="https://github.com/zk2"><img src="https://avatars.githubusercontent.com/u/4775391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zk2"><b>Evgeniy Budanov</b></a><br><sub>&#64;zk2</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">16</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">528</td>
-<td><a href="https://github.com/okcenmmustafa"><img src="https://avatars.githubusercontent.com/u/53376218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okcenmmustafa"><b>okcenmmustafa</b></a><br><sub>&#64;okcenmmustafa</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">529</td>
-<td><a href="https://github.com/tcucki"><img src="https://avatars.githubusercontent.com/u/4245708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tcucki"><b>Tiago Cucki</b></a><br><sub>&#64;tcucki</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">530</td>
-<td><a href="https://github.com/mauroziux"><img src="https://avatars.githubusercontent.com/u/7992157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauroziux"><b>Mauricio Suárez vega</b></a><br><sub>&#64;mauroziux</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">13</td>
-<td><sub>malta</sub></td>
-</tr>
-<tr>
-<td align="right">531</td>
-<td><a href="https://github.com/SJCRPV"><img src="https://avatars.githubusercontent.com/u/10898863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SJCRPV"><b>Sebastião</b></a><br><sub>&#64;SJCRPV</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">12</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">532</td>
-<td><a href="https://github.com/ChrisAbela"><img src="https://avatars.githubusercontent.com/u/9452396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrisAbela"><b>Chris Abela</b></a><br><sub>&#64;ChrisAbela</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">11</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">533</td>
-<td><a href="https://github.com/Alessandro1985"><img src="https://avatars.githubusercontent.com/u/7733926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alessandro1985"><b>Alessandro Morsiani</b></a><br><sub>&#64;Alessandro1985</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">534</td>
-<td><a href="https://github.com/ALGxMily"><img src="https://avatars.githubusercontent.com/u/60633908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALGxMily"><b>Giuliano Dimov</b></a><br><sub>&#64;ALGxMily</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">535</td>
-<td><a href="https://github.com/emailgregn"><img src="https://avatars.githubusercontent.com/u/219681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emailgregn"><b>emailgregn</b></a><br><sub>&#64;emailgregn</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">536</td>
-<td><a href="https://github.com/fenjas"><img src="https://avatars.githubusercontent.com/u/19566745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fenjas"><b>Jason Fenech</b></a><br><sub>&#64;fenjas</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">537</td>
-<td><a href="https://github.com/davidfarrugia"><img src="https://avatars.githubusercontent.com/u/27766452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidfarrugia"><b>David Farrugia</b></a><br><sub>&#64;davidfarrugia</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">538</td>
-<td><a href="https://github.com/fcapolini"><img src="https://avatars.githubusercontent.com/u/36851924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcapolini"><b>Fabrizio Capolini</b></a><br><sub>&#64;fcapolini</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">539</td>
-<td><a href="https://github.com/artraJF"><img src="https://avatars.githubusercontent.com/u/36516027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artraJF"><b>Jesmar Farrugia</b></a><br><sub>&#64;artraJF</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">540</td>
-<td><a href="https://github.com/authspire"><img src="https://avatars.githubusercontent.com/u/115932881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/authspire"><b>AuthSpire</b></a><br><sub>&#64;authspire</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">541</td>
-<td><a href="https://github.com/EzenwaDuruoha"><img src="https://avatars.githubusercontent.com/u/22953663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EzenwaDuruoha"><b>Ezenwa Duruoha</b></a><br><sub>&#64;EzenwaDuruoha</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">542</td>
-<td><a href="https://github.com/Gabriel-Debono-Tanti"><img src="https://avatars.githubusercontent.com/u/132260844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gabriel-Debono-Tanti"><b>Gabriel Debono Tanti</b></a><br><sub>&#64;Gabriel-Debono-Tanti</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">543</td>
-<td><a href="https://github.com/lbajada"><img src="https://avatars.githubusercontent.com/u/22560659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lbajada"><b>Luke Bajada</b></a><br><sub>&#64;lbajada</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">544</td>
-<td><a href="https://github.com/MatthiasMifsud"><img src="https://avatars.githubusercontent.com/u/171926270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MatthiasMifsud"><b>Matthias Mifsud</b></a><br><sub>&#64;MatthiasMifsud</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">545</td>
-<td><a href="https://github.com/w1ck3ds0d4"><img src="https://avatars.githubusercontent.com/u/57948187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/w1ck3ds0d4"><b>W1ck3dS0d4</b></a><br><sub>&#64;w1ck3ds0d4</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">546</td>
-<td><a href="https://github.com/Blasio"><img src="https://avatars.githubusercontent.com/u/144546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blasio"><b>Blasio Muscat</b></a><br><sub>&#64;Blasio</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">547</td>
-<td><a href="https://github.com/t3chnik"><img src="https://avatars.githubusercontent.com/u/4659736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t3chnik"><b>lukasz</b></a><br><sub>&#64;t3chnik</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">548</td>
-<td><a href="https://github.com/taspanja"><img src="https://avatars.githubusercontent.com/u/44866069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taspanja"><b>Keith Fenech</b></a><br><sub>&#64;taspanja</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">549</td>
-<td><a href="https://github.com/kayleighcodingthings"><img src="https://avatars.githubusercontent.com/u/174701071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kayleighcodingthings"><b>Kayleigh Agius</b></a><br><sub>&#64;kayleighcodingthings</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">550</td>
-<td><a href="https://github.com/gorazdzagar"><img src="https://avatars.githubusercontent.com/u/10962543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gorazdzagar"><b>Gorazd Žagar</b></a><br><sub>&#64;gorazdzagar</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">551</td>
-<td><a href="https://github.com/kurtseychell"><img src="https://avatars.githubusercontent.com/u/152292181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurtseychell"><b>FT-KurtSeychell</b></a><br><sub>&#64;kurtseychell</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">552</td>
-<td><a href="https://github.com/chiabluepool"><img src="https://avatars.githubusercontent.com/u/82785427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chiabluepool"><b>chiabluepool</b></a><br><sub>&#64;chiabluepool</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td><sub>Valletta, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">553</td>
-<td><a href="https://github.com/LeeFarrugia"><img src="https://avatars.githubusercontent.com/u/64322719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeeFarrugia"><b>Lee Farrugia</b></a><br><sub>&#64;LeeFarrugia</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">554</td>
-<td><a href="https://github.com/GutsGaming"><img src="https://avatars.githubusercontent.com/u/10452986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GutsGaming"><b>Guts.com</b></a><br><sub>&#64;GutsGaming</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">555</td>
-<td><a href="https://github.com/rutaliva8"><img src="https://avatars.githubusercontent.com/u/105804769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rutaliva8"><b>Harold</b></a><br><sub>&#64;rutaliva8</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td><sub>Malta,Birkirkara</sub></td>
-</tr>
-<tr>
-<td align="right">556</td>
-<td><a href="https://github.com/sai-kumar-peddireddy"><img src="https://avatars.githubusercontent.com/u/35918740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sai-kumar-peddireddy"><b>Sai Kumar Peddireddy</b></a><br><sub>&#64;sai-kumar-peddireddy</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td><sub>Valletta, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">557</td>
-<td><a href="https://github.com/dev-kani"><img src="https://avatars.githubusercontent.com/u/28698183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-kani"><b>Kanishka Samarathunga</b></a><br><sub>&#64;dev-kani</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">58</td>
-<td><sub>Valletta, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">558</td>
-<td><a href="https://github.com/AlexeyDemyan"><img src="https://avatars.githubusercontent.com/u/67392889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexeyDemyan"><b>Alexey Demyanov</b></a><br><sub>&#64;AlexeyDemyan</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">44</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">559</td>
-<td><a href="https://github.com/kparavindbabu"><img src="https://avatars.githubusercontent.com/u/11346168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kparavindbabu"><b>Aravind Babu</b></a><br><sub>&#64;kparavindbabu</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">44</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">560</td>
-<td><a href="https://github.com/CU-0xff"><img src="https://avatars.githubusercontent.com/u/7040236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CU-0xff"><b>0xff</b></a><br><sub>&#64;CU-0xff</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">41</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">561</td>
-<td><a href="https://github.com/akhil-anil-dev"><img src="https://avatars.githubusercontent.com/u/70442264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akhil-anil-dev"><b>Akhil M Anil</b></a><br><sub>&#64;akhil-anil-dev</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">40</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">562</td>
-<td><a href="https://github.com/Sterlingryan"><img src="https://avatars.githubusercontent.com/u/15817814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sterlingryan"><b>Ryan Aquilina</b></a><br><sub>&#64;Sterlingryan</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">27</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">563</td>
-<td><a href="https://github.com/sgrech"><img src="https://avatars.githubusercontent.com/u/3273816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgrech"><b>Shane Grech</b></a><br><sub>&#64;sgrech</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">26</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">564</td>
-<td><a href="https://github.com/Abdelrahman-Nabil"><img src="https://avatars.githubusercontent.com/u/24702951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdelrahman-Nabil"><b>Abdelrahman Ali</b></a><br><sub>&#64;Abdelrahman-Nabil</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">25</td>
-<td><sub>Naxxar, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">565</td>
-<td><a href="https://github.com/neoEliecer-47"><img src="https://avatars.githubusercontent.com/u/115166824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neoEliecer-47"><b>Eliecer SMora</b></a><br><sub>&#64;neoEliecer-47</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">25</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">566</td>
-<td><a href="https://github.com/johanssonvincent"><img src="https://avatars.githubusercontent.com/u/16799965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johanssonvincent"><b>Vincent Johansson</b></a><br><sub>&#64;johanssonvincent</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">20</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">567</td>
-<td><a href="https://github.com/svcondor"><img src="https://avatars.githubusercontent.com/u/7129185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svcondor"><b>David Lewis</b></a><br><sub>&#64;svcondor</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">20</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">568</td>
-<td><a href="https://github.com/OnoArnaldo"><img src="https://avatars.githubusercontent.com/u/18633188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OnoArnaldo"><b>Arnaldo Ono</b></a><br><sub>&#64;OnoArnaldo</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">569</td>
-<td><a href="https://github.com/ryanfalzon"><img src="https://avatars.githubusercontent.com/u/30478175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryanfalzon"><b>Ryan Falzon</b></a><br><sub>&#64;ryanfalzon</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">570</td>
-<td><a href="https://github.com/matteorapa"><img src="https://avatars.githubusercontent.com/u/46799259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matteorapa"><b>Matteo Rapa</b></a><br><sub>&#64;matteorapa</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">571</td>
-<td><a href="https://github.com/jadebono"><img src="https://avatars.githubusercontent.com/u/54763833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jadebono"><b>Joseph Anthony Debono</b></a><br><sub>&#64;jadebono</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">572</td>
-<td><a href="https://github.com/shanezzar"><img src="https://avatars.githubusercontent.com/u/35195398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shanezzar"><b>Shanezzar</b></a><br><sub>&#64;shanezzar</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">573</td>
-<td><a href="https://github.com/adamd1985-zz"><img src="https://avatars.githubusercontent.com/u/6732154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamd1985-zz"><b>Adam Darmanin</b></a><br><sub>&#64;adamd1985-zz</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">16</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">574</td>
-<td><a href="https://github.com/thezelax"><img src="https://avatars.githubusercontent.com/u/52893435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thezelax"><b>Zelax</b></a><br><sub>&#64;thezelax</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">16</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">575</td>
-<td><a href="https://github.com/AlexanderFA"><img src="https://avatars.githubusercontent.com/u/30907534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexanderFA"><b>Aleksandr Zontov</b></a><br><sub>&#64;AlexanderFA</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">576</td>
-<td><a href="https://github.com/lcardosozago"><img src="https://avatars.githubusercontent.com/u/13101897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lcardosozago"><b>Lucas Zago</b></a><br><sub>&#64;lcardosozago</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">577</td>
-<td><a href="https://github.com/Izumi-sann"><img src="https://avatars.githubusercontent.com/u/169927704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Izumi-sann"><b>Alessandro Gamba</b></a><br><sub>&#64;Izumi-sann</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">13</td>
-<td><sub>Malta, san gwann</sub></td>
-</tr>
-<tr>
-<td align="right">578</td>
-<td><a href="https://github.com/MatthewVella98"><img src="https://avatars.githubusercontent.com/u/22846088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MatthewVella98"><b>Matthew Vella</b></a><br><sub>&#64;MatthewVella98</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">11</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">579</td>
-<td><a href="https://github.com/StefanoBenkai"><img src="https://avatars.githubusercontent.com/u/144523071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StefanoBenkai"><b>Stefano</b></a><br><sub>&#64;StefanoBenkai</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">580</td>
-<td><a href="https://github.com/doublepair"><img src="https://avatars.githubusercontent.com/u/58405917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doublepair"><b>Yaroslav M.</b></a><br><sub>&#64;doublepair</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">581</td>
-<td><a href="https://github.com/LucaKingu"><img src="https://avatars.githubusercontent.com/u/89603654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LucaKingu"><b>Luca Alfino</b></a><br><sub>&#64;LucaKingu</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">582</td>
-<td><a href="https://github.com/david-attard"><img src="https://avatars.githubusercontent.com/u/44621600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david-attard"><b>David Attard</b></a><br><sub>&#64;david-attard</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">583</td>
-<td><a href="https://github.com/rubenmamo"><img src="https://avatars.githubusercontent.com/u/7700562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubenmamo"><b>Ruben Mamo</b></a><br><sub>&#64;rubenmamo</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">584</td>
-<td><a href="https://github.com/DBlaNQ"><img src="https://avatars.githubusercontent.com/u/24300213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DBlaNQ"><b>Hristijan Mizhimakovski</b></a><br><sub>&#64;DBlaNQ</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">585</td>
-<td><a href="https://github.com/keithcutajar"><img src="https://avatars.githubusercontent.com/u/20075158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithcutajar"><b>Keith Cutajar</b></a><br><sub>&#64;keithcutajar</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">586</td>
-<td><a href="https://github.com/tobybowers"><img src="https://avatars.githubusercontent.com/u/9391549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobybowers"><b>Toby Bowers</b></a><br><sub>&#64;tobybowers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">587</td>
-<td><a href="https://github.com/colincachia"><img src="https://avatars.githubusercontent.com/u/1846706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/colincachia"><b>Colin Cachia</b></a><br><sub>&#64;colincachia</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">588</td>
-<td><a href="https://github.com/leander-grech"><img src="https://avatars.githubusercontent.com/u/154423706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leander-grech"><b>Leander Grech</b></a><br><sub>&#64;leander-grech</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">589</td>
-<td><a href="https://github.com/ahmetya"><img src="https://avatars.githubusercontent.com/u/36188290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmetya"><b>Ahmet Yalcinkaya</b></a><br><sub>&#64;ahmetya</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">590</td>
-<td><a href="https://github.com/arielthomas1"><img src="https://avatars.githubusercontent.com/u/81155172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arielthomas1"><b>Ariel T. Thomas</b></a><br><sub>&#64;arielthomas1</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">591</td>
-<td><a href="https://github.com/chrisDalli"><img src="https://avatars.githubusercontent.com/u/5430083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisDalli"><b>Christian Dalli</b></a><br><sub>&#64;chrisDalli</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">592</td>
-<td><a href="https://github.com/dylangrech92"><img src="https://avatars.githubusercontent.com/u/5817606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dylangrech92"><b>Dylan Grech</b></a><br><sub>&#64;dylangrech92</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">593</td>
-<td><a href="https://github.com/OneIdentityAI"><img src="https://avatars.githubusercontent.com/u/40762450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OneIdentityAI"><b>One Identity</b></a><br><sub>&#64;OneIdentityAI</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">594</td>
-<td><a href="https://github.com/rawWhipIT"><img src="https://avatars.githubusercontent.com/u/1794192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rawWhipIT"><b>Duncan Abela</b></a><br><sub>&#64;rawWhipIT</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">595</td>
-<td><a href="https://github.com/rguida"><img src="https://avatars.githubusercontent.com/u/107645954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rguida"><b>Roberto</b></a><br><sub>&#64;rguida</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">596</td>
-<td><a href="https://github.com/SarahSpiteri"><img src="https://avatars.githubusercontent.com/u/93224413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SarahSpiteri"><b>Sarah Spiteri</b></a><br><sub>&#64;SarahSpiteri</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">597</td>
-<td><a href="https://github.com/snikolaidis"><img src="https://avatars.githubusercontent.com/u/4706466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snikolaidis"><b>Stratos Nikolaidis</b></a><br><sub>&#64;snikolaidis</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">598</td>
-<td><a href="https://github.com/antoniopersiano"><img src="https://avatars.githubusercontent.com/u/72618160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antoniopersiano"><b>Antonio Persiano</b></a><br><sub>&#64;antoniopersiano</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">599</td>
-<td><a href="https://github.com/jhosedith"><img src="https://avatars.githubusercontent.com/u/8322844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhosedith"><b>Jhosedith Bravo</b></a><br><sub>&#64;jhosedith</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">600</td>
-<td><a href="https://github.com/Nedzyu1337"><img src="https://avatars.githubusercontent.com/u/75546732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nedzyu1337"><b>Nedzyu1337</b></a><br><sub>&#64;Nedzyu1337</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">601</td>
-<td><a href="https://github.com/luc-young"><img src="https://avatars.githubusercontent.com/u/80388771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luc-young"><b>Luc Young</b></a><br><sub>&#64;luc-young</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">602</td>
-<td><a href="https://github.com/VaillantClement"><img src="https://avatars.githubusercontent.com/u/96521751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VaillantClement"><b>Clement Vaillant</b></a><br><sub>&#64;VaillantClement</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">603</td>
-<td><a href="https://github.com/JasonBugeja"><img src="https://avatars.githubusercontent.com/u/5357228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasonBugeja"><b>Jason Bugeja</b></a><br><sub>&#64;JasonBugeja</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">604</td>
-<td><a href="https://github.com/abelgc-cleverbit"><img src="https://avatars.githubusercontent.com/u/100406910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abelgc-cleverbit"><b>Abel Garcia</b></a><br><sub>&#64;abelgc-cleverbit</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">605</td>
-<td><a href="https://github.com/MA-EMBED"><img src="https://avatars.githubusercontent.com/u/248143361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MA-EMBED"><b>Mark Agius</b></a><br><sub>&#64;MA-EMBED</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">606</td>
-<td><a href="https://github.com/RipBob"><img src="https://avatars.githubusercontent.com/u/128133614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RipBob"><b>Liam</b></a><br><sub>&#64;RipBob</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">607</td>
-<td><a href="https://github.com/Angel-cuba"><img src="https://avatars.githubusercontent.com/u/69958243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angel-cuba"><b>Angel Luis Araoz Morales</b></a><br><sub>&#64;Angel-cuba</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">133</td>
-<td><sub>Pembroke, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">608</td>
-<td><a href="https://github.com/ryagi97"><img src="https://avatars.githubusercontent.com/u/57682128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryagi97"><b>Ryan Agius</b></a><br><sub>&#64;ryagi97</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">41</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">609</td>
-<td><a href="https://github.com/borgrodrick"><img src="https://avatars.githubusercontent.com/u/4748731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borgrodrick"><b>Rodrick</b></a><br><sub>&#64;borgrodrick</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">28</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">610</td>
-<td><a href="https://github.com/seb2411"><img src="https://avatars.githubusercontent.com/u/1470048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seb2411"><b>Lemarinel Sébastien</b></a><br><sub>&#64;seb2411</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">21</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">611</td>
-<td><a href="https://github.com/abduljabbarbcs"><img src="https://avatars.githubusercontent.com/u/14092811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abduljabbarbcs"><b>Muhammad Jabbar</b></a><br><sub>&#64;abduljabbarbcs</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">612</td>
-<td><a href="https://github.com/Alex92C"><img src="https://avatars.githubusercontent.com/u/144127539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alex92C"><b>Alex Cusenza</b></a><br><sub>&#64;Alex92C</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">613</td>
-<td><a href="https://github.com/BenVella"><img src="https://avatars.githubusercontent.com/u/25787735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenVella"><b>Bennet Vella</b></a><br><sub>&#64;BenVella</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">614</td>
-<td><a href="https://github.com/eportelli"><img src="https://avatars.githubusercontent.com/u/4166519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eportelli"><b>Edward Portelli</b></a><br><sub>&#64;eportelli</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">17</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">615</td>
-<td><a href="https://github.com/edacevedo"><img src="https://avatars.githubusercontent.com/u/92477673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edacevedo"><b>Edinson Acevedo</b></a><br><sub>&#64;edacevedo</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">616</td>
-<td><a href="https://github.com/nibinbabu696"><img src="https://avatars.githubusercontent.com/u/76607405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nibinbabu696"><b>Nibin Babu</b></a><br><sub>&#64;nibinbabu696</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">617</td>
-<td><a href="https://github.com/lukedamato20"><img src="https://avatars.githubusercontent.com/u/82449473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukedamato20"><b>Luke D&#39;Amato</b></a><br><sub>&#64;lukedamato20</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">618</td>
-<td><a href="https://github.com/mourtisma"><img src="https://avatars.githubusercontent.com/u/15800910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourtisma"><b>Ismaïl MOURTADA</b></a><br><sub>&#64;mourtisma</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">619</td>
-<td><a href="https://github.com/RobbieVibart"><img src="https://avatars.githubusercontent.com/u/43609021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobbieVibart"><b>Robbie</b></a><br><sub>&#64;RobbieVibart</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">620</td>
-<td><a href="https://github.com/waterpepene"><img src="https://avatars.githubusercontent.com/u/60555366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waterpepene"><b>Robert Circota</b></a><br><sub>&#64;waterpepene</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">621</td>
-<td><a href="https://github.com/marlonbsi"><img src="https://avatars.githubusercontent.com/u/38266254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marlonbsi"><b>Marlon A. Peron Generoso</b></a><br><sub>&#64;marlonbsi</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">11</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">622</td>
-<td><a href="https://github.com/pietrolc"><img src="https://avatars.githubusercontent.com/u/76849372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pietrolc"><b>Pietro L. Carotenuto</b></a><br><sub>&#64;pietrolc</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">11</td>
-<td><sub>Naxxar, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">623</td>
-<td><a href="https://github.com/FarhanMehran"><img src="https://avatars.githubusercontent.com/u/122698276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FarhanMehran"><b>Muhammad Farhan Akram</b></a><br><sub>&#64;FarhanMehran</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">10</td>
-<td><sub>Mosta, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">624</td>
-<td><a href="https://github.com/Totalgeek9224"><img src="https://avatars.githubusercontent.com/u/46223001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Totalgeek9224"><b>Zachary DeMarco</b></a><br><sub>&#64;Totalgeek9224</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">625</td>
-<td><a href="https://github.com/kra0s22"><img src="https://avatars.githubusercontent.com/u/36276299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kra0s22"><b>José</b></a><br><sub>&#64;kra0s22</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">626</td>
-<td><a href="https://github.com/mariogalea"><img src="https://avatars.githubusercontent.com/u/24830499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariogalea"><b>Mario</b></a><br><sub>&#64;mariogalea</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">627</td>
-<td><a href="https://github.com/DocDanouBot"><img src="https://avatars.githubusercontent.com/u/167821840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DocDanouBot"><b>Doc Danou Bot</b></a><br><sub>&#64;DocDanouBot</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">628</td>
-<td><a href="https://github.com/edgars21"><img src="https://avatars.githubusercontent.com/u/61083169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edgars21"><b>Edgars Snepsts</b></a><br><sub>&#64;edgars21</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">629</td>
-<td><a href="https://github.com/nichcuta"><img src="https://avatars.githubusercontent.com/u/25469431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nichcuta"><b>Nicholas Cutajar</b></a><br><sub>&#64;nichcuta</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">630</td>
-<td><a href="https://github.com/dgrixti"><img src="https://avatars.githubusercontent.com/u/24777517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgrixti"><b>Darren Grixti</b></a><br><sub>&#64;dgrixti</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">631</td>
-<td><a href="https://github.com/kcardona86"><img src="https://avatars.githubusercontent.com/u/4367346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kcardona86"><b>Kristian Cardona</b></a><br><sub>&#64;kcardona86</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">632</td>
-<td><a href="https://github.com/Maristela-de-Jesus"><img src="https://avatars.githubusercontent.com/u/42639653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maristela-de-Jesus"><b>Maristela</b></a><br><sub>&#64;Maristela-de-Jesus</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">633</td>
-<td><a href="https://github.com/VictoriaGershova"><img src="https://avatars.githubusercontent.com/u/35970987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VictoriaGershova"><b>Victoria Antonova</b></a><br><sub>&#64;VictoriaGershova</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">634</td>
-<td><a href="https://github.com/Bobbie7281"><img src="https://avatars.githubusercontent.com/u/6128810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bobbie7281"><b>Robert Ellul</b></a><br><sub>&#64;Bobbie7281</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">635</td>
-<td><a href="https://github.com/cataniamatt"><img src="https://avatars.githubusercontent.com/u/32411441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cataniamatt"><b>Matthew Catania</b></a><br><sub>&#64;cataniamatt</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">636</td>
-<td><a href="https://github.com/IntelliSenseIoT"><img src="https://avatars.githubusercontent.com/u/62723381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IntelliSenseIoT"><b>IntelliSense</b></a><br><sub>&#64;IntelliSenseIoT</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">637</td>
-<td><a href="https://github.com/KingWolf71"><img src="https://avatars.githubusercontent.com/u/29670418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingWolf71"><b>TerenZ Agius</b></a><br><sub>&#64;KingWolf71</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">638</td>
-<td><a href="https://github.com/mamiela"><img src="https://avatars.githubusercontent.com/u/63245543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamiela"><b>Daniela Montoya</b></a><br><sub>&#64;mamiela</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">639</td>
-<td><a href="https://github.com/zakborg"><img src="https://avatars.githubusercontent.com/u/939258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakborg"><b>zakborg</b></a><br><sub>&#64;zakborg</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">640</td>
-<td><a href="https://github.com/JakeButcher"><img src="https://avatars.githubusercontent.com/u/211632690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JakeButcher"><b>Jake</b></a><br><sub>&#64;JakeButcher</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Mosta, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">641</td>
-<td><a href="https://github.com/statsjoe"><img src="https://avatars.githubusercontent.com/u/166809827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/statsjoe"><b>Joe Hatch</b></a><br><sub>&#64;statsjoe</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">642</td>
-<td><a href="https://github.com/StephenDemanuele"><img src="https://avatars.githubusercontent.com/u/13198308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StephenDemanuele"><b>Stephen Demanuele</b></a><br><sub>&#64;StephenDemanuele</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">643</td>
-<td><a href="https://github.com/zyk11"><img src="https://avatars.githubusercontent.com/u/28862015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zyk11"><b>zyk11</b></a><br><sub>&#64;zyk11</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">644</td>
-<td><a href="https://github.com/adrianmizzi"><img src="https://avatars.githubusercontent.com/u/13612292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianmizzi"><b>Adrian Mizzi</b></a><br><sub>&#64;adrianmizzi</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">645</td>
-<td><a href="https://github.com/avalonstudios"><img src="https://avatars.githubusercontent.com/u/38949783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avalonstudios"><b>Avalon Studios</b></a><br><sub>&#64;avalonstudios</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">646</td>
-<td><a href="https://github.com/jpace-cloud"><img src="https://avatars.githubusercontent.com/u/229201264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpace-cloud"><b>Jonathan Bernard Pace</b></a><br><sub>&#64;jpace-cloud</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">647</td>
-<td><a href="https://github.com/KJFORDJR"><img src="https://avatars.githubusercontent.com/u/61596775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KJFORDJR"><b>Kenneth Ford</b></a><br><sub>&#64;KJFORDJR</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Balzan Malta</sub></td>
-</tr>
-<tr>
-<td align="right">648</td>
-<td><a href="https://github.com/luca-bruno"><img src="https://avatars.githubusercontent.com/u/56382257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luca-bruno"><b>Luca Bruno</b></a><br><sub>&#64;luca-bruno</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>San Ġiljan, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">649</td>
-<td><a href="https://github.com/luca-giardina"><img src="https://avatars.githubusercontent.com/u/32329772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luca-giardina"><b>luca-giardina</b></a><br><sub>&#64;luca-giardina</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">650</td>
-<td><a href="https://github.com/markspit93"><img src="https://avatars.githubusercontent.com/u/19170414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markspit93"><b>Mark Spiteri</b></a><br><sub>&#64;markspit93</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">651</td>
-<td><a href="https://github.com/peatioproject"><img src="https://avatars.githubusercontent.com/u/40643948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peatioproject"><b>Peatio</b></a><br><sub>&#64;peatioproject</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">652</td>
-<td><a href="https://github.com/aldogiovani"><img src="https://avatars.githubusercontent.com/u/777330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldogiovani"><b>Aldo</b></a><br><sub>&#64;aldogiovani</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">653</td>
-<td><a href="https://github.com/birb97"><img src="https://avatars.githubusercontent.com/u/31468077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/birb97"><b>Sebastian Hammer</b></a><br><sub>&#64;birb97</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">654</td>
-<td><a href="https://github.com/cyberillo"><img src="https://avatars.githubusercontent.com/u/175533700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberillo"><b>Cyberillo</b></a><br><sub>&#64;cyberillo</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">655</td>
-<td><a href="https://github.com/EmanueleMilazzo"><img src="https://avatars.githubusercontent.com/u/75522657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmanueleMilazzo"><b>Emanuele Milazzo</b></a><br><sub>&#64;EmanueleMilazzo</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">656</td>
-<td><a href="https://github.com/kiraxbt"><img src="https://avatars.githubusercontent.com/u/274594809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiraxbt"><b>KIra</b></a><br><sub>&#64;kiraxbt</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">657</td>
-<td><a href="https://github.com/MattSpiteri"><img src="https://avatars.githubusercontent.com/u/35275169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MattSpiteri"><b>Matthew Spiteri</b></a><br><sub>&#64;MattSpiteri</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">658</td>
-<td><a href="https://github.com/shaia83"><img src="https://avatars.githubusercontent.com/u/42412419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaia83"><b>Eliza</b></a><br><sub>&#64;shaia83</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">659</td>
-<td><a href="https://github.com/Dreams005"><img src="https://avatars.githubusercontent.com/u/100276137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dreams005"><b>Dreamsies</b></a><br><sub>&#64;Dreams005</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">660</td>
-<td><a href="https://github.com/DTSOCIALIZE"><img src="https://avatars.githubusercontent.com/u/65781316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DTSOCIALIZE"><b>DTSOCIALIZE</b></a><br><sub>&#64;DTSOCIALIZE</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>MALTA</sub></td>
-</tr>
-<tr>
-<td align="right">661</td>
-<td><a href="https://github.com/mtheuma-cmd"><img src="https://avatars.githubusercontent.com/u/323951549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtheuma-cmd"><b>Matthew Theuma</b></a><br><sub>&#64;mtheuma-cmd</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">662</td>
-<td><a href="https://github.com/thatmaltesedev"><img src="https://avatars.githubusercontent.com/u/183295934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thatmaltesedev"><b>Matteo Grixti</b></a><br><sub>&#64;thatmaltesedev</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">663</td>
-<td><a href="https://github.com/danielkozik"><img src="https://avatars.githubusercontent.com/u/44878845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkozik"><b>Daniel</b></a><br><sub>&#64;danielkozik</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">664</td>
-<td><a href="https://github.com/Drew2956"><img src="https://avatars.githubusercontent.com/u/60586179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Drew2956"><b>Andrew Borg</b></a><br><sub>&#64;Drew2956</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Southampton / Malta</sub></td>
-</tr>
-<tr>
-<td align="right">665</td>
-<td><a href="https://github.com/flippingbook"><img src="https://avatars.githubusercontent.com/u/101859288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flippingbook"><b>FlippingBook Limited</b></a><br><sub>&#64;flippingbook</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">666</td>
-<td><a href="https://github.com/luizdoprado"><img src="https://avatars.githubusercontent.com/u/147060744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luizdoprado"><b>Luiz Eduardo do Prado</b></a><br><sub>&#64;luizdoprado</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">667</td>
-<td><a href="https://github.com/macassar"><img src="https://avatars.githubusercontent.com/u/5132651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macassar"><b>Mark Anthony Cassar</b></a><br><sub>&#64;macassar</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">668</td>
-<td><a href="https://github.com/mita-group-nit"><img src="https://avatars.githubusercontent.com/u/1501829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mita-group-nit"><b>Group M</b></a><br><sub>&#64;mita-group-nit</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">669</td>
-<td><a href="https://github.com/ratstarr"><img src="https://avatars.githubusercontent.com/u/96955545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ratstarr"><b>50 kilo goth</b></a><br><sub>&#64;ratstarr</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">670</td>
-<td><a href="https://github.com/cbastidas"><img src="https://avatars.githubusercontent.com/u/19252216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbastidas"><b>Christian Bastidas</b></a><br><sub>&#64;cbastidas</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">67</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">671</td>
-<td><a href="https://github.com/rtpoz"><img src="https://avatars.githubusercontent.com/u/30939553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtpoz"><b>rtpoz</b></a><br><sub>&#64;rtpoz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">65</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">672</td>
-<td><a href="https://github.com/vinz2112"><img src="https://avatars.githubusercontent.com/u/13203708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinz2112"><b>Vincent G Rusdell</b></a><br><sub>&#64;vinz2112</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">44</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">673</td>
-<td><a href="https://github.com/siko001"><img src="https://avatars.githubusercontent.com/u/108596875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siko001"><b>Neil Mallia</b></a><br><sub>&#64;siko001</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">40</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">674</td>
-<td><a href="https://github.com/DamainRamsajan"><img src="https://avatars.githubusercontent.com/u/75503131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DamainRamsajan"><b>Damain Peter Ramsajan</b></a><br><sub>&#64;DamainRamsajan</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">38</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">675</td>
-<td><a href="https://github.com/alexsxx"><img src="https://avatars.githubusercontent.com/u/20901061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexsxx"><b>Alessandro</b></a><br><sub>&#64;alexsxx</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">30</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">676</td>
-<td><a href="https://github.com/pablodacampo"><img src="https://avatars.githubusercontent.com/u/44837056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pablodacampo"><b>pablodacampo</b></a><br><sub>&#64;pablodacampo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">28</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">677</td>
-<td><a href="https://github.com/awwm"><img src="https://avatars.githubusercontent.com/u/11177134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awwm"><b>Abdul Wahab</b></a><br><sub>&#64;awwm</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">26</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">678</td>
-<td><a href="https://github.com/iammujtaba44"><img src="https://avatars.githubusercontent.com/u/52663939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iammujtaba44"><b>Muhammad Mujtaba</b></a><br><sub>&#64;iammujtaba44</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">26</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">679</td>
-<td><a href="https://github.com/fasantos"><img src="https://avatars.githubusercontent.com/u/4933755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fasantos"><b>Filomeno Alves Pires dos Santos</b></a><br><sub>&#64;fasantos</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">22</td>
-<td><sub>Gzira, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">680</td>
-<td><a href="https://github.com/dan-schwerner"><img src="https://avatars.githubusercontent.com/u/12141671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dan-schwerner"><b>Dan</b></a><br><sub>&#64;dan-schwerner</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">20</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">681</td>
-<td><a href="https://github.com/PHNX-MOD"><img src="https://avatars.githubusercontent.com/u/40522163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PHNX-MOD"><b>Modith Hadya</b></a><br><sub>&#64;PHNX-MOD</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">20</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">682</td>
-<td><a href="https://github.com/emreicoz07"><img src="https://avatars.githubusercontent.com/u/106469815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emreicoz07"><b>Ramazan Emre ICOZ</b></a><br><sub>&#64;emreicoz07</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">683</td>
-<td><a href="https://github.com/Valenteeno"><img src="https://avatars.githubusercontent.com/u/78608864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valenteeno"><b>Valentine Ozoigboanugo</b></a><br><sub>&#64;Valenteeno</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">19</td>
-<td><sub>Sliema, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">684</td>
-<td><a href="https://github.com/ZamirLucky"><img src="https://avatars.githubusercontent.com/u/103246703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZamirLucky"><b>Abdirizak Hassan Osman</b></a><br><sub>&#64;ZamirLucky</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">685</td>
-<td><a href="https://github.com/gotenlica"><img src="https://avatars.githubusercontent.com/u/55212120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gotenlica"><b>Freddy Rivera</b></a><br><sub>&#64;gotenlica</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">686</td>
-<td><a href="https://github.com/lucadalli"><img src="https://avatars.githubusercontent.com/u/39853447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucadalli"><b>Luca Dalli</b></a><br><sub>&#64;lucadalli</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">18</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">687</td>
-<td><a href="https://github.com/andrearizzomt"><img src="https://avatars.githubusercontent.com/u/28256550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrearizzomt"><b>Andrea Rizzo</b></a><br><sub>&#64;andrearizzomt</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">688</td>
-<td><a href="https://github.com/dejanMT"><img src="https://avatars.githubusercontent.com/u/64418367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dejanMT"><b>Dejan Camiller</b></a><br><sub>&#64;dejanMT</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">689</td>
-<td><a href="https://github.com/newtonlorenz"><img src="https://avatars.githubusercontent.com/u/131365112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/newtonlorenz"><b>Dan Graetzer</b></a><br><sub>&#64;newtonlorenz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">15</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">690</td>
-<td><a href="https://github.com/almostintuitive"><img src="https://avatars.githubusercontent.com/u/5416288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almostintuitive"><b>Mark Aron Szulyovszky</b></a><br><sub>&#64;almostintuitive</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">14</td>
-<td><sub>Sliema, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">691</td>
-<td><a href="https://github.com/cfilipemt"><img src="https://avatars.githubusercontent.com/u/85939563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cfilipemt"><b>Ledger</b></a><br><sub>&#64;cfilipemt</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">692</td>
-<td><a href="https://github.com/malkiev"><img src="https://avatars.githubusercontent.com/u/14885268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malkiev"><b>Kevin Attard</b></a><br><sub>&#64;malkiev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">693</td>
-<td><a href="https://github.com/shawnritchie"><img src="https://avatars.githubusercontent.com/u/12230715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawnritchie"><b>Shawn Ritchie</b></a><br><sub>&#64;shawnritchie</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">694</td>
-<td><a href="https://github.com/zackdebono11-ux"><img src="https://avatars.githubusercontent.com/u/302514795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zackdebono11-ux"><b>Zaxlck</b></a><br><sub>&#64;zackdebono11-ux</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">14</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">695</td>
-<td><a href="https://github.com/danielbriffa"><img src="https://avatars.githubusercontent.com/u/3406618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielbriffa"><b>Daniel Briffa</b></a><br><sub>&#64;danielbriffa</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">696</td>
-<td><a href="https://github.com/enimracXXVI"><img src="https://avatars.githubusercontent.com/u/20900138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enimracXXVI"><b>Carmine Migliore</b></a><br><sub>&#64;enimracXXVI</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">697</td>
-<td><a href="https://github.com/gilluscode"><img src="https://avatars.githubusercontent.com/u/84069358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gilluscode"><b>Gilbert</b></a><br><sub>&#64;gilluscode</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">13</td>
-<td><sub>Malta, Europe</sub></td>
-</tr>
-<tr>
-<td align="right">698</td>
-<td><a href="https://github.com/nadeeshikagimhani"><img src="https://avatars.githubusercontent.com/u/76032973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadeeshikagimhani"><b>Nadeeshika Gimhani</b></a><br><sub>&#64;nadeeshikagimhani</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">13</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">699</td>
-<td><a href="https://github.com/F1sher1998"><img src="https://avatars.githubusercontent.com/u/205931112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/F1sher1998"><b>Ivan Protsyk</b></a><br><sub>&#64;F1sher1998</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">12</td>
-<td><sub>St. Julians, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">700</td>
-<td><a href="https://github.com/vikasdsalve"><img src="https://avatars.githubusercontent.com/u/41417338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikasdsalve"><b>Vikas Dsalve</b></a><br><sub>&#64;vikasdsalve</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">12</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">701</td>
-<td><a href="https://github.com/deanbart"><img src="https://avatars.githubusercontent.com/u/18256805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deanbart"><b>Dean Bartolo</b></a><br><sub>&#64;deanbart</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">11</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">702</td>
-<td><a href="https://github.com/mantas123456"><img src="https://avatars.githubusercontent.com/u/42797775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mantas123456"><b>Mantas Valantinavičius</b></a><br><sub>&#64;mantas123456</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">11</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">703</td>
-<td><a href="https://github.com/blanedi"><img src="https://avatars.githubusercontent.com/u/42097205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blanedi"><b>cintya huaire</b></a><br><sub>&#64;blanedi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
-<td><sub>Valletta, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">704</td>
-<td><a href="https://github.com/edward-sciberras"><img src="https://avatars.githubusercontent.com/u/82812642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edward-sciberras"><b>Edward Sciberras</b></a><br><sub>&#64;edward-sciberras</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">705</td>
-<td><a href="https://github.com/maudrid"><img src="https://avatars.githubusercontent.com/u/9637747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maudrid"><b>Stefan Badenhorst</b></a><br><sub>&#64;maudrid</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">706</td>
-<td><a href="https://github.com/eevg28"><img src="https://avatars.githubusercontent.com/u/83043319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eevg28"><b>eevg28</b></a><br><sub>&#64;eevg28</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Gozo, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">707</td>
-<td><a href="https://github.com/JeyssonRamirez"><img src="https://avatars.githubusercontent.com/u/5290403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeyssonRamirez"><b>Jeysson Stevens</b></a><br><sub>&#64;JeyssonRamirez</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">708</td>
-<td><a href="https://github.com/josoma03"><img src="https://avatars.githubusercontent.com/u/8276103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josoma03"><b>Jhonattan Solarte Martinez</b></a><br><sub>&#64;josoma03</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">709</td>
-<td><a href="https://github.com/macropay-solutions"><img src="https://avatars.githubusercontent.com/u/153634237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macropay-solutions"><b>macropay-solutions</b></a><br><sub>&#64;macropay-solutions</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">710</td>
-<td><a href="https://github.com/mifsudmatthew"><img src="https://avatars.githubusercontent.com/u/97695752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mifsudmatthew"><b>Matthew Mifsud</b></a><br><sub>&#64;mifsudmatthew</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">711</td>
-<td><a href="https://github.com/NN77"><img src="https://avatars.githubusercontent.com/u/3319904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NN77"><b>Hub</b></a><br><sub>&#64;NN77</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">712</td>
-<td><a href="https://github.com/AABC-foundation"><img src="https://avatars.githubusercontent.com/u/77949766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AABC-foundation"><b>Arbitrage Analysis Beyond Commodity</b></a><br><sub>&#64;AABC-foundation</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">713</td>
-<td><a href="https://github.com/Charlone"><img src="https://avatars.githubusercontent.com/u/29015398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Charlone"><b>Charlone</b></a><br><sub>&#64;Charlone</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">714</td>
-<td><a href="https://github.com/DdyFash"><img src="https://avatars.githubusercontent.com/u/140068682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DdyFash"><b>David Fashakin</b></a><br><sub>&#64;DdyFash</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">715</td>
-<td><a href="https://github.com/Gerry-Malta"><img src="https://avatars.githubusercontent.com/u/106692893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gerry-Malta"><b>Gerry</b></a><br><sub>&#64;Gerry-Malta</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">716</td>
-<td><a href="https://github.com/IntAsMi"><img src="https://avatars.githubusercontent.com/u/57719184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IntAsMi"><b>Matthew Camilleri Mifsud</b></a><br><sub>&#64;IntAsMi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">717</td>
-<td><a href="https://github.com/vellak"><img src="https://avatars.githubusercontent.com/u/36503340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vellak"><b>Keith Vella</b></a><br><sub>&#64;vellak</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">718</td>
-<td><a href="https://github.com/william62185"><img src="https://avatars.githubusercontent.com/u/38196980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/william62185"><b>William Muñoz</b></a><br><sub>&#64;william62185</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">719</td>
-<td><a href="https://github.com/AxelTBone"><img src="https://avatars.githubusercontent.com/u/73096447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AxelTBone"><b>Axel Tabone</b></a><br><sub>&#64;AxelTBone</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">720</td>
-<td><a href="https://github.com/bjornmicallef"><img src="https://avatars.githubusercontent.com/u/31951436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bjornmicallef"><b>Bjorn Micallef</b></a><br><sub>&#64;bjornmicallef</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">721</td>
-<td><a href="https://github.com/edvella"><img src="https://avatars.githubusercontent.com/u/4483027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edvella"><b>edvella</b></a><br><sub>&#64;edvella</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">722</td>
-<td><a href="https://github.com/gigadeleo"><img src="https://avatars.githubusercontent.com/u/14804584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gigadeleo"><b>gigadeleo</b></a><br><sub>&#64;gigadeleo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">723</td>
-<td><a href="https://github.com/gitsourceleak"><img src="https://avatars.githubusercontent.com/u/108780026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gitsourceleak"><b>SourceLeak</b></a><br><sub>&#64;gitsourceleak</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">724</td>
-<td><a href="https://github.com/kennethfcamilleri"><img src="https://avatars.githubusercontent.com/u/22862258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennethfcamilleri"><b>Kenneth Forseth Camilleri</b></a><br><sub>&#64;kennethfcamilleri</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">725</td>
-<td><a href="https://github.com/Minerva-MT"><img src="https://avatars.githubusercontent.com/u/95608312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Minerva-MT"><b>Minerva IS</b></a><br><sub>&#64;Minerva-MT</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">726</td>
-<td><a href="https://github.com/neil-sciberras"><img src="https://avatars.githubusercontent.com/u/68646217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neil-sciberras"><b>Neil Sciberras</b></a><br><sub>&#64;neil-sciberras</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">727</td>
-<td><a href="https://github.com/stevanovic78milos"><img src="https://avatars.githubusercontent.com/u/238601299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevanovic78milos"><b>Milos</b></a><br><sub>&#64;stevanovic78milos</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">728</td>
-<td><a href="https://github.com/techbitan"><img src="https://avatars.githubusercontent.com/u/194697997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/techbitan"><b>Bitan Bhattachirjee</b></a><br><sub>&#64;techbitan</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">729</td>
-<td><a href="https://github.com/0zzyM"><img src="https://avatars.githubusercontent.com/u/250532651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0zzyM"><b>Oguzhan</b></a><br><sub>&#64;0zzyM</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">730</td>
-<td><a href="https://github.com/Aspeccttt"><img src="https://avatars.githubusercontent.com/u/73173345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aspeccttt"><b>Ilario Cutajar</b></a><br><sub>&#64;Aspeccttt</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">731</td>
-<td><a href="https://github.com/cassar1"><img src="https://avatars.githubusercontent.com/u/6871647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cassar1"><b>cassar1</b></a><br><sub>&#64;cassar1</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">732</td>
-<td><a href="https://github.com/daniellizarazoo"><img src="https://avatars.githubusercontent.com/u/125221451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daniellizarazoo"><b>Daniel Lizarazo</b></a><br><sub>&#64;daniellizarazoo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">733</td>
-<td><a href="https://github.com/jaiel24"><img src="https://avatars.githubusercontent.com/u/193741247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaiel24"><b>Jaiel24</b></a><br><sub>&#64;jaiel24</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">734</td>
-<td><a href="https://github.com/linner-a"><img src="https://avatars.githubusercontent.com/u/46201159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linner-a"><b>Annie Linnér</b></a><br><sub>&#64;linner-a</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>St Julians, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">735</td>
-<td><a href="https://github.com/matpulis"><img src="https://avatars.githubusercontent.com/u/12947757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matpulis"><b>Matthew Pulis</b></a><br><sub>&#64;matpulis</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">736</td>
-<td><a href="https://github.com/mattcam98"><img src="https://avatars.githubusercontent.com/u/1493535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattcam98"><b>Matthew Camilleri</b></a><br><sub>&#64;mattcam98</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">737</td>
-<td><a href="https://github.com/StoneBored"><img src="https://avatars.githubusercontent.com/u/104293687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StoneBored"><b>Matias Rios</b></a><br><sub>&#64;StoneBored</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">738</td>
-<td><a href="https://github.com/XairRrR"><img src="https://avatars.githubusercontent.com/u/171828179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XairRrR"><b>ntautorithy</b></a><br><sub>&#64;XairRrR</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">739</td>
-<td><a href="https://github.com/Drop-N-Code05"><img src="https://avatars.githubusercontent.com/u/80402213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Drop-N-Code05"><b>Dennis K. Aleksandrov</b></a><br><sub>&#64;Drop-N-Code05</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Zejtun, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">740</td>
-<td><a href="https://github.com/EP-MT"><img src="https://avatars.githubusercontent.com/u/147256180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EP-MT"><b>Ethan Portelli</b></a><br><sub>&#64;EP-MT</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">741</td>
-<td><a href="https://github.com/FrancescoPassanti"><img src="https://avatars.githubusercontent.com/u/11257190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancescoPassanti"><b>Francesco Passanti</b></a><br><sub>&#64;FrancescoPassanti</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Gzira, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">742</td>
-<td><a href="https://github.com/lau-prog"><img src="https://avatars.githubusercontent.com/u/247262412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lau-prog"><b>Laurynas Ba</b></a><br><sub>&#64;lau-prog</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">743</td>
-<td><a href="https://github.com/lucaregianini"><img src="https://avatars.githubusercontent.com/u/309479972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucaregianini"><b>Luca Veiga Regianini</b></a><br><sub>&#64;lucaregianini</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Sliema, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">744</td>
-<td><a href="https://github.com/MikePVBroughton"><img src="https://avatars.githubusercontent.com/u/16212580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikePVBroughton"><b>Mike Broughton</b></a><br><sub>&#64;MikePVBroughton</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">745</td>
-<td><a href="https://github.com/PhantomBlackOP"><img src="https://avatars.githubusercontent.com/u/206630744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhantomBlackOP"><b>Trevor Grech</b></a><br><sub>&#64;PhantomBlackOP</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">746</td>
-<td><a href="https://github.com/TurnipKid"><img src="https://avatars.githubusercontent.com/u/243108676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TurnipKid"><b>Katie</b></a><br><sub>&#64;TurnipKid</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">747</td>
-<td><a href="https://github.com/attac-t"><img src="https://avatars.githubusercontent.com/u/73131281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/attac-t"><b>Christian Attard</b></a><br><sub>&#64;attac-t</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">748</td>
-<td><a href="https://github.com/emetbgnodes"><img src="https://avatars.githubusercontent.com/u/57916571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emetbgnodes"><b>EmetBG</b></a><br><sub>&#64;emetbgnodes</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>malta</sub></td>
-</tr>
-<tr>
-<td align="right">749</td>
-<td><a href="https://github.com/exaclicks"><img src="https://avatars.githubusercontent.com/u/83783783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exaclicks"><b>exaclicks</b></a><br><sub>&#64;exaclicks</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">750</td>
-<td><a href="https://github.com/il-frans"><img src="https://avatars.githubusercontent.com/u/5260042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/il-frans"><b>François Buhagiar</b></a><br><sub>&#64;il-frans</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">751</td>
-<td><a href="https://github.com/moseschimere"><img src="https://avatars.githubusercontent.com/u/79261633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moseschimere"><b>Moeswift</b></a><br><sub>&#64;moseschimere</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>malta</sub></td>
-</tr>
-<tr>
-<td align="right">752</td>
-<td><a href="https://github.com/pvlaskovski"><img src="https://avatars.githubusercontent.com/u/31986018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pvlaskovski"><b>pvlaskovski</b></a><br><sub>&#64;pvlaskovski</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">753</td>
-<td><a href="https://github.com/danielopisani"><img src="https://avatars.githubusercontent.com/u/90524870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielopisani"><b>Daniel</b></a><br><sub>&#64;danielopisani</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">754</td>
-<td><a href="https://github.com/Fabzamm"><img src="https://avatars.githubusercontent.com/u/182533157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fabzamm"><b>Fabio Zammit</b></a><br><sub>&#64;Fabzamm</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">755</td>
-<td><a href="https://github.com/GabsReDeal"><img src="https://avatars.githubusercontent.com/u/33545121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GabsReDeal"><b>GabsReDeal</b></a><br><sub>&#64;GabsReDeal</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">756</td>
-<td><a href="https://github.com/hilfran-marquez"><img src="https://avatars.githubusercontent.com/u/135466904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hilfran-marquez"><b>Hilfran</b></a><br><sub>&#64;hilfran-marquez</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">757</td>
-<td><a href="https://github.com/JJblaze88"><img src="https://avatars.githubusercontent.com/u/109658827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JJblaze88"><b>Jeremiah</b></a><br><sub>&#64;JJblaze88</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">758</td>
-<td><a href="https://github.com/KikruWolf"><img src="https://avatars.githubusercontent.com/u/149389451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KikruWolf"><b>Hans Wolf</b></a><br><sub>&#64;KikruWolf</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">759</td>
-<td><a href="https://github.com/kpullu"><img src="https://avatars.githubusercontent.com/u/7656930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpullu"><b>kpullu</b></a><br><sub>&#64;kpullu</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">760</td>
-<td><a href="https://github.com/maximusrossi"><img src="https://avatars.githubusercontent.com/u/32010642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maximusrossi"><b>Maximus</b></a><br><sub>&#64;maximusrossi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Malta, Europe</sub></td>
-</tr>
-<tr>
-<td align="right">761</td>
-<td><a href="https://github.com/natalia-deriv"><img src="https://avatars.githubusercontent.com/u/99646770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natalia-deriv"><b>natalia</b></a><br><sub>&#64;natalia-deriv</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">762</td>
-<td><a href="https://github.com/xon88"><img src="https://avatars.githubusercontent.com/u/6871793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xon88"><b>Shawn Xuereb</b></a><br><sub>&#64;xon88</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">763</td>
-<td><a href="https://github.com/1cyyyyy"><img src="https://avatars.githubusercontent.com/u/121878504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1cyyyyy"><b>Elias</b></a><br><sub>&#64;1cyyyyy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">764</td>
-<td><a href="https://github.com/BAC2019"><img src="https://avatars.githubusercontent.com/u/54203216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BAC2019"><b>BAC</b></a><br><sub>&#64;BAC2019</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Palazzo Pietro Stiges,103 Strait Street,Vallett…</sub></td>
-</tr>
-<tr>
-<td align="right">765</td>
-<td><a href="https://github.com/bernardmontebello"><img src="https://avatars.githubusercontent.com/u/7832031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bernardmontebello"><b>Bernard Montebello</b></a><br><sub>&#64;bernardmontebello</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">766</td>
-<td><a href="https://github.com/hmentality0"><img src="https://avatars.githubusercontent.com/u/43487515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmentality0"><b>HiveMentality</b></a><br><sub>&#64;hmentality0</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>malta</sub></td>
-</tr>
-<tr>
-<td align="right">767</td>
-<td><a href="https://github.com/IrishOligarch"><img src="https://avatars.githubusercontent.com/u/13706090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IrishOligarch"><b>Irish Oligarch</b></a><br><sub>&#64;IrishOligarch</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">768</td>
-<td><a href="https://github.com/jaeho-min"><img src="https://avatars.githubusercontent.com/u/330599689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaeho-min"><b>Jaeho Min</b></a><br><sub>&#64;jaeho-min</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Gozo, Malta</sub></td>
-</tr>
-<tr>
-<td align="right">769</td>
-<td><a href="https://github.com/jeanpaulattard"><img src="https://avatars.githubusercontent.com/u/7465421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanpaulattard"><b>JeanPaul Attard</b></a><br><sub>&#64;jeanpaulattard</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">770</td>
-<td><a href="https://github.com/kichi-chan"><img src="https://avatars.githubusercontent.com/u/73725941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kichi-chan"><b>kichi-chan</b></a><br><sub>&#64;kichi-chan</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">771</td>
-<td><a href="https://github.com/manyakchef"><img src="https://avatars.githubusercontent.com/u/91810050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manyakchef"><b>Maniac Chef</b></a><br><sub>&#64;manyakchef</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>malta</sub></td>
-</tr>
-<tr>
-<td align="right">772</td>
-<td><a href="https://github.com/Mast4as"><img src="https://avatars.githubusercontent.com/u/1540288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mast4as"><b>Marc Antoine Saintourens</b></a><br><sub>&#64;Mast4as</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">773</td>
-<td><a href="https://github.com/mifsudjordan"><img src="https://avatars.githubusercontent.com/u/170407436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mifsudjordan"><b>Jordan Mifsud</b></a><br><sub>&#64;mifsudjordan</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">774</td>
-<td><a href="https://github.com/Nouxii"><img src="https://avatars.githubusercontent.com/u/80825126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nouxii"><b>Nouxii</b></a><br><sub>&#64;Nouxii</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">775</td>
-<td><a href="https://github.com/ordycoinbot"><img src="https://avatars.githubusercontent.com/u/212855872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ordycoinbot"><b>ORDINARY COIN</b></a><br><sub>&#64;ordycoinbot</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>MALTA</sub></td>
-</tr>
-<tr>
-<td align="right">776</td>
-<td><a href="https://github.com/oyofifinance"><img src="https://avatars.githubusercontent.com/u/210506256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oyofifinance"><b>OYOFI Finance</b></a><br><sub>&#64;oyofifinance</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">777</td>
-<td><a href="https://github.com/Radek1910"><img src="https://avatars.githubusercontent.com/u/209383122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Radek1910"><b>Radoslaw Marian Miskiewicz</b></a><br><sub>&#64;Radek1910</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">778</td>
-<td><a href="https://github.com/tiaan-tog"><img src="https://avatars.githubusercontent.com/u/10531807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiaan-tog"><b>Tiaan Steyn</b></a><br><sub>&#64;tiaan-tog</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">779</td>
-<td><a href="https://github.com/UncleVortan"><img src="https://avatars.githubusercontent.com/u/199277468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UncleVortan"><b>GaleaAutomation</b></a><br><sub>&#64;UncleVortan</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">780</td>
-<td><a href="https://github.com/WildWebWizard"><img src="https://avatars.githubusercontent.com/u/118660738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WildWebWizard"><b>Wild Web Wizard</b></a><br><sub>&#64;WildWebWizard</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Malta</sub></td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–780
+
+<details>
+<summary><b>Ranks 101–250</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 101 | [Shaun Tabone](https://github.com/xontab) <sub>&#64;xontab</sub> | **30** | 45 | <sub>Malta</sub> |
+| 102 | [Emmanuella Esezobor-Tukpe](https://github.com/ebosetalee) <sub>&#64;ebosetalee</sub> | **30** | 39 | <sub>Luqa, Malta</sub> |
+| 103 | [GODrums](https://github.com/GODrums) <sub>&#64;GODrums</sub> | **30** | 33 | <sub>Malta</sub> |
+| 104 | [Christopher](https://github.com/christopher3242) <sub>&#64;christopher3242</sub> | **30** | 27 | <sub>Malta</sub> |
+| 105 | [Alexander Drogin](https://github.com/adrogin) <sub>&#64;adrogin</sub> | **30** | 17 | <sub>Malta</sub> |
+| 106 | [Miguel Dingli](https://github.com/migueldingli1997) <sub>&#64;migueldingli1997</sub> | **30** | 3 | <sub>Malta</sub> |
+| 107 | [Camilo Lucena](https://github.com/camilolucena88) <sub>&#64;camilolucena88</sub> | **29** | 33 | <sub>Swieqi, Malta</sub> |
+| 108 | [Emuel](https://github.com/emuel-vassallo) <sub>&#64;emuel-vassallo</sub> | **29** | 21 | <sub>Malta</sub> |
+| 109 | [Andrea Filiberto Lucas](https://github.com/AFLucas-UOM) <sub>&#64;AFLucas-UOM</sub> | **29** | 16 | <sub>Malta</sub> |
+| 110 | [Novikov Maksim](https://github.com/MrKalister) <sub>&#64;MrKalister</sub> | **29** | 15 | <sub>Malta</sub> |
+| 111 | [Juan Xuereb](https://github.com/jpxue) <sub>&#64;jpxue</sub> | **29** | 8 | <sub>Malta</sub> |
+| 112 | [Neil Camilleri](https://github.com/neilcamilleri) <sub>&#64;neilcamilleri</sub> | **29** | 5 | <sub>Malta</sub> |
+| 113 | [Nikolai Kotchetkov](https://github.com/motorro) <sub>&#64;motorro</sub> | **28** | 49 | <sub>Malta</sub> |
+| 114 | [Mahmud Oyinloye](https://github.com/le-oasis) <sub>&#64;le-oasis</sub> | **28** | 33 | <sub>Malta</sub> |
+| 115 | [Sergio Muriana](https://github.com/smuriana) <sub>&#64;smuriana</sub> | **28** | 20 | <sub>Malta</sub> |
+| 116 | [Franco Ariel Parente](https://github.com/francoariel1492) <sub>&#64;francoariel1492</sub> | **27** | 34 | <sub>Malta</sub> |
+| 117 | [articfox62--](https://github.com/articfox62) <sub>&#64;articfox62</sub> | **27** | 2 | <sub>Malta</sub> |
+| 118 | [Tailor VJ](https://github.com/tailorvj) <sub>&#64;tailorvj</sub> | **26** | 47 | <sub>Valletta, Malta</sub> |
+| 119 | [Dan](https://github.com/danielefavi) <sub>&#64;danielefavi</sub> | **26** | 40 | <sub>Malta</sub> |
+| 120 | [spyesx](https://github.com/spyesx) <sub>&#64;spyesx</sub> | **26** | 38 | <sub>Malta</sub> |
+| 121 | [Kashif Sohail](https://github.com/kashif-se) <sub>&#64;kashif-se</sub> | **26** | 34 | <sub>Malta</sub> |
+| 122 | [Luyane Luiz](https://github.com/luyaneluiz) <sub>&#64;luyaneluiz</sub> | **26** | 29 | <sub>Malta</sub> |
+| 123 | [Samuel Menigat](https://github.com/SMenigat) <sub>&#64;SMenigat</sub> | **26** | 22 | <sub>Malta</sub> |
+| 124 | [orpheusohms](https://github.com/opheus2) <sub>&#64;opheus2</sub> | **25** | 26 | <sub>Zebbug, Malta</sub> |
+| 125 | [Clayton Lautier](https://github.com/claylaut) <sub>&#64;claylaut</sub> | **25** | 19 | <sub>Malta</sub> |
+| 126 | [Digitelektro](https://github.com/Digitelektro) <sub>&#64;Digitelektro</sub> | **25** | 15 | <sub>Malta</sub> |
+| 127 | [Sil van Diepen](https://github.com/silvandiepen) <sub>&#64;silvandiepen</sub> | **24** | 316 | <sub>Malta</sub> |
+| 128 | [Alexandr Kozhevnikov](https://github.com/onmotion) <sub>&#64;onmotion</sub> | **24** | 71 | <sub>Malta</sub> |
+| 129 | [Carmel Gafa](https://github.com/carmelgafa) <sub>&#64;carmelgafa</sub> | **24** | 36 | <sub>Malta</sub> |
+| 130 | [Marcio Matos](https://github.com/mvitor) <sub>&#64;mvitor</sub> | **24** | 35 | <sub>Malta</sub> |
+| 131 | [Jake Sant](https://github.com/jakesant) <sub>&#64;jakesant</sub> | **24** | 22 | <sub>Malta</sub> |
+| 132 | [Angus Girvan](https://github.com/angusgee) <sub>&#64;angusgee</sub> | **24** | 14 | <sub>Malta</sub> |
+| 133 | [Marco Lenzo](https://github.com/marcolenzo) <sub>&#64;marcolenzo</sub> | **23** | 32 | <sub>Malta</sub> |
+| 134 | [Nazgul](https://github.com/NazgulCoder) <sub>&#64;NazgulCoder</sub> | **23** | 28 | <sub>Malta</sub> |
+| 135 | [Brendo França](https://github.com/brendofranca) <sub>&#64;brendofranca</sub> | **23** | 4 | <sub>Malta</sub> |
+| 136 | [Christian Attard](https://github.com/Introwerks) <sub>&#64;Introwerks</sub> | **23** | 4 | <sub>Malta</sub> |
+| 137 | [Eren Yay](https://github.com/ErenYay) <sub>&#64;ErenYay</sub> | **23** | 2 | <sub>Malta</sub> |
+| 138 | [Imoh Etuk](https://github.com/imohweb) <sub>&#64;imohweb</sub> | **22** | 233 | <sub>Marsa, Malta</sub> |
+| 139 | [Taurai. M](https://github.com/rusiqe) <sub>&#64;rusiqe</sub> | **22** | 136 | <sub>Malta</sub> |
+| 140 | [Peter Mottram](https://github.com/SysPete) <sub>&#64;SysPete</sub> | **22** | 119 | <sub>Malta</sub> |
+| 141 | [Ender Loc Phan](https://github.com/enderphan94) <sub>&#64;enderphan94</sub> | **22** | 115 | <sub>Malta</sub> |
+| 142 | [amrrizk95](https://github.com/amrrizk95) <sub>&#64;amrrizk95</sub> | **22** | 104 | <sub>Malta</sub> |
+| 143 | [Giuseppe](https://github.com/ENZOboldi87) <sub>&#64;ENZOboldi87</sub> | **22** | 44 | <sub>Malta</sub> |
+| 144 | [Kyle Pullicino](https://github.com/KPull) <sub>&#64;KPull</sub> | **22** | 25 | <sub>Malta</sub> |
+| 145 | [Sandor](https://github.com/sandorTuranszky) <sub>&#64;sandorTuranszky</sub> | **22** | 21 | <sub>Malta</sub> |
+| 146 | [Andreas Schroth](https://github.com/andreasschroth) <sub>&#64;andreasschroth</sub> | **22** | 17 | <sub>St. Julians, Malta</sub> |
+| 147 | [Zaqueu Santos](https://github.com/ZaqueuLima3) <sub>&#64;ZaqueuLima3</sub> | **22** | 11 | <sub>Malta</sub> |
+| 148 | [Jonathan Mifsud](https://github.com/jonmifsud) <sub>&#64;jonmifsud</sub> | **21** | 61 | <sub>Malta</sub> |
+| 149 | [Jean Azzopardi](https://github.com/JeanAzzopardi) <sub>&#64;JeanAzzopardi</sub> | **21** | 60 | <sub>Malta</sub> |
+| 150 | [Clément Guerin](https://github.com/ClementGuerin) <sub>&#64;ClementGuerin</sub> | **21** | 58 | <sub>Malta</sub> |
+| 151 | [Andrea Bugeja](https://github.com/arogan178) <sub>&#64;arogan178</sub> | **21** | 29 | <sub>Malta</sub> |
+| 152 | [Heini-Maria Kotipelto](https://github.com/Heini-Maria) <sub>&#64;Heini-Maria</sub> | **21** | 24 | <sub>Malta</sub> |
+| 153 | [Matthew Nessworthy](https://github.com/matthewnessworthy) <sub>&#64;matthewnessworthy</sub> | **21** | 11 | <sub>Gozo, Malta</sub> |
+| 154 | [Gianmarco Alberti](https://github.com/gianmarcoalberti) <sub>&#64;gianmarcoalberti</sub> | **21** | 9 | <sub>Malta</sub> |
+| 155 | [A.Onur Özcan](https://github.com/aonurozcan) <sub>&#64;aonurozcan</sub> | **21** | 8 | <sub>Malta</sub> |
+| 156 | [Esra A.](https://github.com/esraspages) <sub>&#64;esraspages</sub> | **21** | 6 | <sub>Malta</sub> |
+| 157 | [Ryan Walker](https://github.com/theryanwalker) <sub>&#64;theryanwalker</sub> | **21** | 4 | <sub>Valletta, Malta</sub> |
+| 158 | [Garfield](https://github.com/Garfield-Chen) <sub>&#64;Garfield-Chen</sub> | **20** | 605 | <sub>Malta</sub> |
+| 159 | [IdotMaster1](https://github.com/IdotMaster1) <sub>&#64;IdotMaster1</sub> | **20** | 65 | <sub>Malta</sub> |
+| 160 | [Sean Ellul](https://github.com/seanellul) <sub>&#64;seanellul</sub> | **20** | 64 | <sub>Malta</sub> |
+| 161 | [Sean](https://github.com/SijanC147) <sub>&#64;SijanC147</sub> | **20** | 59 | <sub>Malta</sub> |
+| 162 | [Isaac Cilia Attard](https://github.com/ica574) <sub>&#64;ica574</sub> | **20** | 12 | <sub>Malta</sub> |
+| 163 | [STASIS](https://github.com/STASISNET) <sub>&#64;STASISNET</sub> | **20** | 2 | <sub>Malta</sub> |
+| 164 | [Giosuè Santoro](https://github.com/giosue-santoro) <sub>&#64;giosue-santoro</sub> | **20** | 1 | <sub>Malta</sub> |
+| 165 | [Oggivulnar](https://github.com/Oggivulnar) <sub>&#64;Oggivulnar</sub> | **20** | 0 | <sub>Malta</sub> |
+| 166 | [Roderick Vella Galea](https://github.com/roderickvella) <sub>&#64;roderickvella</sub> | **19** | 36 | <sub>Malta</sub> |
+| 167 | [Matthew Kenely](https://github.com/matthewkenely) <sub>&#64;matthewkenely</sub> | **19** | 21 | <sub>Malta</sub> |
+| 168 | [Brandon Abela](https://github.com/brandonabela) <sub>&#64;brandonabela</sub> | **19** | 10 | <sub>Malta</sub> |
+| 169 | [James Farrugia](https://github.com/jamesfarrugia) <sub>&#64;jamesfarrugia</sub> | **19** | 10 | <sub>Ħaż-Żebbuġ, Malta</sub> |
+| 170 | [Juan Palacios](https://github.com/juansepalacios) <sub>&#64;juansepalacios</sub> | **19** | 1 | <sub>Msida, Malta</sub> |
+| 171 | [David Sotunbo Ayomide](https://github.com/sotunboolamide) <sub>&#64;sotunboolamide</sub> | **18** | 54 | <sub>Malta</sub> |
+| 172 | [Edward Grech](https://github.com/dwardu) <sub>&#64;dwardu</sub> | **18** | 39 | <sub>Malta</sub> |
+| 173 | [Danny Froberg](https://github.com/dfroberg) <sub>&#64;dfroberg</sub> | **18** | 35 | <sub>Gozo, Malta</sub> |
+| 174 | [Muhammad Rehan Aslam](https://github.com/ranareehanaslam) <sub>&#64;ranareehanaslam</sub> | **18** | 34 | <sub>Naxxar, Malta</sub> |
+| 175 | [Andrea Dalseno](https://github.com/adalseno) <sub>&#64;adalseno</sub> | **18** | 30 | <sub>Malta</sub> |
+| 176 | [Theo Modesto](https://github.com/theomodesto) <sub>&#64;theomodesto</sub> | **18** | 19 | <sub>St Paul&#39;s Bay - Malta</sub> |
+| 177 | [Joseph Portelli](https://github.com/lostsource) <sub>&#64;lostsource</sub> | **18** | 17 | <sub>Malta</sub> |
+| 178 | [David Bonnici](https://github.com/davidbonnici1984) <sub>&#64;davidbonnici1984</sub> | **18** | 16 | <sub>Malta</sub> |
+| 179 | [Miguel Muscat](https://github.com/mecha) <sub>&#64;mecha</sub> | **18** | 13 | <sub>Malta</sub> |
+| 180 | [Colin Vella](https://github.com/colinvella) <sub>&#64;colinvella</sub> | **18** | 12 | <sub>Malta</sub> |
+| 181 | [Daniel](https://github.com/denjell-crabnebula) <sub>&#64;denjell-crabnebula</sub> | **18** | 12 | <sub>Malta</sub> |
+| 182 | [Daniele Gravina](https://github.com/DanieleGravina) <sub>&#64;DanieleGravina</sub> | **18** | 11 | <sub>Malta</sub> |
+| 183 | [Robert Abela](https://github.com/robert-abela) <sub>&#64;robert-abela</sub> | **18** | 10 | <sub>Malta</sub> |
+| 184 | [Luke Collins](https://github.com/drmenguin) <sub>&#64;drmenguin</sub> | **18** | 9 | <sub>Malta</sub> |
+| 185 | [Benjie Gatt](https://github.com/benjie332) <sub>&#64;benjie332</sub> | **18** | 8 | <sub>Malta</sub> |
+| 186 | [Isaac Sixtus Chizaram](https://github.com/isaaczara) <sub>&#64;isaaczara</sub> | **18** | 7 | <sub>Malta</sub> |
+| 187 | [Verified Human](https://github.com/brumargues) <sub>&#64;brumargues</sub> | **18** | 5 | <sub>Malta</sub> |
+| 188 | [Suraj Auwal](https://github.com/siradji) <sub>&#64;siradji</sub> | **17** | 80 | <sub>Malta</sub> |
+| 189 | [Jacques Vella Critien](https://github.com/jacquesvcritien) <sub>&#64;jacquesvcritien</sub> | **17** | 41 | <sub>Malta</sub> |
+| 190 | [Hryhorii (Grig) Avcharov](https://github.com/Avcharov) <sub>&#64;Avcharov</sub> | **17** | 30 | <sub>Malta</sub> |
+| 191 | [Pawlu Frendo](https://github.com/pfrendo) <sub>&#64;pfrendo</sub> | **17** | 26 | <sub>Malta</sub> |
+| 192 | [Kemal Ünal](https://github.com/kemalunal) <sub>&#64;kemalunal</sub> | **17** | 24 | <sub>Malta</sub> |
+| 193 | [Mohamed Ben Nouba](https://github.com/mohamed-benoba) <sub>&#64;mohamed-benoba</sub> | **17** | 21 | <sub>Malta</sub> |
+| 194 | [Stephan Galea](https://github.com/fairmutex) <sub>&#64;fairmutex</sub> | **17** | 18 | <sub>Malta</sub> |
+| 195 | [Luke Vassallo](https://github.com/LukeVassallo) <sub>&#64;LukeVassallo</sub> | **17** | 5 | <sub>Malta</sub> |
+| 196 | [Ian Jamieson](https://github.com/jimjamdev) <sub>&#64;jimjamdev</sub> | **16** | 66 | <sub>Malta</sub> |
+| 197 | [Zim](https://github.com/zimejin) <sub>&#64;zimejin</sub> | **16** | 39 | <sub>Malta</sub> |
+| 198 | [Matthias Fenech](https://github.com/tiasmt) <sub>&#64;tiasmt</sub> | **16** | 38 | <sub>Malta</sub> |
+| 199 | [Kiana Alessandra Villaera](https://github.com/K-Winkles) <sub>&#64;K-Winkles</sub> | **16** | 19 | <sub>Malta</sub> |
+| 200 | [Emin Inanc Unlu](https://github.com/einancunlu) <sub>&#64;einancunlu</sub> | **16** | 10 | <sub>Malta</sub> |
+| 201 | [João Sieben](https://github.com/joaosieben) <sub>&#64;joaosieben</sub> | **16** | 8 | <sub>Malta</sub> |
+| 202 | [David Scicluna](https://github.com/DavidScicluna) <sub>&#64;DavidScicluna</sub> | **16** | 7 | <sub>Malta</sub> |
+| 203 | [Maxo](https://github.com/maxorlovsky) <sub>&#64;maxorlovsky</sub> | **16** | 5 | <sub>Malta</sub> |
+| 204 | [Alicia Parra](https://github.com/aliciaparra) <sub>&#64;aliciaparra</sub> | **16** | 0 | <sub>Malta</sub> |
+| 205 | [Peter Molnar](https://github.com/petermolnar-dev) <sub>&#64;petermolnar-dev</sub> | **15** | 102 | <sub>Malta</sub> |
+| 206 | [Pablo Maria Martelletti](https://github.com/pmartelletti) <sub>&#64;pmartelletti</sub> | **15** | 88 | <sub>Malta</sub> |
+| 207 | [Luca Tabone](https://github.com/tabone) <sub>&#64;tabone</sub> | **15** | 44 | <sub>Malta</sub> |
+| 208 | [Reuben Sammut](https://github.com/reubensammut) <sub>&#64;reubensammut</sub> | **15** | 31 | <sub>Malta</sub> |
+| 209 | [Hikmet Can Kufteoglu](https://github.com/hicaku) <sub>&#64;hicaku</sub> | **15** | 28 | <sub>Malta</sub> |
+| 210 | [Gabriel Caruana](https://github.com/Gabb1995) <sub>&#64;Gabb1995</sub> | **15** | 25 | <sub>Malta</sub> |
+| 211 | [Berkay Mattéo Aykose](https://github.com/Berkay-Aykose) <sub>&#64;Berkay-Aykose</sub> | **15** | 19 | <sub>Malta</sub> |
+| 212 | [Timothy Soladoye](https://github.com/timoye) <sub>&#64;timoye</sub> | **15** | 15 | <sub>Malta</sub> |
+| 213 | [Nicholas Mamo](https://github.com/NicholasMamo) <sub>&#64;NicholasMamo</sub> | **15** | 14 | <sub>Malta</sub> |
+| 214 | [Matthias Kentzia](https://github.com/mattkentz) <sub>&#64;mattkentz</sub> | **15** | 13 | <sub>Malta</sub> |
+| 215 | [Raúl Almeida](https://github.com/raulalmeidatarazona) <sub>&#64;raulalmeidatarazona</sub> | **15** | 13 | <sub>Malta</sub> |
+| 216 | [Johan Furelid](https://github.com/furelid) <sub>&#64;furelid</sub> | **15** | 10 | <sub>Malta</sub> |
+| 217 | [Christian Colombo](https://github.com/ccol002) <sub>&#64;ccol002</sub> | **15** | 6 | <sub>Malta</sub> |
+| 218 | [Zholudev Timur](https://github.com/timurzholudev) <sub>&#64;timurzholudev</sub> | **15** | 6 | <sub>Malta</sub> |
+| 219 | [Nils Koppelmann](https://github.com/nilskoppelmann) <sub>&#64;nilskoppelmann</sub> | **15** | 3 | <sub>Malta</sub> |
+| 220 | [RiocodeX](https://github.com/Riocodex) <sub>&#64;Riocodex</sub> | **14** | 150 | <sub>Naxxar,Malta</sub> |
+| 221 | [LLCForge](https://github.com/LLCForge) <sub>&#64;LLCForge</sub> | **14** | 108 | <sub>Malta</sub> |
+| 222 | [Bavly Morcos](https://github.com/bavly) <sub>&#64;bavly</sub> | **14** | 88 | <sub>Malta</sub> |
+| 223 | [George Vella](https://github.com/georgevella) <sub>&#64;georgevella</sub> | **14** | 66 | <sub>Malta</sub> |
+| 224 | [Dennes Torres](https://github.com/DennesTorres) <sub>&#64;DennesTorres</sub> | **14** | 58 | <sub>Malta</sub> |
+| 225 | [フランソワ](https://github.com/Frank-vdm) <sub>&#64;Frank-vdm</sub> | **14** | 57 | <sub>Malta</sub> |
+| 226 | [Tolu Akinnubi](https://github.com/yish-mael) <sub>&#64;yish-mael</sub> | **14** | 39 | <sub>Malta</sub> |
+| 227 | [Michael George Attard](https://github.com/michaelgeorgeattard) <sub>&#64;michaelgeorgeattard</sub> | **14** | 31 | <sub>Malta</sub> |
+| 228 | [Arthur Rodrigues](https://github.com/ArthurSMR) <sub>&#64;ArthurSMR</sub> | **14** | 29 | <sub>Malta</sub> |
+| 229 | [Teemu Grönqvist](https://github.com/tssge) <sub>&#64;tssge</sub> | **14** | 26 | <sub>Msida, Malta</sub> |
+| 230 | [William Smallman-Köpf](https://github.com/theWhisk) <sub>&#64;theWhisk</sub> | **14** | 22 | <sub>Malta</sub> |
+| 231 | [Daryl Cumbo](https://github.com/dcumbo) <sub>&#64;dcumbo</sub> | **14** | 19 | <sub>Malta</sub> |
+| 232 | [Aldrin Seychell](https://github.com/aseychell) <sub>&#64;aseychell</sub> | **14** | 18 | <sub>Malta</sub> |
+| 233 | [Isaac Attard](https://github.com/StaticRevo) <sub>&#64;StaticRevo</sub> | **14** | 15 | <sub>Malta</sub> |
+| 234 | [Diego Marzo](https://github.com/diegomarzo) <sub>&#64;diegomarzo</sub> | **14** | 13 | <sub>Malta</sub> |
+| 235 | [Erica Tanti Camilleri](https://github.com/ericathedev) <sub>&#64;ericathedev</sub> | **14** | 10 | <sub>Malta</sub> |
+| 236 | [Bernard Bondin](https://github.com/BernardBondin) <sub>&#64;BernardBondin</sub> | **14** | 7 | <sub>Malta</sub> |
+| 237 | [Stas](https://github.com/stas2k) <sub>&#64;stas2k</sub> | **14** | 5 | <sub>Malta</sub> |
+| 238 | [Goran Mišković](https://github.com/schkovich) <sub>&#64;schkovich</sub> | **13** | 65 | <sub>Malta</sub> |
+| 239 | [Spiros Stampoulis](https://github.com/SpirosStampoulis) <sub>&#64;SpirosStampoulis</sub> | **13** | 49 | <sub>Malta</sub> |
+| 240 | [João Victor Liz](https://github.com/JoaoVictorLiz) <sub>&#64;JoaoVictorLiz</sub> | **13** | 45 | <sub>Malta</sub> |
+| 241 | [Daniel Magro](https://github.com/DanielMagro97) <sub>&#64;DanielMagro97</sub> | **13** | 33 | <sub>Malta</sub> |
+| 242 | [Viktor Chobanov](https://github.com/viktorchobanov) <sub>&#64;viktorchobanov</sub> | **13** | 29 | <sub>Sliema, Malta</sub> |
+| 243 | [JonathanCauchi](https://github.com/JonathanCauchi) <sub>&#64;JonathanCauchi</sub> | **13** | 27 | <sub>Valletta, Malta</sub> |
+| 244 | [Zimuzo Ejinkeonye](https://github.com/zimejin07) <sub>&#64;zimejin07</sub> | **13** | 27 | <sub>Malta</sub> |
+| 245 | [Mert Çalışkanyürek](https://github.com/mertcaliskanyurek) <sub>&#64;mertcaliskanyurek</sub> | **13** | 25 | <sub>Malta</sub> |
+| 246 | [Thomas Bonnici](https://github.com/DarthTigerson) <sub>&#64;DarthTigerson</sub> | **13** | 22 | <sub>Malta</sub> |
+| 247 | [Sylvia Engman](https://github.com/SylviaEngmann) <sub>&#64;SylviaEngmann</sub> | **13** | 22 | <sub>Malta</sub> |
+| 248 | [mikhailuliashchenkov](https://github.com/mikhailuliashchenkov) <sub>&#64;mikhailuliashchenkov</sub> | **13** | 18 | <sub>Malta</sub> |
+| 249 | [Kurt Aquilina](https://github.com/kurtaqui) <sub>&#64;kurtaqui</sub> | **13** | 15 | <sub>Malta</sub> |
+| 250 | [Luan Fellipe](https://github.com/LuanDc) <sub>&#64;LuanDc</sub> | **13** | 13 | <sub>Malta</sub> |
+
+</details>
+
+<details>
+<summary><b>Ranks 251–500</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 251 | [Bekir Emre Topuz](https://github.com/bekiremretopuz) <sub>&#64;bekiremretopuz</sub> | **13** | 10 | <sub>Malta</sub> |
+| 252 | [Keith Bugeja](https://github.com/keithbugeja) <sub>&#64;keithbugeja</sub> | **13** | 10 | <sub>Malta</sub> |
+| 253 | [Owen Agius](https://github.com/wecet) <sub>&#64;wecet</sub> | **13** | 8 | <sub>Malta</sub> |
+| 254 | [Paul Davis](https://github.com/pauldavis) <sub>&#64;pauldavis</sub> | **13** | 7 | <sub>Valletta, Malta</sub> |
+| 255 | [Bart Czyz](https://github.com/bartczyz) <sub>&#64;bartczyz</sub> | **13** | 6 | <sub>Malta</sub> |
+| 256 | [Carlos Morales Climent](https://github.com/cmorales) <sub>&#64;cmorales</sub> | **13** | 4 | <sub>Valletta, Malta</sub> |
+| 257 | [Jonathan Camenzuli](https://github.com/JonathanCamenzuli) <sub>&#64;JonathanCamenzuli</sub> | **13** | 4 | <sub>Malta</sub> |
+| 258 | [Julian Calleja](https://github.com/julian-calleja) <sub>&#64;julian-calleja</sub> | **13** | 3 | <sub>Malta</sub> |
+| 259 | [Andrew Buttigieg](https://github.com/andrewbuttigieg) <sub>&#64;andrewbuttigieg</sub> | **12** | 71 | <sub>Malta</sub> |
+| 260 | [Francesco Cremona](https://github.com/franono) <sub>&#64;franono</sub> | **12** | 63 | <sub>Malta</sub> |
+| 261 | [Yamil Emmanuel Fajouri](https://github.com/fajouri) <sub>&#64;fajouri</sub> | **12** | 56 | <sub>Malta</sub> |
+| 262 | [Ryan Vel Bon](https://github.com/ryanvelbon) <sub>&#64;ryanvelbon</sub> | **12** | 56 | <sub>Malta, EU</sub> |
+| 263 | [Nikita Tulenev](https://github.com/ntulenev) <sub>&#64;ntulenev</sub> | **12** | 48 | <sub>Malta</sub> |
+| 264 | [Dylan Zammit](https://github.com/DylanZammit) <sub>&#64;DylanZammit</sub> | **12** | 28 | <sub>Malta</sub> |
+| 265 | [George Saliba](https://github.com/salitronic) <sub>&#64;salitronic</sub> | **12** | 27 | <sub>Malta</sub> |
+| 266 | [Ane Marinheiro Weber](https://github.com/AneWeber) <sub>&#64;AneWeber</sub> | **12** | 26 | <sub>Malta - EU</sub> |
+| 267 | [Aleksandr](https://github.com/snipe-dev) <sub>&#64;snipe-dev</sub> | **12** | 14 | <sub>Remote &#124; Malta</sub> |
+| 268 | [Olakunle Michael Bangz](https://github.com/codebangz) <sub>&#64;codebangz</sub> | **12** | 10 | <sub>Malta</sub> |
+| 269 | [Craig Turner](https://github.com/cratuki) <sub>&#64;cratuki</sub> | **12** | 10 | <sub>Malta</sub> |
+| 270 | [chiara](https://github.com/chiarafsc) <sub>&#64;chiarafsc</sub> | **12** | 0 | <sub>Malta</sub> |
+| 271 | [Olugbenga Olatunde Dareowolabi](https://github.com/OmegaGbenga) <sub>&#64;OmegaGbenga</sub> | **11** | 63 | <sub>Malta</sub> |
+| 272 | [Akasuki Nakamura](https://github.com/netsamir) <sub>&#64;netsamir</sub> | **11** | 51 | <sub>Malta</sub> |
+| 273 | [Vitor](https://github.com/VitorTorquato) <sub>&#64;VitorTorquato</sub> | **11** | 51 | <sub>Malta</sub> |
+| 274 | [Juan Scerri](https://github.com/JuanScerriE) <sub>&#64;JuanScerriE</sub> | **11** | 42 | <sub>Malta</sub> |
+| 275 | [Jordi Viles Heras](https://github.com/jviles) <sub>&#64;jviles</sub> | **11** | 42 | <sub>Malta</sub> |
+| 276 | [Daniel Gauci](https://github.com/gaucidaniel) <sub>&#64;gaucidaniel</sub> | **11** | 27 | <sub>Malta</sub> |
+| 277 | [S2D](https://github.com/micahaza) <sub>&#64;micahaza</sub> | **11** | 24 | <sub>Malta</sub> |
+| 278 | [Johnny Kessler](https://github.com/jhKessler) <sub>&#64;jhKessler</sub> | **11** | 20 | <sub>Sliema, Malta</sub> |
+| 279 | [ENBYSS](https://github.com/ENBYSS) <sub>&#64;ENBYSS</sub> | **11** | 18 | <sub>Malta</sub> |
+| 280 | [mixy1](https://github.com/mixy1) <sub>&#64;mixy1</sub> | **11** | 15 | <sub>Malta</sub> |
+| 281 | [Paolo Bezzina](https://github.com/PaoloBezzina) <sub>&#64;PaoloBezzina</sub> | **11** | 15 | <sub>Malta</sub> |
+| 282 | [Jeremy Borg](https://github.com/MrJerB) <sub>&#64;MrJerB</sub> | **11** | 14 | <sub>Malta</sub> |
+| 283 | [Mariah Zammit](https://github.com/mariah-zm) <sub>&#64;mariah-zm</sub> | **11** | 13 | <sub>Malta</sub> |
+| 284 | [Clayton](https://github.com/ClayC90) <sub>&#64;ClayC90</sub> | **11** | 12 | <sub>Malta</sub> |
+| 285 | [Matthew Barthet](https://github.com/Matt-Barthet) <sub>&#64;Matt-Barthet</sub> | **11** | 8 | <sub>Malta</sub> |
+| 286 | [Jack](https://github.com/paccator) <sub>&#64;paccator</sub> | **11** | 4 | <sub>Malta</sub> |
+| 287 | [Kurt Paris](https://github.com/kurtpa) <sub>&#64;kurtpa</sub> | **11** | 3 | <sub>Malta</sub> |
+| 288 | [George Camilleri](https://github.com/georgecamilleri) <sub>&#64;georgecamilleri</sub> | **11** | 1 | <sub>Malta</sub> |
+| 289 | [Alex Barariu](https://github.com/alexbarariu) <sub>&#64;alexbarariu</sub> | **11** | 0 | <sub>Malta</sub> |
+| 290 | [Billy McIntosh](https://github.com/billymcintosh) <sub>&#64;billymcintosh</sub> | **11** | 0 | <sub>Malta</sub> |
+| 291 | [Burak Aykan ÜRER](https://github.com/burakaykan) <sub>&#64;burakaykan</sub> | **11** | 0 | <sub>Malta</sub> |
+| 292 | [Mehmet Emin Avcıl](https://github.com/eminavcil) <sub>&#64;eminavcil</sub> | **10** | 54 | <sub>Malta</sub> |
+| 293 | [Richard](https://github.com/Kwadz) <sub>&#64;Kwadz</sub> | **10** | 52 | <sub>Malta</sub> |
+| 294 | [spark8899](https://github.com/spark8899) <sub>&#64;spark8899</sub> | **10** | 40 | <sub>Republic of Malta</sub> |
+| 295 | [Iviko Shengelia](https://github.com/iko2000) <sub>&#64;iko2000</sub> | **10** | 37 | <sub>Malta</sub> |
+| 296 | [Iain Mckay](https://github.com/iainmckay) <sub>&#64;iainmckay</sub> | **10** | 35 | <sub>St Julians, Malta</sub> |
+| 297 | [Hugo-Coutinho](https://github.com/Hugo-Coutinho) <sub>&#64;Hugo-Coutinho</sub> | **10** | 32 | <sub>Malta</sub> |
+| 298 | [Edward D&#39;Amato](https://github.com/edwarddamato) <sub>&#64;edwarddamato</sub> | **10** | 30 | <sub>Malta</sub> |
+| 299 | [Claudio Maccari](https://github.com/scott4dev) <sub>&#64;scott4dev</sub> | **10** | 28 | <sub>Malta</sub> |
+| 300 | [Pedro Daniel Pérez Sánchez](https://github.com/Zoroboak) <sub>&#64;Zoroboak</sub> | **10** | 28 | <sub>Malta</sub> |
+| 301 | [Ethan Zammit](https://github.com/ijtan) <sub>&#64;ijtan</sub> | **10** | 26 | <sub>Malta</sub> |
+| 302 | [Kelvin Piroddi](https://github.com/Piroddi) <sub>&#64;Piroddi</sub> | **10** | 20 | <sub>Malta</sub> |
+| 303 | [Marlon Augusto](https://github.com/nezzonarcizo) <sub>&#64;nezzonarcizo</sub> | **10** | 19 | <sub>Sliema - Malta</sub> |
+| 304 | [Gerard Tabone](https://github.com/gertab) <sub>&#64;gertab</sub> | **10** | 17 | <sub>Malta</sub> |
+| 305 | [LionTech](https://github.com/TykoDev) <sub>&#64;TykoDev</sub> | **10** | 17 | <sub>Malta</sub> |
+| 306 | [Jeremy Debattista](https://github.com/jerdeb) <sub>&#64;jerdeb</sub> | **10** | 16 | <sub>Malta</sub> |
+| 307 | [Guilherme de Assis dos Santos](https://github.com/glhrme) <sub>&#64;glhrme</sub> | **10** | 13 | <sub>Malta</sub> |
+| 308 | [Francesca Mizzi](https://github.com/francescamizzi) <sub>&#64;francescamizzi</sub> | **10** | 11 | <sub>Malta</sub> |
+| 309 | [Keelan Vella](https://github.com/elhassu) <sub>&#64;elhassu</sub> | **10** | 10 | <sub>Marsaxlokk, Malta</sub> |
+| 310 | [Robert Vella](https://github.com/rrhvella) <sub>&#64;rrhvella</sub> | **10** | 9 | <sub>Malta</sub> |
+| 311 | [Daniel Vella](https://github.com/danielvlla) <sub>&#64;danielvlla</sub> | **10** | 8 | <sub>Malta</sub> |
+| 312 | [Phitzi](https://github.com/phitzi) <sub>&#64;phitzi</sub> | **10** | 8 | <sub>Malta</sub> |
+| 313 | [Martin Nechvatal](https://github.com/ArxSargos) <sub>&#64;ArxSargos</sub> | **10** | 7 | <sub>Malta</sub> |
+| 314 | [Tony Valentine](https://github.com/trv-cs) <sub>&#64;trv-cs</sub> | **10** | 7 | <sub>Malta</sub> |
+| 315 | [akin](https://github.com/akinmoroglu) <sub>&#64;akinmoroglu</sub> | **10** | 5 | <sub>malta</sub> |
+| 316 | [Logan Formosa](https://github.com/lowgunnn) <sub>&#64;lowgunnn</sub> | **10** | 4 | <sub>Malta</sub> |
+| 317 | [STOMACO Studio](https://github.com/STOMACOstudio) <sub>&#64;STOMACOstudio</sub> | **10** | 4 | <sub>Malta</sub> |
+| 318 | [Oguntuase Afolabi](https://github.com/dmzinc) <sub>&#64;dmzinc</sub> | **9** | 57 | <sub>Malta</sub> |
+| 319 | [Aldric Gaudinot](https://github.com/aldric) <sub>&#64;aldric</sub> | **9** | 52 | <sub>Malta</sub> |
+| 320 | [Alejandro Cazorla](https://github.com/alecos008) <sub>&#64;alecos008</sub> | **9** | 47 | <sub>St. Paul&#39;s Bay, Malta</sub> |
+| 321 | [David Stellini](https://github.com/davidstellini) <sub>&#64;davidstellini</sub> | **9** | 35 | <sub>Malta</sub> |
+| 322 | [Costa](https://github.com/costa911) <sub>&#64;costa911</sub> | **9** | 32 | <sub>Malta</sub> |
+| 323 | [Ahmet Bolat](https://github.com/bolatahmett) <sub>&#64;bolatahmett</sub> | **9** | 29 | <sub>Malta</sub> |
+| 324 | [Victor Hahn](https://github.com/victorhahncastell) <sub>&#64;victorhahncastell</sub> | **9** | 27 | <sub>Mellieħa, Malta</sub> |
+| 325 | [Daniel Micallef](https://github.com/danielMicallef) <sub>&#64;danielMicallef</sub> | **9** | 26 | <sub>Malta</sub> |
+| 326 | [Zied Ben Othman](https://github.com/benothmen) <sub>&#64;benothmen</sub> | **9** | 23 | <sub>Malta</sub> |
+| 327 | [Dave Galea](https://github.com/davgal27) <sub>&#64;davgal27</sub> | **9** | 23 | <sub>Malta</sub> |
+| 328 | [Jean Gatt](https://github.com/jkgatt) <sub>&#64;jkgatt</sub> | **9** | 23 | <sub>Malta</sub> |
+| 329 | [Aiden Williams](https://github.com/AidenWilliams) <sub>&#64;AidenWilliams</sub> | **9** | 21 | <sub>Zabbar, Malta</sub> |
+| 330 | [pan](https://github.com/therealpan) <sub>&#64;therealpan</sub> | **9** | 20 | <sub>Malta, London</sub> |
+| 331 | [Bruno Di Giuseppe](https://github.com/bgcc93) <sub>&#64;bgcc93</sub> | **9** | 19 | <sub>Malta</sub> |
+| 332 | [firepro20](https://github.com/firepro20) <sub>&#64;firepro20</sub> | **9** | 18 | <sub>Malta</sub> |
+| 333 | [Victor Tardif](https://github.com/VictorT-GitHub) <sub>&#64;VictorT-GitHub</sub> | **9** | 18 | <sub>Pieta, Malta</sub> |
+| 334 | [Joakim Koljonen](https://github.com/koljonen) <sub>&#64;koljonen</sub> | **9** | 17 | <sub>Malta</sub> |
+| 335 | [Joseph DeBono](https://github.com/zeppu) <sub>&#64;zeppu</sub> | **9** | 17 | <sub>Malta</sub> |
+| 336 | [Bence Papp](https://github.com/pappbence96) <sub>&#64;pappbence96</sub> | **9** | 16 | <sub>Malta</sub> |
+| 337 | [Mathéo Allart](https://github.com/Mallart) <sub>&#64;Mallart</sub> | **9** | 14 | <sub>Hal-Tarxien, Malta</sub> |
+| 338 | [Marcel Spatz](https://github.com/nexuslinkproductions) <sub>&#64;nexuslinkproductions</sub> | **9** | 13 | <sub>Malta</sub> |
+| 339 | [sasamil](https://github.com/sasamil) <sub>&#64;sasamil</sub> | **9** | 13 | <sub>Malta</sub> |
+| 340 | [Aleksandrs Antonovs](https://github.com/alex-ant) <sub>&#64;alex-ant</sub> | **9** | 12 | <sub>Malta</sub> |
+| 341 | [Daryl Ruggier](https://github.com/darylruggier) <sub>&#64;darylruggier</sub> | **9** | 12 | <sub>Malta</sub> |
+| 342 | [Antonio Galdes](https://github.com/Expo39) <sub>&#64;Expo39</sub> | **9** | 12 | <sub>Malta</sub> |
+| 343 | [Samuel Sammut](https://github.com/SamuelSammut) <sub>&#64;SamuelSammut</sub> | **9** | 12 | <sub>Malta</sub> |
+| 344 | [Cadoo](https://github.com/cadoo) <sub>&#64;cadoo</sub> | **9** | 11 | <sub>Malta</sub> |
+| 345 | [SuchBlue](https://github.com/SuchBlue) <sub>&#64;SuchBlue</sub> | **9** | 9 | <sub>Malta</sub> |
+| 346 | [OverGames](https://github.com/OverGamesDev) <sub>&#64;OverGamesDev</sub> | **9** | 8 | <sub>Malta</sub> |
+| 347 | [Emre](https://github.com/aemresafak) <sub>&#64;aemresafak</sub> | **9** | 7 | <sub>Malta</sub> |
+| 348 | [Sandro Basta](https://github.com/SandroBasta) <sub>&#64;SandroBasta</sub> | **9** | 7 | <sub>Malta</sub> |
+| 349 | [Sean Farrugia](https://github.com/seaniboi-prog) <sub>&#64;seaniboi-prog</sub> | **9** | 6 | <sub>Malta</sub> |
+| 350 | [Andrei Saliba](https://github.com/AndreiSaliba) <sub>&#64;AndreiSaliba</sub> | **9** | 4 | <sub>Malta</sub> |
+| 351 | [Daniel Cilia](https://github.com/DeltSystem32) <sub>&#64;DeltSystem32</sub> | **9** | 4 | <sub>Malta</sub> |
+| 352 | [Ainsley Penza](https://github.com/ainsley-penza) <sub>&#64;ainsley-penza</sub> | **9** | 2 | <sub>Malta</sub> |
+| 353 | [Steve Tendon](https://github.com/tendon) <sub>&#64;tendon</sub> | **9** | 2 | <sub>Xghajra, Malta</sub> |
+| 354 | [Saeid Ansarinejad](https://github.com/saeid-ansarinejad) <sub>&#64;saeid-ansarinejad</sub> | **9** | 1 | <sub>Malta, Luqa</sub> |
+| 355 | [Andreas Calleja](https://github.com/andreasmalta1) <sub>&#64;andreasmalta1</sub> | **8** | 145 | <sub>Malta</sub> |
+| 356 | [Daniel Desira](https://github.com/dannydes) <sub>&#64;dannydes</sub> | **8** | 68 | <sub>Malta</sub> |
+| 357 | [Aleksei Semiglasov](https://github.com/aklesky) <sub>&#64;aklesky</sub> | **8** | 51 | <sub>Malta, Sliema</sub> |
+| 358 | [Timofei Zhakov](https://github.com/rinrab) <sub>&#64;rinrab</sub> | **8** | 50 | <sub>Malta</sub> |
+| 359 | [kotoku kennedy](https://github.com/kotoku-code) <sub>&#64;kotoku-code</sub> | **8** | 47 | <sub>Malta</sub> |
+| 360 | [Aiden Schembri](https://github.com/schembriaiden) <sub>&#64;schembriaiden</sub> | **8** | 35 | <sub>Malta</sub> |
+| 361 | [Luca Muscat](https://github.com/lucamuscat) <sub>&#64;lucamuscat</sub> | **8** | 29 | <sub>Malta</sub> |
+| 362 | [Uros Radovanovic](https://github.com/Cordo-van-Saviour) <sub>&#64;Cordo-van-Saviour</sub> | **8** | 28 | <sub>Sliema , Malta</sub> |
+| 363 | [Nuri Onur](https://github.com/nurres41) <sub>&#64;nurres41</sub> | **8** | 28 | <sub>Malta</sub> |
+| 364 | [Ifeanyi Anyanwu](https://github.com/ifeanyianyanwu) <sub>&#64;ifeanyianyanwu</sub> | **8** | 27 | <sub>Malta</sub> |
+| 365 | [Jake Dalli](https://github.com/jkdll) <sub>&#64;jkdll</sub> | **8** | 23 | <sub>Malta</sub> |
+| 366 | [Adrian Vella](https://github.com/adrianvellamlt) <sub>&#64;adrianvellamlt</sub> | **8** | 17 | <sub>Malta</sub> |
+| 367 | [Axel Curmi](https://github.com/axelcurmi) <sub>&#64;axelcurmi</sub> | **8** | 17 | <sub>Malta</sub> |
+| 368 | [Ryan Rizzo](https://github.com/RyanRizzo96) <sub>&#64;RyanRizzo96</sub> | **8** | 17 | <sub>Malta</sub> |
+| 369 | [Sean Diacono](https://github.com/seandiacono) <sub>&#64;seandiacono</sub> | **8** | 17 | <sub>Malta</sub> |
+| 370 | [Selmanee](https://github.com/Selman-EE) <sub>&#64;Selman-EE</sub> | **8** | 16 | <sub>Malta</sub> |
+| 371 | [Carlos](https://github.com/carlosgauci) <sub>&#64;carlosgauci</sub> | **8** | 15 | <sub>Malta</sub> |
+| 372 | [Javier Camilleri](https://github.com/JavierLMB) <sub>&#64;JavierLMB</sub> | **8** | 9 | <sub>Malta</sub> |
+| 373 | [Cweb](https://github.com/cwebdesign) <sub>&#64;cwebdesign</sub> | **8** | 8 | <sub>Malta</sub> |
+| 374 | [Santhosh H A](https://github.com/SanthoshHA) <sub>&#64;SanthoshHA</sub> | **8** | 7 | <sub>Malta</sub> |
+| 375 | [Mikhail Zakharenkov](https://github.com/mzaharenkov) <sub>&#64;mzaharenkov</sub> | **8** | 6 | <sub>Malta</sub> |
+| 376 | [Andre Brincat](https://github.com/AndreBrincat) <sub>&#64;AndreBrincat</sub> | **8** | 5 | <sub>Malta</sub> |
+| 377 | [Jeremy Scalpello](https://github.com/jeremyscalpello) <sub>&#64;jeremyscalpello</sub> | **8** | 5 | <sub>Malta</sub> |
+| 378 | [Marco](https://github.com/mcianc) <sub>&#64;mcianc</sub> | **8** | 5 | <sub>Malta</sub> |
+| 379 | [Muhanned Masoud](https://github.com/m-fenix2112) <sub>&#64;m-fenix2112</sub> | **8** | 4 | <sub>Malta</sub> |
+| 380 | [Kurt Cassar](https://github.com/krt-c) <sub>&#64;krt-c</sub> | **8** | 3 | <sub>Malta</sub> |
+| 381 | [Ian Fenech Conti](https://github.com/ifen) <sub>&#64;ifen</sub> | **8** | 2 | <sub>Malta</sub> |
+| 382 | [Paris](https://github.com/pmichailos) <sub>&#64;pmichailos</sub> | **8** | 2 | <sub>Malta</sub> |
+| 383 | [RiC](https://github.com/Be2RiC) <sub>&#64;Be2RiC</sub> | **8** | 1 | <sub>Malta</sub> |
+| 384 | [l3bz](https://github.com/dylleb) <sub>&#64;dylleb</sub> | **8** | 0 | <sub>Malta</sub> |
+| 385 | [Lander Landaluce](https://github.com/llandaluce) <sub>&#64;llandaluce</sub> | **8** | 0 | <sub>Malta</sub> |
+| 386 | [Yevhen Zakharevych](https://github.com/yevhen-zakharevych) <sub>&#64;yevhen-zakharevych</sub> | **7** | 120 | <sub>Malta</sub> |
+| 387 | [Rafael Bermúdez](https://github.com/redleafar) <sub>&#64;redleafar</sub> | **7** | 54 | <sub>Malta</sub> |
+| 388 | [Julian Suarez Vivas](https://github.com/Juliansv) <sub>&#64;Juliansv</sub> | **7** | 41 | <sub>Malta</sub> |
+| 389 | [Serhii Zhyhunenko](https://github.com/SerZhyAle) <sub>&#64;SerZhyAle</sub> | **7** | 40 | <sub>Malta</sub> |
+| 390 | [liabri](https://github.com/liabri) <sub>&#64;liabri</sub> | **7** | 34 | <sub>Malta</sub> |
+| 391 | [Neville Bonavia](https://github.com/nbonavia) <sub>&#64;nbonavia</sub> | **7** | 31 | <sub>Malta</sub> |
+| 392 | [Sheldon Marsh](https://github.com/sheldofu) <sub>&#64;sheldofu</sub> | **7** | 30 | <sub>Malta</sub> |
+| 393 | [Etienne Galea](https://github.com/etiennegalea) <sub>&#64;etiennegalea</sub> | **7** | 28 | <sub>Malta</sub> |
+| 394 | [Rostislav Dascal](https://github.com/rossanmol) <sub>&#64;rossanmol</sub> | **7** | 28 | <sub>Malta</sub> |
+| 395 | [marshall86](https://github.com/marshall86) <sub>&#64;marshall86</sub> | **7** | 26 | <sub>Malta</sub> |
+| 396 | [Mark Vella](https://github.com/mark-vella) <sub>&#64;mark-vella</sub> | **7** | 21 | <sub>Malta</sub> |
+| 397 | [Theo JEAN](https://github.com/theo-sio) <sub>&#64;theo-sio</sub> | **7** | 19 | <sub>Malta</sub> |
+| 398 | [Michael Stivala](https://github.com/michaelstivala) <sub>&#64;michaelstivala</sub> | **7** | 18 | <sub>Malta</sub> |
+| 399 | [Redeemer Pace &#124; Goku &#124; Game Dev](https://github.com/red-game-dev) <sub>&#64;red-game-dev</sub> | **7** | 17 | <sub>Malta</sub> |
+| 400 | [Radmila Mitrevska](https://github.com/radmilamitrevska) <sub>&#64;radmilamitrevska</sub> | **7** | 16 | <sub>Malta</sub> |
+| 401 | [Clayton Tabone](https://github.com/taboneclayton) <sub>&#64;taboneclayton</sub> | **7** | 16 | <sub>Malta</sub> |
+| 402 | [David Farrugia](https://github.com/DavidF-22) <sub>&#64;DavidF-22</sub> | **7** | 14 | <sub>Malta</sub> |
+| 403 | [Ivan Branets](https://github.com/ivan-branets) <sub>&#64;ivan-branets</sub> | **7** | 13 | <sub>Malta</sub> |
+| 404 | [Ivan Toneatto](https://github.com/Navito-py) <sub>&#64;Navito-py</sub> | **7** | 13 | <sub>Malta</sub> |
+| 405 | [Lazar Lazarevic](https://github.com/Lakistein) <sub>&#64;Lakistein</sub> | **7** | 12 | <sub>Malta</sub> |
+| 406 | [banozz](https://github.com/banozz0) <sub>&#64;banozz0</sub> | **7** | 10 | <sub>Malta</sub> |
+| 407 | [Nicholas Vella](https://github.com/vella-nicholas) <sub>&#64;vella-nicholas</sub> | **7** | 10 | <sub>Malta</sub> |
+| 408 | [Brian Vella](https://github.com/bvella) <sub>&#64;bvella</sub> | **7** | 9 | <sub>Malta</sub> |
+| 409 | [Julian](https://github.com/julianportelli) <sub>&#64;julianportelli</sub> | **7** | 9 | <sub>Malta</sub> |
+| 410 | [Kelsey](https://github.com/kelsey-um) <sub>&#64;kelsey-um</sub> | **7** | 8 | <sub>Malta</sub> |
+| 411 | [max—os](https://github.com/m2ximus) <sub>&#64;m2ximus</sub> | **7** | 8 | <sub>Malta</sub> |
+| 412 | [oscarfroberg](https://github.com/oscarfroberg) <sub>&#64;oscarfroberg</sub> | **7** | 8 | <sub>Malta</sub> |
+| 413 | [David Cachia Enriquez](https://github.com/DavidCachiaEnriquez) <sub>&#64;DavidCachiaEnriquez</sub> | **7** | 7 | <sub>Malta</sub> |
+| 414 | [Mark Dingli](https://github.com/markdingli18) <sub>&#64;markdingli18</sub> | **7** | 7 | <sub>Malta</sub> |
+| 415 | [Lung Protocol (L2P)](https://github.com/LungProtocol) <sub>&#64;LungProtocol</sub> | **7** | 5 | <sub>Malta</sub> |
+| 416 | [Jan Lawrence Formosa](https://github.com/M1HAJA) <sub>&#64;M1HAJA</sub> | **7** | 5 | <sub>Malta</sub> |
+| 417 | [Stephen Riolo](https://github.com/stephenriolo) <sub>&#64;stephenriolo</sub> | **7** | 5 | <sub>Malta</sub> |
+| 418 | [Matthias Falzon](https://github.com/6matthias) <sub>&#64;6matthias</sub> | **7** | 4 | <sub>Malta</sub> |
+| 419 | [Gonzalo Fernández Suárez](https://github.com/gonfdez) <sub>&#64;gonfdez</sub> | **7** | 4 | <sub>Malta</sub> |
+| 420 | [Oleg Grech](https://github.com/oleggrech7) <sub>&#64;oleggrech7</sub> | **7** | 4 | <sub>Malta</sub> |
+| 421 | [Michael Hall](https://github.com/deliriousMathematician) <sub>&#64;deliriousMathematician</sub> | **7** | 3 | <sub>Malta</sub> |
+| 422 | [Matthew Schembri](https://github.com/Decodory) <sub>&#64;Decodory</sub> | **7** | 2 | <sub>Malta</sub> |
+| 423 | [Matthew Cachia](https://github.com/mcac0006) <sub>&#64;mcac0006</sub> | **7** | 2 | <sub>Malta, Europe</sub> |
+| 424 | [Arif Bucpapaj](https://github.com/Arifi98) <sub>&#64;Arifi98</sub> | **7** | 1 | <sub>Malta</sub> |
+| 425 | [AtakInjector](https://github.com/AtakInjector) <sub>&#64;AtakInjector</sub> | **7** | 1 | <sub>Malta</sub> |
+| 426 | [Snapparazzi](https://github.com/Snapparazzi-io) <sub>&#64;Snapparazzi-io</sub> | **7** | 1 | <sub>Malta</sub> |
+| 427 | [Josef Cohen](https://github.com/josefcohen) <sub>&#64;josefcohen</sub> | **7** | 0 | <sub>Kirkop, Malta</sub> |
+| 428 | [Kenneth Scerri](https://github.com/kscerri) <sub>&#64;kscerri</sub> | **7** | 0 | <sub>Imsida, Malta</sub> |
+| 429 | [Laniakea Kamasylvia](https://github.com/kamasylvia) <sub>&#64;kamasylvia</sub> | **6** | 81 | <sub>Malta</sub> |
+| 430 | [Nicholas Markus](https://github.com/Nicxzmiller) <sub>&#64;Nicxzmiller</sub> | **6** | 68 | <sub>Malta</sub> |
+| 431 | [Zachary Cauchi](https://github.com/zachary-cauchi) <sub>&#64;zachary-cauchi</sub> | **6** | 57 | <sub>Malta</sub> |
+| 432 | [Agnes Lilla](https://github.com/Magnetika) <sub>&#64;Magnetika</sub> | **6** | 49 | <sub>Malta</sub> |
+| 433 | [sf](https://github.com/zeitgeistf) <sub>&#64;zeitgeistf</sub> | **6** | 45 | <sub>Malta</sub> |
+| 434 | [Hanief](https://github.com/haniefss) <sub>&#64;haniefss</sub> | **6** | 38 | <sub>St. Julian&#39;s, Malta</sub> |
+| 435 | [639](https://github.com/936erpl) <sub>&#64;936erpl</sub> | **6** | 29 | <sub>Malta</sub> |
+| 436 | [Matthew Croker](https://github.com/maqqju) <sub>&#64;maqqju</sub> | **6** | 29 | <sub>Malta</sub> |
+| 437 | [Yassa Salib](https://github.com/yassaasalib) <sub>&#64;yassaasalib</sub> | **6** | 25 | <sub>Malta</sub> |
+| 438 | [Migel Hoxha](https://github.com/ekm1) <sub>&#64;ekm1</sub> | **6** | 21 | <sub>Malta</sub> |
+| 439 | [Mark Bonnici](https://github.com/mb6792) <sub>&#64;mb6792</sub> | **6** | 18 | <sub>Xaghra, Gozo, Malta</sub> |
+| 440 | [Anthony Mifsud](https://github.com/amifsud02) <sub>&#64;amifsud02</sub> | **6** | 16 | <sub>Malta</sub> |
+| 441 | [Norbert Bonnici](https://github.com/norbertbonnici) <sub>&#64;norbertbonnici</sub> | **6** | 16 | <sub>Malta</sub> |
+| 442 | [Bernard Borg](https://github.com/Bernard-Borg) <sub>&#64;Bernard-Borg</sub> | **6** | 14 | <sub>Qormi, Malta</sub> |
+| 443 | [Çağatay Palabıyık](https://github.com/Clabiyik) <sub>&#64;Clabiyik</sub> | **6** | 14 | <sub>Malta</sub> |
+| 444 | [Karl Agius](https://github.com/kagius) <sub>&#64;kagius</sub> | **6** | 14 | <sub>Malta</sub> |
+| 445 | [Daniel Buckle](https://github.com/bokklu) <sub>&#64;bokklu</sub> | **6** | 13 | <sub>Malta</sub> |
+| 446 | [SaiKrishna Chilukuru](https://github.com/chilukuru-saikrishna) <sub>&#64;chilukuru-saikrishna</sub> | **6** | 12 | <sub>Malta</sub> |
+| 447 | [Sébastien Bourgeois](https://github.com/sebbourgeois) <sub>&#64;sebbourgeois</sub> | **6** | 12 | <sub>Malta</sub> |
+| 448 | [Julianne Vella](https://github.com/julnnev) <sub>&#64;julnnev</sub> | **6** | 11 | <sub>Malta</sub> |
+| 449 | [Luke Cardona](https://github.com/lukecardona) <sub>&#64;lukecardona</sub> | **6** | 11 | <sub>Malta</sub> |
+| 450 | [Damon](https://github.com/zq-xu) <sub>&#64;zq-xu</sub> | **6** | 11 | <sub>Malta</sub> |
+| 451 | [Sarah Gauci Mizzi](https://github.com/sarahgaucimizzi) <sub>&#64;sarahgaucimizzi</sub> | **6** | 10 | <sub>Malta</sub> |
+| 452 | [Michelle Falzon](https://github.com/Ellezon) <sub>&#64;Ellezon</sub> | **6** | 9 | <sub>Malta</sub> |
+| 453 | [Johan AR](https://github.com/j3valentin) <sub>&#64;j3valentin</sub> | **6** | 9 | <sub>Malta</sub> |
+| 454 | [Salvatore Raccampo 9H1SR](https://github.com/elisir80) <sub>&#64;elisir80</sub> | **6** | 8 | <sub>Malta</sub> |
+| 455 | [Fabian Muscat](https://github.com/fabianmuscat) <sub>&#64;fabianmuscat</sub> | **6** | 8 | <sub>Malta</sub> |
+| 456 | [Francesco](https://github.com/Fr4ncx) <sub>&#64;Fr4ncx</sub> | **6** | 8 | <sub>Malta</sub> |
+| 457 | [Kurt Abela](https://github.com/kurtabela) <sub>&#64;kurtabela</sub> | **6** | 6 | <sub>Malta</sub> |
+| 458 | [Nikolai Livori](https://github.com/nlivori) <sub>&#64;nlivori</sub> | **6** | 6 | <sub>Malta</sub> |
+| 459 | [Sara Sardar](https://github.com/SardarML) <sub>&#64;SardarML</sub> | **6** | 6 | <sub>Malta</sub> |
+| 460 | [Federico La Terra](https://github.com/federicolaterra) <sub>&#64;federicolaterra</sub> | **6** | 5 | <sub>Malta</sub> |
+| 461 | [Trapster](https://github.com/Trapster) <sub>&#64;Trapster</sub> | **6** | 4 | <sub>Malta</sub> |
+| 462 | [Jacob El Aida Chaffey](https://github.com/jacob0811) <sub>&#64;jacob0811</sub> | **6** | 3 | <sub>Malta</sub> |
+| 463 | [Michael Pulis](https://github.com/michaelpulis) <sub>&#64;michaelpulis</sub> | **6** | 2 | <sub>Malta</sub> |
+| 464 | [Calvin Briffa](https://github.com/calvinbriffa) <sub>&#64;calvinbriffa</sub> | **6** | 1 | <sub>Malta</sub> |
+| 465 | [DamiDoug](https://github.com/damidoug) <sub>&#64;damidoug</sub> | **6** | 1 | <sub>Malta</sub> |
+| 466 | [Kristian Guillaumier](https://github.com/kguil) <sub>&#64;kguil</sub> | **6** | 0 | <sub>Malta</sub> |
+| 467 | [Adrian Ross](https://github.com/Rossadi) <sub>&#64;Rossadi</sub> | **6** | 0 | <sub>Cospicua, Malta</sub> |
+| 468 | [Alex Portelli](https://github.com/alexportelli12) <sub>&#64;alexportelli12</sub> | **5** | 6 | <sub>Malta</sub> |
+| 469 | [Arjun Raj](https://github.com/ArjunRAj77) <sub>&#64;ArjunRAj77</sub> | **4** | 66 | <sub>Malta</sub> |
+| 470 | [Jingyuan](https://github.com/Jingyuan-Zheng) <sub>&#64;Jingyuan-Zheng</sub> | **4** | 42 | <sub>Malta</sub> |
+| 471 | [Filippo Sallemi](https://github.com/tonyputi) <sub>&#64;tonyputi</sub> | **4** | 40 | <sub>Malta</sub> |
+| 472 | [Simon van der Weele](https://github.com/svanderweele) <sub>&#64;svanderweele</sub> | **4** | 34 | <sub>Malta</sub> |
+| 473 | [Keith Farrugia](https://github.com/KeithFarrugia) <sub>&#64;KeithFarrugia</sub> | **4** | 29 | <sub>Malta</sub> |
+| 474 | [Kevin Busuttil](https://github.com/KevinBusuttil) <sub>&#64;KevinBusuttil</sub> | **4** | 28 | <sub>Malta</sub> |
+| 475 | [Greg](https://github.com/gregpavl) <sub>&#64;gregpavl</sub> | **4** | 27 | <sub>Malta</sub> |
+| 476 | [Henrique Moreira](https://github.com/henriquegaia) <sub>&#64;henriquegaia</sub> | **4** | 27 | <sub>Malta</sub> |
+| 477 | [sasha](https://github.com/Volfy) <sub>&#64;Volfy</sub> | **4** | 24 | <sub>malta</sub> |
+| 478 | [Gustavo Garufi](https://github.com/GustavoGarufi) <sub>&#64;GustavoGarufi</sub> | **4** | 23 | <sub>Msida, Malta</sub> |
+| 479 | [Andrew Abela](https://github.com/andrewabela) <sub>&#64;andrewabela</sub> | **4** | 22 | <sub>Malta</sub> |
+| 480 | [Petter Jhunior Garcia Infante](https://github.com/JhPetter) <sub>&#64;JhPetter</sub> | **4** | 20 | <sub>Malta</sub> |
+| 481 | [Oskar Larsson Högfeldt](https://github.com/oskarlh) <sub>&#64;oskarlh</sub> | **4** | 20 | <sub>Sliema, Malta</sub> |
+| 482 | [CliveMlt](https://github.com/CliveMlt) <sub>&#64;CliveMlt</sub> | **4** | 19 | <sub>Malta</sub> |
+| 483 | [Matthias Vassallo Pulis](https://github.com/Matthias-VP-UoM) <sub>&#64;Matthias-VP-UoM</sub> | **4** | 19 | <sub>Malta</sub> |
+| 484 | [JerryWang](https://github.com/jerrywang33) <sub>&#64;jerrywang33</sub> | **4** | 18 | <sub>Malta</sub> |
+| 485 | [André Zammit](https://github.com/andrezammit) <sub>&#64;andrezammit</sub> | **4** | 17 | <sub>Malta</sub> |
+| 486 | [Kenny](https://github.com/KennySB-dev) <sub>&#64;KennySB-dev</sub> | **4** | 16 | <sub>Malta</sub> |
+| 487 | [Ilias Fylaktos](https://github.com/hellfull) <sub>&#64;hellfull</sub> | **4** | 15 | <sub>Malta</sub> |
+| 488 | [Cristina Cutajar](https://github.com/Cristina0702) <sub>&#64;Cristina0702</sub> | **4** | 14 | <sub>Malta</sub> |
+| 489 | [Jake Xuereb](https://github.com/jqed-xuereb) <sub>&#64;jqed-xuereb</sub> | **4** | 10 | <sub>Malta</sub> |
+| 490 | [Nathan Portelli](https://github.com/NathanPortelli) <sub>&#64;NathanPortelli</sub> | **4** | 10 | <sub>Malta</sub> |
+| 491 | [Christopher Bartolo](https://github.com/chrisbartolo) <sub>&#64;chrisbartolo</sub> | **4** | 9 | <sub>Malta</sub> |
+| 492 | [Gilbert Debattista](https://github.com/gdebat) <sub>&#64;gdebat</sub> | **4** | 9 | <sub>Malta</sub> |
+| 493 | [George Satyridis](https://github.com/pvts) <sub>&#64;pvts</sub> | **4** | 9 | <sub>Malta</sub> |
+| 494 | [Izuchukwu Nwankwo](https://github.com/zulu395) <sub>&#64;zulu395</sub> | **4** | 9 | <sub>Naxxar,Malta</sub> |
+| 495 | [Brandon](https://github.com/brandbir) <sub>&#64;brandbir</sub> | **4** | 8 | <sub>Malta</sub> |
+| 496 | [Daniel Attard](https://github.com/DanielAtt2000) <sub>&#64;DanielAtt2000</sub> | **4** | 8 | <sub>Malta</sub> |
+| 497 | [Dimitar](https://github.com/1dimitar) <sub>&#64;1dimitar</sub> | **4** | 5 | <sub>Malta</sub> |
+| 498 | [Matthew Scerri](https://github.com/scermat) <sub>&#64;scermat</sub> | **4** | 5 | <sub>Malta</sub> |
+| 499 | [Clinton Magro](https://github.com/clintonmagro) <sub>&#64;clintonmagro</sub> | **4** | 4 | <sub>Malta</sub> |
+| 500 | [Marcon Spiteri](https://github.com/Marcon3) <sub>&#64;Marcon3</sub> | **4** | 4 | <sub>Malta</sub> |
+
+</details>
+
+<details>
+<summary><b>Ranks 501–750</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 501 | [Matthew Privitera](https://github.com/mattpri22) <sub>&#64;mattpri22</sub> | **4** | 4 | <sub>Malta</sub> |
+| 502 | [Damien Spiteri Binett](https://github.com/DamienSB) <sub>&#64;DamienSB</sub> | **4** | 3 | <sub>Malta</sub> |
+| 503 | [Neil](https://github.com/neilcaruana) <sub>&#64;neilcaruana</sub> | **4** | 3 | <sub>Malta</sub> |
+| 504 | [Global Smart Asset (GSA Coin)](https://github.com/globalsmartasset) <sub>&#64;globalsmartasset</sub> | **4** | 2 | <sub>Malta</sub> |
+| 505 | [quickxprotocol](https://github.com/quickxprotocol) <sub>&#64;quickxprotocol</sub> | **4** | 2 | <sub>Malta</sub> |
+| 506 | [Antoine Spiteri](https://github.com/AntoineSpiteri2) <sub>&#64;AntoineSpiteri2</sub> | **4** | 1 | <sub>Malta</sub> |
+| 507 | [Stefan Z Camilleri](https://github.com/Stefan-Z-Camilleri-zz) <sub>&#64;Stefan-Z-Camilleri-zz</sub> | **4** | 1 | <sub>Malta</sub> |
+| 508 | [Vectorspace AI](https://github.com/Vectorspace-API) <sub>&#64;Vectorspace-API</sub> | **4** | 1 | <sub>Malta</sub> |
+| 509 | [Donnie Wang](https://github.com/donniewang) <sub>&#64;donniewang</sub> | **3** | 83 | <sub>Malta</sub> |
+| 510 | [Dipesh Chaudhari](https://github.com/dipeshchaudhari2908) <sub>&#64;dipeshchaudhari2908</sub> | **3** | 62 | <sub>Malta</sub> |
+| 511 | [Marius KENGNE](https://github.com/marius-kengne) <sub>&#64;marius-kengne</sub> | **3** | 57 | <sub>Malta</sub> |
+| 512 | [Stephen Attard](https://github.com/stv-io) <sub>&#64;stv-io</sub> | **3** | 52 | <sub>Malta</sub> |
+| 513 | [Samy Aggad](https://github.com/aggads) <sub>&#64;aggads</sub> | **3** | 35 | <sub>Malta</sub> |
+| 514 | [Random Systems](https://github.com/mgalea) <sub>&#64;mgalea</sub> | **3** | 34 | <sub>Malta</sub> |
+| 515 | [Mariusz Ilijew](https://github.com/mariu6) <sub>&#64;mariu6</sub> | **3** | 32 | <sub>Marsaxlokk / Malta</sub> |
+| 516 | [James](https://github.com/Koshux) <sub>&#64;Koshux</sub> | **3** | 31 | <sub>Malta</sub> |
+| 517 | [Gabriel Sammut](https://github.com/eldrad294) <sub>&#64;eldrad294</sub> | **3** | 30 | <sub>Malta</sub> |
+| 518 | [Shabab Khan](https://github.com/djshababkhan) <sub>&#64;djshababkhan</sub> | **3** | 29 | <sub>Malta</sub> |
+| 519 | [Sean Powell](https://github.com/Sean-Powell) <sub>&#64;Sean-Powell</sub> | **3** | 27 | <sub>Malta</sub> |
+| 520 | [Carlo Loiacono](https://github.com/myfender) <sub>&#64;myfender</sub> | **3** | 24 | <sub>Malta</sub> |
+| 521 | [Alex](https://github.com/nerjs) <sub>&#64;nerjs</sub> | **3** | 23 | <sub>Malta</sub> |
+| 522 | [𝕘𝕦𝕤𝕥𝕒𝕧𝕠](https://github.com/gustavoflw) <sub>&#64;gustavoflw</sub> | **3** | 22 | <sub>Malta</sub> |
+| 523 | [Luca Cassar](https://github.com/DurpDaCrooze) <sub>&#64;DurpDaCrooze</sub> | **3** | 19 | <sub>Malta</sub> |
+| 524 | [Anunay](https://github.com/dev-git-unix) <sub>&#64;dev-git-unix</sub> | **3** | 18 | <sub>Malta</sub> |
+| 525 | [Ian Muscat](https://github.com/ianmuscat) <sub>&#64;ianmuscat</sub> | **3** | 18 | <sub>Malta</sub> |
+| 526 | [Maurizio Paletti](https://github.com/thedoctor46super) <sub>&#64;thedoctor46super</sub> | **3** | 16 | <sub>Sliema (Malta)</sub> |
+| 527 | [Evgeniy Budanov](https://github.com/zk2) <sub>&#64;zk2</sub> | **3** | 16 | <sub>Malta</sub> |
+| 528 | [okcenmmustafa](https://github.com/okcenmmustafa) <sub>&#64;okcenmmustafa</sub> | **3** | 15 | <sub>Malta</sub> |
+| 529 | [Tiago Cucki](https://github.com/tcucki) <sub>&#64;tcucki</sub> | **3** | 14 | <sub>Malta</sub> |
+| 530 | [Mauricio Suárez vega](https://github.com/mauroziux) <sub>&#64;mauroziux</sub> | **3** | 13 | <sub>malta</sub> |
+| 531 | [Sebastião](https://github.com/SJCRPV) <sub>&#64;SJCRPV</sub> | **3** | 12 | <sub>Malta</sub> |
+| 532 | [Chris Abela](https://github.com/ChrisAbela) <sub>&#64;ChrisAbela</sub> | **3** | 11 | <sub>Malta</sub> |
+| 533 | [Alessandro Morsiani](https://github.com/Alessandro1985) <sub>&#64;Alessandro1985</sub> | **3** | 10 | <sub>Malta</sub> |
+| 534 | [Giuliano Dimov](https://github.com/ALGxMily) <sub>&#64;ALGxMily</sub> | **3** | 10 | <sub>Malta</sub> |
+| 535 | [emailgregn](https://github.com/emailgregn) <sub>&#64;emailgregn</sub> | **3** | 10 | <sub>Malta</sub> |
+| 536 | [Jason Fenech](https://github.com/fenjas) <sub>&#64;fenjas</sub> | **3** | 10 | <sub>Malta</sub> |
+| 537 | [David Farrugia](https://github.com/davidfarrugia) <sub>&#64;davidfarrugia</sub> | **3** | 8 | <sub>Malta</sub> |
+| 538 | [Fabrizio Capolini](https://github.com/fcapolini) <sub>&#64;fcapolini</sub> | **3** | 8 | <sub>Malta</sub> |
+| 539 | [Jesmar Farrugia](https://github.com/artraJF) <sub>&#64;artraJF</sub> | **3** | 7 | <sub>Malta</sub> |
+| 540 | [AuthSpire](https://github.com/authspire) <sub>&#64;authspire</sub> | **3** | 7 | <sub>Malta</sub> |
+| 541 | [Ezenwa Duruoha](https://github.com/EzenwaDuruoha) <sub>&#64;EzenwaDuruoha</sub> | **3** | 7 | <sub>Malta</sub> |
+| 542 | [Gabriel Debono Tanti](https://github.com/Gabriel-Debono-Tanti) <sub>&#64;Gabriel-Debono-Tanti</sub> | **3** | 7 | <sub>Malta</sub> |
+| 543 | [Luke Bajada](https://github.com/lbajada) <sub>&#64;lbajada</sub> | **3** | 7 | <sub>Malta</sub> |
+| 544 | [Matthias Mifsud](https://github.com/MatthiasMifsud) <sub>&#64;MatthiasMifsud</sub> | **3** | 7 | <sub>Malta</sub> |
+| 545 | [W1ck3dS0d4](https://github.com/w1ck3ds0d4) <sub>&#64;w1ck3ds0d4</sub> | **3** | 7 | <sub>Malta</sub> |
+| 546 | [Blasio Muscat](https://github.com/Blasio) <sub>&#64;Blasio</sub> | **3** | 5 | <sub>Malta</sub> |
+| 547 | [lukasz](https://github.com/t3chnik) <sub>&#64;t3chnik</sub> | **3** | 5 | <sub>Malta</sub> |
+| 548 | [Keith Fenech](https://github.com/taspanja) <sub>&#64;taspanja</sub> | **3** | 5 | <sub>Malta</sub> |
+| 549 | [Kayleigh Agius](https://github.com/kayleighcodingthings) <sub>&#64;kayleighcodingthings</sub> | **3** | 4 | <sub>Malta</sub> |
+| 550 | [Gorazd Žagar](https://github.com/gorazdzagar) <sub>&#64;gorazdzagar</sub> | **3** | 3 | <sub>Malta</sub> |
+| 551 | [FT-KurtSeychell](https://github.com/kurtseychell) <sub>&#64;kurtseychell</sub> | **3** | 3 | <sub>Malta</sub> |
+| 552 | [chiabluepool](https://github.com/chiabluepool) <sub>&#64;chiabluepool</sub> | **3** | 2 | <sub>Valletta, Malta</sub> |
+| 553 | [Lee Farrugia](https://github.com/LeeFarrugia) <sub>&#64;LeeFarrugia</sub> | **3** | 2 | <sub>Malta</sub> |
+| 554 | [Guts.com](https://github.com/GutsGaming) <sub>&#64;GutsGaming</sub> | **3** | 1 | <sub>Malta</sub> |
+| 555 | [Harold](https://github.com/rutaliva8) <sub>&#64;rutaliva8</sub> | **3** | 1 | <sub>Malta,Birkirkara</sub> |
+| 556 | [Sai Kumar Peddireddy](https://github.com/sai-kumar-peddireddy) <sub>&#64;sai-kumar-peddireddy</sub> | **3** | 1 | <sub>Valletta, Malta</sub> |
+| 557 | [Kanishka Samarathunga](https://github.com/dev-kani) <sub>&#64;dev-kani</sub> | **2** | 58 | <sub>Valletta, Malta</sub> |
+| 558 | [Alexey Demyanov](https://github.com/AlexeyDemyan) <sub>&#64;AlexeyDemyan</sub> | **2** | 44 | <sub>Malta</sub> |
+| 559 | [Aravind Babu](https://github.com/kparavindbabu) <sub>&#64;kparavindbabu</sub> | **2** | 44 | <sub>Malta</sub> |
+| 560 | [0xff](https://github.com/CU-0xff) <sub>&#64;CU-0xff</sub> | **2** | 41 | <sub>Malta</sub> |
+| 561 | [Akhil M Anil](https://github.com/akhil-anil-dev) <sub>&#64;akhil-anil-dev</sub> | **2** | 40 | <sub>Malta</sub> |
+| 562 | [Ryan Aquilina](https://github.com/Sterlingryan) <sub>&#64;Sterlingryan</sub> | **2** | 27 | <sub>Malta</sub> |
+| 563 | [Shane Grech](https://github.com/sgrech) <sub>&#64;sgrech</sub> | **2** | 26 | <sub>Malta</sub> |
+| 564 | [Abdelrahman Ali](https://github.com/Abdelrahman-Nabil) <sub>&#64;Abdelrahman-Nabil</sub> | **2** | 25 | <sub>Naxxar, Malta</sub> |
+| 565 | [Eliecer SMora](https://github.com/neoEliecer-47) <sub>&#64;neoEliecer-47</sub> | **2** | 25 | <sub>Malta</sub> |
+| 566 | [Vincent Johansson](https://github.com/johanssonvincent) <sub>&#64;johanssonvincent</sub> | **2** | 20 | <sub>Malta</sub> |
+| 567 | [David Lewis](https://github.com/svcondor) <sub>&#64;svcondor</sub> | **2** | 20 | <sub>Malta</sub> |
+| 568 | [Arnaldo Ono](https://github.com/OnoArnaldo) <sub>&#64;OnoArnaldo</sub> | **2** | 19 | <sub>Malta</sub> |
+| 569 | [Ryan Falzon](https://github.com/ryanfalzon) <sub>&#64;ryanfalzon</sub> | **2** | 19 | <sub>Malta</sub> |
+| 570 | [Matteo Rapa](https://github.com/matteorapa) <sub>&#64;matteorapa</sub> | **2** | 18 | <sub>Malta</sub> |
+| 571 | [Joseph Anthony Debono](https://github.com/jadebono) <sub>&#64;jadebono</sub> | **2** | 17 | <sub>Malta</sub> |
+| 572 | [Shanezzar](https://github.com/shanezzar) <sub>&#64;shanezzar</sub> | **2** | 17 | <sub>Malta</sub> |
+| 573 | [Adam Darmanin](https://github.com/adamd1985-zz) <sub>&#64;adamd1985-zz</sub> | **2** | 16 | <sub>Malta</sub> |
+| 574 | [Zelax](https://github.com/thezelax) <sub>&#64;thezelax</sub> | **2** | 16 | <sub>Malta</sub> |
+| 575 | [Aleksandr Zontov](https://github.com/AlexanderFA) <sub>&#64;AlexanderFA</sub> | **2** | 15 | <sub>Malta</sub> |
+| 576 | [Lucas Zago](https://github.com/lcardosozago) <sub>&#64;lcardosozago</sub> | **2** | 14 | <sub>Malta</sub> |
+| 577 | [Alessandro Gamba](https://github.com/Izumi-sann) <sub>&#64;Izumi-sann</sub> | **2** | 13 | <sub>Malta, san gwann</sub> |
+| 578 | [Matthew Vella](https://github.com/MatthewVella98) <sub>&#64;MatthewVella98</sub> | **2** | 11 | <sub>Malta</sub> |
+| 579 | [Stefano](https://github.com/StefanoBenkai) <sub>&#64;StefanoBenkai</sub> | **2** | 10 | <sub>Malta</sub> |
+| 580 | [Yaroslav M.](https://github.com/doublepair) <sub>&#64;doublepair</sub> | **2** | 9 | <sub>Malta</sub> |
+| 581 | [Luca Alfino](https://github.com/LucaKingu) <sub>&#64;LucaKingu</sub> | **2** | 9 | <sub>Malta</sub> |
+| 582 | [David Attard](https://github.com/david-attard) <sub>&#64;david-attard</sub> | **2** | 8 | <sub>Malta</sub> |
+| 583 | [Ruben Mamo](https://github.com/rubenmamo) <sub>&#64;rubenmamo</sub> | **2** | 8 | <sub>Malta</sub> |
+| 584 | [Hristijan Mizhimakovski](https://github.com/DBlaNQ) <sub>&#64;DBlaNQ</sub> | **2** | 7 | <sub>Malta</sub> |
+| 585 | [Keith Cutajar](https://github.com/keithcutajar) <sub>&#64;keithcutajar</sub> | **2** | 7 | <sub>Malta</sub> |
+| 586 | [Toby Bowers](https://github.com/tobybowers) <sub>&#64;tobybowers</sub> | **2** | 7 | <sub>Malta</sub> |
+| 587 | [Colin Cachia](https://github.com/colincachia) <sub>&#64;colincachia</sub> | **2** | 6 | <sub>Malta</sub> |
+| 588 | [Leander Grech](https://github.com/leander-grech) <sub>&#64;leander-grech</sub> | **2** | 6 | <sub>Malta</sub> |
+| 589 | [Ahmet Yalcinkaya](https://github.com/ahmetya) <sub>&#64;ahmetya</sub> | **2** | 5 | <sub>Malta</sub> |
+| 590 | [Ariel T. Thomas](https://github.com/arielthomas1) <sub>&#64;arielthomas1</sub> | **2** | 5 | <sub>Malta</sub> |
+| 591 | [Christian Dalli](https://github.com/chrisDalli) <sub>&#64;chrisDalli</sub> | **2** | 5 | <sub>Malta</sub> |
+| 592 | [Dylan Grech](https://github.com/dylangrech92) <sub>&#64;dylangrech92</sub> | **2** | 5 | <sub>Malta</sub> |
+| 593 | [One Identity](https://github.com/OneIdentityAI) <sub>&#64;OneIdentityAI</sub> | **2** | 5 | <sub>Malta</sub> |
+| 594 | [Duncan Abela](https://github.com/rawWhipIT) <sub>&#64;rawWhipIT</sub> | **2** | 5 | <sub>Malta</sub> |
+| 595 | [Roberto](https://github.com/rguida) <sub>&#64;rguida</sub> | **2** | 5 | <sub>Malta</sub> |
+| 596 | [Sarah Spiteri](https://github.com/SarahSpiteri) <sub>&#64;SarahSpiteri</sub> | **2** | 5 | <sub>Malta</sub> |
+| 597 | [Stratos Nikolaidis](https://github.com/snikolaidis) <sub>&#64;snikolaidis</sub> | **2** | 5 | <sub>Malta</sub> |
+| 598 | [Antonio Persiano](https://github.com/antoniopersiano) <sub>&#64;antoniopersiano</sub> | **2** | 4 | <sub>Malta</sub> |
+| 599 | [Jhosedith Bravo](https://github.com/jhosedith) <sub>&#64;jhosedith</sub> | **2** | 4 | <sub>Malta</sub> |
+| 600 | [Nedzyu1337](https://github.com/Nedzyu1337) <sub>&#64;Nedzyu1337</sub> | **2** | 4 | <sub>Malta</sub> |
+| 601 | [Luc Young](https://github.com/luc-young) <sub>&#64;luc-young</sub> | **2** | 3 | <sub>Malta</sub> |
+| 602 | [Clement Vaillant](https://github.com/VaillantClement) <sub>&#64;VaillantClement</sub> | **2** | 3 | <sub>Malta</sub> |
+| 603 | [Jason Bugeja](https://github.com/JasonBugeja) <sub>&#64;JasonBugeja</sub> | **2** | 2 | <sub>Malta</sub> |
+| 604 | [Abel Garcia](https://github.com/abelgc-cleverbit) <sub>&#64;abelgc-cleverbit</sub> | **2** | 1 | <sub>Malta</sub> |
+| 605 | [Mark Agius](https://github.com/MA-EMBED) <sub>&#64;MA-EMBED</sub> | **2** | 1 | <sub>Malta</sub> |
+| 606 | [Liam](https://github.com/RipBob) <sub>&#64;RipBob</sub> | **2** | 1 | <sub>Malta</sub> |
+| 607 | [Angel Luis Araoz Morales](https://github.com/Angel-cuba) <sub>&#64;Angel-cuba</sub> | **1** | 133 | <sub>Pembroke, Malta</sub> |
+| 608 | [Ryan Agius](https://github.com/ryagi97) <sub>&#64;ryagi97</sub> | **1** | 41 | <sub>Malta</sub> |
+| 609 | [Rodrick](https://github.com/borgrodrick) <sub>&#64;borgrodrick</sub> | **1** | 28 | <sub>Malta</sub> |
+| 610 | [Lemarinel Sébastien](https://github.com/seb2411) <sub>&#64;seb2411</sub> | **1** | 21 | <sub>Malta</sub> |
+| 611 | [Muhammad Jabbar](https://github.com/abduljabbarbcs) <sub>&#64;abduljabbarbcs</sub> | **1** | 18 | <sub>Malta</sub> |
+| 612 | [Alex Cusenza](https://github.com/Alex92C) <sub>&#64;Alex92C</sub> | **1** | 18 | <sub>Malta</sub> |
+| 613 | [Bennet Vella](https://github.com/BenVella) <sub>&#64;BenVella</sub> | **1** | 18 | <sub>Malta</sub> |
+| 614 | [Edward Portelli](https://github.com/eportelli) <sub>&#64;eportelli</sub> | **1** | 17 | <sub>Malta</sub> |
+| 615 | [Edinson Acevedo](https://github.com/edacevedo) <sub>&#64;edacevedo</sub> | **1** | 15 | <sub>Malta</sub> |
+| 616 | [Nibin Babu](https://github.com/nibinbabu696) <sub>&#64;nibinbabu696</sub> | **1** | 15 | <sub>Malta</sub> |
+| 617 | [Luke D&#39;Amato](https://github.com/lukedamato20) <sub>&#64;lukedamato20</sub> | **1** | 14 | <sub>Malta</sub> |
+| 618 | [Ismaïl MOURTADA](https://github.com/mourtisma) <sub>&#64;mourtisma</sub> | **1** | 14 | <sub>Malta</sub> |
+| 619 | [Robbie](https://github.com/RobbieVibart) <sub>&#64;RobbieVibart</sub> | **1** | 14 | <sub>Malta</sub> |
+| 620 | [Robert Circota](https://github.com/waterpepene) <sub>&#64;waterpepene</sub> | **1** | 14 | <sub>Malta</sub> |
+| 621 | [Marlon A. Peron Generoso](https://github.com/marlonbsi) <sub>&#64;marlonbsi</sub> | **1** | 11 | <sub>Malta</sub> |
+| 622 | [Pietro L. Carotenuto](https://github.com/pietrolc) <sub>&#64;pietrolc</sub> | **1** | 11 | <sub>Naxxar, Malta</sub> |
+| 623 | [Muhammad Farhan Akram](https://github.com/FarhanMehran) <sub>&#64;FarhanMehran</sub> | **1** | 10 | <sub>Mosta, Malta</sub> |
+| 624 | [Zachary DeMarco](https://github.com/Totalgeek9224) <sub>&#64;Totalgeek9224</sub> | **1** | 10 | <sub>Malta</sub> |
+| 625 | [José](https://github.com/kra0s22) <sub>&#64;kra0s22</sub> | **1** | 9 | <sub>Malta</sub> |
+| 626 | [Mario](https://github.com/mariogalea) <sub>&#64;mariogalea</sub> | **1** | 9 | <sub>Malta</sub> |
+| 627 | [Doc Danou Bot](https://github.com/DocDanouBot) <sub>&#64;DocDanouBot</sub> | **1** | 8 | <sub>Malta</sub> |
+| 628 | [Edgars Snepsts](https://github.com/edgars21) <sub>&#64;edgars21</sub> | **1** | 8 | <sub>Malta</sub> |
+| 629 | [Nicholas Cutajar](https://github.com/nichcuta) <sub>&#64;nichcuta</sub> | **1** | 8 | <sub>Malta</sub> |
+| 630 | [Darren Grixti](https://github.com/dgrixti) <sub>&#64;dgrixti</sub> | **1** | 7 | <sub>Malta</sub> |
+| 631 | [Kristian Cardona](https://github.com/kcardona86) <sub>&#64;kcardona86</sub> | **1** | 7 | <sub>Malta</sub> |
+| 632 | [Maristela](https://github.com/Maristela-de-Jesus) <sub>&#64;Maristela-de-Jesus</sub> | **1** | 7 | <sub>Malta</sub> |
+| 633 | [Victoria Antonova](https://github.com/VictoriaGershova) <sub>&#64;VictoriaGershova</sub> | **1** | 7 | <sub>Malta</sub> |
+| 634 | [Robert Ellul](https://github.com/Bobbie7281) <sub>&#64;Bobbie7281</sub> | **1** | 6 | <sub>Malta</sub> |
+| 635 | [Matthew Catania](https://github.com/cataniamatt) <sub>&#64;cataniamatt</sub> | **1** | 6 | <sub>Malta</sub> |
+| 636 | [IntelliSense](https://github.com/IntelliSenseIoT) <sub>&#64;IntelliSenseIoT</sub> | **1** | 6 | <sub>Malta</sub> |
+| 637 | [TerenZ Agius](https://github.com/KingWolf71) <sub>&#64;KingWolf71</sub> | **1** | 6 | <sub>Malta</sub> |
+| 638 | [Daniela Montoya](https://github.com/mamiela) <sub>&#64;mamiela</sub> | **1** | 6 | <sub>Malta</sub> |
+| 639 | [zakborg](https://github.com/zakborg) <sub>&#64;zakborg</sub> | **1** | 6 | <sub>Malta</sub> |
+| 640 | [Jake](https://github.com/JakeButcher) <sub>&#64;JakeButcher</sub> | **1** | 5 | <sub>Mosta, Malta</sub> |
+| 641 | [Joe Hatch](https://github.com/statsjoe) <sub>&#64;statsjoe</sub> | **1** | 5 | <sub>Malta</sub> |
+| 642 | [Stephen Demanuele](https://github.com/StephenDemanuele) <sub>&#64;StephenDemanuele</sub> | **1** | 5 | <sub>Malta</sub> |
+| 643 | [zyk11](https://github.com/zyk11) <sub>&#64;zyk11</sub> | **1** | 5 | <sub>Malta</sub> |
+| 644 | [Adrian Mizzi](https://github.com/adrianmizzi) <sub>&#64;adrianmizzi</sub> | **1** | 4 | <sub>Malta</sub> |
+| 645 | [Avalon Studios](https://github.com/avalonstudios) <sub>&#64;avalonstudios</sub> | **1** | 4 | <sub>Malta</sub> |
+| 646 | [Jonathan Bernard Pace](https://github.com/jpace-cloud) <sub>&#64;jpace-cloud</sub> | **1** | 4 | <sub>Malta</sub> |
+| 647 | [Kenneth Ford](https://github.com/KJFORDJR) <sub>&#64;KJFORDJR</sub> | **1** | 4 | <sub>Balzan Malta</sub> |
+| 648 | [Luca Bruno](https://github.com/luca-bruno) <sub>&#64;luca-bruno</sub> | **1** | 4 | <sub>San Ġiljan, Malta</sub> |
+| 649 | [luca-giardina](https://github.com/luca-giardina) <sub>&#64;luca-giardina</sub> | **1** | 4 | <sub>Malta</sub> |
+| 650 | [Mark Spiteri](https://github.com/markspit93) <sub>&#64;markspit93</sub> | **1** | 4 | <sub>Malta</sub> |
+| 651 | [Peatio](https://github.com/peatioproject) <sub>&#64;peatioproject</sub> | **1** | 4 | <sub>Malta</sub> |
+| 652 | [Aldo](https://github.com/aldogiovani) <sub>&#64;aldogiovani</sub> | **1** | 3 | <sub>Malta</sub> |
+| 653 | [Sebastian Hammer](https://github.com/birb97) <sub>&#64;birb97</sub> | **1** | 3 | <sub>Malta</sub> |
+| 654 | [Cyberillo](https://github.com/cyberillo) <sub>&#64;cyberillo</sub> | **1** | 3 | <sub>Malta</sub> |
+| 655 | [Emanuele Milazzo](https://github.com/EmanueleMilazzo) <sub>&#64;EmanueleMilazzo</sub> | **1** | 3 | <sub>Malta</sub> |
+| 656 | [KIra](https://github.com/kiraxbt) <sub>&#64;kiraxbt</sub> | **1** | 3 | <sub>Malta</sub> |
+| 657 | [Matthew Spiteri](https://github.com/MattSpiteri) <sub>&#64;MattSpiteri</sub> | **1** | 3 | <sub>Malta</sub> |
+| 658 | [Eliza](https://github.com/shaia83) <sub>&#64;shaia83</sub> | **1** | 3 | <sub>Malta</sub> |
+| 659 | [Dreamsies](https://github.com/Dreams005) <sub>&#64;Dreams005</sub> | **1** | 2 | <sub>Malta</sub> |
+| 660 | [DTSOCIALIZE](https://github.com/DTSOCIALIZE) <sub>&#64;DTSOCIALIZE</sub> | **1** | 2 | <sub>MALTA</sub> |
+| 661 | [Matthew Theuma](https://github.com/mtheuma-cmd) <sub>&#64;mtheuma-cmd</sub> | **1** | 2 | <sub>Malta</sub> |
+| 662 | [Matteo Grixti](https://github.com/thatmaltesedev) <sub>&#64;thatmaltesedev</sub> | **1** | 2 | <sub>Malta</sub> |
+| 663 | [Daniel](https://github.com/danielkozik) <sub>&#64;danielkozik</sub> | **1** | 1 | <sub>Malta</sub> |
+| 664 | [Andrew Borg](https://github.com/Drew2956) <sub>&#64;Drew2956</sub> | **1** | 1 | <sub>Southampton / Malta</sub> |
+| 665 | [FlippingBook Limited](https://github.com/flippingbook) <sub>&#64;flippingbook</sub> | **1** | 1 | <sub>Malta</sub> |
+| 666 | [Luiz Eduardo do Prado](https://github.com/luizdoprado) <sub>&#64;luizdoprado</sub> | **1** | 1 | <sub>Malta</sub> |
+| 667 | [Mark Anthony Cassar](https://github.com/macassar) <sub>&#64;macassar</sub> | **1** | 1 | <sub>Malta</sub> |
+| 668 | [Group M](https://github.com/mita-group-nit) <sub>&#64;mita-group-nit</sub> | **1** | 1 | <sub>Malta</sub> |
+| 669 | [50 kilo goth](https://github.com/ratstarr) <sub>&#64;ratstarr</sub> | **1** | 1 | <sub>Malta</sub> |
+| 670 | [Christian Bastidas](https://github.com/cbastidas) <sub>&#64;cbastidas</sub> | **0** | 67 | <sub>Malta</sub> |
+| 671 | [rtpoz](https://github.com/rtpoz) <sub>&#64;rtpoz</sub> | **0** | 65 | <sub>Malta</sub> |
+| 672 | [Vincent G Rusdell](https://github.com/vinz2112) <sub>&#64;vinz2112</sub> | **0** | 44 | <sub>Malta</sub> |
+| 673 | [Neil Mallia](https://github.com/siko001) <sub>&#64;siko001</sub> | **0** | 40 | <sub>Malta</sub> |
+| 674 | [Damain Peter Ramsajan](https://github.com/DamainRamsajan) <sub>&#64;DamainRamsajan</sub> | **0** | 38 | <sub>Malta</sub> |
+| 675 | [Alessandro](https://github.com/alexsxx) <sub>&#64;alexsxx</sub> | **0** | 30 | <sub>Malta</sub> |
+| 676 | [pablodacampo](https://github.com/pablodacampo) <sub>&#64;pablodacampo</sub> | **0** | 28 | <sub>Malta</sub> |
+| 677 | [Abdul Wahab](https://github.com/awwm) <sub>&#64;awwm</sub> | **0** | 26 | <sub>Malta</sub> |
+| 678 | [Muhammad Mujtaba](https://github.com/iammujtaba44) <sub>&#64;iammujtaba44</sub> | **0** | 26 | <sub>Malta</sub> |
+| 679 | [Filomeno Alves Pires dos Santos](https://github.com/fasantos) <sub>&#64;fasantos</sub> | **0** | 22 | <sub>Gzira, Malta</sub> |
+| 680 | [Dan](https://github.com/dan-schwerner) <sub>&#64;dan-schwerner</sub> | **0** | 20 | <sub>Malta</sub> |
+| 681 | [Modith Hadya](https://github.com/PHNX-MOD) <sub>&#64;PHNX-MOD</sub> | **0** | 20 | <sub>Malta</sub> |
+| 682 | [Ramazan Emre ICOZ](https://github.com/emreicoz07) <sub>&#64;emreicoz07</sub> | **0** | 19 | <sub>Malta</sub> |
+| 683 | [Valentine Ozoigboanugo](https://github.com/Valenteeno) <sub>&#64;Valenteeno</sub> | **0** | 19 | <sub>Sliema, Malta</sub> |
+| 684 | [Abdirizak Hassan Osman](https://github.com/ZamirLucky) <sub>&#64;ZamirLucky</sub> | **0** | 19 | <sub>Malta</sub> |
+| 685 | [Freddy Rivera](https://github.com/gotenlica) <sub>&#64;gotenlica</sub> | **0** | 18 | <sub>Malta</sub> |
+| 686 | [Luca Dalli](https://github.com/lucadalli) <sub>&#64;lucadalli</sub> | **0** | 18 | <sub>Malta</sub> |
+| 687 | [Andrea Rizzo](https://github.com/andrearizzomt) <sub>&#64;andrearizzomt</sub> | **0** | 15 | <sub>Malta</sub> |
+| 688 | [Dejan Camiller](https://github.com/dejanMT) <sub>&#64;dejanMT</sub> | **0** | 15 | <sub>Malta</sub> |
+| 689 | [Dan Graetzer](https://github.com/newtonlorenz) <sub>&#64;newtonlorenz</sub> | **0** | 15 | <sub>Malta</sub> |
+| 690 | [Mark Aron Szulyovszky](https://github.com/almostintuitive) <sub>&#64;almostintuitive</sub> | **0** | 14 | <sub>Sliema, Malta</sub> |
+| 691 | [Ledger](https://github.com/cfilipemt) <sub>&#64;cfilipemt</sub> | **0** | 14 | <sub>Malta</sub> |
+| 692 | [Kevin Attard](https://github.com/malkiev) <sub>&#64;malkiev</sub> | **0** | 14 | <sub>Malta</sub> |
+| 693 | [Shawn Ritchie](https://github.com/shawnritchie) <sub>&#64;shawnritchie</sub> | **0** | 14 | <sub>Malta</sub> |
+| 694 | [Zaxlck](https://github.com/zackdebono11-ux) <sub>&#64;zackdebono11-ux</sub> | **0** | 14 | <sub>Malta</sub> |
+| 695 | [Daniel Briffa](https://github.com/danielbriffa) <sub>&#64;danielbriffa</sub> | **0** | 13 | <sub>Malta</sub> |
+| 696 | [Carmine Migliore](https://github.com/enimracXXVI) <sub>&#64;enimracXXVI</sub> | **0** | 13 | <sub>Malta</sub> |
+| 697 | [Gilbert](https://github.com/gilluscode) <sub>&#64;gilluscode</sub> | **0** | 13 | <sub>Malta, Europe</sub> |
+| 698 | [Nadeeshika Gimhani](https://github.com/nadeeshikagimhani) <sub>&#64;nadeeshikagimhani</sub> | **0** | 13 | <sub>Malta</sub> |
+| 699 | [Ivan Protsyk](https://github.com/F1sher1998) <sub>&#64;F1sher1998</sub> | **0** | 12 | <sub>St. Julians, Malta</sub> |
+| 700 | [Vikas Dsalve](https://github.com/vikasdsalve) <sub>&#64;vikasdsalve</sub> | **0** | 12 | <sub>Malta</sub> |
+| 701 | [Dean Bartolo](https://github.com/deanbart) <sub>&#64;deanbart</sub> | **0** | 11 | <sub>Malta</sub> |
+| 702 | [Mantas Valantinavičius](https://github.com/mantas123456) <sub>&#64;mantas123456</sub> | **0** | 11 | <sub>Malta</sub> |
+| 703 | [cintya huaire](https://github.com/blanedi) <sub>&#64;blanedi</sub> | **0** | 10 | <sub>Valletta, Malta</sub> |
+| 704 | [Edward Sciberras](https://github.com/edward-sciberras) <sub>&#64;edward-sciberras</sub> | **0** | 10 | <sub>Malta</sub> |
+| 705 | [Stefan Badenhorst](https://github.com/maudrid) <sub>&#64;maudrid</sub> | **0** | 10 | <sub>Malta</sub> |
+| 706 | [eevg28](https://github.com/eevg28) <sub>&#64;eevg28</sub> | **0** | 9 | <sub>Gozo, Malta</sub> |
+| 707 | [Jeysson Stevens](https://github.com/JeyssonRamirez) <sub>&#64;JeyssonRamirez</sub> | **0** | 9 | <sub>Malta</sub> |
+| 708 | [Jhonattan Solarte Martinez](https://github.com/josoma03) <sub>&#64;josoma03</sub> | **0** | 9 | <sub>Malta</sub> |
+| 709 | [macropay-solutions](https://github.com/macropay-solutions) <sub>&#64;macropay-solutions</sub> | **0** | 9 | <sub>Malta</sub> |
+| 710 | [Matthew Mifsud](https://github.com/mifsudmatthew) <sub>&#64;mifsudmatthew</sub> | **0** | 9 | <sub>Malta</sub> |
+| 711 | [Hub](https://github.com/NN77) <sub>&#64;NN77</sub> | **0** | 9 | <sub>Malta</sub> |
+| 712 | [Arbitrage Analysis Beyond Commodity](https://github.com/AABC-foundation) <sub>&#64;AABC-foundation</sub> | **0** | 7 | <sub>Malta</sub> |
+| 713 | [Charlone](https://github.com/Charlone) <sub>&#64;Charlone</sub> | **0** | 7 | <sub>Malta</sub> |
+| 714 | [David Fashakin](https://github.com/DdyFash) <sub>&#64;DdyFash</sub> | **0** | 7 | <sub>Malta</sub> |
+| 715 | [Gerry](https://github.com/Gerry-Malta) <sub>&#64;Gerry-Malta</sub> | **0** | 7 | <sub>Malta</sub> |
+| 716 | [Matthew Camilleri Mifsud](https://github.com/IntAsMi) <sub>&#64;IntAsMi</sub> | **0** | 7 | <sub>Malta</sub> |
+| 717 | [Keith Vella](https://github.com/vellak) <sub>&#64;vellak</sub> | **0** | 7 | <sub>Malta</sub> |
+| 718 | [William Muñoz](https://github.com/william62185) <sub>&#64;william62185</sub> | **0** | 7 | <sub>Malta</sub> |
+| 719 | [Axel Tabone](https://github.com/AxelTBone) <sub>&#64;AxelTBone</sub> | **0** | 6 | <sub>Malta</sub> |
+| 720 | [Bjorn Micallef](https://github.com/bjornmicallef) <sub>&#64;bjornmicallef</sub> | **0** | 6 | <sub>Malta</sub> |
+| 721 | [edvella](https://github.com/edvella) <sub>&#64;edvella</sub> | **0** | 6 | <sub>Malta</sub> |
+| 722 | [gigadeleo](https://github.com/gigadeleo) <sub>&#64;gigadeleo</sub> | **0** | 6 | <sub>Malta</sub> |
+| 723 | [SourceLeak](https://github.com/gitsourceleak) <sub>&#64;gitsourceleak</sub> | **0** | 6 | <sub>Malta</sub> |
+| 724 | [Kenneth Forseth Camilleri](https://github.com/kennethfcamilleri) <sub>&#64;kennethfcamilleri</sub> | **0** | 6 | <sub>Malta</sub> |
+| 725 | [Minerva IS](https://github.com/Minerva-MT) <sub>&#64;Minerva-MT</sub> | **0** | 6 | <sub>Malta</sub> |
+| 726 | [Neil Sciberras](https://github.com/neil-sciberras) <sub>&#64;neil-sciberras</sub> | **0** | 6 | <sub>Malta</sub> |
+| 727 | [Milos](https://github.com/stevanovic78milos) <sub>&#64;stevanovic78milos</sub> | **0** | 6 | <sub>Malta</sub> |
+| 728 | [Bitan Bhattachirjee](https://github.com/techbitan) <sub>&#64;techbitan</sub> | **0** | 6 | <sub>Malta</sub> |
+| 729 | [Oguzhan](https://github.com/0zzyM) <sub>&#64;0zzyM</sub> | **0** | 5 | <sub>Malta</sub> |
+| 730 | [Ilario Cutajar](https://github.com/Aspeccttt) <sub>&#64;Aspeccttt</sub> | **0** | 5 | <sub>Malta</sub> |
+| 731 | [cassar1](https://github.com/cassar1) <sub>&#64;cassar1</sub> | **0** | 5 | <sub>Malta</sub> |
+| 732 | [Daniel Lizarazo](https://github.com/daniellizarazoo) <sub>&#64;daniellizarazoo</sub> | **0** | 5 | <sub>Malta</sub> |
+| 733 | [Jaiel24](https://github.com/jaiel24) <sub>&#64;jaiel24</sub> | **0** | 5 | <sub>Malta</sub> |
+| 734 | [Annie Linnér](https://github.com/linner-a) <sub>&#64;linner-a</sub> | **0** | 5 | <sub>St Julians, Malta</sub> |
+| 735 | [Matthew Pulis](https://github.com/matpulis) <sub>&#64;matpulis</sub> | **0** | 5 | <sub>Malta</sub> |
+| 736 | [Matthew Camilleri](https://github.com/mattcam98) <sub>&#64;mattcam98</sub> | **0** | 5 | <sub>Malta</sub> |
+| 737 | [Matias Rios](https://github.com/StoneBored) <sub>&#64;StoneBored</sub> | **0** | 5 | <sub>Malta</sub> |
+| 738 | [ntautorithy](https://github.com/XairRrR) <sub>&#64;XairRrR</sub> | **0** | 5 | <sub>Malta</sub> |
+| 739 | [Dennis K. Aleksandrov](https://github.com/Drop-N-Code05) <sub>&#64;Drop-N-Code05</sub> | **0** | 4 | <sub>Zejtun, Malta</sub> |
+| 740 | [Ethan Portelli](https://github.com/EP-MT) <sub>&#64;EP-MT</sub> | **0** | 4 | <sub>Malta</sub> |
+| 741 | [Francesco Passanti](https://github.com/FrancescoPassanti) <sub>&#64;FrancescoPassanti</sub> | **0** | 4 | <sub>Gzira, Malta</sub> |
+| 742 | [Laurynas Ba](https://github.com/lau-prog) <sub>&#64;lau-prog</sub> | **0** | 4 | <sub>Malta</sub> |
+| 743 | [Luca Veiga Regianini](https://github.com/lucaregianini) <sub>&#64;lucaregianini</sub> | **0** | 4 | <sub>Sliema, Malta</sub> |
+| 744 | [Mike Broughton](https://github.com/MikePVBroughton) <sub>&#64;MikePVBroughton</sub> | **0** | 4 | <sub>Malta</sub> |
+| 745 | [Trevor Grech](https://github.com/PhantomBlackOP) <sub>&#64;PhantomBlackOP</sub> | **0** | 4 | <sub>Malta</sub> |
+| 746 | [Katie](https://github.com/TurnipKid) <sub>&#64;TurnipKid</sub> | **0** | 4 | <sub>Malta</sub> |
+| 747 | [Christian Attard](https://github.com/attac-t) <sub>&#64;attac-t</sub> | **0** | 3 | <sub>Malta</sub> |
+| 748 | [EmetBG](https://github.com/emetbgnodes) <sub>&#64;emetbgnodes</sub> | **0** | 3 | <sub>malta</sub> |
+| 749 | [exaclicks](https://github.com/exaclicks) <sub>&#64;exaclicks</sub> | **0** | 3 | <sub>Malta</sub> |
+| 750 | [François Buhagiar](https://github.com/il-frans) <sub>&#64;il-frans</sub> | **0** | 3 | <sub>Malta</sub> |
+
+</details>
+
+<details>
+<summary><b>Ranks 751–780</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 751 | [Moeswift](https://github.com/moseschimere) <sub>&#64;moseschimere</sub> | **0** | 3 | <sub>malta</sub> |
+| 752 | [pvlaskovski](https://github.com/pvlaskovski) <sub>&#64;pvlaskovski</sub> | **0** | 3 | <sub>Malta</sub> |
+| 753 | [Daniel](https://github.com/danielopisani) <sub>&#64;danielopisani</sub> | **0** | 2 | <sub>Malta</sub> |
+| 754 | [Fabio Zammit](https://github.com/Fabzamm) <sub>&#64;Fabzamm</sub> | **0** | 2 | <sub>Malta</sub> |
+| 755 | [GabsReDeal](https://github.com/GabsReDeal) <sub>&#64;GabsReDeal</sub> | **0** | 2 | <sub>Malta</sub> |
+| 756 | [Hilfran](https://github.com/hilfran-marquez) <sub>&#64;hilfran-marquez</sub> | **0** | 2 | <sub>Malta</sub> |
+| 757 | [Jeremiah](https://github.com/JJblaze88) <sub>&#64;JJblaze88</sub> | **0** | 2 | <sub>Malta</sub> |
+| 758 | [Hans Wolf](https://github.com/KikruWolf) <sub>&#64;KikruWolf</sub> | **0** | 2 | <sub>Malta</sub> |
+| 759 | [kpullu](https://github.com/kpullu) <sub>&#64;kpullu</sub> | **0** | 2 | <sub>Malta</sub> |
+| 760 | [Maximus](https://github.com/maximusrossi) <sub>&#64;maximusrossi</sub> | **0** | 2 | <sub>Malta, Europe</sub> |
+| 761 | [natalia](https://github.com/natalia-deriv) <sub>&#64;natalia-deriv</sub> | **0** | 2 | <sub>Malta</sub> |
+| 762 | [Shawn Xuereb](https://github.com/xon88) <sub>&#64;xon88</sub> | **0** | 2 | <sub>Malta</sub> |
+| 763 | [Elias](https://github.com/1cyyyyy) <sub>&#64;1cyyyyy</sub> | **0** | 1 | <sub>Malta</sub> |
+| 764 | [BAC](https://github.com/BAC2019) <sub>&#64;BAC2019</sub> | **0** | 1 | <sub>Palazzo Pietro Stiges,103 Strai…</sub> |
+| 765 | [Bernard Montebello](https://github.com/bernardmontebello) <sub>&#64;bernardmontebello</sub> | **0** | 1 | <sub>Malta</sub> |
+| 766 | [HiveMentality](https://github.com/hmentality0) <sub>&#64;hmentality0</sub> | **0** | 1 | <sub>malta</sub> |
+| 767 | [Irish Oligarch](https://github.com/IrishOligarch) <sub>&#64;IrishOligarch</sub> | **0** | 1 | <sub>Malta</sub> |
+| 768 | [Jaeho Min](https://github.com/jaeho-min) <sub>&#64;jaeho-min</sub> | **0** | 1 | <sub>Gozo, Malta</sub> |
+| 769 | [JeanPaul Attard](https://github.com/jeanpaulattard) <sub>&#64;jeanpaulattard</sub> | **0** | 1 | <sub>Malta</sub> |
+| 770 | [kichi-chan](https://github.com/kichi-chan) <sub>&#64;kichi-chan</sub> | **0** | 1 | <sub>Malta</sub> |
+| 771 | [Maniac Chef](https://github.com/manyakchef) <sub>&#64;manyakchef</sub> | **0** | 1 | <sub>malta</sub> |
+| 772 | [Marc Antoine Saintourens](https://github.com/Mast4as) <sub>&#64;Mast4as</sub> | **0** | 1 | <sub>Malta</sub> |
+| 773 | [Jordan Mifsud](https://github.com/mifsudjordan) <sub>&#64;mifsudjordan</sub> | **0** | 1 | <sub>Malta</sub> |
+| 774 | [Nouxii](https://github.com/Nouxii) <sub>&#64;Nouxii</sub> | **0** | 1 | <sub>Malta</sub> |
+| 775 | [ORDINARY COIN](https://github.com/ordycoinbot) <sub>&#64;ordycoinbot</sub> | **0** | 1 | <sub>MALTA</sub> |
+| 776 | [OYOFI Finance](https://github.com/oyofifinance) <sub>&#64;oyofifinance</sub> | **0** | 1 | <sub>Malta</sub> |
+| 777 | [Radoslaw Marian Miskiewicz](https://github.com/Radek1910) <sub>&#64;Radek1910</sub> | **0** | 1 | <sub>Malta</sub> |
+| 778 | [Tiaan Steyn](https://github.com/tiaan-tog) <sub>&#64;tiaan-tog</sub> | **0** | 1 | <sub>Malta</sub> |
+| 779 | [GaleaAutomation](https://github.com/UncleVortan) <sub>&#64;UncleVortan</sub> | **0** | 1 | <sub>Malta</sub> |
+| 780 | [Wild Web Wizard](https://github.com/WildWebWizard) <sub>&#64;WildWebWizard</sub> | **0** | 1 | <sub>Malta</sub> |
+
+</details>
+
+## 📍 By city
+
+<details>
+<summary><b>Top 7 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Sliema | 11 | ████████ | #17 <a href="https://github.com/dalerank">&#64;dalerank</a> |
+| Valletta | 9 | ██████▌ | #118 <a href="https://github.com/tailorvj">&#64;tailorvj</a> |
+| Msida | 5 | ███▋ | #31 <a href="https://github.com/osuobiem">&#64;osuobiem</a> |
+| Naxxar | 5 | ███▋ | #174 <a href="https://github.com/ranareehanaslam">&#64;ranareehanaslam</a> |
+| Gozo | 4 | ██▉ | #153 <a href="https://github.com/matthewnessworthy">&#64;matthewnessworthy</a> |
+| St. Julians | 3 | ██▏ | #5 <a href="https://github.com/ethernity-cloud">&#64;ethernity-cloud</a> |
+| Gzira | 3 | ██▏ | #25 <a href="https://github.com/amidos2006">&#64;amidos2006</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -5495,7 +1469,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./mali.md">← 🇲🇱 Mali</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./marshall-islands.md">🇲🇭 Marshall Islands →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

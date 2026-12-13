@@ -4,39 +4,40 @@
 
 # 🇮🇲 Isle of Man
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/isle-of-man.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/isle-of-man.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟡 362</sub></a> | <a href="./contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟡 95</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/IM.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;29k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IM.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/braydie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/braydie/HowToBeAProgrammer"><b>braydie/HowToBeAProgrammer</b></a><br><sub>A guide on how to be a Programmer - originally published by Robert L Read</sub></td>
 <td align="right"><b>16,330</b></td>
 <td align="right">1,349</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/jackmoore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackmoore/autosize"><b>jackmoore/autosize</b></a> <sub>archived</sub><br><sub>Autosize is a small, stand-alone script to automatically adjust textarea height to fit text.</sub></td>
 <td align="right"><b>5,076</b></td>
 <td align="right">689</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/jackmoore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackmoore/colorbox"><b>jackmoore/colorbox</b></a> <sub>archived</sub><br><sub>A light-weight, customizable lightbox plugin for jQuery</sub></td>
 <td align="right"><b>4,714</b></td>
 <td align="right">1,105</td>
@@ -724,6 +725,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by JavaScript (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 19 | ████████ | 12k | #2 <a href="https://github.com/jackmoore/autosize">jackmoore/autosize</a> |
+| No language detected | 13 | █████▌ | 16k | #1 <a href="https://github.com/braydie/HowToBeAProgrammer">braydie/HowToBeAProgrammer</a> |
+| TypeScript | 10 | ████▎ | 324 | #7 <a href="https://github.com/thomas-coldwell/expo-image-editor">thomas-coldwell/expo-image-editor</a> |
+| Python | 10 | ████▎ | 180 | #10 <a href="https://github.com/aquacash5/magic-wormhole-exe">aquacash5/magic-wormhole-exe</a> |
+| C# | 10 | ████▎ | 46 | #28 <a href="https://github.com/braydie/Scientist.NET">braydie/Scientist.NET</a> |
+| C | 5 | ██▏ | 163 | #13 <a href="https://github.com/agniv-the-marker/haskell-os">agniv-the-marker/haskell-os</a> |
+| CSS | 5 | ██▏ | 88 | #12 <a href="https://github.com/braydie/PragProgTips">braydie/PragProgTips</a> |
+| PHP | 5 | ██▏ | 10 | #46 <a href="https://github.com/NiallMKelly/URL-Shortener-Laravel4">NiallMKelly/URL-Shortener-Laravel4</a> |
+| Objective-C | 4 | █▋ | 68 | #17 <a href="https://github.com/PerpetualBeta/RainbowApple">PerpetualBeta/RainbowApple</a> |
+| Java | 4 | █▋ | 28 | #22 <a href="https://github.com/BambooOrg/CustomDiscs-SVC">BambooOrg/CustomDiscs-SVC</a> |
+| C++ | 3 | █▎ | 5 | #62 <a href="https://github.com/drapermovies/JEPD-GameEngine-Archived-edition-">drapermovies/JEPD-GameEngine-Archived-e…</a> |
+| Shell | 2 | ▉ | 83 | #11 <a href="https://github.com/CubLinux/one">CubLinux/one</a> |
+| Dart | 2 | ▉ | 3 | #64 <a href="https://github.com/jamesharrison2005/AllergenDetectionApp">jamesharrison2005/AllergenDetectionApp</a> |
+| Batchfile | 1 | ▍ | 219 | #6 <a href="https://github.com/lproven/usb-dos">lproven/usb-dos</a> |
+| Go | 1 | ▍ | 106 | #8 <a href="https://github.com/iDigitalFlame/XMT">iDigitalFlame/XMT</a> |
+| F# | 1 | ▍ | 12 | #27 <a href="https://github.com/AndrewIOM/bristlecone">AndrewIOM/bristlecone</a> |
+| HTML | 1 | ▍ | 5 | #39 <a href="https://github.com/umicom-foundation/Bits2Banking">umicom-foundation/Bits2Banking</a> |
+| AutoHotkey | 1 | ▍ | 2 | #60 <a href="https://github.com/braydie/AutoHotkeyScripts">braydie/AutoHotkeyScripts</a> |
+| Jupyter Notebook | 1 | ▍ | 1 | #98 <a href="https://github.com/Ifeanyi-omeck/TextVision">Ifeanyi-omeck/TextVision</a> |
+| Ruby | 1 | ▍ | 1 | #93 <a href="https://github.com/E-H-M/github-slideshow">E-H-M/github-slideshow</a> |
+| Rust | 1 | ▍ | 1 | #89 <a href="https://github.com/cleverunicornz/apalis-libsql">cleverunicornz/apalis-libsql</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +768,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./ireland.md">← 🇮🇪 Ireland</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./israel.md">🇮🇱 Israel →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

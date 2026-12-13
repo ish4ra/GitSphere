@@ -4,41 +4,42 @@
 
 # 🇻🇦 Vatican City
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/vatican-city.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/vatican-city.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 58</sub> | <a href="./developers/vatican-city.md">👥<br><sub>Developers</sub><br><sub>🟢 100</sub></a> | <a href="./contributors/vatican-city.md">🔥<br><sub>Contributors</sub><br><sub>🟢 42</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **58** | 12 Dec 2026 | <a href="../data/VA.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;344 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VA.json">JSON</a>
 
 > **Not yet re-verified.** 35 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Liturgical-Calendar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI"><b>Liturgical-Calendar/LiturgicalCalendarAPI</b></a><br><sub>A PHP script / API endpoint that will generate the Roman Catholic liturgical calendar for any given year, calculating t…</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">37</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/derails.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/derails/derails"><b>derails/derails</b></a><br><sub>Revolutionary Rails fork by Supreme Leader Kim Jong Rails. PostgreSQL-only, AWS-free, adapters sold separately. Contrib…</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">4</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/xiaoye88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiaoye88/hackintosh-5600X-b450Mortar-max"><b>xiaoye88/hackintosh-5600X-b450Mortar-max</b></a><br><sub>Hackintosh OpenCoreEFI for Ryzen5 5600X&amp;MSI B450Mortar Max</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">5</td>
@@ -432,6 +433,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by No language detected (28 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 28 | ████████ | 44 | #5 <a href="https://github.com/LBreda/costituzione">LBreda/costituzione</a> |
+| Python | 5 | █▍ | 50 | #4 <a href="https://github.com/dmpanel/discord-autoposter">dmpanel/discord-autoposter</a> |
+| PHP | 3 | ▉ | 120 | #1 <a href="https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI">Liturgical-Calendar/LiturgicalCalendarA…</a> |
+| JavaScript | 2 | ▋ | 1 | #23 <a href="https://github.com/tuviella/tuviella-contract">tuviella/tuviella-contract</a> |
+| Shell | 2 | ▋ | 0 | #28 <a href="https://github.com/AAATBSGSHU/backuptar">AAATBSGSHU/backuptar</a> |
+| Solidity | 2 | ▋ | 0 | #37 <a href="https://github.com/faithdotxyz/faith_hook">faithdotxyz/faith&#95;hook</a> |
+| TypeScript | 2 | ▋ | 0 | #25 <a href="https://github.com/NOPR9D/socketio-numberOfOnlineUser-ts">NOPR9D/socketio-numberOfOnlineUser-ts</a> |
+| Ruby | 1 | ▎ | 74 | #2 <a href="https://github.com/derails/derails">derails/derails</a> |
+| Objective-C | 1 | ▎ | 47 | #3 <a href="https://github.com/xiaoye88/hackintosh-5600X-b450Mortar-max">xiaoye88/hackintosh-5600X-b450Mortar-max</a> |
+| Dart | 1 | ▎ | 3 | #10 <a href="https://github.com/Gli-Informatici-Bestemmiatori-Seriali/gibs_generatore_bestemmie">Gli-Informatici-Bestemmiatori-Seriali/g…</a> |
+| Rust | 1 | ▎ | 2 | #12 <a href="https://github.com/Cosmic-Stars-Team/rebound-rs">Cosmic-Stars-Team/rebound-rs</a> |
+| C | 1 | ▎ | 1 | #21 <a href="https://github.com/kubonnt/Basic-Engine">kubonnt/Basic-Engine</a> |
+| Go | 1 | ▎ | 1 | #22 <a href="https://github.com/MVerseZ/cerera">MVerseZ/cerera</a> |
+| TeX | 1 | ▎ | 1 | #15 <a href="https://github.com/B00Mjack/PyVanguard">B00Mjack/PyVanguard</a> |
+| C# | 1 | ▎ | 0 | #26 <a href="https://github.com/Valentia-Studio/GlobalGameJam2026_VS">Valentia-Studio/GlobalGameJam2026&#95;VS</a> |
+| CSS | 1 | ▎ | 0 | #42 <a href="https://github.com/Kreczat/elecardtest">Kreczat/elecardtest</a> |
+| Fortran | 1 | ▎ | 0 | #29 <a href="https://github.com/Bayu-Risanto/Generalized_Gaspari_Cohn_Project">Bayu-Risanto/Generalized&#95;Gaspari&#95;Cohn&#95;P…</a> |
+| HTML | 1 | ▎ | 0 | #33 <a href="https://github.com/chemistat/chemistat.github.io">chemistat/chemistat.github.io</a> |
+| Java | 1 | ▎ | 0 | #24 <a href="https://github.com/OLE-UMC-5th/ole-backend">OLE-UMC-5th/ole-backend</a> |
+| OpenSCAD | 1 | ▎ | 0 | #51 <a href="https://github.com/reijop/openscad">reijop/openscad</a> |
+| Vue | 1 | ▎ | 0 | #57 <a href="https://github.com/vronton/boersenspiel">vronton/boersenspiel</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -445,7 +477,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./vanuatu.md">← 🇻🇺 Vanuatu</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./venezuela.md">🇻🇪 Venezuela →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,40 @@
 
 # 🇨🇺 Cuba
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/cuba.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/cuba.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 554</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 166</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/CU.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CU.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/swl-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swl-x/MystiQ"><b>swl-x/MystiQ</b></a><br><sub>Qt5/C++ FFmpeg Media Converter</sub></td>
 <td align="right"><b>596</b></td>
 <td align="right">82</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/GamerHack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GamerHack/GamerHack.github.io"><b>GamerHack/GamerHack.github.io</b></a><br><sub>PS4 Jailbreak for all exploitable firmwares</sub></td>
 <td align="right"><b>323</b></td>
 <td align="right">253</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/sdleffler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdleffler/tarpit-rs"><b>sdleffler/tarpit-rs</b></a><br><sub>A type-level implementation of Smallfuck in Rust, doubling as a Turing-completeness proof for Rust&#39;s type system.</sub></td>
 <td align="right"><b>254</b></td>
 <td align="right">7</td>
@@ -724,6 +725,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by Python (20 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 20 | ████████ | 728 | #4 <a href="https://github.com/gia-uh/autogoal">gia-uh/autogoal</a> |
+| JavaScript | 12 | ████▊ | 221 | #20 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
+| TypeScript | 11 | ████▍ | 196 | #21 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
+| C# | 9 | ███▋ | 217 | #11 <a href="https://github.com/matcom/programming">matcom/programming</a> |
+| PHP | 6 | ██▍ | 124 | #15 <a href="https://github.com/stdevPavelmc/FAASGS">stdevPavelmc/FAASGS</a> |
+| Java | 6 | ██▍ | 88 | #33 <a href="https://github.com/MiguelAntonioRS/Ecommerce-with-Spring">MiguelAntonioRS/Ecommerce-with-Spring</a> |
+| C++ | 5 | ██ | 756 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
+| Rust | 5 | ██ | 569 | #3 <a href="https://github.com/sdleffler/tarpit-rs">sdleffler/tarpit-rs</a> |
+| No language detected | 5 | ██ | 394 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
+| Shell | 4 | █▋ | 187 | #7 <a href="https://github.com/geobarrod/KDE-Services">geobarrod/KDE-Services</a> |
+| Dart | 3 | █▎ | 48 | #34 <a href="https://github.com/yeikel16/tele_web_app">yeikel16/tele&#95;web&#95;app</a> |
+| C | 3 | █▎ | 47 | #35 <a href="https://github.com/plinkr/Wild9Recomp">plinkr/Wild9Recomp</a> |
+| Kotlin | 2 | ▊ | 51 | #23 <a href="https://github.com/orlandev/compose-image-blurhash">orlandev/compose-image-blurhash</a> |
+| CSS | 2 | ▊ | 24 | #44 <a href="https://github.com/kevsantamaria/mango-dotfiles">kevsantamaria/mango-dotfiles</a> |
+| Astro | 2 | ▊ | 20 | #58 <a href="https://github.com/ThemeMarket/portfolio-demo-1">ThemeMarket/portfolio-demo-1</a> |
+| HTML | 1 | ▍ | 323 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
+| SCSS | 1 | ▍ | 16 | #45 <a href="https://github.com/ricar2ce/yii2-material-theme">ricar2ce/yii2-material-theme</a> |
+| Solidity | 1 | ▍ | 10 | #70 <a href="https://github.com/josem-nex/blockchain101-matcom">josem-nex/blockchain101-matcom</a> |
+| GDScript | 1 | ▍ | 8 | #84 <a href="https://github.com/rogerdv/protoa">rogerdv/protoa</a> |
+| Go | 1 | ▍ | 7 | #100 <a href="https://github.com/yllada/vpn-manager">yllada/vpn-manager</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +767,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./croatia.md">← 🇭🇷 Croatia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./curacao.md">🇨🇼 Curaçao →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

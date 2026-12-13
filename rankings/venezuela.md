@@ -4,39 +4,40 @@
 
 # 🇻🇪 Venezuela
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/venezuela.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/venezuela.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 714</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 79</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/VE.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;29k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Lua &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VE.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/vuesax"><b>lusaxweb/vuesax</b></a><br><sub>New Framework Components for Vue.js 2</sub></td>
 <td align="right"><b>5,562</b></td>
 <td align="right">710</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/lsp-zero.nvim"><b>VonHeikemen/lsp-zero.nvim</b></a><br><sub>A starting point to setup some lsp related features in neovim.</sub></td>
 <td align="right"><b>3,957</b></td>
 <td align="right">88</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/samuelmarina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samuelmarina/is-even"><b>samuelmarina/is-even</b></a><br><sub>Is a number even?</sub></td>
 <td align="right"><b>2,242</b></td>
 <td align="right">209</td>
@@ -724,6 +725,41 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>25 languages</b> — led by Lua (13 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Lua | 13 | ████████ | 5.5k | #2 <a href="https://github.com/VonHeikemen/lsp-zero.nvim">VonHeikemen/lsp-zero.nvim</a> |
+| Python | 10 | ██████▏ | 1.2k | #28 <a href="https://github.com/gforcada/flake8-isort">gforcada/flake8-isort</a> |
+| No language detected | 9 | █████▌ | 4.6k | #3 <a href="https://github.com/samuelmarina/is-even">samuelmarina/is-even</a> |
+| C++ | 9 | █████▌ | 901 | #25 <a href="https://github.com/NodeppOfficial/nodepp">NodeppOfficial/nodepp</a> |
+| TypeScript | 8 | ████▉ | 1.5k | #6 <a href="https://github.com/marsidev/react-turnstile">marsidev/react-turnstile</a> |
+| JavaScript | 8 | ████▉ | 976 | #19 <a href="https://github.com/hgouveia/node-downloader-helper">hgouveia/node-downloader-helper</a> |
+| PHP | 7 | ████▎ | 1.5k | #9 <a href="https://github.com/Th3-822/rapidleech">Th3-822/rapidleech</a> |
+| Shell | 5 | ███▏ | 537 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
+| C | 4 | ██▌ | 1.4k | #7 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
+| CSS | 4 | ██▌ | 874 | #12 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
+| Java | 4 | ██▌ | 371 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
+| Vue | 3 | █▉ | 7.7k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
+| Nix | 2 | █▎ | 164 | #36 <a href="https://github.com/andersonjoseph/jailed-agents">andersonjoseph/jailed-agents</a> |
+| Rust | 2 | █▎ | 115 | #63 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
+| HTML | 2 | █▎ | 86 | #77 <a href="https://github.com/jsantanders/modular-monolith-nestjs">jsantanders/modular-monolith-nestjs</a> |
+| Kotlin | 1 | ▋ | 653 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
+| Swift | 1 | ▋ | 302 | #15 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
+| Pascal | 1 | ▋ | 119 | #44 <a href="https://github.com/Nenirey/AWGG">Nenirey/AWGG</a> |
+| Go | 1 | ▋ | 115 | #46 <a href="https://github.com/phanorcoll/muxie">phanorcoll/muxie</a> |
+| Ruby | 1 | ▋ | 73 | #69 <a href="https://github.com/mois3x/sweet-alert-rails-confirm">mois3x/sweet-alert-rails-confirm</a> |
+| Nasal | 1 | ▋ | 63 | #73 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
+| Jupyter Notebook | 1 | ▋ | 38 | #82 <a href="https://github.com/EdinsonRequena/computer-sicence-topics">EdinsonRequena/computer-sicence-topics</a> |
+| Dockerfile | 1 | ▋ | 31 | #87 <a href="https://github.com/sinfallas/opendevin-docker">sinfallas/opendevin-docker</a> |
+| SCSS | 1 | ▋ | 28 | #92 <a href="https://github.com/angel-rey-dev/Cryptocurrency-landing-page">angel-rey-dev/Cryptocurrency-landing-pa…</a> |
+| Dart | 1 | ▋ | 23 | #100 <a href="https://github.com/josealvaradoo/flutter-todolist">josealvaradoo/flutter-todolist</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇧🇷 <a href="./brazil.md">Brazil</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./vatican-city.md">← 🇻🇦 Vatican City</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./vietnam.md">🇻🇳 Vietnam →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,40 @@
 
 # 🇧🇧 Barbados
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../barbados.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/barbados.md">Top Contributors</a></sub>
+| <a href="../barbados.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 367</sub> | <a href="../contributors/barbados.md">🔥<br><sub>Contributors</sub><br><sub>🟡 96</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **367** | 06 Dec 2026 | <a href="../../data/developers/BB.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>367</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BB.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley</sub></td>
 <td align="right"><b>543</b></td>
 <td align="right">475</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/kaku2015"><img src="https://avatars.githubusercontent.com/u/12185465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaku2015"><b>FishingNet</b></a><br><sub>&#64;kaku2015</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">34</td>
 <td><sub>Barbados</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/iRoachie"><img src="https://avatars.githubusercontent.com/u/5962998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iRoachie"><b>Kyle Roach</b></a><br><sub>&#64;iRoachie</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">40</td>
@@ -721,1877 +722,309 @@
 <td align="right">14</td>
 <td><sub>Barbados</sub></td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/dg-griff"><img src="https://avatars.githubusercontent.com/u/47269689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dg-griff"><b>dgi.boss</b></a><br><sub>&#64;dg-griff</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">13</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/AgapetosChad"><img src="https://avatars.githubusercontent.com/u/28989625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgapetosChad"><b>Chad Jason Browne</b></a><br><sub>&#64;AgapetosChad</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">12</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/alyssaolivia"><img src="https://avatars.githubusercontent.com/u/31394611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alyssaolivia"><b>Alyssa Olivia L Jordan</b></a><br><sub>&#64;alyssaolivia</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">12</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/alexanderbahlk"><img src="https://avatars.githubusercontent.com/u/27733467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderbahlk"><b>Alexander Bahlk</b></a><br><sub>&#64;alexanderbahlk</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">10</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/kkirpalani90"><img src="https://avatars.githubusercontent.com/u/69134889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kkirpalani90"><b>Kumar Kirpalani</b></a><br><sub>&#64;kkirpalani90</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">10</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/DLEGolf"><img src="https://avatars.githubusercontent.com/u/186829045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DLEGolf"><b>Dale Edwards</b></a><br><sub>&#64;DLEGolf</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">9</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/Rayh23"><img src="https://avatars.githubusercontent.com/u/142452690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayh23"><b>Raynel</b></a><br><sub>&#64;Rayh23</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/sheenaxiv"><img src="https://avatars.githubusercontent.com/u/161310258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheenaxiv"><b>Sheena W.</b></a><br><sub>&#64;sheenaxiv</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/hakeemt246"><img src="https://avatars.githubusercontent.com/u/72480210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hakeemt246"><b>HakeemT</b></a><br><sub>&#64;hakeemt246</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">7</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/TinChopper"><img src="https://avatars.githubusercontent.com/u/36038681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TinChopper"><b>Tin Chopper</b></a><br><sub>&#64;TinChopper</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/adrieloalleyne"><img src="https://avatars.githubusercontent.com/u/7684813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrieloalleyne"><b>Adriel0Alleyne</b></a><br><sub>&#64;adrieloalleyne</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/DariusThorpe"><img src="https://avatars.githubusercontent.com/u/23128196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DariusThorpe"><b>DariusThorpe</b></a><br><sub>&#64;DariusThorpe</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/FamineDT246"><img src="https://avatars.githubusercontent.com/u/212951242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FamineDT246"><b>Ceejay C</b></a><br><sub>&#64;FamineDT246</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/kevinbish"><img src="https://avatars.githubusercontent.com/u/37117199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinbish"><b>kevinbish</b></a><br><sub>&#64;kevinbish</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/spraggler"><img src="https://avatars.githubusercontent.com/u/29347830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spraggler"><b>Kirk Jones</b></a><br><sub>&#64;spraggler</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/tangbaby1"><img src="https://avatars.githubusercontent.com/u/35847624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tangbaby1"><b>Tennille</b></a><br><sub>&#64;tangbaby1</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/dasdevonish"><img src="https://avatars.githubusercontent.com/u/25509389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dasdevonish"><b>Daniel Devonish</b></a><br><sub>&#64;dasdevonish</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/nyc73"><img src="https://avatars.githubusercontent.com/u/159537391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyc73"><b>nyc73</b></a><br><sub>&#64;nyc73</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Saint Michael, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/acherubin"><img src="https://avatars.githubusercontent.com/u/50568693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acherubin"><b>Alexei Cherubin</b></a><br><sub>&#64;acherubin</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/AdeyahMcKenzie"><img src="https://avatars.githubusercontent.com/u/45273480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdeyahMcKenzie"><b>Adeyah</b></a><br><sub>&#64;AdeyahMcKenzie</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">121</td>
-<td><a href="https://github.com/Bajanar3"><img src="https://avatars.githubusercontent.com/u/41171205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bajanar3"><b>Antonio</b></a><br><sub>&#64;Bajanar3</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">122</td>
-<td><a href="https://github.com/chalsall"><img src="https://avatars.githubusercontent.com/u/54918003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chalsall"><b>Chris Halsall</b></a><br><sub>&#64;chalsall</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/makebap"><img src="https://avatars.githubusercontent.com/u/109222442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makebap"><b>Makeba Proverbs</b></a><br><sub>&#64;makebap</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/lupin246"><img src="https://avatars.githubusercontent.com/u/8225162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lupin246"><b>Deimarr Callender</b></a><br><sub>&#64;lupin246</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/VerifiedICOs"><img src="https://avatars.githubusercontent.com/u/34802029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VerifiedICOs"><b>Verified ICOs</b></a><br><sub>&#64;VerifiedICOs</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/vicocapital"><img src="https://avatars.githubusercontent.com/u/34589977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vicocapital"><b>VICO Capital</b></a><br><sub>&#64;vicocapital</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">127</td>
-<td><a href="https://github.com/WolfTechBdos"><img src="https://avatars.githubusercontent.com/u/12880979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WolfTechBdos"><b>WolfTech Barbados</b></a><br><sub>&#64;WolfTechBdos</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/cdemageocris"><img src="https://avatars.githubusercontent.com/u/64660952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdemageocris"><b>cdemageocris</b></a><br><sub>&#64;cdemageocris</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">129</td>
-<td><a href="https://github.com/CodeMasterJay"><img src="https://avatars.githubusercontent.com/u/108548540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeMasterJay"><b>Jelani Nicholls</b></a><br><sub>&#64;CodeMasterJay</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">130</td>
-<td><a href="https://github.com/JSTB-1978"><img src="https://avatars.githubusercontent.com/u/265031703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JSTB-1978"><b>Jahranga Babb</b></a><br><sub>&#64;JSTB-1978</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/KOCplot"><img src="https://avatars.githubusercontent.com/u/193206411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KOCplot"><b>Kadian Clarke</b></a><br><sub>&#64;KOCplot</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">132</td>
-<td><a href="https://github.com/NathanAgard"><img src="https://avatars.githubusercontent.com/u/93452140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NathanAgard"><b>Nathan</b></a><br><sub>&#64;NathanAgard</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">133</td>
-<td><a href="https://github.com/Wordsforausername"><img src="https://avatars.githubusercontent.com/u/118316084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wordsforausername"><b>Wordsforausername</b></a><br><sub>&#64;Wordsforausername</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>barbados</sub></td>
-</tr>
-<tr>
-<td align="right">134</td>
-<td><a href="https://github.com/AJHorsford"><img src="https://avatars.githubusercontent.com/u/147643445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AJHorsford"><b>Andrew Horsford</b></a><br><sub>&#64;AJHorsford</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">135</td>
-<td><a href="https://github.com/IvannaOdle"><img src="https://avatars.githubusercontent.com/u/137832231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IvannaOdle"><b>Ivanna</b></a><br><sub>&#64;IvannaOdle</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">136</td>
-<td><a href="https://github.com/kgilkes"><img src="https://avatars.githubusercontent.com/u/32012353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kgilkes"><b>Kevin Gilkes</b></a><br><sub>&#64;kgilkes</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">137</td>
-<td><a href="https://github.com/malaquiasmandiocao69"><img src="https://avatars.githubusercontent.com/u/336496701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malaquiasmandiocao69"><b>Malaquias Mandiocão</b></a><br><sub>&#64;malaquiasmandiocao69</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucy</sub></td>
-</tr>
-<tr>
-<td align="right">138</td>
-<td><a href="https://github.com/ricardoellis"><img src="https://avatars.githubusercontent.com/u/211744361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricardoellis"><b>Ricardo Ellis</b></a><br><sub>&#64;ricardoellis</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">139</td>
-<td><a href="https://github.com/rtaylor-am"><img src="https://avatars.githubusercontent.com/u/101409854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtaylor-am"><b>Roland Taylor</b></a><br><sub>&#64;rtaylor-am</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">140</td>
-<td><a href="https://github.com/JaradInniss"><img src="https://avatars.githubusercontent.com/u/147532034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaradInniss"><b>Jarad Inniss</b></a><br><sub>&#64;JaradInniss</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">26</td>
-<td><sub>St. Joseph, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">141</td>
-<td><a href="https://github.com/toonkii"><img src="https://avatars.githubusercontent.com/u/1540302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toonkii"><b>Thomas Clarke</b></a><br><sub>&#64;toonkii</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">24</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">142</td>
-<td><a href="https://github.com/theLitcyCoder"><img src="https://avatars.githubusercontent.com/u/45209768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theLitcyCoder"><b>Alicia A Harewood</b></a><br><sub>&#64;theLitcyCoder</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">23</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">143</td>
-<td><a href="https://github.com/Sl0hly"><img src="https://avatars.githubusercontent.com/u/146674558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sl0hly"><b>Sl0hly</b></a><br><sub>&#64;Sl0hly</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">16</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">144</td>
-<td><a href="https://github.com/selbourne-web"><img src="https://avatars.githubusercontent.com/u/263088014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selbourne-web"><b>Scott G</b></a><br><sub>&#64;selbourne-web</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">15</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">145</td>
-<td><a href="https://github.com/amelia188"><img src="https://avatars.githubusercontent.com/u/36157150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amelia188"><b>Amelia</b></a><br><sub>&#64;amelia188</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">14</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">146</td>
-<td><a href="https://github.com/dreameromari"><img src="https://avatars.githubusercontent.com/u/57040250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreameromari"><b>Damar</b></a><br><sub>&#64;dreameromari</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">14</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">147</td>
-<td><a href="https://github.com/Ogdirdy"><img src="https://avatars.githubusercontent.com/u/105475768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ogdirdy"><b>Deron Barker</b></a><br><sub>&#64;Ogdirdy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">14</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">148</td>
-<td><a href="https://github.com/badtothebone430"><img src="https://avatars.githubusercontent.com/u/193335288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badtothebone430"><b>Loki Clarke</b></a><br><sub>&#64;badtothebone430</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">13</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">149</td>
-<td><a href="https://github.com/HubHermit"><img src="https://avatars.githubusercontent.com/u/47014505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HubHermit"><b>HubHermit</b></a><br><sub>&#64;HubHermit</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">13</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">150</td>
-<td><a href="https://github.com/whashby"><img src="https://avatars.githubusercontent.com/u/848241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whashby"><b>Wafiq Harris-Ashby</b></a><br><sub>&#64;whashby</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">12</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">151</td>
-<td><a href="https://github.com/merakicodes"><img src="https://avatars.githubusercontent.com/u/132624166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/merakicodes"><b>Ashlee Gill</b></a><br><sub>&#64;merakicodes</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">11</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">152</td>
-<td><a href="https://github.com/unoqaz"><img src="https://avatars.githubusercontent.com/u/11100521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unoqaz"><b>Javan Chadderton</b></a><br><sub>&#64;unoqaz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">11</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">153</td>
-<td><a href="https://github.com/chris00walker"><img src="https://avatars.githubusercontent.com/u/70786185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chris00walker"><b>Christopher Walker</b></a><br><sub>&#64;chris00walker</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">154</td>
-<td><a href="https://github.com/Karlculations"><img src="https://avatars.githubusercontent.com/u/22337093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karlculations"><b>Karl Goddard</b></a><br><sub>&#64;Karlculations</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">155</td>
-<td><a href="https://github.com/alexanderp-k"><img src="https://avatars.githubusercontent.com/u/17123928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanderp-k"><b>Alexander Patrick</b></a><br><sub>&#64;alexanderp-k</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">156</td>
-<td><a href="https://github.com/DAIndia24"><img src="https://avatars.githubusercontent.com/u/186899224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DAIndia24"><b>DAIndia</b></a><br><sub>&#64;DAIndia24</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Bridgetown Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">157</td>
-<td><a href="https://github.com/iisupreme"><img src="https://avatars.githubusercontent.com/u/13103021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iisupreme"><b>Val B</b></a><br><sub>&#64;iisupreme</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">158</td>
-<td><a href="https://github.com/JBatson1997"><img src="https://avatars.githubusercontent.com/u/97265447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JBatson1997"><b>Johann Batson</b></a><br><sub>&#64;JBatson1997</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">159</td>
-<td><a href="https://github.com/Le-Dann"><img src="https://avatars.githubusercontent.com/u/42411686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Le-Dann"><b>Daniel King</b></a><br><sub>&#64;Le-Dann</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">9</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">160</td>
-<td><a href="https://github.com/AlleyneC1"><img src="https://avatars.githubusercontent.com/u/162025199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlleyneC1"><b>Clyde Alleyne</b></a><br><sub>&#64;AlleyneC1</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">161</td>
-<td><a href="https://github.com/jonathandrakesdev"><img src="https://avatars.githubusercontent.com/u/179034663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathandrakesdev"><b>Jonathan Drakes</b></a><br><sub>&#64;jonathandrakesdev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">162</td>
-<td><a href="https://github.com/jukiforde"><img src="https://avatars.githubusercontent.com/u/23144449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jukiforde"><b>Juwon Forde</b></a><br><sub>&#64;jukiforde</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">163</td>
-<td><a href="https://github.com/Readerman1"><img src="https://avatars.githubusercontent.com/u/17967845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Readerman1"><b>Delano Frederick</b></a><br><sub>&#64;Readerman1</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">164</td>
-<td><a href="https://github.com/ReidsTech"><img src="https://avatars.githubusercontent.com/u/73725046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReidsTech"><b>Nathan Reid</b></a><br><sub>&#64;ReidsTech</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">165</td>
-<td><a href="https://github.com/8pack"><img src="https://avatars.githubusercontent.com/u/9141572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/8pack"><b>Shakib Small</b></a><br><sub>&#64;8pack</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">166</td>
-<td><a href="https://github.com/AceTech101"><img src="https://avatars.githubusercontent.com/u/178748988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AceTech101"><b>Joshua Jupiter</b></a><br><sub>&#64;AceTech101</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">167</td>
-<td><a href="https://github.com/fairlady96"><img src="https://avatars.githubusercontent.com/u/36016103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fairlady96"><b>Toika Forde</b></a><br><sub>&#64;fairlady96</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">168</td>
-<td><a href="https://github.com/Mimicarmi"><img src="https://avatars.githubusercontent.com/u/70876889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mimicarmi"><b>Michelle Carmichael</b></a><br><sub>&#64;Mimicarmi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">169</td>
-<td><a href="https://github.com/mwarne97"><img src="https://avatars.githubusercontent.com/u/51534674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwarne97"><b>mwarne97</b></a><br><sub>&#64;mwarne97</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">170</td>
-<td><a href="https://github.com/Nasean03"><img src="https://avatars.githubusercontent.com/u/99085724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nasean03"><b>Nasean Belgrave</b></a><br><sub>&#64;Nasean03</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">171</td>
-<td><a href="https://github.com/vantablade-ai"><img src="https://avatars.githubusercontent.com/u/227054941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vantablade-ai"><b>McCallum Clarke</b></a><br><sub>&#64;vantablade-ai</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Barbados / Florida</sub></td>
-</tr>
-<tr>
-<td align="right">172</td>
-<td><a href="https://github.com/CheriseTrotman"><img src="https://avatars.githubusercontent.com/u/91631337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CheriseTrotman"><b>Cherise</b></a><br><sub>&#64;CheriseTrotman</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">173</td>
-<td><a href="https://github.com/cnm-Git"><img src="https://avatars.githubusercontent.com/u/166961342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cnm-Git"><b>Caribbean New Media</b></a><br><sub>&#64;cnm-Git</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">174</td>
-<td><a href="https://github.com/Draculust"><img src="https://avatars.githubusercontent.com/u/83134243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Draculust"><b>Draculust</b></a><br><sub>&#64;Draculust</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>barbados</sub></td>
-</tr>
-<tr>
-<td align="right">175</td>
-<td><a href="https://github.com/guycpsi"><img src="https://avatars.githubusercontent.com/u/16120192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guycpsi"><b>Peter</b></a><br><sub>&#64;guycpsi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>BarbADOS</sub></td>
-</tr>
-<tr>
-<td align="right">176</td>
-<td><a href="https://github.com/Keemar246"><img src="https://avatars.githubusercontent.com/u/159473054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keemar246"><b>Keemar Haynes</b></a><br><sub>&#64;Keemar246</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">177</td>
-<td><a href="https://github.com/malitech-adm"><img src="https://avatars.githubusercontent.com/u/193811608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malitech-adm"><b>Mali Carter</b></a><br><sub>&#64;malitech-adm</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">178</td>
-<td><a href="https://github.com/mrtwisterfigytebe"><img src="https://avatars.githubusercontent.com/u/183161566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrtwisterfigytebe"><b>mrtwisterfigytebe</b></a><br><sub>&#64;mrtwisterfigytebe</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Barbados (BB)</sub></td>
-</tr>
-<tr>
-<td align="right">179</td>
-<td><a href="https://github.com/nakeshial-hyuna"><img src="https://avatars.githubusercontent.com/u/22797682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nakeshial-hyuna"><b>Nakeshia Lorde</b></a><br><sub>&#64;nakeshial-hyuna</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">180</td>
-<td><a href="https://github.com/Bajankenrom"><img src="https://avatars.githubusercontent.com/u/116045606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bajankenrom"><b>0xKeNroM</b></a><br><sub>&#64;Bajankenrom</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">181</td>
-<td><a href="https://github.com/BobbyCave246"><img src="https://avatars.githubusercontent.com/u/10121372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BobbyCave246"><b>NexusPlatform</b></a><br><sub>&#64;BobbyCave246</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">182</td>
-<td><a href="https://github.com/carib2dbone"><img src="https://avatars.githubusercontent.com/u/13034053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carib2dbone"><b>Rodney A Singh</b></a><br><sub>&#64;carib2dbone</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">183</td>
-<td><a href="https://github.com/DivergentDani"><img src="https://avatars.githubusercontent.com/u/75042976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DivergentDani"><b>Danielle</b></a><br><sub>&#64;DivergentDani</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">184</td>
-<td><a href="https://github.com/RichProsper"><img src="https://avatars.githubusercontent.com/u/47926284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichProsper"><b>Rich Prosper</b></a><br><sub>&#64;RichProsper</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">185</td>
-<td><a href="https://github.com/Shaquile-Clarke"><img src="https://avatars.githubusercontent.com/u/29051276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shaquile-Clarke"><b>Shaquile &quot;Victor&quot; Clarke</b></a><br><sub>&#64;Shaquile-Clarke</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">186</td>
-<td><a href="https://github.com/shayymd"><img src="https://avatars.githubusercontent.com/u/87501736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shayymd"><b>Shay Stabler-Morris</b></a><br><sub>&#64;shayymd</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">187</td>
-<td><a href="https://github.com/AdamVWood"><img src="https://avatars.githubusercontent.com/u/79604223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdamVWood"><b>Adam Wood</b></a><br><sub>&#64;AdamVWood</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">188</td>
-<td><a href="https://github.com/Aiyana246"><img src="https://avatars.githubusercontent.com/u/98262198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aiyana246"><b>Aiyana Reid</b></a><br><sub>&#64;Aiyana246</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">189</td>
-<td><a href="https://github.com/Danc22"><img src="https://avatars.githubusercontent.com/u/87482819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danc22"><b>Daniel Clarke</b></a><br><sub>&#64;Danc22</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">190</td>
-<td><a href="https://github.com/derekolalehe"><img src="https://avatars.githubusercontent.com/u/77469092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/derekolalehe"><b>Derek Olalehe</b></a><br><sub>&#64;derekolalehe</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">191</td>
-<td><a href="https://github.com/five92llc"><img src="https://avatars.githubusercontent.com/u/173859659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/five92llc"><b>five92 LLC</b></a><br><sub>&#64;five92llc</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">192</td>
-<td><a href="https://github.com/HMartinW"><img src="https://avatars.githubusercontent.com/u/43971103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HMartinW"><b>Martin Williams</b></a><br><sub>&#64;HMartinW</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Rockley Resort, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">193</td>
-<td><a href="https://github.com/Hughtech"><img src="https://avatars.githubusercontent.com/u/19632613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hughtech"><b>Hugh Patrick Greene</b></a><br><sub>&#64;Hughtech</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">194</td>
-<td><a href="https://github.com/jeremystephen"><img src="https://avatars.githubusercontent.com/u/4641661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeremystephen"><b>Jeremy Stephen</b></a><br><sub>&#64;jeremystephen</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">195</td>
-<td><a href="https://github.com/jerodthompie"><img src="https://avatars.githubusercontent.com/u/74452731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerodthompie"><b>Jerod Thompson-Springer</b></a><br><sub>&#64;jerodthompie</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Bridgetown Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">196</td>
-<td><a href="https://github.com/marioparris-qless"><img src="https://avatars.githubusercontent.com/u/41582210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marioparris-qless"><b>Mario Parris</b></a><br><sub>&#64;marioparris-qless</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">197</td>
-<td><a href="https://github.com/nvasconcelos22"><img src="https://avatars.githubusercontent.com/u/62960811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvasconcelos22"><b>Nelson</b></a><br><sub>&#64;nvasconcelos22</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">198</td>
-<td><a href="https://github.com/pewwotlakosta"><img src="https://avatars.githubusercontent.com/u/182473540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pewwotlakosta"><b>pewwotlakosta</b></a><br><sub>&#64;pewwotlakosta</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Barbados (BB)</sub></td>
-</tr>
-<tr>
-<td align="right">199</td>
-<td><a href="https://github.com/SC-Golf"><img src="https://avatars.githubusercontent.com/u/186943393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SC-Golf"><b>Sean Cooke</b></a><br><sub>&#64;SC-Golf</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">200</td>
-<td><a href="https://github.com/semingdragonstar"><img src="https://avatars.githubusercontent.com/u/182701540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/semingdragonstar"><b>semingdragonstar</b></a><br><sub>&#64;semingdragonstar</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Barbados (BB)</sub></td>
-</tr>
-<tr>
-<td align="right">201</td>
-<td><a href="https://github.com/SheriffJDR"><img src="https://avatars.githubusercontent.com/u/130261166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SheriffJDR"><b>Justin Robinson</b></a><br><sub>&#64;SheriffJDR</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">202</td>
-<td><a href="https://github.com/tpsretard"><img src="https://avatars.githubusercontent.com/u/14006301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tpsretard"><b>Jason King</b></a><br><sub>&#64;tpsretard</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">203</td>
-<td><a href="https://github.com/TreXcode246"><img src="https://avatars.githubusercontent.com/u/75369664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TreXcode246"><b>Tre Davis</b></a><br><sub>&#64;TreXcode246</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">204</td>
-<td><a href="https://github.com/Zindzi01"><img src="https://avatars.githubusercontent.com/u/187547737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zindzi01"><b>Zindzi McCollin</b></a><br><sub>&#64;Zindzi01</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">205</td>
-<td><a href="https://github.com/alanabenjamin"><img src="https://avatars.githubusercontent.com/u/7208261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alanabenjamin"><b>Alana Benjamin</b></a><br><sub>&#64;alanabenjamin</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">206</td>
-<td><a href="https://github.com/AlexBridgeman"><img src="https://avatars.githubusercontent.com/u/184187145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexBridgeman"><b>Alex Bridgeman</b></a><br><sub>&#64;AlexBridgeman</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">207</td>
-<td><a href="https://github.com/bibishkagold"><img src="https://avatars.githubusercontent.com/u/183089546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bibishkagold"><b>bibishkagold</b></a><br><sub>&#64;bibishkagold</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Barbados (BB)</sub></td>
-</tr>
-<tr>
-<td align="right">208</td>
-<td><a href="https://github.com/ChieftanRat"><img src="https://avatars.githubusercontent.com/u/66624031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChieftanRat"><b>Kassidee Lewis</b></a><br><sub>&#64;ChieftanRat</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">209</td>
-<td><a href="https://github.com/DarioRebirth"><img src="https://avatars.githubusercontent.com/u/18219543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarioRebirth"><b>DarioRebirth</b></a><br><sub>&#64;DarioRebirth</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">210</td>
-<td><a href="https://github.com/javalord246"><img src="https://avatars.githubusercontent.com/u/49498726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javalord246"><b>Adrian Shillingford</b></a><br><sub>&#64;javalord246</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">211</td>
-<td><a href="https://github.com/JohnMarksamuel1777"><img src="https://avatars.githubusercontent.com/u/38669633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnMarksamuel1777"><b>John Mark Samuel</b></a><br><sub>&#64;JohnMarksamuel1777</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">212</td>
-<td><a href="https://github.com/KemarM"><img src="https://avatars.githubusercontent.com/u/15043708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KemarM"><b>KemarM</b></a><br><sub>&#64;KemarM</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">213</td>
-<td><a href="https://github.com/Pedromedford"><img src="https://avatars.githubusercontent.com/u/64173600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pedromedford"><b>PMedford</b></a><br><sub>&#64;Pedromedford</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">214</td>
-<td><a href="https://github.com/R-Chase-MRC"><img src="https://avatars.githubusercontent.com/u/71113436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R-Chase-MRC"><b>R-Chase-MRC</b></a><br><sub>&#64;R-Chase-MRC</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">215</td>
-<td><a href="https://github.com/RheaS19"><img src="https://avatars.githubusercontent.com/u/108559545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RheaS19"><b>Her&#95;IT</b></a><br><sub>&#64;RheaS19</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">216</td>
-<td><a href="https://github.com/ThJaye"><img src="https://avatars.githubusercontent.com/u/201132079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThJaye"><b>Jaye</b></a><br><sub>&#64;ThJaye</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">217</td>
-<td><a href="https://github.com/Wobbla"><img src="https://avatars.githubusercontent.com/u/70917898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wobbla"><b>Wobbla</b></a><br><sub>&#64;Wobbla</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">218</td>
-<td><a href="https://github.com/ChadaineAustin"><img src="https://avatars.githubusercontent.com/u/86576723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChadaineAustin"><b>Chadaine Austin</b></a><br><sub>&#64;ChadaineAustin</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">219</td>
-<td><a href="https://github.com/ChaoSTorMz"><img src="https://avatars.githubusercontent.com/u/44474784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChaoSTorMz"><b>Aldan ChaoSTorMZ Parris</b></a><br><sub>&#64;ChaoSTorMz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">220</td>
-<td><a href="https://github.com/ChrisannaDevonish"><img src="https://avatars.githubusercontent.com/u/168364202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrisannaDevonish"><b>Chrisanna Devonish</b></a><br><sub>&#64;ChrisannaDevonish</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">221</td>
-<td><a href="https://github.com/CodenameRamona"><img src="https://avatars.githubusercontent.com/u/45702999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodenameRamona"><b>Ramona</b></a><br><sub>&#64;CodenameRamona</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">222</td>
-<td><a href="https://github.com/cooloutnow"><img src="https://avatars.githubusercontent.com/u/65614218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cooloutnow"><b>Ralph Ifill</b></a><br><sub>&#64;cooloutnow</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">223</td>
-<td><a href="https://github.com/cpnetconsultancy-dev"><img src="https://avatars.githubusercontent.com/u/297929974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpnetconsultancy-dev"><b>Charles Pile</b></a><br><sub>&#64;cpnetconsultancy-dev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">224</td>
-<td><a href="https://github.com/csrwhite"><img src="https://avatars.githubusercontent.com/u/19634180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csrwhite"><b>Charles</b></a><br><sub>&#64;csrwhite</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">225</td>
-<td><a href="https://github.com/DwailanF"><img src="https://avatars.githubusercontent.com/u/292322809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DwailanF"><b>Dwailan Forde</b></a><br><sub>&#64;DwailanF</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">226</td>
-<td><a href="https://github.com/Gato888tkn"><img src="https://avatars.githubusercontent.com/u/92391880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gato888tkn"><b>Gtck</b></a><br><sub>&#64;Gato888tkn</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">227</td>
-<td><a href="https://github.com/KathyLynnWard"><img src="https://avatars.githubusercontent.com/u/53875681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KathyLynnWard"><b>Kathy-Lynn Ward</b></a><br><sub>&#64;KathyLynnWard</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">228</td>
-<td><a href="https://github.com/Lana-Defreitas"><img src="https://avatars.githubusercontent.com/u/128548212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lana-Defreitas"><b>Svetlana de Freitas</b></a><br><sub>&#64;Lana-Defreitas</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados, Caribbean</sub></td>
-</tr>
-<tr>
-<td align="right">229</td>
-<td><a href="https://github.com/mia1k"><img src="https://avatars.githubusercontent.com/u/208307486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mia1k"><b>Omia Lynch</b></a><br><sub>&#64;mia1k</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">230</td>
-<td><a href="https://github.com/mike-mayers"><img src="https://avatars.githubusercontent.com/u/156119685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mike-mayers"><b>Michael Mayers</b></a><br><sub>&#64;mike-mayers</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">231</td>
-<td><a href="https://github.com/Nuffwuk"><img src="https://avatars.githubusercontent.com/u/29026265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nuffwuk"><b>John Bonnett</b></a><br><sub>&#64;Nuffwuk</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">232</td>
-<td><a href="https://github.com/Pafetcoin"><img src="https://avatars.githubusercontent.com/u/99172850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pafetcoin"><b>Pafet Coin</b></a><br><sub>&#64;Pafetcoin</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">233</td>
-<td><a href="https://github.com/runakog-rgb"><img src="https://avatars.githubusercontent.com/u/284487645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/runakog-rgb"><b>Runako Gittens</b></a><br><sub>&#64;runakog-rgb</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">234</td>
-<td><a href="https://github.com/sagAshorey"><img src="https://avatars.githubusercontent.com/u/11312264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagAshorey"><b>Anderson Shorey</b></a><br><sub>&#64;sagAshorey</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">235</td>
-<td><a href="https://github.com/SamiekaP"><img src="https://avatars.githubusercontent.com/u/31252149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamiekaP"><b>Samieka Price</b></a><br><sub>&#64;SamiekaP</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">236</td>
-<td><a href="https://github.com/Simmone-tech"><img src="https://avatars.githubusercontent.com/u/133615905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simmone-tech"><b>Simmone Cummins</b></a><br><sub>&#64;Simmone-tech</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">237</td>
-<td><a href="https://github.com/torianwaldron"><img src="https://avatars.githubusercontent.com/u/109679130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/torianwaldron"><b>Torian Waldron</b></a><br><sub>&#64;torianwaldron</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">238</td>
-<td><a href="https://github.com/victorysol"><img src="https://avatars.githubusercontent.com/u/53069468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victorysol"><b>Victory Solutions Barbados</b></a><br><sub>&#64;victorysol</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">239</td>
-<td><a href="https://github.com/xstreamservices"><img src="https://avatars.githubusercontent.com/u/9590360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xstreamservices"><b>H Andrew Jordan</b></a><br><sub>&#64;xstreamservices</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">240</td>
-<td><a href="https://github.com/1CoolGamer1"><img src="https://avatars.githubusercontent.com/u/191963299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1CoolGamer1"><b>1Boring&#95;Dev</b></a><br><sub>&#64;1CoolGamer1</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">241</td>
-<td><a href="https://github.com/akanikita"><img src="https://avatars.githubusercontent.com/u/888953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akanikita"><b>nikita waithe</b></a><br><sub>&#64;akanikita</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>barbados</sub></td>
-</tr>
-<tr>
-<td align="right">242</td>
-<td><a href="https://github.com/ateamcarrentals"><img src="https://avatars.githubusercontent.com/u/240676173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ateamcarrentals"><b>A-Team Automobile Rentals</b></a><br><sub>&#64;ateamcarrentals</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>My Lord&#39;s Hill, St. Michael, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">243</td>
-<td><a href="https://github.com/AwardPhotoGraphics"><img src="https://avatars.githubusercontent.com/u/45132592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AwardPhotoGraphics"><b>Andrew Ward</b></a><br><sub>&#64;AwardPhotoGraphics</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">244</td>
-<td><a href="https://github.com/BajanRocky"><img src="https://avatars.githubusercontent.com/u/63258123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BajanRocky"><b>BajanRocky</b></a><br><sub>&#64;BajanRocky</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">245</td>
-<td><a href="https://github.com/baroow-app"><img src="https://avatars.githubusercontent.com/u/275312082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baroow-app"><b>Baroow</b></a><br><sub>&#64;baroow-app</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">246</td>
-<td><a href="https://github.com/BboyEd"><img src="https://avatars.githubusercontent.com/u/103607048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BboyEd"><b>Marlon Oxley</b></a><br><sub>&#64;BboyEd</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">247</td>
-<td><a href="https://github.com/BTKeitaro"><img src="https://avatars.githubusercontent.com/u/182257174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BTKeitaro"><b>Keitaro Wiltshire</b></a><br><sub>&#64;BTKeitaro</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">248</td>
-<td><a href="https://github.com/calsoftwaresolutions"><img src="https://avatars.githubusercontent.com/u/113991162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/calsoftwaresolutions"><b>Christopher Lowe</b></a><br><sub>&#64;calsoftwaresolutions</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">249</td>
-<td><a href="https://github.com/Chaddain"><img src="https://avatars.githubusercontent.com/u/86175270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chaddain"><b>Chaddain</b></a><br><sub>&#64;Chaddain</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">250</td>
-<td><a href="https://github.com/cyberkams"><img src="https://avatars.githubusercontent.com/u/65032741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberkams"><b>Kent Bridgeman</b></a><br><sub>&#64;cyberkams</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">251</td>
-<td><a href="https://github.com/DirkHernandez"><img src="https://avatars.githubusercontent.com/u/36906433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DirkHernandez"><b>Dirk Hernandez</b></a><br><sub>&#64;DirkHernandez</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">252</td>
-<td><a href="https://github.com/dmnbrdshw"><img src="https://avatars.githubusercontent.com/u/15633474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmnbrdshw"><b>Damien Bradshaw</b></a><br><sub>&#64;dmnbrdshw</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">253</td>
-<td><a href="https://github.com/edenaugustus"><img src="https://avatars.githubusercontent.com/u/57877374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edenaugustus"><b>Eden Hope Augustus</b></a><br><sub>&#64;edenaugustus</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">254</td>
-<td><a href="https://github.com/FASTFieldsAirServicesTransport"><img src="https://avatars.githubusercontent.com/u/290226874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FASTFieldsAirServicesTransport"><b>Fields Air Services &amp; Transport - FAST</b></a><br><sub>&#64;FASTFieldsAirServicesTransport</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Grantley Adams International Airport, Christ Ch…</sub></td>
-</tr>
-<tr>
-<td align="right">255</td>
-<td><a href="https://github.com/fatima1995"><img src="https://avatars.githubusercontent.com/u/22582409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatima1995"><b>Fatima Lokhat</b></a><br><sub>&#64;fatima1995</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">256</td>
-<td><a href="https://github.com/gwinnjames"><img src="https://avatars.githubusercontent.com/u/57021591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gwinnjames"><b>Gwinn James</b></a><br><sub>&#64;gwinnjames</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">257</td>
-<td><a href="https://github.com/Hall3y"><img src="https://avatars.githubusercontent.com/u/18447817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hall3y"><b>Selbourne</b></a><br><sub>&#64;Hall3y</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">258</td>
-<td><a href="https://github.com/hworthc"><img src="https://avatars.githubusercontent.com/u/37336182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hworthc"><b>Hworthc</b></a><br><sub>&#64;hworthc</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">259</td>
-<td><a href="https://github.com/IRell"><img src="https://avatars.githubusercontent.com/u/29180694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IRell"><b>Tyrell Corbin</b></a><br><sub>&#64;IRell</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bridgetown Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">260</td>
-<td><a href="https://github.com/Jeffersonleotta"><img src="https://avatars.githubusercontent.com/u/108702562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeffersonleotta"><b>Jefferson greenidge</b></a><br><sub>&#64;Jeffersonleotta</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">261</td>
-<td><a href="https://github.com/Kaspar-Threadsplicer"><img src="https://avatars.githubusercontent.com/u/213249914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaspar-Threadsplicer"><b>Kaspar Reyes Eldin</b></a><br><sub>&#64;Kaspar-Threadsplicer</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">262</td>
-<td><a href="https://github.com/kFurukawa068"><img src="https://avatars.githubusercontent.com/u/322878872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kFurukawa068"><b>Liliana</b></a><br><sub>&#64;kFurukawa068</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Vieja Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">263</td>
-<td><a href="https://github.com/leonardokunar"><img src="https://avatars.githubusercontent.com/u/5392005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonardokunar"><b>Leonardo Kunar</b></a><br><sub>&#64;leonardokunar</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">264</td>
-<td><a href="https://github.com/lonroojdoaguchonmank"><img src="https://avatars.githubusercontent.com/u/9054352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lonroojdoaguchonmank"><b>Matthew O&#39;N.S Jordan</b></a><br><sub>&#64;lonroojdoaguchonmank</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">265</td>
-<td><a href="https://github.com/Meticulous1"><img src="https://avatars.githubusercontent.com/u/26305409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meticulous1"><b>Meticulous1</b></a><br><sub>&#64;Meticulous1</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">266</td>
-<td><a href="https://github.com/nicholass-hyuna"><img src="https://avatars.githubusercontent.com/u/25520240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicholass-hyuna"><b>Nicholas Smith</b></a><br><sub>&#64;nicholass-hyuna</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">267</td>
-<td><a href="https://github.com/NicholasSmith753"><img src="https://avatars.githubusercontent.com/u/7212804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NicholasSmith753"><b>Nicholas Smith</b></a><br><sub>&#64;NicholasSmith753</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">268</td>
-<td><a href="https://github.com/oivekings"><img src="https://avatars.githubusercontent.com/u/69301692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oivekings"><b>OVIE PETER</b></a><br><sub>&#64;oivekings</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>ST. MICHAEL, BARBADOS</sub></td>
-</tr>
-<tr>
-<td align="right">269</td>
-<td><a href="https://github.com/ptcoach"><img src="https://avatars.githubusercontent.com/u/112736386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ptcoach"><b>Floyd</b></a><br><sub>&#64;ptcoach</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">270</td>
-<td><a href="https://github.com/Ranaco-Phillips"><img src="https://avatars.githubusercontent.com/u/63677619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ranaco-Phillips"><b>Ranaco</b></a><br><sub>&#64;Ranaco-Phillips</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">271</td>
-<td><a href="https://github.com/RandyF84"><img src="https://avatars.githubusercontent.com/u/163665944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RandyF84"><b>Randy Forde</b></a><br><sub>&#64;RandyF84</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">272</td>
-<td><a href="https://github.com/RashonTaitt"><img src="https://avatars.githubusercontent.com/u/324502987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RashonTaitt"><b>Rashon Taitt</b></a><br><sub>&#64;RashonTaitt</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">273</td>
-<td><a href="https://github.com/Rj246"><img src="https://avatars.githubusercontent.com/u/16086064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rj246"><b>Sachin Ellcock</b></a><br><sub>&#64;Rj246</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">274</td>
-<td><a href="https://github.com/RODaisley"><img src="https://avatars.githubusercontent.com/u/72616267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RODaisley"><b>Rashida Olivia Daisley</b></a><br><sub>&#64;RODaisley</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">275</td>
-<td><a href="https://github.com/Roddie45"><img src="https://avatars.githubusercontent.com/u/32647273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roddie45"><b>Rodwell</b></a><br><sub>&#64;Roddie45</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">276</td>
-<td><a href="https://github.com/RolandClarke"><img src="https://avatars.githubusercontent.com/u/32020743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RolandClarke"><b>RolandClarke</b></a><br><sub>&#64;RolandClarke</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">277</td>
-<td><a href="https://github.com/Rust8800"><img src="https://avatars.githubusercontent.com/u/76535334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rust8800"><b>Rust8800</b></a><br><sub>&#64;Rust8800</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">278</td>
-<td><a href="https://github.com/ShaniceW"><img src="https://avatars.githubusercontent.com/u/19534732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShaniceW"><b>Shan</b></a><br><sub>&#64;ShaniceW</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">279</td>
-<td><a href="https://github.com/sheriane"><img src="https://avatars.githubusercontent.com/u/97191068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheriane"><b>Sheree</b></a><br><sub>&#64;sheriane</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">280</td>
-<td><a href="https://github.com/Srcad20"><img src="https://avatars.githubusercontent.com/u/200634188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Srcad20"><b>SRCad20</b></a><br><sub>&#64;Srcad20</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">281</td>
-<td><a href="https://github.com/Starsnits90"><img src="https://avatars.githubusercontent.com/u/141593534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Starsnits90"><b>Starsnits90</b></a><br><sub>&#64;Starsnits90</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">282</td>
-<td><a href="https://github.com/studio51printsbb26"><img src="https://avatars.githubusercontent.com/u/261600193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/studio51printsbb26"><b>studio51printsbb26</b></a><br><sub>&#64;studio51printsbb26</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">283</td>
-<td><a href="https://github.com/ThatShisui"><img src="https://avatars.githubusercontent.com/u/110855931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThatShisui"><b>Shisui</b></a><br><sub>&#64;ThatShisui</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">284</td>
-<td><a href="https://github.com/TheComputerGuyz246"><img src="https://avatars.githubusercontent.com/u/254107673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheComputerGuyz246"><b>TheComputerGuyz</b></a><br><sub>&#64;TheComputerGuyz246</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">285</td>
-<td><a href="https://github.com/tyresehamblin"><img src="https://avatars.githubusercontent.com/u/87512806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyresehamblin"><b>omniphoros</b></a><br><sub>&#64;tyresehamblin</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">286</td>
-<td><a href="https://github.com/00pies"><img src="https://avatars.githubusercontent.com/u/123606168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/00pies"><b>Matthew</b></a><br><sub>&#64;00pies</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">287</td>
-<td><a href="https://github.com/246Tech"><img src="https://avatars.githubusercontent.com/u/144066796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/246Tech"><b>Jason King</b></a><br><sub>&#64;246Tech</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">288</td>
-<td><a href="https://github.com/adib01715"><img src="https://avatars.githubusercontent.com/u/259147022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adib01715"><b>Donald Adib</b></a><br><sub>&#64;adib01715</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">289</td>
-<td><a href="https://github.com/ahmehleeyoubeesee"><img src="https://avatars.githubusercontent.com/u/19769464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmehleeyoubeesee"><b>Name</b></a><br><sub>&#64;ahmehleeyoubeesee</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">290</td>
-<td><a href="https://github.com/allincyber"><img src="https://avatars.githubusercontent.com/u/34042449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allincyber"><b>Steve Johnson</b></a><br><sub>&#64;allincyber</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">291</td>
-<td><a href="https://github.com/andrewebrowne"><img src="https://avatars.githubusercontent.com/u/196118490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewebrowne"><b>Andrew E. Browne</b></a><br><sub>&#64;andrewebrowne</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">292</td>
-<td><a href="https://github.com/appexseasonholidays-afk"><img src="https://avatars.githubusercontent.com/u/240120237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/appexseasonholidays-afk"><b>Cy-Pexx</b></a><br><sub>&#64;appexseasonholidays-afk</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">293</td>
-<td><a href="https://github.com/areyes80"><img src="https://avatars.githubusercontent.com/u/103663537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/areyes80"><b>Ashford Reyes</b></a><br><sub>&#64;areyes80</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">294</td>
-<td><a href="https://github.com/auttamchandani"><img src="https://avatars.githubusercontent.com/u/20652984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/auttamchandani"><b>Amit</b></a><br><sub>&#64;auttamchandani</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">295</td>
-<td><a href="https://github.com/bamboofloat-spec"><img src="https://avatars.githubusercontent.com/u/295991204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bamboofloat-spec"><b>Adrian T</b></a><br><sub>&#64;bamboofloat-spec</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">296</td>
-<td><a href="https://github.com/BARADONTSTOP"><img src="https://avatars.githubusercontent.com/u/281577207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BARADONTSTOP"><b>Ange</b></a><br><sub>&#64;BARADONTSTOP</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">297</td>
-<td><a href="https://github.com/barbadoscorporateinvestigator"><img src="https://avatars.githubusercontent.com/u/222577770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barbadoscorporateinvestigator"><b>Barbados Corporate Investigators</b></a><br><sub>&#64;barbadoscorporateinvestigator</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>BARBADOS</sub></td>
-</tr>
-<tr>
-<td align="right">298</td>
-<td><a href="https://github.com/Bass742"><img src="https://avatars.githubusercontent.com/u/83679423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bass742"><b>Bass</b></a><br><sub>&#64;Bass742</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">299</td>
-<td><a href="https://github.com/Beach-Comber"><img src="https://avatars.githubusercontent.com/u/12226746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Beach-Comber"><b>Steve</b></a><br><sub>&#64;Beach-Comber</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">300</td>
-<td><a href="https://github.com/Bill7188"><img src="https://avatars.githubusercontent.com/u/160421481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bill7188"><b>Ric25</b></a><br><sub>&#64;Bill7188</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bridgetown, Barbados.</sub></td>
-</tr>
-<tr>
-<td align="right">301</td>
-<td><a href="https://github.com/Bim-OS"><img src="https://avatars.githubusercontent.com/u/321457853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bim-OS"><b>BimOSCreator</b></a><br><sub>&#64;Bim-OS</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Philip, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">302</td>
-<td><a href="https://github.com/BookkeepersEdge"><img src="https://avatars.githubusercontent.com/u/170465896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BookkeepersEdge"><b>Bookkeeper&#39;s Edge</b></a><br><sub>&#64;BookkeepersEdge</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">303</td>
-<td><a href="https://github.com/cbrenteverett"><img src="https://avatars.githubusercontent.com/u/16483878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbrenteverett"><b>Brent Everett</b></a><br><sub>&#64;cbrenteverett</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">304</td>
-<td><a href="https://github.com/cesitemaintenance"><img src="https://avatars.githubusercontent.com/u/117310877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cesitemaintenance"><b>cesite maintenance</b></a><br><sub>&#64;cesitemaintenance</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">305</td>
-<td><a href="https://github.com/cruisin1"><img src="https://avatars.githubusercontent.com/u/151891267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cruisin1"><b>J Malcolm Patrick</b></a><br><sub>&#64;cruisin1</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">306</td>
-<td><a href="https://github.com/Daez"><img src="https://avatars.githubusercontent.com/u/6067100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daez"><b>Demar Brathwaite</b></a><br><sub>&#64;Daez</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">307</td>
-<td><a href="https://github.com/davidreid233"><img src="https://avatars.githubusercontent.com/u/6473867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidreid233"><b>David Reid</b></a><br><sub>&#64;davidreid233</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">308</td>
-<td><a href="https://github.com/daynajames288-cell"><img src="https://avatars.githubusercontent.com/u/275576676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daynajames288-cell"><b>Dainia</b></a><br><sub>&#64;daynajames288-cell</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">309</td>
-<td><a href="https://github.com/Desler1one"><img src="https://avatars.githubusercontent.com/u/208260804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Desler1one"><b>Desler1one</b></a><br><sub>&#64;Desler1one</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">310</td>
-<td><a href="https://github.com/destinyaymes14"><img src="https://avatars.githubusercontent.com/u/167812397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/destinyaymes14"><b>&#96; ܀ 𝑰𝒕 𝒚𝒐𝒖𝒓 𝒅𝒆𝒔𝒕𝒊𝒏𝒚࿐</b></a><br><sub>&#64;destinyaymes14</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">311</td>
-<td><a href="https://github.com/drebuble"><img src="https://avatars.githubusercontent.com/u/37086398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drebuble"><b>Dr Buble</b></a><br><sub>&#64;drebuble</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">312</td>
-<td><a href="https://github.com/dredesigner43"><img src="https://avatars.githubusercontent.com/u/95491692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dredesigner43"><b>Andre Trotman</b></a><br><sub>&#64;dredesigner43</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">313</td>
-<td><a href="https://github.com/drivebarbados85"><img src="https://avatars.githubusercontent.com/u/257850743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drivebarbados85"><b>Drive Barbados</b></a><br><sub>&#64;drivebarbados85</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Henrys Ville, 786 Fontabelle Road, Bridgetown,…</sub></td>
-</tr>
-<tr>
-<td align="right">314</td>
-<td><a href="https://github.com/ebiprogramming"><img src="https://avatars.githubusercontent.com/u/16280333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebiprogramming"><b>EBi Programming</b></a><br><sub>&#64;ebiprogramming</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">315</td>
-<td><a href="https://github.com/edwardagnew"><img src="https://avatars.githubusercontent.com/u/151353225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwardagnew"><b>Edward Agnew</b></a><br><sub>&#64;edwardagnew</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">316</td>
-<td><a href="https://github.com/eustonmedia"><img src="https://avatars.githubusercontent.com/u/877648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eustonmedia"><b>Andrew Browne</b></a><br><sub>&#64;eustonmedia</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">317</td>
-<td><a href="https://github.com/fallonbest"><img src="https://avatars.githubusercontent.com/u/298421491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fallonbest"><b>Fallon</b></a><br><sub>&#64;fallonbest</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">318</td>
-<td><a href="https://github.com/fayefinisterre"><img src="https://avatars.githubusercontent.com/u/108989978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fayefinisterre"><b>Fayefin</b></a><br><sub>&#64;fayefinisterre</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">319</td>
-<td><a href="https://github.com/FlavioFosure"><img src="https://avatars.githubusercontent.com/u/165870199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FlavioFosure"><b>Jamal Flavius</b></a><br><sub>&#64;FlavioFosure</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bridgetown Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">320</td>
-<td><a href="https://github.com/FoxFoxidk"><img src="https://avatars.githubusercontent.com/u/99341489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FoxFoxidk"><b>🌊</b></a><br><sub>&#64;FoxFoxidk</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">321</td>
-<td><a href="https://github.com/Freespinner7"><img src="https://avatars.githubusercontent.com/u/142958684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Freespinner7"><b>Freespinner</b></a><br><sub>&#64;Freespinner7</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">322</td>
-<td><a href="https://github.com/Georgebelgraveherbert"><img src="https://avatars.githubusercontent.com/u/53231794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Georgebelgraveherbert"><b>GBH</b></a><br><sub>&#64;Georgebelgraveherbert</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">323</td>
-<td><a href="https://github.com/GoCreativeKW"><img src="https://avatars.githubusercontent.com/u/206235959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GoCreativeKW"><b>Kathy-Lynn Ward</b></a><br><sub>&#64;GoCreativeKW</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">324</td>
-<td><a href="https://github.com/hass-avocado"><img src="https://avatars.githubusercontent.com/u/44514516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hass-avocado"><b>Mark Hassell</b></a><br><sub>&#64;hass-avocado</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">325</td>
-<td><a href="https://github.com/helendavid"><img src="https://avatars.githubusercontent.com/u/203913370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helendavid"><b>Helen David</b></a><br><sub>&#64;helendavid</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bridgecot, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">326</td>
-<td><a href="https://github.com/hlashley"><img src="https://avatars.githubusercontent.com/u/37844262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hlashley"><b>Horace W Lashley</b></a><br><sub>&#64;hlashley</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">327</td>
-<td><a href="https://github.com/HugeCatastrophe"><img src="https://avatars.githubusercontent.com/u/113837011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HugeCatastrophe"><b>HugeCatastrophe</b></a><br><sub>&#64;HugeCatastrophe</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">328</td>
-<td><a href="https://github.com/ianb-advisor"><img src="https://avatars.githubusercontent.com/u/334963363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ianb-advisor"><b>IanB</b></a><br><sub>&#64;ianb-advisor</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">329</td>
-<td><a href="https://github.com/iHNDRXX"><img src="https://avatars.githubusercontent.com/u/46080390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iHNDRXX"><b>scargxd</b></a><br><sub>&#64;iHNDRXX</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">330</td>
-<td><a href="https://github.com/iteewebee"><img src="https://avatars.githubusercontent.com/u/209688068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iteewebee"><b>iTee Webee</b></a><br><sub>&#64;iteewebee</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">331</td>
-<td><a href="https://github.com/JayyWong4x"><img src="https://avatars.githubusercontent.com/u/251361272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JayyWong4x"><b>Justin</b></a><br><sub>&#64;JayyWong4x</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">332</td>
-<td><a href="https://github.com/jonathannurse"><img src="https://avatars.githubusercontent.com/u/24979636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathannurse"><b>Jonathan Nurse</b></a><br><sub>&#64;jonathannurse</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Jackmans, St. Michael, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">333</td>
-<td><a href="https://github.com/jsobers-vn"><img src="https://avatars.githubusercontent.com/u/127354140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsobers-vn"><b>Jason Sobers</b></a><br><sub>&#64;jsobers-vn</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">334</td>
-<td><a href="https://github.com/KingPacs"><img src="https://avatars.githubusercontent.com/u/24798735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingPacs"><b>tyree</b></a><br><sub>&#64;KingPacs</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>bridgetown barbados</sub></td>
-</tr>
-<tr>
-<td align="right">335</td>
-<td><a href="https://github.com/kwame-senpai"><img src="https://avatars.githubusercontent.com/u/116813277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kwame-senpai"><b>kwame senpai</b></a><br><sub>&#64;kwame-senpai</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">336</td>
-<td><a href="https://github.com/kylerts"><img src="https://avatars.githubusercontent.com/u/8494464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kylerts"><b>Kyle Griffith</b></a><br><sub>&#64;kylerts</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">337</td>
-<td><a href="https://github.com/lil-blinga13"><img src="https://avatars.githubusercontent.com/u/326575313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lil-blinga13"><b>Lil Blinga</b></a><br><sub>&#64;lil-blinga13</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">338</td>
-<td><a href="https://github.com/maksimtusupov"><img src="https://avatars.githubusercontent.com/u/95914506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksimtusupov"><b>Maksim</b></a><br><sub>&#64;maksimtusupov</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">339</td>
-<td><a href="https://github.com/mellowqueen1"><img src="https://avatars.githubusercontent.com/u/29556116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mellowqueen1"><b>Amelia Deterville</b></a><br><sub>&#64;mellowqueen1</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados,St.Micheal,Cave Hill</sub></td>
-</tr>
-<tr>
-<td align="right">340</td>
-<td><a href="https://github.com/MishaelGraham"><img src="https://avatars.githubusercontent.com/u/15127007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MishaelGraham"><b>Mysta Graham</b></a><br><sub>&#64;MishaelGraham</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">341</td>
-<td><a href="https://github.com/MissBr4tty"><img src="https://avatars.githubusercontent.com/u/247047586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MissBr4tty"><b>🌊</b></a><br><sub>&#64;MissBr4tty</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">342</td>
-<td><a href="https://github.com/nagj14"><img src="https://avatars.githubusercontent.com/u/19617326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nagj14"><b>Naggie</b></a><br><sub>&#64;nagj14</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">343</td>
-<td><a href="https://github.com/nhurley2007"><img src="https://avatars.githubusercontent.com/u/45914752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nhurley2007"><b>nhurley2007</b></a><br><sub>&#64;nhurley2007</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">344</td>
-<td><a href="https://github.com/Nhykohlus"><img src="https://avatars.githubusercontent.com/u/28031210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nhykohlus"><b>Nicholas Knight</b></a><br><sub>&#64;Nhykohlus</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">345</td>
-<td><a href="https://github.com/NickGG1995"><img src="https://avatars.githubusercontent.com/u/49760276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickGG1995"><b>Nicholas Grannum</b></a><br><sub>&#64;NickGG1995</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">346</td>
-<td><a href="https://github.com/NickGlizzay"><img src="https://avatars.githubusercontent.com/u/92232959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickGlizzay"><b>NickGlizzay</b></a><br><sub>&#64;NickGlizzay</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">347</td>
-<td><a href="https://github.com/nieloaharper"><img src="https://avatars.githubusercontent.com/u/30254086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nieloaharper"><b>Niel Harper</b></a><br><sub>&#64;nieloaharper</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">348</td>
-<td><a href="https://github.com/Nikita-maxipad"><img src="https://avatars.githubusercontent.com/u/206252273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nikita-maxipad"><b>Nikita</b></a><br><sub>&#64;Nikita-maxipad</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">349</td>
-<td><a href="https://github.com/Noreen-Lewis"><img src="https://avatars.githubusercontent.com/u/269264181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noreen-Lewis"><b>DataViz Explorer® Barbados BB &#124; Noreen Lewis</b></a><br><sub>&#64;Noreen-Lewis</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Christ Church, Barbados, West Indies</sub></td>
-</tr>
-<tr>
-<td align="right">350</td>
-<td><a href="https://github.com/nps246"><img src="https://avatars.githubusercontent.com/u/12295978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nps246"><b>nps246</b></a><br><sub>&#64;nps246</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">351</td>
-<td><a href="https://github.com/OntimeNaturals"><img src="https://avatars.githubusercontent.com/u/206473272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OntimeNaturals"><b>Michelle Chase</b></a><br><sub>&#64;OntimeNaturals</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">352</td>
-<td><a href="https://github.com/prospiritweb"><img src="https://avatars.githubusercontent.com/u/6940195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prospiritweb"><b>Gregory S. Gordon</b></a><br><sub>&#64;prospiritweb</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bridgetown, BARBADOS.</sub></td>
-</tr>
-<tr>
-<td align="right">353</td>
-<td><a href="https://github.com/qology-dotbb"><img src="https://avatars.githubusercontent.com/u/330973879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qology-dotbb"><b>Quennel Greaves</b></a><br><sub>&#64;qology-dotbb</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">354</td>
-<td><a href="https://github.com/RichBoyz"><img src="https://avatars.githubusercontent.com/u/43177931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichBoyz"><b>Rodwell Wiltshire</b></a><br><sub>&#64;RichBoyz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">355</td>
-<td><a href="https://github.com/Sakeena-12"><img src="https://avatars.githubusercontent.com/u/87255491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sakeena-12"><b>Sakeena</b></a><br><sub>&#64;Sakeena-12</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">356</td>
-<td><a href="https://github.com/shakeelodle322"><img src="https://avatars.githubusercontent.com/u/77749526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakeelodle322"><b>oshakeel</b></a><br><sub>&#64;shakeelodle322</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">357</td>
-<td><a href="https://github.com/ShamariIshmael"><img src="https://avatars.githubusercontent.com/u/30878003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShamariIshmael"><b>Shamari Ishmael</b></a><br><sub>&#64;ShamariIshmael</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">358</td>
-<td><a href="https://github.com/SheWhoTroubleshoots"><img src="https://avatars.githubusercontent.com/u/339705732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SheWhoTroubleshoots"><b>Rhea Simmons</b></a><br><sub>&#64;SheWhoTroubleshoots</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Bridgetown, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">359</td>
-<td><a href="https://github.com/TamarBryan"><img src="https://avatars.githubusercontent.com/u/83705639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TamarBryan"><b>Tamar Bryan</b></a><br><sub>&#64;TamarBryan</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St. Patricks, Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">360</td>
-<td><a href="https://github.com/teralithincorporated"><img src="https://avatars.githubusercontent.com/u/273003201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teralithincorporated"><b>Teralith Incorporated</b></a><br><sub>&#64;teralithincorporated</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">361</td>
-<td><a href="https://github.com/theGuyCoder"><img src="https://avatars.githubusercontent.com/u/77638607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theGuyCoder"><b>Asukele Harewood</b></a><br><sub>&#64;theGuyCoder</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">362</td>
-<td><a href="https://github.com/Theonnah"><img src="https://avatars.githubusercontent.com/u/33227171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theonnah"><b>Theo Jannah</b></a><br><sub>&#64;Theonnah</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">363</td>
-<td><a href="https://github.com/TinaAlexander"><img src="https://avatars.githubusercontent.com/u/222646008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TinaAlexander"><b>Tina Alexander</b></a><br><sub>&#64;TinaAlexander</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">364</td>
-<td><a href="https://github.com/VictoriaLP"><img src="https://avatars.githubusercontent.com/u/20934597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VictoriaLP"><b>VictoriaLP</b></a><br><sub>&#64;VictoriaLP</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">365</td>
-<td><a href="https://github.com/visionnova"><img src="https://avatars.githubusercontent.com/u/82102329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visionnova"><b>Reymar Gooding</b></a><br><sub>&#64;visionnova</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">366</td>
-<td><a href="https://github.com/WiConnect"><img src="https://avatars.githubusercontent.com/u/15522524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WiConnect"><b>Byron Gibson</b></a><br><sub>&#64;WiConnect</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados</sub></td>
-</tr>
-<tr>
-<td align="right">367</td>
-<td><a href="https://github.com/worthingcourt"><img src="https://avatars.githubusercontent.com/u/26919554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/worthingcourt"><b>Michael Smith</b></a><br><sub>&#64;worthingcourt</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Barbados, West Indies</sub></td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–367
+
+<details>
+<summary><b>Ranks 101–250</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 101 | [dgi.boss](https://github.com/dg-griff) <sub>&#64;dg-griff</sub> | **1** | 13 | <sub>Barbados</sub> |
+| 102 | [Chad Jason Browne](https://github.com/AgapetosChad) <sub>&#64;AgapetosChad</sub> | **1** | 12 | <sub>Barbados</sub> |
+| 103 | [Alyssa Olivia L Jordan](https://github.com/alyssaolivia) <sub>&#64;alyssaolivia</sub> | **1** | 12 | <sub>Bridgetown, Barbados</sub> |
+| 104 | [Alexander Bahlk](https://github.com/alexanderbahlk) <sub>&#64;alexanderbahlk</sub> | **1** | 10 | <sub>Barbados</sub> |
+| 105 | [Kumar Kirpalani](https://github.com/kkirpalani90) <sub>&#64;kkirpalani90</sub> | **1** | 10 | <sub>Bridgetown, Barbados</sub> |
+| 106 | [Dale Edwards](https://github.com/DLEGolf) <sub>&#64;DLEGolf</sub> | **1** | 9 | <sub>Barbados</sub> |
+| 107 | [Raynel](https://github.com/Rayh23) <sub>&#64;Rayh23</sub> | **1** | 8 | <sub>Barbados</sub> |
+| 108 | [Sheena W.](https://github.com/sheenaxiv) <sub>&#64;sheenaxiv</sub> | **1** | 8 | <sub>Barbados</sub> |
+| 109 | [HakeemT](https://github.com/hakeemt246) <sub>&#64;hakeemt246</sub> | **1** | 7 | <sub>Barbados</sub> |
+| 110 | [Tin Chopper](https://github.com/TinChopper) <sub>&#64;TinChopper</sub> | **1** | 6 | <sub>Barbados</sub> |
+| 111 | [Adriel0Alleyne](https://github.com/adrieloalleyne) <sub>&#64;adrieloalleyne</sub> | **1** | 5 | <sub>Barbados</sub> |
+| 112 | [DariusThorpe](https://github.com/DariusThorpe) <sub>&#64;DariusThorpe</sub> | **1** | 5 | <sub>Barbados</sub> |
+| 113 | [Ceejay C](https://github.com/FamineDT246) <sub>&#64;FamineDT246</sub> | **1** | 5 | <sub>Barbados</sub> |
+| 114 | [kevinbish](https://github.com/kevinbish) <sub>&#64;kevinbish</sub> | **1** | 5 | <sub>Barbados</sub> |
+| 115 | [Kirk Jones](https://github.com/spraggler) <sub>&#64;spraggler</sub> | **1** | 5 | <sub>Barbados</sub> |
+| 116 | [Tennille](https://github.com/tangbaby1) <sub>&#64;tangbaby1</sub> | **1** | 5 | <sub>Barbados</sub> |
+| 117 | [Daniel Devonish](https://github.com/dasdevonish) <sub>&#64;dasdevonish</sub> | **1** | 4 | <sub>Barbados</sub> |
+| 118 | [nyc73](https://github.com/nyc73) <sub>&#64;nyc73</sub> | **1** | 4 | <sub>Saint Michael, Barbados</sub> |
+| 119 | [Alexei Cherubin](https://github.com/acherubin) <sub>&#64;acherubin</sub> | **1** | 3 | <sub>Barbados</sub> |
+| 120 | [Adeyah](https://github.com/AdeyahMcKenzie) <sub>&#64;AdeyahMcKenzie</sub> | **1** | 3 | <sub>Barbados</sub> |
+| 121 | [Antonio](https://github.com/Bajanar3) <sub>&#64;Bajanar3</sub> | **1** | 3 | <sub>Barbados</sub> |
+| 122 | [Chris Halsall](https://github.com/chalsall) <sub>&#64;chalsall</sub> | **1** | 3 | <sub>Barbados</sub> |
+| 123 | [Makeba Proverbs](https://github.com/makebap) <sub>&#64;makebap</sub> | **1** | 3 | <sub>Barbados</sub> |
+| 124 | [Deimarr Callender](https://github.com/lupin246) <sub>&#64;lupin246</sub> | **1** | 2 | <sub>Barbados</sub> |
+| 125 | [Verified ICOs](https://github.com/VerifiedICOs) <sub>&#64;VerifiedICOs</sub> | **1** | 2 | <sub>Barbados</sub> |
+| 126 | [VICO Capital](https://github.com/vicocapital) <sub>&#64;vicocapital</sub> | **1** | 2 | <sub>Barbados</sub> |
+| 127 | [WolfTech Barbados](https://github.com/WolfTechBdos) <sub>&#64;WolfTechBdos</sub> | **1** | 2 | <sub>Bridgetown, Barbados</sub> |
+| 128 | [cdemageocris](https://github.com/cdemageocris) <sub>&#64;cdemageocris</sub> | **1** | 1 | <sub>Barbados</sub> |
+| 129 | [Jelani Nicholls](https://github.com/CodeMasterJay) <sub>&#64;CodeMasterJay</sub> | **1** | 1 | <sub>Barbados</sub> |
+| 130 | [Jahranga Babb](https://github.com/JSTB-1978) <sub>&#64;JSTB-1978</sub> | **1** | 1 | <sub>Barbados</sub> |
+| 131 | [Kadian Clarke](https://github.com/KOCplot) <sub>&#64;KOCplot</sub> | **1** | 1 | <sub>Barbados</sub> |
+| 132 | [Nathan](https://github.com/NathanAgard) <sub>&#64;NathanAgard</sub> | **1** | 1 | <sub>Bridgetown, Barbados</sub> |
+| 133 | [Wordsforausername](https://github.com/Wordsforausername) <sub>&#64;Wordsforausername</sub> | **1** | 1 | <sub>barbados</sub> |
+| 134 | [Andrew Horsford](https://github.com/AJHorsford) <sub>&#64;AJHorsford</sub> | **1** | 0 | <sub>Barbados</sub> |
+| 135 | [Ivanna](https://github.com/IvannaOdle) <sub>&#64;IvannaOdle</sub> | **1** | 0 | <sub>Barbados</sub> |
+| 136 | [Kevin Gilkes](https://github.com/kgilkes) <sub>&#64;kgilkes</sub> | **1** | 0 | <sub>Barbados</sub> |
+| 137 | [Malaquias Mandiocão](https://github.com/malaquiasmandiocao69) <sub>&#64;malaquiasmandiocao69</sub> | **1** | 0 | <sub>Saint Lucy</sub> |
+| 138 | [Ricardo Ellis](https://github.com/ricardoellis) <sub>&#64;ricardoellis</sub> | **1** | 0 | <sub>Barbados</sub> |
+| 139 | [Roland Taylor](https://github.com/rtaylor-am) <sub>&#64;rtaylor-am</sub> | **1** | 0 | <sub>Barbados</sub> |
+| 140 | [Jarad Inniss](https://github.com/JaradInniss) <sub>&#64;JaradInniss</sub> | **0** | 26 | <sub>St. Joseph, Barbados</sub> |
+| 141 | [Thomas Clarke](https://github.com/toonkii) <sub>&#64;toonkii</sub> | **0** | 24 | <sub>Barbados</sub> |
+| 142 | [Alicia A Harewood](https://github.com/theLitcyCoder) <sub>&#64;theLitcyCoder</sub> | **0** | 23 | <sub>Barbados</sub> |
+| 143 | [Sl0hly](https://github.com/Sl0hly) <sub>&#64;Sl0hly</sub> | **0** | 16 | <sub>Barbados</sub> |
+| 144 | [Scott G](https://github.com/selbourne-web) <sub>&#64;selbourne-web</sub> | **0** | 15 | <sub>Barbados</sub> |
+| 145 | [Amelia](https://github.com/amelia188) <sub>&#64;amelia188</sub> | **0** | 14 | <sub>Barbados</sub> |
+| 146 | [Damar](https://github.com/dreameromari) <sub>&#64;dreameromari</sub> | **0** | 14 | <sub>Barbados</sub> |
+| 147 | [Deron Barker](https://github.com/Ogdirdy) <sub>&#64;Ogdirdy</sub> | **0** | 14 | <sub>Barbados</sub> |
+| 148 | [Loki Clarke](https://github.com/badtothebone430) <sub>&#64;badtothebone430</sub> | **0** | 13 | <sub>Barbados</sub> |
+| 149 | [HubHermit](https://github.com/HubHermit) <sub>&#64;HubHermit</sub> | **0** | 13 | <sub>Barbados</sub> |
+| 150 | [Wafiq Harris-Ashby](https://github.com/whashby) <sub>&#64;whashby</sub> | **0** | 12 | <sub>Barbados</sub> |
+| 151 | [Ashlee Gill](https://github.com/merakicodes) <sub>&#64;merakicodes</sub> | **0** | 11 | <sub>Barbados</sub> |
+| 152 | [Javan Chadderton](https://github.com/unoqaz) <sub>&#64;unoqaz</sub> | **0** | 11 | <sub>Barbados</sub> |
+| 153 | [Christopher Walker](https://github.com/chris00walker) <sub>&#64;chris00walker</sub> | **0** | 10 | <sub>Barbados</sub> |
+| 154 | [Karl Goddard](https://github.com/Karlculations) <sub>&#64;Karlculations</sub> | **0** | 10 | <sub>Barbados</sub> |
+| 155 | [Alexander Patrick](https://github.com/alexanderp-k) <sub>&#64;alexanderp-k</sub> | **0** | 9 | <sub>Barbados</sub> |
+| 156 | [DAIndia](https://github.com/DAIndia24) <sub>&#64;DAIndia24</sub> | **0** | 9 | <sub>Bridgetown Barbados</sub> |
+| 157 | [Val B](https://github.com/iisupreme) <sub>&#64;iisupreme</sub> | **0** | 9 | <sub>Barbados</sub> |
+| 158 | [Johann Batson](https://github.com/JBatson1997) <sub>&#64;JBatson1997</sub> | **0** | 9 | <sub>Barbados</sub> |
+| 159 | [Daniel King](https://github.com/Le-Dann) <sub>&#64;Le-Dann</sub> | **0** | 9 | <sub>Barbados</sub> |
+| 160 | [Clyde Alleyne](https://github.com/AlleyneC1) <sub>&#64;AlleyneC1</sub> | **0** | 8 | <sub>Barbados</sub> |
+| 161 | [Jonathan Drakes](https://github.com/jonathandrakesdev) <sub>&#64;jonathandrakesdev</sub> | **0** | 8 | <sub>Bridgetown, Barbados</sub> |
+| 162 | [Juwon Forde](https://github.com/jukiforde) <sub>&#64;jukiforde</sub> | **0** | 8 | <sub>Barbados</sub> |
+| 163 | [Delano Frederick](https://github.com/Readerman1) <sub>&#64;Readerman1</sub> | **0** | 8 | <sub>Barbados</sub> |
+| 164 | [Nathan Reid](https://github.com/ReidsTech) <sub>&#64;ReidsTech</sub> | **0** | 8 | <sub>Barbados</sub> |
+| 165 | [Shakib Small](https://github.com/8pack) <sub>&#64;8pack</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 166 | [Joshua Jupiter](https://github.com/AceTech101) <sub>&#64;AceTech101</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 167 | [Toika Forde](https://github.com/fairlady96) <sub>&#64;fairlady96</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 168 | [Michelle Carmichael](https://github.com/Mimicarmi) <sub>&#64;Mimicarmi</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 169 | [mwarne97](https://github.com/mwarne97) <sub>&#64;mwarne97</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 170 | [Nasean Belgrave](https://github.com/Nasean03) <sub>&#64;Nasean03</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 171 | [McCallum Clarke](https://github.com/vantablade-ai) <sub>&#64;vantablade-ai</sub> | **0** | 7 | <sub>Barbados / Florida</sub> |
+| 172 | [Cherise](https://github.com/CheriseTrotman) <sub>&#64;CheriseTrotman</sub> | **0** | 6 | <sub>Barbados</sub> |
+| 173 | [Caribbean New Media](https://github.com/cnm-Git) <sub>&#64;cnm-Git</sub> | **0** | 6 | <sub>Barbados</sub> |
+| 174 | [Draculust](https://github.com/Draculust) <sub>&#64;Draculust</sub> | **0** | 6 | <sub>barbados</sub> |
+| 175 | [Peter](https://github.com/guycpsi) <sub>&#64;guycpsi</sub> | **0** | 6 | <sub>BarbADOS</sub> |
+| 176 | [Keemar Haynes](https://github.com/Keemar246) <sub>&#64;Keemar246</sub> | **0** | 6 | <sub>Barbados</sub> |
+| 177 | [Mali Carter](https://github.com/malitech-adm) <sub>&#64;malitech-adm</sub> | **0** | 6 | <sub>Bridgetown, Barbados</sub> |
+| 178 | [mrtwisterfigytebe](https://github.com/mrtwisterfigytebe) <sub>&#64;mrtwisterfigytebe</sub> | **0** | 6 | <sub>Barbados (BB)</sub> |
+| 179 | [Nakeshia Lorde](https://github.com/nakeshial-hyuna) <sub>&#64;nakeshial-hyuna</sub> | **0** | 6 | <sub>Barbados</sub> |
+| 180 | [0xKeNroM](https://github.com/Bajankenrom) <sub>&#64;Bajankenrom</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 181 | [NexusPlatform](https://github.com/BobbyCave246) <sub>&#64;BobbyCave246</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 182 | [Rodney A Singh](https://github.com/carib2dbone) <sub>&#64;carib2dbone</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 183 | [Danielle](https://github.com/DivergentDani) <sub>&#64;DivergentDani</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 184 | [Rich Prosper](https://github.com/RichProsper) <sub>&#64;RichProsper</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 185 | [Shaquile &quot;Victor&quot; Clarke](https://github.com/Shaquile-Clarke) <sub>&#64;Shaquile-Clarke</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 186 | [Shay Stabler-Morris](https://github.com/shayymd) <sub>&#64;shayymd</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 187 | [Adam Wood](https://github.com/AdamVWood) <sub>&#64;AdamVWood</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 188 | [Aiyana Reid](https://github.com/Aiyana246) <sub>&#64;Aiyana246</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 189 | [Daniel Clarke](https://github.com/Danc22) <sub>&#64;Danc22</sub> | **0** | 4 | <sub>Bridgetown, Barbados</sub> |
+| 190 | [Derek Olalehe](https://github.com/derekolalehe) <sub>&#64;derekolalehe</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 191 | [five92 LLC](https://github.com/five92llc) <sub>&#64;five92llc</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 192 | [Martin Williams](https://github.com/HMartinW) <sub>&#64;HMartinW</sub> | **0** | 4 | <sub>Rockley Resort, Barbados</sub> |
+| 193 | [Hugh Patrick Greene](https://github.com/Hughtech) <sub>&#64;Hughtech</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 194 | [Jeremy Stephen](https://github.com/jeremystephen) <sub>&#64;jeremystephen</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 195 | [Jerod Thompson-Springer](https://github.com/jerodthompie) <sub>&#64;jerodthompie</sub> | **0** | 4 | <sub>Bridgetown Barbados</sub> |
+| 196 | [Mario Parris](https://github.com/marioparris-qless) <sub>&#64;marioparris-qless</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 197 | [Nelson](https://github.com/nvasconcelos22) <sub>&#64;nvasconcelos22</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 198 | [pewwotlakosta](https://github.com/pewwotlakosta) <sub>&#64;pewwotlakosta</sub> | **0** | 4 | <sub>Barbados (BB)</sub> |
+| 199 | [Sean Cooke](https://github.com/SC-Golf) <sub>&#64;SC-Golf</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 200 | [semingdragonstar](https://github.com/semingdragonstar) <sub>&#64;semingdragonstar</sub> | **0** | 4 | <sub>Barbados (BB)</sub> |
+| 201 | [Justin Robinson](https://github.com/SheriffJDR) <sub>&#64;SheriffJDR</sub> | **0** | 4 | <sub>Bridgetown, Barbados</sub> |
+| 202 | [Jason King](https://github.com/tpsretard) <sub>&#64;tpsretard</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 203 | [Tre Davis](https://github.com/TreXcode246) <sub>&#64;TreXcode246</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 204 | [Zindzi McCollin](https://github.com/Zindzi01) <sub>&#64;Zindzi01</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 205 | [Alana Benjamin](https://github.com/alanabenjamin) <sub>&#64;alanabenjamin</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 206 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 207 | [bibishkagold](https://github.com/bibishkagold) <sub>&#64;bibishkagold</sub> | **0** | 3 | <sub>Barbados (BB)</sub> |
+| 208 | [Kassidee Lewis](https://github.com/ChieftanRat) <sub>&#64;ChieftanRat</sub> | **0** | 3 | <sub>Bridgetown, Barbados</sub> |
+| 209 | [DarioRebirth](https://github.com/DarioRebirth) <sub>&#64;DarioRebirth</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 210 | [Adrian Shillingford](https://github.com/javalord246) <sub>&#64;javalord246</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 211 | [John Mark Samuel](https://github.com/JohnMarksamuel1777) <sub>&#64;JohnMarksamuel1777</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 212 | [KemarM](https://github.com/KemarM) <sub>&#64;KemarM</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 213 | [PMedford](https://github.com/Pedromedford) <sub>&#64;Pedromedford</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 214 | [R-Chase-MRC](https://github.com/R-Chase-MRC) <sub>&#64;R-Chase-MRC</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 215 | [Her&#95;IT](https://github.com/RheaS19) <sub>&#64;RheaS19</sub> | **0** | 3 | <sub>Bridgetown, Barbados</sub> |
+| 216 | [Jaye](https://github.com/ThJaye) <sub>&#64;ThJaye</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 217 | [Wobbla](https://github.com/Wobbla) <sub>&#64;Wobbla</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 218 | [Chadaine Austin](https://github.com/ChadaineAustin) <sub>&#64;ChadaineAustin</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 219 | [Aldan ChaoSTorMZ Parris](https://github.com/ChaoSTorMz) <sub>&#64;ChaoSTorMz</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 220 | [Chrisanna Devonish](https://github.com/ChrisannaDevonish) <sub>&#64;ChrisannaDevonish</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 221 | [Ramona](https://github.com/CodenameRamona) <sub>&#64;CodenameRamona</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 222 | [Ralph Ifill](https://github.com/cooloutnow) <sub>&#64;cooloutnow</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 223 | [Charles Pile](https://github.com/cpnetconsultancy-dev) <sub>&#64;cpnetconsultancy-dev</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 224 | [Charles](https://github.com/csrwhite) <sub>&#64;csrwhite</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 225 | [Dwailan Forde](https://github.com/DwailanF) <sub>&#64;DwailanF</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 226 | [Gtck](https://github.com/Gato888tkn) <sub>&#64;Gato888tkn</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 227 | [Kathy-Lynn Ward](https://github.com/KathyLynnWard) <sub>&#64;KathyLynnWard</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 228 | [Svetlana de Freitas](https://github.com/Lana-Defreitas) <sub>&#64;Lana-Defreitas</sub> | **0** | 2 | <sub>Barbados, Caribbean</sub> |
+| 229 | [Omia Lynch](https://github.com/mia1k) <sub>&#64;mia1k</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 230 | [Michael Mayers](https://github.com/mike-mayers) <sub>&#64;mike-mayers</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 231 | [John Bonnett](https://github.com/Nuffwuk) <sub>&#64;Nuffwuk</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 232 | [Pafet Coin](https://github.com/Pafetcoin) <sub>&#64;Pafetcoin</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 233 | [Runako Gittens](https://github.com/runakog-rgb) <sub>&#64;runakog-rgb</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 234 | [Anderson Shorey](https://github.com/sagAshorey) <sub>&#64;sagAshorey</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 235 | [Samieka Price](https://github.com/SamiekaP) <sub>&#64;SamiekaP</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 236 | [Simmone Cummins](https://github.com/Simmone-tech) <sub>&#64;Simmone-tech</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 237 | [Torian Waldron](https://github.com/torianwaldron) <sub>&#64;torianwaldron</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 238 | [Victory Solutions Barbados](https://github.com/victorysol) <sub>&#64;victorysol</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 239 | [H Andrew Jordan](https://github.com/xstreamservices) <sub>&#64;xstreamservices</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 240 | [1Boring&#95;Dev](https://github.com/1CoolGamer1) <sub>&#64;1CoolGamer1</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 241 | [nikita waithe](https://github.com/akanikita) <sub>&#64;akanikita</sub> | **0** | 1 | <sub>barbados</sub> |
+| 242 | [A-Team Automobile Rentals](https://github.com/ateamcarrentals) <sub>&#64;ateamcarrentals</sub> | **0** | 1 | <sub>My Lord&#39;s Hill, St. Michael, Ba…</sub> |
+| 243 | [Andrew Ward](https://github.com/AwardPhotoGraphics) <sub>&#64;AwardPhotoGraphics</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 244 | [BajanRocky](https://github.com/BajanRocky) <sub>&#64;BajanRocky</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 245 | [Baroow](https://github.com/baroow-app) <sub>&#64;baroow-app</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 246 | [Marlon Oxley](https://github.com/BboyEd) <sub>&#64;BboyEd</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 247 | [Keitaro Wiltshire](https://github.com/BTKeitaro) <sub>&#64;BTKeitaro</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 248 | [Christopher Lowe](https://github.com/calsoftwaresolutions) <sub>&#64;calsoftwaresolutions</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 249 | [Chaddain](https://github.com/Chaddain) <sub>&#64;Chaddain</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 250 | [Kent Bridgeman](https://github.com/cyberkams) <sub>&#64;cyberkams</sub> | **0** | 1 | <sub>Barbados</sub> |
+
+</details>
+
+<details>
+<summary><b>Ranks 251–367</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 251 | [Dirk Hernandez](https://github.com/DirkHernandez) <sub>&#64;DirkHernandez</sub> | **0** | 1 | <sub>Bridgetown, Barbados</sub> |
+| 252 | [Damien Bradshaw](https://github.com/dmnbrdshw) <sub>&#64;dmnbrdshw</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 253 | [Eden Hope Augustus](https://github.com/edenaugustus) <sub>&#64;edenaugustus</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 254 | [Fields Air Services &amp; Transport - FAST](https://github.com/FASTFieldsAirServicesTransport) <sub>&#64;FASTFieldsAirServicesTransport</sub> | **0** | 1 | <sub>Grantley Adams International Ai…</sub> |
+| 255 | [Fatima Lokhat](https://github.com/fatima1995) <sub>&#64;fatima1995</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 256 | [Gwinn James](https://github.com/gwinnjames) <sub>&#64;gwinnjames</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 257 | [Selbourne](https://github.com/Hall3y) <sub>&#64;Hall3y</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 258 | [Hworthc](https://github.com/hworthc) <sub>&#64;hworthc</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 259 | [Tyrell Corbin](https://github.com/IRell) <sub>&#64;IRell</sub> | **0** | 1 | <sub>Bridgetown Barbados</sub> |
+| 260 | [Jefferson greenidge](https://github.com/Jeffersonleotta) <sub>&#64;Jeffersonleotta</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 261 | [Kaspar Reyes Eldin](https://github.com/Kaspar-Threadsplicer) <sub>&#64;Kaspar-Threadsplicer</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 262 | [Liliana](https://github.com/kFurukawa068) <sub>&#64;kFurukawa068</sub> | **0** | 1 | <sub>Vieja Barbados</sub> |
+| 263 | [Leonardo Kunar](https://github.com/leonardokunar) <sub>&#64;leonardokunar</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 264 | [Matthew O&#39;N.S Jordan](https://github.com/lonroojdoaguchonmank) <sub>&#64;lonroojdoaguchonmank</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 265 | [Meticulous1](https://github.com/Meticulous1) <sub>&#64;Meticulous1</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 266 | [Nicholas Smith](https://github.com/nicholass-hyuna) <sub>&#64;nicholass-hyuna</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 267 | [Nicholas Smith](https://github.com/NicholasSmith753) <sub>&#64;NicholasSmith753</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 268 | [OVIE PETER](https://github.com/oivekings) <sub>&#64;oivekings</sub> | **0** | 1 | <sub>ST. MICHAEL, BARBADOS</sub> |
+| 269 | [Floyd](https://github.com/ptcoach) <sub>&#64;ptcoach</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 270 | [Ranaco](https://github.com/Ranaco-Phillips) <sub>&#64;Ranaco-Phillips</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 271 | [Randy Forde](https://github.com/RandyF84) <sub>&#64;RandyF84</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 272 | [Rashon Taitt](https://github.com/RashonTaitt) <sub>&#64;RashonTaitt</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 273 | [Sachin Ellcock](https://github.com/Rj246) <sub>&#64;Rj246</sub> | **0** | 1 | <sub>Bridgetown, Barbados</sub> |
+| 274 | [Rashida Olivia Daisley](https://github.com/RODaisley) <sub>&#64;RODaisley</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 275 | [Rodwell](https://github.com/Roddie45) <sub>&#64;Roddie45</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 276 | [RolandClarke](https://github.com/RolandClarke) <sub>&#64;RolandClarke</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 277 | [Rust8800](https://github.com/Rust8800) <sub>&#64;Rust8800</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 278 | [Shan](https://github.com/ShaniceW) <sub>&#64;ShaniceW</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 279 | [Sheree](https://github.com/sheriane) <sub>&#64;sheriane</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 280 | [SRCad20](https://github.com/Srcad20) <sub>&#64;Srcad20</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 281 | [Starsnits90](https://github.com/Starsnits90) <sub>&#64;Starsnits90</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 282 | [studio51printsbb26](https://github.com/studio51printsbb26) <sub>&#64;studio51printsbb26</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 283 | [Shisui](https://github.com/ThatShisui) <sub>&#64;ThatShisui</sub> | **0** | 1 | <sub>Bridgetown, Barbados</sub> |
+| 284 | [TheComputerGuyz](https://github.com/TheComputerGuyz246) <sub>&#64;TheComputerGuyz246</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 285 | [omniphoros](https://github.com/tyresehamblin) <sub>&#64;tyresehamblin</sub> | **0** | 1 | <sub>Bridgetown, Barbados</sub> |
+| 286 | [Matthew](https://github.com/00pies) <sub>&#64;00pies</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 287 | [Jason King](https://github.com/246Tech) <sub>&#64;246Tech</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 288 | [Donald Adib](https://github.com/adib01715) <sub>&#64;adib01715</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 289 | [Name](https://github.com/ahmehleeyoubeesee) <sub>&#64;ahmehleeyoubeesee</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 290 | [Steve Johnson](https://github.com/allincyber) <sub>&#64;allincyber</sub> | **0** | 0 | <sub>Bridgetown, Barbados</sub> |
+| 291 | [Andrew E. Browne](https://github.com/andrewebrowne) <sub>&#64;andrewebrowne</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 292 | [Cy-Pexx](https://github.com/appexseasonholidays-afk) <sub>&#64;appexseasonholidays-afk</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 293 | [Ashford Reyes](https://github.com/areyes80) <sub>&#64;areyes80</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 294 | [Amit](https://github.com/auttamchandani) <sub>&#64;auttamchandani</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 295 | [Adrian T](https://github.com/bamboofloat-spec) <sub>&#64;bamboofloat-spec</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 296 | [Ange](https://github.com/BARADONTSTOP) <sub>&#64;BARADONTSTOP</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 297 | [Barbados Corporate Investigators](https://github.com/barbadoscorporateinvestigator) <sub>&#64;barbadoscorporateinvestigator</sub> | **0** | 0 | <sub>BARBADOS</sub> |
+| 298 | [Bass](https://github.com/Bass742) <sub>&#64;Bass742</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 299 | [Steve](https://github.com/Beach-Comber) <sub>&#64;Beach-Comber</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 300 | [Ric25](https://github.com/Bill7188) <sub>&#64;Bill7188</sub> | **0** | 0 | <sub>Bridgetown, Barbados.</sub> |
+| 301 | [BimOSCreator](https://github.com/Bim-OS) <sub>&#64;Bim-OS</sub> | **0** | 0 | <sub>Saint Philip, Barbados</sub> |
+| 302 | [Bookkeeper&#39;s Edge](https://github.com/BookkeepersEdge) <sub>&#64;BookkeepersEdge</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 303 | [Brent Everett](https://github.com/cbrenteverett) <sub>&#64;cbrenteverett</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 304 | [cesite maintenance](https://github.com/cesitemaintenance) <sub>&#64;cesitemaintenance</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 305 | [J Malcolm Patrick](https://github.com/cruisin1) <sub>&#64;cruisin1</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 306 | [Demar Brathwaite](https://github.com/Daez) <sub>&#64;Daez</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 307 | [David Reid](https://github.com/davidreid233) <sub>&#64;davidreid233</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 308 | [Dainia](https://github.com/daynajames288-cell) <sub>&#64;daynajames288-cell</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 309 | [Desler1one](https://github.com/Desler1one) <sub>&#64;Desler1one</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 310 | [&#96; ܀ 𝑰𝒕 𝒚𝒐𝒖𝒓 𝒅𝒆𝒔𝒕𝒊𝒏𝒚࿐](https://github.com/destinyaymes14) <sub>&#64;destinyaymes14</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 311 | [Dr Buble](https://github.com/drebuble) <sub>&#64;drebuble</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 312 | [Andre Trotman](https://github.com/dredesigner43) <sub>&#64;dredesigner43</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 313 | [Drive Barbados](https://github.com/drivebarbados85) <sub>&#64;drivebarbados85</sub> | **0** | 0 | <sub>Henrys Ville, 786 Fontabelle Ro…</sub> |
+| 314 | [EBi Programming](https://github.com/ebiprogramming) <sub>&#64;ebiprogramming</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 315 | [Edward Agnew](https://github.com/edwardagnew) <sub>&#64;edwardagnew</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 316 | [Andrew Browne](https://github.com/eustonmedia) <sub>&#64;eustonmedia</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 317 | [Fallon](https://github.com/fallonbest) <sub>&#64;fallonbest</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 318 | [Fayefin](https://github.com/fayefinisterre) <sub>&#64;fayefinisterre</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 319 | [Jamal Flavius](https://github.com/FlavioFosure) <sub>&#64;FlavioFosure</sub> | **0** | 0 | <sub>Bridgetown Barbados</sub> |
+| 320 | [🌊](https://github.com/FoxFoxidk) <sub>&#64;FoxFoxidk</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 321 | [Freespinner](https://github.com/Freespinner7) <sub>&#64;Freespinner7</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 322 | [GBH](https://github.com/Georgebelgraveherbert) <sub>&#64;Georgebelgraveherbert</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 323 | [Kathy-Lynn Ward](https://github.com/GoCreativeKW) <sub>&#64;GoCreativeKW</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 324 | [Mark Hassell](https://github.com/hass-avocado) <sub>&#64;hass-avocado</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 325 | [Helen David](https://github.com/helendavid) <sub>&#64;helendavid</sub> | **0** | 0 | <sub>Bridgecot, Barbados</sub> |
+| 326 | [Horace W Lashley](https://github.com/hlashley) <sub>&#64;hlashley</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 327 | [HugeCatastrophe](https://github.com/HugeCatastrophe) <sub>&#64;HugeCatastrophe</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 328 | [IanB](https://github.com/ianb-advisor) <sub>&#64;ianb-advisor</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 329 | [scargxd](https://github.com/iHNDRXX) <sub>&#64;iHNDRXX</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 330 | [iTee Webee](https://github.com/iteewebee) <sub>&#64;iteewebee</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 331 | [Justin](https://github.com/JayyWong4x) <sub>&#64;JayyWong4x</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 332 | [Jonathan Nurse](https://github.com/jonathannurse) <sub>&#64;jonathannurse</sub> | **0** | 0 | <sub>Jackmans, St. Michael, Barbados</sub> |
+| 333 | [Jason Sobers](https://github.com/jsobers-vn) <sub>&#64;jsobers-vn</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 334 | [tyree](https://github.com/KingPacs) <sub>&#64;KingPacs</sub> | **0** | 0 | <sub>bridgetown barbados</sub> |
+| 335 | [kwame senpai](https://github.com/kwame-senpai) <sub>&#64;kwame-senpai</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 336 | [Kyle Griffith](https://github.com/kylerts) <sub>&#64;kylerts</sub> | **0** | 0 | <sub>Bridgetown, Barbados</sub> |
+| 337 | [Lil Blinga](https://github.com/lil-blinga13) <sub>&#64;lil-blinga13</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 338 | [Maksim](https://github.com/maksimtusupov) <sub>&#64;maksimtusupov</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 339 | [Amelia Deterville](https://github.com/mellowqueen1) <sub>&#64;mellowqueen1</sub> | **0** | 0 | <sub>Barbados,St.Micheal,Cave Hill</sub> |
+| 340 | [Mysta Graham](https://github.com/MishaelGraham) <sub>&#64;MishaelGraham</sub> | **0** | 0 | <sub>Bridgetown, Barbados</sub> |
+| 341 | [🌊](https://github.com/MissBr4tty) <sub>&#64;MissBr4tty</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 342 | [Naggie](https://github.com/nagj14) <sub>&#64;nagj14</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 343 | [nhurley2007](https://github.com/nhurley2007) <sub>&#64;nhurley2007</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 344 | [Nicholas Knight](https://github.com/Nhykohlus) <sub>&#64;Nhykohlus</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 345 | [Nicholas Grannum](https://github.com/NickGG1995) <sub>&#64;NickGG1995</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 346 | [NickGlizzay](https://github.com/NickGlizzay) <sub>&#64;NickGlizzay</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 347 | [Niel Harper](https://github.com/nieloaharper) <sub>&#64;nieloaharper</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 348 | [Nikita](https://github.com/Nikita-maxipad) <sub>&#64;Nikita-maxipad</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 349 | [DataViz Explorer® Barbados BB &#124; Noreen…](https://github.com/Noreen-Lewis) <sub>&#64;Noreen-Lewis</sub> | **0** | 0 | <sub>Christ Church, Barbados, West I…</sub> |
+| 350 | [nps246](https://github.com/nps246) <sub>&#64;nps246</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 351 | [Michelle Chase](https://github.com/OntimeNaturals) <sub>&#64;OntimeNaturals</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 352 | [Gregory S. Gordon](https://github.com/prospiritweb) <sub>&#64;prospiritweb</sub> | **0** | 0 | <sub>Bridgetown, BARBADOS.</sub> |
+| 353 | [Quennel Greaves](https://github.com/qology-dotbb) <sub>&#64;qology-dotbb</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 354 | [Rodwell Wiltshire](https://github.com/RichBoyz) <sub>&#64;RichBoyz</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 355 | [Sakeena](https://github.com/Sakeena-12) <sub>&#64;Sakeena-12</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 356 | [oshakeel](https://github.com/shakeelodle322) <sub>&#64;shakeelodle322</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 357 | [Shamari Ishmael](https://github.com/ShamariIshmael) <sub>&#64;ShamariIshmael</sub> | **0** | 0 | <sub>Bridgetown, Barbados</sub> |
+| 358 | [Rhea Simmons](https://github.com/SheWhoTroubleshoots) <sub>&#64;SheWhoTroubleshoots</sub> | **0** | 0 | <sub>Bridgetown, Barbados</sub> |
+| 359 | [Tamar Bryan](https://github.com/TamarBryan) <sub>&#64;TamarBryan</sub> | **0** | 0 | <sub>St. Patricks, Barbados</sub> |
+| 360 | [Teralith Incorporated](https://github.com/teralithincorporated) <sub>&#64;teralithincorporated</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 361 | [Asukele Harewood](https://github.com/theGuyCoder) <sub>&#64;theGuyCoder</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 362 | [Theo Jannah](https://github.com/Theonnah) <sub>&#64;Theonnah</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 363 | [Tina Alexander](https://github.com/TinaAlexander) <sub>&#64;TinaAlexander</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 364 | [VictoriaLP](https://github.com/VictoriaLP) <sub>&#64;VictoriaLP</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 365 | [Reymar Gooding](https://github.com/visionnova) <sub>&#64;visionnova</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 366 | [Byron Gibson](https://github.com/WiConnect) <sub>&#64;WiConnect</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 367 | [Michael Smith](https://github.com/worthingcourt) <sub>&#64;worthingcourt</sub> | **0** | 0 | <sub>Barbados, West Indies</sub> |
+
+</details>
+
+## 📍 By city
+
+<details>
+<summary><b>Top 4 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Bridgetown | 26 | ████████ | #18 <a href="https://github.com/mr-emreerturk">&#64;mr-emreerturk</a> |
+| Bridgetown Barbados | 5 | █▌ | #156 <a href="https://github.com/DAIndia24">&#64;DAIndia24</a> |
+| Barbados (BB) | 4 | █▎ | #178 <a href="https://github.com/mrtwisterfigytebe">&#64;mrtwisterfigytebe</a> |
+| Christ Church | 3 | ▉ | #16 <a href="https://github.com/EnSabanNur">&#64;EnSabanNur</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -2604,7 +1037,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./bangladesh.md">← 🇧🇩 Bangladesh</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./belarus.md">🇧🇾 Belarus →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

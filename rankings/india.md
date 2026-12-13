@@ -4,39 +4,40 @@
 
 # 🇮🇳 India
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/india.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/india.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/india.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 12 Dec 2026 | <a href="../data/IN.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.3M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IN.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/TheAlgorithms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAlgorithms/Python"><b>TheAlgorithms/Python</b></a><br><sub>All Algorithms implemented in Python</sub></td>
 <td align="right"><b>226,784</b></td>
 <td align="right">51,376</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/Hack-with-Github.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hack-with-Github/Awesome-Hacking"><b>Hack-with-Github/Awesome-Hacking</b></a><br><sub>A collection of various awesome lists for hackers, pentesters and security researchers</sub></td>
 <td align="right"><b>128,025</b></td>
 <td align="right">11,158</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/debpalash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/debpalash/VoiceStudio"><b>debpalash/VoiceStudio</b></a><br><sub>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictat…</sub></td>
 <td align="right"><b>126,518</b></td>
 <td align="right">14,229</td>
@@ -724,6 +725,35 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>19 languages</b> — led by Python (24 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 24 | ████████ | 862k | #1 <a href="https://github.com/TheAlgorithms/Python">TheAlgorithms/Python</a> |
+| No language detected | 16 | █████▍ | 362k | #2 <a href="https://github.com/Hack-with-Github/Awesome-Hacking">Hack-with-Github/Awesome-Hacking</a> |
+| JavaScript | 12 | ████ | 217k | #5 <a href="https://github.com/anuraghazra/github-readme-stats">anuraghazra/github-readme-stats</a> |
+| TypeScript | 9 | ███ | 153k | #8 <a href="https://github.com/abhigyanpatwari/GitNexus">abhigyanpatwari/GitNexus</a> |
+| Java | 6 | ██ | 120k | #6 <a href="https://github.com/TheAlgorithms/Java">TheAlgorithms/Java</a> |
+| PHP | 4 | █▍ | 79k | #18 <a href="https://github.com/bagisto/bagisto">bagisto/bagisto</a> |
+| Rust | 3 | █ | 83k | #9 <a href="https://github.com/juspay/hyperswitch">juspay/hyperswitch</a> |
+| Go | 3 | █ | 67k | #21 <a href="https://github.com/knadh/listmonk">knadh/listmonk</a> |
+| Dart | 3 | █ | 61k | #25 <a href="https://github.com/mitesh77/Best-Flutter-UI-Templates">mitesh77/Best-Flutter-UI-Templates</a> |
+| Shell | 3 | █ | 33k | #41 <a href="https://github.com/ramitsurana/awesome-kubernetes">ramitsurana/awesome-kubernetes</a> |
+| C# | 3 | █ | 30k | #61 <a href="https://github.com/MathewSachin/Captura">MathewSachin/Captura</a> |
+| C++ | 2 | ▋ | 70k | #15 <a href="https://github.com/TheAlgorithms/C-Plus-Plus">TheAlgorithms/C-Plus-Plus</a> |
+| C | 2 | ▋ | 30k | #26 <a href="https://github.com/TheAlgorithms/C">TheAlgorithms/C</a> |
+| CSS | 2 | ▋ | 28k | #31 <a href="https://github.com/uvdesk/community-skeleton">uvdesk/community-skeleton</a> |
+| HTML | 2 | ▋ | 23k | #49 <a href="https://github.com/adityatelange/hugo-PaperMod">adityatelange/hugo-PaperMod</a> |
+| Jupyter Notebook | 2 | ▋ | 21k | #54 <a href="https://github.com/AkashSingh3031/The-Complete-FAANG-Preparation">AkashSingh3031/The-Complete-FAANG-Prepa…</a> |
+| Kotlin | 2 | ▋ | 21k | #57 <a href="https://github.com/Shabinder/SpotiFlyer">Shabinder/SpotiFlyer</a> |
+| Swift | 1 | ▍ | 17k | #39 <a href="https://github.com/hackiftekhar/IQKeyboardManager">hackiftekhar/IQKeyboardManager</a> |
+| Perl | 1 | ▍ | 8.6k | #82 <a href="https://github.com/sitaramc/gitolite">sitaramc/gitolite</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +766,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Asia:</b> 🇦🇫 <a href="./afghanistan.md">Afghanistan</a> · 🇧🇩 <a href="./bangladesh.md">Bangladesh</a> · 🇧🇹 <a href="./bhutan.md">Bhutan</a> · 🇮🇷 <a href="./iran.md">Iran</a> · 🇲🇻 <a href="./maldives.md">Maldives</a> · 🇳🇵 <a href="./nepal.md">Nepal</a> · 🇵🇰 <a href="./pakistan.md">Pakistan</a> · 🇱🇰 <a href="./sri-lanka.md">Sri Lanka</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./iceland.md">← 🇮🇸 Iceland</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./indonesia.md">🇮🇩 Indonesia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

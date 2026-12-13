@@ -4,39 +4,40 @@
 
 # 🇦🇺 Australia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/australia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/australia.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/australia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 187</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 12 Dec 2026 | <a href="../data/AU.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.4M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AU.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazygit"><b>jesseduffield/lazygit</b></a><br><sub>simple terminal UI for git commands</sub></td>
 <td align="right"><b>84,467</b></td>
 <td align="right">3,261</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazydocker"><b>jesseduffield/lazydocker</b></a><br><sub>The lazier way to manage everything docker</sub></td>
 <td align="right"><b>53,629</b></td>
 <td align="right">1,801</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Donchitos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Donchitos/Claude-Code-Game-Studios"><b>Donchitos/Claude-Code-Game-Studios</b></a><br><sub>Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mir…</sub></td>
 <td align="right"><b>42,953</b></td>
 <td align="right">5,658</td>
@@ -724,6 +725,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by Go (19 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Go | 19 | ████████ | 341k | #1 <a href="https://github.com/jesseduffield/lazygit">jesseduffield/lazygit</a> |
+| JavaScript | 15 | ██████▍ | 258k | #7 <a href="https://github.com/atlassian/react-beautiful-dnd">atlassian/react-beautiful-dnd</a> |
+| TypeScript | 11 | ████▋ | 166k | #4 <a href="https://github.com/webadderallorg/Recordly">webadderallorg/Recordly</a> |
+| No language detected | 8 | ███▍ | 78k | #12 <a href="https://github.com/viraptor/reverse-interview">viraptor/reverse-interview</a> |
+| Jupyter Notebook | 6 | ██▌ | 90k | #13 <a href="https://github.com/fastai/fastai">fastai/fastai</a> |
+| C# | 6 | ██▌ | 60k | #18 <a href="https://github.com/jasontaylordev/CleanArchitecture">jasontaylordev/CleanArchitecture</a> |
+| Python | 6 | ██▌ | 40k | #59 <a href="https://github.com/a1studmuffin/SpaceshipGenerator">a1studmuffin/SpaceshipGenerator</a> |
+| C | 5 | ██▏ | 51k | #21 <a href="https://github.com/nicbarker/clay">nicbarker/clay</a> |
+| C++ | 4 | █▋ | 78k | #6 <a href="https://github.com/BVLC/caffe">BVLC/caffe</a> |
+| Shell | 3 | █▎ | 60k | #3 <a href="https://github.com/Donchitos/Claude-Code-Game-Studios">Donchitos/Claude-Code-Game-Studios</a> |
+| Rust | 3 | █▎ | 20k | #56 <a href="https://github.com/xingkongliang/skills-manager">xingkongliang/skills-manager</a> |
+| Swift | 3 | █▎ | 20k | #50 <a href="https://github.com/yonaskolb/XcodeGen">yonaskolb/XcodeGen</a> |
+| Kotlin | 2 | ▉ | 19k | #30 <a href="https://github.com/orhanobut/logger">orhanobut/logger</a> |
+| Java | 2 | ▉ | 17k | #38 <a href="https://github.com/jhy/jsoup">jhy/jsoup</a> |
+| Perl | 1 | ▍ | 20k | #19 <a href="https://github.com/brendangregg/FlameGraph">brendangregg/FlameGraph</a> |
+| D | 1 | ▍ | 13k | #33 <a href="https://github.com/abraunegg/onedrive">abraunegg/onedrive</a> |
+| PHP | 1 | ▍ | 11k | #43 <a href="https://github.com/squizlabs/PHP_CodeSniffer">squizlabs/PHP&#95;CodeSniffer</a> |
+| Visual Basic .NET | 1 | ▍ | 9.6k | #48 <a href="https://github.com/IridiumIO/CompactGUI">IridiumIO/CompactGUI</a> |
+| Ruby | 1 | ▍ | 6.8k | #67 <a href="https://github.com/sj26/mailcatcher">sj26/mailcatcher</a> |
+| CSS | 1 | ▍ | 5.4k | #91 <a href="https://github.com/steshaw/plt">steshaw/plt</a> |
+| HTML | 1 | ▍ | 5.3k | #92 <a href="https://github.com/durgeshsamariya/awesome-github-profile-readme-templates">durgeshsamariya/awesome-github-profile-…</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +768,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Australia and New Zealand:</b> 🇨🇽 <a href="./christmas-island.md">Christmas Island</a> · 🇨🇨 <a href="./cocos-keeling-islands.md">Cocos (Keeling) Islands</a> · 🇳🇿 <a href="./new-zealand.md">New Zealand</a> · 🇳🇫 <a href="./norfolk-island.md">Norfolk Island</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./aruba.md">← 🇦🇼 Aruba</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./austria.md">🇦🇹 Austria →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

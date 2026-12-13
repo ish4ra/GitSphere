@@ -4,41 +4,42 @@
 
 # 🇬🇳 Guinea
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/guinea.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/guinea.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 402</sub></a> | <a href="./contributors/guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 109</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/GN.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;358 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GN.json">JSON</a>
 
 > **Not yet re-verified.** 3 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/sitatec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sitatec/Taluxi-Open-Source"><b>sitatec/Taluxi-Open-Source</b></a><br><sub>Open source uber-like apps (passenger/driver) built with Flutter</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">49</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/sudomarc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudomarc/NETWATCH"><b>sudomarc/NETWATCH</b></a><br><sub>Netwatch tool by Carbone.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/camara94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camara94/ms-power-bi"><b>camara94/ms-power-bi</b></a><br><sub>Comprendre les bases de Power BI</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">3</td>
@@ -726,6 +727,35 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>19 languages</b> — led by No language detected (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 23 | ████████ | 53 | #3 <a href="https://github.com/camara94/ms-power-bi">camara94/ms-power-bi</a> |
+| HTML | 15 | █████▎ | 26 | #8 <a href="https://github.com/aradradev/abdulsportfolio">aradradev/abdulsportfolio</a> |
+| JavaScript | 12 | ████▏ | 15 | #16 <a href="https://github.com/EORBAH/JavaScript-Tutorial">EORBAH/JavaScript-Tutorial</a> |
+| Python | 11 | ███▉ | 61 | #2 <a href="https://github.com/sudomarc/NETWATCH">sudomarc/NETWATCH</a> |
+| TypeScript | 9 | ███▏ | 17 | #9 <a href="https://github.com/SouleymaneSy7/fyrre-magazine-website">SouleymaneSy7/fyrre-magazine-website</a> |
+| Dart | 6 | ██▏ | 107 | #1 <a href="https://github.com/sitatec/Taluxi-Open-Source">sitatec/Taluxi-Open-Source</a> |
+| PHP | 6 | ██▏ | 5 | #36 <a href="https://github.com/aboubacarmlatamou/aboubacarmlatamou.github.fr-">aboubacarmlatamou/aboubacarmlatamou.git…</a> |
+| CSS | 4 | █▍ | 18 | #5 <a href="https://github.com/hadpro24/django-forms-fieldset">hadpro24/django-forms-fieldset</a> |
+| Java | 2 | ▊ | 13 | #6 <a href="https://github.com/moudjames23/paycard4j">moudjames23/paycard4j</a> |
+| Jupyter Notebook | 2 | ▊ | 5 | #13 <a href="https://github.com/baldehalfa/DS-ML-DL-NLP-G3_IASN-2026">baldehalfa/DS-ML-DL-NLP-G3&#95;IASN-2026</a> |
+| C++ | 2 | ▊ | 3 | #30 <a href="https://github.com/MkabaSk/fetch_user_add_model">MkabaSk/fetch&#95;user&#95;add&#95;model</a> |
+| Go | 1 | ▍ | 22 | #4 <a href="https://github.com/evanxg852000/simpledb-go">evanxg852000/simpledb-go</a> |
+| Ruby | 1 | ▍ | 4 | #12 <a href="https://github.com/Zakui/ChatGem">Zakui/ChatGem</a> |
+| Blade | 1 | ▍ | 2 | #24 <a href="https://github.com/fiicode/fiifoods">fiicode/fiifoods</a> |
+| Kotlin | 1 | ▍ | 2 | #23 <a href="https://github.com/hams94/Kotlin_RecyclerView_CardView">hams94/Kotlin&#95;RecyclerView&#95;CardView</a> |
+| Visual Basic | 1 | ▍ | 2 | #28 <a href="https://github.com/kantelasso/Sbeikalin">kantelasso/Sbeikalin</a> |
+| C# | 1 | ▍ | 1 | #80 <a href="https://github.com/NotPrem/PremKeylogger-ferdig">NotPrem/PremKeylogger-ferdig</a> |
+| Dockerfile | 1 | ▍ | 1 | #90 <a href="https://github.com/soulmouctar/soulmouctar.github.io">soulmouctar/soulmouctar.github.io</a> |
+| Shell | 1 | ▍ | 1 | #45 <a href="https://github.com/cheickdioubate2-svg/dioubate-siem">cheickdioubate2-svg/dioubate-siem</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇸🇭 <a href="./st-helena.md">St. Helena</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./guernsey.md">← 🇬🇬 Guernsey</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./guinea-bissau.md">🇬🇼 Guinea-Bissau →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

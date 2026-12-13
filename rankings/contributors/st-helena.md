@@ -4,19 +4,20 @@
 
 # 🇸🇭 St. Helena
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><a href="../st-helena.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/st-helena.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../st-helena.md">⭐<br><sub>Repositories</sub><br><sub>🟡 15</sub></a> | <a href="../developers/st-helena.md">👥<br><sub>Developers</sub><br><sub>🟢 37</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 13</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **13** | 03 Dec 2026 | <a href="../../data/contributors/SH.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;03&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SH.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>12 Dec 2025</b> to <b>12 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/fcoliveira-utfpr"><img src="https://avatars.githubusercontent.com/u/81457786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcoliveira-utfpr"><b>Fabrício de Oliveira</b></a><br><sub>&#64;fcoliveira-utfpr · 3 followers</sub></td>
 <td align="right"><b>1,152</b></td>
 <td align="right">1,116</td>
@@ -33,7 +34,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/Gabegi"><img src="https://avatars.githubusercontent.com/u/57596641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gabegi"><b>Downloading</b></a><br><sub>&#64;Gabegi · 27 followers</sub></td>
 <td align="right"><b>719</b></td>
 <td align="right">708</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/openprojectlabs"><img src="https://avatars.githubusercontent.com/u/260987096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/openprojectlabs"><b>Open Projects</b></a><br><sub>&#64;openprojectlabs · 0 followers</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">248</td>
@@ -143,6 +144,28 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Dmitry](https://github.com/bitomaxsp) <sub>&#64;bitomaxsp</sub> | **44** | #4 |
+| 🥈 | [Fabrício de Oliveira](https://github.com/fcoliveira-utfpr) <sub>&#64;fcoliveira-utfpr</sub> | **2** | #1 |
+| 🥉 | [Guilherme Loan Schneider](https://github.com/GuilhermeLSchneider) <sub>&#64;GuilhermeLSchneider</sub> | **1** | #9 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Dmitry](https://github.com/bitomaxsp) <sub>&#64;bitomaxsp</sub> | **96** | #4 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -155,7 +178,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./st-barthelemy.md">← 🇧🇱 St. Barthélemy</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./st-kitts-nevis.md">🇰🇳 St. Kitts &amp; Nevis →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

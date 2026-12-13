@@ -4,39 +4,40 @@
 
 # 🇲🇺 Mauritius
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/mauritius.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/mauritius.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 561</sub></a> | <a href="./contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/MU.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MU.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/rahul-thakoor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahul-thakoor/balena-rpiplay"><b>rahul-thakoor/balena-rpiplay</b></a><br><sub>Turn a Raspberry Pi into an Airplay server using RPiPlay to enable screen mirroring on tvs, monitors and projectors.</sub></td>
 <td align="right"><b>1,422</b></td>
 <td align="right">53</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/Cybersecurity-Roadmap"><b>thatstraw/Cybersecurity-Roadmap</b></a></td>
 <td align="right"><b>738</b></td>
 <td align="right">66</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/alcaeus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alcaeus/mongo-php-adapter"><b>alcaeus/mongo-php-adapter</b></a><br><sub>:link: &#91;Deprecated&#93; Adapter to provide ext-mongo interface on top of mongo-php-library</sub></td>
 <td align="right"><b>464</b></td>
 <td align="right">128</td>
@@ -724,6 +725,41 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>25 languages</b> — led by Python (21 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 21 | ████████ | 2.4k | #6 <a href="https://github.com/giriss/comfy-image-saver">giriss/comfy-image-saver</a> |
+| No language detected | 19 | ███████▎ | 1.6k | #2 <a href="https://github.com/thatstraw/Cybersecurity-Roadmap">thatstraw/Cybersecurity-Roadmap</a> |
+| JavaScript | 11 | ████▎ | 750 | #4 <a href="https://github.com/SiZapPaaiGwat/inhuman-cpc.github.io">SiZapPaaiGwat/inhuman-cpc.github.io</a> |
+| PHP | 7 | ██▋ | 638 | #3 <a href="https://github.com/alcaeus/mongo-php-adapter">alcaeus/mongo-php-adapter</a> |
+| C# | 5 | █▉ | 455 | #16 <a href="https://github.com/mscraftsman/generative-ai">mscraftsman/generative-ai</a> |
+| Shell | 4 | █▌ | 1.6k | #1 <a href="https://github.com/rahul-thakoor/balena-rpiplay">rahul-thakoor/balena-rpiplay</a> |
+| Go | 4 | █▌ | 403 | #11 <a href="https://github.com/eznix86/docker-registry-ui">eznix86/docker-registry-ui</a> |
+| Rust | 4 | █▌ | 342 | #13 <a href="https://github.com/rahul-thakoor/rust_gpiozero">rahul-thakoor/rust&#95;gpiozero</a> |
+| HTML | 3 | █▏ | 295 | #8 <a href="https://github.com/Abdur-rahmaanJ/shopcube">Abdur-rahmaanJ/shopcube</a> |
+| TypeScript | 3 | █▏ | 40 | #56 <a href="https://github.com/MrSunshyne/mauritius-dataset-electricity">MrSunshyne/mauritius-dataset-electricity</a> |
+| C | 3 | █▏ | 36 | #64 <a href="https://github.com/Chatur27/Eureka-Kernel-Exynos7885-Q-R">Chatur27/Eureka-Kernel-Exynos7885-Q-R</a> |
+| Dart | 2 | ▊ | 41 | #45 <a href="https://github.com/MaskyS/daily_steps">MaskyS/daily&#95;steps</a> |
+| C++ | 2 | ▊ | 20 | #71 <a href="https://github.com/rahul-thakoor/rgbSliderfiles">rahul-thakoor/rgbSliderfiles</a> |
+| Swift | 1 | ▍ | 356 | #5 <a href="https://github.com/SwiftArchitect/TGPControls">SwiftArchitect/TGPControls</a> |
+| Jupyter Notebook | 1 | ▍ | 231 | #14 <a href="https://github.com/yuvraj108c/4k-video-upscaler-colab">yuvraj108c/4k-video-upscaler-colab</a> |
+| Vue | 1 | ▍ | 158 | #20 <a href="https://github.com/J3-Tech/Vue-Tree-Navigation">J3-Tech/Vue-Tree-Navigation</a> |
+| Visual Basic | 1 | ▍ | 51 | #37 <a href="https://github.com/arwinneil/albanian-virus">arwinneil/albanian-virus</a> |
+| Scala | 1 | ▍ | 22 | #52 <a href="https://github.com/krishnenc/akka-resque">krishnenc/akka-resque</a> |
+| Astro | 1 | ▍ | 14 | #68 <a href="https://github.com/houzyk/thephilosophicalcode">houzyk/thephilosophicalcode</a> |
+| TeX | 1 | ▍ | 10 | #80 <a href="https://github.com/ishwon/opensuse-tex-beamer-tpl">ishwon/opensuse-tex-beamer-tpl</a> |
+| Smali | 1 | ▍ | 9 | #84 <a href="https://github.com/HassanSardar/GBWhatsApp_Raw">HassanSardar/GBWhatsApp&#95;Raw</a> |
+| CMake | 1 | ▍ | 8 | #87 <a href="https://github.com/rahul-thakoor/wamr-sys">rahul-thakoor/wamr-sys</a> |
+| CSS | 1 | ▍ | 7 | #98 <a href="https://github.com/George7h/Module-1-capstone-project">George7h/Module-1-capstone-project</a> |
+| Java | 1 | ▍ | 7 | #92 <a href="https://github.com/saijun97/erp">saijun97/erp</a> |
+| Modula-2 | 1 | ▍ | 7 | #100 <a href="https://github.com/ygrayne/oberon-rtk">ygrayne/oberon-rtk</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +772,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./mauritania.md">← 🇲🇷 Mauritania</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./mayotte.md">🇾🇹 Mayotte →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,19 +4,20 @@
 
 # 🇯🇪 Jersey
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><a href="../jersey.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/jersey.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 89</sub></a> | <a href="../developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 89</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 23</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 04 Dec 2026 | <a href="../../data/contributors/JE.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JE.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>09 Dec 2025</b> to <b>09 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/rhoopr"><img src="https://avatars.githubusercontent.com/u/239364548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhoopr"><b>Rob Hooper</b></a><br><sub>&#64;rhoopr · 3 followers</sub></td>
 <td align="right"><b>1,770</b></td>
 <td align="right">564</td>
@@ -33,7 +34,7 @@
 <td align="right">349</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/PhilETaylor"><img src="https://avatars.githubusercontent.com/u/400092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhilETaylor"><b>Phil E. Taylor</b></a><br><sub>&#64;PhilETaylor · 68 followers</sub></td>
 <td align="right"><b>744</b></td>
 <td align="right">634</td>
@@ -42,7 +43,7 @@
 <td align="right">27</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/simonbrowndotje"><img src="https://avatars.githubusercontent.com/u/1009874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonbrowndotje"><b>Simon Brown</b></a><br><sub>&#64;simonbrowndotje · 766 followers</sub></td>
 <td align="right"><b>706</b></td>
 <td align="right">692</td>
@@ -233,6 +234,57 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **741** | #1 |
+| 🥈 | [Alan Johnson](https://github.com/acjay) <sub>&#64;acjay</sub> | **206** | #4 |
+| 🥉 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **65** | #2 |
+| 4 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **58** | #5 |
+| 5 | [Adrian](https://github.com/Adrian609) <sub>&#64;Adrian609</sub> | **26** | #6 |
+| 6 | [Colin Lubout](https://github.com/ColinLubout) <sub>&#64;ColinLubout</sub> | **18** | #7 |
+| 7 | [markjfine](https://github.com/markjfine) <sub>&#64;markjfine</sub> | **5** | #8 |
+| 8 | [Tafadzwa Demba](https://github.com/TafadzwaD) <sub>&#64;TafadzwaD</sub> | **3** | #10 |
+| 9 | [acewave](https://github.com/acewave) <sub>&#64;acewave</sub> | **2** | #9 |
+| 10 | [Adam O&#39;Neil](https://github.com/jerseyfoxcom) <sub>&#64;jerseyfoxcom</sub> | **2** | #11 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **96** | #1 |
+| 🥈 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **66** | #5 |
+| 🥉 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **11** | #2 |
+| 4 | [markjfine](https://github.com/markjfine) <sub>&#64;markjfine</sub> | **3** | #8 |
+| 5 | [Alan Johnson](https://github.com/acjay) <sub>&#64;acjay</sub> | **2** | #4 |
+| 6 | [Adrian](https://github.com/Adrian609) <sub>&#64;Adrian609</sub> | **2** | #6 |
+| 7 | [Mike Nakhimovich](https://github.com/digitalbuddha) <sub>&#64;digitalbuddha</sub> | **1** | #21 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **349** | #1 |
+| 🥈 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **42** | #5 |
+| 🥉 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **27** | #2 |
+| 4 | [Adam O&#39;Neil](https://github.com/jerseyfoxcom) <sub>&#64;jerseyfoxcom</sub> | **24** | #11 |
+| 5 | [markjfine](https://github.com/markjfine) <sub>&#64;markjfine</sub> | **18** | #8 |
+| 6 | [acewave](https://github.com/acewave) <sub>&#64;acewave</sub> | **6** | #9 |
+| 7 | [Simon Brown](https://github.com/simonbrowndotje) <sub>&#64;simonbrowndotje</sub> | **5** | #3 |
+| 8 | [Adrian](https://github.com/Adrian609) <sub>&#64;Adrian609</sub> | **1** | #6 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -245,7 +297,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./japan.md">← 🇯🇵 Japan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./jordan.md">🇯🇴 Jordan →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

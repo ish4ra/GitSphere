@@ -4,41 +4,42 @@
 
 # 🇸🇲 San Marino
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/san-marino.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/san-marino.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/san-marino.md">👥<br><sub>Developers</sub><br><sub>🟢 129</sub></a> | <a href="./contributors/san-marino.md">🔥<br><sub>Contributors</sub><br><sub>🟢 58</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 11 Dec 2026 | <a href="../data/SM.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;514 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SM.json">JSON</a>
 
 > **Not yet re-verified.** 58 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Llandy3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Llandy3d/pytheus"><b>Llandy3d/pytheus</b></a><br><sub>experimenting with a new prometheus client for python</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/mikyll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikyll/ROQuiz"><b>mikyll/ROQuiz</b></a><br><sub>Applicazione per esercitarsi con i quiz del corso Ricerca Operativa M. Se ti è stata utile considera di lasciare una st…</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/agustingianni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agustingianni/retools"><b>agustingianni/retools</b></a><br><sub>retools: a reverse engineering toolkit for normies</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">8</td>
@@ -726,6 +727,34 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>18 languages</b> — led by No language detected (25 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 25 | ████████ | 5 | #21 <a href="https://github.com/GBerardi/ZS-SBSR">GBerardi/ZS-SBSR</a> |
+| JavaScript | 18 | █████▊ | 8 | #16 <a href="https://github.com/dsii-2020-unirsm/archive">dsii-2020-unirsm/archive</a> |
+| HTML | 9 | ██▉ | 0 | #47 <a href="https://github.com/Design-dei-sistemi/unirsm-2022">Design-dei-sistemi/unirsm-2022</a> |
+| PHP | 8 | ██▌ | 45 | #6 <a href="https://github.com/v1rx/userbar-generator">v1rx/userbar-generator</a> |
+| Python | 7 | ██▎ | 100 | #1 <a href="https://github.com/Llandy3d/pytheus">Llandy3d/pytheus</a> |
+| TypeScript | 6 | █▉ | 35 | #7 <a href="https://github.com/solarbeamio/solarbeam-interface">solarbeamio/solarbeam-interface</a> |
+| C++ | 5 | █▋ | 120 | #3 <a href="https://github.com/agustingianni/retools">agustingianni/retools</a> |
+| Java | 5 | █▋ | 5 | #18 <a href="https://github.com/botikasm/lyj-framework">botikasm/lyj-framework</a> |
+| C# | 4 | █▎ | 51 | #4 <a href="https://github.com/mikyll/UnityDOTS-Thesis">mikyll/UnityDOTS-Thesis</a> |
+| CSS | 3 | █ | 1 | #38 <a href="https://github.com/Fantafiga/website">Fantafiga/website</a> |
+| Dart | 2 | ▋ | 96 | #2 <a href="https://github.com/mikyll/ROQuiz">mikyll/ROQuiz</a> |
+| Swift | 2 | ▋ | 36 | #5 <a href="https://github.com/nicorsm/Gradiente">nicorsm/Gradiente</a> |
+| Jupyter Notebook | 1 | ▍ | 4 | #15 <a href="https://github.com/EE615/MonoSample">EE615/MonoSample</a> |
+| Makefile | 1 | ▍ | 3 | #20 <a href="https://github.com/robertgasperoni/PLC_INOUT">robertgasperoni/PLC&#95;INOUT</a> |
+| Objective-C | 1 | ▍ | 2 | #29 <a href="https://github.com/xStaqed/HelloC">xStaqed/HelloC</a> |
+| Solidity | 1 | ▍ | 2 | #25 <a href="https://github.com/maximtchmil/STIMA-CryptoValueStandard">maximtchmil/STIMA-CryptoValueStandard</a> |
+| Perl | 1 | ▍ | 1 | #39 <a href="https://github.com/Goddari/srs-postfix-chainsaw">Goddari/srs-postfix-chainsaw</a> |
+| Prolog | 1 | ▍ | 0 | #66 <a href="https://github.com/elena-sarti/pps-lab11">elena-sarti/pps-lab11</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +768,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./samoa.md">← 🇼🇸 Samoa</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./sao-tome-principe.md">🇸🇹 São Tomé &amp; Príncipe →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,41 +4,42 @@
 
 # 🇵🇲 St. Pierre &amp; Miquelon
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/st-pierre-miquelon.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/st-pierre-miquelon.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 21</sub> | <a href="./developers/st-pierre-miquelon.md">👥<br><sub>Developers</sub><br><sub>🟢 24</sub></a> | <a href="./contributors/st-pierre-miquelon.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **21** | 13 Dec 2026 | <a href="../data/PM.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;0 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PM.json">JSON</a>
 
 > **Not yet re-verified.** 2 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Biscuiterie975.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Biscuiterie975/Biscuiterie"><b>Biscuiterie975/Biscuiterie</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/bitopblogger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitopblogger/bitopblogger"><b>bitopblogger/bitopblogger</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/blackpearlduke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackpearlduke/blackpearlduke"><b>blackpearlduke/blackpearlduke</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -173,6 +174,21 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>5 languages</b> — led by No language detected (15 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 15 | ████████ | 0 | #1 <a href="https://github.com/Biscuiterie975/Biscuiterie">Biscuiterie975/Biscuiterie</a> |
+| C++ | 2 | █▏ | 0 | #6 <a href="https://github.com/LesQuatrePoggers/epihelp-inheritance">LesQuatrePoggers/epihelp-inheritance</a> |
+| TypeScript | 2 | █▏ | 0 | #18 <a href="https://github.com/tastyfan14/multi-step-form">tastyfan14/multi-step-form</a> |
+| HTML | 1 | ▌ | 0 | #17 <a href="https://github.com/spmsn/spmsn.github.io">spmsn/spmsn.github.io</a> |
+| Python | 1 | ▌ | 0 | #13 <a href="https://github.com/raymond-kimberlee/renewai">raymond-kimberlee/renewai</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -186,7 +202,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern America:</b> 🇧🇲 <a href="./bermuda.md">Bermuda</a> · 🇨🇦 <a href="./canada.md">Canada</a> · 🇬🇱 <a href="./greenland.md">Greenland</a> · 🇺🇸 <a href="./united-states.md">United States</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./st-martin.md">← 🇲🇫 St. Martin</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./st-vincent-grenadines.md">🇻🇨 St. Vincent &amp; Grenadines →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

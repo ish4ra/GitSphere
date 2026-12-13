@@ -4,39 +4,40 @@
 
 # 🇺🇸 United States
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/united-states.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/united-states.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-states.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/united-states.md">🔥<br><sub>Contributors</sub><br><sub>🟡 131</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 12 Dec 2026 | <a href="../data/US.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/US.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/codecrafters-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codecrafters-io/build-your-own-x"><b>codecrafters-io/build-your-own-x</b></a><br><sub>Master programming by recreating your favorite technologies from scratch.</sub></td>
 <td align="right"><b>568,952</b></td>
 <td align="right">53,094</td>
 <td>Markdown</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/freeCodeCamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freeCodeCamp/freeCodeCamp"><b>freeCodeCamp/freeCodeCamp</b></a><br><sub>freeCodeCamp.org&#39;s open-source codebase and curriculum. Learn math, programming, and computer science for free.</sub></td>
 <td align="right"><b>460,208</b></td>
 <td align="right">47,288</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/donnemartin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donnemartin/system-design-primer"><b>donnemartin/system-design-primer</b></a><br><sub>Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.</sub></td>
 <td align="right"><b>380,077</b></td>
 <td align="right">59,509</td>
@@ -724,6 +725,35 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>19 languages</b> — led by Python (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 23 | ████████ | 2.6M | #3 <a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> |
+| TypeScript | 18 | ██████▎ | 2.5M | #2 <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
+| No language detected | 10 | ███▌ | 1.3M | #4 <a href="https://github.com/jwasham/coding-interview-university">jwasham/coding-interview-university</a> |
+| JavaScript | 10 | ███▌ | 1.2M | #5 <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
+| Rust | 6 | ██▏ | 523k | #31 <a href="https://github.com/rust-lang/rust">rust-lang/rust</a> |
+| Jupyter Notebook | 6 | ██▏ | 484k | #27 <a href="https://github.com/microsoft/generative-ai-for-beginners">microsoft/generative-ai-for-beginners</a> |
+| Shell | 5 | █▊ | 655k | #13 <a href="https://github.com/ohmyzsh/ohmyzsh">ohmyzsh/ohmyzsh</a> |
+| Java | 4 | █▍ | 311k | #39 <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
+| C++ | 3 | █ | 307k | #28 <a href="https://github.com/electron/electron">electron/electron</a> |
+| Go | 3 | █ | 255k | #36 <a href="https://github.com/microsoft/TypeScript">microsoft/TypeScript</a> |
+| Markdown | 2 | ▊ | 780k | #1 <a href="https://github.com/codecrafters-io/build-your-own-x">codecrafters-io/build-your-own-x</a> |
+| C | 2 | ▊ | 400k | #6 <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
+| CSS | 2 | ▊ | 135k | #70 <a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a> |
+| Assembly | 1 | ▍ | 77k | #57 <a href="https://github.com/chrislgarry/Apollo-11">chrislgarry/Apollo-11</a> |
+| PHP | 1 | ▍ | 75k | #60 <a href="https://github.com/danielmiessler/SecLists">danielmiessler/SecLists</a> |
+| PowerShell | 1 | ▍ | 68k | #72 <a href="https://github.com/ChrisTitusTech/winutil">ChrisTitusTech/winutil</a> |
+| Dockerfile | 1 | ▍ | 66k | #75 <a href="https://github.com/kelseyhightower/nocode">kelseyhightower/nocode</a> |
+| Zig | 1 | ▍ | 65k | #81 <a href="https://github.com/ghostty-org/ghostty">ghostty-org/ghostty</a> |
+| C# | 1 | ▍ | 56k | #98 <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +766,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern America:</b> 🇧🇲 <a href="./bermuda.md">Bermuda</a> · 🇨🇦 <a href="./canada.md">Canada</a> · 🇬🇱 <a href="./greenland.md">Greenland</a> · 🇵🇲 <a href="./st-pierre-miquelon.md">St. Pierre &amp; Miquelon</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./united-kingdom.md">← 🇬🇧 United Kingdom</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./uruguay.md">🇺🇾 Uruguay →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

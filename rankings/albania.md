@@ -4,39 +4,40 @@
 
 # 🇦🇱 Albania
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/albania.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/albania.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 681</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 142</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/AL.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AL.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/ytdlnis"><b>deniscerri/ytdlnis</b></a><br><sub>Full-featured audio/video downloader for Android using yt-dlp</sub></td>
 <td align="right"><b>11,570</b></td>
 <td align="right">568</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/4lbH4cker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4lbH4cker/ALHacking"><b>4lbH4cker/ALHacking</b></a><br><sub>Albanian Hacking Tool!! Tools to help you with ethical hacking, Social media hack, phone info, Gmail attack, phone numb…</sub></td>
 <td align="right"><b>1,719</b></td>
 <td align="right">370</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/banago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banago/PHPloy"><b>banago/PHPloy</b></a><br><sub>PHPloy - Incremental Git (S)FTP deployment tool that supports multiple servers, submodules and rollbacks.</sub></td>
 <td align="right"><b>1,428</b></td>
 <td align="right">194</td>
@@ -724,6 +725,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by JavaScript (18 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 18 | ████████ | 1.5k | #7 <a href="https://github.com/adamyi/wechrome">adamyi/wechrome</a> |
+| TypeScript | 17 | ███████▌ | 3.6k | #4 <a href="https://github.com/klendi/react-top-loading-bar">klendi/react-top-loading-bar</a> |
+| Python | 11 | ████▉ | 1.2k | #16 <a href="https://github.com/redianmarku/instagram-follower-scraper">redianmarku/instagram-follower-scraper</a> |
+| No language detected | 10 | ████▌ | 392 | #31 <a href="https://github.com/Leeway-95/TSA-TSQA-with-LLMs">Leeway-95/TSA-TSQA-with-LLMs</a> |
+| PHP | 7 | ███▏ | 1.8k | #3 <a href="https://github.com/banago/PHPloy">banago/PHPloy</a> |
+| Shell | 5 | ██▎ | 1.9k | #2 <a href="https://github.com/4lbH4cker/ALHacking">4lbH4cker/ALHacking</a> |
+| Go | 5 | ██▎ | 783 | #8 <a href="https://github.com/satellity/satellity">satellity/satellity</a> |
+| Java | 5 | ██▎ | 155 | #39 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |
+| Swift | 4 | █▊ | 548 | #11 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
+| HTML | 3 | █▍ | 603 | #14 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
+| CSS | 3 | █▍ | 442 | #15 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |
+| C++ | 2 | ▉ | 690 | #6 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
+| C# | 2 | ▉ | 60 | #56 <a href="https://github.com/nertilpoci/PeopleCounter">nertilpoci/PeopleCounter</a> |
+| Kotlin | 1 | ▌ | 12k | #1 <a href="https://github.com/deniscerri/ytdlnis">deniscerri/ytdlnis</a> |
+| C | 1 | ▌ | 541 | #9 <a href="https://github.com/imatix/gsl">imatix/gsl</a> |
+| Elixir | 1 | ▌ | 424 | #12 <a href="https://github.com/Zatvobor/tirexs">Zatvobor/tirexs</a> |
+| Nix | 1 | ▌ | 229 | #20 <a href="https://github.com/Baitinq/nixos-config">Baitinq/nixos-config</a> |
+| Zig | 1 | ▌ | 105 | #32 <a href="https://github.com/timfayz/pretty">timfayz/pretty</a> |
+| Svelte | 1 | ▌ | 13 | #78 <a href="https://github.com/jajosheni/N95">jajosheni/N95</a> |
+| Jupyter Notebook | 1 | ▌ | 7 | #98 <a href="https://github.com/nikolliervin/traffic-congestion-prediction">nikolliervin/traffic-congestion-predict…</a> |
+| Lua | 1 | ▌ | 7 | #94 <a href="https://github.com/enkelm/rex-floaters">enkelm/rex-floaters</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +768,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./aland-islands.md">← 🇦🇽 Åland Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./algeria.md">🇩🇿 Algeria →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

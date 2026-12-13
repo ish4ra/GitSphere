@@ -4,39 +4,40 @@
 
 # 🇱🇨 St. Lucia
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><a href="../st-lucia.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/st-lucia.md">Top Contributors</a></sub>
+| <a href="../st-lucia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 54</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 206</sub> | <a href="../contributors/st-lucia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 66</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **206** | 06 Dec 2026 | <a href="../../data/developers/LC.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>206</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;495 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LC.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/johnsBeharry"><img src="https://avatars.githubusercontent.com/u/183140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsBeharry"><b>Johns Beharry</b></a><br><sub>&#64;johnsBeharry</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">63</td>
 <td><sub>Saint Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/UVLabs"><img src="https://avatars.githubusercontent.com/u/10324144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UVLabs"><b>Uriahs Victor</b></a><br><sub>&#64;UVLabs</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">82</td>
 <td><sub>Saint Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/bythos14"><img src="https://avatars.githubusercontent.com/u/45720552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bythos14"><b>Bythos</b></a><br><sub>&#64;bythos14</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">37</td>
@@ -721,750 +722,143 @@
 <td align="right">3</td>
 <td><sub>santa-lucia</sub></td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/imogene-code"><img src="https://avatars.githubusercontent.com/u/258096570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imogene-code"><b>Imo&#39;s Art &amp; Decor Studio</b></a><br><sub>&#64;imogene-code</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>St. Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/jjpaul99"><img src="https://avatars.githubusercontent.com/u/59110487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jjpaul99"><b>Janick Paul</b></a><br><sub>&#64;jjpaul99</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/KirbyXL"><img src="https://avatars.githubusercontent.com/u/130069148?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KirbyXL"><b>Kennedy</b></a><br><sub>&#64;KirbyXL</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>St. Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/akremm05"><img src="https://avatars.githubusercontent.com/u/75052848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akremm05"><b>Akremm.code</b></a><br><sub>&#64;akremm05</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/caetanopamela"><img src="https://avatars.githubusercontent.com/u/104093868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caetanopamela"><b>Pamela Caetano</b></a><br><sub>&#64;caetanopamela</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>santa lucia</sub></td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/giselli06"><img src="https://avatars.githubusercontent.com/u/144751725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giselli06"><b>Giselli da conceição</b></a><br><sub>&#64;giselli06</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>santa lucia</sub></td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/jcassius"><img src="https://avatars.githubusercontent.com/u/16253632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcassius"><b>Jason Cassius</b></a><br><sub>&#64;jcassius</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/marilima06"><img src="https://avatars.githubusercontent.com/u/144751713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marilima06"><b>Marielly</b></a><br><sub>&#64;marilima06</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Santa Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/naivetealivedipper"><img src="https://avatars.githubusercontent.com/u/181553032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naivetealivedipper"><b>naivetealivedipper</b></a><br><sub>&#64;naivetealivedipper</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Saint Lucia (LC)</sub></td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/tyranus758"><img src="https://avatars.githubusercontent.com/u/109320274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyranus758"><b>tyranus758</b></a><br><sub>&#64;tyranus758</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/zynexbroker"><img src="https://avatars.githubusercontent.com/u/322737707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zynexbroker"><b>ZYNEX BROKER</b></a><br><sub>&#64;zynexbroker</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Gros Islet, Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/AggressivesJason"><img src="https://avatars.githubusercontent.com/u/154285348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AggressivesJason"><b>AggressivesJason</b></a><br><sub>&#64;AggressivesJason</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/Aline-Vitoria"><img src="https://avatars.githubusercontent.com/u/103321020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aline-Vitoria"><b>Aline</b></a><br><sub>&#64;Aline-Vitoria</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Santa-Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/BaileyDwyer711"><img src="https://avatars.githubusercontent.com/u/228658464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaileyDwyer711"><b>Bailey Mitchell Dwyer</b></a><br><sub>&#64;BaileyDwyer711</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>St Lucia Brisbane</sub></td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/bgevans"><img src="https://avatars.githubusercontent.com/u/28714875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgevans"><b>Brian Evans</b></a><br><sub>&#64;bgevans</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/bravetiger1964"><img src="https://avatars.githubusercontent.com/u/44854232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bravetiger1964"><b>Arnaldo Valdes Carrazana</b></a><br><sub>&#64;bravetiger1964</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>St. Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/Brentonpeters05"><img src="https://avatars.githubusercontent.com/u/206048892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brentonpeters05"><b>Brenton Peters</b></a><br><sub>&#64;Brentonpeters05</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/CariPulse"><img src="https://avatars.githubusercontent.com/u/313032796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CariPulse"><b>CariPulse</b></a><br><sub>&#64;CariPulse</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/crispinblasse"><img src="https://avatars.githubusercontent.com/u/35371253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crispinblasse"><b>Crispin Blasse</b></a><br><sub>&#64;crispinblasse</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/edwinkendra43-dev"><img src="https://avatars.githubusercontent.com/u/234455753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwinkendra43-dev"><b>Kendra Edwin</b></a><br><sub>&#64;edwinkendra43-dev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">121</td>
-<td><a href="https://github.com/hattietc"><img src="https://avatars.githubusercontent.com/u/69206124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hattietc"><b>Kemma Elcock</b></a><br><sub>&#64;hattietc</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">122</td>
-<td><a href="https://github.com/k-micah"><img src="https://avatars.githubusercontent.com/u/74905820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k-micah"><b>Micah</b></a><br><sub>&#64;k-micah</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/kashrb"><img src="https://avatars.githubusercontent.com/u/55120804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kashrb"><b>kashrb</b></a><br><sub>&#64;kashrb</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/kisnam911"><img src="https://avatars.githubusercontent.com/u/254203137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kisnam911"><b>Matthew Kisna Jr</b></a><br><sub>&#64;kisnam911</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/Mac-Nishiura"><img src="https://avatars.githubusercontent.com/u/136400151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mac-Nishiura"><b>Mac-Nishiura</b></a><br><sub>&#64;Mac-Nishiura</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>St. Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/Mara-griff"><img src="https://avatars.githubusercontent.com/u/276141298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mara-griff"><b>Maradona Griffith</b></a><br><sub>&#64;Mara-griff</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">127</td>
-<td><a href="https://github.com/nikagomi"><img src="https://avatars.githubusercontent.com/u/6794922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikagomi"><b>Randal Neptune</b></a><br><sub>&#64;nikagomi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Gros Islet, Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/ParthPatel51"><img src="https://avatars.githubusercontent.com/u/115967156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ParthPatel51"><b>Parth Patel</b></a><br><sub>&#64;ParthPatel51</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">129</td>
-<td><a href="https://github.com/pfhmarkets-fx"><img src="https://avatars.githubusercontent.com/u/213792872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pfhmarkets-fx"><b>PFH Markets</b></a><br><sub>&#64;pfhmarkets-fx</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>saint lucia</sub></td>
-</tr>
-<tr>
-<td align="right">130</td>
-<td><a href="https://github.com/raiseyourvoiceslu"><img src="https://avatars.githubusercontent.com/u/101455804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raiseyourvoiceslu"><b>Catherine Sealys</b></a><br><sub>&#64;raiseyourvoiceslu</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Castries, Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/RevilingCactus"><img src="https://avatars.githubusercontent.com/u/7995830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RevilingCactus"><b>Kevin K Paul</b></a><br><sub>&#64;RevilingCactus</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>St. Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">132</td>
-<td><a href="https://github.com/saer1241"><img src="https://avatars.githubusercontent.com/u/28720241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saer1241"><b>saer janoura</b></a><br><sub>&#64;saer1241</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>St. Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">133</td>
-<td><a href="https://github.com/shemserieux"><img src="https://avatars.githubusercontent.com/u/11855671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shemserieux"><b>shemserieux</b></a><br><sub>&#64;shemserieux</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">134</td>
-<td><a href="https://github.com/silasnicholas"><img src="https://avatars.githubusercontent.com/u/64041100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silasnicholas"><b>Silas Nicholas</b></a><br><sub>&#64;silasnicholas</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">135</td>
-<td><a href="https://github.com/sweetmello7"><img src="https://avatars.githubusercontent.com/u/50586422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweetmello7"><b>Joana James</b></a><br><sub>&#64;sweetmello7</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">136</td>
-<td><a href="https://github.com/TripCarib"><img src="https://avatars.githubusercontent.com/u/336737141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TripCarib"><b>TripCarib</b></a><br><sub>&#64;TripCarib</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>St. Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">137</td>
-<td><a href="https://github.com/Uptrendfp"><img src="https://avatars.githubusercontent.com/u/262564093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uptrendfp"><b>uptrendfp</b></a><br><sub>&#64;Uptrendfp</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>st lucia</sub></td>
-</tr>
-<tr>
-<td align="right">138</td>
-<td><a href="https://github.com/uqgaitch"><img src="https://avatars.githubusercontent.com/u/67944617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uqgaitch"><b>uqgaitch</b></a><br><sub>&#64;uqgaitch</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">139</td>
-<td><a href="https://github.com/uqjohart"><img src="https://avatars.githubusercontent.com/u/85085437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uqjohart"><b>Joshua Hartmann</b></a><br><sub>&#64;uqjohart</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">140</td>
-<td><a href="https://github.com/WattLucy"><img src="https://avatars.githubusercontent.com/u/272399631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WattLucy"><b>Lucy Watt</b></a><br><sub>&#64;WattLucy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>St Lucia, Queensland</sub></td>
-</tr>
-<tr>
-<td align="right">141</td>
-<td><a href="https://github.com/9y5t25kh47-svg"><img src="https://avatars.githubusercontent.com/u/285024514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/9y5t25kh47-svg"><b>Shera</b></a><br><sub>&#64;9y5t25kh47-svg</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St. Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">142</td>
-<td><a href="https://github.com/aocastro25"><img src="https://avatars.githubusercontent.com/u/228020420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aocastro25"><b>Castro San Lucas Anibal Oswaldo</b></a><br><sub>&#64;aocastro25</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Santa Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">143</td>
-<td><a href="https://github.com/ashortcode"><img src="https://avatars.githubusercontent.com/u/50370266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashortcode"><b>Cecilia Baptiste</b></a><br><sub>&#64;ashortcode</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Castries, Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">144</td>
-<td><a href="https://github.com/bertrandwilson8644-design"><img src="https://avatars.githubusercontent.com/u/254190057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bertrandwilson8644-design"><b>Bertrand jervais Wilson</b></a><br><sub>&#64;bertrandwilson8644-design</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Westhall group b vieux fort st Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">145</td>
-<td><a href="https://github.com/BitcoinSLU"><img src="https://avatars.githubusercontent.com/u/7459122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BitcoinSLU"><b>BitcoinSLU</b></a><br><sub>&#64;BitcoinSLU</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">146</td>
-<td><a href="https://github.com/calvorofunding"><img src="https://avatars.githubusercontent.com/u/267275420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/calvorofunding"><b>Calvoro Funding</b></a><br><sub>&#64;calvorofunding</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Gros Islet, Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">147</td>
-<td><a href="https://github.com/caribbeanwater"><img src="https://avatars.githubusercontent.com/u/6510422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caribbeanwater"><b>Caribbean Water and Sewerage Association</b></a><br><sub>&#64;caribbeanwater</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St. Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">148</td>
-<td><a href="https://github.com/CelsusBaptiste"><img src="https://avatars.githubusercontent.com/u/75740811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CelsusBaptiste"><b>Celsus Baptiste</b></a><br><sub>&#64;CelsusBaptiste</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">149</td>
-<td><a href="https://github.com/channe-coulibaly"><img src="https://avatars.githubusercontent.com/u/310374305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/channe-coulibaly"><b>Chris Hanne Coulibaly</b></a><br><sub>&#64;channe-coulibaly</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">150</td>
-<td><a href="https://github.com/chosen-legend"><img src="https://avatars.githubusercontent.com/u/68448563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chosen-legend"><b>A</b></a><br><sub>&#64;chosen-legend</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">151</td>
-<td><a href="https://github.com/convergesolutionsinc"><img src="https://avatars.githubusercontent.com/u/135650671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/convergesolutionsinc"><b>Converge Solutions Inc</b></a><br><sub>&#64;convergesolutionsinc</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>#3 Nirvana House, Reduit, Gros Islet, Saint Luc…</sub></td>
-</tr>
-<tr>
-<td align="right">152</td>
-<td><a href="https://github.com/csgemagine"><img src="https://avatars.githubusercontent.com/u/47636507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csgemagine"><b>Christopher Gardiner</b></a><br><sub>&#64;csgemagine</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">153</td>
-<td><a href="https://github.com/dabangs"><img src="https://avatars.githubusercontent.com/u/49829082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dabangs"><b>Dabang Sheng</b></a><br><sub>&#64;dabangs</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">154</td>
-<td><a href="https://github.com/dbcollins"><img src="https://avatars.githubusercontent.com/u/10264619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbcollins"><b>Denis Collins</b></a><br><sub>&#64;dbcollins</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia, Qld</sub></td>
-</tr>
-<tr>
-<td align="right">155</td>
-<td><a href="https://github.com/DyonAlexander"><img src="https://avatars.githubusercontent.com/u/22037519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DyonAlexander"><b>Dyon Alexander</b></a><br><sub>&#64;DyonAlexander</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">156</td>
-<td><a href="https://github.com/forextradingwinprofx"><img src="https://avatars.githubusercontent.com/u/293803073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/forextradingwinprofx"><b>Winprofx</b></a><br><sub>&#64;forextradingwinprofx</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>1st Floor, The Sotheby Building, Rodney Bay, Gr…</sub></td>
-</tr>
-<tr>
-<td align="right">157</td>
-<td><a href="https://github.com/francescahellmuth"><img src="https://avatars.githubusercontent.com/u/127581787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francescahellmuth"><b>Francesca Hellmuth</b></a><br><sub>&#64;francescahellmuth</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">158</td>
-<td><a href="https://github.com/GambaGamesOfficial"><img src="https://avatars.githubusercontent.com/u/165384940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GambaGamesOfficial"><b>GambaGames</b></a><br><sub>&#64;GambaGamesOfficial</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">159</td>
-<td><a href="https://github.com/hbaldock"><img src="https://avatars.githubusercontent.com/u/123909218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hbaldock"><b>Holly Baldock</b></a><br><sub>&#64;hbaldock</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">160</td>
-<td><a href="https://github.com/ismaelreyreyes"><img src="https://avatars.githubusercontent.com/u/259576126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismaelreyreyes"><b>Ismael Rey Reyes</b></a><br><sub>&#64;ismaelreyreyes</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>9126 S US Highway 1 PMB 3000 Port Saint Lucie,…</sub></td>
-</tr>
-<tr>
-<td align="right">161</td>
-<td><a href="https://github.com/itoikenza"><img src="https://avatars.githubusercontent.com/u/10226421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itoikenza"><b>Danny Adrian 最偉剣坐™ Hannon Leonce</b></a><br><sub>&#64;itoikenza</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Castries, Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">162</td>
-<td><a href="https://github.com/itrecruitercanaries"><img src="https://avatars.githubusercontent.com/u/94061847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itrecruitercanaries"><b>Federico D&#39;Arino</b></a><br><sub>&#64;itrecruitercanaries</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Canaries</sub></td>
-</tr>
-<tr>
-<td align="right">163</td>
-<td><a href="https://github.com/Jaanyl99"><img src="https://avatars.githubusercontent.com/u/25556748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jaanyl99"><b>Jaanyl Joseph</b></a><br><sub>&#64;Jaanyl99</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Castries, Saint lucia</sub></td>
-</tr>
-<tr>
-<td align="right">164</td>
-<td><a href="https://github.com/Jasper-Uni"><img src="https://avatars.githubusercontent.com/u/223768741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jasper-Uni"><b>Jasper Cowie</b></a><br><sub>&#64;Jasper-Uni</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St lucia</sub></td>
-</tr>
-<tr>
-<td align="right">165</td>
-<td><a href="https://github.com/JedaiahAbraham99"><img src="https://avatars.githubusercontent.com/u/73441514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JedaiahAbraham99"><b>Jedaiah Abraham</b></a><br><sub>&#64;JedaiahAbraham99</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">166</td>
-<td><a href="https://github.com/Kalinago758"><img src="https://avatars.githubusercontent.com/u/220030352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kalinago758"><b>Hunell Harlow</b></a><br><sub>&#64;Kalinago758</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St. Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">167</td>
-<td><a href="https://github.com/kantasroberts"><img src="https://avatars.githubusercontent.com/u/107704683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kantasroberts"><b>Kanta Roberts</b></a><br><sub>&#64;kantasroberts</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Micoud, Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">168</td>
-<td><a href="https://github.com/ljnfejie"><img src="https://avatars.githubusercontent.com/u/228491430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ljnfejie"><b>Yujie Zhu</b></a><br><sub>&#64;ljnfejie</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">169</td>
-<td><a href="https://github.com/Louie-Ren"><img src="https://avatars.githubusercontent.com/u/192448807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Louie-Ren"><b>Luis R. Ortiz Moreno</b></a><br><sub>&#64;Louie-Ren</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">170</td>
-<td><a href="https://github.com/lumidextrade"><img src="https://avatars.githubusercontent.com/u/249211038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lumidextrade"><b>Lumidex HybridExchange</b></a><br><sub>&#64;lumidextrade</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">171</td>
-<td><a href="https://github.com/Lyzar"><img src="https://avatars.githubusercontent.com/u/26917235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lyzar"><b>Lyz</b></a><br><sub>&#64;Lyzar</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">172</td>
-<td><a href="https://github.com/marcus12bunker1980"><img src="https://avatars.githubusercontent.com/u/132732907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcus12bunker1980"><b>Debora Trevisani</b></a><br><sub>&#64;marcus12bunker1980</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Via Santa Lucia, 52 06056-Massa Martana PG</sub></td>
-</tr>
-<tr>
-<td align="right">173</td>
-<td><a href="https://github.com/marcymillions"><img src="https://avatars.githubusercontent.com/u/162524861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcymillions"><b>Marcy Millions</b></a><br><sub>&#64;marcymillions</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">174</td>
-<td><a href="https://github.com/marluucealvess17"><img src="https://avatars.githubusercontent.com/u/138811616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marluucealvess17"><b>maluu</b></a><br><sub>&#64;marluucealvess17</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>santa lucia/maceio</sub></td>
-</tr>
-<tr>
-<td align="right">175</td>
-<td><a href="https://github.com/MDEV2"><img src="https://avatars.githubusercontent.com/u/89820655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MDEV2"><b>MDEV2</b></a><br><sub>&#64;MDEV2</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">176</td>
-<td><a href="https://github.com/Mormoth"><img src="https://avatars.githubusercontent.com/u/5931917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mormoth"><b>Darren O&#39;Donohoe</b></a><br><sub>&#64;Mormoth</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">177</td>
-<td><a href="https://github.com/msautorental"><img src="https://avatars.githubusercontent.com/u/293915089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msautorental"><b>M&#39;s Auto Rental</b></a><br><sub>&#64;msautorental</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Augier , Vieux Fort, Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">178</td>
-<td><a href="https://github.com/nafcodex"><img src="https://avatars.githubusercontent.com/u/74976864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nafcodex"><b>Ryan</b></a><br><sub>&#64;nafcodex</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">179</td>
-<td><a href="https://github.com/NauticRadio"><img src="https://avatars.githubusercontent.com/u/215409104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NauticRadio"><b>JOSEPH M BYRON</b></a><br><sub>&#64;NauticRadio</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">180</td>
-<td><a href="https://github.com/nlashley"><img src="https://avatars.githubusercontent.com/u/227662442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nlashley"><b>Nikita</b></a><br><sub>&#64;nlashley</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">181</td>
-<td><a href="https://github.com/oyasummi"><img src="https://avatars.githubusercontent.com/u/94809231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oyasummi"><b>oyasummi</b></a><br><sub>&#64;oyasummi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">182</td>
-<td><a href="https://github.com/pacio-blockchain-io"><img src="https://avatars.githubusercontent.com/u/38856618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pacio-blockchain-io"><b>Pacio</b></a><br><sub>&#64;pacio-blockchain-io</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">183</td>
-<td><a href="https://github.com/paradiseglobalmarkets"><img src="https://avatars.githubusercontent.com/u/286014861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paradiseglobalmarkets"><b>Paradise Global Markets</b></a><br><sub>&#64;paradiseglobalmarkets</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">184</td>
-<td><a href="https://github.com/properkeyteam"><img src="https://avatars.githubusercontent.com/u/287009881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/properkeyteam"><b>Proper Key</b></a><br><sub>&#64;properkeyteam</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Gros Islet</sub></td>
-</tr>
-<tr>
-<td align="right">185</td>
-<td><a href="https://github.com/PRoyer13"><img src="https://avatars.githubusercontent.com/u/42575384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PRoyer13"><b>Perdita Royer</b></a><br><sub>&#64;PRoyer13</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">186</td>
-<td><a href="https://github.com/RDennings29"><img src="https://avatars.githubusercontent.com/u/201182328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RDennings29"><b>Riley Dennings</b></a><br><sub>&#64;RDennings29</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">187</td>
-<td><a href="https://github.com/seaglobalfxofficial"><img src="https://avatars.githubusercontent.com/u/278062228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seaglobalfxofficial"><b>Sea Global Fx</b></a><br><sub>&#64;seaglobalfxofficial</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">188</td>
-<td><a href="https://github.com/seninkobin"><img src="https://avatars.githubusercontent.com/u/170141900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seninkobin"><b>seninkobin</b></a><br><sub>&#64;seninkobin</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>saint lucia</sub></td>
-</tr>
-<tr>
-<td align="right">189</td>
-<td><a href="https://github.com/shaqscott"><img src="https://avatars.githubusercontent.com/u/273889155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaqscott"><b>Rohan Scott</b></a><br><sub>&#64;shaqscott</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">190</td>
-<td><a href="https://github.com/sint-code"><img src="https://avatars.githubusercontent.com/u/153968877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sint-code"><b>sintCODE</b></a><br><sub>&#64;sint-code</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">191</td>
-<td><a href="https://github.com/Slay4x"><img src="https://avatars.githubusercontent.com/u/309757223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Slay4x"><b>Slay4x</b></a><br><sub>&#64;Slay4x</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">192</td>
-<td><a href="https://github.com/stan8614"><img src="https://avatars.githubusercontent.com/u/148016734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stan8614"><b>Stanley Joseph Antoine</b></a><br><sub>&#64;stan8614</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St lucia</sub></td>
-</tr>
-<tr>
-<td align="right">193</td>
-<td><a href="https://github.com/stluciadental"><img src="https://avatars.githubusercontent.com/u/252320649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stluciadental"><b>St Lucia Dental</b></a><br><sub>&#64;stluciadental</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>215 Hawken Drive, St Lucia, 4067</sub></td>
-</tr>
-<tr>
-<td align="right">194</td>
-<td><a href="https://github.com/thalls"><img src="https://avatars.githubusercontent.com/u/24198202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thalls"><b>Travis Halls</b></a><br><sub>&#64;thalls</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St. Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">195</td>
-<td><a href="https://github.com/Trade-FX"><img src="https://avatars.githubusercontent.com/u/279195674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Trade-FX"><b>Trade FX</b></a><br><sub>&#64;Trade-FX</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Ground Floor, The Sotheby Building, Rodney Vill…</sub></td>
-</tr>
-<tr>
-<td align="right">196</td>
-<td><a href="https://github.com/treybrody"><img src="https://avatars.githubusercontent.com/u/163468402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/treybrody"><b>Valus Joseph</b></a><br><sub>&#64;treybrody</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St. Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">197</td>
-<td><a href="https://github.com/turnkeeper"><img src="https://avatars.githubusercontent.com/u/8278707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/turnkeeper"><b>turnkeeper</b></a><br><sub>&#64;turnkeeper</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>University of Queensland, St. Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">198</td>
-<td><a href="https://github.com/uq-cain"><img src="https://avatars.githubusercontent.com/u/268818099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uq-cain"><b>Cain Haigh Simpson</b></a><br><sub>&#64;uq-cain</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia, QLD</sub></td>
-</tr>
-<tr>
-<td align="right">199</td>
-<td><a href="https://github.com/uqldebo1"><img src="https://avatars.githubusercontent.com/u/169738303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uqldebo1"><b>Luke de Boer</b></a><br><sub>&#64;uqldebo1</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">200</td>
-<td><a href="https://github.com/uqsambat"><img src="https://avatars.githubusercontent.com/u/12439525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uqsambat"><b>uqsambat</b></a><br><sub>&#64;uqsambat</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">201</td>
-<td><a href="https://github.com/vjbholdingslimited"><img src="https://avatars.githubusercontent.com/u/230351918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjbholdingslimited"><b>VJB Holdings Ltd</b></a><br><sub>&#64;vjbholdingslimited</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Mongiraud, Gros Islet, P.O Box 398BW, Castries,…</sub></td>
-</tr>
-<tr>
-<td align="right">202</td>
-<td><a href="https://github.com/wemastertrade11"><img src="https://avatars.githubusercontent.com/u/269683907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wemastertrade11"><b>WeMasterTrade</b></a><br><sub>&#64;wemastertrade11</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Ground Floor, The Sotheby building, Rodney Vill…</sub></td>
-</tr>
-<tr>
-<td align="right">203</td>
-<td><a href="https://github.com/white-forex"><img src="https://avatars.githubusercontent.com/u/264000615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/white-forex"><b>White Forex</b></a><br><sub>&#64;white-forex</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">204</td>
-<td><a href="https://github.com/WinnieMa2701"><img src="https://avatars.githubusercontent.com/u/115632285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WinnieMa2701"><b>WinnieMa2701</b></a><br><sub>&#64;WinnieMa2701</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>St Lucia, Brisbane</sub></td>
-</tr>
-<tr>
-<td align="right">205</td>
-<td><a href="https://github.com/winprofxd-maker"><img src="https://avatars.githubusercontent.com/u/305816363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winprofxd-maker"><b>Winprofx</b></a><br><sub>&#64;winprofxd-maker</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Castries, Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">206</td>
-<td><a href="https://github.com/zeonfxofficial"><img src="https://avatars.githubusercontent.com/u/334995441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeonfxofficial"><b>Zeonfx</b></a><br><sub>&#64;zeonfxofficial</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Saint Lucia</sub></td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–206
+
+<details>
+<summary><b>Ranks 101–206</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 101 | [Imo&#39;s Art &amp; Decor Studio](https://github.com/imogene-code) <sub>&#64;imogene-code</sub> | **0** | 3 | <sub>St. Lucia</sub> |
+| 102 | [Janick Paul](https://github.com/jjpaul99) <sub>&#64;jjpaul99</sub> | **0** | 3 | <sub>Saint Lucia</sub> |
+| 103 | [Kennedy](https://github.com/KirbyXL) <sub>&#64;KirbyXL</sub> | **0** | 3 | <sub>St. Lucia</sub> |
+| 104 | [Akremm.code](https://github.com/akremm05) <sub>&#64;akremm05</sub> | **0** | 2 | <sub>Saint Lucia</sub> |
+| 105 | [Pamela Caetano](https://github.com/caetanopamela) <sub>&#64;caetanopamela</sub> | **0** | 2 | <sub>santa lucia</sub> |
+| 106 | [Giselli da conceição](https://github.com/giselli06) <sub>&#64;giselli06</sub> | **0** | 2 | <sub>santa lucia</sub> |
+| 107 | [Jason Cassius](https://github.com/jcassius) <sub>&#64;jcassius</sub> | **0** | 2 | <sub>Saint Lucia</sub> |
+| 108 | [Marielly](https://github.com/marilima06) <sub>&#64;marilima06</sub> | **0** | 2 | <sub>Santa Lucia</sub> |
+| 109 | [naivetealivedipper](https://github.com/naivetealivedipper) <sub>&#64;naivetealivedipper</sub> | **0** | 2 | <sub>Saint Lucia (LC)</sub> |
+| 110 | [tyranus758](https://github.com/tyranus758) <sub>&#64;tyranus758</sub> | **0** | 2 | <sub>Saint Lucia</sub> |
+| 111 | [ZYNEX BROKER](https://github.com/zynexbroker) <sub>&#64;zynexbroker</sub> | **0** | 2 | <sub>Gros Islet, Saint Lucia</sub> |
+| 112 | [AggressivesJason](https://github.com/AggressivesJason) <sub>&#64;AggressivesJason</sub> | **0** | 1 | <sub>Saint Lucia</sub> |
+| 113 | [Aline](https://github.com/Aline-Vitoria) <sub>&#64;Aline-Vitoria</sub> | **0** | 1 | <sub>Santa-Lucia</sub> |
+| 114 | [Bailey Mitchell Dwyer](https://github.com/BaileyDwyer711) <sub>&#64;BaileyDwyer711</sub> | **0** | 1 | <sub>St Lucia Brisbane</sub> |
+| 115 | [Brian Evans](https://github.com/bgevans) <sub>&#64;bgevans</sub> | **0** | 1 | <sub>Saint Lucia</sub> |
+| 116 | [Arnaldo Valdes Carrazana](https://github.com/bravetiger1964) <sub>&#64;bravetiger1964</sub> | **0** | 1 | <sub>St. Lucia</sub> |
+| 117 | [Brenton Peters](https://github.com/Brentonpeters05) <sub>&#64;Brentonpeters05</sub> | **0** | 1 | <sub>St Lucia</sub> |
+| 118 | [CariPulse](https://github.com/CariPulse) <sub>&#64;CariPulse</sub> | **0** | 1 | <sub>Saint Lucia</sub> |
+| 119 | [Crispin Blasse](https://github.com/crispinblasse) <sub>&#64;crispinblasse</sub> | **0** | 1 | <sub>Saint Lucia</sub> |
+| 120 | [Kendra Edwin](https://github.com/edwinkendra43-dev) <sub>&#64;edwinkendra43-dev</sub> | **0** | 1 | <sub>St Lucia</sub> |
+| 121 | [Kemma Elcock](https://github.com/hattietc) <sub>&#64;hattietc</sub> | **0** | 1 | <sub>Saint Lucia</sub> |
+| 122 | [Micah](https://github.com/k-micah) <sub>&#64;k-micah</sub> | **0** | 1 | <sub>Saint Lucia</sub> |
+| 123 | [kashrb](https://github.com/kashrb) <sub>&#64;kashrb</sub> | **0** | 1 | <sub>Saint Lucia</sub> |
+| 124 | [Matthew Kisna Jr](https://github.com/kisnam911) <sub>&#64;kisnam911</sub> | **0** | 1 | <sub>St Lucia</sub> |
+| 125 | [Mac-Nishiura](https://github.com/Mac-Nishiura) <sub>&#64;Mac-Nishiura</sub> | **0** | 1 | <sub>St. Lucia</sub> |
+| 126 | [Maradona Griffith](https://github.com/Mara-griff) <sub>&#64;Mara-griff</sub> | **0** | 1 | <sub>Saint Lucia</sub> |
+| 127 | [Randal Neptune](https://github.com/nikagomi) <sub>&#64;nikagomi</sub> | **0** | 1 | <sub>Gros Islet, Saint Lucia</sub> |
+| 128 | [Parth Patel](https://github.com/ParthPatel51) <sub>&#64;ParthPatel51</sub> | **0** | 1 | <sub>St Lucia</sub> |
+| 129 | [PFH Markets](https://github.com/pfhmarkets-fx) <sub>&#64;pfhmarkets-fx</sub> | **0** | 1 | <sub>saint lucia</sub> |
+| 130 | [Catherine Sealys](https://github.com/raiseyourvoiceslu) <sub>&#64;raiseyourvoiceslu</sub> | **0** | 1 | <sub>Castries, Saint Lucia</sub> |
+| 131 | [Kevin K Paul](https://github.com/RevilingCactus) <sub>&#64;RevilingCactus</sub> | **0** | 1 | <sub>St. Lucia</sub> |
+| 132 | [saer janoura](https://github.com/saer1241) <sub>&#64;saer1241</sub> | **0** | 1 | <sub>St. Lucia</sub> |
+| 133 | [shemserieux](https://github.com/shemserieux) <sub>&#64;shemserieux</sub> | **0** | 1 | <sub>Saint Lucia</sub> |
+| 134 | [Silas Nicholas](https://github.com/silasnicholas) <sub>&#64;silasnicholas</sub> | **0** | 1 | <sub>Saint Lucia</sub> |
+| 135 | [Joana James](https://github.com/sweetmello7) <sub>&#64;sweetmello7</sub> | **0** | 1 | <sub>Saint Lucia</sub> |
+| 136 | [TripCarib](https://github.com/TripCarib) <sub>&#64;TripCarib</sub> | **0** | 1 | <sub>St. Lucia</sub> |
+| 137 | [uptrendfp](https://github.com/Uptrendfp) <sub>&#64;Uptrendfp</sub> | **0** | 1 | <sub>st lucia</sub> |
+| 138 | [uqgaitch](https://github.com/uqgaitch) <sub>&#64;uqgaitch</sub> | **0** | 1 | <sub>St Lucia</sub> |
+| 139 | [Joshua Hartmann](https://github.com/uqjohart) <sub>&#64;uqjohart</sub> | **0** | 1 | <sub>St Lucia</sub> |
+| 140 | [Lucy Watt](https://github.com/WattLucy) <sub>&#64;WattLucy</sub> | **0** | 1 | <sub>St Lucia, Queensland</sub> |
+| 141 | [Shera](https://github.com/9y5t25kh47-svg) <sub>&#64;9y5t25kh47-svg</sub> | **0** | 0 | <sub>St. Lucia</sub> |
+| 142 | [Castro San Lucas Anibal Oswaldo](https://github.com/aocastro25) <sub>&#64;aocastro25</sub> | **0** | 0 | <sub>Santa Lucia</sub> |
+| 143 | [Cecilia Baptiste](https://github.com/ashortcode) <sub>&#64;ashortcode</sub> | **0** | 0 | <sub>Castries, Saint Lucia</sub> |
+| 144 | [Bertrand jervais Wilson](https://github.com/bertrandwilson8644-design) <sub>&#64;bertrandwilson8644-design</sub> | **0** | 0 | <sub>Westhall group b vieux fort st…</sub> |
+| 145 | [BitcoinSLU](https://github.com/BitcoinSLU) <sub>&#64;BitcoinSLU</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 146 | [Calvoro Funding](https://github.com/calvorofunding) <sub>&#64;calvorofunding</sub> | **0** | 0 | <sub>Gros Islet, Saint Lucia</sub> |
+| 147 | [Caribbean Water and Sewerage Association](https://github.com/caribbeanwater) <sub>&#64;caribbeanwater</sub> | **0** | 0 | <sub>St. Lucia</sub> |
+| 148 | [Celsus Baptiste](https://github.com/CelsusBaptiste) <sub>&#64;CelsusBaptiste</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 149 | [Chris Hanne Coulibaly](https://github.com/channe-coulibaly) <sub>&#64;channe-coulibaly</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 150 | [A](https://github.com/chosen-legend) <sub>&#64;chosen-legend</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 151 | [Converge Solutions Inc](https://github.com/convergesolutionsinc) <sub>&#64;convergesolutionsinc</sub> | **0** | 0 | <sub>#3 Nirvana House, Reduit, Gros…</sub> |
+| 152 | [Christopher Gardiner](https://github.com/csgemagine) <sub>&#64;csgemagine</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 153 | [Dabang Sheng](https://github.com/dabangs) <sub>&#64;dabangs</sub> | **0** | 0 | <sub>St Lucia</sub> |
+| 154 | [Denis Collins](https://github.com/dbcollins) <sub>&#64;dbcollins</sub> | **0** | 0 | <sub>St Lucia, Qld</sub> |
+| 155 | [Dyon Alexander](https://github.com/DyonAlexander) <sub>&#64;DyonAlexander</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 156 | [Winprofx](https://github.com/forextradingwinprofx) <sub>&#64;forextradingwinprofx</sub> | **0** | 0 | <sub>1st Floor, The Sotheby Building…</sub> |
+| 157 | [Francesca Hellmuth](https://github.com/francescahellmuth) <sub>&#64;francescahellmuth</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 158 | [GambaGames](https://github.com/GambaGamesOfficial) <sub>&#64;GambaGamesOfficial</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 159 | [Holly Baldock](https://github.com/hbaldock) <sub>&#64;hbaldock</sub> | **0** | 0 | <sub>St Lucia</sub> |
+| 160 | [Ismael Rey Reyes](https://github.com/ismaelreyreyes) <sub>&#64;ismaelreyreyes</sub> | **0** | 0 | <sub>9126 S US Highway 1 PMB 3000 Po…</sub> |
+| 161 | [Danny Adrian 最偉剣坐™ Hannon Leonce](https://github.com/itoikenza) <sub>&#64;itoikenza</sub> | **0** | 0 | <sub>Castries, Saint Lucia</sub> |
+| 162 | [Federico D&#39;Arino](https://github.com/itrecruitercanaries) <sub>&#64;itrecruitercanaries</sub> | **0** | 0 | <sub>Canaries</sub> |
+| 163 | [Jaanyl Joseph](https://github.com/Jaanyl99) <sub>&#64;Jaanyl99</sub> | **0** | 0 | <sub>Castries, Saint lucia</sub> |
+| 164 | [Jasper Cowie](https://github.com/Jasper-Uni) <sub>&#64;Jasper-Uni</sub> | **0** | 0 | <sub>St lucia</sub> |
+| 165 | [Jedaiah Abraham](https://github.com/JedaiahAbraham99) <sub>&#64;JedaiahAbraham99</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 166 | [Hunell Harlow](https://github.com/Kalinago758) <sub>&#64;Kalinago758</sub> | **0** | 0 | <sub>St. Lucia</sub> |
+| 167 | [Kanta Roberts](https://github.com/kantasroberts) <sub>&#64;kantasroberts</sub> | **0** | 0 | <sub>Micoud, Saint Lucia</sub> |
+| 168 | [Yujie Zhu](https://github.com/ljnfejie) <sub>&#64;ljnfejie</sub> | **0** | 0 | <sub>St Lucia</sub> |
+| 169 | [Luis R. Ortiz Moreno](https://github.com/Louie-Ren) <sub>&#64;Louie-Ren</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 170 | [Lumidex HybridExchange](https://github.com/lumidextrade) <sub>&#64;lumidextrade</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 171 | [Lyz](https://github.com/Lyzar) <sub>&#64;Lyzar</sub> | **0** | 0 | <sub>St Lucia</sub> |
+| 172 | [Debora Trevisani](https://github.com/marcus12bunker1980) <sub>&#64;marcus12bunker1980</sub> | **0** | 0 | <sub>Via Santa Lucia, 52 06056-Massa…</sub> |
+| 173 | [Marcy Millions](https://github.com/marcymillions) <sub>&#64;marcymillions</sub> | **0** | 0 | <sub>St Lucia</sub> |
+| 174 | [maluu](https://github.com/marluucealvess17) <sub>&#64;marluucealvess17</sub> | **0** | 0 | <sub>santa lucia/maceio</sub> |
+| 175 | [MDEV2](https://github.com/MDEV2) <sub>&#64;MDEV2</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 176 | [Darren O&#39;Donohoe](https://github.com/Mormoth) <sub>&#64;Mormoth</sub> | **0** | 0 | <sub>St Lucia</sub> |
+| 177 | [M&#39;s Auto Rental](https://github.com/msautorental) <sub>&#64;msautorental</sub> | **0** | 0 | <sub>Augier , Vieux Fort, Saint Lucia</sub> |
+| 178 | [Ryan](https://github.com/nafcodex) <sub>&#64;nafcodex</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 179 | [JOSEPH M BYRON](https://github.com/NauticRadio) <sub>&#64;NauticRadio</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 180 | [Nikita](https://github.com/nlashley) <sub>&#64;nlashley</sub> | **0** | 0 | <sub>St Lucia</sub> |
+| 181 | [oyasummi](https://github.com/oyasummi) <sub>&#64;oyasummi</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 182 | [Pacio](https://github.com/pacio-blockchain-io) <sub>&#64;pacio-blockchain-io</sub> | **0** | 0 | <sub>St Lucia</sub> |
+| 183 | [Paradise Global Markets](https://github.com/paradiseglobalmarkets) <sub>&#64;paradiseglobalmarkets</sub> | **0** | 0 | <sub>St Lucia</sub> |
+| 184 | [Proper Key](https://github.com/properkeyteam) <sub>&#64;properkeyteam</sub> | **0** | 0 | <sub>Gros Islet</sub> |
+| 185 | [Perdita Royer](https://github.com/PRoyer13) <sub>&#64;PRoyer13</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 186 | [Riley Dennings](https://github.com/RDennings29) <sub>&#64;RDennings29</sub> | **0** | 0 | <sub>St Lucia</sub> |
+| 187 | [Sea Global Fx](https://github.com/seaglobalfxofficial) <sub>&#64;seaglobalfxofficial</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 188 | [seninkobin](https://github.com/seninkobin) <sub>&#64;seninkobin</sub> | **0** | 0 | <sub>saint lucia</sub> |
+| 189 | [Rohan Scott](https://github.com/shaqscott) <sub>&#64;shaqscott</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 190 | [sintCODE](https://github.com/sint-code) <sub>&#64;sint-code</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 191 | [Slay4x](https://github.com/Slay4x) <sub>&#64;Slay4x</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 192 | [Stanley Joseph Antoine](https://github.com/stan8614) <sub>&#64;stan8614</sub> | **0** | 0 | <sub>St lucia</sub> |
+| 193 | [St Lucia Dental](https://github.com/stluciadental) <sub>&#64;stluciadental</sub> | **0** | 0 | <sub>215 Hawken Drive, St Lucia, 4067</sub> |
+| 194 | [Travis Halls](https://github.com/thalls) <sub>&#64;thalls</sub> | **0** | 0 | <sub>St. Lucia</sub> |
+| 195 | [Trade FX](https://github.com/Trade-FX) <sub>&#64;Trade-FX</sub> | **0** | 0 | <sub>Ground Floor, The Sotheby Build…</sub> |
+| 196 | [Valus Joseph](https://github.com/treybrody) <sub>&#64;treybrody</sub> | **0** | 0 | <sub>St. Lucia</sub> |
+| 197 | [turnkeeper](https://github.com/turnkeeper) <sub>&#64;turnkeeper</sub> | **0** | 0 | <sub>University of Queensland, St. L…</sub> |
+| 198 | [Cain Haigh Simpson](https://github.com/uq-cain) <sub>&#64;uq-cain</sub> | **0** | 0 | <sub>St Lucia, QLD</sub> |
+| 199 | [Luke de Boer](https://github.com/uqldebo1) <sub>&#64;uqldebo1</sub> | **0** | 0 | <sub>St Lucia</sub> |
+| 200 | [uqsambat](https://github.com/uqsambat) <sub>&#64;uqsambat</sub> | **0** | 0 | <sub>St Lucia</sub> |
+| 201 | [VJB Holdings Ltd](https://github.com/vjbholdingslimited) <sub>&#64;vjbholdingslimited</sub> | **0** | 0 | <sub>Mongiraud, Gros Islet, P.O Box…</sub> |
+| 202 | [WeMasterTrade](https://github.com/wemastertrade11) <sub>&#64;wemastertrade11</sub> | **0** | 0 | <sub>Ground Floor, The Sotheby build…</sub> |
+| 203 | [White Forex](https://github.com/white-forex) <sub>&#64;white-forex</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+| 204 | [WinnieMa2701](https://github.com/WinnieMa2701) <sub>&#64;WinnieMa2701</sub> | **0** | 0 | <sub>St Lucia, Brisbane</sub> |
+| 205 | [Winprofx](https://github.com/winprofxd-maker) <sub>&#64;winprofxd-maker</sub> | **0** | 0 | <sub>Castries, Saint Lucia</sub> |
+| 206 | [Zeonfx](https://github.com/zeonfxofficial) <sub>&#64;zeonfxofficial</sub> | **0** | 0 | <sub>Saint Lucia</sub> |
+
+</details>
+
+## 📍 By city
+
+<details>
+<summary><b>Top 7 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Saint Lucia | 77 | ████████ | #1 <a href="https://github.com/johnsBeharry">&#64;johnsBeharry</a> |
+| St Lucia | 47 | ████▉ | #7 <a href="https://github.com/SiyuLiu0329">&#64;SiyuLiu0329</a> |
+| Castries | 13 | █▍ | #8 <a href="https://github.com/cmbengue-ec-intl">&#64;cmbengue-ec-intl</a> |
+| Santa Lucia | 9 | ▉ | #64 <a href="https://github.com/Paganets">&#64;Paganets</a> |
+| Saint Lucia (LC) | 4 | ▍ | #76 <a href="https://github.com/pharaonrunewall">&#64;pharaonrunewall</a> |
+| Gros Islet | 4 | ▍ | #111 <a href="https://github.com/zynexbroker">&#64;zynexbroker</a> |
+| St Lucia (LC) | 3 | ▎ | #81 <a href="https://github.com/rindermrzamo">&#64;rindermrzamo</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -1477,7 +871,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./st-kitts-nevis.md">← 🇰🇳 St. Kitts &amp; Nevis</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./st-martin.md">🇲🇫 St. Martin →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

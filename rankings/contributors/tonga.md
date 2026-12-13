@@ -4,19 +4,20 @@
 
 # 🇹🇴 Tonga
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><a href="../tonga.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/tonga.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../tonga.md">⭐<br><sub>Repositories</sub><br><sub>🟡 43</sub></a> | <a href="../developers/tonga.md">👥<br><sub>Developers</sub><br><sub>🟡 115</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 38</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **38** | 05 Dec 2026 | <a href="../../data/contributors/TO.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TO.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>07 Dec 2025</b> to <b>07 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/gigadigito"><img src="https://avatars.githubusercontent.com/u/3842084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gigadigito"><b>Gigadigito</b></a><br><sub>&#64;gigadigito · 1 followers</sub></td>
 <td align="right"><b>997</b></td>
 <td align="right">993</td>
@@ -33,7 +34,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/heberholanda"><img src="https://avatars.githubusercontent.com/u/715547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heberholanda"><b>Heber Holanda</b></a><br><sub>&#64;heberholanda · 20 followers</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">170</td>
@@ -42,7 +43,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Cartus"><img src="https://avatars.githubusercontent.com/u/8509368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cartus"><b>Zhijiang</b></a><br><sub>&#64;Cartus · 131 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">120</td>
@@ -368,6 +369,48 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Sione Folaumoetu&#39;i Likiliki](https://github.com/JonLiki) <sub>&#64;JonLiki</sub> | **13** | #6 |
+| 🥈 | [Sione Taumoepeau](https://github.com/staumoepeau) <sub>&#64;staumoepeau</sub> | **8** | #7 |
+| 🥉 | [Heber Holanda](https://github.com/heberholanda) <sub>&#64;heberholanda</sub> | **6** | #2 |
+| 4 | [Rafael](https://github.com/rafacamppos) <sub>&#64;rafacamppos</sub> | **4** | #10 |
+| 5 | [JP](https://github.com/quorvaep-oss) <sub>&#64;quorvaep-oss</sub> | **3** | #4 |
+| 6 | [Ronova](https://github.com/ronova-nexus) <sub>&#64;ronova-nexus</sub> | **2** | #17 |
+| 7 | [Gigadigito](https://github.com/gigadigito) <sub>&#64;gigadigito</sub> | **1** | #1 |
+| 8 | [hermesacjunior](https://github.com/hermesacjunior) <sub>&#64;hermesacjunior</sub> | **1** | #8 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Heber Holanda](https://github.com/heberholanda) <sub>&#64;heberholanda</sub> | **2** | #2 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [JP](https://github.com/quorvaep-oss) <sub>&#64;quorvaep-oss</sub> | **33** | #4 |
+| 🥈 | [James](https://github.com/james151br) <sub>&#64;james151br</sub> | **3** | #20 |
+| 🥉 | [Heber Holanda](https://github.com/heberholanda) <sub>&#64;heberholanda</sub> | **1** | #2 |
+| 4 | [hermesacjunior](https://github.com/hermesacjunior) <sub>&#64;hermesacjunior</sub> | **1** | #8 |
+| 5 | [AH](https://github.com/Pace417) <sub>&#64;Pace417</sub> | **1** | #9 |
+| 6 | [Zayron](https://github.com/zayronnn) <sub>&#64;zayronnn</sub> | **1** | #16 |
+| 7 | [CRYST4L](https://github.com/ccrryysstt44ll) <sub>&#64;ccrryysstt44ll</sub> | **1** | #18 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -380,7 +423,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇨🇰 <a href="./cook-islands.md">Cook Islands</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./tokelau.md">← 🇹🇰 Tokelau</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./trinidad-tobago.md">🇹🇹 Trinidad &amp; Tobago →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

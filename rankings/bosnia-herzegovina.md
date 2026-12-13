@@ -4,39 +4,40 @@
 
 # 🇧🇦 Bosnia &amp; Herzegovina
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/bosnia-herzegovina.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/bosnia-herzegovina.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 645</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/BA.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;60k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BA.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/adnanh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanh/webhook"><b>adnanh/webhook</b></a><br><sub>webhook is a lightweight incoming webhook server to run shell commands</sub></td>
 <td align="right"><b>12,266</b></td>
 <td align="right">889</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/inputsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inputsh/awesome-linux"><b>inputsh/awesome-linux</b></a> <sub>archived</sub><br><sub>:penguin: A list of awesome projects and resources that make Linux even more awesome. :penguin:</sub></td>
 <td align="right"><b>5,227</b></td>
 <td align="right">425</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/borisdj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/borisdj/EFCore.BulkExtensions"><b>borisdj/EFCore.BulkExtensions</b></a><br><sub>Entity Framework EF Core efcore Bulk Batch Extensions with BulkCopy in .Net for Insert Update Delete Read (CRUD), Trunc…</sub></td>
 <td align="right"><b>3,995</b></td>
 <td align="right">632</td>
@@ -724,6 +725,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by TypeScript (20 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 20 | ████████ | 8.9k | #6 <a href="https://github.com/enisdenjo/graphql-ws">enisdenjo/graphql-ws</a> |
+| JavaScript | 12 | ████▊ | 2.8k | #16 <a href="https://github.com/nenadg/traquer">nenadg/traquer</a> |
+| Go | 10 | ████ | 16k | #1 <a href="https://github.com/adnanh/webhook">adnanh/webhook</a> |
+| C# | 9 | ███▋ | 9.2k | #3 <a href="https://github.com/borisdj/EFCore.BulkExtensions">borisdj/EFCore.BulkExtensions</a> |
+| Java | 9 | ███▋ | 2.0k | #23 <a href="https://github.com/xiprox/WaniKani-for-Android">xiprox/WaniKani-for-Android</a> |
+| Shell | 7 | ██▊ | 2.7k | #17 <a href="https://github.com/MS-WEB-BN/h4rpy">MS-WEB-BN/h4rpy</a> |
+| Dart | 5 | ██ | 589 | #51 <a href="https://github.com/BenjaminMahmic/collapsible_drawer">BenjaminMahmic/collapsible&#95;drawer</a> |
+| PHP | 4 | █▋ | 1.7k | #13 <a href="https://github.com/mrakodol/Laravel-5-Bootstrap-3-Starter-Site">mrakodol/Laravel-5-Bootstrap-3-Starter-…</a> |
+| No language detected | 3 | █▎ | 9.2k | #2 <a href="https://github.com/inputsh/awesome-linux">inputsh/awesome-linux</a> |
+| Python | 3 | █▎ | 390 | #50 <a href="https://github.com/AleksaMCode/Preferred-Network-List-Sniffer">AleksaMCode/Preferred-Network-List-Snif…</a> |
+| HTML | 3 | █▎ | 353 | #46 <a href="https://github.com/MS-WEB-BN/c41n">MS-WEB-BN/c41n</a> |
+| Lua | 2 | ▊ | 1.8k | #10 <a href="https://github.com/marko-cerovac/material.nvim">marko-cerovac/material.nvim</a> |
+| Rust | 2 | ▊ | 915 | #14 <a href="https://github.com/adnanademovic/rosrust">adnanademovic/rosrust</a> |
+| Swift | 2 | ▊ | 572 | #25 <a href="https://github.com/amerhukic/AHDownloadButton">amerhukic/AHDownloadButton</a> |
+| Scala | 2 | ▊ | 189 | #70 <a href="https://github.com/sake92/hepek">sake92/hepek</a> |
+| PowerShell | 1 | ▍ | 613 | #18 <a href="https://github.com/AleksaMCode/WiFi-password-stealer">AleksaMCode/WiFi-password-stealer</a> |
+| Kotlin | 1 | ▍ | 561 | #21 <a href="https://github.com/xiprox/ErrorView">xiprox/ErrorView</a> |
+| CSS | 1 | ▍ | 304 | #37 <a href="https://github.com/ribice/kiss">ribice/kiss</a> |
+| C++ | 1 | ▍ | 266 | #41 <a href="https://github.com/Nbc66/source-sdk-2013-ce">Nbc66/source-sdk-2013-ce</a> |
+| Smarty | 1 | ▍ | 151 | #57 <a href="https://github.com/komljen/helm-charts">komljen/helm-charts</a> |
+| Ruby | 1 | ▍ | 82 | #84 <a href="https://github.com/komljen/ceph-salt">komljen/ceph-salt</a> |
+| C | 1 | ▍ | 71 | #99 <a href="https://github.com/klikaba/klika-os">klikaba/klika-os</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./bolivia.md">← 🇧🇴 Bolivia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./botswana.md">🇧🇼 Botswana →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,40 @@
 
 # 🇹🇿 Tanzania
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/tanzania.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/tanzania.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 685</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 106</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/TZ.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;23k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TZ.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS"><b>NASA-AMMOS/3DTilesRendererJS</b></a><br><sub>Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f</sub></td>
 <td align="right"><b>2,562</b></td>
 <td align="right">439</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/gernest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gernest/utron"><b>gernest/utron</b></a> <sub>archived</sub><br><sub>A lightweight MVC framework for Go(Golang)</sub></td>
 <td align="right"><b>2,211</b></td>
 <td align="right">144</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/vinceanalytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinceanalytics/vince"><b>vinceanalytics/vince</b></a><br><sub>Self Hosted Alternative To Google Analytics</sub></td>
 <td align="right"><b>2,009</b></td>
 <td align="right">79</td>
@@ -724,6 +725,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by Python (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 23 | ████████ | 3.7k | #7 <a href="https://github.com/yezyilomo/django-restql">yezyilomo/django-restql</a> |
+| Go | 21 | ███████▎ | 6.1k | #2 <a href="https://github.com/gernest/utron">gernest/utron</a> |
+| JavaScript | 20 | ███████ | 8.7k | #1 <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS">NASA-AMMOS/3DTilesRendererJS</a> |
+| PHP | 4 | █▍ | 678 | #9 <a href="https://github.com/ringlesoft/laravel-process-approval">ringlesoft/laravel-process-approval</a> |
+| Kotlin | 4 | █▍ | 306 | #44 <a href="https://github.com/ApimorLabs/Reluct">ApimorLabs/Reluct</a> |
+| Java | 4 | █▍ | 220 | #35 <a href="https://github.com/NASA-AMMOS/plandev">NASA-AMMOS/plandev</a> |
+| TypeScript | 4 | █▍ | 217 | #32 <a href="https://github.com/yezyilomo/state-pool">yezyilomo/state-pool</a> |
+| CSS | 3 | █ | 206 | #40 <a href="https://github.com/lykmapipo/themify-icons">lykmapipo/themify-icons</a> |
+| Zig | 3 | █ | 56 | #89 <a href="https://github.com/gernest/zunicode">gernest/zunicode</a> |
+| MQL5 | 2 | ▊ | 390 | #17 <a href="https://github.com/MegaJoctan/ML5">MegaJoctan/ML5</a> |
+| Vue | 2 | ▊ | 125 | #57 <a href="https://github.com/ospic/webapp">ospic/webapp</a> |
+| HTML | 2 | ▊ | 111 | #45 <a href="https://github.com/wickerlabs/maintenance">wickerlabs/maintenance</a> |
+| No language detected | 1 | ▍ | 991 | #6 <a href="https://github.com/spidersuite/SpiderSuite">spidersuite/SpiderSuite</a> |
+| C | 1 | ▍ | 580 | #8 <a href="https://github.com/3nock/OTE">3nock/OTE</a> |
+| Rust | 1 | ▍ | 285 | #16 <a href="https://github.com/MaarifaMaarifa/series-troxide">MaarifaMaarifa/series-troxide</a> |
+| C# | 1 | ▍ | 253 | #18 <a href="https://github.com/NASA-AMMOS/Unity3DTiles">NASA-AMMOS/Unity3DTiles</a> |
+| Shell | 1 | ▍ | 75 | #52 <a href="https://github.com/yusuphwickama/wickerscripts">yusuphwickama/wickerscripts</a> |
+| GDScript | 1 | ▍ | 70 | #54 <a href="https://github.com/kidando/gkanban">kidando/gkanban</a> |
+| Dart | 1 | ▍ | 66 | #59 <a href="https://github.com/ebrahimHakimuddin/aniview">ebrahimHakimuddin/aniview</a> |
+| Jupyter Notebook | 1 | ▍ | 32 | #71 <a href="https://github.com/Davisy/Deploy-NLP-Model-with-FastAPI">Davisy/Deploy-NLP-Model-with-FastAPI</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +767,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./tajikistan.md">← 🇹🇯 Tajikistan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./thailand.md">🇹🇭 Thailand →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

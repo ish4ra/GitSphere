@@ -4,41 +4,42 @@
 
 # 🇯🇪 Jersey
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/jersey.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/jersey.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 89</sub> | <a href="./developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 89</sub></a> | <a href="./contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 23</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **89** | 10 Dec 2026 | <a href="../data/JE.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>89</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JE.json">JSON</a>
 
 > **Not yet re-verified.** 55 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/java"><b>structurizr/java</b></a> <sub>archived</sub><br><sub>Structurizr for Java</sub></td>
 <td align="right"><b>1,135</b></td>
 <td align="right">320</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/structurizr"><b>structurizr/structurizr</b></a><br><sub>Structurizr is a &quot;models as code&quot; tool designed for the C4 model.</sub></td>
 <td align="right"><b>606</b></td>
 <td align="right">84</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/cli"><b>structurizr/cli</b></a> <sub>archived</sub><br><sub>A command line utility for Structurizr.</sub></td>
 <td align="right"><b>564</b></td>
 <td align="right">91</td>
@@ -649,6 +650,31 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>15 languages</b> — led by No language detected (35 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 35 | ████████ | 34 | #17 <a href="https://github.com/structurizr/themes">structurizr/themes</a> |
+| HTML | 14 | ███▎ | 194 | #7 <a href="https://github.com/elhajahmadj/offline-emergency-library">elhajahmadj/offline-emergency-library</a> |
+| Java | 8 | █▉ | 3.0k | #1 <a href="https://github.com/structurizr/java">structurizr/java</a> |
+| JavaScript | 8 | █▉ | 219 | #11 <a href="https://github.com/simonbrowndotje/c4model">simonbrowndotje/c4model</a> |
+| Python | 7 | █▋ | 196 | #8 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
+| C# | 4 | ▉ | 1 | #30 <a href="https://github.com/Paul-v-young/getMinted">Paul-v-young/getMinted</a> |
+| TypeScript | 3 | ▋ | 133 | #10 <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot">TafadzwaD/artistaa-whatsapp-chatbot</a> |
+| PHP | 2 | ▌ | 9 | #23 <a href="https://github.com/mullanaphy/unhelper">mullanaphy/unhelper</a> |
+| Ruby | 2 | ▌ | 2 | #26 <a href="https://github.com/Chrisell/model_mirror">Chrisell/model&#95;mirror</a> |
+| Objective-C | 1 | ▎ | 415 | #4 <a href="https://github.com/martinblampied/MBTwitterScroll">martinblampied/MBTwitterScroll</a> |
+| Rust | 1 | ▎ | 166 | #9 <a href="https://github.com/rhoopr/kei">rhoopr/kei</a> |
+| Go | 1 | ▎ | 83 | #12 <a href="https://github.com/brianmoran/mockify">brianmoran/mockify</a> |
+| ASL | 1 | ▎ | 39 | #16 <a href="https://github.com/structurizr/structurizr.github.io">structurizr/structurizr.github.io</a> |
+| Dart | 1 | ▎ | 0 | #46 <a href="https://github.com/ColinLubout/BAH_Francais">ColinLubout/BAH&#95;Francais</a> |
+| Kotlin | 1 | ▎ | 0 | #79 <a href="https://github.com/riddhishah1989/NotesLensAI">riddhishah1989/NotesLensAI</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -662,7 +688,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇩🇰 <a href="./denmark.md">Denmark</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./japan.md">← 🇯🇵 Japan</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./jordan.md">🇯🇴 Jordan →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

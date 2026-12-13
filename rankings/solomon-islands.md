@@ -4,41 +4,42 @@
 
 # 🇸🇧 Solomon Islands
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/solomon-islands.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/solomon-islands.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 49</sub> | <a href="./developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 78</sub></a> | <a href="./contributors/solomon-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 25</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **49** | 12 Dec 2026 | <a href="../data/SB.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>49</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;314 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SB.json">JSON</a>
 
 > **Not yet re-verified.** 37 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/h-a-s-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-a-s-k/clewd"><b>h-a-s-k/clewd</b></a></td>
 <td align="right"><b>127</b></td>
 <td align="right">1,178</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/lininn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lininn/openflow"><b>lininn/openflow</b></a></td>
 <td align="right"><b>86</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/sb-sb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sb-sb/smms-wordpress-plugin"><b>sb-sb/smms-wordpress-plugin</b></a> <sub>archived</sub><br><sub>SM.MS WordPress Plugin</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">8</td>
@@ -369,6 +370,26 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>10 languages</b> — led by No language detected (25 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 25 | ████████ | 9 | #6 <a href="https://github.com/masachi/LearnNote">masachi/LearnNote</a> |
+| JavaScript | 7 | ██▎ | 128 | #1 <a href="https://github.com/h-a-s-k/clewd">h-a-s-k/clewd</a> |
+| TypeScript | 4 | █▎ | 87 | #2 <a href="https://github.com/lininn/openflow">lininn/openflow</a> |
+| Python | 4 | █▎ | 34 | #4 <a href="https://github.com/latch-verified/bulk-rnaseq">latch-verified/bulk-rnaseq</a> |
+| HTML | 3 | █ | 2 | #8 <a href="https://github.com/rebays/rebays-website">rebays/rebays-website</a> |
+| PHP | 2 | ▋ | 46 | #3 <a href="https://github.com/sb-sb/smms-wordpress-plugin">sb-sb/smms-wordpress-plugin</a> |
+| Lua | 1 | ▍ | 8 | #5 <a href="https://github.com/laloe74/rime-settings">laloe74/rime-settings</a> |
+| Java | 1 | ▍ | 0 | #40 <a href="https://github.com/Pegah461/CS112_Sols">Pegah461/CS112&#95;Sols</a> |
+| MATLAB | 1 | ▍ | 0 | #49 <a href="https://github.com/vude0001/MATLAB">vude0001/MATLAB</a> |
+| Shell | 1 | ▍ | 0 | #45 <a href="https://github.com/Sneethe/Sneethe.github.io">Sneethe/Sneethe.github.io</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -382,7 +403,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Melanesia:</b> 🇫🇯 <a href="./fiji.md">Fiji</a> · 🇳🇨 <a href="./new-caledonia.md">New Caledonia</a> · 🇵🇬 <a href="./papua-new-guinea.md">Papua New Guinea</a> · 🇻🇺 <a href="./vanuatu.md">Vanuatu</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./slovenia.md">← 🇸🇮 Slovenia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./somalia.md">🇸🇴 Somalia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

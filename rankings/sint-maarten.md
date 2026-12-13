@@ -4,41 +4,42 @@
 
 # 🇸🇽 Sint Maarten
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/sint-maarten.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/sint-maarten.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 23</sub> | <a href="./developers/sint-maarten.md">👥<br><sub>Developers</sub><br><sub>🟢 27</sub></a> | <a href="./contributors/sint-maarten.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **23** | 13 Dec 2026 | <a href="../data/SX.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SX.json">JSON</a>
 
 > **Not yet re-verified.** 19 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/SxMAbel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SxMAbel/web_vulnerabilities_checker"><b>SxMAbel/web&#95;vulnerabilities&#95;checker</b></a><br><sub>This script will scan websites for vulnerabilities. See readme for how to use.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/maartenSXM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maartenSXM/espmake"><b>maartenSXM/espmake</b></a><br><sub>Configure and build esphome yaml projects using make and the c-preprocessor</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/regattaguru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/regattaguru/Build123d_to_CAD"><b>regattaguru/Build123d&#95;to&#95;CAD</b></a><br><sub>Example of producing CAD drawings (both 2d and 3d) from Build123d program</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -187,6 +188,24 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>8 languages</b> — led by No language detected (14 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 14 | ████████ | 1 | #4 <a href="https://github.com/Nyanport/laser.io">Nyanport/laser.io</a> |
+| Python | 2 | █▏ | 2 | #3 <a href="https://github.com/regattaguru/Build123d_to_CAD">regattaguru/Build123d&#95;to&#95;CAD</a> |
+| PHP | 2 | █▏ | 0 | #7 <a href="https://github.com/ccnicholls99/akauntiger">ccnicholls99/akauntiger</a> |
+| JavaScript | 1 | ▋ | 7 | #1 <a href="https://github.com/SxMAbel/web_vulnerabilities_checker">SxMAbel/web&#95;vulnerabilities&#95;checker</a> |
+| Makefile | 1 | ▋ | 5 | #2 <a href="https://github.com/maartenSXM/espmake">maartenSXM/espmake</a> |
+| HTML | 1 | ▋ | 0 | #12 <a href="https://github.com/kyepai/kyepa">kyepai/kyepa</a> |
+| Ruby | 1 | ▋ | 0 | #11 <a href="https://github.com/GoSolarSXM/gosolarsxm.github.io">GoSolarSXM/gosolarsxm.github.io</a> |
+| SCSS | 1 | ▋ | 0 | #9 <a href="https://github.com/DiceyOrganic922/Kooly-Carwash721">DiceyOrganic922/Kooly-Carwash721</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -200,7 +219,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./singapore.md">← 🇸🇬 Singapore</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./slovakia.md">🇸🇰 Slovakia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

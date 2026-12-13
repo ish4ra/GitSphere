@@ -4,39 +4,40 @@
 
 # 🇲🇴 Macao
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-<sub><a href="../macao.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/macao.md">Top Contributors</a></sub>
+| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 538</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 136</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **538** | 06 Dec 2026 | <a href="../../data/developers/MO.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>538</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MO.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/ken0225"><img src="https://avatars.githubusercontent.com/u/61583324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ken0225"><b>Ke&quot;Ken&quot;WANG</b></a><br><sub>&#64;ken0225</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">12</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/spiritLHLS"><img src="https://avatars.githubusercontent.com/u/103393591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spiritLHLS"><b>spiritlhl</b></a><br><sub>&#64;spiritLHLS</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">64</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/yangfengzzz"><img src="https://avatars.githubusercontent.com/u/5378042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yangfengzzz"><b>yangfengzzz</b></a><br><sub>&#64;yangfengzzz</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">92</td>
@@ -721,3074 +722,486 @@
 <td align="right">203</td>
 <td><sub>Macao</sub></td>
 </tr>
-<tr>
-<td align="right">101</td>
-<td><a href="https://github.com/Sunhaha520"><img src="https://avatars.githubusercontent.com/u/67938343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sunhaha520"><b>Sunhaha520</b></a><br><sub>&#64;Sunhaha520</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">58</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">102</td>
-<td><a href="https://github.com/hheei"><img src="https://avatars.githubusercontent.com/u/13113076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hheei"><b>hheei</b></a><br><sub>&#64;hheei</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">56</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">103</td>
-<td><a href="https://github.com/rootadminWalker"><img src="https://avatars.githubusercontent.com/u/47111874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rootadminWalker"><b>Thomas Leong</b></a><br><sub>&#64;rootadminWalker</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">26</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">104</td>
-<td><a href="https://github.com/XilinGuo"><img src="https://avatars.githubusercontent.com/u/35366415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XilinGuo"><b>550W&#95;Plus</b></a><br><sub>&#64;XilinGuo</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">26</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">105</td>
-<td><a href="https://github.com/wangshanwen001"><img src="https://avatars.githubusercontent.com/u/43286381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wangshanwen001"><b>Shanwen Wang</b></a><br><sub>&#64;wangshanwen001</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">22</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">106</td>
-<td><a href="https://github.com/zerong7777-boop"><img src="https://avatars.githubusercontent.com/u/240618132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zerong7777-boop"><b>Ron</b></a><br><sub>&#64;zerong7777-boop</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">22</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">107</td>
-<td><a href="https://github.com/scooorpion"><img src="https://avatars.githubusercontent.com/u/108573093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scooorpion"><b>Xiao</b></a><br><sub>&#64;scooorpion</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">15</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">108</td>
-<td><a href="https://github.com/PatrickLai7528"><img src="https://avatars.githubusercontent.com/u/28004715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PatrickLai7528"><b>Patrick Lai</b></a><br><sub>&#64;PatrickLai7528</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">61</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">109</td>
-<td><a href="https://github.com/weijiannan-Nikos"><img src="https://avatars.githubusercontent.com/u/45135313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weijiannan-Nikos"><b>Wei JianNan</b></a><br><sub>&#64;weijiannan-Nikos</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">29</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">110</td>
-<td><a href="https://github.com/Nick-LCY"><img src="https://avatars.githubusercontent.com/u/46786312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-LCY"><b>Nick Lin</b></a><br><sub>&#64;Nick-LCY</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">12</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">111</td>
-<td><a href="https://github.com/FrayeY"><img src="https://avatars.githubusercontent.com/u/42213044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrayeY"><b>Franklin Yeung</b></a><br><sub>&#64;FrayeY</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">4</td>
-<td><sub>Macao SAR</sub></td>
-</tr>
-<tr>
-<td align="right">112</td>
-<td><a href="https://github.com/UM-Tao"><img src="https://avatars.githubusercontent.com/u/140046119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UM-Tao"><b>TAO WEI</b></a><br><sub>&#64;UM-Tao</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">113</td>
-<td><a href="https://github.com/EthanGD"><img src="https://avatars.githubusercontent.com/u/18101314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EthanGD"><b>Ethan Chen</b></a><br><sub>&#64;EthanGD</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">67</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">114</td>
-<td><a href="https://github.com/linfei-mise"><img src="https://avatars.githubusercontent.com/u/91515869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linfei-mise"><b>Free Lam</b></a><br><sub>&#64;linfei-mise</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">39</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">115</td>
-<td><a href="https://github.com/maxium0526"><img src="https://avatars.githubusercontent.com/u/38188772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxium0526"><b>Max Chong</b></a><br><sub>&#64;maxium0526</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">23</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">116</td>
-<td><a href="https://github.com/NetherXiaoYu"><img src="https://avatars.githubusercontent.com/u/58361779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NetherXiaoYu"><b>JiangXiaoYu</b></a><br><sub>&#64;NetherXiaoYu</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">14</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">117</td>
-<td><a href="https://github.com/ShirleyWISiu"><img src="https://avatars.githubusercontent.com/u/5370511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShirleyWISiu"><b>Shirley Siu</b></a><br><sub>&#64;ShirleyWISiu</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">12</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">118</td>
-<td><a href="https://github.com/guangsenaxel"><img src="https://avatars.githubusercontent.com/u/230293105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guangsenaxel"><b>GUANGSEN LIN</b></a><br><sub>&#64;guangsenaxel</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">8</td>
-<td><sub>Rua de Luís Gonzaga Gomes, Macao</sub></td>
-</tr>
-<tr>
-<td align="right">119</td>
-<td><a href="https://github.com/Chonwai"><img src="https://avatars.githubusercontent.com/u/13167806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chonwai"><b>Chonwai Un, Edison</b></a><br><sub>&#64;Chonwai</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">107</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">120</td>
-<td><a href="https://github.com/DSYZayn"><img src="https://avatars.githubusercontent.com/u/98650340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DSYZayn"><b>zayn</b></a><br><sub>&#64;DSYZayn</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">33</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">121</td>
-<td><a href="https://github.com/chenyunda218"><img src="https://avatars.githubusercontent.com/u/40109353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenyunda218"><b>Dan Chen</b></a><br><sub>&#64;chenyunda218</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">30</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">122</td>
-<td><a href="https://github.com/LHappyCureall"><img src="https://avatars.githubusercontent.com/u/84890121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LHappyCureall"><b>LIU HAOCHEN</b></a><br><sub>&#64;LHappyCureall</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">21</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">123</td>
-<td><a href="https://github.com/xuzel"><img src="https://avatars.githubusercontent.com/u/57051843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xuzel"><b>徐则灵</b></a><br><sub>&#64;xuzel</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">18</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">124</td>
-<td><a href="https://github.com/huiquanR"><img src="https://avatars.githubusercontent.com/u/20216540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huiquanR"><b>Tony Huiquan Zhang</b></a><br><sub>&#64;huiquanR</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">15</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">125</td>
-<td><a href="https://github.com/PakHeiPoon"><img src="https://avatars.githubusercontent.com/u/108774643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PakHeiPoon"><b>0xTheo</b></a><br><sub>&#64;PakHeiPoon</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">15</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">126</td>
-<td><a href="https://github.com/JipZeonGit"><img src="https://avatars.githubusercontent.com/u/38375013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JipZeonGit"><b>Zeongit J.</b></a><br><sub>&#64;JipZeonGit</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">13</td>
-<td><sub>Macao SAR</sub></td>
-</tr>
-<tr>
-<td align="right">127</td>
-<td><a href="https://github.com/mrvictoru"><img src="https://avatars.githubusercontent.com/u/33645782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrvictoru"><b>Victor</b></a><br><sub>&#64;mrvictoru</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">13</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">128</td>
-<td><a href="https://github.com/bottleleong"><img src="https://avatars.githubusercontent.com/u/3241379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bottleleong"><b>Bevis Leong</b></a><br><sub>&#64;bottleleong</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">12</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">129</td>
-<td><a href="https://github.com/drei3stein"><img src="https://avatars.githubusercontent.com/u/55364049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drei3stein"><b>Minton Chen</b></a><br><sub>&#64;drei3stein</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">7</td>
-<td><sub>Macau SAR</sub></td>
-</tr>
-<tr>
-<td align="right">130</td>
-<td><a href="https://github.com/surun7"><img src="https://avatars.githubusercontent.com/u/72337451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/surun7"><b>Runqi Su</b></a><br><sub>&#64;surun7</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">5</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">131</td>
-<td><a href="https://github.com/kenischu"><img src="https://avatars.githubusercontent.com/u/7392426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenischu"><b>Kenis Chu</b></a><br><sub>&#64;kenischu</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">132</td>
-<td><a href="https://github.com/AWSDJIKL"><img src="https://avatars.githubusercontent.com/u/53991190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AWSDJIKL"><b>LIN YANZHEN</b></a><br><sub>&#64;AWSDJIKL</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">30</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">133</td>
-<td><a href="https://github.com/Xelio"><img src="https://avatars.githubusercontent.com/u/2596446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xelio"><b>Xelio Cheong</b></a><br><sub>&#64;Xelio</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">29</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">134</td>
-<td><a href="https://github.com/Warriorgiroro"><img src="https://avatars.githubusercontent.com/u/5605985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Warriorgiroro"><b>Giroro</b></a><br><sub>&#64;Warriorgiroro</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">19</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">135</td>
-<td><a href="https://github.com/Tim-eyes"><img src="https://avatars.githubusercontent.com/u/53691717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tim-eyes"><b>Tim He</b></a><br><sub>&#64;Tim-eyes</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">14</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">136</td>
-<td><a href="https://github.com/joshuaLei"><img src="https://avatars.githubusercontent.com/u/31178677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuaLei"><b>Joshua</b></a><br><sub>&#64;joshuaLei</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">11</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">137</td>
-<td><a href="https://github.com/vitem98"><img src="https://avatars.githubusercontent.com/u/54696963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vitem98"><b>XIE JIEFENG</b></a><br><sub>&#64;vitem98</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">9</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">138</td>
-<td><a href="https://github.com/leezhaocong"><img src="https://avatars.githubusercontent.com/u/48211537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leezhaocong"><b>leezhaocong</b></a><br><sub>&#64;leezhaocong</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">8</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">139</td>
-<td><a href="https://github.com/emilyykchan"><img src="https://avatars.githubusercontent.com/u/64957547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emilyykchan"><b>Emily Chan</b></a><br><sub>&#64;emilyykchan</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">7</td>
-<td><sub>London &#124; Macau</sub></td>
-</tr>
-<tr>
-<td align="right">140</td>
-<td><a href="https://github.com/noah200910070082-dotcom"><img src="https://avatars.githubusercontent.com/u/259320399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noah200910070082-dotcom"><b>Noah&#95;Xu</b></a><br><sub>&#64;noah200910070082-dotcom</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">7</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">141</td>
-<td><a href="https://github.com/kaikaisd"><img src="https://avatars.githubusercontent.com/u/16899686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaikaisd"><b>Dannis Cheang</b></a><br><sub>&#64;kaikaisd</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">57</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">142</td>
-<td><a href="https://github.com/skmisaac"><img src="https://avatars.githubusercontent.com/u/1022488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skmisaac"><b>Isaac Sun</b></a><br><sub>&#64;skmisaac</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">22</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">143</td>
-<td><a href="https://github.com/Dongkun-Wang"><img src="https://avatars.githubusercontent.com/u/44702105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dongkun-Wang"><b>DONGKUN WANG</b></a><br><sub>&#64;Dongkun-Wang</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">13</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">144</td>
-<td><a href="https://github.com/ZeppelinSCB"><img src="https://avatars.githubusercontent.com/u/131470996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeppelinSCB"><b>Karl Tang</b></a><br><sub>&#64;ZeppelinSCB</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">12</td>
-<td><sub>Coloane, Macau SAR</sub></td>
-</tr>
-<tr>
-<td align="right">145</td>
-<td><a href="https://github.com/yXiangXiong"><img src="https://avatars.githubusercontent.com/u/48406534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yXiangXiong"><b>CodeBear</b></a><br><sub>&#64;yXiangXiong</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">9</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">146</td>
-<td><a href="https://github.com/Aphlios"><img src="https://avatars.githubusercontent.com/u/90774457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aphlios"><b>Zekang Wang</b></a><br><sub>&#64;Aphlios</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">7</td>
-<td><sub>University of Macau</sub></td>
-</tr>
-<tr>
-<td align="right">147</td>
-<td><a href="https://github.com/yoyoong"><img src="https://avatars.githubusercontent.com/u/31053721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yoyoong"><b>yoyoong</b></a><br><sub>&#64;yoyoong</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">6</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">148</td>
-<td><a href="https://github.com/CheeseBoo"><img src="https://avatars.githubusercontent.com/u/26670965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CheeseBoo"><b>Ceebo</b></a><br><sub>&#64;CheeseBoo</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">4</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">149</td>
-<td><a href="https://github.com/DominguitoLamo"><img src="https://avatars.githubusercontent.com/u/32754897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominguitoLamo"><b>Chon Lam &#91;email&#93;</b></a><br><sub>&#64;DominguitoLamo</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">78</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">150</td>
-<td><a href="https://github.com/Dav1dch"><img src="https://avatars.githubusercontent.com/u/37657807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dav1dch"><b>Junlang Huang</b></a><br><sub>&#64;Dav1dch</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">63</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">151</td>
-<td><a href="https://github.com/SimpleMaxR"><img src="https://avatars.githubusercontent.com/u/25173193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimpleMaxR"><b>SimpleMaxR</b></a><br><sub>&#64;SimpleMaxR</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">50</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">152</td>
-<td><a href="https://github.com/3cpj"><img src="https://avatars.githubusercontent.com/u/87758101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3cpj"><b>CAIPEIJUN</b></a><br><sub>&#64;3cpj</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">41</td>
-<td><sub>MACAU</sub></td>
-</tr>
-<tr>
-<td align="right">153</td>
-<td><a href="https://github.com/brokencuph"><img src="https://avatars.githubusercontent.com/u/17921101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brokencuph"><b>brokencuph</b></a><br><sub>&#64;brokencuph</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">28</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">154</td>
-<td><a href="https://github.com/dennischang928"><img src="https://avatars.githubusercontent.com/u/35158752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennischang928"><b>Dennis</b></a><br><sub>&#64;dennischang928</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">28</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">155</td>
-<td><a href="https://github.com/KRYPTON0078"><img src="https://avatars.githubusercontent.com/u/142139028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KRYPTON0078"><b>Magne Dina Neves</b></a><br><sub>&#64;KRYPTON0078</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">23</td>
-<td><sub>Macao SAR</sub></td>
-</tr>
-<tr>
-<td align="right">156</td>
-<td><a href="https://github.com/anthonyhtang"><img src="https://avatars.githubusercontent.com/u/26316925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthonyhtang"><b>AT</b></a><br><sub>&#64;anthonyhtang</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">18</td>
-<td><sub>University of Macau, Macau SAR</sub></td>
-</tr>
-<tr>
-<td align="right">157</td>
-<td><a href="https://github.com/samsonhoi"><img src="https://avatars.githubusercontent.com/u/19379331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samsonhoi"><b>Samson Hoi</b></a><br><sub>&#64;samsonhoi</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">18</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">158</td>
-<td><a href="https://github.com/bobmcmxciv"><img src="https://avatars.githubusercontent.com/u/9334651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobmcmxciv"><b>Bob Pang</b></a><br><sub>&#64;bobmcmxciv</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">17</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">159</td>
-<td><a href="https://github.com/LTGcoin"><img src="https://avatars.githubusercontent.com/u/95186756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LTGcoin"><b>LTG coin</b></a><br><sub>&#64;LTGcoin</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">17</td>
-<td><sub>Senado Square Macau</sub></td>
-</tr>
-<tr>
-<td align="right">160</td>
-<td><a href="https://github.com/RongqinChen"><img src="https://avatars.githubusercontent.com/u/73697907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RongqinChen"><b>Rongqin Chen</b></a><br><sub>&#64;RongqinChen</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">14</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">161</td>
-<td><a href="https://github.com/ycsek"><img src="https://avatars.githubusercontent.com/u/147845611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ycsek"><b>Jason Sek</b></a><br><sub>&#64;ycsek</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">13</td>
-<td><sub>Avenida Padre Tomás Pereira Taipa, Macau</sub></td>
-</tr>
-<tr>
-<td align="right">162</td>
-<td><a href="https://github.com/fcbfcb1998"><img src="https://avatars.githubusercontent.com/u/84262919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcbfcb1998"><b>FENG Chenbin</b></a><br><sub>&#64;fcbfcb1998</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">10</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">163</td>
-<td><a href="https://github.com/ckfChao"><img src="https://avatars.githubusercontent.com/u/44573022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ckfChao"><b>ckfChao</b></a><br><sub>&#64;ckfChao</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">9</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">164</td>
-<td><a href="https://github.com/nintreesssss"><img src="https://avatars.githubusercontent.com/u/254861706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nintreesssss"><b>nintreesssss</b></a><br><sub>&#64;nintreesssss</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">9</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">165</td>
-<td><a href="https://github.com/cpig"><img src="https://avatars.githubusercontent.com/u/1480951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpig"><b>Xi Liu</b></a><br><sub>&#64;cpig</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">7</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">166</td>
-<td><a href="https://github.com/KochouShinobu"><img src="https://avatars.githubusercontent.com/u/104492611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KochouShinobu"><b>Kong Haoming</b></a><br><sub>&#64;KochouShinobu</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">167</td>
-<td><a href="https://github.com/MUST-panxiao"><img src="https://avatars.githubusercontent.com/u/108120024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MUST-panxiao"><b>Xiao Pan</b></a><br><sub>&#64;MUST-panxiao</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">168</td>
-<td><a href="https://github.com/DCTyxx"><img src="https://avatars.githubusercontent.com/u/39491638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DCTyxx"><b>GingerTea</b></a><br><sub>&#64;DCTyxx</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">3</td>
-<td><sub>MACAU</sub></td>
-</tr>
-<tr>
-<td align="right">169</td>
-<td><a href="https://github.com/mk2leo"><img src="https://avatars.githubusercontent.com/u/72913711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mk2leo"><b>mk2leo</b></a><br><sub>&#64;mk2leo</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">93</td>
-<td><sub>macau</sub></td>
-</tr>
-<tr>
-<td align="right">170</td>
-<td><a href="https://github.com/JaydenChao101"><img src="https://avatars.githubusercontent.com/u/109850072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaydenChao101"><b>Jayden Chao</b></a><br><sub>&#64;JaydenChao101</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">38</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">171</td>
-<td><a href="https://github.com/MartinLau7"><img src="https://avatars.githubusercontent.com/u/5416852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MartinLau7"><b>MartinLau</b></a><br><sub>&#64;MartinLau7</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">38</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">172</td>
-<td><a href="https://github.com/freedomw1987"><img src="https://avatars.githubusercontent.com/u/519858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freedomw1987"><b>DC</b></a><br><sub>&#64;freedomw1987</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">37</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">173</td>
-<td><a href="https://github.com/gorgeousfish"><img src="https://avatars.githubusercontent.com/u/196590163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gorgeousfish"><b>xuanyucai</b></a><br><sub>&#64;gorgeousfish</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">34</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">174</td>
-<td><a href="https://github.com/yangzhongii"><img src="https://avatars.githubusercontent.com/u/99204846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yangzhongii"><b>yang</b></a><br><sub>&#64;yangzhongii</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">31</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">175</td>
-<td><a href="https://github.com/chy89310"><img src="https://avatars.githubusercontent.com/u/4516254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chy89310"><b>Kevin Sum</b></a><br><sub>&#64;chy89310</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">26</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">176</td>
-<td><a href="https://github.com/JinLong0314"><img src="https://avatars.githubusercontent.com/u/95099056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JinLong0314"><b>LEONG CHI LONG</b></a><br><sub>&#64;JinLong0314</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">18</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">177</td>
-<td><a href="https://github.com/freemant2000"><img src="https://avatars.githubusercontent.com/u/1174319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freemant2000"><b>Kent Tong</b></a><br><sub>&#64;freemant2000</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">13</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">178</td>
-<td><a href="https://github.com/Yvonne-ytwu"><img src="https://avatars.githubusercontent.com/u/157953549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yvonne-ytwu"><b>Wu Yutong</b></a><br><sub>&#64;Yvonne-ytwu</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">6</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">179</td>
-<td><a href="https://github.com/vacantmemory"><img src="https://avatars.githubusercontent.com/u/44679656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vacantmemory"><b>Derek</b></a><br><sub>&#64;vacantmemory</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">180</td>
-<td><a href="https://github.com/HuaienYao"><img src="https://avatars.githubusercontent.com/u/24579234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HuaienYao"><b>Wyane</b></a><br><sub>&#64;HuaienYao</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">138</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">181</td>
-<td><a href="https://github.com/bobsuneay"><img src="https://avatars.githubusercontent.com/u/178370057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobsuneay"><b>Yizhe Sun</b></a><br><sub>&#64;bobsuneay</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">102</td>
-<td><sub>MaCau</sub></td>
-</tr>
-<tr>
-<td align="right">182</td>
-<td><a href="https://github.com/WindoC"><img src="https://avatars.githubusercontent.com/u/10722906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WindoC"><b>Antonio Cheong</b></a><br><sub>&#64;WindoC</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">46</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">183</td>
-<td><a href="https://github.com/YuSekai"><img src="https://avatars.githubusercontent.com/u/20693131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuSekai"><b>YU JUNJIE</b></a><br><sub>&#64;YuSekai</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">39</td>
-<td><sub>macao</sub></td>
-</tr>
-<tr>
-<td align="right">184</td>
-<td><a href="https://github.com/dijkleger"><img src="https://avatars.githubusercontent.com/u/53270193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dijkleger"><b>Dijkleger</b></a><br><sub>&#64;dijkleger</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">36</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">185</td>
-<td><a href="https://github.com/SHAOHUASONGgit"><img src="https://avatars.githubusercontent.com/u/89825814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SHAOHUASONGgit"><b>Shao Huasong</b></a><br><sub>&#64;SHAOHUASONGgit</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">33</td>
-<td><sub>City University of Macau</sub></td>
-</tr>
-<tr>
-<td align="right">186</td>
-<td><a href="https://github.com/vincentwongmax"><img src="https://avatars.githubusercontent.com/u/61440757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincentwongmax"><b>vincentwongmax</b></a><br><sub>&#64;vincentwongmax</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">24</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">187</td>
-<td><a href="https://github.com/aungminnkhant9400"><img src="https://avatars.githubusercontent.com/u/111413961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aungminnkhant9400"><b>Rollo</b></a><br><sub>&#64;aungminnkhant9400</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">21</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">188</td>
-<td><a href="https://github.com/kiwiwu02"><img src="https://avatars.githubusercontent.com/u/229550262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiwiwu02"><b>Kiwi</b></a><br><sub>&#64;kiwiwu02</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">16</td>
-<td><sub>University of Macau Graduate Dormitory S9, Taip…</sub></td>
-</tr>
-<tr>
-<td align="right">189</td>
-<td><a href="https://github.com/kaian9804"><img src="https://avatars.githubusercontent.com/u/34164281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaian9804"><b>Ka Ian</b></a><br><sub>&#64;kaian9804</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">15</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">190</td>
-<td><a href="https://github.com/Jianqu0817"><img src="https://avatars.githubusercontent.com/u/156776650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jianqu0817"><b>Jian</b></a><br><sub>&#64;Jianqu0817</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">14</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">191</td>
-<td><a href="https://github.com/tttwh"><img src="https://avatars.githubusercontent.com/u/229862552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tttwh"><b>Jonathon</b></a><br><sub>&#64;tttwh</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">14</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">192</td>
-<td><a href="https://github.com/56dot1"><img src="https://avatars.githubusercontent.com/u/90146184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/56dot1"><b>Kaiyuan Liu</b></a><br><sub>&#64;56dot1</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">8</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">193</td>
-<td><a href="https://github.com/ChickenD233"><img src="https://avatars.githubusercontent.com/u/148517199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChickenD233"><b>ChickenD</b></a><br><sub>&#64;ChickenD233</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">8</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">194</td>
-<td><a href="https://github.com/zouningcan"><img src="https://avatars.githubusercontent.com/u/189433611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zouningcan"><b>Math&#95;lover</b></a><br><sub>&#64;zouningcan</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">8</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">195</td>
-<td><a href="https://github.com/xingfengli"><img src="https://avatars.githubusercontent.com/u/112468521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xingfengli"><b>Xingfeng LI</b></a><br><sub>&#64;xingfengli</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">5</td>
-<td><sub>Avenida Padre Tomás Pereira Taipa, Macau</sub></td>
-</tr>
-<tr>
-<td align="right">196</td>
-<td><a href="https://github.com/b1owcar"><img src="https://avatars.githubusercontent.com/u/103142855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b1owcar"><b>wwdpm&#95;b1owcar</b></a><br><sub>&#64;b1owcar</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">197</td>
-<td><a href="https://github.com/Kuko1414"><img src="https://avatars.githubusercontent.com/u/189752344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuko1414"><b>YiLin Wang</b></a><br><sub>&#64;Kuko1414</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">198</td>
-<td><a href="https://github.com/z3r0sw0rd"><img src="https://avatars.githubusercontent.com/u/18899200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z3r0sw0rd"><b>ZeroSword</b></a><br><sub>&#64;z3r0sw0rd</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">3</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">199</td>
-<td><a href="https://github.com/cdwfb"><img src="https://avatars.githubusercontent.com/u/171275992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdwfb"><b>许彦熙</b></a><br><sub>&#64;cdwfb</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td><sub>MACAU</sub></td>
-</tr>
-<tr>
-<td align="right">200</td>
-<td><a href="https://github.com/TorchZhan"><img src="https://avatars.githubusercontent.com/u/47081229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TorchZhan"><b>Xinke Zhan</b></a><br><sub>&#64;TorchZhan</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">201</td>
-<td><a href="https://github.com/k-macao"><img src="https://avatars.githubusercontent.com/u/248604011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k-macao"><b>know-macao</b></a><br><sub>&#64;k-macao</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">127</td>
-<td><sub>macao</sub></td>
-</tr>
-<tr>
-<td align="right">202</td>
-<td><a href="https://github.com/qyhsxdx"><img src="https://avatars.githubusercontent.com/u/21570179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qyhsxdx"><b>yongheng.qian</b></a><br><sub>&#64;qyhsxdx</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">84</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">203</td>
-<td><a href="https://github.com/wuzhenhuo"><img src="https://avatars.githubusercontent.com/u/42853310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wuzhenhuo"><b>wuzhenhuo</b></a><br><sub>&#64;wuzhenhuo</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">59</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">204</td>
-<td><a href="https://github.com/opakeo"><img src="https://avatars.githubusercontent.com/u/54585764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/opakeo"><b>Oka Maria</b></a><br><sub>&#64;opakeo</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">49</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">205</td>
-<td><a href="https://github.com/Zhao-Qiao"><img src="https://avatars.githubusercontent.com/u/74176912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zhao-Qiao"><b>&#95;space&#95;junk&#95;</b></a><br><sub>&#64;Zhao-Qiao</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">47</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">206</td>
-<td><a href="https://github.com/TonyLiangP2010405"><img src="https://avatars.githubusercontent.com/u/86188856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TonyLiangP2010405"><b>Tony Liang</b></a><br><sub>&#64;TonyLiangP2010405</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">44</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">207</td>
-<td><a href="https://github.com/aart294"><img src="https://avatars.githubusercontent.com/u/54051861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aart294"><b>Sakura Kido</b></a><br><sub>&#64;aart294</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">42</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">208</td>
-<td><a href="https://github.com/jeromeleong"><img src="https://avatars.githubusercontent.com/u/22074687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeromeleong"><b>Jerome</b></a><br><sub>&#64;jeromeleong</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">42</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">209</td>
-<td><a href="https://github.com/lircsszz"><img src="https://avatars.githubusercontent.com/u/22132787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lircsszz"><b>Vincent Lee</b></a><br><sub>&#64;lircsszz</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">42</td>
-<td><sub>Taipa，Macau</sub></td>
-</tr>
-<tr>
-<td align="right">210</td>
-<td><a href="https://github.com/aforian"><img src="https://avatars.githubusercontent.com/u/20759116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aforian"><b>Alex Ian</b></a><br><sub>&#64;aforian</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">41</td>
-<td><sub>Taipei / Macau</sub></td>
-</tr>
-<tr>
-<td align="right">211</td>
-<td><a href="https://github.com/siucaan"><img src="https://avatars.githubusercontent.com/u/29370668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siucaan"><b>Siucaan</b></a><br><sub>&#64;siucaan</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">41</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">212</td>
-<td><a href="https://github.com/opamaki56"><img src="https://avatars.githubusercontent.com/u/54078255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/opamaki56"><b>Karama</b></a><br><sub>&#64;opamaki56</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">39</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">213</td>
-<td><a href="https://github.com/ansonlotiniat"><img src="https://avatars.githubusercontent.com/u/154033530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ansonlotiniat"><b>ansonlotiniat</b></a><br><sub>&#64;ansonlotiniat</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">34</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">214</td>
-<td><a href="https://github.com/chensian"><img src="https://avatars.githubusercontent.com/u/13298785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chensian"><b>chesian</b></a><br><sub>&#64;chensian</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">26</td>
-<td><sub>广东工业大学 &amp; University of Macau</sub></td>
-</tr>
-<tr>
-<td align="right">215</td>
-<td><a href="https://github.com/awsl5714"><img src="https://avatars.githubusercontent.com/u/70088813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awsl5714"><b>初冬酒</b></a><br><sub>&#64;awsl5714</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">25</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">216</td>
-<td><a href="https://github.com/Max-YUAN-22"><img src="https://avatars.githubusercontent.com/u/173641483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Max-YUAN-22"><b>Tianzuo Yuan</b></a><br><sub>&#64;Max-YUAN-22</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">25</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">217</td>
-<td><a href="https://github.com/absora"><img src="https://avatars.githubusercontent.com/u/54898747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/absora"><b>winku</b></a><br><sub>&#64;absora</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">24</td>
-<td><sub>Macao SAR</sub></td>
-</tr>
-<tr>
-<td align="right">218</td>
-<td><a href="https://github.com/Mclarenlife"><img src="https://avatars.githubusercontent.com/u/90885542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mclarenlife"><b>Mclarenlife</b></a><br><sub>&#64;Mclarenlife</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">19</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">219</td>
-<td><a href="https://github.com/Silvera0218"><img src="https://avatars.githubusercontent.com/u/180930105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Silvera0218"><b>Silvera</b></a><br><sub>&#64;Silvera0218</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">18</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">220</td>
-<td><a href="https://github.com/ruibinliu"><img src="https://avatars.githubusercontent.com/u/10277163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruibinliu"><b>Ruibin Liu</b></a><br><sub>&#64;ruibinliu</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">17</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">221</td>
-<td><a href="https://github.com/giiitdavid"><img src="https://avatars.githubusercontent.com/u/30737632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giiitdavid"><b>David Wong</b></a><br><sub>&#64;giiitdavid</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">15</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">222</td>
-<td><a href="https://github.com/liam-pat"><img src="https://avatars.githubusercontent.com/u/12772738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liam-pat"><b>liam</b></a><br><sub>&#64;liam-pat</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">15</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">223</td>
-<td><a href="https://github.com/WarriorXu0302"><img src="https://avatars.githubusercontent.com/u/211244072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WarriorXu0302"><b>Warrior Xu</b></a><br><sub>&#64;WarriorXu0302</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">14</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">224</td>
-<td><a href="https://github.com/wang-yulei"><img src="https://avatars.githubusercontent.com/u/25719613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wang-yulei"><b>Yulei Wang</b></a><br><sub>&#64;wang-yulei</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">11</td>
-<td><sub>Macao, Taipa</sub></td>
-</tr>
-<tr>
-<td align="right">225</td>
-<td><a href="https://github.com/zzlkk0"><img src="https://avatars.githubusercontent.com/u/108134812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zzlkk0"><b>zzlkk0</b></a><br><sub>&#64;zzlkk0</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">11</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">226</td>
-<td><a href="https://github.com/FALLfield"><img src="https://avatars.githubusercontent.com/u/120699412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FALLfield"><b>Haoxuan XIE (FallField)</b></a><br><sub>&#64;FALLfield</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">10</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">227</td>
-<td><a href="https://github.com/alemonmk"><img src="https://avatars.githubusercontent.com/u/3955369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alemonmk"><b>Lemon Lam</b></a><br><sub>&#64;alemonmk</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">9</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">228</td>
-<td><a href="https://github.com/chunyangnet"><img src="https://avatars.githubusercontent.com/u/76999815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chunyangnet"><b>Chun</b></a><br><sub>&#64;chunyangnet</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">8</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">229</td>
-<td><a href="https://github.com/kamkahou"><img src="https://avatars.githubusercontent.com/u/54568696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamkahou"><b>JoeJoe</b></a><br><sub>&#64;kamkahou</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">8</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">230</td>
-<td><a href="https://github.com/aukaheng"><img src="https://avatars.githubusercontent.com/u/2141915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aukaheng"><b>aukaheng</b></a><br><sub>&#64;aukaheng</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">7</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">231</td>
-<td><a href="https://github.com/JasonK145"><img src="https://avatars.githubusercontent.com/u/75212307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasonK145"><b>JasonAo</b></a><br><sub>&#64;JasonK145</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">7</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">232</td>
-<td><a href="https://github.com/JannieUwU"><img src="https://avatars.githubusercontent.com/u/144688244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JannieUwU"><b>Nodoka</b></a><br><sub>&#64;JannieUwU</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">5</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">233</td>
-<td><a href="https://github.com/byross"><img src="https://avatars.githubusercontent.com/u/473620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/byross"><b>Ross Chang</b></a><br><sub>&#64;byross</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">234</td>
-<td><a href="https://github.com/Lilyyyyyy778"><img src="https://avatars.githubusercontent.com/u/158810995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lilyyyyyy778"><b>ZANG ZIYUE</b></a><br><sub>&#64;Lilyyyyyy778</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td><sub>University of Macau</sub></td>
-</tr>
-<tr>
-<td align="right">235</td>
-<td><a href="https://github.com/Zhiwuli"><img src="https://avatars.githubusercontent.com/u/25002188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zhiwuli"><b>Zhiwu Li</b></a><br><sub>&#64;Zhiwuli</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">236</td>
-<td><a href="https://github.com/Toshiaki-Ko"><img src="https://avatars.githubusercontent.com/u/7624318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Toshiaki-Ko"><b>Toshiaki-Ko</b></a><br><sub>&#64;Toshiaki-Ko</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">3</td>
-<td><sub>Macao peninsula</sub></td>
-</tr>
-<tr>
-<td align="right">237</td>
-<td><a href="https://github.com/hgtx"><img src="https://avatars.githubusercontent.com/u/27757321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hgtx"><b>Hugo Teixeira</b></a><br><sub>&#64;hgtx</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">238</td>
-<td><a href="https://github.com/lamsiman"><img src="https://avatars.githubusercontent.com/u/44766233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lamsiman"><b>siman</b></a><br><sub>&#64;lamsiman</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">2</td>
-<td><sub>Macao SAR</sub></td>
-</tr>
-<tr>
-<td align="right">239</td>
-<td><a href="https://github.com/tianlinliang"><img src="https://avatars.githubusercontent.com/u/103716090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tianlinliang"><b>tianlinliang</b></a><br><sub>&#64;tianlinliang</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">240</td>
-<td><a href="https://github.com/baiyu8bit"><img src="https://avatars.githubusercontent.com/u/26225546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baiyu8bit"><b>Bai Yu</b></a><br><sub>&#64;baiyu8bit</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">241</td>
-<td><a href="https://github.com/amoyyean"><img src="https://avatars.githubusercontent.com/u/5228460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoyyean"><b>Castiel Lin</b></a><br><sub>&#64;amoyyean</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">265</td>
-<td><sub>Zhuhai, Macau</sub></td>
-</tr>
-<tr>
-<td align="right">242</td>
-<td><a href="https://github.com/gdrakness"><img src="https://avatars.githubusercontent.com/u/16060808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdrakness"><b>gdarkness</b></a><br><sub>&#64;gdrakness</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">74</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">243</td>
-<td><a href="https://github.com/weng-pang"><img src="https://avatars.githubusercontent.com/u/7587960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weng-pang"><b>Weng Long Pang</b></a><br><sub>&#64;weng-pang</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">71</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">244</td>
-<td><a href="https://github.com/nkuzjh"><img src="https://avatars.githubusercontent.com/u/50908853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nkuzjh"><b>Zhang Jiahao</b></a><br><sub>&#64;nkuzjh</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">61</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">245</td>
-<td><a href="https://github.com/em14Vito"><img src="https://avatars.githubusercontent.com/u/14231928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/em14Vito"><b>Vito</b></a><br><sub>&#64;em14Vito</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">56</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">246</td>
-<td><a href="https://github.com/Damonpkl"><img src="https://avatars.githubusercontent.com/u/87520958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Damonpkl"><b>Damonpkl</b></a><br><sub>&#64;Damonpkl</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">49</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">247</td>
-<td><a href="https://github.com/LANJIANPING2025"><img src="https://avatars.githubusercontent.com/u/199893910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LANJIANPING2025"><b>LAN JIANPING</b></a><br><sub>&#64;LANJIANPING2025</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">48</td>
-<td><sub>Macau,HUBEI SHIYAN</sub></td>
-</tr>
-<tr>
-<td align="right">248</td>
-<td><a href="https://github.com/azhu520"><img src="https://avatars.githubusercontent.com/u/121780249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azhu520"><b>A&#39;zhu</b></a><br><sub>&#64;azhu520</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">29</td>
-<td><sub>Macao SAR</sub></td>
-</tr>
-<tr>
-<td align="right">249</td>
-<td><a href="https://github.com/7788ken"><img src="https://avatars.githubusercontent.com/u/161792663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7788ken"><b>Mark.pan</b></a><br><sub>&#64;7788ken</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">26</td>
-<td><sub>Macau,Zhuhai</sub></td>
-</tr>
-<tr>
-<td align="right">250</td>
-<td><a href="https://github.com/JamelNOB"><img src="https://avatars.githubusercontent.com/u/111519853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamelNOB"><b>刘博</b></a><br><sub>&#64;JamelNOB</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">22</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">251</td>
-<td><a href="https://github.com/EthanChan050430"><img src="https://avatars.githubusercontent.com/u/165824891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EthanChan050430"><b>EthanChan</b></a><br><sub>&#64;EthanChan050430</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">20</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">252</td>
-<td><a href="https://github.com/Bioinformatics-CodingTime"><img src="https://avatars.githubusercontent.com/u/107356757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bioinformatics-CodingTime"><b>WangShibo</b></a><br><sub>&#64;Bioinformatics-CodingTime</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">17</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">253</td>
-<td><a href="https://github.com/Atlas0079"><img src="https://avatars.githubusercontent.com/u/149547385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atlas0079"><b>Haoyu Song</b></a><br><sub>&#64;Atlas0079</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">15</td>
-<td><sub>macau</sub></td>
-</tr>
-<tr>
-<td align="right">254</td>
-<td><a href="https://github.com/zhouyium"><img src="https://avatars.githubusercontent.com/u/70430188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhouyium"><b>zhouyi</b></a><br><sub>&#64;zhouyium</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">14</td>
-<td><sub>macau</sub></td>
-</tr>
-<tr>
-<td align="right">255</td>
-<td><a href="https://github.com/cancan520"><img src="https://avatars.githubusercontent.com/u/57062040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cancan520"><b>cancan520</b></a><br><sub>&#64;cancan520</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">13</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">256</td>
-<td><a href="https://github.com/umsimonchen"><img src="https://avatars.githubusercontent.com/u/55136583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umsimonchen"><b>Simon CHEN</b></a><br><sub>&#64;umsimonchen</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">12</td>
-<td><sub>Taipa, Macau</sub></td>
-</tr>
-<tr>
-<td align="right">257</td>
-<td><a href="https://github.com/muyuruhua"><img src="https://avatars.githubusercontent.com/u/190043736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muyuruhua"><b>Ketang Chen</b></a><br><sub>&#64;muyuruhua</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">10</td>
-<td><sub>Weilong Road, Carmo District, Macao Special Adm…</sub></td>
-</tr>
-<tr>
-<td align="right">258</td>
-<td><a href="https://github.com/niuniuhaoyu"><img src="https://avatars.githubusercontent.com/u/188342674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niuniuhaoyu"><b>Haoyu Niu</b></a><br><sub>&#64;niuniuhaoyu</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">10</td>
-<td><sub>macau</sub></td>
-</tr>
-<tr>
-<td align="right">259</td>
-<td><a href="https://github.com/zqplus"><img src="https://avatars.githubusercontent.com/u/18678144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zqplus"><b>zqplus</b></a><br><sub>&#64;zqplus</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">10</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">260</td>
-<td><a href="https://github.com/mc-sara"><img src="https://avatars.githubusercontent.com/u/240446125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mc-sara"><b>Yu Song</b></a><br><sub>&#64;mc-sara</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">9</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">261</td>
-<td><a href="https://github.com/jangmt"><img src="https://avatars.githubusercontent.com/u/118274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jangmt"><b>Barkley</b></a><br><sub>&#64;jangmt</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">8</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">262</td>
-<td><a href="https://github.com/wizmacau"><img src="https://avatars.githubusercontent.com/u/5856906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizmacau"><b>wizmacau</b></a><br><sub>&#64;wizmacau</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">8</td>
-<td><sub>macau</sub></td>
-</tr>
-<tr>
-<td align="right">263</td>
-<td><a href="https://github.com/W-Xinxin"><img src="https://avatars.githubusercontent.com/u/178794375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/W-Xinxin"><b>Xinxin Wang</b></a><br><sub>&#64;W-Xinxin</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">7</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">264</td>
-<td><a href="https://github.com/zhanxinke"><img src="https://avatars.githubusercontent.com/u/238398933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhanxinke"><b>XinkeZhan</b></a><br><sub>&#64;zhanxinke</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">7</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">265</td>
-<td><a href="https://github.com/asidfuah"><img src="https://avatars.githubusercontent.com/u/200823780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asidfuah"><b>LUO YUANG</b></a><br><sub>&#64;asidfuah</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">5</td>
-<td><sub>University of Macau</sub></td>
-</tr>
-<tr>
-<td align="right">266</td>
-<td><a href="https://github.com/chinaliangjiaming"><img src="https://avatars.githubusercontent.com/u/117297051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chinaliangjiaming"><b>Jermyn</b></a><br><sub>&#64;chinaliangjiaming</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">5</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">267</td>
-<td><a href="https://github.com/ComiXF"><img src="https://avatars.githubusercontent.com/u/169808788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ComiXF"><b>ComiXF</b></a><br><sub>&#64;ComiXF</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">5</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">268</td>
-<td><a href="https://github.com/JackyChenNn"><img src="https://avatars.githubusercontent.com/u/55643961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JackyChenNn"><b>JackyChenNn</b></a><br><sub>&#64;JackyChenNn</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">5</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">269</td>
-<td><a href="https://github.com/SakuraTearDuDu"><img src="https://avatars.githubusercontent.com/u/131647071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SakuraTearDuDu"><b>SakuraTear</b></a><br><sub>&#64;SakuraTearDuDu</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">5</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">270</td>
-<td><a href="https://github.com/AKA-meows0405"><img src="https://avatars.githubusercontent.com/u/67176653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AKA-meows0405"><b>AKA-meows0405</b></a><br><sub>&#64;AKA-meows0405</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">4</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">271</td>
-<td><a href="https://github.com/az050"><img src="https://avatars.githubusercontent.com/u/83162852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/az050"><b>az050</b></a><br><sub>&#64;az050</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">272</td>
-<td><a href="https://github.com/danielbennett888"><img src="https://avatars.githubusercontent.com/u/300048568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielbennett888"><b>Daniel (Bennett) Bai</b></a><br><sub>&#64;danielbennett888</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">273</td>
-<td><a href="https://github.com/ScottXC"><img src="https://avatars.githubusercontent.com/u/91767174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScottXC"><b>Xiao Chen</b></a><br><sub>&#64;ScottXC</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">4</td>
-<td><sub>Macao SAR</sub></td>
-</tr>
-<tr>
-<td align="right">274</td>
-<td><a href="https://github.com/s17179XTY"><img src="https://avatars.githubusercontent.com/u/75721314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s17179XTY"><b>Aicee</b></a><br><sub>&#64;s17179XTY</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">275</td>
-<td><a href="https://github.com/SciImage"><img src="https://avatars.githubusercontent.com/u/48397679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SciImage"><b>W. Chang</b></a><br><sub>&#64;SciImage</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">276</td>
-<td><a href="https://github.com/vanlaodev"><img src="https://avatars.githubusercontent.com/u/6744208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanlaodev"><b>Van Lao</b></a><br><sub>&#64;vanlaodev</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td><sub>Macau, Macao</sub></td>
-</tr>
-<tr>
-<td align="right">277</td>
-<td><a href="https://github.com/ziyue-yu"><img src="https://avatars.githubusercontent.com/u/79744967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ziyue-yu"><b>Ziyue (Julius) YU</b></a><br><sub>&#64;ziyue-yu</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">278</td>
-<td><a href="https://github.com/Alan2100"><img src="https://avatars.githubusercontent.com/u/21288019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alan2100"><b>Alan</b></a><br><sub>&#64;Alan2100</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">279</td>
-<td><a href="https://github.com/LiMoo420"><img src="https://avatars.githubusercontent.com/u/130269709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LiMoo420"><b>Borris</b></a><br><sub>&#64;LiMoo420</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">280</td>
-<td><a href="https://github.com/lvhongqiang"><img src="https://avatars.githubusercontent.com/u/1849046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lvhongqiang"><b>LYU HONGQIANG</b></a><br><sub>&#64;lvhongqiang</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">28</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">281</td>
-<td><a href="https://github.com/vanlmlam"><img src="https://avatars.githubusercontent.com/u/16190794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vanlmlam"><b>Vanessa Lam</b></a><br><sub>&#64;vanlmlam</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">26</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">282</td>
-<td><a href="https://github.com/yuanzhen-lucas"><img src="https://avatars.githubusercontent.com/u/68571770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuanzhen-lucas"><b>Yuan Zhen</b></a><br><sub>&#64;yuanzhen-lucas</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">26</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">283</td>
-<td><a href="https://github.com/ArdenteX"><img src="https://avatars.githubusercontent.com/u/55076503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArdenteX"><b>Xavier</b></a><br><sub>&#64;ArdenteX</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">24</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">284</td>
-<td><a href="https://github.com/BobToy"><img src="https://avatars.githubusercontent.com/u/121166579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BobToy"><b>Boqi Zhong</b></a><br><sub>&#64;BobToy</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">23</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">285</td>
-<td><a href="https://github.com/AymericShini"><img src="https://avatars.githubusercontent.com/u/58326029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AymericShini"><b>Aymeric Demange</b></a><br><sub>&#64;AymericShini</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">20</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">286</td>
-<td><a href="https://github.com/WaiTengChong"><img src="https://avatars.githubusercontent.com/u/33838602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaiTengChong"><b>Wai Teng Chong</b></a><br><sub>&#64;WaiTengChong</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">20</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">287</td>
-<td><a href="https://github.com/YangSY0628"><img src="https://avatars.githubusercontent.com/u/139217631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YangSY0628"><b>YANG SHIYUAN</b></a><br><sub>&#64;YangSY0628</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">18</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">288</td>
-<td><a href="https://github.com/cat-on-tree"><img src="https://avatars.githubusercontent.com/u/53555040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cat-on-tree"><b>Harchimedes</b></a><br><sub>&#64;cat-on-tree</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">14</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">289</td>
-<td><a href="https://github.com/billyceline"><img src="https://avatars.githubusercontent.com/u/7619955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/billyceline"><b>Billy Lau</b></a><br><sub>&#64;billyceline</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">12</td>
-<td><sub>macau</sub></td>
-</tr>
-<tr>
-<td align="right">290</td>
-<td><a href="https://github.com/LiangPeng03"><img src="https://avatars.githubusercontent.com/u/150891126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LiangPeng03"><b>Liang Peng</b></a><br><sub>&#64;LiangPeng03</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">12</td>
-<td><sub>macau</sub></td>
-</tr>
-<tr>
-<td align="right">291</td>
-<td><a href="https://github.com/Alex-Leong"><img src="https://avatars.githubusercontent.com/u/31557887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alex-Leong"><b>Alex</b></a><br><sub>&#64;Alex-Leong</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">10</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">292</td>
-<td><a href="https://github.com/cmz269"><img src="https://avatars.githubusercontent.com/u/80191756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmz269"><b>miaozhe cai</b></a><br><sub>&#64;cmz269</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">10</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">293</td>
-<td><a href="https://github.com/l973903704-source"><img src="https://avatars.githubusercontent.com/u/232165475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l973903704-source"><b>Lily</b></a><br><sub>&#64;l973903704-source</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">9</td>
-<td><sub>Macao Special Administrative Region</sub></td>
-</tr>
-<tr>
-<td align="right">294</td>
-<td><a href="https://github.com/DamonXie11"><img src="https://avatars.githubusercontent.com/u/77874376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DamonXie11"><b>Dash</b></a><br><sub>&#64;DamonXie11</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">295</td>
-<td><a href="https://github.com/julightzhong10"><img src="https://avatars.githubusercontent.com/u/39087182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/julightzhong10"><b>Jiachen Zhong</b></a><br><sub>&#64;julightzhong10</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
-<td><sub>Weifang-&gt;Macao-&gt;LA-&gt;Shanghai</sub></td>
-</tr>
-<tr>
-<td align="right">296</td>
-<td><a href="https://github.com/cityu-lm"><img src="https://avatars.githubusercontent.com/u/194042828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cityu-lm"><b>LIU MENG</b></a><br><sub>&#64;cityu-lm</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">7</td>
-<td><sub>Avenida Padre Tomás Pereira Taipa, Macau</sub></td>
-</tr>
-<tr>
-<td align="right">297</td>
-<td><a href="https://github.com/MayQueen"><img src="https://avatars.githubusercontent.com/u/26594984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MayQueen"><b>MayQueen</b></a><br><sub>&#64;MayQueen</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">7</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">298</td>
-<td><a href="https://github.com/zggo"><img src="https://avatars.githubusercontent.com/u/171385810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zggo"><b>zhengliang</b></a><br><sub>&#64;zggo</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">7</td>
-<td><sub>macau</sub></td>
-</tr>
-<tr>
-<td align="right">299</td>
-<td><a href="https://github.com/YKunlee"><img src="https://avatars.githubusercontent.com/u/93961653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YKunlee"><b>Leo</b></a><br><sub>&#64;YKunlee</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">5</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">300</td>
-<td><a href="https://github.com/goABCD"><img src="https://avatars.githubusercontent.com/u/232608588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goABCD"><b>Chi Hou Gao</b></a><br><sub>&#64;goABCD</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">301</td>
-<td><a href="https://github.com/HanZm521"><img src="https://avatars.githubusercontent.com/u/150570266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HanZm521"><b>Hongru Han</b></a><br><sub>&#64;HanZm521</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">4</td>
-<td><sub>Taipa, Macau</sub></td>
-</tr>
-<tr>
-<td align="right">302</td>
-<td><a href="https://github.com/MingyangChen0211"><img src="https://avatars.githubusercontent.com/u/190580440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MingyangChen0211"><b>Mingyang Chen</b></a><br><sub>&#64;MingyangChen0211</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">4</td>
-<td><sub>Taipa, Macau</sub></td>
-</tr>
-<tr>
-<td align="right">303</td>
-<td><a href="https://github.com/oscar-wg"><img src="https://avatars.githubusercontent.com/u/7222744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar-wg"><b>Oscar Wong</b></a><br><sub>&#64;oscar-wg</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">304</td>
-<td><a href="https://github.com/luliyaoLeo"><img src="https://avatars.githubusercontent.com/u/107264093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luliyaoLeo"><b>Leo&#95;luliyao</b></a><br><sub>&#64;luliyaoLeo</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">3</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">305</td>
-<td><a href="https://github.com/Ver3ce"><img src="https://avatars.githubusercontent.com/u/281400678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ver3ce"><b>FAN</b></a><br><sub>&#64;Ver3ce</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">3</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">306</td>
-<td><a href="https://github.com/HugoLeng"><img src="https://avatars.githubusercontent.com/u/100679793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HugoLeng"><b>HugoLeng</b></a><br><sub>&#64;HugoLeng</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">307</td>
-<td><a href="https://github.com/LI-IIIJL"><img src="https://avatars.githubusercontent.com/u/276593886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LI-IIIJL"><b>JIONGLIN LI</b></a><br><sub>&#64;LI-IIIJL</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">308</td>
-<td><a href="https://github.com/MEIMEIMEIMEIMEMEDA"><img src="https://avatars.githubusercontent.com/u/33155155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MEIMEIMEIMEIMEMEDA"><b>Haomei Jia</b></a><br><sub>&#64;MEIMEIMEIMEIMEMEDA</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">309</td>
-<td><a href="https://github.com/MMRita"><img src="https://avatars.githubusercontent.com/u/130719859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MMRita"><b>Guo Meng</b></a><br><sub>&#64;MMRita</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">310</td>
-<td><a href="https://github.com/Nips"><img src="https://avatars.githubusercontent.com/u/779595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nips"><b>André Gonçalves</b></a><br><sub>&#64;Nips</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">311</td>
-<td><a href="https://github.com/wang-wenmin"><img src="https://avatars.githubusercontent.com/u/78136753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wang-wenmin"><b>Wenmin Wang</b></a><br><sub>&#64;wang-wenmin</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">312</td>
-<td><a href="https://github.com/wuchiwo"><img src="https://avatars.githubusercontent.com/u/2084584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wuchiwo"><b>wuchiwo</b></a><br><sub>&#64;wuchiwo</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">313</td>
-<td><a href="https://github.com/srib1997"><img src="https://avatars.githubusercontent.com/u/9974673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srib1997"><b>srib</b></a><br><sub>&#64;srib1997</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">52</td>
-<td><sub>macau</sub></td>
-</tr>
-<tr>
-<td align="right">314</td>
-<td><a href="https://github.com/Ivyhutting"><img src="https://avatars.githubusercontent.com/u/200253935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ivyhutting"><b>Init Iris</b></a><br><sub>&#64;Ivyhutting</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">46</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">315</td>
-<td><a href="https://github.com/umgaolu"><img src="https://avatars.githubusercontent.com/u/28683961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umgaolu"><b>Gao Lu</b></a><br><sub>&#64;umgaolu</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">43</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">316</td>
-<td><a href="https://github.com/skyline9394"><img src="https://avatars.githubusercontent.com/u/23480817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyline9394"><b>skyline9394</b></a><br><sub>&#64;skyline9394</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">42</td>
-<td><sub>macau</sub></td>
-</tr>
-<tr>
-<td align="right">317</td>
-<td><a href="https://github.com/hyhs-hqj"><img src="https://avatars.githubusercontent.com/u/47510644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hyhs-hqj"><b>Gavin</b></a><br><sub>&#64;hyhs-hqj</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">35</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">318</td>
-<td><a href="https://github.com/jeffrey2212"><img src="https://avatars.githubusercontent.com/u/1582786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeffrey2212"><b>Jeffrey Chan</b></a><br><sub>&#64;jeffrey2212</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">30</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">319</td>
-<td><a href="https://github.com/chonchonj23"><img src="https://avatars.githubusercontent.com/u/22134203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chonchonj23"><b>Chon Lai</b></a><br><sub>&#64;chonchonj23</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">29</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">320</td>
-<td><a href="https://github.com/linuxciscoarnaud"><img src="https://avatars.githubusercontent.com/u/1300982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxciscoarnaud"><b>Kenfack Arnaud</b></a><br><sub>&#64;linuxciscoarnaud</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">26</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">321</td>
-<td><a href="https://github.com/bertbristow"><img src="https://avatars.githubusercontent.com/u/31098675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bertbristow"><b>Bert Bristow</b></a><br><sub>&#64;bertbristow</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">24</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">322</td>
-<td><a href="https://github.com/PancoCheong"><img src="https://avatars.githubusercontent.com/u/2232535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PancoCheong"><b>Panco Cheong</b></a><br><sub>&#64;PancoCheong</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">20</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">323</td>
-<td><a href="https://github.com/boniromou20"><img src="https://avatars.githubusercontent.com/u/50713456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boniromou20"><b>MarkChan</b></a><br><sub>&#64;boniromou20</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">18</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">324</td>
-<td><a href="https://github.com/jachinhades"><img src="https://avatars.githubusercontent.com/u/169331951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jachinhades"><b>Zhixuan Qi</b></a><br><sub>&#64;jachinhades</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">17</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">325</td>
-<td><a href="https://github.com/chankahou0968"><img src="https://avatars.githubusercontent.com/u/38522240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chankahou0968"><b>Ka-Hou Chan</b></a><br><sub>&#64;chankahou0968</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">14</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">326</td>
-<td><a href="https://github.com/XDDJUN"><img src="https://avatars.githubusercontent.com/u/54163410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XDDJUN"><b>LI JUNJUN</b></a><br><sub>&#64;XDDJUN</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">14</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">327</td>
-<td><a href="https://github.com/ookam147"><img src="https://avatars.githubusercontent.com/u/199731360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ookam147"><b>ookam147</b></a><br><sub>&#64;ookam147</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">12</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">328</td>
-<td><a href="https://github.com/DACHENGLUO"><img src="https://avatars.githubusercontent.com/u/45839930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DACHENGLUO"><b>罗大成</b></a><br><sub>&#64;DACHENGLUO</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">11</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">329</td>
-<td><a href="https://github.com/garyl2203"><img src="https://avatars.githubusercontent.com/u/23228912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garyl2203"><b>Gary Lai</b></a><br><sub>&#64;garyl2203</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">11</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">330</td>
-<td><a href="https://github.com/Kinel-Zhu"><img src="https://avatars.githubusercontent.com/u/84111215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kinel-Zhu"><b>Jinying</b></a><br><sub>&#64;Kinel-Zhu</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">11</td>
-<td><sub>Taipa, Macao</sub></td>
-</tr>
-<tr>
-<td align="right">331</td>
-<td><a href="https://github.com/wangd3109"><img src="https://avatars.githubusercontent.com/u/31545300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wangd3109"><b>Duo.Wang</b></a><br><sub>&#64;wangd3109</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">11</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">332</td>
-<td><a href="https://github.com/CongquanZhang"><img src="https://avatars.githubusercontent.com/u/232591580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CongquanZhang"><b>ZHANG CONGQUAN</b></a><br><sub>&#64;CongquanZhang</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">10</td>
-<td><sub>Macau,Macao</sub></td>
-</tr>
-<tr>
-<td align="right">333</td>
-<td><a href="https://github.com/erlilyu"><img src="https://avatars.githubusercontent.com/u/10582512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erlilyu"><b>Erli Lyu</b></a><br><sub>&#64;erlilyu</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">10</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">334</td>
-<td><a href="https://github.com/longchihang"><img src="https://avatars.githubusercontent.com/u/22152420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/longchihang"><b>Chi Hang Long</b></a><br><sub>&#64;longchihang</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">9</td>
-<td><sub>Macau S.A.R</sub></td>
-</tr>
-<tr>
-<td align="right">335</td>
-<td><a href="https://github.com/pt2go"><img src="https://avatars.githubusercontent.com/u/40349936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pt2go"><b>pt2go</b></a><br><sub>&#64;pt2go</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">336</td>
-<td><a href="https://github.com/tele-boy"><img src="https://avatars.githubusercontent.com/u/177311485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tele-boy"><b>Jing Ning,Xie</b></a><br><sub>&#64;tele-boy</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">8</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">337</td>
-<td><a href="https://github.com/billsou"><img src="https://avatars.githubusercontent.com/u/47203066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/billsou"><b>SOU POK MENG</b></a><br><sub>&#64;billsou</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">7</td>
-<td><sub>macau</sub></td>
-</tr>
-<tr>
-<td align="right">338</td>
-<td><a href="https://github.com/flyingflying"><img src="https://avatars.githubusercontent.com/u/23231566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flyingflying"><b>Liqun Xu</b></a><br><sub>&#64;flyingflying</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">7</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">339</td>
-<td><a href="https://github.com/lipsChan"><img src="https://avatars.githubusercontent.com/u/5869874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lipsChan"><b>HoxerChan</b></a><br><sub>&#64;lipsChan</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">7</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">340</td>
-<td><a href="https://github.com/cohesionmacau"><img src="https://avatars.githubusercontent.com/u/15710576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cohesionmacau"><b>Cohesion-Macau</b></a><br><sub>&#64;cohesionmacau</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">341</td>
-<td><a href="https://github.com/Ozakikinji55"><img src="https://avatars.githubusercontent.com/u/137622141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ozakikinji55"><b>Songyu Li</b></a><br><sub>&#64;Ozakikinji55</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">342</td>
-<td><a href="https://github.com/RimuruTempest0417"><img src="https://avatars.githubusercontent.com/u/323195369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RimuruTempest0417"><b>Rimuru</b></a><br><sub>&#64;RimuruTempest0417</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">343</td>
-<td><a href="https://github.com/Wilsonkongcheng"><img src="https://avatars.githubusercontent.com/u/79575205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wilsonkongcheng"><b>JIA HUAHE</b></a><br><sub>&#64;Wilsonkongcheng</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">6</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">344</td>
-<td><a href="https://github.com/ardee222"><img src="https://avatars.githubusercontent.com/u/75987638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ardee222"><b>CHE CHEOK HEI</b></a><br><sub>&#64;ardee222</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">345</td>
-<td><a href="https://github.com/StellASIC"><img src="https://avatars.githubusercontent.com/u/174938179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StellASIC"><b>#3787</b></a><br><sub>&#64;StellASIC</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">346</td>
-<td><a href="https://github.com/1999Diego"><img src="https://avatars.githubusercontent.com/u/97817041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1999Diego"><b>Aodong GUO</b></a><br><sub>&#64;1999Diego</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">347</td>
-<td><a href="https://github.com/DonyMaMUST"><img src="https://avatars.githubusercontent.com/u/94531103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DonyMaMUST"><b>Ma,Yueqi</b></a><br><sub>&#64;DonyMaMUST</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">348</td>
-<td><a href="https://github.com/henry2025lab"><img src="https://avatars.githubusercontent.com/u/221674548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henry2025lab"><b>LI HANWEI</b></a><br><sub>&#64;henry2025lab</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>macau</sub></td>
-</tr>
-<tr>
-<td align="right">349</td>
-<td><a href="https://github.com/linshaolong11"><img src="https://avatars.githubusercontent.com/u/136536839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linshaolong11"><b>Lin Shaolong</b></a><br><sub>&#64;linshaolong11</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">350</td>
-<td><a href="https://github.com/LiXu-cloud"><img src="https://avatars.githubusercontent.com/u/177731090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LiXu-cloud"><b>LiXu-cloud</b></a><br><sub>&#64;LiXu-cloud</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">4</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">351</td>
-<td><a href="https://github.com/709503900"><img src="https://avatars.githubusercontent.com/u/196720932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/709503900"><b>LeeV</b></a><br><sub>&#64;709503900</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">352</td>
-<td><a href="https://github.com/Barry-Jian"><img src="https://avatars.githubusercontent.com/u/73749868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Barry-Jian"><b>Jian Sun</b></a><br><sub>&#64;Barry-Jian</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">353</td>
-<td><a href="https://github.com/HeCC928"><img src="https://avatars.githubusercontent.com/u/336874495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeCC928"><b>CC He</b></a><br><sub>&#64;HeCC928</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">354</td>
-<td><a href="https://github.com/jianlinlin"><img src="https://avatars.githubusercontent.com/u/53811068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jianlinlin"><b>Jianlin Lin</b></a><br><sub>&#64;jianlinlin</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">355</td>
-<td><a href="https://github.com/LeiJunyan"><img src="https://avatars.githubusercontent.com/u/114091640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeiJunyan"><b>Yanis</b></a><br><sub>&#64;LeiJunyan</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">356</td>
-<td><a href="https://github.com/xxxcp"><img src="https://avatars.githubusercontent.com/u/146049274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xxxcp"><b>XIONG CHENGPENG</b></a><br><sub>&#64;xxxcp</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">3</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">357</td>
-<td><a href="https://github.com/c-s-li"><img src="https://avatars.githubusercontent.com/u/26927374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c-s-li"><b>CS LI</b></a><br><sub>&#64;c-s-li</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">358</td>
-<td><a href="https://github.com/chenghoutang"><img src="https://avatars.githubusercontent.com/u/318570654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chenghoutang"><b>Chenghou Tang</b></a><br><sub>&#64;chenghoutang</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">359</td>
-<td><a href="https://github.com/LiPtSn"><img src="https://avatars.githubusercontent.com/u/138582654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LiPtSn"><b>Li Boxi</b></a><br><sub>&#64;LiPtSn</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>macao</sub></td>
-</tr>
-<tr>
-<td align="right">360</td>
-<td><a href="https://github.com/M4NCRYPT97"><img src="https://avatars.githubusercontent.com/u/20744455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M4NCRYPT97"><b>MAN</b></a><br><sub>&#64;M4NCRYPT97</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">361</td>
-<td><a href="https://github.com/macausamio2022"><img src="https://avatars.githubusercontent.com/u/111630113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macausamio2022"><b>Samiomacau</b></a><br><sub>&#64;macausamio2022</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">362</td>
-<td><a href="https://github.com/RupertZJC"><img src="https://avatars.githubusercontent.com/u/139195038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RupertZJC"><b>RupertZJC</b></a><br><sub>&#64;RupertZJC</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">363</td>
-<td><a href="https://github.com/ZJUStevenU"><img src="https://avatars.githubusercontent.com/u/87253084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZJUStevenU"><b>ZJUStevenU</b></a><br><sub>&#64;ZJUStevenU</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">364</td>
-<td><a href="https://github.com/2025dba-code"><img src="https://avatars.githubusercontent.com/u/249372662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2025dba-code"><b>Wang Haishan</b></a><br><sub>&#64;2025dba-code</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">365</td>
-<td><a href="https://github.com/Breadsss1"><img src="https://avatars.githubusercontent.com/u/95468642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Breadsss1"><b>Bread</b></a><br><sub>&#64;Breadsss1</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Macao SAR</sub></td>
-</tr>
-<tr>
-<td align="right">366</td>
-<td><a href="https://github.com/cartercheong"><img src="https://avatars.githubusercontent.com/u/45849043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cartercheong"><b>cartercheong</b></a><br><sub>&#64;cartercheong</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>MACAU</sub></td>
-</tr>
-<tr>
-<td align="right">367</td>
-<td><a href="https://github.com/Colina-da-Guia"><img src="https://avatars.githubusercontent.com/u/145460373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Colina-da-Guia"><b>唐朝</b></a><br><sub>&#64;Colina-da-Guia</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>MACAU</sub></td>
-</tr>
-<tr>
-<td align="right">368</td>
-<td><a href="https://github.com/Createch-Rex"><img src="https://avatars.githubusercontent.com/u/155050169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Createch-Rex"><b>Rex Chio</b></a><br><sub>&#64;Createch-Rex</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">369</td>
-<td><a href="https://github.com/huaan853"><img src="https://avatars.githubusercontent.com/u/21157238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huaan853"><b>Feng Hongan</b></a><br><sub>&#64;huaan853</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>macao</sub></td>
-</tr>
-<tr>
-<td align="right">370</td>
-<td><a href="https://github.com/lenofire586543"><img src="https://avatars.githubusercontent.com/u/9390649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lenofire586543"><b>Alan Leong</b></a><br><sub>&#64;lenofire586543</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">371</td>
-<td><a href="https://github.com/lonelinessali"><img src="https://avatars.githubusercontent.com/u/50166271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lonelinessali"><b>孤獨的狸</b></a><br><sub>&#64;lonelinessali</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td><sub>Centro, Macau</sub></td>
-</tr>
-<tr>
-<td align="right">372</td>
-<td><a href="https://github.com/BigDataResearchGroup"><img src="https://avatars.githubusercontent.com/u/180293291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BigDataResearchGroup"><b>MPU&#95;BigDataResearchGroup</b></a><br><sub>&#64;BigDataResearchGroup</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">373</td>
-<td><a href="https://github.com/Chiptune-Crypto"><img src="https://avatars.githubusercontent.com/u/72872765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chiptune-Crypto"><b>Minrui Chen</b></a><br><sub>&#64;Chiptune-Crypto</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">374</td>
-<td><a href="https://github.com/jamessitou"><img src="https://avatars.githubusercontent.com/u/46373638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamessitou"><b>James Si Tou</b></a><br><sub>&#64;jamessitou</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">375</td>
-<td><a href="https://github.com/MarcZhuYY"><img src="https://avatars.githubusercontent.com/u/259378652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcZhuYY"><b>MarcZhuY&#95;Y</b></a><br><sub>&#64;MarcZhuYY</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">376</td>
-<td><a href="https://github.com/zingfengx"><img src="https://avatars.githubusercontent.com/u/29622377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zingfengx"><b>Global&#95;Express</b></a><br><sub>&#64;zingfengx</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">377</td>
-<td><a href="https://github.com/HaoDot"><img src="https://avatars.githubusercontent.com/u/75289266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaoDot"><b>WE DO NOT SOW</b></a><br><sub>&#64;HaoDot</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">39</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">378</td>
-<td><a href="https://github.com/sunmica"><img src="https://avatars.githubusercontent.com/u/196459159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunmica"><b>Savanna Wang</b></a><br><sub>&#64;sunmica</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">38</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">379</td>
-<td><a href="https://github.com/bumpgat"><img src="https://avatars.githubusercontent.com/u/200171693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bumpgat"><b>James Guo</b></a><br><sub>&#64;bumpgat</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">31</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">380</td>
-<td><a href="https://github.com/johnsingho"><img src="https://avatars.githubusercontent.com/u/40196398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsingho"><b>Johnsing</b></a><br><sub>&#64;johnsingho</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">29</td>
-<td><sub>macau</sub></td>
-</tr>
-<tr>
-<td align="right">381</td>
-<td><a href="https://github.com/lutherbu"><img src="https://avatars.githubusercontent.com/u/66816924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lutherbu"><b>Luther Bu</b></a><br><sub>&#64;lutherbu</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">22</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">382</td>
-<td><a href="https://github.com/AlexaMDGM"><img src="https://avatars.githubusercontent.com/u/92706865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexaMDGM"><b>Alexa Mirabelle</b></a><br><sub>&#64;AlexaMDGM</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">18</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">383</td>
-<td><a href="https://github.com/miaoyinnu"><img src="https://avatars.githubusercontent.com/u/47501439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miaoyinnu"><b>GUOLIN WANG</b></a><br><sub>&#64;miaoyinnu</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">18</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">384</td>
-<td><a href="https://github.com/gagabba"><img src="https://avatars.githubusercontent.com/u/222659476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gagabba"><b>gagabba</b></a><br><sub>&#64;gagabba</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">17</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">385</td>
-<td><a href="https://github.com/RickBoss"><img src="https://avatars.githubusercontent.com/u/5756919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RickBoss"><b>Ricardo Brito</b></a><br><sub>&#64;RickBoss</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">16</td>
-<td><sub>University of Macau</sub></td>
-</tr>
-<tr>
-<td align="right">386</td>
-<td><a href="https://github.com/JoachimWANG0726"><img src="https://avatars.githubusercontent.com/u/24225242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoachimWANG0726"><b>Joachim WANG</b></a><br><sub>&#64;JoachimWANG0726</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">14</td>
-<td><sub>Zhuhai &amp; Macao</sub></td>
-</tr>
-<tr>
-<td align="right">387</td>
-<td><a href="https://github.com/BaoBao0406"><img src="https://avatars.githubusercontent.com/u/46430379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaoBao0406"><b>BaoBao0406</b></a><br><sub>&#64;BaoBao0406</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">13</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">388</td>
-<td><a href="https://github.com/Adasiii"><img src="https://avatars.githubusercontent.com/u/124120747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adasiii"><b>Haozhuo Zhang, Hugo</b></a><br><sub>&#64;Adasiii</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">12</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">389</td>
-<td><a href="https://github.com/PalinMemoi"><img src="https://avatars.githubusercontent.com/u/16340341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PalinMemoi"><b>Dr. Anik</b></a><br><sub>&#64;PalinMemoi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">12</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">390</td>
-<td><a href="https://github.com/Sauronwu"><img src="https://avatars.githubusercontent.com/u/148328780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sauronwu"><b>SauronWu</b></a><br><sub>&#64;Sauronwu</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">10</td>
-<td><sub>macao</sub></td>
-</tr>
-<tr>
-<td align="right">391</td>
-<td><a href="https://github.com/oscar881018"><img src="https://avatars.githubusercontent.com/u/1176854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscar881018"><b>Oscar Lei</b></a><br><sub>&#64;oscar881018</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">392</td>
-<td><a href="https://github.com/Peteraz"><img src="https://avatars.githubusercontent.com/u/20554529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Peteraz"><b>Peteraz</b></a><br><sub>&#64;Peteraz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">8</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">393</td>
-<td><a href="https://github.com/CHULOKYEE"><img src="https://avatars.githubusercontent.com/u/144646716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CHULOKYEE"><b>CHULOKYEE</b></a><br><sub>&#64;CHULOKYEE</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">394</td>
-<td><a href="https://github.com/seth-macau"><img src="https://avatars.githubusercontent.com/u/54307835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seth-macau"><b>Roy Chan</b></a><br><sub>&#64;seth-macau</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">7</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">395</td>
-<td><a href="https://github.com/2668720031"><img src="https://avatars.githubusercontent.com/u/111046119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2668720031"><b>XUEWEN HE</b></a><br><sub>&#64;2668720031</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Avenida da Universidade, Taipa, Macau</sub></td>
-</tr>
-<tr>
-<td align="right">396</td>
-<td><a href="https://github.com/RockYangYYC"><img src="https://avatars.githubusercontent.com/u/35404182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RockYangYYC"><b>Yunchu Yang</b></a><br><sub>&#64;RockYangYYC</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">397</td>
-<td><a href="https://github.com/ZhaoYi-822"><img src="https://avatars.githubusercontent.com/u/61929813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZhaoYi-822"><b>Zhao Yi</b></a><br><sub>&#64;ZhaoYi-822</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">6</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">398</td>
-<td><a href="https://github.com/Andi0902"><img src="https://avatars.githubusercontent.com/u/51140536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andi0902"><b>Andreas</b></a><br><sub>&#64;Andi0902</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">399</td>
-<td><a href="https://github.com/Chengsy-design"><img src="https://avatars.githubusercontent.com/u/279278074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chengsy-design"><b>Chengsy</b></a><br><sub>&#64;Chengsy-design</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">400</td>
-<td><a href="https://github.com/Cora0923"><img src="https://avatars.githubusercontent.com/u/244531586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cora0923"><b>Cora Yang</b></a><br><sub>&#64;Cora0923</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">401</td>
-<td><a href="https://github.com/dantecruz"><img src="https://avatars.githubusercontent.com/u/61002010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dantecruz"><b>Dante De La Cruz</b></a><br><sub>&#64;dantecruz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Macao SAR</sub></td>
-</tr>
-<tr>
-<td align="right">402</td>
-<td><a href="https://github.com/HZZ2Z"><img src="https://avatars.githubusercontent.com/u/176029333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HZZ2Z"><b>WANG</b></a><br><sub>&#64;HZZ2Z</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>University of Macau</sub></td>
-</tr>
-<tr>
-<td align="right">403</td>
-<td><a href="https://github.com/Li-ChengYan"><img src="https://avatars.githubusercontent.com/u/36294988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Li-ChengYan"><b>Yan Licheng</b></a><br><sub>&#64;Li-ChengYan</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>University of Macau Avenida da Universidade Tai…</sub></td>
-</tr>
-<tr>
-<td align="right">404</td>
-<td><a href="https://github.com/miiumiiudesign-cool"><img src="https://avatars.githubusercontent.com/u/235940501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miiumiiudesign-cool"><b>DESIGN MIIU LIMITADA</b></a><br><sub>&#64;miiumiiudesign-cool</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">405</td>
-<td><a href="https://github.com/NagasakiSakiko"><img src="https://avatars.githubusercontent.com/u/129161990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NagasakiSakiko"><b>天才般的爱抖露撒嘛</b></a><br><sub>&#64;NagasakiSakiko</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>MACAO</sub></td>
-</tr>
-<tr>
-<td align="right">406</td>
-<td><a href="https://github.com/shupengyu"><img src="https://avatars.githubusercontent.com/u/16651352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shupengyu"><b>Penn</b></a><br><sub>&#64;shupengyu</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">407</td>
-<td><a href="https://github.com/782642358"><img src="https://avatars.githubusercontent.com/u/164641441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/782642358"><b>Shiqi Luo</b></a><br><sub>&#64;782642358</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">408</td>
-<td><a href="https://github.com/a646572837"><img src="https://avatars.githubusercontent.com/u/166151243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a646572837"><b>QINWeihan2026</b></a><br><sub>&#64;a646572837</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">409</td>
-<td><a href="https://github.com/AmelieDeng"><img src="https://avatars.githubusercontent.com/u/110484661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmelieDeng"><b>JIAYIN DENG</b></a><br><sub>&#64;AmelieDeng</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">410</td>
-<td><a href="https://github.com/Asvictor"><img src="https://avatars.githubusercontent.com/u/5779891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asvictor"><b>Asvictor</b></a><br><sub>&#64;Asvictor</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">411</td>
-<td><a href="https://github.com/billsikalong"><img src="https://avatars.githubusercontent.com/u/67516103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/billsikalong"><b>Bill</b></a><br><sub>&#64;billsikalong</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">412</td>
-<td><a href="https://github.com/ccz2007"><img src="https://avatars.githubusercontent.com/u/8907287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccz2007"><b>Terrychenyi</b></a><br><sub>&#64;ccz2007</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">413</td>
-<td><a href="https://github.com/CoalSeensei"><img src="https://avatars.githubusercontent.com/u/230878366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CoalSeensei"><b>LI JIAYI</b></a><br><sub>&#64;CoalSeensei</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">414</td>
-<td><a href="https://github.com/lh3536"><img src="https://avatars.githubusercontent.com/u/210134759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lh3536"><b>HenryWEi</b></a><br><sub>&#64;lh3536</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>MACAU SAR</sub></td>
-</tr>
-<tr>
-<td align="right">415</td>
-<td><a href="https://github.com/MC636011"><img src="https://avatars.githubusercontent.com/u/329977051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MC636011"><b>WANG YUMENG</b></a><br><sub>&#64;MC636011</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">416</td>
-<td><a href="https://github.com/MrBoen"><img src="https://avatars.githubusercontent.com/u/72753967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrBoen"><b>Zhou Bowen</b></a><br><sub>&#64;MrBoen</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">417</td>
-<td><a href="https://github.com/poweryourcreativity"><img src="https://avatars.githubusercontent.com/u/224398413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poweryourcreativity"><b>卢庆宇</b></a><br><sub>&#64;poweryourcreativity</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">418</td>
-<td><a href="https://github.com/0113121050"><img src="https://avatars.githubusercontent.com/u/88961516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0113121050"><b>QingyeHuang</b></a><br><sub>&#64;0113121050</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">419</td>
-<td><a href="https://github.com/agent-tool-intel"><img src="https://avatars.githubusercontent.com/u/290908357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agent-tool-intel"><b>Agent Tool Intelligence</b></a><br><sub>&#64;agent-tool-intel</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">420</td>
-<td><a href="https://github.com/ahomli"><img src="https://avatars.githubusercontent.com/u/15654965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahomli"><b>Andrew Ho</b></a><br><sub>&#64;ahomli</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">421</td>
-<td><a href="https://github.com/alexxiecan"><img src="https://avatars.githubusercontent.com/u/117553823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexxiecan"><b>Can Xie</b></a><br><sub>&#64;alexxiecan</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">422</td>
-<td><a href="https://github.com/BI8FYD"><img src="https://avatars.githubusercontent.com/u/76576554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BI8FYD"><b>Shu Xianyu</b></a><br><sub>&#64;BI8FYD</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">423</td>
-<td><a href="https://github.com/carrrooottt"><img src="https://avatars.githubusercontent.com/u/45713850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carrrooottt"><b>萝卜糕</b></a><br><sub>&#64;carrrooottt</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">424</td>
-<td><a href="https://github.com/CATOOILG"><img src="https://avatars.githubusercontent.com/u/11226939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CATOOILG"><b>Yuki</b></a><br><sub>&#64;CATOOILG</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">425</td>
-<td><a href="https://github.com/cccccc001"><img src="https://avatars.githubusercontent.com/u/114050399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cccccc001"><b>play</b></a><br><sub>&#64;cccccc001</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">426</td>
-<td><a href="https://github.com/chchan18"><img src="https://avatars.githubusercontent.com/u/122188225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chchan18"><b>Chen Chonghao</b></a><br><sub>&#64;chchan18</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">427</td>
-<td><a href="https://github.com/DingJin01"><img src="https://avatars.githubusercontent.com/u/169404158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DingJin01"><b>Ding Jin</b></a><br><sub>&#64;DingJin01</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">428</td>
-<td><a href="https://github.com/Integrative"><img src="https://avatars.githubusercontent.com/u/21357991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Integrative"><b>Integrative.it</b></a><br><sub>&#64;Integrative</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">429</td>
-<td><a href="https://github.com/KevinCC1201"><img src="https://avatars.githubusercontent.com/u/197732162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevinCC1201"><b>KevinCC1201</b></a><br><sub>&#64;KevinCC1201</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">430</td>
-<td><a href="https://github.com/NicholasIrving"><img src="https://avatars.githubusercontent.com/u/22784080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NicholasIrving"><b>Zhou Mingwei</b></a><br><sub>&#64;NicholasIrving</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">431</td>
-<td><a href="https://github.com/VIP-881"><img src="https://avatars.githubusercontent.com/u/282224538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VIP-881"><b>vip</b></a><br><sub>&#64;VIP-881</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>macao</sub></td>
-</tr>
-<tr>
-<td align="right">432</td>
-<td><a href="https://github.com/1653425334"><img src="https://avatars.githubusercontent.com/u/202217888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1653425334"><b>KAIQING GUAN</b></a><br><sub>&#64;1653425334</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Avenida Padre Tomás Pereira Taipa, Macau</sub></td>
-</tr>
-<tr>
-<td align="right">433</td>
-<td><a href="https://github.com/azusahanabi"><img src="https://avatars.githubusercontent.com/u/114636006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azusahanabi"><b>azusahanabi</b></a><br><sub>&#64;azusahanabi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">434</td>
-<td><a href="https://github.com/bengong"><img src="https://avatars.githubusercontent.com/u/8297226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bengong"><b>Ben Gong</b></a><br><sub>&#64;bengong</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">435</td>
-<td><a href="https://github.com/chellen021"><img src="https://avatars.githubusercontent.com/u/41749266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chellen021"><b>CHEN HAONAN</b></a><br><sub>&#64;chellen021</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">436</td>
-<td><a href="https://github.com/chioerik"><img src="https://avatars.githubusercontent.com/u/94954271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chioerik"><b>CHIO CHEK MENG</b></a><br><sub>&#64;chioerik</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">437</td>
-<td><a href="https://github.com/cyrus-dot742"><img src="https://avatars.githubusercontent.com/u/333717710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyrus-dot742"><b>Cyrus</b></a><br><sub>&#64;cyrus-dot742</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">438</td>
-<td><a href="https://github.com/Hunchin-Jhau"><img src="https://avatars.githubusercontent.com/u/321074155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hunchin-Jhau"><b>Hunchin-Jhau</b></a><br><sub>&#64;Hunchin-Jhau</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">439</td>
-<td><a href="https://github.com/JackieYT"><img src="https://avatars.githubusercontent.com/u/39844338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JackieYT"><b>JacKieYT</b></a><br><sub>&#64;JackieYT</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">440</td>
-<td><a href="https://github.com/kevensunmo"><img src="https://avatars.githubusercontent.com/u/253400518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevensunmo"><b>Keven Sun</b></a><br><sub>&#64;kevensunmo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">441</td>
-<td><a href="https://github.com/LemonIcedTea87"><img src="https://avatars.githubusercontent.com/u/126081084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LemonIcedTea87"><b>檸檬アイスティー</b></a><br><sub>&#64;LemonIcedTea87</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">442</td>
-<td><a href="https://github.com/Leolizihao"><img src="https://avatars.githubusercontent.com/u/87027744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leolizihao"><b>Leo Li</b></a><br><sub>&#64;Leolizihao</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">443</td>
-<td><a href="https://github.com/liangalbert"><img src="https://avatars.githubusercontent.com/u/151613018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liangalbert"><b>LIANG YIBO</b></a><br><sub>&#64;liangalbert</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">444</td>
-<td><a href="https://github.com/makzan-demo"><img src="https://avatars.githubusercontent.com/u/12571810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makzan-demo"><b>Makzan (for Demo in Git class)</b></a><br><sub>&#64;makzan-demo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">445</td>
-<td><a href="https://github.com/max78c"><img src="https://avatars.githubusercontent.com/u/258567436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/max78c"><b>MCa818b</b></a><br><sub>&#64;max78c</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">446</td>
-<td><a href="https://github.com/Newfile70"><img src="https://avatars.githubusercontent.com/u/203219095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Newfile70"><b>Lucas Lu</b></a><br><sub>&#64;Newfile70</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">447</td>
-<td><a href="https://github.com/pisoftmacao"><img src="https://avatars.githubusercontent.com/u/58318141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pisoftmacao"><b>PiSoft Company Ltd.</b></a><br><sub>&#64;pisoftmacao</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">448</td>
-<td><a href="https://github.com/Song985"><img src="https://avatars.githubusercontent.com/u/50101988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Song985"><b>Taren Friesen</b></a><br><sub>&#64;Song985</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>17063 ,Bayer Ville ,North Lewisborough ,South D…</sub></td>
-</tr>
-<tr>
-<td align="right">449</td>
-<td><a href="https://github.com/ThomasWoo"><img src="https://avatars.githubusercontent.com/u/4515539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThomasWoo"><b>Thomas Woo</b></a><br><sub>&#64;ThomasWoo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">450</td>
-<td><a href="https://github.com/traderxinvest"><img src="https://avatars.githubusercontent.com/u/152074929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/traderxinvest"><b>Traderx</b></a><br><sub>&#64;traderxinvest</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">451</td>
-<td><a href="https://github.com/Yangcc0819"><img src="https://avatars.githubusercontent.com/u/175995956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yangcc0819"><b>Yangcc0819</b></a><br><sub>&#64;Yangcc0819</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">452</td>
-<td><a href="https://github.com/YUNQI1014"><img src="https://avatars.githubusercontent.com/u/204642314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YUNQI1014"><b>HAN YUNQI</b></a><br><sub>&#64;YUNQI1014</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">453</td>
-<td><a href="https://github.com/ZhengtongChen"><img src="https://avatars.githubusercontent.com/u/54506762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZhengtongChen"><b>ZhengtongChen</b></a><br><sub>&#64;ZhengtongChen</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">454</td>
-<td><a href="https://github.com/15373050312xhc-arch"><img src="https://avatars.githubusercontent.com/u/288201852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/15373050312xhc-arch"><b>XUE HECHENG</b></a><br><sub>&#64;15373050312xhc-arch</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">455</td>
-<td><a href="https://github.com/a62603670"><img src="https://avatars.githubusercontent.com/u/9759789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a62603670"><b>eric</b></a><br><sub>&#64;a62603670</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>macao</sub></td>
-</tr>
-<tr>
-<td align="right">456</td>
-<td><a href="https://github.com/AndaFiv"><img src="https://avatars.githubusercontent.com/u/149031165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndaFiv"><b>SUN CHEN JACKIE ALAN</b></a><br><sub>&#64;AndaFiv</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau, Taipa</sub></td>
-</tr>
-<tr>
-<td align="right">457</td>
-<td><a href="https://github.com/apexelegance"><img src="https://avatars.githubusercontent.com/u/180160371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apexelegance"><b>Apex Elegance</b></a><br><sub>&#64;apexelegance</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau, Avenida Dr. Sun Yat-sen</sub></td>
-</tr>
-<tr>
-<td align="right">458</td>
-<td><a href="https://github.com/Astricy"><img src="https://avatars.githubusercontent.com/u/232808677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Astricy"><b>HUANG XIAOYONG</b></a><br><sub>&#64;Astricy</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">459</td>
-<td><a href="https://github.com/blackerdabbe"><img src="https://avatars.githubusercontent.com/u/57096585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackerdabbe"><b>87泥土</b></a><br><sub>&#64;blackerdabbe</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>macao</sub></td>
-</tr>
-<tr>
-<td align="right">460</td>
-<td><a href="https://github.com/bosskyj86"><img src="https://avatars.githubusercontent.com/u/268322958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bosskyj86"><b>ZHANG YIXIAO</b></a><br><sub>&#64;bosskyj86</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">461</td>
-<td><a href="https://github.com/ByYaoTang"><img src="https://avatars.githubusercontent.com/u/108998716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ByYaoTang"><b>Yao&#95;Tang</b></a><br><sub>&#64;ByYaoTang</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">462</td>
-<td><a href="https://github.com/ccKon156"><img src="https://avatars.githubusercontent.com/u/167296771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccKon156"><b>Sisia Kon</b></a><br><sub>&#64;ccKon156</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>MACAU</sub></td>
-</tr>
-<tr>
-<td align="right">463</td>
-<td><a href="https://github.com/charliebnim"><img src="https://avatars.githubusercontent.com/u/101251862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charliebnim"><b>charliebnim</b></a><br><sub>&#64;charliebnim</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau SAR</sub></td>
-</tr>
-<tr>
-<td align="right">464</td>
-<td><a href="https://github.com/Chenxuez"><img src="https://avatars.githubusercontent.com/u/161187362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chenxuez"><b>Diablo</b></a><br><sub>&#64;Chenxuez</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">465</td>
-<td><a href="https://github.com/Civilizzz"><img src="https://avatars.githubusercontent.com/u/181409175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Civilizzz"><b>Civili</b></a><br><sub>&#64;Civilizzz</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">466</td>
-<td><a href="https://github.com/cyx20050430"><img src="https://avatars.githubusercontent.com/u/144660070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyx20050430"><b>程钰轩</b></a><br><sub>&#64;cyx20050430</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">467</td>
-<td><a href="https://github.com/damon-lao"><img src="https://avatars.githubusercontent.com/u/51952677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damon-lao"><b>chika</b></a><br><sub>&#64;damon-lao</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>macao</sub></td>
-</tr>
-<tr>
-<td align="right">468</td>
-<td><a href="https://github.com/GLASSSKYING"><img src="https://avatars.githubusercontent.com/u/86829224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GLASSSKYING"><b>Xuan Chen</b></a><br><sub>&#64;GLASSSKYING</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">469</td>
-<td><a href="https://github.com/Hanlt12"><img src="https://avatars.githubusercontent.com/u/91828623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanlt12"><b>Hanlt12</b></a><br><sub>&#64;Hanlt12</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">470</td>
-<td><a href="https://github.com/Harun357"><img src="https://avatars.githubusercontent.com/u/236030124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Harun357"><b>HECHANGRUN</b></a><br><sub>&#64;Harun357</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>MACAO</sub></td>
-</tr>
-<tr>
-<td align="right">471</td>
-<td><a href="https://github.com/Hburnburn"><img src="https://avatars.githubusercontent.com/u/281516095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hburnburn"><b>Hux Burnell</b></a><br><sub>&#64;Hburnburn</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">472</td>
-<td><a href="https://github.com/hsq861423"><img src="https://avatars.githubusercontent.com/u/44399795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hsq861423"><b>HuiSiQi</b></a><br><sub>&#64;hsq861423</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">473</td>
-<td><a href="https://github.com/ivanieong"><img src="https://avatars.githubusercontent.com/u/3760201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanieong"><b>Ivan Ieong</b></a><br><sub>&#64;ivanieong</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">474</td>
-<td><a href="https://github.com/JackieJ-95"><img src="https://avatars.githubusercontent.com/u/102839547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JackieJ-95"><b>Junjie Zhou</b></a><br><sub>&#64;JackieJ-95</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">475</td>
-<td><a href="https://github.com/jimmylio"><img src="https://avatars.githubusercontent.com/u/4471630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jimmylio"><b>Jimmy Lio</b></a><br><sub>&#64;jimmylio</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">476</td>
-<td><a href="https://github.com/joeip1991411"><img src="https://avatars.githubusercontent.com/u/24634026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joeip1991411"><b>Joe Ip</b></a><br><sub>&#64;joeip1991411</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">477</td>
-<td><a href="https://github.com/KVXVLX"><img src="https://avatars.githubusercontent.com/u/87205626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KVXVLX"><b>KINETIC</b></a><br><sub>&#64;KVXVLX</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">478</td>
-<td><a href="https://github.com/Lico124378"><img src="https://avatars.githubusercontent.com/u/227715152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lico124378"><b>LI HAORUI</b></a><br><sub>&#64;Lico124378</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">479</td>
-<td><a href="https://github.com/LinBaihao"><img src="https://avatars.githubusercontent.com/u/37124771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LinBaihao"><b>Xeno&#95;Lin</b></a><br><sub>&#64;LinBaihao</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao, 澳門大學大學展館E1</sub></td>
-</tr>
-<tr>
-<td align="right">480</td>
-<td><a href="https://github.com/macaupass-dev"><img src="https://avatars.githubusercontent.com/u/53931798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macaupass-dev"><b>macaupass-dev</b></a><br><sub>&#64;macaupass-dev</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">481</td>
-<td><a href="https://github.com/Nico1eLi"><img src="https://avatars.githubusercontent.com/u/99857990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nico1eLi"><b>Nico1e</b></a><br><sub>&#64;Nico1eLi</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao SAR</sub></td>
-</tr>
-<tr>
-<td align="right">482</td>
-<td><a href="https://github.com/NNuo-start"><img src="https://avatars.githubusercontent.com/u/180265988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NNuo-start"><b>CHEN NUO</b></a><br><sub>&#64;NNuo-start</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>MACAO</sub></td>
-</tr>
-<tr>
-<td align="right">483</td>
-<td><a href="https://github.com/Patrick8622"><img src="https://avatars.githubusercontent.com/u/147910456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patrick8622"><b>ZHANG ZHANHANG</b></a><br><sub>&#64;Patrick8622</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">484</td>
-<td><a href="https://github.com/renpengzhang488-a11y"><img src="https://avatars.githubusercontent.com/u/252909806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renpengzhang488-a11y"><b>renpengzhang488-a11y</b></a><br><sub>&#64;renpengzhang488-a11y</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">485</td>
-<td><a href="https://github.com/rosabrantes"><img src="https://avatars.githubusercontent.com/u/297350470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rosabrantes"><b>Roselito Abrantes</b></a><br><sub>&#64;rosabrantes</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">486</td>
-<td><a href="https://github.com/swidebby"><img src="https://avatars.githubusercontent.com/u/128952694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swidebby"><b>Seng Wai I</b></a><br><sub>&#64;swidebby</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">487</td>
-<td><a href="https://github.com/Wanner122333"><img src="https://avatars.githubusercontent.com/u/194905344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wanner122333"><b>WANG TAO</b></a><br><sub>&#64;Wanner122333</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>MACAU, SAR, P.R.C.</sub></td>
-</tr>
-<tr>
-<td align="right">488</td>
-<td><a href="https://github.com/Yisuc"><img src="https://avatars.githubusercontent.com/u/78520649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yisuc"><b>Yicheng Zhou</b></a><br><sub>&#64;Yisuc</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">489</td>
-<td><a href="https://github.com/Yu-Kingg"><img src="https://avatars.githubusercontent.com/u/301697914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yu-Kingg"><b>彧King</b></a><br><sub>&#64;Yu-Kingg</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">490</td>
-<td><a href="https://github.com/ZHOU-ZHIZHEN"><img src="https://avatars.githubusercontent.com/u/285878157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZHOU-ZHIZHEN"><b>Zhizhen Zhou</b></a><br><sub>&#64;ZHOU-ZHIZHEN</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macau</sub></td>
-</tr>
-<tr>
-<td align="right">491</td>
-<td><a href="https://github.com/zhouzhongjie0714-lang"><img src="https://avatars.githubusercontent.com/u/232551442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhouzhongjie0714-lang"><b>Zhou Zhong Jie</b></a><br><sub>&#64;zhouzhongjie0714-lang</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Avenida Wai Long, Cotai Reclamation Area, Macao…</sub></td>
-</tr>
-<tr>
-<td align="right">492</td>
-<td><a href="https://github.com/zmcai2013"><img src="https://avatars.githubusercontent.com/u/5302182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zmcai2013"><b>CAI Z.M.</b></a><br><sub>&#64;zmcai2013</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">493</td>
-<td><a href="https://github.com/1120241094-star"><img src="https://avatars.githubusercontent.com/u/258066861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1120241094-star"><b>menglonggao</b></a><br><sub>&#64;1120241094-star</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>macao</sub></td>
-</tr>
-<tr>
-<td align="right">494</td>
-<td><a href="https://github.com/317050218"><img src="https://avatars.githubusercontent.com/u/61414613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/317050218"><b>Eric. XU</b></a><br><sub>&#64;317050218</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">495</td>
-<td><a href="https://github.com/88siri"><img src="https://avatars.githubusercontent.com/u/136069858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/88siri"><b>Ling Shan</b></a><br><sub>&#64;88siri</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">496</td>
-<td><a href="https://github.com/Asakamizu"><img src="https://avatars.githubusercontent.com/u/93038079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asakamizu"><b>Yuan FENG</b></a><br><sub>&#64;Asakamizu</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">497</td>
-<td><a href="https://github.com/Bannyseng"><img src="https://avatars.githubusercontent.com/u/216992043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bannyseng"><b>Banny</b></a><br><sub>&#64;Bannyseng</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">498</td>
-<td><a href="https://github.com/Carmanlao"><img src="https://avatars.githubusercontent.com/u/224137084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carmanlao"><b>Carman</b></a><br><sub>&#64;Carmanlao</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">499</td>
-<td><a href="https://github.com/cuosmo"><img src="https://avatars.githubusercontent.com/u/28520582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuosmo"><b>Cuosmo - Simply Web Design and Hosting</b></a><br><sub>&#64;cuosmo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">500</td>
-<td><a href="https://github.com/Daniel4867"><img src="https://avatars.githubusercontent.com/u/359779492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daniel4867"><b>Daniel</b></a><br><sub>&#64;Daniel4867</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">501</td>
-<td><a href="https://github.com/eizosofree-commits"><img src="https://avatars.githubusercontent.com/u/233463379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eizosofree-commits"><b>Guiqiang Xu</b></a><br><sub>&#64;eizosofree-commits</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>macao</sub></td>
-</tr>
-<tr>
-<td align="right">502</td>
-<td><a href="https://github.com/Evan-aka"><img src="https://avatars.githubusercontent.com/u/230945055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Evan-aka"><b>Chen Minhao</b></a><br><sub>&#64;Evan-aka</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">503</td>
-<td><a href="https://github.com/GaR-XR"><img src="https://avatars.githubusercontent.com/u/53053856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaR-XR"><b>GaR-XR</b></a><br><sub>&#64;GaR-XR</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">504</td>
-<td><a href="https://github.com/gjttxs123"><img src="https://avatars.githubusercontent.com/u/257951753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gjttxs123"><b>Jie Gao</b></a><br><sub>&#64;gjttxs123</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">505</td>
-<td><a href="https://github.com/GolDrag097"><img src="https://avatars.githubusercontent.com/u/89260435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GolDrag097"><b>Jeffrey Aquino</b></a><br><sub>&#64;GolDrag097</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">506</td>
-<td><a href="https://github.com/hec1114"><img src="https://avatars.githubusercontent.com/u/65208810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hec1114"><b>hec1114</b></a><br><sub>&#64;hec1114</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">507</td>
-<td><a href="https://github.com/hoikamlam"><img src="https://avatars.githubusercontent.com/u/109938509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoikamlam"><b>hoikamlam</b></a><br><sub>&#64;hoikamlam</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">508</td>
-<td><a href="https://github.com/Hz13-10"><img src="https://avatars.githubusercontent.com/u/280696204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hz13-10"><b>Haze</b></a><br><sub>&#64;Hz13-10</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">509</td>
-<td><a href="https://github.com/junyu1969"><img src="https://avatars.githubusercontent.com/u/249230281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/junyu1969"><b>Jun YU</b></a><br><sub>&#64;junyu1969</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">510</td>
-<td><a href="https://github.com/kaidontknow03-png"><img src="https://avatars.githubusercontent.com/u/350340816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaidontknow03-png"><b>kaidontknow03-png</b></a><br><sub>&#64;kaidontknow03-png</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">511</td>
-<td><a href="https://github.com/kcwmain"><img src="https://avatars.githubusercontent.com/u/64278255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kcwmain"><b>Bill.Wen</b></a><br><sub>&#64;kcwmain</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>MACAO SAR，CHINA</sub></td>
-</tr>
-<tr>
-<td align="right">512</td>
-<td><a href="https://github.com/kelvintu16888"><img src="https://avatars.githubusercontent.com/u/56948838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelvintu16888"><b>kelvintu16888</b></a><br><sub>&#64;kelvintu16888</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">513</td>
-<td><a href="https://github.com/Labztech"><img src="https://avatars.githubusercontent.com/u/87206230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Labztech"><b>LABZTECH</b></a><br><sub>&#64;Labztech</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">514</td>
-<td><a href="https://github.com/lighten333-create"><img src="https://avatars.githubusercontent.com/u/245899928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lighten333-create"><b>吴晓玥</b></a><br><sub>&#64;lighten333-create</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">515</td>
-<td><a href="https://github.com/linpinqian"><img src="https://avatars.githubusercontent.com/u/248328189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linpinqian"><b>CHEN BORAN</b></a><br><sub>&#64;linpinqian</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">516</td>
-<td><a href="https://github.com/louyiwei7-spec"><img src="https://avatars.githubusercontent.com/u/253245040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louyiwei7-spec"><b>Bron&#95;</b></a><br><sub>&#64;louyiwei7-spec</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">517</td>
-<td><a href="https://github.com/lxiamark266-afk"><img src="https://avatars.githubusercontent.com/u/344049402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lxiamark266-afk"><b>Mark Li</b></a><br><sub>&#64;lxiamark266-afk</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">518</td>
-<td><a href="https://github.com/MuyangContigo"><img src="https://avatars.githubusercontent.com/u/170217229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuyangContigo"><b>LUCAS</b></a><br><sub>&#64;MuyangContigo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">519</td>
-<td><a href="https://github.com/NathanVong123"><img src="https://avatars.githubusercontent.com/u/180933658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NathanVong123"><b>NathanVong123</b></a><br><sub>&#64;NathanVong123</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">520</td>
-<td><a href="https://github.com/nextivor"><img src="https://avatars.githubusercontent.com/u/9799069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nextivor"><b>Sun</b></a><br><sub>&#64;nextivor</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">521</td>
-<td><a href="https://github.com/oliviaandaivilo"><img src="https://avatars.githubusercontent.com/u/229950399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oliviaandaivilo"><b>WANG SHUTING</b></a><br><sub>&#64;oliviaandaivilo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">522</td>
-<td><a href="https://github.com/p2421086"><img src="https://avatars.githubusercontent.com/u/331875596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p2421086"><b>Liao</b></a><br><sub>&#64;p2421086</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">523</td>
-<td><a href="https://github.com/Porwanto"><img src="https://avatars.githubusercontent.com/u/5144377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Porwanto"><b>Porwanto</b></a><br><sub>&#64;Porwanto</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">524</td>
-<td><a href="https://github.com/qiyafang664-debug"><img src="https://avatars.githubusercontent.com/u/244781903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qiyafang664-debug"><b>QiyaFang</b></a><br><sub>&#64;qiyafang664-debug</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">525</td>
-<td><a href="https://github.com/Ricky-Ch4n"><img src="https://avatars.githubusercontent.com/u/124431655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ricky-Ch4n"><b>Ricky Chan</b></a><br><sub>&#64;Ricky-Ch4n</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">526</td>
-<td><a href="https://github.com/tabtabdt"><img src="https://avatars.githubusercontent.com/u/25006179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tabtabdt"><b>tabtabdt</b></a><br><sub>&#64;tabtabdt</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">527</td>
-<td><a href="https://github.com/Takatsuk11"><img src="https://avatars.githubusercontent.com/u/257541857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Takatsuk11"><b>Duan dezhang</b></a><br><sub>&#64;Takatsuk11</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>macao</sub></td>
-</tr>
-<tr>
-<td align="right">528</td>
-<td><a href="https://github.com/teemakerhk"><img src="https://avatars.githubusercontent.com/u/71128078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teemakerhk"><b>teemakerhk</b></a><br><sub>&#64;teemakerhk</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">529</td>
-<td><a href="https://github.com/TRLREX"><img src="https://avatars.githubusercontent.com/u/219361871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TRLREX"><b>ZZY</b></a><br><sub>&#64;TRLREX</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">530</td>
-<td><a href="https://github.com/tybtch"><img src="https://avatars.githubusercontent.com/u/68176037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tybtch"><b>Robert Tao</b></a><br><sub>&#64;tybtch</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">531</td>
-<td><a href="https://github.com/ValorLabs"><img src="https://avatars.githubusercontent.com/u/82979584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ValorLabs"><b>ValorLabs</b></a><br><sub>&#64;ValorLabs</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">532</td>
-<td><a href="https://github.com/wagntao113"><img src="https://avatars.githubusercontent.com/u/250196644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wagntao113"><b>Wang Tao</b></a><br><sub>&#64;wagntao113</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>MACAO</sub></td>
-</tr>
-<tr>
-<td align="right">533</td>
-<td><a href="https://github.com/whywby"><img src="https://avatars.githubusercontent.com/u/172112309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whywby"><b>武恒昱（wu hengyu）</b></a><br><sub>&#64;whywby</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">534</td>
-<td><a href="https://github.com/yh421817956"><img src="https://avatars.githubusercontent.com/u/220919492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yh421817956"><b>yin hui</b></a><br><sub>&#64;yh421817956</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>macao</sub></td>
-</tr>
-<tr>
-<td align="right">535</td>
-<td><a href="https://github.com/zhiniantianya"><img src="https://avatars.githubusercontent.com/u/14920586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhiniantianya"><b>执念天涯</b></a><br><sub>&#64;zhiniantianya</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">536</td>
-<td><a href="https://github.com/zling1994"><img src="https://avatars.githubusercontent.com/u/136560649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zling1994"><b>zling</b></a><br><sub>&#64;zling1994</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">537</td>
-<td><a href="https://github.com/zsqqg"><img src="https://avatars.githubusercontent.com/u/124227536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zsqqg"><b>CANWEN</b></a><br><sub>&#64;zsqqg</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
-<tr>
-<td align="right">538</td>
-<td><a href="https://github.com/Zzz-00000"><img src="https://avatars.githubusercontent.com/u/224202656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zzz-00000"><b>Zzz</b></a><br><sub>&#64;Zzz-00000</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Macao</sub></td>
-</tr>
 </tbody>
 </table>
+
+### Ranks 101–538
+
+<details>
+<summary><b>Ranks 101–250</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 101 | [Sunhaha520](https://github.com/Sunhaha520) <sub>&#64;Sunhaha520</sub> | **13** | 58 | <sub>Macau</sub> |
+| 102 | [hheei](https://github.com/hheei) <sub>&#64;hheei</sub> | **13** | 56 | <sub>Macau</sub> |
+| 103 | [Thomas Leong](https://github.com/rootadminWalker) <sub>&#64;rootadminWalker</sub> | **13** | 26 | <sub>Macao</sub> |
+| 104 | [550W&#95;Plus](https://github.com/XilinGuo) <sub>&#64;XilinGuo</sub> | **13** | 26 | <sub>Macao</sub> |
+| 105 | [Shanwen Wang](https://github.com/wangshanwen001) <sub>&#64;wangshanwen001</sub> | **13** | 22 | <sub>Macau</sub> |
+| 106 | [Ron](https://github.com/zerong7777-boop) <sub>&#64;zerong7777-boop</sub> | **13** | 22 | <sub>Macau</sub> |
+| 107 | [Xiao](https://github.com/scooorpion) <sub>&#64;scooorpion</sub> | **13** | 15 | <sub>Macau</sub> |
+| 108 | [Patrick Lai](https://github.com/PatrickLai7528) <sub>&#64;PatrickLai7528</sub> | **12** | 61 | <sub>Macau</sub> |
+| 109 | [Wei JianNan](https://github.com/weijiannan-Nikos) <sub>&#64;weijiannan-Nikos</sub> | **12** | 29 | <sub>Macau</sub> |
+| 110 | [Nick Lin](https://github.com/Nick-LCY) <sub>&#64;Nick-LCY</sub> | **12** | 12 | <sub>Macau</sub> |
+| 111 | [Franklin Yeung](https://github.com/FrayeY) <sub>&#64;FrayeY</sub> | **12** | 4 | <sub>Macao SAR</sub> |
+| 112 | [TAO WEI](https://github.com/UM-Tao) <sub>&#64;UM-Tao</sub> | **12** | 4 | <sub>Macau</sub> |
+| 113 | [Ethan Chen](https://github.com/EthanGD) <sub>&#64;EthanGD</sub> | **11** | 67 | <sub>Macao</sub> |
+| 114 | [Free Lam](https://github.com/linfei-mise) <sub>&#64;linfei-mise</sub> | **11** | 39 | <sub>Macao</sub> |
+| 115 | [Max Chong](https://github.com/maxium0526) <sub>&#64;maxium0526</sub> | **11** | 23 | <sub>Macau</sub> |
+| 116 | [JiangXiaoYu](https://github.com/NetherXiaoYu) <sub>&#64;NetherXiaoYu</sub> | **11** | 14 | <sub>Macau</sub> |
+| 117 | [Shirley Siu](https://github.com/ShirleyWISiu) <sub>&#64;ShirleyWISiu</sub> | **11** | 12 | <sub>Macau</sub> |
+| 118 | [GUANGSEN LIN](https://github.com/guangsenaxel) <sub>&#64;guangsenaxel</sub> | **11** | 8 | <sub>Rua de Luís Gonzaga Gomes, Macao</sub> |
+| 119 | [Chonwai Un, Edison](https://github.com/Chonwai) <sub>&#64;Chonwai</sub> | **10** | 107 | <sub>Macau</sub> |
+| 120 | [zayn](https://github.com/DSYZayn) <sub>&#64;DSYZayn</sub> | **10** | 33 | <sub>Macau</sub> |
+| 121 | [Dan Chen](https://github.com/chenyunda218) <sub>&#64;chenyunda218</sub> | **10** | 30 | <sub>Macau</sub> |
+| 122 | [LIU HAOCHEN](https://github.com/LHappyCureall) <sub>&#64;LHappyCureall</sub> | **10** | 21 | <sub>Macau</sub> |
+| 123 | [徐则灵](https://github.com/xuzel) <sub>&#64;xuzel</sub> | **10** | 18 | <sub>Macau</sub> |
+| 124 | [Tony Huiquan Zhang](https://github.com/huiquanR) <sub>&#64;huiquanR</sub> | **10** | 15 | <sub>Macao</sub> |
+| 125 | [0xTheo](https://github.com/PakHeiPoon) <sub>&#64;PakHeiPoon</sub> | **10** | 15 | <sub>Macao</sub> |
+| 126 | [Zeongit J.](https://github.com/JipZeonGit) <sub>&#64;JipZeonGit</sub> | **10** | 13 | <sub>Macao SAR</sub> |
+| 127 | [Victor](https://github.com/mrvictoru) <sub>&#64;mrvictoru</sub> | **10** | 13 | <sub>Macau</sub> |
+| 128 | [Bevis Leong](https://github.com/bottleleong) <sub>&#64;bottleleong</sub> | **10** | 12 | <sub>Macau</sub> |
+| 129 | [Minton Chen](https://github.com/drei3stein) <sub>&#64;drei3stein</sub> | **10** | 7 | <sub>Macau SAR</sub> |
+| 130 | [Runqi Su](https://github.com/surun7) <sub>&#64;surun7</sub> | **10** | 5 | <sub>Macao</sub> |
+| 131 | [Kenis Chu](https://github.com/kenischu) <sub>&#64;kenischu</sub> | **10** | 1 | <sub>Macau</sub> |
+| 132 | [LIN YANZHEN](https://github.com/AWSDJIKL) <sub>&#64;AWSDJIKL</sub> | **9** | 30 | <sub>Macau</sub> |
+| 133 | [Xelio Cheong](https://github.com/Xelio) <sub>&#64;Xelio</sub> | **9** | 29 | <sub>Macau</sub> |
+| 134 | [Giroro](https://github.com/Warriorgiroro) <sub>&#64;Warriorgiroro</sub> | **9** | 19 | <sub>Macao</sub> |
+| 135 | [Tim He](https://github.com/Tim-eyes) <sub>&#64;Tim-eyes</sub> | **9** | 14 | <sub>Macau</sub> |
+| 136 | [Joshua](https://github.com/joshuaLei) <sub>&#64;joshuaLei</sub> | **9** | 11 | <sub>Macao</sub> |
+| 137 | [XIE JIEFENG](https://github.com/vitem98) <sub>&#64;vitem98</sub> | **9** | 9 | <sub>Macao</sub> |
+| 138 | [leezhaocong](https://github.com/leezhaocong) <sub>&#64;leezhaocong</sub> | **9** | 8 | <sub>Macau</sub> |
+| 139 | [Emily Chan](https://github.com/emilyykchan) <sub>&#64;emilyykchan</sub> | **9** | 7 | <sub>London &#124; Macau</sub> |
+| 140 | [Noah&#95;Xu](https://github.com/noah200910070082-dotcom) <sub>&#64;noah200910070082-dotcom</sub> | **9** | 7 | <sub>Macau</sub> |
+| 141 | [Dannis Cheang](https://github.com/kaikaisd) <sub>&#64;kaikaisd</sub> | **8** | 57 | <sub>Macau</sub> |
+| 142 | [Isaac Sun](https://github.com/skmisaac) <sub>&#64;skmisaac</sub> | **8** | 22 | <sub>Macau</sub> |
+| 143 | [DONGKUN WANG](https://github.com/Dongkun-Wang) <sub>&#64;Dongkun-Wang</sub> | **8** | 13 | <sub>Macau</sub> |
+| 144 | [Karl Tang](https://github.com/ZeppelinSCB) <sub>&#64;ZeppelinSCB</sub> | **8** | 12 | <sub>Coloane, Macau SAR</sub> |
+| 145 | [CodeBear](https://github.com/yXiangXiong) <sub>&#64;yXiangXiong</sub> | **8** | 9 | <sub>Macau</sub> |
+| 146 | [Zekang Wang](https://github.com/Aphlios) <sub>&#64;Aphlios</sub> | **8** | 7 | <sub>University of Macau</sub> |
+| 147 | [yoyoong](https://github.com/yoyoong) <sub>&#64;yoyoong</sub> | **8** | 6 | <sub>Macao</sub> |
+| 148 | [Ceebo](https://github.com/CheeseBoo) <sub>&#64;CheeseBoo</sub> | **8** | 4 | <sub>Macao</sub> |
+| 149 | [Chon Lam &#91;email&#93;](https://github.com/DominguitoLamo) <sub>&#64;DominguitoLamo</sub> | **7** | 78 | <sub>Macau</sub> |
+| 150 | [Junlang Huang](https://github.com/Dav1dch) <sub>&#64;Dav1dch</sub> | **7** | 63 | <sub>Macau</sub> |
+| 151 | [SimpleMaxR](https://github.com/SimpleMaxR) <sub>&#64;SimpleMaxR</sub> | **7** | 50 | <sub>Macau</sub> |
+| 152 | [CAIPEIJUN](https://github.com/3cpj) <sub>&#64;3cpj</sub> | **7** | 41 | <sub>MACAU</sub> |
+| 153 | [brokencuph](https://github.com/brokencuph) <sub>&#64;brokencuph</sub> | **7** | 28 | <sub>Macao</sub> |
+| 154 | [Dennis](https://github.com/dennischang928) <sub>&#64;dennischang928</sub> | **7** | 28 | <sub>Macau</sub> |
+| 155 | [Magne Dina Neves](https://github.com/KRYPTON0078) <sub>&#64;KRYPTON0078</sub> | **7** | 23 | <sub>Macao SAR</sub> |
+| 156 | [AT](https://github.com/anthonyhtang) <sub>&#64;anthonyhtang</sub> | **7** | 18 | <sub>University of Macau, Macau SAR</sub> |
+| 157 | [Samson Hoi](https://github.com/samsonhoi) <sub>&#64;samsonhoi</sub> | **7** | 18 | <sub>Macau</sub> |
+| 158 | [Bob Pang](https://github.com/bobmcmxciv) <sub>&#64;bobmcmxciv</sub> | **7** | 17 | <sub>Macau</sub> |
+| 159 | [LTG coin](https://github.com/LTGcoin) <sub>&#64;LTGcoin</sub> | **7** | 17 | <sub>Senado Square Macau</sub> |
+| 160 | [Rongqin Chen](https://github.com/RongqinChen) <sub>&#64;RongqinChen</sub> | **7** | 14 | <sub>Macau</sub> |
+| 161 | [Jason Sek](https://github.com/ycsek) <sub>&#64;ycsek</sub> | **7** | 13 | <sub>Avenida Padre Tomás Pereira Tai…</sub> |
+| 162 | [FENG Chenbin](https://github.com/fcbfcb1998) <sub>&#64;fcbfcb1998</sub> | **7** | 10 | <sub>Macau</sub> |
+| 163 | [ckfChao](https://github.com/ckfChao) <sub>&#64;ckfChao</sub> | **7** | 9 | <sub>Macau</sub> |
+| 164 | [nintreesssss](https://github.com/nintreesssss) <sub>&#64;nintreesssss</sub> | **7** | 9 | <sub>Macau</sub> |
+| 165 | [Xi Liu](https://github.com/cpig) <sub>&#64;cpig</sub> | **7** | 7 | <sub>Macau</sub> |
+| 166 | [Kong Haoming](https://github.com/KochouShinobu) <sub>&#64;KochouShinobu</sub> | **7** | 4 | <sub>Macau</sub> |
+| 167 | [Xiao Pan](https://github.com/MUST-panxiao) <sub>&#64;MUST-panxiao</sub> | **7** | 4 | <sub>Macau</sub> |
+| 168 | [GingerTea](https://github.com/DCTyxx) <sub>&#64;DCTyxx</sub> | **7** | 3 | <sub>MACAU</sub> |
+| 169 | [mk2leo](https://github.com/mk2leo) <sub>&#64;mk2leo</sub> | **6** | 93 | <sub>macau</sub> |
+| 170 | [Jayden Chao](https://github.com/JaydenChao101) <sub>&#64;JaydenChao101</sub> | **6** | 38 | <sub>Macau</sub> |
+| 171 | [MartinLau](https://github.com/MartinLau7) <sub>&#64;MartinLau7</sub> | **6** | 38 | <sub>Macau</sub> |
+| 172 | [DC](https://github.com/freedomw1987) <sub>&#64;freedomw1987</sub> | **6** | 37 | <sub>Macau</sub> |
+| 173 | [xuanyucai](https://github.com/gorgeousfish) <sub>&#64;gorgeousfish</sub> | **6** | 34 | <sub>Macau</sub> |
+| 174 | [yang](https://github.com/yangzhongii) <sub>&#64;yangzhongii</sub> | **6** | 31 | <sub>Macau</sub> |
+| 175 | [Kevin Sum](https://github.com/chy89310) <sub>&#64;chy89310</sub> | **6** | 26 | <sub>Macau</sub> |
+| 176 | [LEONG CHI LONG](https://github.com/JinLong0314) <sub>&#64;JinLong0314</sub> | **6** | 18 | <sub>Macau</sub> |
+| 177 | [Kent Tong](https://github.com/freemant2000) <sub>&#64;freemant2000</sub> | **6** | 13 | <sub>Macau</sub> |
+| 178 | [Wu Yutong](https://github.com/Yvonne-ytwu) <sub>&#64;Yvonne-ytwu</sub> | **6** | 6 | <sub>Macau</sub> |
+| 179 | [Derek](https://github.com/vacantmemory) <sub>&#64;vacantmemory</sub> | **6** | 1 | <sub>Macao</sub> |
+| 180 | [Wyane](https://github.com/HuaienYao) <sub>&#64;HuaienYao</sub> | **5** | 138 | <sub>Macau</sub> |
+| 181 | [Yizhe Sun](https://github.com/bobsuneay) <sub>&#64;bobsuneay</sub> | **5** | 102 | <sub>MaCau</sub> |
+| 182 | [Antonio Cheong](https://github.com/WindoC) <sub>&#64;WindoC</sub> | **5** | 46 | <sub>Macau</sub> |
+| 183 | [YU JUNJIE](https://github.com/YuSekai) <sub>&#64;YuSekai</sub> | **5** | 39 | <sub>macao</sub> |
+| 184 | [Dijkleger](https://github.com/dijkleger) <sub>&#64;dijkleger</sub> | **5** | 36 | <sub>Macao</sub> |
+| 185 | [Shao Huasong](https://github.com/SHAOHUASONGgit) <sub>&#64;SHAOHUASONGgit</sub> | **5** | 33 | <sub>City University of Macau</sub> |
+| 186 | [vincentwongmax](https://github.com/vincentwongmax) <sub>&#64;vincentwongmax</sub> | **5** | 24 | <sub>Macao</sub> |
+| 187 | [Rollo](https://github.com/aungminnkhant9400) <sub>&#64;aungminnkhant9400</sub> | **5** | 21 | <sub>Macau</sub> |
+| 188 | [Kiwi](https://github.com/kiwiwu02) <sub>&#64;kiwiwu02</sub> | **5** | 16 | <sub>University of Macau Graduate Do…</sub> |
+| 189 | [Ka Ian](https://github.com/kaian9804) <sub>&#64;kaian9804</sub> | **5** | 15 | <sub>Macao</sub> |
+| 190 | [Jian](https://github.com/Jianqu0817) <sub>&#64;Jianqu0817</sub> | **5** | 14 | <sub>Macau</sub> |
+| 191 | [Jonathon](https://github.com/tttwh) <sub>&#64;tttwh</sub> | **5** | 14 | <sub>Macau</sub> |
+| 192 | [Kaiyuan Liu](https://github.com/56dot1) <sub>&#64;56dot1</sub> | **5** | 8 | <sub>Macau</sub> |
+| 193 | [ChickenD](https://github.com/ChickenD233) <sub>&#64;ChickenD233</sub> | **5** | 8 | <sub>Macau</sub> |
+| 194 | [Math&#95;lover](https://github.com/zouningcan) <sub>&#64;zouningcan</sub> | **5** | 8 | <sub>Macao</sub> |
+| 195 | [Xingfeng LI](https://github.com/xingfengli) <sub>&#64;xingfengli</sub> | **5** | 5 | <sub>Avenida Padre Tomás Pereira Tai…</sub> |
+| 196 | [wwdpm&#95;b1owcar](https://github.com/b1owcar) <sub>&#64;b1owcar</sub> | **5** | 4 | <sub>Macau</sub> |
+| 197 | [YiLin Wang](https://github.com/Kuko1414) <sub>&#64;Kuko1414</sub> | **5** | 4 | <sub>Macau</sub> |
+| 198 | [ZeroSword](https://github.com/z3r0sw0rd) <sub>&#64;z3r0sw0rd</sub> | **5** | 3 | <sub>Macau</sub> |
+| 199 | [许彦熙](https://github.com/cdwfb) <sub>&#64;cdwfb</sub> | **5** | 1 | <sub>MACAU</sub> |
+| 200 | [Xinke Zhan](https://github.com/TorchZhan) <sub>&#64;TorchZhan</sub> | **5** | 1 | <sub>Macao</sub> |
+| 201 | [know-macao](https://github.com/k-macao) <sub>&#64;k-macao</sub> | **4** | 127 | <sub>macao</sub> |
+| 202 | [yongheng.qian](https://github.com/qyhsxdx) <sub>&#64;qyhsxdx</sub> | **4** | 84 | <sub>Macau</sub> |
+| 203 | [wuzhenhuo](https://github.com/wuzhenhuo) <sub>&#64;wuzhenhuo</sub> | **4** | 59 | <sub>Macau</sub> |
+| 204 | [Oka Maria](https://github.com/opakeo) <sub>&#64;opakeo</sub> | **4** | 49 | <sub>Macao</sub> |
+| 205 | [&#95;space&#95;junk&#95;](https://github.com/Zhao-Qiao) <sub>&#64;Zhao-Qiao</sub> | **4** | 47 | <sub>Macau</sub> |
+| 206 | [Tony Liang](https://github.com/TonyLiangP2010405) <sub>&#64;TonyLiangP2010405</sub> | **4** | 44 | <sub>Macao</sub> |
+| 207 | [Sakura Kido](https://github.com/aart294) <sub>&#64;aart294</sub> | **4** | 42 | <sub>Macao</sub> |
+| 208 | [Jerome](https://github.com/jeromeleong) <sub>&#64;jeromeleong</sub> | **4** | 42 | <sub>Macau</sub> |
+| 209 | [Vincent Lee](https://github.com/lircsszz) <sub>&#64;lircsszz</sub> | **4** | 42 | <sub>Taipa，Macau</sub> |
+| 210 | [Alex Ian](https://github.com/aforian) <sub>&#64;aforian</sub> | **4** | 41 | <sub>Taipei / Macau</sub> |
+| 211 | [Siucaan](https://github.com/siucaan) <sub>&#64;siucaan</sub> | **4** | 41 | <sub>Macau</sub> |
+| 212 | [Karama](https://github.com/opamaki56) <sub>&#64;opamaki56</sub> | **4** | 39 | <sub>Macao</sub> |
+| 213 | [ansonlotiniat](https://github.com/ansonlotiniat) <sub>&#64;ansonlotiniat</sub> | **4** | 34 | <sub>Macao</sub> |
+| 214 | [chesian](https://github.com/chensian) <sub>&#64;chensian</sub> | **4** | 26 | <sub>广东工业大学 &amp; University of Macau</sub> |
+| 215 | [初冬酒](https://github.com/awsl5714) <sub>&#64;awsl5714</sub> | **4** | 25 | <sub>Macau</sub> |
+| 216 | [Tianzuo Yuan](https://github.com/Max-YUAN-22) <sub>&#64;Max-YUAN-22</sub> | **4** | 25 | <sub>Macau</sub> |
+| 217 | [winku](https://github.com/absora) <sub>&#64;absora</sub> | **4** | 24 | <sub>Macao SAR</sub> |
+| 218 | [Mclarenlife](https://github.com/Mclarenlife) <sub>&#64;Mclarenlife</sub> | **4** | 19 | <sub>Macau</sub> |
+| 219 | [Silvera](https://github.com/Silvera0218) <sub>&#64;Silvera0218</sub> | **4** | 18 | <sub>Macau</sub> |
+| 220 | [Ruibin Liu](https://github.com/ruibinliu) <sub>&#64;ruibinliu</sub> | **4** | 17 | <sub>Macau</sub> |
+| 221 | [David Wong](https://github.com/giiitdavid) <sub>&#64;giiitdavid</sub> | **4** | 15 | <sub>Macao</sub> |
+| 222 | [liam](https://github.com/liam-pat) <sub>&#64;liam-pat</sub> | **4** | 15 | <sub>Macao</sub> |
+| 223 | [Warrior Xu](https://github.com/WarriorXu0302) <sub>&#64;WarriorXu0302</sub> | **4** | 14 | <sub>Macau</sub> |
+| 224 | [Yulei Wang](https://github.com/wang-yulei) <sub>&#64;wang-yulei</sub> | **4** | 11 | <sub>Macao, Taipa</sub> |
+| 225 | [zzlkk0](https://github.com/zzlkk0) <sub>&#64;zzlkk0</sub> | **4** | 11 | <sub>Macau</sub> |
+| 226 | [Haoxuan XIE (FallField)](https://github.com/FALLfield) <sub>&#64;FALLfield</sub> | **4** | 10 | <sub>Macao</sub> |
+| 227 | [Lemon Lam](https://github.com/alemonmk) <sub>&#64;alemonmk</sub> | **4** | 9 | <sub>Macau</sub> |
+| 228 | [Chun](https://github.com/chunyangnet) <sub>&#64;chunyangnet</sub> | **4** | 8 | <sub>Macao</sub> |
+| 229 | [JoeJoe](https://github.com/kamkahou) <sub>&#64;kamkahou</sub> | **4** | 8 | <sub>Macau</sub> |
+| 230 | [aukaheng](https://github.com/aukaheng) <sub>&#64;aukaheng</sub> | **4** | 7 | <sub>Macau</sub> |
+| 231 | [JasonAo](https://github.com/JasonK145) <sub>&#64;JasonK145</sub> | **4** | 7 | <sub>Macao</sub> |
+| 232 | [Nodoka](https://github.com/JannieUwU) <sub>&#64;JannieUwU</sub> | **4** | 5 | <sub>Macao</sub> |
+| 233 | [Ross Chang](https://github.com/byross) <sub>&#64;byross</sub> | **4** | 4 | <sub>Macau</sub> |
+| 234 | [ZANG ZIYUE](https://github.com/Lilyyyyyy778) <sub>&#64;Lilyyyyyy778</sub> | **4** | 4 | <sub>University of Macau</sub> |
+| 235 | [Zhiwu Li](https://github.com/Zhiwuli) <sub>&#64;Zhiwuli</sub> | **4** | 4 | <sub>Macau</sub> |
+| 236 | [Toshiaki-Ko](https://github.com/Toshiaki-Ko) <sub>&#64;Toshiaki-Ko</sub> | **4** | 3 | <sub>Macao peninsula</sub> |
+| 237 | [Hugo Teixeira](https://github.com/hgtx) <sub>&#64;hgtx</sub> | **4** | 2 | <sub>Macau</sub> |
+| 238 | [siman](https://github.com/lamsiman) <sub>&#64;lamsiman</sub> | **4** | 2 | <sub>Macao SAR</sub> |
+| 239 | [tianlinliang](https://github.com/tianlinliang) <sub>&#64;tianlinliang</sub> | **4** | 1 | <sub>Macao</sub> |
+| 240 | [Bai Yu](https://github.com/baiyu8bit) <sub>&#64;baiyu8bit</sub> | **4** | 0 | <sub>Macao</sub> |
+| 241 | [Castiel Lin](https://github.com/amoyyean) <sub>&#64;amoyyean</sub> | **3** | 265 | <sub>Zhuhai, Macau</sub> |
+| 242 | [gdarkness](https://github.com/gdrakness) <sub>&#64;gdrakness</sub> | **3** | 74 | <sub>Macau</sub> |
+| 243 | [Weng Long Pang](https://github.com/weng-pang) <sub>&#64;weng-pang</sub> | **3** | 71 | <sub>Macao</sub> |
+| 244 | [Zhang Jiahao](https://github.com/nkuzjh) <sub>&#64;nkuzjh</sub> | **3** | 61 | <sub>Macau</sub> |
+| 245 | [Vito](https://github.com/em14Vito) <sub>&#64;em14Vito</sub> | **3** | 56 | <sub>Macau</sub> |
+| 246 | [Damonpkl](https://github.com/Damonpkl) <sub>&#64;Damonpkl</sub> | **3** | 49 | <sub>Macau</sub> |
+| 247 | [LAN JIANPING](https://github.com/LANJIANPING2025) <sub>&#64;LANJIANPING2025</sub> | **3** | 48 | <sub>Macau,HUBEI SHIYAN</sub> |
+| 248 | [A&#39;zhu](https://github.com/azhu520) <sub>&#64;azhu520</sub> | **3** | 29 | <sub>Macao SAR</sub> |
+| 249 | [Mark.pan](https://github.com/7788ken) <sub>&#64;7788ken</sub> | **3** | 26 | <sub>Macau,Zhuhai</sub> |
+| 250 | [刘博](https://github.com/JamelNOB) <sub>&#64;JamelNOB</sub> | **3** | 22 | <sub>Macau</sub> |
+
+</details>
+
+<details>
+<summary><b>Ranks 251–500</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 251 | [EthanChan](https://github.com/EthanChan050430) <sub>&#64;EthanChan050430</sub> | **3** | 20 | <sub>Macao</sub> |
+| 252 | [WangShibo](https://github.com/Bioinformatics-CodingTime) <sub>&#64;Bioinformatics-CodingTime</sub> | **3** | 17 | <sub>Macau</sub> |
+| 253 | [Haoyu Song](https://github.com/Atlas0079) <sub>&#64;Atlas0079</sub> | **3** | 15 | <sub>macau</sub> |
+| 254 | [zhouyi](https://github.com/zhouyium) <sub>&#64;zhouyium</sub> | **3** | 14 | <sub>macau</sub> |
+| 255 | [cancan520](https://github.com/cancan520) <sub>&#64;cancan520</sub> | **3** | 13 | <sub>Macau</sub> |
+| 256 | [Simon CHEN](https://github.com/umsimonchen) <sub>&#64;umsimonchen</sub> | **3** | 12 | <sub>Taipa, Macau</sub> |
+| 257 | [Ketang Chen](https://github.com/muyuruhua) <sub>&#64;muyuruhua</sub> | **3** | 10 | <sub>Weilong Road, Carmo District, M…</sub> |
+| 258 | [Haoyu Niu](https://github.com/niuniuhaoyu) <sub>&#64;niuniuhaoyu</sub> | **3** | 10 | <sub>macau</sub> |
+| 259 | [zqplus](https://github.com/zqplus) <sub>&#64;zqplus</sub> | **3** | 10 | <sub>Macau</sub> |
+| 260 | [Yu Song](https://github.com/mc-sara) <sub>&#64;mc-sara</sub> | **3** | 9 | <sub>Macau</sub> |
+| 261 | [Barkley](https://github.com/jangmt) <sub>&#64;jangmt</sub> | **3** | 8 | <sub>Macao</sub> |
+| 262 | [wizmacau](https://github.com/wizmacau) <sub>&#64;wizmacau</sub> | **3** | 8 | <sub>macau</sub> |
+| 263 | [Xinxin Wang](https://github.com/W-Xinxin) <sub>&#64;W-Xinxin</sub> | **3** | 7 | <sub>Macau</sub> |
+| 264 | [XinkeZhan](https://github.com/zhanxinke) <sub>&#64;zhanxinke</sub> | **3** | 7 | <sub>Macao</sub> |
+| 265 | [LUO YUANG](https://github.com/asidfuah) <sub>&#64;asidfuah</sub> | **3** | 5 | <sub>University of Macau</sub> |
+| 266 | [Jermyn](https://github.com/chinaliangjiaming) <sub>&#64;chinaliangjiaming</sub> | **3** | 5 | <sub>Macau</sub> |
+| 267 | [ComiXF](https://github.com/ComiXF) <sub>&#64;ComiXF</sub> | **3** | 5 | <sub>Macau</sub> |
+| 268 | [JackyChenNn](https://github.com/JackyChenNn) <sub>&#64;JackyChenNn</sub> | **3** | 5 | <sub>Macau</sub> |
+| 269 | [SakuraTear](https://github.com/SakuraTearDuDu) <sub>&#64;SakuraTearDuDu</sub> | **3** | 5 | <sub>Macao</sub> |
+| 270 | [AKA-meows0405](https://github.com/AKA-meows0405) <sub>&#64;AKA-meows0405</sub> | **3** | 4 | <sub>Macao</sub> |
+| 271 | [az050](https://github.com/az050) <sub>&#64;az050</sub> | **3** | 4 | <sub>Macau</sub> |
+| 272 | [Daniel (Bennett) Bai](https://github.com/danielbennett888) <sub>&#64;danielbennett888</sub> | **3** | 4 | <sub>Macau</sub> |
+| 273 | [Xiao Chen](https://github.com/ScottXC) <sub>&#64;ScottXC</sub> | **3** | 4 | <sub>Macao SAR</sub> |
+| 274 | [Aicee](https://github.com/s17179XTY) <sub>&#64;s17179XTY</sub> | **3** | 3 | <sub>Macau</sub> |
+| 275 | [W. Chang](https://github.com/SciImage) <sub>&#64;SciImage</sub> | **3** | 2 | <sub>Macau</sub> |
+| 276 | [Van Lao](https://github.com/vanlaodev) <sub>&#64;vanlaodev</sub> | **3** | 2 | <sub>Macau, Macao</sub> |
+| 277 | [Ziyue (Julius) YU](https://github.com/ziyue-yu) <sub>&#64;ziyue-yu</sub> | **3** | 2 | <sub>Macau</sub> |
+| 278 | [Alan](https://github.com/Alan2100) <sub>&#64;Alan2100</sub> | **3** | 1 | <sub>Macau</sub> |
+| 279 | [Borris](https://github.com/LiMoo420) <sub>&#64;LiMoo420</sub> | **3** | 1 | <sub>Macau</sub> |
+| 280 | [LYU HONGQIANG](https://github.com/lvhongqiang) <sub>&#64;lvhongqiang</sub> | **2** | 28 | <sub>Macao</sub> |
+| 281 | [Vanessa Lam](https://github.com/vanlmlam) <sub>&#64;vanlmlam</sub> | **2** | 26 | <sub>Macao</sub> |
+| 282 | [Yuan Zhen](https://github.com/yuanzhen-lucas) <sub>&#64;yuanzhen-lucas</sub> | **2** | 26 | <sub>Macao</sub> |
+| 283 | [Xavier](https://github.com/ArdenteX) <sub>&#64;ArdenteX</sub> | **2** | 24 | <sub>Macau</sub> |
+| 284 | [Boqi Zhong](https://github.com/BobToy) <sub>&#64;BobToy</sub> | **2** | 23 | <sub>Macau</sub> |
+| 285 | [Aymeric Demange](https://github.com/AymericShini) <sub>&#64;AymericShini</sub> | **2** | 20 | <sub>Macau</sub> |
+| 286 | [Wai Teng Chong](https://github.com/WaiTengChong) <sub>&#64;WaiTengChong</sub> | **2** | 20 | <sub>Macau</sub> |
+| 287 | [YANG SHIYUAN](https://github.com/YangSY0628) <sub>&#64;YangSY0628</sub> | **2** | 18 | <sub>Macau</sub> |
+| 288 | [Harchimedes](https://github.com/cat-on-tree) <sub>&#64;cat-on-tree</sub> | **2** | 14 | <sub>Macau</sub> |
+| 289 | [Billy Lau](https://github.com/billyceline) <sub>&#64;billyceline</sub> | **2** | 12 | <sub>macau</sub> |
+| 290 | [Liang Peng](https://github.com/LiangPeng03) <sub>&#64;LiangPeng03</sub> | **2** | 12 | <sub>macau</sub> |
+| 291 | [Alex](https://github.com/Alex-Leong) <sub>&#64;Alex-Leong</sub> | **2** | 10 | <sub>Macau</sub> |
+| 292 | [miaozhe cai](https://github.com/cmz269) <sub>&#64;cmz269</sub> | **2** | 10 | <sub>Macao</sub> |
+| 293 | [Lily](https://github.com/l973903704-source) <sub>&#64;l973903704-source</sub> | **2** | 9 | <sub>Macao Special Administrative Re…</sub> |
+| 294 | [Dash](https://github.com/DamonXie11) <sub>&#64;DamonXie11</sub> | **2** | 8 | <sub>Macau</sub> |
+| 295 | [Jiachen Zhong](https://github.com/julightzhong10) <sub>&#64;julightzhong10</sub> | **2** | 8 | <sub>Weifang-&gt;Macao-&gt;LA-&gt;Shanghai</sub> |
+| 296 | [LIU MENG](https://github.com/cityu-lm) <sub>&#64;cityu-lm</sub> | **2** | 7 | <sub>Avenida Padre Tomás Pereira Tai…</sub> |
+| 297 | [MayQueen](https://github.com/MayQueen) <sub>&#64;MayQueen</sub> | **2** | 7 | <sub>Macau</sub> |
+| 298 | [zhengliang](https://github.com/zggo) <sub>&#64;zggo</sub> | **2** | 7 | <sub>macau</sub> |
+| 299 | [Leo](https://github.com/YKunlee) <sub>&#64;YKunlee</sub> | **2** | 5 | <sub>Macau</sub> |
+| 300 | [Chi Hou Gao](https://github.com/goABCD) <sub>&#64;goABCD</sub> | **2** | 4 | <sub>Macau</sub> |
+| 301 | [Hongru Han](https://github.com/HanZm521) <sub>&#64;HanZm521</sub> | **2** | 4 | <sub>Taipa, Macau</sub> |
+| 302 | [Mingyang Chen](https://github.com/MingyangChen0211) <sub>&#64;MingyangChen0211</sub> | **2** | 4 | <sub>Taipa, Macau</sub> |
+| 303 | [Oscar Wong](https://github.com/oscar-wg) <sub>&#64;oscar-wg</sub> | **2** | 4 | <sub>Macau</sub> |
+| 304 | [Leo&#95;luliyao](https://github.com/luliyaoLeo) <sub>&#64;luliyaoLeo</sub> | **2** | 3 | <sub>Macao</sub> |
+| 305 | [FAN](https://github.com/Ver3ce) <sub>&#64;Ver3ce</sub> | **2** | 3 | <sub>Macao</sub> |
+| 306 | [HugoLeng](https://github.com/HugoLeng) <sub>&#64;HugoLeng</sub> | **2** | 2 | <sub>Macao</sub> |
+| 307 | [JIONGLIN LI](https://github.com/LI-IIIJL) <sub>&#64;LI-IIIJL</sub> | **2** | 2 | <sub>Macau</sub> |
+| 308 | [Haomei Jia](https://github.com/MEIMEIMEIMEIMEMEDA) <sub>&#64;MEIMEIMEIMEIMEMEDA</sub> | **2** | 2 | <sub>Macau</sub> |
+| 309 | [Guo Meng](https://github.com/MMRita) <sub>&#64;MMRita</sub> | **2** | 2 | <sub>Macao</sub> |
+| 310 | [André Gonçalves](https://github.com/Nips) <sub>&#64;Nips</sub> | **2** | 1 | <sub>Macau</sub> |
+| 311 | [Wenmin Wang](https://github.com/wang-wenmin) <sub>&#64;wang-wenmin</sub> | **2** | 1 | <sub>Macao</sub> |
+| 312 | [wuchiwo](https://github.com/wuchiwo) <sub>&#64;wuchiwo</sub> | **2** | 1 | <sub>Macau</sub> |
+| 313 | [srib](https://github.com/srib1997) <sub>&#64;srib1997</sub> | **1** | 52 | <sub>macau</sub> |
+| 314 | [Init Iris](https://github.com/Ivyhutting) <sub>&#64;Ivyhutting</sub> | **1** | 46 | <sub>Macao</sub> |
+| 315 | [Gao Lu](https://github.com/umgaolu) <sub>&#64;umgaolu</sub> | **1** | 43 | <sub>Macau</sub> |
+| 316 | [skyline9394](https://github.com/skyline9394) <sub>&#64;skyline9394</sub> | **1** | 42 | <sub>macau</sub> |
+| 317 | [Gavin](https://github.com/hyhs-hqj) <sub>&#64;hyhs-hqj</sub> | **1** | 35 | <sub>Macao</sub> |
+| 318 | [Jeffrey Chan](https://github.com/jeffrey2212) <sub>&#64;jeffrey2212</sub> | **1** | 30 | <sub>Macau</sub> |
+| 319 | [Chon Lai](https://github.com/chonchonj23) <sub>&#64;chonchonj23</sub> | **1** | 29 | <sub>Macau</sub> |
+| 320 | [Kenfack Arnaud](https://github.com/linuxciscoarnaud) <sub>&#64;linuxciscoarnaud</sub> | **1** | 26 | <sub>Macau</sub> |
+| 321 | [Bert Bristow](https://github.com/bertbristow) <sub>&#64;bertbristow</sub> | **1** | 24 | <sub>Macau</sub> |
+| 322 | [Panco Cheong](https://github.com/PancoCheong) <sub>&#64;PancoCheong</sub> | **1** | 20 | <sub>Macau</sub> |
+| 323 | [MarkChan](https://github.com/boniromou20) <sub>&#64;boniromou20</sub> | **1** | 18 | <sub>Macao</sub> |
+| 324 | [Zhixuan Qi](https://github.com/jachinhades) <sub>&#64;jachinhades</sub> | **1** | 17 | <sub>Macau</sub> |
+| 325 | [Ka-Hou Chan](https://github.com/chankahou0968) <sub>&#64;chankahou0968</sub> | **1** | 14 | <sub>Macau</sub> |
+| 326 | [LI JUNJUN](https://github.com/XDDJUN) <sub>&#64;XDDJUN</sub> | **1** | 14 | <sub>Macao</sub> |
+| 327 | [ookam147](https://github.com/ookam147) <sub>&#64;ookam147</sub> | **1** | 12 | <sub>Macao</sub> |
+| 328 | [罗大成](https://github.com/DACHENGLUO) <sub>&#64;DACHENGLUO</sub> | **1** | 11 | <sub>Macau</sub> |
+| 329 | [Gary Lai](https://github.com/garyl2203) <sub>&#64;garyl2203</sub> | **1** | 11 | <sub>Macao</sub> |
+| 330 | [Jinying](https://github.com/Kinel-Zhu) <sub>&#64;Kinel-Zhu</sub> | **1** | 11 | <sub>Taipa, Macao</sub> |
+| 331 | [Duo.Wang](https://github.com/wangd3109) <sub>&#64;wangd3109</sub> | **1** | 11 | <sub>Macao</sub> |
+| 332 | [ZHANG CONGQUAN](https://github.com/CongquanZhang) <sub>&#64;CongquanZhang</sub> | **1** | 10 | <sub>Macau,Macao</sub> |
+| 333 | [Erli Lyu](https://github.com/erlilyu) <sub>&#64;erlilyu</sub> | **1** | 10 | <sub>Macao</sub> |
+| 334 | [Chi Hang Long](https://github.com/longchihang) <sub>&#64;longchihang</sub> | **1** | 9 | <sub>Macau S.A.R</sub> |
+| 335 | [pt2go](https://github.com/pt2go) <sub>&#64;pt2go</sub> | **1** | 8 | <sub>Macao</sub> |
+| 336 | [Jing Ning,Xie](https://github.com/tele-boy) <sub>&#64;tele-boy</sub> | **1** | 8 | <sub>Macao</sub> |
+| 337 | [SOU POK MENG](https://github.com/billsou) <sub>&#64;billsou</sub> | **1** | 7 | <sub>macau</sub> |
+| 338 | [Liqun Xu](https://github.com/flyingflying) <sub>&#64;flyingflying</sub> | **1** | 7 | <sub>Macau</sub> |
+| 339 | [HoxerChan](https://github.com/lipsChan) <sub>&#64;lipsChan</sub> | **1** | 7 | <sub>Macau</sub> |
+| 340 | [Cohesion-Macau](https://github.com/cohesionmacau) <sub>&#64;cohesionmacau</sub> | **1** | 6 | <sub>Macau</sub> |
+| 341 | [Songyu Li](https://github.com/Ozakikinji55) <sub>&#64;Ozakikinji55</sub> | **1** | 6 | <sub>Macao</sub> |
+| 342 | [Rimuru](https://github.com/RimuruTempest0417) <sub>&#64;RimuruTempest0417</sub> | **1** | 6 | <sub>Macao</sub> |
+| 343 | [JIA HUAHE](https://github.com/Wilsonkongcheng) <sub>&#64;Wilsonkongcheng</sub> | **1** | 6 | <sub>Macau</sub> |
+| 344 | [CHE CHEOK HEI](https://github.com/ardee222) <sub>&#64;ardee222</sub> | **1** | 5 | <sub>Macao</sub> |
+| 345 | [#3787](https://github.com/StellASIC) <sub>&#64;StellASIC</sub> | **1** | 5 | <sub>Macao</sub> |
+| 346 | [Aodong GUO](https://github.com/1999Diego) <sub>&#64;1999Diego</sub> | **1** | 4 | <sub>Macau</sub> |
+| 347 | [Ma,Yueqi](https://github.com/DonyMaMUST) <sub>&#64;DonyMaMUST</sub> | **1** | 4 | <sub>Macau</sub> |
+| 348 | [LI HANWEI](https://github.com/henry2025lab) <sub>&#64;henry2025lab</sub> | **1** | 4 | <sub>macau</sub> |
+| 349 | [Lin Shaolong](https://github.com/linshaolong11) <sub>&#64;linshaolong11</sub> | **1** | 4 | <sub>Macao</sub> |
+| 350 | [LiXu-cloud](https://github.com/LiXu-cloud) <sub>&#64;LiXu-cloud</sub> | **1** | 4 | <sub>Macao</sub> |
+| 351 | [LeeV](https://github.com/709503900) <sub>&#64;709503900</sub> | **1** | 3 | <sub>Macao</sub> |
+| 352 | [Jian Sun](https://github.com/Barry-Jian) <sub>&#64;Barry-Jian</sub> | **1** | 3 | <sub>Macao</sub> |
+| 353 | [CC He](https://github.com/HeCC928) <sub>&#64;HeCC928</sub> | **1** | 3 | <sub>Macau</sub> |
+| 354 | [Jianlin Lin](https://github.com/jianlinlin) <sub>&#64;jianlinlin</sub> | **1** | 3 | <sub>Macao</sub> |
+| 355 | [Yanis](https://github.com/LeiJunyan) <sub>&#64;LeiJunyan</sub> | **1** | 3 | <sub>Macau</sub> |
+| 356 | [XIONG CHENGPENG](https://github.com/xxxcp) <sub>&#64;xxxcp</sub> | **1** | 3 | <sub>Macao</sub> |
+| 357 | [CS LI](https://github.com/c-s-li) <sub>&#64;c-s-li</sub> | **1** | 2 | <sub>Macau</sub> |
+| 358 | [Chenghou Tang](https://github.com/chenghoutang) <sub>&#64;chenghoutang</sub> | **1** | 2 | <sub>Macau</sub> |
+| 359 | [Li Boxi](https://github.com/LiPtSn) <sub>&#64;LiPtSn</sub> | **1** | 2 | <sub>macao</sub> |
+| 360 | [MAN](https://github.com/M4NCRYPT97) <sub>&#64;M4NCRYPT97</sub> | **1** | 2 | <sub>Macao</sub> |
+| 361 | [Samiomacau](https://github.com/macausamio2022) <sub>&#64;macausamio2022</sub> | **1** | 2 | <sub>Macao</sub> |
+| 362 | [RupertZJC](https://github.com/RupertZJC) <sub>&#64;RupertZJC</sub> | **1** | 2 | <sub>Macau</sub> |
+| 363 | [ZJUStevenU](https://github.com/ZJUStevenU) <sub>&#64;ZJUStevenU</sub> | **1** | 2 | <sub>Macao</sub> |
+| 364 | [Wang Haishan](https://github.com/2025dba-code) <sub>&#64;2025dba-code</sub> | **1** | 1 | <sub>Macau</sub> |
+| 365 | [Bread](https://github.com/Breadsss1) <sub>&#64;Breadsss1</sub> | **1** | 1 | <sub>Macao SAR</sub> |
+| 366 | [cartercheong](https://github.com/cartercheong) <sub>&#64;cartercheong</sub> | **1** | 1 | <sub>MACAU</sub> |
+| 367 | [唐朝](https://github.com/Colina-da-Guia) <sub>&#64;Colina-da-Guia</sub> | **1** | 1 | <sub>MACAU</sub> |
+| 368 | [Rex Chio](https://github.com/Createch-Rex) <sub>&#64;Createch-Rex</sub> | **1** | 1 | <sub>Macao</sub> |
+| 369 | [Feng Hongan](https://github.com/huaan853) <sub>&#64;huaan853</sub> | **1** | 1 | <sub>macao</sub> |
+| 370 | [Alan Leong](https://github.com/lenofire586543) <sub>&#64;lenofire586543</sub> | **1** | 1 | <sub>Macau</sub> |
+| 371 | [孤獨的狸](https://github.com/lonelinessali) <sub>&#64;lonelinessali</sub> | **1** | 1 | <sub>Centro, Macau</sub> |
+| 372 | [MPU&#95;BigDataResearchGroup](https://github.com/BigDataResearchGroup) <sub>&#64;BigDataResearchGroup</sub> | **1** | 0 | <sub>Macao</sub> |
+| 373 | [Minrui Chen](https://github.com/Chiptune-Crypto) <sub>&#64;Chiptune-Crypto</sub> | **1** | 0 | <sub>Macao</sub> |
+| 374 | [James Si Tou](https://github.com/jamessitou) <sub>&#64;jamessitou</sub> | **1** | 0 | <sub>Macao</sub> |
+| 375 | [MarcZhuY&#95;Y](https://github.com/MarcZhuYY) <sub>&#64;MarcZhuYY</sub> | **1** | 0 | <sub>Macau</sub> |
+| 376 | [Global&#95;Express](https://github.com/zingfengx) <sub>&#64;zingfengx</sub> | **1** | 0 | <sub>Macao</sub> |
+| 377 | [WE DO NOT SOW](https://github.com/HaoDot) <sub>&#64;HaoDot</sub> | **0** | 39 | <sub>Macau</sub> |
+| 378 | [Savanna Wang](https://github.com/sunmica) <sub>&#64;sunmica</sub> | **0** | 38 | <sub>Macao</sub> |
+| 379 | [James Guo](https://github.com/bumpgat) <sub>&#64;bumpgat</sub> | **0** | 31 | <sub>Macau</sub> |
+| 380 | [Johnsing](https://github.com/johnsingho) <sub>&#64;johnsingho</sub> | **0** | 29 | <sub>macau</sub> |
+| 381 | [Luther Bu](https://github.com/lutherbu) <sub>&#64;lutherbu</sub> | **0** | 22 | <sub>Macau</sub> |
+| 382 | [Alexa Mirabelle](https://github.com/AlexaMDGM) <sub>&#64;AlexaMDGM</sub> | **0** | 18 | <sub>Macau</sub> |
+| 383 | [GUOLIN WANG](https://github.com/miaoyinnu) <sub>&#64;miaoyinnu</sub> | **0** | 18 | <sub>Macau</sub> |
+| 384 | [gagabba](https://github.com/gagabba) <sub>&#64;gagabba</sub> | **0** | 17 | <sub>Macao</sub> |
+| 385 | [Ricardo Brito](https://github.com/RickBoss) <sub>&#64;RickBoss</sub> | **0** | 16 | <sub>University of Macau</sub> |
+| 386 | [Joachim WANG](https://github.com/JoachimWANG0726) <sub>&#64;JoachimWANG0726</sub> | **0** | 14 | <sub>Zhuhai &amp; Macao</sub> |
+| 387 | [BaoBao0406](https://github.com/BaoBao0406) <sub>&#64;BaoBao0406</sub> | **0** | 13 | <sub>Macau</sub> |
+| 388 | [Haozhuo Zhang, Hugo](https://github.com/Adasiii) <sub>&#64;Adasiii</sub> | **0** | 12 | <sub>Macao</sub> |
+| 389 | [Dr. Anik](https://github.com/PalinMemoi) <sub>&#64;PalinMemoi</sub> | **0** | 12 | <sub>Macao</sub> |
+| 390 | [SauronWu](https://github.com/Sauronwu) <sub>&#64;Sauronwu</sub> | **0** | 10 | <sub>macao</sub> |
+| 391 | [Oscar Lei](https://github.com/oscar881018) <sub>&#64;oscar881018</sub> | **0** | 8 | <sub>Macao</sub> |
+| 392 | [Peteraz](https://github.com/Peteraz) <sub>&#64;Peteraz</sub> | **0** | 8 | <sub>Macao</sub> |
+| 393 | [CHULOKYEE](https://github.com/CHULOKYEE) <sub>&#64;CHULOKYEE</sub> | **0** | 7 | <sub>Macau</sub> |
+| 394 | [Roy Chan](https://github.com/seth-macau) <sub>&#64;seth-macau</sub> | **0** | 7 | <sub>Macau</sub> |
+| 395 | [XUEWEN HE](https://github.com/2668720031) <sub>&#64;2668720031</sub> | **0** | 6 | <sub>Avenida da Universidade, Taipa,…</sub> |
+| 396 | [Yunchu Yang](https://github.com/RockYangYYC) <sub>&#64;RockYangYYC</sub> | **0** | 6 | <sub>Macao</sub> |
+| 397 | [Zhao Yi](https://github.com/ZhaoYi-822) <sub>&#64;ZhaoYi-822</sub> | **0** | 6 | <sub>Macao</sub> |
+| 398 | [Andreas](https://github.com/Andi0902) <sub>&#64;Andi0902</sub> | **0** | 5 | <sub>Macau</sub> |
+| 399 | [Chengsy](https://github.com/Chengsy-design) <sub>&#64;Chengsy-design</sub> | **0** | 5 | <sub>Macau</sub> |
+| 400 | [Cora Yang](https://github.com/Cora0923) <sub>&#64;Cora0923</sub> | **0** | 5 | <sub>Macao</sub> |
+| 401 | [Dante De La Cruz](https://github.com/dantecruz) <sub>&#64;dantecruz</sub> | **0** | 5 | <sub>Macao SAR</sub> |
+| 402 | [WANG](https://github.com/HZZ2Z) <sub>&#64;HZZ2Z</sub> | **0** | 5 | <sub>University of Macau</sub> |
+| 403 | [Yan Licheng](https://github.com/Li-ChengYan) <sub>&#64;Li-ChengYan</sub> | **0** | 5 | <sub>University of Macau Avenida da…</sub> |
+| 404 | [DESIGN MIIU LIMITADA](https://github.com/miiumiiudesign-cool) <sub>&#64;miiumiiudesign-cool</sub> | **0** | 5 | <sub>Macau</sub> |
+| 405 | [天才般的爱抖露撒嘛](https://github.com/NagasakiSakiko) <sub>&#64;NagasakiSakiko</sub> | **0** | 5 | <sub>MACAO</sub> |
+| 406 | [Penn](https://github.com/shupengyu) <sub>&#64;shupengyu</sub> | **0** | 5 | <sub>Macau</sub> |
+| 407 | [Shiqi Luo](https://github.com/782642358) <sub>&#64;782642358</sub> | **0** | 4 | <sub>Macau</sub> |
+| 408 | [QINWeihan2026](https://github.com/a646572837) <sub>&#64;a646572837</sub> | **0** | 4 | <sub>Macau</sub> |
+| 409 | [JIAYIN DENG](https://github.com/AmelieDeng) <sub>&#64;AmelieDeng</sub> | **0** | 4 | <sub>Macau</sub> |
+| 410 | [Asvictor](https://github.com/Asvictor) <sub>&#64;Asvictor</sub> | **0** | 4 | <sub>Macau</sub> |
+| 411 | [Bill](https://github.com/billsikalong) <sub>&#64;billsikalong</sub> | **0** | 4 | <sub>Macau</sub> |
+| 412 | [Terrychenyi](https://github.com/ccz2007) <sub>&#64;ccz2007</sub> | **0** | 4 | <sub>Macau</sub> |
+| 413 | [LI JIAYI](https://github.com/CoalSeensei) <sub>&#64;CoalSeensei</sub> | **0** | 4 | <sub>Macau</sub> |
+| 414 | [HenryWEi](https://github.com/lh3536) <sub>&#64;lh3536</sub> | **0** | 4 | <sub>MACAU SAR</sub> |
+| 415 | [WANG YUMENG](https://github.com/MC636011) <sub>&#64;MC636011</sub> | **0** | 4 | <sub>Macao</sub> |
+| 416 | [Zhou Bowen](https://github.com/MrBoen) <sub>&#64;MrBoen</sub> | **0** | 4 | <sub>Macao</sub> |
+| 417 | [卢庆宇](https://github.com/poweryourcreativity) <sub>&#64;poweryourcreativity</sub> | **0** | 4 | <sub>Macao</sub> |
+| 418 | [QingyeHuang](https://github.com/0113121050) <sub>&#64;0113121050</sub> | **0** | 3 | <sub>Macau</sub> |
+| 419 | [Agent Tool Intelligence](https://github.com/agent-tool-intel) <sub>&#64;agent-tool-intel</sub> | **0** | 3 | <sub>Macau</sub> |
+| 420 | [Andrew Ho](https://github.com/ahomli) <sub>&#64;ahomli</sub> | **0** | 3 | <sub>Macau</sub> |
+| 421 | [Can Xie](https://github.com/alexxiecan) <sub>&#64;alexxiecan</sub> | **0** | 3 | <sub>Macao</sub> |
+| 422 | [Shu Xianyu](https://github.com/BI8FYD) <sub>&#64;BI8FYD</sub> | **0** | 3 | <sub>Macau</sub> |
+| 423 | [萝卜糕](https://github.com/carrrooottt) <sub>&#64;carrrooottt</sub> | **0** | 3 | <sub>Macao</sub> |
+| 424 | [Yuki](https://github.com/CATOOILG) <sub>&#64;CATOOILG</sub> | **0** | 3 | <sub>Macao</sub> |
+| 425 | [play](https://github.com/cccccc001) <sub>&#64;cccccc001</sub> | **0** | 3 | <sub>Macao</sub> |
+| 426 | [Chen Chonghao](https://github.com/chchan18) <sub>&#64;chchan18</sub> | **0** | 3 | <sub>Macau</sub> |
+| 427 | [Ding Jin](https://github.com/DingJin01) <sub>&#64;DingJin01</sub> | **0** | 3 | <sub>Macau</sub> |
+| 428 | [Integrative.it](https://github.com/Integrative) <sub>&#64;Integrative</sub> | **0** | 3 | <sub>Macau</sub> |
+| 429 | [KevinCC1201](https://github.com/KevinCC1201) <sub>&#64;KevinCC1201</sub> | **0** | 3 | <sub>Macao</sub> |
+| 430 | [Zhou Mingwei](https://github.com/NicholasIrving) <sub>&#64;NicholasIrving</sub> | **0** | 3 | <sub>Macao</sub> |
+| 431 | [vip](https://github.com/VIP-881) <sub>&#64;VIP-881</sub> | **0** | 3 | <sub>macao</sub> |
+| 432 | [KAIQING GUAN](https://github.com/1653425334) <sub>&#64;1653425334</sub> | **0** | 2 | <sub>Avenida Padre Tomás Pereira Tai…</sub> |
+| 433 | [azusahanabi](https://github.com/azusahanabi) <sub>&#64;azusahanabi</sub> | **0** | 2 | <sub>Macau</sub> |
+| 434 | [Ben Gong](https://github.com/bengong) <sub>&#64;bengong</sub> | **0** | 2 | <sub>Macau</sub> |
+| 435 | [CHEN HAONAN](https://github.com/chellen021) <sub>&#64;chellen021</sub> | **0** | 2 | <sub>Macau</sub> |
+| 436 | [CHIO CHEK MENG](https://github.com/chioerik) <sub>&#64;chioerik</sub> | **0** | 2 | <sub>Macau</sub> |
+| 437 | [Cyrus](https://github.com/cyrus-dot742) <sub>&#64;cyrus-dot742</sub> | **0** | 2 | <sub>Macao</sub> |
+| 438 | [Hunchin-Jhau](https://github.com/Hunchin-Jhau) <sub>&#64;Hunchin-Jhau</sub> | **0** | 2 | <sub>Macau</sub> |
+| 439 | [JacKieYT](https://github.com/JackieYT) <sub>&#64;JackieYT</sub> | **0** | 2 | <sub>Macau</sub> |
+| 440 | [Keven Sun](https://github.com/kevensunmo) <sub>&#64;kevensunmo</sub> | **0** | 2 | <sub>Macao</sub> |
+| 441 | [檸檬アイスティー](https://github.com/LemonIcedTea87) <sub>&#64;LemonIcedTea87</sub> | **0** | 2 | <sub>Macao</sub> |
+| 442 | [Leo Li](https://github.com/Leolizihao) <sub>&#64;Leolizihao</sub> | **0** | 2 | <sub>Macao</sub> |
+| 443 | [LIANG YIBO](https://github.com/liangalbert) <sub>&#64;liangalbert</sub> | **0** | 2 | <sub>Macao</sub> |
+| 444 | [Makzan (for Demo in Git class)](https://github.com/makzan-demo) <sub>&#64;makzan-demo</sub> | **0** | 2 | <sub>Macao</sub> |
+| 445 | [MCa818b](https://github.com/max78c) <sub>&#64;max78c</sub> | **0** | 2 | <sub>Macao</sub> |
+| 446 | [Lucas Lu](https://github.com/Newfile70) <sub>&#64;Newfile70</sub> | **0** | 2 | <sub>Macao</sub> |
+| 447 | [PiSoft Company Ltd.](https://github.com/pisoftmacao) <sub>&#64;pisoftmacao</sub> | **0** | 2 | <sub>Macao</sub> |
+| 448 | [Taren Friesen](https://github.com/Song985) <sub>&#64;Song985</sub> | **0** | 2 | <sub>17063 ,Bayer Ville ,North Lewis…</sub> |
+| 449 | [Thomas Woo](https://github.com/ThomasWoo) <sub>&#64;ThomasWoo</sub> | **0** | 2 | <sub>Macau</sub> |
+| 450 | [Traderx](https://github.com/traderxinvest) <sub>&#64;traderxinvest</sub> | **0** | 2 | <sub>Macau</sub> |
+| 451 | [Yangcc0819](https://github.com/Yangcc0819) <sub>&#64;Yangcc0819</sub> | **0** | 2 | <sub>Macao</sub> |
+| 452 | [HAN YUNQI](https://github.com/YUNQI1014) <sub>&#64;YUNQI1014</sub> | **0** | 2 | <sub>Macau</sub> |
+| 453 | [ZhengtongChen](https://github.com/ZhengtongChen) <sub>&#64;ZhengtongChen</sub> | **0** | 2 | <sub>Macao</sub> |
+| 454 | [XUE HECHENG](https://github.com/15373050312xhc-arch) <sub>&#64;15373050312xhc-arch</sub> | **0** | 1 | <sub>Macau</sub> |
+| 455 | [eric](https://github.com/a62603670) <sub>&#64;a62603670</sub> | **0** | 1 | <sub>macao</sub> |
+| 456 | [SUN CHEN JACKIE ALAN](https://github.com/AndaFiv) <sub>&#64;AndaFiv</sub> | **0** | 1 | <sub>Macau, Taipa</sub> |
+| 457 | [Apex Elegance](https://github.com/apexelegance) <sub>&#64;apexelegance</sub> | **0** | 1 | <sub>Macau, Avenida Dr. Sun Yat-sen</sub> |
+| 458 | [HUANG XIAOYONG](https://github.com/Astricy) <sub>&#64;Astricy</sub> | **0** | 1 | <sub>Macau</sub> |
+| 459 | [87泥土](https://github.com/blackerdabbe) <sub>&#64;blackerdabbe</sub> | **0** | 1 | <sub>macao</sub> |
+| 460 | [ZHANG YIXIAO](https://github.com/bosskyj86) <sub>&#64;bosskyj86</sub> | **0** | 1 | <sub>Macau</sub> |
+| 461 | [Yao&#95;Tang](https://github.com/ByYaoTang) <sub>&#64;ByYaoTang</sub> | **0** | 1 | <sub>Macau</sub> |
+| 462 | [Sisia Kon](https://github.com/ccKon156) <sub>&#64;ccKon156</sub> | **0** | 1 | <sub>MACAU</sub> |
+| 463 | [charliebnim](https://github.com/charliebnim) <sub>&#64;charliebnim</sub> | **0** | 1 | <sub>Macau SAR</sub> |
+| 464 | [Diablo](https://github.com/Chenxuez) <sub>&#64;Chenxuez</sub> | **0** | 1 | <sub>Macau</sub> |
+| 465 | [Civili](https://github.com/Civilizzz) <sub>&#64;Civilizzz</sub> | **0** | 1 | <sub>Macau</sub> |
+| 466 | [程钰轩](https://github.com/cyx20050430) <sub>&#64;cyx20050430</sub> | **0** | 1 | <sub>Macao</sub> |
+| 467 | [chika](https://github.com/damon-lao) <sub>&#64;damon-lao</sub> | **0** | 1 | <sub>macao</sub> |
+| 468 | [Xuan Chen](https://github.com/GLASSSKYING) <sub>&#64;GLASSSKYING</sub> | **0** | 1 | <sub>Macao</sub> |
+| 469 | [Hanlt12](https://github.com/Hanlt12) <sub>&#64;Hanlt12</sub> | **0** | 1 | <sub>Macao</sub> |
+| 470 | [HECHANGRUN](https://github.com/Harun357) <sub>&#64;Harun357</sub> | **0** | 1 | <sub>MACAO</sub> |
+| 471 | [Hux Burnell](https://github.com/Hburnburn) <sub>&#64;Hburnburn</sub> | **0** | 1 | <sub>Macau</sub> |
+| 472 | [HuiSiQi](https://github.com/hsq861423) <sub>&#64;hsq861423</sub> | **0** | 1 | <sub>Macao</sub> |
+| 473 | [Ivan Ieong](https://github.com/ivanieong) <sub>&#64;ivanieong</sub> | **0** | 1 | <sub>Macao</sub> |
+| 474 | [Junjie Zhou](https://github.com/JackieJ-95) <sub>&#64;JackieJ-95</sub> | **0** | 1 | <sub>Macau</sub> |
+| 475 | [Jimmy Lio](https://github.com/jimmylio) <sub>&#64;jimmylio</sub> | **0** | 1 | <sub>Macao</sub> |
+| 476 | [Joe Ip](https://github.com/joeip1991411) <sub>&#64;joeip1991411</sub> | **0** | 1 | <sub>Macao</sub> |
+| 477 | [KINETIC](https://github.com/KVXVLX) <sub>&#64;KVXVLX</sub> | **0** | 1 | <sub>Macao</sub> |
+| 478 | [LI HAORUI](https://github.com/Lico124378) <sub>&#64;Lico124378</sub> | **0** | 1 | <sub>Macau</sub> |
+| 479 | [Xeno&#95;Lin](https://github.com/LinBaihao) <sub>&#64;LinBaihao</sub> | **0** | 1 | <sub>Macao, 澳門大學大學展館E1</sub> |
+| 480 | [macaupass-dev](https://github.com/macaupass-dev) <sub>&#64;macaupass-dev</sub> | **0** | 1 | <sub>Macau</sub> |
+| 481 | [Nico1e](https://github.com/Nico1eLi) <sub>&#64;Nico1eLi</sub> | **0** | 1 | <sub>Macao SAR</sub> |
+| 482 | [CHEN NUO](https://github.com/NNuo-start) <sub>&#64;NNuo-start</sub> | **0** | 1 | <sub>MACAO</sub> |
+| 483 | [ZHANG ZHANHANG](https://github.com/Patrick8622) <sub>&#64;Patrick8622</sub> | **0** | 1 | <sub>Macao</sub> |
+| 484 | [renpengzhang488-a11y](https://github.com/renpengzhang488-a11y) <sub>&#64;renpengzhang488-a11y</sub> | **0** | 1 | <sub>Macao</sub> |
+| 485 | [Roselito Abrantes](https://github.com/rosabrantes) <sub>&#64;rosabrantes</sub> | **0** | 1 | <sub>Macao</sub> |
+| 486 | [Seng Wai I](https://github.com/swidebby) <sub>&#64;swidebby</sub> | **0** | 1 | <sub>Macao</sub> |
+| 487 | [WANG TAO](https://github.com/Wanner122333) <sub>&#64;Wanner122333</sub> | **0** | 1 | <sub>MACAU, SAR, P.R.C.</sub> |
+| 488 | [Yicheng Zhou](https://github.com/Yisuc) <sub>&#64;Yisuc</sub> | **0** | 1 | <sub>Macao</sub> |
+| 489 | [彧King](https://github.com/Yu-Kingg) <sub>&#64;Yu-Kingg</sub> | **0** | 1 | <sub>Macau</sub> |
+| 490 | [Zhizhen Zhou](https://github.com/ZHOU-ZHIZHEN) <sub>&#64;ZHOU-ZHIZHEN</sub> | **0** | 1 | <sub>Macau</sub> |
+| 491 | [Zhou Zhong Jie](https://github.com/zhouzhongjie0714-lang) <sub>&#64;zhouzhongjie0714-lang</sub> | **0** | 1 | <sub>Avenida Wai Long, Cotai Reclama…</sub> |
+| 492 | [CAI Z.M.](https://github.com/zmcai2013) <sub>&#64;zmcai2013</sub> | **0** | 1 | <sub>Macao</sub> |
+| 493 | [menglonggao](https://github.com/1120241094-star) <sub>&#64;1120241094-star</sub> | **0** | 0 | <sub>macao</sub> |
+| 494 | [Eric. XU](https://github.com/317050218) <sub>&#64;317050218</sub> | **0** | 0 | <sub>Macao</sub> |
+| 495 | [Ling Shan](https://github.com/88siri) <sub>&#64;88siri</sub> | **0** | 0 | <sub>Macao</sub> |
+| 496 | [Yuan FENG](https://github.com/Asakamizu) <sub>&#64;Asakamizu</sub> | **0** | 0 | <sub>Macao</sub> |
+| 497 | [Banny](https://github.com/Bannyseng) <sub>&#64;Bannyseng</sub> | **0** | 0 | <sub>Macao</sub> |
+| 498 | [Carman](https://github.com/Carmanlao) <sub>&#64;Carmanlao</sub> | **0** | 0 | <sub>Macao</sub> |
+| 499 | [Cuosmo - Simply Web Design and Hosting](https://github.com/cuosmo) <sub>&#64;cuosmo</sub> | **0** | 0 | <sub>Macao</sub> |
+| 500 | [Daniel](https://github.com/Daniel4867) <sub>&#64;Daniel4867</sub> | **0** | 0 | <sub>Macao</sub> |
+
+</details>
+
+<details>
+<summary><b>Ranks 501–538</b></summary>
+
+| # | Developer | Followers | Public repos | Location |
+| --: | :-- | --: | --: | :-- |
+| 501 | [Guiqiang Xu](https://github.com/eizosofree-commits) <sub>&#64;eizosofree-commits</sub> | **0** | 0 | <sub>macao</sub> |
+| 502 | [Chen Minhao](https://github.com/Evan-aka) <sub>&#64;Evan-aka</sub> | **0** | 0 | <sub>Macao</sub> |
+| 503 | [GaR-XR](https://github.com/GaR-XR) <sub>&#64;GaR-XR</sub> | **0** | 0 | <sub>Macao</sub> |
+| 504 | [Jie Gao](https://github.com/gjttxs123) <sub>&#64;gjttxs123</sub> | **0** | 0 | <sub>Macao</sub> |
+| 505 | [Jeffrey Aquino](https://github.com/GolDrag097) <sub>&#64;GolDrag097</sub> | **0** | 0 | <sub>Macao</sub> |
+| 506 | [hec1114](https://github.com/hec1114) <sub>&#64;hec1114</sub> | **0** | 0 | <sub>Macao</sub> |
+| 507 | [hoikamlam](https://github.com/hoikamlam) <sub>&#64;hoikamlam</sub> | **0** | 0 | <sub>Macao</sub> |
+| 508 | [Haze](https://github.com/Hz13-10) <sub>&#64;Hz13-10</sub> | **0** | 0 | <sub>Macao</sub> |
+| 509 | [Jun YU](https://github.com/junyu1969) <sub>&#64;junyu1969</sub> | **0** | 0 | <sub>Macao</sub> |
+| 510 | [kaidontknow03-png](https://github.com/kaidontknow03-png) <sub>&#64;kaidontknow03-png</sub> | **0** | 0 | <sub>Macao</sub> |
+| 511 | [Bill.Wen](https://github.com/kcwmain) <sub>&#64;kcwmain</sub> | **0** | 0 | <sub>MACAO SAR，CHINA</sub> |
+| 512 | [kelvintu16888](https://github.com/kelvintu16888) <sub>&#64;kelvintu16888</sub> | **0** | 0 | <sub>Macao</sub> |
+| 513 | [LABZTECH](https://github.com/Labztech) <sub>&#64;Labztech</sub> | **0** | 0 | <sub>Macao</sub> |
+| 514 | [吴晓玥](https://github.com/lighten333-create) <sub>&#64;lighten333-create</sub> | **0** | 0 | <sub>Macao</sub> |
+| 515 | [CHEN BORAN](https://github.com/linpinqian) <sub>&#64;linpinqian</sub> | **0** | 0 | <sub>Macao</sub> |
+| 516 | [Bron&#95;](https://github.com/louyiwei7-spec) <sub>&#64;louyiwei7-spec</sub> | **0** | 0 | <sub>Macao</sub> |
+| 517 | [Mark Li](https://github.com/lxiamark266-afk) <sub>&#64;lxiamark266-afk</sub> | **0** | 0 | <sub>Macao</sub> |
+| 518 | [LUCAS](https://github.com/MuyangContigo) <sub>&#64;MuyangContigo</sub> | **0** | 0 | <sub>Macao</sub> |
+| 519 | [NathanVong123](https://github.com/NathanVong123) <sub>&#64;NathanVong123</sub> | **0** | 0 | <sub>Macao</sub> |
+| 520 | [Sun](https://github.com/nextivor) <sub>&#64;nextivor</sub> | **0** | 0 | <sub>Macao</sub> |
+| 521 | [WANG SHUTING](https://github.com/oliviaandaivilo) <sub>&#64;oliviaandaivilo</sub> | **0** | 0 | <sub>Macao</sub> |
+| 522 | [Liao](https://github.com/p2421086) <sub>&#64;p2421086</sub> | **0** | 0 | <sub>Macao</sub> |
+| 523 | [Porwanto](https://github.com/Porwanto) <sub>&#64;Porwanto</sub> | **0** | 0 | <sub>Macao</sub> |
+| 524 | [QiyaFang](https://github.com/qiyafang664-debug) <sub>&#64;qiyafang664-debug</sub> | **0** | 0 | <sub>Macao</sub> |
+| 525 | [Ricky Chan](https://github.com/Ricky-Ch4n) <sub>&#64;Ricky-Ch4n</sub> | **0** | 0 | <sub>Macao</sub> |
+| 526 | [tabtabdt](https://github.com/tabtabdt) <sub>&#64;tabtabdt</sub> | **0** | 0 | <sub>Macao</sub> |
+| 527 | [Duan dezhang](https://github.com/Takatsuk11) <sub>&#64;Takatsuk11</sub> | **0** | 0 | <sub>macao</sub> |
+| 528 | [teemakerhk](https://github.com/teemakerhk) <sub>&#64;teemakerhk</sub> | **0** | 0 | <sub>Macao</sub> |
+| 529 | [ZZY](https://github.com/TRLREX) <sub>&#64;TRLREX</sub> | **0** | 0 | <sub>Macao</sub> |
+| 530 | [Robert Tao](https://github.com/tybtch) <sub>&#64;tybtch</sub> | **0** | 0 | <sub>Macao</sub> |
+| 531 | [ValorLabs](https://github.com/ValorLabs) <sub>&#64;ValorLabs</sub> | **0** | 0 | <sub>Macao</sub> |
+| 532 | [Wang Tao](https://github.com/wagntao113) <sub>&#64;wagntao113</sub> | **0** | 0 | <sub>MACAO</sub> |
+| 533 | [武恒昱（wu hengyu）](https://github.com/whywby) <sub>&#64;whywby</sub> | **0** | 0 | <sub>Macao</sub> |
+| 534 | [yin hui](https://github.com/yh421817956) <sub>&#64;yh421817956</sub> | **0** | 0 | <sub>macao</sub> |
+| 535 | [执念天涯](https://github.com/zhiniantianya) <sub>&#64;zhiniantianya</sub> | **0** | 0 | <sub>Macao</sub> |
+| 536 | [zling](https://github.com/zling1994) <sub>&#64;zling1994</sub> | **0** | 0 | <sub>Macao</sub> |
+| 537 | [CANWEN](https://github.com/zsqqg) <sub>&#64;zsqqg</sub> | **0** | 0 | <sub>Macao</sub> |
+| 538 | [Zzz](https://github.com/Zzz-00000) <sub>&#64;Zzz-00000</sub> | **0** | 0 | <sub>Macao</sub> |
+
+</details>
+
+## 📍 By city
+
+<details>
+<summary><b>Top 2 cities</b> — from the location developers write on their profiles</summary>
+
+| City | Developers | | Best ranked |
+| :-- | --: | :-- | :-- |
+| Taipa | 7 | ████████ | #5 <a href="https://github.com/DoongLi">&#64;DoongLi</a> |
+| University of Macau | 7 | ████████ | #73 <a href="https://github.com/Abner199">&#64;Abner199</a> |
+
+<sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
+
+</details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
@@ -3801,7 +1214,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Asia:</b> 🇨🇳 <a href="./china.md">China</a> · 🇭🇰 <a href="./hong-kong.md">Hong Kong</a> · 🇯🇵 <a href="./japan.md">Japan</a> · 🇲🇳 <a href="./mongolia.md">Mongolia</a> · 🇰🇵 <a href="./north-korea.md">North Korea</a> · 🇰🇷 <a href="./south-korea.md">South Korea</a> · 🇹🇼 <a href="./taiwan.md">Taiwan</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./luxembourg.md">← 🇱🇺 Luxembourg</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./madagascar.md">🇲🇬 Madagascar →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

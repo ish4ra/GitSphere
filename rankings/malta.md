@@ -4,39 +4,40 @@
 
 # 🇲🇹 Malta
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/malta.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/malta.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 780</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 114</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/MT.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;169k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MT.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/free-for-dev"><b>ripienaar/free-for-dev</b></a><br><sub>A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev</sub></td>
 <td align="right"><b>145,416</b></td>
 <td align="right">15,791</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/mbj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbj/mutant"><b>mbj/mutant</b></a><br><sub>Mutation testing for Ruby. AI writes your code. AI writes your tests. But who tests the tests?</sub></td>
 <td align="right"><b>2,219</b></td>
 <td align="right">163</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/xiaocong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xiaocong/uiautomator"><b>xiaocong/uiautomator</b></a><br><sub>Python wrapper of Android uiautomator test tool.</sub></td>
 <td align="right"><b>2,096</b></td>
 <td align="right">626</td>
@@ -724,6 +725,39 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>23 languages</b> — led by Python (17 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 17 | ████████ | 5.5k | #3 <a href="https://github.com/xiaocong/uiautomator">xiaocong/uiautomator</a> |
+| JavaScript | 15 | ███████ | 2.5k | #24 <a href="https://github.com/mattcg/socks5-http-client">mattcg/socks5-http-client</a> |
+| Ruby | 10 | ████▊ | 3.4k | #2 <a href="https://github.com/mbj/mutant">mbj/mutant</a> |
+| C++ | 8 | ███▊ | 1.9k | #5 <a href="https://github.com/dalerank/imspinner">dalerank/imspinner</a> |
+| No language detected | 8 | ███▊ | 1.5k | #13 <a href="https://github.com/waynebonc/iDeviceLogAnalyzer-public">waynebonc/iDeviceLogAnalyzer-public</a> |
+| TypeScript | 7 | ███▎ | 1.7k | #11 <a href="https://github.com/crabnebula-dev/devtools">crabnebula-dev/devtools</a> |
+| Shell | 6 | ██▉ | 777 | #25 <a href="https://github.com/CM2Walki/CSGO">CM2Walki/CSGO</a> |
+| C | 5 | ██▍ | 998 | #16 <a href="https://github.com/dottedmag/x2x">dottedmag/x2x</a> |
+| HTML | 3 | █▍ | 146k | #1 <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
+| Rust | 3 | █▍ | 739 | #6 <a href="https://github.com/crabnebula-dev/cargo-packager">crabnebula-dev/cargo-packager</a> |
+| Java | 3 | █▍ | 368 | #48 <a href="https://github.com/xiaocong/android-uiautomator-server">xiaocong/android-uiautomator-server</a> |
+| Haxe | 2 | █ | 484 | #15 <a href="https://github.com/ianharrigan/haxeui">ianharrigan/haxeui</a> |
+| C# | 2 | █ | 456 | #17 <a href="https://github.com/MarkCiliaVincenti/AsyncKeyedLock">MarkCiliaVincenti/AsyncKeyedLock</a> |
+| Go | 2 | █ | 252 | #49 <a href="https://github.com/scalytics/kafSIEM">scalytics/kafSIEM</a> |
+| CSS | 1 | ▌ | 749 | #4 <a href="https://github.com/ripienaar/gdash">ripienaar/gdash</a> |
+| Dockerfile | 1 | ▌ | 286 | #21 <a href="https://github.com/CM2Walki/steamcmd">CM2Walki/steamcmd</a> |
+| Solidity | 1 | ▌ | 217 | #34 <a href="https://github.com/ethernity-cloud/pox-smart-contract">ethernity-cloud/pox-smart-contract</a> |
+| Objective-C | 1 | ▌ | 204 | #37 <a href="https://github.com/zammitjames/JZStackedView">zammitjames/JZStackedView</a> |
+| Haskell | 1 | ▌ | 170 | #47 <a href="https://github.com/mbj/stratosphere">mbj/stratosphere</a> |
+| AutoHotkey | 1 | ▌ | 156 | #51 <a href="https://github.com/Stefan-Z-Camilleri-zz/Windows-Cursor-Hider">Stefan-Z-Camilleri-zz/Windows-Cursor-Hi…</a> |
+| Scala | 1 | ▌ | 146 | #53 <a href="https://github.com/cloudmark/cats-actors">cloudmark/cats-actors</a> |
+| Nix | 1 | ▌ | 130 | #61 <a href="https://github.com/schembriaiden/helium-browser-nix-flake">schembriaiden/helium-browser-nix-flake</a> |
+| HCL | 1 | ▌ | 69 | #99 <a href="https://github.com/dfroberg/cluster">dfroberg/cluster</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +770,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇽🇰 <a href="./kosovo.md">Kosovo</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./mali.md">← 🇲🇱 Mali</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./marshall-islands.md">🇲🇭 Marshall Islands →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

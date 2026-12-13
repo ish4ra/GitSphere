@@ -4,41 +4,42 @@
 
 # 🇰🇳 St. Kitts &amp; Nevis
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/st-kitts-nevis.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/st-kitts-nevis.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 86</sub> | <a href="./developers/st-kitts-nevis.md">👥<br><sub>Developers</sub><br><sub>🟡 58</sub></a> | <a href="./contributors/st-kitts-nevis.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **86** | 10 Dec 2026 | <a href="../data/KN.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KN.json">JSON</a>
 
 > **Not yet re-verified.** 32 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/cake_wallet"><b>cake-tech/cake&#95;wallet</b></a><br><sub>The open source repository for Cake Wallet, a noncustodial multi-currency wallet, and Monero.com, a noncustodial Monero…</sub></td>
 <td align="right"><b>2,076</b></td>
 <td align="right">426</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/bittensor"><b>RaoFoundation/bittensor</b></a> <sub>archived</sub><br><sub>Internet-scale Neural Networks</sub></td>
 <td align="right"><b>1,466</b></td>
 <td align="right">468</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/bench-scripts"><b>haydenjames/bench-scripts</b></a><br><sub>A compilation of Linux server benchmarking scripts.</sub></td>
 <td align="right"><b>1,192</b></td>
 <td align="right">166</td>
@@ -628,6 +629,32 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>16 languages</b> — led by No language detected (31 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 31 | ████████ | 1.2k | #3 <a href="https://github.com/haydenjames/bench-scripts">haydenjames/bench-scripts</a> |
+| Dart | 14 | ███▋ | 2.2k | #1 <a href="https://github.com/cake-tech/cake_wallet">cake-tech/cake&#95;wallet</a> |
+| Shell | 8 | ██▏ | 89 | #8 <a href="https://github.com/haydenjames/mysqlmonitor-script">haydenjames/mysqlmonitor-script</a> |
+| Python | 7 | █▊ | 1.8k | #2 <a href="https://github.com/RaoFoundation/bittensor">RaoFoundation/bittensor</a> |
+| HTML | 5 | █▎ | 19 | #16 <a href="https://github.com/cake-tech/cakewallet-guides">cake-tech/cakewallet-guides</a> |
+| Rust | 3 | ▊ | 440 | #4 <a href="https://github.com/RaoFoundation/subtensor">RaoFoundation/subtensor</a> |
+| Java | 3 | ▊ | 20 | #11 <a href="https://github.com/Thutmose/Pokecube">Thutmose/Pokecube</a> |
+| JavaScript | 3 | ▊ | 4 | #30 <a href="https://github.com/25x-casino/eldorado">25x-casino/eldorado</a> |
+| Swift | 2 | ▌ | 3 | #31 <a href="https://github.com/cake-tech/cw">cake-tech/cw</a> |
+| Jupyter Notebook | 2 | ▌ | 1 | #40 <a href="https://github.com/GabriellaLaPlace/Data-Analyst-Portfolio-ProjectHandWashingDiscoveryFromDataCamp">GabriellaLaPlace/Data-Analyst-Portfolio…</a> |
+| Ruby | 2 | ▌ | 1 | #42 <a href="https://github.com/koepp92260/api">koepp92260/api</a> |
+| Solidity | 2 | ▌ | 0 | #49 <a href="https://github.com/bankcoin-capital/contracts">bankcoin-capital/contracts</a> |
+| C | 1 | ▎ | 29 | #9 <a href="https://github.com/Volkanite/TestSpoof">Volkanite/TestSpoof</a> |
+| Markdown | 1 | ▎ | 7 | #20 <a href="https://github.com/cake-tech/upptime-cakewallet">cake-tech/upptime-cakewallet</a> |
+| CSS | 1 | ▎ | 1 | #43 <a href="https://github.com/SimpledPro/Crypto-StartUp">SimpledPro/Crypto-StartUp</a> |
+| TypeScript | 1 | ▎ | 0 | #81 <a href="https://github.com/SusuChief/susumi-telegram-bot">SusuChief/susumi-telegram-bot</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -641,7 +668,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇰🇾 <a href="./cayman-islands.md">Cayman Islands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./st-helena.md">← 🇸🇭 St. Helena</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./st-lucia.md">🇱🇨 St. Lucia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

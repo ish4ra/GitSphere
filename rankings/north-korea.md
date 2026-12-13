@@ -4,41 +4,42 @@
 
 # 🇰🇵 North Korea
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/north-korea.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/north-korea.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 446</sub></a> | <a href="./contributors/north-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 80</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/KP.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KP.json">JSON</a>
 
 > **Not yet re-verified.** 8 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/EwingYangs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EwingYangs/awesome-open-gpt"><b>EwingYangs/awesome-open-gpt</b></a><br><sub>Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥</sub></td>
 <td align="right"><b>6,075</b></td>
 <td align="right">543</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/AmbitiousJun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmbitiousJun/go-emby2openlist"><b>AmbitiousJun/go-emby2openlist</b></a><br><sub>Go 语言编写的 Emby + OpenList (Alist) 网盘直链反向代理服务，深度适配阿里云盘转码播放，支持 OpenList 本地目录树生成，配置简单，DockerCompose 一键部署</sub></td>
 <td align="right"><b>672</b></td>
 <td align="right">72</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/witnessai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection"><b>witnessai/Awesome-Open-Vocabulary-Object-Detection</b></a><br><sub>A curated list of papers, datasets and resources pertaining to open vocabulary object detection.</sub></td>
 <td align="right"><b>424</b></td>
 <td align="right">24</td>
@@ -726,6 +727,43 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>27 languages</b> — led by Python (22 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 22 | ████████ | 7.2k | #1 <a href="https://github.com/EwingYangs/awesome-open-gpt">EwingYangs/awesome-open-gpt</a> |
+| No language detected | 20 | ███████▎ | 872 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
+| JavaScript | 11 | ████ | 14 | #42 <a href="https://github.com/surreyskahn/obsidian">surreyskahn/obsidian</a> |
+| HTML | 8 | ██▉ | 16 | #27 <a href="https://github.com/brendan-lee/SMT">brendan-lee/SMT</a> |
+| C | 5 | █▉ | 17 | #28 <a href="https://github.com/georgeglaskin/Better-DDos-Archive">georgeglaskin/Better-DDos-Archive</a> |
+| Java | 5 | █▉ | 12 | #29 <a href="https://github.com/kjirawong/OracleDatabaseChangeNotification">kjirawong/OracleDatabaseChangeNotificat…</a> |
+| Go | 3 | █▏ | 820 | #2 <a href="https://github.com/AmbitiousJun/go-emby2openlist">AmbitiousJun/go-emby2openlist</a> |
+| Rust | 3 | █▏ | 130 | #19 <a href="https://github.com/APT37/kumono">APT37/kumono</a> |
+| TypeScript | 3 | █▏ | 81 | #18 <a href="https://github.com/lijiaxing1997/AIPPT">lijiaxing1997/AIPPT</a> |
+| PHP | 2 | ▊ | 158 | #10 <a href="https://github.com/EwingYangs/weixin-order">EwingYangs/weixin-order</a> |
+| Vue | 2 | ▊ | 3 | #54 <a href="https://github.com/k4ali/CheetoNotify">k4ali/CheetoNotify</a> |
+| Objective-C | 1 | ▍ | 318 | #5 <a href="https://github.com/wubianxiaoxian/PureCamera-Demo">wubianxiaoxian/PureCamera-Demo</a> |
+| Kotlin | 1 | ▍ | 226 | #8 <a href="https://github.com/0x4f53/Wristkey">0x4f53/Wristkey</a> |
+| C++ | 1 | ▍ | 94 | #12 <a href="https://github.com/94q/valorant-internal">94q/valorant-internal</a> |
+| ActionScript | 1 | ▍ | 87 | #15 <a href="https://github.com/dofera/dofedex">dofera/dofedex</a> |
+| Dart | 1 | ▍ | 15 | #23 <a href="https://github.com/sunyuchentrx/xiaov2bclient">sunyuchentrx/xiaov2bclient</a> |
+| ShaderLab | 1 | ▍ | 14 | #24 <a href="https://github.com/Duzopy/VRChat-Crasher">Duzopy/VRChat-Crasher</a> |
+| Inno Setup | 1 | ▍ | 10 | #25 <a href="https://github.com/DespairParadise/DCP-BuildScript">DespairParadise/DCP-BuildScript</a> |
+| Perl | 1 | ▍ | 3 | #39 <a href="https://github.com/mche/Mojolicious-Plugin-RoutesAuthDBI">mche/Mojolicious-Plugin-RoutesAuthDBI</a> |
+| CSS | 1 | ▍ | 1 | #59 <a href="https://github.com/Ardougne/Newcord">Ardougne/Newcord</a> |
+| GDScript | 1 | ▍ | 1 | #83 <a href="https://github.com/panchenko-maxim/godot_project_1">panchenko-maxim/godot&#95;project&#95;1</a> |
+| Lua | 1 | ▍ | 1 | #74 <a href="https://github.com/johnxedge/Carbonite-Turtle-wow">johnxedge/Carbonite-Turtle-wow</a> |
+| Makefile | 1 | ▍ | 1 | #84 <a href="https://github.com/Pigatronee/PigaDotfiles">Pigatronee/PigaDotfiles</a> |
+| Nix | 1 | ▍ | 1 | #70 <a href="https://github.com/DillerOFire/aospdevel-nix">DillerOFire/aospdevel-nix</a> |
+| Shell | 1 | ▍ | 1 | #90 <a href="https://github.com/vistamon82/dotfiles-v2">vistamon82/dotfiles-v2</a> |
+| SQF | 1 | ▍ | 1 | #61 <a href="https://github.com/A3LifeFrance/ALF-Framework">A3LifeFrance/ALF-Framework</a> |
+| C# | 1 | ▍ | 0 | #100 <a href="https://github.com/19001678/Snake">19001678/Snake</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -739,7 +777,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Asia:</b> 🇨🇳 <a href="./china.md">China</a> · 🇭🇰 <a href="./hong-kong.md">Hong Kong</a> · 🇯🇵 <a href="./japan.md">Japan</a> · 🇲🇴 <a href="./macao.md">Macao</a> · 🇲🇳 <a href="./mongolia.md">Mongolia</a> · 🇰🇷 <a href="./south-korea.md">South Korea</a> · 🇹🇼 <a href="./taiwan.md">Taiwan</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./norfolk-island.md">← 🇳🇫 Norfolk Island</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./north-macedonia.md">🇲🇰 North Macedonia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,40 @@
 
 # 🇩🇰 Denmark
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/denmark.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/denmark.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 176</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/DK.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;382k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DK.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/ml-agents"><b>Unity-Technologies/ml-agents</b></a><br><sub>The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to s…</sub></td>
 <td align="right"><b>19,946</b></td>
 <td align="right">4,524</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/SubtitleEdit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SubtitleEdit/subtitleedit"><b>SubtitleEdit/subtitleedit</b></a><br><sub>the subtitle editor :)</sub></td>
 <td align="right"><b>15,311</b></td>
 <td align="right">1,433</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/UnityCsReference"><b>Unity-Technologies/UnityCsReference</b></a><br><sub>Unity C# reference source code.</sub></td>
 <td align="right"><b>13,096</b></td>
 <td align="right">2,542</td>
@@ -724,6 +725,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by C# (32 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| C# | 32 | ████████ | 138k | #1 <a href="https://github.com/Unity-Technologies/ml-agents">Unity-Technologies/ml-agents</a> |
+| JavaScript | 14 | ███▌ | 61k | #5 <a href="https://github.com/porsager/postgres">porsager/postgres</a> |
+| Python | 11 | ██▊ | 41k | #8 <a href="https://github.com/larsenwork/monoid">larsenwork/monoid</a> |
+| Go | 6 | █▌ | 24k | #12 <a href="https://github.com/michenriksen/gitrob">michenriksen/gitrob</a> |
+| C++ | 6 | █▌ | 15k | #36 <a href="https://github.com/mortennobel/cpp-cheatsheet">mortennobel/cpp-cheatsheet</a> |
+| TypeScript | 4 | █ | 16k | #15 <a href="https://github.com/thebuilder/react-intersection-observer">thebuilder/react-intersection-observer</a> |
+| Swift | 4 | █ | 12k | #22 <a href="https://github.com/duemunk/Async">duemunk/Async</a> |
+| No language detected | 4 | █ | 12k | #38 <a href="https://github.com/firasdib/Regex101">firasdib/Regex101</a> |
+| C | 3 | ▊ | 8.8k | #23 <a href="https://github.com/jdah/minecraft-weekend">jdah/minecraft-weekend</a> |
+| Haskell | 2 | ▌ | 15k | #4 <a href="https://github.com/hadolint/hadolint">hadolint/hadolint</a> |
+| Java | 2 | ▌ | 4.6k | #59 <a href="https://github.com/SimonVT/android-menudrawer">SimonVT/android-menudrawer</a> |
+| R | 2 | ▌ | 4.6k | #57 <a href="https://github.com/thomasp85/patchwork">thomasp85/patchwork</a> |
+| HTML | 2 | ▌ | 4.1k | #71 <a href="https://github.com/MarcSkovMadsen/awesome-streamlit">MarcSkovMadsen/awesome-streamlit</a> |
+| Shell | 2 | ▌ | 4.1k | #74 <a href="https://github.com/andsens/homeshick">andsens/homeshick</a> |
+| QML | 1 | ▎ | 8.0k | #7 <a href="https://github.com/ilyamiro/serpantinum">ilyamiro/serpantinum</a> |
+| GDScript | 1 | ▎ | 3.7k | #33 <a href="https://github.com/ramokz/phantom-camera">ramokz/phantom-camera</a> |
+| SCSS | 1 | ▎ | 3.6k | #35 <a href="https://github.com/emilbaehr/automatic-app-landing-page">emilbaehr/automatic-app-landing-page</a> |
+| Assembly | 1 | ▎ | 2.1k | #82 <a href="https://github.com/klauspost/reedsolomon">klauspost/reedsolomon</a> |
+| Rust | 1 | ▎ | 1.9k | #88 <a href="https://github.com/PhilipK/BoilR">PhilipK/BoilR</a> |
+| D | 1 | ▎ | 1.9k | #92 <a href="https://github.com/Inochi2D/inochi2d">Inochi2D/inochi2d</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +767,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Northern Europe:</b> 🇦🇽 <a href="./aland-islands.md">Åland Islands</a> · 🇪🇪 <a href="./estonia.md">Estonia</a> · 🇫🇴 <a href="./faroe-islands.md">Faroe Islands</a> · 🇫🇮 <a href="./finland.md">Finland</a> · 🇬🇬 <a href="./guernsey.md">Guernsey</a> · 🇮🇸 <a href="./iceland.md">Iceland</a> · 🇮🇪 <a href="./ireland.md">Ireland</a> · 🇮🇲 <a href="./isle-of-man.md">Isle of Man</a> · 🇯🇪 <a href="./jersey.md">Jersey</a> · 🇱🇻 <a href="./latvia.md">Latvia</a> · 🇱🇹 <a href="./lithuania.md">Lithuania</a> · 🇳🇴 <a href="./norway.md">Norway</a> · 🇸🇯 <a href="./svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> · 🇸🇪 <a href="./sweden.md">Sweden</a> · 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./czechia.md">← 🇨🇿 Czechia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./djibouti.md">🇩🇯 Djibouti →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

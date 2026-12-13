@@ -4,19 +4,20 @@
 
 # 🇨🇫 Central African Republic
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><a href="../central-african-republic.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/central-african-republic.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../central-african-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟡 26</sub></a> | <a href="../developers/central-african-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 33</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 12</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **12** | 06 Dec 2026 | <a href="../../data/contributors/CF.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>12</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;767 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CF.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>11 Dec 2025</b> to <b>11 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/xusenlin"><img src="https://avatars.githubusercontent.com/u/14531906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xusenlin"><b>Selwyn</b></a><br><sub>&#64;xusenlin · 131 followers</sub></td>
 <td align="right"><b>600</b></td>
 <td align="right">562</td>
@@ -33,7 +34,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/yadiOs-a-darel"><img src="https://avatars.githubusercontent.com/u/174064804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yadiOs-a-darel"><b>Alphonso Darel</b></a><br><sub>&#64;yadiOs-a-darel · 3 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">54</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/ExoticTraveler"><img src="https://avatars.githubusercontent.com/u/217196749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ExoticTraveler"><b>Fueling Central African Republic🇨🇫</b></a><br><sub>&#64;ExoticTraveler · 0 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">16</td>
@@ -134,6 +135,39 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Fueling Central African Republic🇨🇫](https://github.com/ExoticTraveler) <sub>&#64;ExoticTraveler</sub> | **15** | #3 |
+| 🥈 | [Alphonso Darel](https://github.com/yadiOs-a-darel) <sub>&#64;yadiOs-a-darel</sub> | **7** | #2 |
+| 🥉 | [Selwyn](https://github.com/xusenlin) <sub>&#64;xusenlin</sub> | **2** | #1 |
+
+</details>
+
+<details>
+<summary><b>Most code reviews</b></summary>
+
+| # | Developer | Reviews | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Fueling Central African Republic🇨🇫](https://github.com/ExoticTraveler) <sub>&#64;ExoticTraveler</sub> | **10** | #3 |
+| 🥈 | [Curtis](https://github.com/curtisgallo44-sketch) <sub>&#64;curtisgallo44-sketch</sub> | **1** | #7 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Selwyn](https://github.com/xusenlin) <sub>&#64;xusenlin</sub> | **4** | #1 |
+| 🥈 | [Fueling Central African Republic🇨🇫](https://github.com/ExoticTraveler) <sub>&#64;ExoticTraveler</sub> | **1** | #3 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -146,7 +180,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇶 <a href="./equatorial-guinea.md">Equatorial Guinea</a> · 🇬🇦 <a href="./gabon.md">Gabon</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a> · 🇸🇹 <a href="./sao-tome-principe.md">São Tomé &amp; Príncipe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./cayman-islands.md">← 🇰🇾 Cayman Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./chad.md">🇹🇩 Chad →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

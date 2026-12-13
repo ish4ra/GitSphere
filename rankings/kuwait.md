@@ -4,39 +4,40 @@
 
 # 🇰🇼 Kuwait
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/kuwait.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/kuwait.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟡 580</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 108</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/KW.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KW.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/obytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obytes/react-native-template-obytes"><b>obytes/react-native-template-obytes</b></a><br><sub>📱 A template for your next React Native project: Expo, PNPM, TypeScript, TailwindCSS, Husky, EAS, GitHub Actions, Env…</sub></td>
 <td align="right"><b>4,393</b></td>
 <td align="right">685</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/telly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telly/TLYShyNavBar"><b>telly/TLYShyNavBar</b></a> <sub>archived</sub><br><sub>Unlike all those arrogant UINavigationBar, this one is shy and humble! Easily create auto-scrolling navigation bars!</sub></td>
 <td align="right"><b>3,684</b></td>
 <td align="right">416</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/AsyncRAT-C-Sharp"><b>NYAN-x-CAT/AsyncRAT-C-Sharp</b></a><br><sub>Open-Source Remote Administration Tool For Windows C# (RAT)</sub></td>
 <td align="right"><b>3,104</b></td>
 <td align="right">864</td>
@@ -724,6 +725,44 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>28 languages</b> — led by C# (26 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| C# | 26 | ████████ | 5.9k | #3 <a href="https://github.com/NYAN-x-CAT/AsyncRAT-C-Sharp">NYAN-x-CAT/AsyncRAT-C-Sharp</a> |
+| Python | 15 | ████▋ | 2.5k | #7 <a href="https://github.com/arabcoders/ytptube">arabcoders/ytptube</a> |
+| TypeScript | 5 | █▌ | 5.2k | #1 <a href="https://github.com/obytes/react-native-template-obytes">obytes/react-native-template-obytes</a> |
+| Java | 5 | █▌ | 1.2k | #8 <a href="https://github.com/telly/MrVector">telly/MrVector</a> |
+| JavaScript | 5 | █▌ | 602 | #22 <a href="https://github.com/iZaL/real-estate-app-ui">iZaL/real-estate-app-ui</a> |
+| Kotlin | 4 | █▎ | 661 | #10 <a href="https://github.com/geniusforapp/fancyDialog">geniusforapp/fancyDialog</a> |
+| Swift | 4 | █▎ | 317 | #31 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
+| No language detected | 4 | █▎ | 219 | #29 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |
+| C++ | 4 | █▎ | 212 | #32 <a href="https://github.com/hassanyousufx/Simple-Server-and-Chat-Program">hassanyousufx/Simple-Server-and-Chat-Pr…</a> |
+| Visual Basic | 3 | ▉ | 1.4k | #6 <a href="https://github.com/NYAN-x-CAT/Lime-RAT">NYAN-x-CAT/Lime-RAT</a> |
+| Objective-C | 2 | ▋ | 3.8k | #2 <a href="https://github.com/telly/TLYShyNavBar">telly/TLYShyNavBar</a> |
+| PHP | 2 | ▋ | 1.7k | #4 <a href="https://github.com/arabcoders/watchstate">arabcoders/watchstate</a> |
+| Elixir | 2 | ▋ | 1.4k | #5 <a href="https://github.com/aesmail/kaffy">aesmail/kaffy</a> |
+| Lua | 2 | ▋ | 238 | #30 <a href="https://github.com/selmux/Alhasawi-ICS-OT-Security-projetcs">selmux/Alhasawi-ICS-OT-Security-projetcs</a> |
+| CSS | 2 | ▋ | 187 | #27 <a href="https://github.com/smokeme/airstrike">smokeme/airstrike</a> |
+| C | 2 | ▋ | 174 | #45 <a href="https://github.com/MaaSTaaR/SSFS">MaaSTaaR/SSFS</a> |
+| Shell | 2 | ▋ | 91 | #50 <a href="https://github.com/kutometa/carnet">kutometa/carnet</a> |
+| Assembly | 1 | ▎ | 258 | #16 <a href="https://github.com/MaaSTaaR/539kernel">MaaSTaaR/539kernel</a> |
+| Ruby | 1 | ▎ | 169 | #28 <a href="https://github.com/Dreamersoul/administrate-field-active_storage">Dreamersoul/administrate-field-active&#95;s…</a> |
+| VBScript | 1 | ▎ | 118 | #37 <a href="https://github.com/NYAN-x-CAT/Bypass-Windows-Defender-VBS">NYAN-x-CAT/Bypass-Windows-Defender-VBS</a> |
+| Rust | 1 | ▎ | 83 | #48 <a href="https://github.com/moalhaddar/docx-to-pdf">moalhaddar/docx-to-pdf</a> |
+| PowerShell | 1 | ▎ | 64 | #55 <a href="https://github.com/NYAN-x-CAT/MalwareShell">NYAN-x-CAT/MalwareShell</a> |
+| Dart | 1 | ▎ | 61 | #56 <a href="https://github.com/vaygeth89/reactive_flutter_todo_database_app">vaygeth89/reactive&#95;flutter&#95;todo&#95;databas…</a> |
+| AutoIt | 1 | ▎ | 33 | #73 <a href="https://github.com/NYAN-x-CAT/AutoIt-PowerShell-Loader">NYAN-x-CAT/AutoIt-PowerShell-Loader</a> |
+| Batchfile | 1 | ▎ | 21 | #83 <a href="https://github.com/Im-Usif/CSGO-Ping-Tester">Im-Usif/CSGO-Ping-Tester</a> |
+| Roff | 1 | ▎ | 21 | #82 <a href="https://github.com/aabouissa/blog-django-ar">aabouissa/blog-django-ar</a> |
+| HCL | 1 | ▎ | 13 | #98 <a href="https://github.com/obytes/terraform-aws-ecs-superset">obytes/terraform-aws-ecs-superset</a> |
+| HTML | 1 | ▎ | 13 | #97 <a href="https://github.com/drhema/digital-marketing-agency-nextjs">drhema/digital-marketing-agency-nextjs</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +775,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Asia:</b> 🇦🇲 <a href="./armenia.md">Armenia</a> · 🇦🇿 <a href="./azerbaijan.md">Azerbaijan</a> · 🇧🇭 <a href="./bahrain.md">Bahrain</a> · 🇨🇾 <a href="./cyprus.md">Cyprus</a> · 🇬🇪 <a href="./georgia.md">Georgia</a> · 🇮🇶 <a href="./iraq.md">Iraq</a> · 🇮🇱 <a href="./israel.md">Israel</a> · 🇯🇴 <a href="./jordan.md">Jordan</a> · 🇱🇧 <a href="./lebanon.md">Lebanon</a> · 🇴🇲 <a href="./oman.md">Oman</a> · 🇵🇸 <a href="./palestine.md">Palestine</a> · 🇶🇦 <a href="./qatar.md">Qatar</a> · 🇸🇦 <a href="./saudi-arabia.md">Saudi Arabia</a> · 🇸🇾 <a href="./syria.md">Syria</a> · 🇹🇷 <a href="./turkiye.md">Türkiye</a> · 🇦🇪 <a href="./united-arab-emirates.md">United Arab Emirates</a> · 🇾🇪 <a href="./yemen.md">Yemen</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./kosovo.md">← 🇽🇰 Kosovo</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/asia.md">🌏 Asia</a> &nbsp;·&nbsp; <a href="./kyrgyzstan.md">🇰🇬 Kyrgyzstan →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

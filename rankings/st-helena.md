@@ -4,41 +4,42 @@
 
 # 🇸🇭 St. Helena
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/st-helena.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/st-helena.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 15</sub> | <a href="./developers/st-helena.md">👥<br><sub>Developers</sub><br><sub>🟢 37</sub></a> | <a href="./contributors/st-helena.md">🔥<br><sub>Contributors</sub><br><sub>🟡 13</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **15** | 13 Dec 2026 | <a href="../data/SH.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;40 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SH.json">JSON</a>
 
 > **Not yet re-verified.** 10 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Gabegi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gabegi/entity-framework-core-repository-pattern-rest-api"><b>Gabegi/entity-framework-core-repository-pattern-rest-api</b></a></td>
 <td align="right"><b>34</b></td>
 <td align="right">14</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/declued.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/declued/upl"><b>declued/upl</b></a><br><sub>This is the &quot;Unnamed Programming Language&quot;, a simple functional language and accompanying tools, created for us to teac…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/openprojectlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openprojectlabs/Feasitly-Open-Project-Recipe-App"><b>openprojectlabs/Feasitly-Open-Project-Recipe-App</b></a><br><sub>Cleaned and organized with GitUpload</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -131,6 +132,20 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>4 languages</b> — led by No language detected (12 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 12 | ████████ | 1 | #4 <a href="https://github.com/Deeannpva7/discord_bot">Deeannpva7/discord&#95;bot</a> |
+| C# | 1 | ▋ | 34 | #1 <a href="https://github.com/Gabegi/entity-framework-core-repository-pattern-rest-api">Gabegi/entity-framework-core-repository…</a> |
+| C++ | 1 | ▋ | 3 | #2 <a href="https://github.com/declued/upl">declued/upl</a> |
+| HTML | 1 | ▋ | 2 | #3 <a href="https://github.com/openprojectlabs/Feasitly-Open-Project-Recipe-App">openprojectlabs/Feasitly-Open-Project-R…</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -144,7 +159,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Western Africa:</b> 🇧🇯 <a href="./benin.md">Benin</a> · 🇧🇫 <a href="./burkina-faso.md">Burkina Faso</a> · 🇨🇻 <a href="./cape-verde.md">Cape Verde</a> · 🇨🇮 <a href="./cote-d-ivoire.md">Côte d&#39;Ivoire</a> · 🇬🇲 <a href="./gambia.md">Gambia</a> · 🇬🇭 <a href="./ghana.md">Ghana</a> · 🇬🇳 <a href="./guinea.md">Guinea</a> · 🇬🇼 <a href="./guinea-bissau.md">Guinea-Bissau</a> · 🇱🇷 <a href="./liberia.md">Liberia</a> · 🇲🇱 <a href="./mali.md">Mali</a> · 🇲🇷 <a href="./mauritania.md">Mauritania</a> · 🇳🇪 <a href="./niger.md">Niger</a> · 🇳🇬 <a href="./nigeria.md">Nigeria</a> · 🇸🇳 <a href="./senegal.md">Senegal</a> · 🇸🇱 <a href="./sierra-leone.md">Sierra Leone</a> · 🇹🇬 <a href="./togo.md">Togo</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./st-barthelemy.md">← 🇧🇱 St. Barthélemy</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./st-kitts-nevis.md">🇰🇳 St. Kitts &amp; Nevis →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

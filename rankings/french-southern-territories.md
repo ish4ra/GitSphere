@@ -4,41 +4,42 @@
 
 # 🇹🇫 French Southern Territories
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/french-southern-territories.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/french-southern-territories.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 9</sub> | <a href="./developers/french-southern-territories.md">👥<br><sub>Developers</sub><br><sub>🟡 16</sub></a> | <a href="./contributors/french-southern-territories.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **9** | 13 Dec 2026 | <a href="../data/TF.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>9</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TF.json">JSON</a>
 
 > **Not yet re-verified.** 6 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/litmus-ritten.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/litmus-ritten/slurpy"><b>litmus-ritten/slurpy</b></a><br><sub>An unofficial Python API for the Tlon app on Urbit</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/chewkekofmeister.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chewkekofmeister/chewkekofmeister"><b>chewkekofmeister/chewkekofmeister</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/digglator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digglator/test"><b>digglator/test</b></a><br><sub>test</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -89,6 +90,21 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>5 languages</b> — led by No language detected (4 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 4 | ████████ | 0 | #2 <a href="https://github.com/chewkekofmeister/chewkekofmeister">chewkekofmeister/chewkekofmeister</a> |
+| Python | 2 | ████ | 2 | #1 <a href="https://github.com/litmus-ritten/slurpy">litmus-ritten/slurpy</a> |
+| C# | 1 | ██ | 0 | #4 <a href="https://github.com/JiKanium/TestGD1A">JiKanium/TestGD1A</a> |
+| C++ | 1 | ██ | 0 | #5 <a href="https://github.com/Le-Nedelec/Les-Threads">Le-Nedelec/Les-Threads</a> |
+| TypeScript | 1 | ██ | 0 | #9 <a href="https://github.com/Zzl-0/oj-Study-frontend">Zzl-0/oj-Study-frontend</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -102,7 +118,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Antarctica and sub-Antarctic islands:</b> 🇦🇶 <a href="./antarctica.md">Antarctica</a> · 🇧🇻 <a href="./bouvet-island.md">Bouvet Island</a> · 🇭🇲 <a href="./heard-mcdonald-islands.md">Heard &amp; McDonald Islands</a> · 🇬🇸 <a href="./south-georgia-south-sandwich-islands.md">South Georgia &amp; South Sandwich Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./french-polynesia.md">← 🇵🇫 French Polynesia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/antarctica.md">🧊 Antarctica</a> &nbsp;·&nbsp; <a href="./gabon.md">🇬🇦 Gabon →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

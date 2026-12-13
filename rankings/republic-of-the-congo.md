@@ -4,41 +4,42 @@
 
 # 🇨🇬 Republic of the Congo
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/republic-of-the-congo.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/republic-of-the-congo.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 60</sub> | <a href="./developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 360</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 119</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **60** | 11 Dec 2026 | <a href="../data/CG.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>60</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;590 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CG.json">JSON</a>
 
 > **Not yet re-verified.** 20 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG"><b>chronoss09/GoldHen-Cheats-PKG</b></a><br><sub>Your cheats kingdom to use with the GoldHen Hen on PS4 Jailbreak !!!</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/sufeidechabei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3"><b>sufeidechabei/gluon-mobilenet-yolov3</b></a><br><sub>Gluon-Mobilenet-yolov3</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">33</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/yahoo-oauth"><b>josuebrunel/yahoo-oauth</b></a><br><sub>Yahoo OAuth Library</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">23</td>
@@ -446,6 +447,33 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>17 languages</b> — led by No language detected (13 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 13 | ████████ | 229 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
+| HTML | 8 | ████▉ | 7 | #15 <a href="https://github.com/JBixx/finance-perso-website">JBixx/finance-perso-website</a> |
+| TypeScript | 7 | ████▎ | 10 | #11 <a href="https://github.com/glody007/agentic-memory-from-scratch">glody007/agentic-memory-from-scratch</a> |
+| JavaScript | 6 | ███▊ | 13 | #8 <a href="https://github.com/Styven-Emmanuel-Dev/Base-WhatsAppBot">Styven-Emmanuel-Dev/Base-WhatsAppBot</a> |
+| Python | 5 | ███▏ | 227 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
+| Java | 4 | ██▌ | 1 | #25 <a href="https://github.com/Akilimali003/Jeu-studies-adventure">Akilimali003/Jeu-studies-adventure</a> |
+| PHP | 3 | █▉ | 7 | #10 <a href="https://github.com/bim-g/wepesi-router">bim-g/wepesi-router</a> |
+| C# | 2 | █▎ | 14 | #9 <a href="https://github.com/DanKyungu/OverSheet">DanKyungu/OverSheet</a> |
+| Dart | 2 | █▎ | 6 | #13 <a href="https://github.com/BenCodeurr/login_buttons">BenCodeurr/login&#95;buttons</a> |
+| CSS | 2 | █▎ | 3 | #22 <a href="https://github.com/seleshabani/html_Templates">seleshabani/html&#95;Templates</a> |
+| Kotlin | 2 | █▎ | 3 | #16 <a href="https://github.com/michelo243/fgm_communicator">michelo243/fgm&#95;communicator</a> |
+| Go | 1 | ▋ | 66 | #4 <a href="https://github.com/josuebrunel/ezauth">josuebrunel/ezauth</a> |
+| Blade | 1 | ▋ | 1 | #32 <a href="https://github.com/makdev95/naschool_test">makdev95/naschool&#95;test</a> |
+| C | 1 | ▋ | 1 | #28 <a href="https://github.com/declaudefrancois/binary_trees_">declaudefrancois/binary&#95;trees&#95;</a> |
+| C++ | 1 | ▋ | 1 | #36 <a href="https://github.com/petenet001/flutter_app_center">petenet001/flutter&#95;app&#95;center</a> |
+| SCSS | 1 | ▋ | 1 | #24 <a href="https://github.com/ADHULE/react_cv">ADHULE/react&#95;cv</a> |
+| Hack | 1 | ▋ | 0 | #41 <a href="https://github.com/Caleb-LEBON/Caleb-LEBON.github.io">Caleb-LEBON/Caleb-LEBON.github.io</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -459,7 +487,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇨🇫 <a href="./central-african-republic.md">Central African Republic</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇨🇩 <a href="./dr-congo.md">DR Congo</a> · 🇬🇶 <a href="./equatorial-guinea.md">Equatorial Guinea</a> · 🇬🇦 <a href="./gabon.md">Gabon</a> · 🇸🇹 <a href="./sao-tome-principe.md">São Tomé &amp; Príncipe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./qatar.md">← 🇶🇦 Qatar</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./reunion.md">🇷🇪 Réunion →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

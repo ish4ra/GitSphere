@@ -4,39 +4,40 @@
 
 # 🇧🇷 Brazil
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/brazil.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/brazil.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/brazil.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 174</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/BR.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.2M &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BR.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/avelino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avelino/awesome-go"><b>avelino/awesome-go</b></a><br><sub>A curated list of awesome Go frameworks, libraries and software</sub></td>
 <td align="right"><b>199,254</b></td>
 <td align="right">13,894</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/vsouza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vsouza/awesome-ios"><b>vsouza/awesome-ios</b></a><br><sub>A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects</sub></td>
 <td align="right"><b>54,285</b></td>
 <td align="right">7,032</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/lfnovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lfnovo/open-notebook"><b>lfnovo/open-notebook</b></a><br><sub>An Open Source implementation of Notebook LM with more flexibility and features</sub></td>
 <td align="right"><b>42,806</b></td>
 <td align="right">4,922</td>
@@ -724,6 +725,40 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>24 languages</b> — led by No language detected (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 23 | ████████ | 200k | #8 <a href="https://github.com/tayllan/awesome-algorithms">tayllan/awesome-algorithms</a> |
+| TypeScript | 13 | ████▌ | 173k | #3 <a href="https://github.com/lfnovo/open-notebook">lfnovo/open-notebook</a> |
+| Python | 12 | ████▏ | 178k | #4 <a href="https://github.com/virgiliojr94/book-to-skill">virgiliojr94/book-to-skill</a> |
+| HTML | 7 | ██▍ | 64k | #18 <a href="https://github.com/gustavoguanabara/html-css">gustavoguanabara/html-css</a> |
+| JavaScript | 6 | ██▏ | 29k | #45 <a href="https://github.com/clappr/clappr">clappr/clappr</a> |
+| Go | 5 | █▊ | 242k | #1 <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
+| C | 5 | █▊ | 48k | #12 <a href="https://github.com/brunodev85/winlator">brunodev85/winlator</a> |
+| Swift | 4 | █▍ | 76k | #2 <a href="https://github.com/vsouza/awesome-ios">vsouza/awesome-ios</a> |
+| Rust | 3 | █ | 50k | #16 <a href="https://github.com/denisidoro/navi">denisidoro/navi</a> |
+| PHP | 3 | █ | 15k | #58 <a href="https://github.com/Respect/Validation">Respect/Validation</a> |
+| C# | 2 | ▊ | 35k | #6 <a href="https://github.com/NickeManarin/ScreenToGif">NickeManarin/ScreenToGif</a> |
+| Markdown | 2 | ▊ | 32k | #15 <a href="https://github.com/ellisonleao/magictools">ellisonleao/magictools</a> |
+| Shell | 2 | ▊ | 18k | #37 <a href="https://github.com/iuricode/padroes-de-commits">iuricode/padroes-de-commits</a> |
+| CSS | 2 | ▊ | 10.0k | #73 <a href="https://github.com/kazzkiq/balloon.css">kazzkiq/balloon.css</a> |
+| C++ | 2 | ▊ | 7.6k | #90 <a href="https://github.com/ran-j/PS2Recomp">ran-j/PS2Recomp</a> |
+| Jupyter Notebook | 1 | ▍ | 16k | #20 <a href="https://github.com/leandromoreira/digital_video_introduction">leandromoreira/digital&#95;video&#95;introducti…</a> |
+| Dart | 1 | ▍ | 11k | #30 <a href="https://github.com/jonataslaw/getx">jonataslaw/getx</a> |
+| SVG | 1 | ▍ | 6.9k | #49 <a href="https://github.com/gilbarbara/logos">gilbarbara/logos</a> |
+| PowerShell | 1 | ▍ | 6.3k | #56 <a href="https://github.com/LeDragoX/Win-Debloat-Tools">LeDragoX/Win-Debloat-Tools</a> |
+| Inno Setup | 1 | ▍ | 5.3k | #67 <a href="https://github.com/mentebinaria/retoolkit">mentebinaria/retoolkit</a> |
+| Batchfile | 1 | ▍ | 4.7k | #78 <a href="https://github.com/JoasASantos/REA-Prompts">JoasASantos/REA-Prompts</a> |
+| Objective-C++ | 1 | ▍ | 4.2k | #84 <a href="https://github.com/avibrazil/RDM">avibrazil/RDM</a> |
+| Lua | 1 | ▍ | 3.7k | #92 <a href="https://github.com/leandromoreira/cdn-up-and-running">leandromoreira/cdn-up-and-running</a> |
+| Objective-C | 1 | ▍ | 3.5k | #97 <a href="https://github.com/dogo/SCLAlertView">dogo/SCLAlertView</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +771,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in South America:</b> 🇦🇷 <a href="./argentina.md">Argentina</a> · 🇧🇴 <a href="./bolivia.md">Bolivia</a> · 🇨🇱 <a href="./chile.md">Chile</a> · 🇨🇴 <a href="./colombia.md">Colombia</a> · 🇪🇨 <a href="./ecuador.md">Ecuador</a> · 🇫🇰 <a href="./falkland-islands.md">Falkland Islands</a> · 🇬🇫 <a href="./french-guiana.md">French Guiana</a> · 🇬🇾 <a href="./guyana.md">Guyana</a> · 🇵🇾 <a href="./paraguay.md">Paraguay</a> · 🇵🇪 <a href="./peru.md">Peru</a> · 🇸🇷 <a href="./suriname.md">Suriname</a> · 🇺🇾 <a href="./uruguay.md">Uruguay</a> · 🇻🇪 <a href="./venezuela.md">Venezuela</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./bouvet-island.md">← 🇧🇻 Bouvet Island</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/south-america.md">🌎 South America</a> &nbsp;·&nbsp; <a href="./british-indian-ocean-territory.md">🇮🇴 British Indian Ocean Territory →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

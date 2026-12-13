@@ -4,19 +4,20 @@
 
 # 🇸🇧 Solomon Islands
 
-<b>Top Contributors</b> — Discover GitHub users ranked by public contribution activity.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-<sub><a href="../solomon-islands.md">Top Repositories</a> &nbsp;·&nbsp; <a href="../developers/solomon-islands.md">Top Developers</a> &nbsp;·&nbsp; <b>Top Contributors</b></sub>
+| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 49</sub></a> | <a href="../developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 78</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 25</sub> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Contributors | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **25** | 04 Dec 2026 | <a href="../../data/contributors/SB.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>25</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SB.json">JSON</a>
 
 </div>
+
+## 🔥 Top Contributors
 
 <p align="center"><sub>Public contributions from <b>12 Dec 2025</b> to <b>12 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
@@ -24,7 +25,7 @@
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/lininn"><img src="https://avatars.githubusercontent.com/u/22441187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lininn"><b>Emerson Towne</b></a><br><sub>&#64;lininn · 2 followers</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">275</td>
@@ -33,7 +34,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/ReversalRedGarnet"><img src="https://avatars.githubusercontent.com/u/308604763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReversalRedGarnet"><b>Aziel Douglas Orihao</b></a><br><sub>&#64;ReversalRedGarnet · 0 followers</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">203</td>
@@ -42,7 +43,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/laloe74"><img src="https://avatars.githubusercontent.com/u/162503841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laloe74"><b>laloe74</b></a><br><sub>&#64;laloe74 · 0 followers</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">212</td>
@@ -251,6 +252,37 @@
 </tbody>
 </table>
 
+## 🔀 Other views
+
+<details>
+<summary><b>Most pull requests</b></summary>
+
+| # | Developer | PRs | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Emerson Towne](https://github.com/lininn) <sub>&#64;lininn</sub> | **28** | #1 |
+| 🥈 | [Aziel Douglas Orihao](https://github.com/ReversalRedGarnet) <sub>&#64;ReversalRedGarnet</sub> | **25** | #2 |
+| 🥉 | [Geolynx Saemane](https://github.com/M4573RLYNX) <sub>&#64;M4573RLYNX</sub> | **17** | #4 |
+| 4 | [Brandon Ryan Tupiti](https://github.com/b-tupiti) <sub>&#64;b-tupiti</sub> | **6** | #10 |
+| 5 | [YukinoshitaKyaru](https://github.com/masachi) <sub>&#64;masachi</sub> | **3** | #6 |
+| 6 | [Gary Grossmith](https://github.com/MilkMeat25) <sub>&#64;MilkMeat25</sub> | **2** | #5 |
+| 7 | [Watson Cyrus Anikwai](https://github.com/anikwai) <sub>&#64;anikwai</sub> | **2** | #7 |
+| 8 | [laloe74](https://github.com/laloe74) <sub>&#64;laloe74</sub> | **1** | #3 |
+| 9 | [Hask](https://github.com/h-a-s-k) <sub>&#64;h-a-s-k</sub> | **1** | #8 |
+| 10 | [SRL LOGISTICS &amp; HOLDINGS](https://github.com/srllogisticservices) <sub>&#64;srllogisticservices</sub> | **1** | #11 |
+
+</details>
+
+<details>
+<summary><b>Most issues opened</b></summary>
+
+| # | Developer | Issues | Overall rank |
+| --: | :-- | --: | --: |
+| 🥇 | [Emerson Towne](https://github.com/lininn) <sub>&#64;lininn</sub> | **5** | #1 |
+| 🥈 | [Watson Cyrus Anikwai](https://github.com/anikwai) <sub>&#64;anikwai</sub> | **3** | #7 |
+| 🥉 | [laloe74](https://github.com/laloe74) <sub>&#64;laloe74</sub> | **1** | #3 |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -263,7 +295,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Melanesia:</b> 🇫🇯 <a href="./fiji.md">Fiji</a> · 🇳🇨 <a href="./new-caledonia.md">New Caledonia</a> · 🇵🇬 <a href="./papua-new-guinea.md">Papua New Guinea</a> · 🇻🇺 <a href="./vanuatu.md">Vanuatu</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./slovenia.md">← 🇸🇮 Slovenia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./somalia.md">🇸🇴 Somalia →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

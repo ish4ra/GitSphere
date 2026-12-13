@@ -4,39 +4,40 @@
 
 # 🇨🇩 DR Congo
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/dr-congo.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/dr-congo.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dr-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 157</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/CD.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CD.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/foocker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foocker/deeplearningtheory"><b>foocker/deeplearningtheory</b></a></td>
 <td align="right"><b>279</b></td>
 <td align="right">26</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/donmbelembe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donmbelembe/vue-dragscroll"><b>donmbelembe/vue-dragscroll</b></a><br><sub>A vue directive to make a scrollable element scroll by draging to the scroll direction</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">33</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/JonathanMonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonathanMonga/flutter_gradients"><b>JonathanMonga/flutter&#95;gradients</b></a><br><sub>A curated collection of awesome gradients made in Dart for Flutter</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">29</td>
@@ -724,6 +725,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by JavaScript (23 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 23 | ████████ | 143 | #17 <a href="https://github.com/ljoboy/happy-birthday">ljoboy/happy-birthday</a> |
+| PHP | 11 | ███▉ | 202 | #6 <a href="https://github.com/Y5neKO/qq_xml_ip">Y5neKO/qq&#95;xml&#95;ip</a> |
+| HTML | 9 | ███▏ | 34 | #31 <a href="https://github.com/valamandar/online-shop-sample">valamandar/online-shop-sample</a> |
+| No language detected | 8 | ██▊ | 489 | #1 <a href="https://github.com/foocker/deeplearningtheory">foocker/deeplearningtheory</a> |
+| TypeScript | 8 | ██▊ | 49 | #18 <a href="https://github.com/Bienfait-ijambo/nuxt-ecommerce">Bienfait-ijambo/nuxt-ecommerce</a> |
+| CSS | 8 | ██▊ | 34 | #32 <a href="https://github.com/GloireIrenge/Art-exhibition-project">GloireIrenge/Art-exhibition-project</a> |
+| Dart | 6 | ██▏ | 362 | #3 <a href="https://github.com/JonathanMonga/flutter_gradients">JonathanMonga/flutter&#95;gradients</a> |
+| Python | 6 | ██▏ | 213 | #9 <a href="https://github.com/ChengenH/contract-moniter">ChengenH/contract-moniter</a> |
+| Java | 5 | █▊ | 304 | #4 <a href="https://github.com/Y5neKO/ShiroEXP">Y5neKO/ShiroEXP</a> |
+| TeX | 3 | █ | 202 | #10 <a href="https://github.com/foocker/mmdetection-code-analysis">foocker/mmdetection-code-analysis</a> |
+| Shell | 3 | █ | 97 | #16 <a href="https://github.com/jdodds/aif">jdodds/aif</a> |
+| Vue | 2 | ▊ | 339 | #2 <a href="https://github.com/donmbelembe/vue-dragscroll">donmbelembe/vue-dragscroll</a> |
+| Kotlin | 1 | ▍ | 82 | #12 <a href="https://github.com/yveskalume/gemini-chat">yveskalume/gemini-chat</a> |
+| C++ | 1 | ▍ | 22 | #20 <a href="https://github.com/ged-flod/google_gemini">ged-flod/google&#95;gemini</a> |
+| Jupyter Notebook | 1 | ▍ | 4 | #50 <a href="https://github.com/DestinBir/GDSC_Python_Bootcamp">DestinBir/GDSC&#95;Python&#95;Bootcamp</a> |
+| Ruby | 1 | ▍ | 4 | #54 <a href="https://github.com/dieum512/blog-app">dieum512/blog-app</a> |
+| C | 1 | ▍ | 3 | #69 <a href="https://github.com/fordimalanda/Delta">fordimalanda/Delta</a> |
+| C# | 1 | ▍ | 3 | #81 <a href="https://github.com/victoiremupikano/SMS-Sender">victoiremupikano/SMS-Sender</a> |
+| Blade | 1 | ▍ | 2 | #95 <a href="https://github.com/AshDest/ShopManagement">AshDest/ShopManagement</a> |
+| SCSS | 1 | ▍ | 2 | #83 <a href="https://github.com/birego/birego.github.io">birego/birego.github.io</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +767,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Middle Africa:</b> 🇦🇴 <a href="./angola.md">Angola</a> · 🇨🇲 <a href="./cameroon.md">Cameroon</a> · 🇨🇫 <a href="./central-african-republic.md">Central African Republic</a> · 🇹🇩 <a href="./chad.md">Chad</a> · 🇬🇶 <a href="./equatorial-guinea.md">Equatorial Guinea</a> · 🇬🇦 <a href="./gabon.md">Gabon</a> · 🇨🇬 <a href="./republic-of-the-congo.md">Republic of the Congo</a> · 🇸🇹 <a href="./sao-tome-principe.md">São Tomé &amp; Príncipe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./dominican-republic.md">← 🇩🇴 Dominican Republic</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./ecuador.md">🇪🇨 Ecuador →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,40 @@
 
 # 🇸🇴 Somalia
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/somalia.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/somalia.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 486</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 119</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/SO.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SO.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/Cabdulahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cabdulahi/pish"><b>Cabdulahi/pish</b></a></td>
 <td align="right"><b>262</b></td>
 <td align="right">76</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/rgranadino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rgranadino/mage2_vagrant"><b>rgranadino/mage2&#95;vagrant</b></a><br><sub>Simple Magento 2 Vagrant Box</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">68</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/soplang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soplang/soplang"><b>soplang/soplang</b></a><br><sub>The Somali Programming Language.</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">62</td>
@@ -724,6 +725,32 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>16 languages</b> — led by No language detected (20 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 20 | ████████ | 524 | #4 <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link">Abdinajibahmed/MadCam---Termux-Hack-Fro…</a> |
+| JavaScript | 20 | ████████ | 151 | #19 <a href="https://github.com/dugsiiyeinc/dhaqsoPay">dugsiiyeinc/dhaqsoPay</a> |
+| Python | 13 | █████▎ | 651 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
+| Dart | 9 | ███▋ | 95 | #18 <a href="https://github.com/BigO-Moha/Telegram-DropperRat">BigO-Moha/Telegram-DropperRat</a> |
+| TypeScript | 8 | ███▎ | 181 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
+| HTML | 6 | ██▍ | 21 | #54 <a href="https://github.com/yousumohamed/Sendpilot-email-bulk-message">yousumohamed/Sendpilot-email-bulk-messa…</a> |
+| Jupyter Notebook | 5 | ██ | 407 | #5 <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026">somastllc/Jun-ds-ml-bootcamp-2026</a> |
+| Rust | 3 | █▎ | 457 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
+| C++ | 3 | █▎ | 141 | #9 <a href="https://github.com/NullHooks/NullHooks">NullHooks/NullHooks</a> |
+| CSS | 3 | █▎ | 14 | #39 <a href="https://github.com/Maryama-Mohamed/Travel-Agency-Website">Maryama-Mohamed/Travel-Agency-Website</a> |
+| PHP | 2 | ▊ | 254 | #2 <a href="https://github.com/rgranadino/mage2_vagrant">rgranadino/mage2&#95;vagrant</a> |
+| Swift | 2 | ▊ | 186 | #8 <a href="https://github.com/abdorizak/Expense-Tracker-App">abdorizak/Expense-Tracker-App</a> |
+| Java | 2 | ▊ | 12 | #34 <a href="https://github.com/ShurieJr/Ds-Using-JAVA-2024">ShurieJr/Ds-Using-JAVA-2024</a> |
+| Shell | 2 | ▊ | 7 | #55 <a href="https://github.com/0x1h3r/ReconSprint-Kit-">0x1h3r/ReconSprint-Kit-</a> |
+| C# | 1 | ▍ | 17 | #24 <a href="https://github.com/baaslaawe/Quasar-RAT">baaslaawe/Quasar-RAT</a> |
+| R | 1 | ▍ | 7 | #36 <a href="https://github.com/axmedmaxamuud/cleanR">axmedmaxamuud/cleanR</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +763,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a> · 🇿🇼 <a href="./zimbabwe.md">Zimbabwe</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./solomon-islands.md">← 🇸🇧 Solomon Islands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./south-africa.md">🇿🇦 South Africa →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

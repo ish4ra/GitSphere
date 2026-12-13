@@ -4,39 +4,40 @@
 
 # 🇿🇼 Zimbabwe
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/zimbabwe.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/zimbabwe.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 603</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/ZW.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZW.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/MalvinTechInfo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MalvinTechInfo/MALVIN-XD"><b>MalvinTechInfo/MALVIN-XD</b></a><br><sub>MALVIN XD Whatsapp Bot &#124; World Best Whatsapp Bot &#124; Made In Zimbabwe ɓy Malvin King</sub></td>
 <td align="right"><b>1,593</b></td>
 <td align="right">3,754</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/mrxdking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrxdking/star-xd"><b>mrxdking/star-xd</b></a><br><sub>✨ Star XD - Advanced WhatsApp bot with AI features, media tools, and group management. Built on Baileys by Malvin King.</sub></td>
 <td align="right"><b>630</b></td>
 <td align="right">1,390</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/AyuGram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyuGram/AyuGramDocs"><b>AyuGram/AyuGramDocs</b></a><br><sub>Simple documentation. Powered by retype.</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">44</td>
@@ -724,6 +725,36 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>20 languages</b> — led by JavaScript (25 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 25 | ████████ | 3.0k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
+| Python | 14 | ████▌ | 1.0k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
+| No language detected | 13 | ████▏ | 858 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
+| TypeScript | 9 | ██▉ | 485 | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
+| Dart | 8 | ██▌ | 133 | #26 <a href="https://github.com/DonnC/log_book">DonnC/log&#95;book</a> |
+| HTML | 5 | █▋ | 172 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
+| PHP | 4 | █▎ | 225 | #4 <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce">Loydtafireyi/ZimCart-Laravel-Ecommerce</a> |
+| CSS | 4 | █▎ | 26 | #61 <a href="https://github.com/lyle-bongani/guunyi">lyle-bongani/guunyi</a> |
+| Jupyter Notebook | 3 | █ | 57 | #36 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
+| Java | 3 | █ | 15 | #66 <a href="https://github.com/bmukorera/paymentservice">bmukorera/paymentservice</a> |
+| Shell | 2 | ▋ | 68 | #25 <a href="https://github.com/phoscoder/uncle-spufus">phoscoder/uncle-spufus</a> |
+| Ruby | 2 | ▋ | 23 | #41 <a href="https://github.com/tusomx/ecocash">tusomx/ecocash</a> |
+| 1C Enterprise | 1 | ▍ | 116 | #14 <a href="https://github.com/ivanov660/TestingTool-3">ivanov660/TestingTool-3</a> |
+| C++ | 1 | ▍ | 20 | #39 <a href="https://github.com/alecmus/pc_info">alecmus/pc&#95;info</a> |
+| C# | 1 | ▍ | 7 | #70 <a href="https://github.com/iamstan13y/file-server-api">iamstan13y/file-server-api</a> |
+| Go | 1 | ▍ | 7 | #67 <a href="https://github.com/RHavar/bustapay">RHavar/bustapay</a> |
+| Batchfile | 1 | ▍ | 6 | #79 <a href="https://github.com/MufaroDKaseke/mysql-s3-backup">MufaroDKaseke/mysql-s3-backup</a> |
+| PowerShell | 1 | ▍ | 5 | #83 <a href="https://github.com/wraythezw/RandomScripts">wraythezw/RandomScripts</a> |
+| Rust | 1 | ▍ | 5 | #86 <a href="https://github.com/nia-cloud-official/whynot">nia-cloud-official/whynot</a> |
+| C | 1 | ▍ | 4 | #98 <a href="https://github.com/NyashaKays/C-Programming-mini-projects">NyashaKays/C-Programming-mini-projects</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +767,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Africa:</b> 🇮🇴 <a href="./british-indian-ocean-territory.md">British Indian Ocean Territory</a> · 🇧🇮 <a href="./burundi.md">Burundi</a> · 🇰🇲 <a href="./comoros.md">Comoros</a> · 🇩🇯 <a href="./djibouti.md">Djibouti</a> · 🇪🇷 <a href="./eritrea.md">Eritrea</a> · 🇪🇹 <a href="./ethiopia.md">Ethiopia</a> · 🇰🇪 <a href="./kenya.md">Kenya</a> · 🇲🇬 <a href="./madagascar.md">Madagascar</a> · 🇲🇼 <a href="./malawi.md">Malawi</a> · 🇲🇺 <a href="./mauritius.md">Mauritius</a> · 🇾🇹 <a href="./mayotte.md">Mayotte</a> · 🇲🇿 <a href="./mozambique.md">Mozambique</a> · 🇷🇪 <a href="./reunion.md">Réunion</a> · 🇷🇼 <a href="./rwanda.md">Rwanda</a> · 🇸🇨 <a href="./seychelles.md">Seychelles</a> · 🇸🇴 <a href="./somalia.md">Somalia</a> · 🇸🇸 <a href="./south-sudan.md">South Sudan</a> · 🇹🇿 <a href="./tanzania.md">Tanzania</a> · 🇺🇬 <a href="./uganda.md">Uganda</a> · 🇿🇲 <a href="./zambia.md">Zambia</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./zambia.md">← 🇿🇲 Zambia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/africa.md">🌍 Africa</a> &nbsp;·&nbsp; <a href="./afghanistan.md">🇦🇫 Afghanistan →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

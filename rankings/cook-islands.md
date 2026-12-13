@@ -4,41 +4,42 @@
 
 # 🇨🇰 Cook Islands
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/cook-islands.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/cook-islands.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 33</sub> | <a href="./developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 34</sub></a> | <a href="./contributors/cook-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 10</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **33** | 13 Dec 2026 | <a href="../data/CK.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>33</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;38 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CK.json">JSON</a>
 
 > **Not yet re-verified.** 21 of these entries were carried over from the previous dataset and are pending revalidation against the GitHub API. Dates show when each entry was last observed.
 
 </div>
 
+## ⭐ Top Repositories
+
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/cacamelio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cacamelio/fatality-source-fixed"><b>cacamelio/fatality-source-fixed</b></a></td>
 <td align="right"><b>24</b></td>
 <td align="right">7</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/kortizol2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kortizol2/contrib-pool-3-694"><b>kortizol2/contrib-pool-3-694</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/Freakybob-Team-Games.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Freakybob-Team-Games/MurderBob"><b>Freakybob-Team-Games/MurderBob</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -257,6 +258,29 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>13 languages</b> — led by No language detected (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| No language detected | 16 | ████████ | 7 | #2 <a href="https://github.com/kortizol2/contrib-pool-3-694">kortizol2/contrib-pool-3-694</a> |
+| JavaScript | 3 | █▌ | 0 | #15 <a href="https://github.com/btangatakino/cse121b">btangatakino/cse121b</a> |
+| C++ | 2 | █ | 24 | #1 <a href="https://github.com/cacamelio/fatality-source-fixed">cacamelio/fatality-source-fixed</a> |
+| Python | 2 | █ | 1 | #7 <a href="https://github.com/Pirate-Treasure-Haunts/tarot">Pirate-Treasure-Haunts/tarot</a> |
+| TypeScript | 2 | █ | 0 | #17 <a href="https://github.com/flatlystudio/KeyLeash">flatlystudio/KeyLeash</a> |
+| Java | 1 | ▌ | 3 | #3 <a href="https://github.com/Freakybob-Team-Games/MurderBob">Freakybob-Team-Games/MurderBob</a> |
+| Go | 1 | ▌ | 1 | #9 <a href="https://github.com/System-of-Charety/hello-world">System-of-Charety/hello-world</a> |
+| Ruby | 1 | ▌ | 1 | #6 <a href="https://github.com/hilpert51566/kohana-storage">hilpert51566/kohana-storage</a> |
+| Rust | 1 | ▌ | 1 | #4 <a href="https://github.com/tumunu/tumunu-brains">tumunu/tumunu-brains</a> |
+| HTML | 1 | ▌ | 0 | #16 <a href="https://github.com/ciiag/ciiag.github.io">ciiag/ciiag.github.io</a> |
+| Kotlin | 1 | ▌ | 0 | #13 <a href="https://github.com/Bacon-Sausage-Spaghetti/My-Lovely-Girlfriend">Bacon-Sausage-Spaghetti/My-Lovely-Girlf…</a> |
+| TeX | 1 | ▌ | 0 | #14 <a href="https://github.com/batmansmaster/IB-Mathematics-Helper-Textbook">batmansmaster/IB-Mathematics-Helper-Tex…</a> |
+| Vue | 1 | ▌ | 0 | #32 <a href="https://github.com/weareomniscienti/Zoomka">weareomniscienti/Zoomka</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -270,7 +294,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Polynesia:</b> 🇦🇸 <a href="./american-samoa.md">American Samoa</a> · 🇵🇫 <a href="./french-polynesia.md">French Polynesia</a> · 🇳🇺 <a href="./niue.md">Niue</a> · 🇵🇳 <a href="./pitcairn-islands.md">Pitcairn Islands</a> · 🇼🇸 <a href="./samoa.md">Samoa</a> · 🇹🇰 <a href="./tokelau.md">Tokelau</a> · 🇹🇴 <a href="./tonga.md">Tonga</a> · 🇹🇻 <a href="./tuvalu.md">Tuvalu</a> · 🇼🇫 <a href="./wallis-futuna.md">Wallis &amp; Futuna</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./comoros.md">← 🇰🇲 Comoros</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./costa-rica.md">🇨🇷 Costa Rica →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

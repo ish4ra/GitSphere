@@ -4,39 +4,40 @@
 
 # 🇷🇴 Romania
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/romania.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/romania.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **100** | 10 Dec 2026 | <a href="../data/RO.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;479k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RO.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/florinpop17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florinpop17/app-ideas"><b>florinpop17/app-ideas</b></a><br><sub>A Collection of application ideas which can be used to improve your coding skills.</sub></td>
 <td align="right"><b>98,901</b></td>
 <td align="right">10,667</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/react-bits"><b>DavidHDev/react-bits</b></a><br><sub>The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building stan…</sub></td>
 <td align="right"><b>54,044</b></td>
 <td align="right">2,752</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/eugenp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eugenp/tutorials"><b>eugenp/tutorials</b></a><br><sub>Getting Started with Spring Boot 3:</sub></td>
 <td align="right"><b>37,301</b></td>
 <td align="right">52,953</td>
@@ -724,6 +725,38 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>22 languages</b> — led by JavaScript (27 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| JavaScript | 27 | ████████ | 141k | #2 <a href="https://github.com/DavidHDev/react-bits">DavidHDev/react-bits</a> |
+| Python | 12 | ███▌ | 21k | #15 <a href="https://github.com/Bogdanp/dramatiq">Bogdanp/dramatiq</a> |
+| TypeScript | 11 | ███▎ | 23k | #11 <a href="https://github.com/DavidHDev/canvas-ui">DavidHDev/canvas-ui</a> |
+| Java | 7 | ██▏ | 48k | #3 <a href="https://github.com/eugenp/tutorials">eugenp/tutorials</a> |
+| PHP | 7 | ██▏ | 20k | #8 <a href="https://github.com/serbanghita/Mobile-Detect">serbanghita/Mobile-Detect</a> |
+| No language detected | 6 | █▊ | 111k | #1 <a href="https://github.com/florinpop17/app-ideas">florinpop17/app-ideas</a> |
+| C | 3 | ▉ | 37k | #4 <a href="https://github.com/valinet/ExplorerPatcher">valinet/ExplorerPatcher</a> |
+| Swift | 3 | ▉ | 8.6k | #12 <a href="https://github.com/alin23/Lunar">alin23/Lunar</a> |
+| PowerShell | 3 | ▉ | 4.0k | #41 <a href="https://github.com/ntdevlabs/nano11">ntdevlabs/nano11</a> |
+| HTML | 3 | ▉ | 3.1k | #51 <a href="https://github.com/zalog/placeholder-loading">zalog/placeholder-loading</a> |
+| C++ | 3 | ▉ | 3.0k | #66 <a href="https://github.com/NytroRST/ShellcodeCompiler">NytroRST/ShellcodeCompiler</a> |
+| C# | 2 | ▋ | 24k | #5 <a href="https://github.com/ntdevlabs/tiny11builder">ntdevlabs/tiny11builder</a> |
+| Vue | 2 | ▋ | 5.8k | #16 <a href="https://github.com/DavidHDev/vue-bits">DavidHDev/vue-bits</a> |
+| Rust | 2 | ▋ | 3.1k | #37 <a href="https://github.com/razvandimescu/numa">razvandimescu/numa</a> |
+| Go | 2 | ▋ | 2.1k | #73 <a href="https://github.com/bitpoke/mysql-operator">bitpoke/mysql-operator</a> |
+| Batchfile | 1 | ▎ | 8.9k | #9 <a href="https://github.com/ionuttbara/windows-defender-remover">ionuttbara/windows-defender-remover</a> |
+| CSS | 1 | ▎ | 5.4k | #14 <a href="https://github.com/froala/wysiwyg-editor">froala/wysiwyg-editor</a> |
+| Markdown | 1 | ▎ | 3.2k | #26 <a href="https://github.com/Bogdanp/awesome-advent-of-code">Bogdanp/awesome-advent-of-code</a> |
+| Lua | 1 | ▎ | 2.1k | #36 <a href="https://github.com/3rd/image.nvim">3rd/image.nvim</a> |
+| CMake | 1 | ▎ | 1.9k | #39 <a href="https://github.com/filipdutescu/modern-cpp-template">filipdutescu/modern-cpp-template</a> |
+| Assembly | 1 | ▎ | 935 | #83 <a href="https://github.com/icebreaker/floppybird">icebreaker/floppybird</a> |
+| Shell | 1 | ▎ | 783 | #99 <a href="https://github.com/decebals/claude-code-java">decebals/claude-code-java</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +769,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Eastern Europe:</b> 🇧🇾 <a href="./belarus.md">Belarus</a> · 🇧🇬 <a href="./bulgaria.md">Bulgaria</a> · 🇨🇿 <a href="./czechia.md">Czechia</a> · 🇭🇺 <a href="./hungary.md">Hungary</a> · 🇲🇩 <a href="./moldova.md">Moldova</a> · 🇵🇱 <a href="./poland.md">Poland</a> · 🇷🇺 <a href="./russia.md">Russia</a> · 🇸🇰 <a href="./slovakia.md">Slovakia</a> · 🇺🇦 <a href="./ukraine.md">Ukraine</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./reunion.md">← 🇷🇪 Réunion</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./russia.md">🇷🇺 Russia →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

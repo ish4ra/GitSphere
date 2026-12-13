@@ -80,6 +80,14 @@ Countries are visited round-robin with a fixed per-country request slice, so lar
 - **Developers:** followers desc, then public repositories, then login, then node ID. Organizations are excluded.
 - **Contributors:** public contributions desc, then commits, followers, login, node ID.
 
+### Browsing and comparison views
+
+The country rankings above are the source of truth. Everything else under `rankings/` is a presentation of them and adds no data:
+
+- **Regions** (`rankings/regions/`) group countries by the UN M49 geoscheme into seven continents, for browsing only. Attribution never depends on them.
+- **Worldwide leaderboards** (`rankings/global/`) pool the entries of every country ranking. Because some country rankings are still Provisional, a pooled list can still grow.
+- **Country comparisons** use the combined metric (stars, followers or public contributions) of each country's top 100 entries, so countries with longer lists — developer rankings go to 1,000 — are not favoured merely for having more rows.
+
 ### Public contributions
 
 GitSphere queries `contributionsCollection(from, to)` for a rolling window of exactly one year ending at the measurement hour, and records the window and measurement time. GitHub's GraphQL schema describes `contributionCalendar.totalContributions` as "the count of total contributions in the calendar", and `restrictedContributionsCount` as "a count of contributions made by the user that the viewer cannot access. Only non-zero when the user has chosen to share their private contribution counts".

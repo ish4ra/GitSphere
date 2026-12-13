@@ -4,39 +4,40 @@
 
 # 🇰🇾 Cayman Islands
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/cayman-islands.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/cayman-islands.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cayman-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 306</sub></a> | <a href="./contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 74</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/KY.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KY.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/web"><b>gitcoinco/web</b></a><br><sub>Grow Open Source</sub></td>
 <td align="right"><b>1,822</b></td>
 <td align="right">771</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/paean-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paean-ai/deeptide"><b>paean-ai/deeptide</b></a><br><sub>Built by DeepSeek, for DeepSeek — a Swift-native macOS coding agent</sub></td>
 <td align="right"><b>1,112</b></td>
 <td align="right">142</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/berachain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berachain/polaris"><b>berachain/polaris</b></a> <sub>archived</sub><br><sub>Polaris is a modular implementation of the Ethereum Virtual Machine (EVM). It can be easily integrated into any consens…</sub></td>
 <td align="right"><b>1,069</b></td>
 <td align="right">354</td>
@@ -724,6 +725,34 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>18 languages</b> — led by TypeScript (24 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| TypeScript | 24 | ████████ | 2.2k | #5 <a href="https://github.com/superfluid-org/protocol-monorepo">superfluid-org/protocol-monorepo</a> |
+| JavaScript | 18 | ██████ | 2.6k | #1 <a href="https://github.com/gitcoinco/web">gitcoinco/web</a> |
+| No language detected | 13 | ████▍ | 2.0k | #4 <a href="https://github.com/gitcoinco/gitcoinco">gitcoinco/gitcoinco</a> |
+| Python | 10 | ███▍ | 746 | #11 <a href="https://github.com/gitcoinco/kudosbadges">gitcoinco/kudosbadges</a> |
+| Solidity | 9 | ███ | 600 | #18 <a href="https://github.com/berachain/offchain-sdk">berachain/offchain-sdk</a> |
+| Rust | 6 | ██ | 1.4k | #2 <a href="https://github.com/paean-ai/deeptide">paean-ai/deeptide</a> |
+| Go | 4 | █▍ | 1.5k | #3 <a href="https://github.com/berachain/polaris">berachain/polaris</a> |
+| C++ | 2 | ▋ | 499 | #8 <a href="https://github.com/OceanTroop/orca-one">OceanTroop/orca-one</a> |
+| HTML | 2 | ▋ | 200 | #13 <a href="https://github.com/gitcoinco/creative">gitcoinco/creative</a> |
+| Jupyter Notebook | 2 | ▋ | 88 | #38 <a href="https://github.com/gitcoinco/gitcoin_cadcad_model">gitcoinco/gitcoin&#95;cadcad&#95;model</a> |
+| Swift | 2 | ▋ | 36 | #64 <a href="https://github.com/gitcoinco/ios">gitcoinco/ios</a> |
+| Shell | 2 | ▋ | 30 | #76 <a href="https://github.com/islanddog/htb_oscp_notes">islanddog/htb&#95;oscp&#95;notes</a> |
+| Ruby | 1 | ▍ | 381 | #7 <a href="https://github.com/gitcoinco/code_fund_ads">gitcoinco/code&#95;fund&#95;ads</a> |
+| CSS | 1 | ▍ | 163 | #16 <a href="https://github.com/gitcoinco/codefund">gitcoinco/codefund</a> |
+| Makefile | 1 | ▍ | 36 | #47 <a href="https://github.com/berachain/swe-guidelines">berachain/swe-guidelines</a> |
+| PowerShell | 1 | ▍ | 21 | #68 <a href="https://github.com/0xaander/iphone-usb-reverse-tethering-windows">0xaander/iphone-usb-reverse-tethering-w…</a> |
+| Kotlin | 1 | ▍ | 12 | #89 <a href="https://github.com/HamoonSoleimani/UncleTed">HamoonSoleimani/UncleTed</a> |
+| MDX | 1 | ▍ | 11 | #95 <a href="https://github.com/publicgoodsnetwork/pgn-docs">publicgoodsnetwork/pgn-docs</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +765,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Caribbean:</b> 🇦🇮 <a href="./anguilla.md">Anguilla</a> · 🇦🇬 <a href="./antigua-barbuda.md">Antigua &amp; Barbuda</a> · 🇦🇼 <a href="./aruba.md">Aruba</a> · 🇧🇸 <a href="./bahamas.md">Bahamas</a> · 🇧🇧 <a href="./barbados.md">Barbados</a> · 🇻🇬 <a href="./british-virgin-islands.md">British Virgin Islands</a> · 🇧🇶 <a href="./caribbean-netherlands.md">Caribbean Netherlands</a> · 🇨🇺 <a href="./cuba.md">Cuba</a> · 🇨🇼 <a href="./curacao.md">Curaçao</a> · 🇩🇲 <a href="./dominica.md">Dominica</a> · 🇩🇴 <a href="./dominican-republic.md">Dominican Republic</a> · 🇬🇩 <a href="./grenada.md">Grenada</a> · 🇬🇵 <a href="./guadeloupe.md">Guadeloupe</a> · 🇭🇹 <a href="./haiti.md">Haiti</a> · 🇯🇲 <a href="./jamaica.md">Jamaica</a> · 🇲🇶 <a href="./martinique.md">Martinique</a> · 🇲🇸 <a href="./montserrat.md">Montserrat</a> · 🇵🇷 <a href="./puerto-rico.md">Puerto Rico</a> · 🇸🇽 <a href="./sint-maarten.md">Sint Maarten</a> · 🇧🇱 <a href="./st-barthelemy.md">St. Barthélemy</a> · 🇰🇳 <a href="./st-kitts-nevis.md">St. Kitts &amp; Nevis</a> · 🇱🇨 <a href="./st-lucia.md">St. Lucia</a> · 🇲🇫 <a href="./st-martin.md">St. Martin</a> · 🇻🇨 <a href="./st-vincent-grenadines.md">St. Vincent &amp; Grenadines</a> · 🇹🇹 <a href="./trinidad-tobago.md">Trinidad &amp; Tobago</a> · 🇹🇨 <a href="./turks-caicos-islands.md">Turks &amp; Caicos Islands</a> · 🇻🇮 <a href="./u-s-virgin-islands.md">U.S. Virgin Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./caribbean-netherlands.md">← 🇧🇶 Caribbean Netherlands</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/north-america.md">🌎 North America</a> &nbsp;·&nbsp; <a href="./central-african-republic.md">🇨🇫 Central African Republic →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,40 @@
 
 # 🇽🇰 Kosovo
 
-<b>Top Repositories</b> — Discover the most-starred GitHub repositories.
+<sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-<sub><b>Top Repositories</b> &nbsp;·&nbsp; <a href="./developers/kosovo.md">Top Developers</a> &nbsp;·&nbsp; <a href="./contributors/kosovo.md">Top Contributors</a></sub>
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟡 439</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 127</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Repositories | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟡 Provisional | **100** | 10 Dec 2026 | <a href="../data/XK.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/XK.json">JSON</a>
 
 </div>
+
+## ⭐ Top Repositories
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Repository</th><th align="right">Stars</th><th align="right">Forks</th><th align="left">Language</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><img src="https://github.com/arddluma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arddluma/awesome-list-rpc-nodes-providers"><b>arddluma/awesome-list-rpc-nodes-providers</b></a><br><sub>A curated list of awesome Node providers and public RPC endpoints for Ethereum, BSC, Gnosis (xDAI), Fantom, Avalanche,…</sub></td>
 <td align="right"><b>918</b></td>
 <td align="right">248</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><img src="https://github.com/kujtimiihoxha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kujtimiihoxha/kit"><b>kujtimiihoxha/kit</b></a><br><sub>GoKit CLI</sub></td>
 <td align="right"><b>724</b></td>
 <td align="right">155</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><img src="https://github.com/kutia-software-company.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutia-software-company/larafirebase"><b>kutia-software-company/larafirebase</b></a><br><sub>😍 Laravel Firebase Cloud Messaging. ✍️ Developed by Gentrit Abazi.</sub></td>
 <td align="right"><b>367</b></td>
 <td align="right">80</td>
@@ -724,6 +725,37 @@
 </tbody>
 </table>
 
+## 🧩 By language
+
+<details>
+<summary><b>21 languages</b> — led by Python (16 repositories)</summary>
+
+| Language | Repositories | | Stars | Best ranked |
+| :-- | --: | :-- | --: | :-- |
+| Python | 16 | ████████ | 1.0k | #5 <a href="https://github.com/godd0t/django-docker-quickstart">godd0t/django-docker-quickstart</a> |
+| JavaScript | 16 | ████████ | 461 | #7 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
+| PHP | 10 | █████ | 1.0k | #3 <a href="https://github.com/kutia-software-company/larafirebase">kutia-software-company/larafirebase</a> |
+| TypeScript | 10 | █████ | 497 | #9 <a href="https://github.com/kutia-software-company/express-typescript-starter">kutia-software-company/express-typescri…</a> |
+| Java | 8 | ████ | 189 | #14 <a href="https://github.com/majlindavdylaj/ChatAppTutorial">majlindavdylaj/ChatAppTutorial</a> |
+| C# | 7 | ███▌ | 217 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
+| Go | 5 | ██▌ | 971 | #2 <a href="https://github.com/kujtimiihoxha/kit">kujtimiihoxha/kit</a> |
+| Swift | 5 | ██▌ | 90 | #30 <a href="https://github.com/egzonpllana/interactive-image-view-ios">egzonpllana/interactive-image-view-ios</a> |
+| Vue | 4 | ██ | 267 | #10 <a href="https://github.com/Jettonn/originui-vue">Jettonn/originui-vue</a> |
+| C++ | 3 | █▌ | 71 | #33 <a href="https://github.com/YyepPo/Data_Driven_Projectile">YyepPo/Data&#95;Driven&#95;Projectile</a> |
+| Shell | 3 | █▌ | 34 | #42 <a href="https://github.com/dionmulaj/EnumVolcano">dionmulaj/EnumVolcano</a> |
+| No language detected | 2 | █ | 1.2k | #1 <a href="https://github.com/arddluma/awesome-list-rpc-nodes-providers">arddluma/awesome-list-rpc-nodes-provide…</a> |
+| Rust | 2 | █ | 238 | #8 <a href="https://github.com/biantsh/mesa">biantsh/mesa</a> |
+| C | 2 | █ | 23 | #45 <a href="https://github.com/hylianfin/Aliro-homekey">hylianfin/Aliro-homekey</a> |
+| HTML | 1 | ▌ | 38 | #32 <a href="https://github.com/lendk/Lint-HTML-with-SCSS-CSS">lendk/Lint-HTML-with-SCSS-CSS</a> |
+| Verilog | 1 | ▌ | 23 | #38 <a href="https://github.com/lorentsinani/16bitCPU-Verilog">lorentsinani/16bitCPU-Verilog</a> |
+| Lua | 1 | ▌ | 20 | #44 <a href="https://github.com/grapefizz/dotfiles">grapefizz/dotfiles</a> |
+| PLpgSQL | 1 | ▌ | 17 | #48 <a href="https://github.com/Donard97/vet-clinic-database">Donard97/vet-clinic-database</a> |
+| Ruby | 1 | ▌ | 8 | #72 <a href="https://github.com/rinonb/funky_reviewer">rinonb/funky&#95;reviewer</a> |
+| Jupyter Notebook | 1 | ▌ | 5 | #84 <a href="https://github.com/LorikBerisha/ML_projects">LorikBerisha/ML&#95;projects</a> |
+| Kotlin | 1 | ▌ | 4 | #95 <a href="https://github.com/A-tafaj/Face-App">A-tafaj/Face-App</a> |
+
+</details>
+
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
@@ -736,7 +768,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Southern Europe:</b> 🇦🇱 <a href="./albania.md">Albania</a> · 🇦🇩 <a href="./andorra.md">Andorra</a> · 🇧🇦 <a href="./bosnia-herzegovina.md">Bosnia &amp; Herzegovina</a> · 🇭🇷 <a href="./croatia.md">Croatia</a> · 🇬🇮 <a href="./gibraltar.md">Gibraltar</a> · 🇬🇷 <a href="./greece.md">Greece</a> · 🇮🇹 <a href="./italy.md">Italy</a> · 🇲🇹 <a href="./malta.md">Malta</a> · 🇲🇪 <a href="./montenegro.md">Montenegro</a> · 🇲🇰 <a href="./north-macedonia.md">North Macedonia</a> · 🇵🇹 <a href="./portugal.md">Portugal</a> · 🇸🇲 <a href="./san-marino.md">San Marino</a> · 🇷🇸 <a href="./serbia.md">Serbia</a> · 🇸🇮 <a href="./slovenia.md">Slovenia</a> · 🇪🇸 <a href="./spain.md">Spain</a> · 🇻🇦 <a href="./vatican-city.md">Vatican City</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./kiribati.md">← 🇰🇮 Kiribati</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="./regions/europe.md">🌍 Europe</a> &nbsp;·&nbsp; <a href="./kuwait.md">🇰🇼 Kuwait →</a> &nbsp;·&nbsp; <a href="../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 

@@ -4,39 +4,40 @@
 
 # 🇲🇵 Northern Mariana Islands
 
-<b>Top Developers</b> — Discover GitHub users ranked by followers.
+<sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-<sub><a href="../northern-mariana-islands.md">Top Repositories</a> &nbsp;·&nbsp; <b>Top Developers</b> &nbsp;·&nbsp; <a href="../contributors/northern-mariana-islands.md">Top Contributors</a></sub>
+| <a href="../northern-mariana-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 19</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 18</sub> | <a href="../contributors/northern-mariana-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-| Status | Developers | Oldest verification | Data |
-| :---: | :---: | :---: | :---: |
-| 🟢 Published | **18** | 07 Dec 2026 | <a href="../../data/developers/MP.json">JSON</a> |
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;60 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MP.json">JSON</a>
 
 </div>
+
+## 👥 Top Developers
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Followers</th><th align="right">Public repos</th><th align="left">Location</th></tr></thead>
 <tbody>
 <tr>
-<td align="right">1</td>
+<td align="right">🥇</td>
 <td><a href="https://github.com/donnaada"><img src="https://avatars.githubusercontent.com/u/125130284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donnaada"><b>Donna Ada</b></a><br><sub>&#64;donnaada</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">55</td>
 <td><sub>Saipan, MP</sub></td>
 </tr>
 <tr>
-<td align="right">2</td>
+<td align="right">🥈</td>
 <td><a href="https://github.com/stephenalonzo"><img src="https://avatars.githubusercontent.com/u/63971314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephenalonzo"><b>Stephen Alonzo</b></a><br><sub>&#64;stephenalonzo</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">30</td>
 <td><sub>Saipan, MP</sub></td>
 </tr>
 <tr>
-<td align="right">3</td>
+<td align="right">🥉</td>
 <td><a href="https://github.com/wgaul"><img src="https://avatars.githubusercontent.com/u/7064670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wgaul"><b>Willson Gaul</b></a><br><sub>&#64;wgaul</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">16</td>
@@ -161,7 +162,9 @@
 
 </details>
 
+<p align="center"><sub><b>More in Micronesia:</b> 🇬🇺 <a href="./guam.md">Guam</a> · 🇰🇮 <a href="./kiribati.md">Kiribati</a> · 🇲🇭 <a href="./marshall-islands.md">Marshall Islands</a> · 🇫🇲 <a href="./micronesia.md">Micronesia</a> · 🇳🇷 <a href="./nauru.md">Nauru</a> · 🇵🇼 <a href="./palau.md">Palau</a> · 🇺🇲 <a href="./u-s-outlying-islands.md">U.S. Outlying Islands</a></sub></p>
+
 ---
 
-<p align="center"><sub><a href="./README.md">← All countries</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
+<p align="center"><sub><a href="./north-macedonia.md">← 🇲🇰 North Macedonia</a> &nbsp;·&nbsp; <a href="./README.md">All countries</a> &nbsp;·&nbsp; <a href="../regions/oceania.md">🌏 Oceania</a> &nbsp;·&nbsp; <a href="./norway.md">🇳🇴 Norway →</a> &nbsp;·&nbsp; <a href="../../README.md">GitSphere home</a> &nbsp;·&nbsp; <a href="../../docs/METHODOLOGY.md">Methodology</a> &nbsp;·&nbsp; <a href="https://github.com/ish4ra/GitSphere">Source</a></sub></p>
 
