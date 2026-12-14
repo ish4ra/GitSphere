@@ -59,16 +59,16 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/AhmadHRai"><img src="https://avatars.githubusercontent.com/u/72130324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadHRai"><b>Ahmad Alrai</b></a><br><sub>&#64;AhmadHRai</sub></td>
-<td align="right"><b>412</b></td>
-<td align="right">35</td>
+<td><a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WatheqAlshowaiter"><b>Watheq Alshowaiter</b></a><br><sub>&#64;WatheqAlshowaiter</sub></td>
+<td align="right"><b>407</b></td>
+<td align="right">503</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WatheqAlshowaiter"><b>Watheq Alshowaiter</b></a><br><sub>&#64;WatheqAlshowaiter</sub></td>
-<td align="right"><b>407</b></td>
-<td align="right">503</td>
+<td><a href="https://github.com/AhmadHRai"><img src="https://avatars.githubusercontent.com/u/72130324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadHRai"><b>Ahmad Alrai</b></a><br><sub>&#64;AhmadHRai</sub></td>
+<td align="right"><b>404</b></td>
+<td align="right">35</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/CS2487"><img src="https://avatars.githubusercontent.com/u/127134204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CS2487"><b>Farea AL-Dhela&#39;a</b></a><br><sub>&#64;CS2487</sub></td>
-<td align="right"><b>362</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">48</td>
 <td><sub>Yemen, Sana’a,a</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/muath-ye"><img src="https://avatars.githubusercontent.com/u/34031333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muath-ye"><b>Muath Alsowadi</b></a><br><sub>&#64;muath-ye</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">516</td>
 <td><sub>Yemen</sub></td>
 </tr>

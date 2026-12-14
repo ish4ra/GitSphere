@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../western-sahara.md">⭐<br><sub>Repositories</sub><br><sub>🟡 19</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 22</sub> | <a href="../contributors/western-sahara.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
+| <a href="../western-sahara.md">⭐<br><sub>Repositories</sub><br><sub>🟡 24</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 22</sub> | <a href="../contributors/western-sahara.md">🔥<br><sub>Contributors</sub><br><sub>🟡 4</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -185,7 +185,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 22 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 6 of 35 in round 2.
+- **Location discovery:** term 9 of 35 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/the-divine-feminine"><img src="https://avatars.githubusercontent.com/u/190650565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-divine-feminine"><b>saiko</b></a><br><sub>&#64;the-divine-feminine</sub></td>
-<td align="right"><b>396</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">2</td>
 <td><sub>docks ⠀⠀ down spawn ⠀⠀w/ friends</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Alien-nick"><img src="https://avatars.githubusercontent.com/u/8863382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alien-nick"><b>Nicholas Seetaram</b></a><br><sub>&#64;Alien-nick</sub></td>
-<td align="right"><b>22</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">23</td>
 <td><sub>South America, Guyana, Georgetown</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/dominicbraam"><img src="https://avatars.githubusercontent.com/u/29141791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dominicbraam"><b>Dominic Braam</b></a><br><sub>&#64;dominicbraam</sub></td>
-<td align="right"><b>13</b></td>
+<td align="right"><b>12</b></td>
 <td align="right">19</td>
 <td><sub>Guyana</sub></td>
 </tr>
@@ -946,7 +946,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 281 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 24 of 36 in round 1.
+- **Location discovery:** term 27 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

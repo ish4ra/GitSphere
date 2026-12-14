@@ -6,20 +6,20 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 135</sub> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 134</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>135</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AF.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Nasratullah-Shafiq"><img src="https://avatars.githubusercontent.com/u/106862270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nasratullah-Shafiq"><b>Nasratullah Shafiq</b></a><br><sub>&#64;Nasratullah-Shafiq · 76 followers</sub></td>
-<td align="right"><b>7,474</b></td>
-<td align="right">4,814</td>
-<td align="right">2,655</td>
+<td align="right"><b>7,179</b></td>
+<td align="right">4,608</td>
+<td align="right">2,566</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/UstadYasin"><img src="https://avatars.githubusercontent.com/u/195287241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UstadYasin"><b>Muhammad Yasin Jamal</b></a><br><sub>&#64;UstadYasin · 432 followers</sub></td>
+<td><a href="https://github.com/UstadYasin"><img src="https://avatars.githubusercontent.com/u/195287241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UstadYasin"><b>Muhammad Yasin Jamal</b></a><br><sub>&#64;UstadYasin · 431 followers</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">84</td>
 <td align="right">0</td>
@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/SanaTameem"><img src="https://avatars.githubusercontent.com/u/71990110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SanaTameem"><b>Sana Tameem</b></a><br><sub>&#64;SanaTameem · 433 followers</sub></td>
+<td><a href="https://github.com/SanaTameem"><img src="https://avatars.githubusercontent.com/u/71990110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SanaTameem"><b>Sana Tameem</b></a><br><sub>&#64;SanaTameem · 431 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">63</td>
 <td align="right">9</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–135
+### Ranks 101–134
 
 <details>
-<summary><b>Ranks 101–135</b></summary>
+<summary><b>Ranks 101–134</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -964,11 +964,10 @@
 | 128 | [Zainullah Ziarmal](https://github.com/ZainullahZiarmal) <sub>&#64;ZainullahZiarmal</sub> | **2** | 1 | 0 | 0 | 0 |
 | 129 | [Ezatullah Haidari](https://github.com/ezatullahhaidari900-star) <sub>&#64;ezatullahhaidari900-star</sub> | **2** | 0 | 0 | 0 | 0 |
 | 130 | [Sahib Singh](https://github.com/ssahibsingh) <sub>&#64;ssahibsingh</sub> | **1** | 1 | 0 | 0 | 0 |
-| 131 | [Zainab Turkmen](https://github.com/zainabturkmen) <sub>&#64;zainabturkmen</sub> | **1** | 1 | 0 | 0 | 0 |
-| 132 | [Mustafa Ehsan Alokozay](https://github.com/mustafaaloko) <sub>&#64;mustafaaloko</sub> | **1** | 0 | 1 | 0 | 0 |
-| 133 | [Akbar Mohammadi](https://github.com/akbar-mh) <sub>&#64;akbar-mh</sub> | **1** | 0 | 0 | 0 | 0 |
-| 134 | [Dawlatzai Ghousi](https://github.com/dghousi) <sub>&#64;dghousi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 135 | [Rashid Maqsodi](https://github.com/abdulrashidmaqsodi) <sub>&#64;abdulrashidmaqsodi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 131 | [Mustafa Ehsan Alokozay](https://github.com/mustafaaloko) <sub>&#64;mustafaaloko</sub> | **1** | 0 | 1 | 0 | 0 |
+| 132 | [Akbar Mohammadi](https://github.com/akbar-mh) <sub>&#64;akbar-mh</sub> | **1** | 0 | 0 | 0 | 0 |
+| 133 | [Dawlatzai Ghousi](https://github.com/dghousi) <sub>&#64;dghousi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 134 | [Rashid Maqsodi](https://github.com/abdulrashidmaqsodi) <sub>&#64;abdulrashidmaqsodi</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -979,7 +978,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Nasratullah Shafiq](https://github.com/Nasratullah-Shafiq) <sub>&#64;Nasratullah-Shafiq</sub> | **2,655** | #1 |
+| 🥇 | [Nasratullah Shafiq](https://github.com/Nasratullah-Shafiq) <sub>&#64;Nasratullah-Shafiq</sub> | **2,566** | #1 |
 | 🥈 | [Mohammad Ehsan Ehrari](https://github.com/EhsanEhrari) <sub>&#64;EhsanEhrari</sub> | **91** | #4 |
 | 🥉 | [Satayesh Esmaily](https://github.com/Satayesh-Esmaily) <sub>&#64;Satayesh-Esmaily</sub> | **79** | #5 |
 | 4 | [Sayed Navid Azimi](https://github.com/snavid-dev) <sub>&#64;snavid-dev</sub> | **72** | #12 |

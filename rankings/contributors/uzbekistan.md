@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/goldendevuz"><img src="https://avatars.githubusercontent.com/u/187618518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goldendevuz"><b>Abdulmajid Yunusov</b></a><br><sub>&#64;goldendevuz · 349 followers</sub></td>
+<td><a href="https://github.com/goldendevuz"><img src="https://avatars.githubusercontent.com/u/187618518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goldendevuz"><b>Abdulmajid Yunusov</b></a><br><sub>&#64;goldendevuz · 358 followers</sub></td>
 <td align="right"><b>796</b></td>
 <td align="right">471</td>
 <td align="right">308</td>
@@ -359,9 +359,9 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/LazizbekDev"><img src="https://avatars.githubusercontent.com/u/76479698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LazizbekDev"><b>Laziz</b></a><br><sub>&#64;LazizbekDev · 163 followers</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">135</td>
+<td><a href="https://github.com/LazizbekDev"><img src="https://avatars.githubusercontent.com/u/76479698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LazizbekDev"><b>Laziz</b></a><br><sub>&#64;LazizbekDev · 159 followers</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">138</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/abdu11aev-samandar"><img src="https://avatars.githubusercontent.com/u/114675741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdu11aev-samandar"><b>Samandar Abdullaev</b></a><br><sub>&#64;abdu11aev-samandar · 379 followers</sub></td>
+<td><a href="https://github.com/abdu11aev-samandar"><img src="https://avatars.githubusercontent.com/u/114675741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdu11aev-samandar"><b>Samandar Abdullaev</b></a><br><sub>&#64;abdu11aev-samandar · 375 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">7</td>
 <td align="right">19</td>
@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/So1jon"><img src="https://avatars.githubusercontent.com/u/103170814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/So1jon"><b>Sobirjon Nusratov</b></a><br><sub>&#64;So1jon · 363 followers</sub></td>
+<td><a href="https://github.com/So1jon"><img src="https://avatars.githubusercontent.com/u/103170814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/So1jon"><b>Sobirjon Nusratov</b></a><br><sub>&#64;So1jon · 360 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">12</td>
 <td align="right">0</td>
@@ -764,19 +764,19 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/uzbekdev1"><img src="https://avatars.githubusercontent.com/u/4530991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uzbekdev1"><b>Elyor Latipov</b></a><br><sub>&#64;uzbekdev1 · 131 followers</sub></td>
+<td><a href="https://github.com/Zilola-Nazarova"><img src="https://avatars.githubusercontent.com/u/61951420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zilola-Nazarova"><b>zilola</b></a><br><sub>&#64;Zilola-Nazarova · 119 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">9</td>
-<td align="right">5</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/Zilola-Nazarova"><img src="https://avatars.githubusercontent.com/u/61951420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zilola-Nazarova"><b>zilola</b></a><br><sub>&#64;Zilola-Nazarova · 119 followers</sub></td>
-<td align="right"><b>17</b></td>
+<td><a href="https://github.com/uzbekdev1"><img src="https://avatars.githubusercontent.com/u/4530991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uzbekdev1"><b>Elyor Latipov</b></a><br><sub>&#64;uzbekdev1 · 131 followers</sub></td>
+<td align="right"><b>16</b></td>
 <td align="right">9</td>
-<td align="right">0</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/doniyor2109"><img src="https://avatars.githubusercontent.com/u/14192979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doniyor2109"><b>Doniyor Aliyev</b></a><br><sub>&#64;doniyor2109 · 170 followers</sub></td>
+<td><a href="https://github.com/doniyor2109"><img src="https://avatars.githubusercontent.com/u/14192979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doniyor2109"><b>Doniyor Aliyev</b></a><br><sub>&#64;doniyor2109 · 169 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td align="right">3</td>

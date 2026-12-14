@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/nurullaibadov"><img src="https://avatars.githubusercontent.com/u/151769024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurullaibadov"><b>Nurulla Ibadov</b></a><br><sub>&#64;nurullaibadov · 369 followers</sub></td>
+<td><a href="https://github.com/nurullaibadov"><img src="https://avatars.githubusercontent.com/u/151769024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nurullaibadov"><b>Nurulla Ibadov</b></a><br><sub>&#64;nurullaibadov · 362 followers</sub></td>
 <td align="right"><b>6,739</b></td>
 <td align="right">6,560</td>
 <td align="right">88</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/KhanbalaRashidov"><img src="https://avatars.githubusercontent.com/u/50279392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhanbalaRashidov"><b>Khanbala Rashidov</b></a><br><sub>&#64;KhanbalaRashidov · 360 followers</sub></td>
+<td><a href="https://github.com/KhanbalaRashidov"><img src="https://avatars.githubusercontent.com/u/50279392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhanbalaRashidov"><b>Khanbala Rashidov</b></a><br><sub>&#64;KhanbalaRashidov · 355 followers</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">208</td>
 <td align="right">5</td>
@@ -476,6 +476,15 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/Maharramoff"><img src="https://avatars.githubusercontent.com/u/9804406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maharramoff"><b>Maharramoff</b></a><br><sub>&#64;Maharramoff · 127 followers</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">32</td>
+<td align="right">32</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/rafoabbas"><img src="https://avatars.githubusercontent.com/u/32704040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafoabbas"><b>Rauf Abbas</b></a><br><sub>&#64;rafoabbas · 68 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">73</td>
@@ -484,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/AZDROID-TECH"><img src="https://avatars.githubusercontent.com/u/75774906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AZDROID-TECH"><b>Miri</b></a><br><sub>&#64;AZDROID-TECH · 0 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">70</td>
@@ -493,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/soofiyevv"><img src="https://avatars.githubusercontent.com/u/206748494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soofiyevv"><b>Kanan Sofiyev</b></a><br><sub>&#64;soofiyevv · 0 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">60</td>
@@ -502,22 +511,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/ChichekBadalbeyli"><img src="https://avatars.githubusercontent.com/u/171168161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChichekBadalbeyli"><b>Chichek</b></a><br><sub>&#64;ChichekBadalbeyli · 0 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">50</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/Maharramoff"><img src="https://avatars.githubusercontent.com/u/9804406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maharramoff"><b>Maharramoff</b></a><br><sub>&#64;Maharramoff · 127 followers</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">31</td>
-<td align="right">28</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -934,14 +934,14 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Gurban Gurbanzada](https://github.com/gurbangurbanzade) <sub>&#64;gurbangurbanzade</sub> | **19** | 18 | 0 | 0 | 0 |
-| 102 | [Fidan Mammadova](https://github.com/FidanMemmedova) <sub>&#64;FidanMemmedova</sub> | **18** | 11 | 0 | 0 | 0 |
-| 103 | [Abdulla D. Fidan](https://github.com/thefidanabdulla) <sub>&#64;thefidanabdulla</sub> | **16** | 16 | 0 | 0 | 0 |
-| 104 | [Amil Abdullazadeh](https://github.com/AmilAbdullazadeh) <sub>&#64;AmilAbdullazadeh</sub> | **15** | 10 | 0 | 0 | 1 |
-| 105 | [Karim](https://github.com/khanjanov) <sub>&#64;khanjanov</sub> | **14** | 11 | 0 | 0 | 0 |
-| 106 | [Aliagha Allahverdiyev](https://github.com/Aliagha-tech) <sub>&#64;Aliagha-tech</sub> | **14** | 8 | 0 | 0 | 0 |
-| 107 | [Aysel Asadova](https://github.com/Asadovaaysel) <sub>&#64;Asadovaaysel</sub> | **14** | 8 | 0 | 0 | 0 |
-| 108 | [AA](https://github.com/cfrv99) <sub>&#64;cfrv99</sub> | **14** | 4 | 0 | 0 | 0 |
+| 101 | [Fidan Mammadova](https://github.com/FidanMemmedova) <sub>&#64;FidanMemmedova</sub> | **18** | 11 | 0 | 0 | 0 |
+| 102 | [Abdulla D. Fidan](https://github.com/thefidanabdulla) <sub>&#64;thefidanabdulla</sub> | **16** | 16 | 0 | 0 | 0 |
+| 103 | [Amil Abdullazadeh](https://github.com/AmilAbdullazadeh) <sub>&#64;AmilAbdullazadeh</sub> | **15** | 10 | 0 | 0 | 1 |
+| 104 | [Karim](https://github.com/khanjanov) <sub>&#64;khanjanov</sub> | **14** | 11 | 0 | 0 | 0 |
+| 105 | [Aliagha Allahverdiyev](https://github.com/Aliagha-tech) <sub>&#64;Aliagha-tech</sub> | **14** | 8 | 0 | 0 | 0 |
+| 106 | [Aysel Asadova](https://github.com/Asadovaaysel) <sub>&#64;Asadovaaysel</sub> | **14** | 8 | 0 | 0 | 0 |
+| 107 | [AA](https://github.com/cfrv99) <sub>&#64;cfrv99</sub> | **14** | 4 | 0 | 0 | 0 |
+| 108 | [Gurban Gurbanzada](https://github.com/gurbangurbanzade) <sub>&#64;gurbangurbanzade</sub> | **13** | 12 | 0 | 0 | 0 |
 | 109 | [Mirjalal](https://github.com/mirjalal) <sub>&#64;mirjalal</sub> | **13** | 9 | 0 | 0 | 3 |
 | 110 | [Ibrahim](https://github.com/BaQ-q) <sub>&#64;BaQ-q</sub> | **12** | 5 | 0 | 0 | 0 |
 | 111 | [Anar](https://github.com/shusiniski) <sub>&#64;shusiniski</sub> | **11** | 7 | 0 | 0 | 0 |

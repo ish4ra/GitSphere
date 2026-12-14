@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/codebender828"><img src="https://avatars.githubusercontent.com/u/21237954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codebender828"><b>Jonathan Bakebwa</b></a><br><sub>&#64;codebender828</sub></td>
-<td align="right"><b>592</b></td>
+<td align="right"><b>593</b></td>
 <td align="right">205</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/jesar-enl"><img src="https://avatars.githubusercontent.com/u/85540701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesar-enl"><b>Jesse Kyambadde</b></a><br><sub>&#64;jesar-enl</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">96</td>
 <td><sub>Uganda</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/kallyas"><img src="https://avatars.githubusercontent.com/u/60466044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kallyas"><b>Iden</b></a><br><sub>&#64;kallyas</sub></td>
-<td align="right"><b>186</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">219</td>
 <td><sub>Uganda</sub></td>
 </tr>

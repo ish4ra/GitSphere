@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/ashishpatel26"><img src="https://avatars.githubusercontent.com/u/3095771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashishpatel26"><b>Ashish Patel</b></a><br><sub>&#64;ashishpatel26 · 12,730 followers</sub></td>
+<td><a href="https://github.com/ashishpatel26"><img src="https://avatars.githubusercontent.com/u/3095771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashishpatel26"><b>Ashish Patel</b></a><br><sub>&#64;ashishpatel26 · 12,728 followers</sub></td>
 <td align="right"><b>678</b></td>
 <td align="right">423</td>
 <td align="right">149</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/anjilinux"><img src="https://avatars.githubusercontent.com/u/94956350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anjilinux"><b>ANJIREDDY -Architect - AI-ML &#91; BNYMELLON.COM -PUNE&#93;</b></a><br><sub>&#64;anjilinux · 351 followers</sub></td>
+<td><a href="https://github.com/anjilinux"><img src="https://avatars.githubusercontent.com/u/94956350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anjilinux"><b>ANJIREDDY -Architect - AI-ML &#91; BNYMELLON.COM -PUNE&#93;</b></a><br><sub>&#64;anjilinux · 347 followers</sub></td>
 <td align="right"><b>661</b></td>
 <td align="right">590</td>
 <td align="right">0</td>
@@ -513,8 +513,8 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/bpbpublications"><img src="https://avatars.githubusercontent.com/u/41231825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpbpublications"><b>BPB Online</b></a><br><sub>&#64;bpbpublications · 1,161 followers</sub></td>
-<td align="right"><b>475</b></td>
-<td align="right">374</td>
+<td align="right"><b>470</b></td>
+<td align="right">369</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/deeptesh-rout"><img src="https://avatars.githubusercontent.com/u/153610471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deeptesh-rout"><b>DEEPTESH ROUT</b></a><br><sub>&#64;deeptesh-rout · 406 followers</sub></td>
+<td><a href="https://github.com/deeptesh-rout"><img src="https://avatars.githubusercontent.com/u/153610471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deeptesh-rout"><b>DEEPTESH ROUT</b></a><br><sub>&#64;deeptesh-rout · 405 followers</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">41</td>
 <td align="right">1</td>
@@ -1050,7 +1050,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 2,051 discovered developers (1,886 awaiting measurement).
+- **Measured:** 165 of 2,050 discovered developers (1,885 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 184 in round 2.

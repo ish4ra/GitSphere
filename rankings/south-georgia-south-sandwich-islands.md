@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 5</sub> | <a href="./developers/south-georgia-south-sandwich-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/south-georgia-south-sandwich-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 10</sub> | <a href="./developers/south-georgia-south-sandwich-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/south-georgia-south-sandwich-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 3</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;928 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>10</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;978 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GS.json">JSON</a>
 
 </div>
 
@@ -52,10 +52,45 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><img src="https://github.com/jailctf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jailctf/challenges-2024"><b>jailctf/challenges-2024</b></a><br><sub>challenges 2024 woohoo</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><img src="https://github.com/jailctf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jailctf/challenges-2025"><b>jailctf/challenges-2025</b></a><br><sub>EYES WIDE OPEN</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">0</td>
+<td>Brainfuck</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/jailctf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jailctf/challenges-2026"><b>jailctf/challenges-2026</b></a><br><sub>challenges-2026</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/jailctf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jailctf/dependency-map"><b>jailctf/dependency-map</b></a><br><sub>dungeons and diners and dragons and drive-ins and dives: escape from flavortown</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/60928375092815.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/60928375092815/Mainstay_interest"><b>60928375092815/Mainstay&#95;interest</b></a><br><sub>Python calculating interest</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Roff</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/jailctf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jailctf/jailctf.github.io"><b>jailctf/jailctf.github.io</b></a><br><sub>ctf.pyjail.club redirection</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -63,13 +98,15 @@
 ## 🧩 By language
 
 <details>
-<summary><b>3 languages</b> — led by Python (3 repositories)</summary>
+<summary><b>5 languages</b> — led by Python (5 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 3 | ████████ | 293 | #2 <a href="https://github.com/jailctf/pyjailbreaker">jailctf/pyjailbreaker</a> |
-| C | 1 | ██▋ | 635 | #1 <a href="https://github.com/Autossh/autossh">Autossh/autossh</a> |
-| Roff | 1 | ██▋ | 0 | #5 <a href="https://github.com/60928375092815/Mainstay_interest">60928375092815/Mainstay&#95;interest</a> |
+| Python | 5 | ████████ | 322 | #2 <a href="https://github.com/jailctf/pyjailbreaker">jailctf/pyjailbreaker</a> |
+| HTML | 2 | ███▎ | 5 | #8 <a href="https://github.com/jailctf/dependency-map">jailctf/dependency-map</a> |
+| C | 1 | █▋ | 635 | #1 <a href="https://github.com/Autossh/autossh">Autossh/autossh</a> |
+| Brainfuck | 1 | █▋ | 16 | #6 <a href="https://github.com/jailctf/challenges-2025">jailctf/challenges-2025</a> |
+| Roff | 1 | █▋ | 0 | #9 <a href="https://github.com/60928375092815/Mainstay_interest">60928375092815/Mainstay&#95;interest</a> |
 
 </details>
 
@@ -78,8 +115,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 5 attributed candidates are tracked.
-- 15 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 10 attributed candidates are tracked.
+- 14 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 12 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

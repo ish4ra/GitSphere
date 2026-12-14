@@ -261,9 +261,9 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/alexcastrodev"><img src="https://avatars.githubusercontent.com/u/10711649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexcastrodev"><b>Alexandro Castro</b></a><br><sub>&#64;alexcastrodev · 182 followers</sub></td>
-<td align="right"><b>2,605</b></td>
-<td align="right">2,084</td>
-<td align="right">435</td>
+<td align="right"><b>2,601</b></td>
+<td align="right">2,079</td>
+<td align="right">436</td>
 <td align="right">0</td>
 <td align="right">40</td>
 </tr>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/alcides"><img src="https://avatars.githubusercontent.com/u/7089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alcides"><b>Alcides Fonseca</b></a><br><sub>&#64;alcides · 357 followers</sub></td>
+<td><a href="https://github.com/alcides"><img src="https://avatars.githubusercontent.com/u/7089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alcides"><b>Alcides Fonseca</b></a><br><sub>&#64;alcides · 356 followers</sub></td>
 <td align="right"><b>1,873</b></td>
 <td align="right">1,197</td>
 <td align="right">544</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/rmarinho"><img src="https://avatars.githubusercontent.com/u/1235097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmarinho"><b>Rui Marinho</b></a><br><sub>&#64;rmarinho · 370 followers</sub></td>
+<td><a href="https://github.com/rmarinho"><img src="https://avatars.githubusercontent.com/u/1235097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmarinho"><b>Rui Marinho</b></a><br><sub>&#64;rmarinho · 369 followers</sub></td>
 <td align="right"><b>1,180</b></td>
 <td align="right">487</td>
 <td align="right">333</td>

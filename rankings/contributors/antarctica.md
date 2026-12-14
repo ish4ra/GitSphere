@@ -107,12 +107,12 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee · 17 followers</sub></td>
-<td align="right"><b>1,095</b></td>
-<td align="right">683</td>
-<td align="right">171</td>
-<td align="right">1</td>
-<td align="right">180</td>
+<td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee · 18 followers</sub></td>
+<td align="right"><b>1,125</b></td>
+<td align="right">717</td>
+<td align="right">172</td>
+<td align="right">0</td>
+<td align="right">177</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -413,15 +413,6 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/FreshPenguin112"><img src="https://avatars.githubusercontent.com/u/93781766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FreshPenguin112"><b>FreshPenguin112</b></a><br><sub>&#64;FreshPenguin112 · 48 followers</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">207</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/ifarbod"><img src="https://avatars.githubusercontent.com/u/4181752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ifarbod"><b>iFarbod</b></a><br><sub>&#64;ifarbod · 134 followers</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">186</td>
@@ -430,13 +421,22 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Nick-zheng-official"><img src="https://avatars.githubusercontent.com/u/222342777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-zheng-official"><b>Zheng zihan</b></a><br><sub>&#64;Nick-zheng-official · 0 followers</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">172</td>
 <td align="right">33</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><a href="https://github.com/FreshPenguin112"><img src="https://avatars.githubusercontent.com/u/93781766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FreshPenguin112"><b>FreshPenguin112</b></a><br><sub>&#64;FreshPenguin112 · 48 followers</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">193</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -801,11 +801,11 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/Doomsdayrs"><img src="https://avatars.githubusercontent.com/u/38189170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doomsdayrs"><b>Clocks</b></a><br><sub>&#64;Doomsdayrs · 59 followers</sub></td>
-<td align="right"><b>53</b></td>
+<td align="right"><b>54</b></td>
 <td align="right">24</td>
 <td align="right">11</td>
 <td align="right">0</td>
-<td align="right">15</td>
+<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -998,7 +998,7 @@
 | 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **669** | #8 |
 | 4 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **502** | #1 |
 | 5 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **230** | #5 |
-| 6 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **171** | #10 |
+| 6 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **172** | #10 |
 | 7 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **128** | #16 |
 | 8 | [Tetstack](https://github.com/PicasoTheDeal) <sub>&#64;PicasoTheDeal</sub> | **122** | #2 |
 | 9 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **112** | #9 |
@@ -1031,7 +1031,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **471** | #9 |
 | 🥈 | [Tetstack](https://github.com/PicasoTheDeal) <sub>&#64;PicasoTheDeal</sub> | **215** | #2 |
-| 🥉 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **180** | #10 |
+| 🥉 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **177** | #10 |
 | 4 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **99** | #8 |
 | 5 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **76** | #6 |
 | 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **63** | #5 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/haiti.md">👥<br><sub>Developers</sub><br><sub>🟡 737</sub></a> | <a href="./contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/haiti.md">👥<br><sub>Developers</sub><br><sub>🟡 747</sub></a> | <a href="./contributors/haiti.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -360,364 +360,364 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/djino64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djino64/Kendjino_exchange"><b>djino64/Kendjino&#95;exchange</b></a><br><sub>Projet Fintech</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/dowpm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dowpm/upcoming-movies-tracker"><b>dowpm/upcoming-movies-tracker</b></a><br><sub>This simple web app allows user to keep track of upcoming movies.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/EdManDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdManDev/PeopleCode_Code"><b>EdManDev/PeopleCode&#95;Code</b></a><br><sub>PeopleCode EdMan</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/FalandyJEAN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FalandyJEAN/RebrandAyiti"><b>FalandyJEAN/RebrandAyiti</b></a><br><sub>RebrandAyiti se yon pwojè open-source Ayisyen ki vize rebay Ayiti yon vizibilite dijital pozitif. Nou itilize entèlijan…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Gharths.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gharths/HT-MESSENGER"><b>Gharths/HT-MESSENGER</b></a><br><sub>For the Haitian messenger using telegram&#39;s API</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/gregpinchy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gregpinchy/Gregory-Pinchinat-churn-bi-project-final_version"><b>gregpinchy/Gregory-Pinchinat-churn-bi-project-final&#95;version</b></a><br><sub>Customer Churn Analysis - Customer Segmentation (k-means clustering classification) - Logistic Regression</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Ing-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ing-me/ansible"><b>Ing-me/ansible</b></a><br><sub>This is a basic ansible course. In that course, we install ansible, create inventory, playbooks and configuration files</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/itzmars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itzmars/moncash-backend"><b>itzmars/moncash-backend</b></a><br><sub>MonCash Payment Gateway Backend (Node.js + Express) This project is a lightweight backend integration for the MonCash p…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/jkenley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkenley/glance-cli"><b>jkenley/glance-cli</b></a><br><sub>AI-powered web reader for your terminal – Fetch, extract, and summarize webpages with local or cloud AI.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/jodelin93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jodelin93/react-frontend-for-nest-authentication"><b>jodelin93/react-frontend-for-nest-authentication</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/ledidi04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ledidi04/Sogo-Dovecot-Postfix-install"><b>ledidi04/Sogo-Dovecot-Postfix-install</b></a><br><sub>Script d&#39;installation automatique d&#39;un serveur de messagerie complet (SOGo + Dovecot + Postfix) sur Debian 13 — webmail…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/LlMrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LlMrc/onboard"><b>LlMrc/onboard</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/odilson-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/odilson-dev/odilson-italis"><b>odilson-dev/odilson-italis</b></a><br><sub>My professional 3D Portfolio made with Next.js + Convex</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/roodjinocherilus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roodjinocherilus/todolist"><b>roodjinocherilus/todolist</b></a><br><sub>This Project iss Web App for a Todo List is a tool that helps you organize your day. It simply lists the things that yo…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/sanderseide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanderseide/InstagramClone2"><b>sanderseide/InstagramClone2</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Schleidens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Schleidens/cleep"><b>Schleidens/cleep</b></a><br><sub>google keep basic clone &#91; reactJs, Firebase &#93;</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/tolly00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tolly00/RegisterForm"><b>tolly00/RegisterForm</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/undisplay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/undisplay/django_moncash"><b>undisplay/django&#95;moncash</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/weinerkervens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weinerkervens/churn_analysis"><b>weinerkervens/churn&#95;analysis</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/labou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labou/foo_jscript_panel"><b>labou/foo&#95;jscript&#95;panel</b></a><br><sub>JScript Panel v2</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/KazuDante89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KazuDante89/SR-Kernel"><b>KazuDante89/SR-Kernel</b></a><br><sub>SuperRyzen Kernel Source sdm660 {EAS}</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/josnys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josnys/cms-blog"><b>josnys/cms-blog</b></a><br><sub>CMS / Blog with Laravel, Inertia / ReactJS and TailwindCSS</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/jnermano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jnermano/Sms-android-app"><b>jnermano/Sms-android-app</b></a><br><sub>Send and receive SMS on Tablet like LG G Pad 7.0 LTE</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/alcindorlosthelven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alcindorlosthelven/app_clinique"><b>alcindorlosthelven/app&#95;clinique</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/ashiuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ashiuo/iuo-retail"><b>ashiuo/iuo-retail</b></a><br><sub>A web app for &quot;Gestion de stock&quot;</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/HaiDevs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HaiDevs/haidevs-website"><b>HaiDevs/haidevs-website</b></a><br><sub>Our official website - currently accessible from https://haidevs.alawonn.com</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/66662000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/66662000/DropDownMenu"><b>66662000/DropDownMenu</b></a><br><sub>RickyTech</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/AD0791.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AD0791/APDE"><b>AD0791/APDE</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/adfhaiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adfhaiti/ai-skill-packages"><b>adfhaiti/ai-skill-packages</b></a><br><sub>ZIP and SKILL files</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/AgnusDeiGabriel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AgnusDeiGabriel/eritaj"><b>AgnusDeiGabriel/eritaj</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/alexislinxsly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexislinxsly/Market_Segmentation"><b>alexislinxsly/Market&#95;Segmentation</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/allevoice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allevoice/ITCGroup_Good"><b>allevoice/ITCGroup&#95;Good</b></a><br><sub>Projet Adapter au domaine....valable pour la version 7 de php</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Arcangellegrandbrotherswagg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arcangellegrandbrotherswagg/BSR-"><b>Arcangellegrandbrotherswagg/BSR-</b></a><br><sub>&quot;Welcome to BrotherswaggStudioRecords 🎶 (BSR) on Github! We&#39;re a leading record label in the Haitian music industry, p…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
+<td><img src="https://github.com/Arcangellegrandbrotherswagg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arcangellegrandbrotherswagg/THE-MONKEYS-3-TM3-A-Musicological-and-Socio-Cultural-Analysis-of-an-International-Institutional"><b>Arcangellegrandbrotherswagg/THE-MONKEYS-3-TM3-A-Musicological-and-Socio-Cultural-Analysis-of-an-International-Institutional</b></a><br><sub>THE MONKEYS 3 (TM3): A Musicological and Socio-Cultural Analysis of an International Institutional Collective Model in…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/baddest-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baddest-dev/sidebar"><b>baddest-dev/sidebar</b></a><br><sub>Sidebar Ui project using local storage.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Balthazar-02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Balthazar-02/ETbrowser"><b>Balthazar-02/ETbrowser</b></a><br><sub>ETbrowser is a simple application to search everything that you want like image, video and photo The user can share the…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/beaucicotduchelinfresnel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beaucicotduchelinfresnel/Syntecxhub_Encrypted-Android-Chat"><b>beaucicotduchelinfresnel/Syntecxhub&#95;Encrypted-Android-Chat</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/ben4you2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ben4you2/SoftwareApp"><b>ben4you2/SoftwareApp</b></a><br><sub>That is to keep software running</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
+<td><img src="https://github.com/bendy2509.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bendy2509/biblio_chcl_oracle"><b>bendy2509/biblio&#95;chcl&#95;oracle</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>PLSQL</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/benitosuprien11-ui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benitosuprien11-ui/Ben-reportApp"><b>benitosuprien11-ui/Ben-reportApp</b></a><br><sub>This is a repository for development app and emergency app report</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/bogosla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bogosla/testvaap"><b>bogosla/testvaap</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Bretius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bretius/Bootcamp"><b>Bretius/Bootcamp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Cadet-JK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cadet-JK/Web-Scrapper"><b>Cadet-JK/Web-Scrapper</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/CALIXTE2k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CALIXTE2k/testgit"><b>CALIXTE2k/testgit</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/cbaja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cbaja/FlashCardAppKotlin"><b>cbaja/FlashCardAppKotlin</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ChasnickDesir1995.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChasnickDesir1995/Capstone-AyitiAnalytics"><b>ChasnickDesir1995/Capstone-AyitiAnalytics</b></a><br><sub>Inflation Rate Forecasting with Machine Learning Approach. Variables are : Inflation Rate- Policies Rate- Change Rate.e…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/christopherantoine773-prog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christopherantoine773-prog/DPSTORE"><b>christopherantoine773-prog/DPSTORE</b></a><br><sub>Votre boutique en ligne pour produits numériques et services innovants. Achetez facilement, sécurisez vos transactions…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Claudin0305.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Claudin0305/brunch-ui"><b>Claudin0305/brunch-ui</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/clinton-01616.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clinton-01616/Clintok"><b>clinton-01616/Clintok</b></a><br><sub>Un résplateforme où les utilisateurs peuvent partager de courtes vidéos créatives, souvent accompagnées de musique, d&#39;e…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Cobrapacedel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cobrapacedel/gestion_vehicule"><b>Cobrapacedel/gestion&#95;vehicule</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/cornets28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cornets28/city_and_capital"><b>cornets28/city&#95;and&#95;capital</b></a><br><sub>This is a ruby gem app. It allows its users to find cities/Countries with their respective capitals. For instance, Hait…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Cyberboyht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyberboyht/Montissol-Stevens"><b>Cyberboyht/Montissol-Stevens</b></a><br><sub>Résumé de mon profil et Mes passions</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Cyvesalbert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyvesalbert/Twitter_2.0"><b>Cyvesalbert/Twitter&#95;2.0</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/daknizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daknizan/Service-d-authentification-avec-OAuth2-LDAP"><b>daknizan/Service-d-authentification-avec-OAuth2-LDAP</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/davidsonluma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidsonluma/Davidson"><b>davidsonluma/Davidson</b></a><br><sub>I am a kids</sub></td>
+<td><img src="https://github.com/Cyberboyht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyberboyht/Montissol-Stevens"><b>Cyberboyht/Montissol-Stevens</b></a><br><sub>Résumé de mon profil et Mes passions</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -728,28 +728,30 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by No language detected (16 repositories)</summary>
+<summary><b>20 languages</b> — led by No language detected (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 16 | ████████ | 49 | #8 <a href="https://github.com/jecode93/rails-learning-roadmap">jecode93/rails-learning-roadmap</a> |
 | TypeScript | 13 | ██████▌ | 810 | #2 <a href="https://github.com/chengsokdara/use-whisper">chengsokdara/use-whisper</a> |
-| Python | 13 | ██████▌ | 158 | #4 <a href="https://github.com/perjayro/Facebook_brute">perjayro/Facebook&#95;brute</a> |
 | JavaScript | 13 | ██████▌ | 65 | #7 <a href="https://github.com/jsbeaudry/react-native-card-ui">jsbeaudry/react-native-card-ui</a> |
+| Python | 12 | ██████ | 157 | #4 <a href="https://github.com/perjayro/Facebook_brute">perjayro/Facebook&#95;brute</a> |
 | CSS | 8 | ████ | 7.3k | #1 <a href="https://github.com/drgullin/icheck">drgullin/icheck</a> |
-| Java | 7 | ███▌ | 13 | #19 <a href="https://github.com/IsantePlus/openmrs-module-isanteplus-old">IsantePlus/openmrs-module-isanteplus-old</a> |
+| Java | 6 | ███ | 12 | #19 <a href="https://github.com/IsantePlus/openmrs-module-isanteplus-old">IsantePlus/openmrs-module-isanteplus-old</a> |
 | Jupyter Notebook | 6 | ███ | 11 | #34 <a href="https://github.com/MarvelAmazon/couresa-ibm-capstone-project">MarvelAmazon/couresa-ibm-capstone-proje…</a> |
 | C++ | 4 | ██ | 10 | #23 <a href="https://github.com/brucy34/Petite-Caisse">brucy34/Petite-Caisse</a> |
 | PHP | 4 | ██ | 10 | #32 <a href="https://github.com/DevBeneymar/gestion_tache_premium_standard">DevBeneymar/gestion&#95;tache&#95;premium&#95;stand…</a> |
-| HTML | 4 | ██ | 6 | #49 <a href="https://github.com/dowpm/upcoming-movies-tracker">dowpm/upcoming-movies-tracker</a> |
+| HTML | 4 | ██ | 6 | #50 <a href="https://github.com/dowpm/upcoming-movies-tracker">dowpm/upcoming-movies-tracker</a> |
 | C# | 2 | █ | 574 | #3 <a href="https://github.com/creaturefeaturelarry/casualties-together">creaturefeaturelarry/casualties-together</a> |
 | C | 2 | █ | 77 | #5 <a href="https://github.com/uael/sv">uael/sv</a> |
 | Ruby | 2 | █ | 8 | #17 <a href="https://github.com/certilremy/moncash_ruby">certilremy/moncash&#95;ruby</a> |
-| Kotlin | 2 | █ | 2 | #83 <a href="https://github.com/beaucicotduchelinfresnel/Syntecxhub_Encrypted-Android-Chat">beaucicotduchelinfresnel/Syntecxhub&#95;Enc…</a> |
+| Kotlin | 2 | █ | 2 | #85 <a href="https://github.com/beaucicotduchelinfresnel/Syntecxhub_Encrypted-Android-Chat">beaucicotduchelinfresnel/Syntecxhub&#95;Enc…</a> |
 | Eagle | 1 | ▌ | 36 | #6 <a href="https://github.com/gpoteau/CommLinkUSB">gpoteau/CommLinkUSB</a> |
 | Rust | 1 | ▌ | 8 | #15 <a href="https://github.com/KodekoStudios/trackerx">KodekoStudios/trackerx</a> |
-| Shell | 1 | ▌ | 2 | #58 <a href="https://github.com/ledidi04/Sogo-Dovecot-Postfix-install">ledidi04/Sogo-Dovecot-Postfix-install</a> |
-| SCSS | 1 | ▌ | 1 | #81 <a href="https://github.com/baddest-dev/sidebar">baddest-dev/sidebar</a> |
+| Dart | 1 | ▌ | 2 | #49 <a href="https://github.com/djino64/Kendjino_exchange">djino64/Kendjino&#95;exchange</a> |
+| Shell | 1 | ▌ | 2 | #59 <a href="https://github.com/ledidi04/Sogo-Dovecot-Postfix-install">ledidi04/Sogo-Dovecot-Postfix-install</a> |
+| PLSQL | 1 | ▌ | 1 | #87 <a href="https://github.com/bendy2509/biblio_chcl_oracle">bendy2509/biblio&#95;chcl&#95;oracle</a> |
+| SCSS | 1 | ▌ | 1 | #83 <a href="https://github.com/baddest-dev/sidebar">baddest-dev/sidebar</a> |
 
 </details>
 
@@ -758,9 +760,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
 - 150 multi-repository owners are queued for expansion.
-- **Location discovery:** term 18 of 92 in round 1.
+- **Location discovery:** term 21 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -367,16 +367,16 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/madprops"><img src="https://avatars.githubusercontent.com/u/206498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madprops"><b>madprops</b></a><br><sub>&#64;madprops</sub></td>
+<td><a href="https://github.com/maRce10"><img src="https://avatars.githubusercontent.com/u/13245502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maRce10"><b>Marcelo Araya-Salas</b></a><br><sub>&#64;maRce10</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">103</td>
+<td align="right">104</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/maRce10"><img src="https://avatars.githubusercontent.com/u/13245502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maRce10"><b>Marcelo Araya-Salas</b></a><br><sub>&#64;maRce10</sub></td>
+<td><a href="https://github.com/madprops"><img src="https://avatars.githubusercontent.com/u/206498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madprops"><b>madprops</b></a><br><sub>&#64;madprops</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">101</td>
+<td align="right">103</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><a href="https://github.com/jetm"><img src="https://avatars.githubusercontent.com/u/474838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jetm"><b>Javier Tia</b></a><br><sub>&#64;jetm</sub></td>
 <td align="right"><b>75</b></td>
-<td align="right">104</td>
+<td align="right">106</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
@@ -612,38 +612,38 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/rbadillap"><img src="https://avatars.githubusercontent.com/u/3170758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbadillap"><b>Ronny Badilla</b></a><br><sub>&#64;rbadillap</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">94</td>
+<td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/diestrin"><img src="https://avatars.githubusercontent.com/u/909327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diestrin"><b>Diego Barahona</b></a><br><sub>&#64;diestrin</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">76</td>
 <td><sub>San Jose, Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><a href="https://github.com/rbadillap"><img src="https://avatars.githubusercontent.com/u/3170758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbadillap"><b>Ronny Badilla</b></a><br><sub>&#64;rbadillap</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">94</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
 <td align="right">87</td>
-<td><a href="https://github.com/maikol-solis"><img src="https://avatars.githubusercontent.com/u/4078489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maikol-solis"><b>Maikol Solís</b></a><br><sub>&#64;maikol-solis</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">67</td>
-<td><sub>San Jose, Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/david-marin-0xff"><img src="https://avatars.githubusercontent.com/u/239684065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david-marin-0xff"><b>El&#95;Güero&#95;0xDEADC0DE</b></a><br><sub>&#64;david-marin-0xff</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">38</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/caroaguilar"><img src="https://avatars.githubusercontent.com/u/1471138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caroaguilar"><b>Carolina Aguilar</b></a><br><sub>&#64;caroaguilar</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">2</td>
 <td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/maikol-solis"><img src="https://avatars.githubusercontent.com/u/4078489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maikol-solis"><b>Maikol Solís</b></a><br><sub>&#64;maikol-solis</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">67</td>
+<td><sub>San Jose, Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>

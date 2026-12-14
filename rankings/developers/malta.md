@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/mandyfarrugia"><img src="https://avatars.githubusercontent.com/u/107984232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mandyfarrugia"><b>Mandy Farrugia</b></a><br><sub>&#64;mandyfarrugia</sub></td>
-<td align="right"><b>368</b></td>
+<td align="right"><b>374</b></td>
 <td align="right">57</td>
 <td><sub>Malta</sub></td>
 </tr>
@@ -276,16 +276,16 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/terranc"><img src="https://avatars.githubusercontent.com/u/224353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terranc"><b>Terran</b></a><br><sub>&#64;terranc</sub></td>
+<td><a href="https://github.com/ziyahan"><img src="https://avatars.githubusercontent.com/u/965759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ziyahan"><b>Ziyahan Albeniz</b></a><br><sub>&#64;ziyahan</sub></td>
 <td align="right"><b>62</b></td>
-<td align="right">197</td>
+<td align="right">15</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/ziyahan"><img src="https://avatars.githubusercontent.com/u/965759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ziyahan"><b>Ziyahan Albeniz</b></a><br><sub>&#64;ziyahan</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">15</td>
+<td><a href="https://github.com/terranc"><img src="https://avatars.githubusercontent.com/u/224353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terranc"><b>Terran</b></a><br><sub>&#64;terranc</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">197</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
@@ -535,16 +535,16 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/matboud"><img src="https://avatars.githubusercontent.com/u/24990394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matboud"><b>Med Amine Matboud</b></a><br><sub>&#64;matboud</sub></td>
+<td><a href="https://github.com/BatuhanYilmaz26"><img src="https://avatars.githubusercontent.com/u/65656783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BatuhanYilmaz26"><b>Batuhan Yılmaz</b></a><br><sub>&#64;BatuhanYilmaz26</sub></td>
 <td align="right"><b>39</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/BatuhanYilmaz26"><img src="https://avatars.githubusercontent.com/u/65656783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BatuhanYilmaz26"><b>Batuhan Yılmaz</b></a><br><sub>&#64;BatuhanYilmaz26</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">41</td>
+<td><a href="https://github.com/matboud"><img src="https://avatars.githubusercontent.com/u/24990394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matboud"><b>Med Amine Matboud</b></a><br><sub>&#64;matboud</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">40</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>

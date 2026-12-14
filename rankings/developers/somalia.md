@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ShurieJr"><img src="https://avatars.githubusercontent.com/u/44861583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShurieJr"><b>Mohamed Abdullahi Mohamud</b></a><br><sub>&#64;ShurieJr</sub></td>
-<td align="right"><b>212</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">111</td>
 <td><sub>Somalia</sub></td>
 </tr>

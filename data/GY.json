@@ -5,7 +5,7 @@
 "country": {"code":"GY","name":"Guyana","slug":"guyana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":149,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":24,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":149,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":27,"terms":36,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOTWAucg","name":"ChillPill-Shell","nameWithOwner":"LUCKYS1NGHH/ChillPill-Shell","url":"https://github.com/LUCKYS1NGHH/ChillPill-Shell","description":"A Lightweight and feature-rich dynamic pill bar made for No Dedicated GPU machines for Hyprland","stars":244,"forks":26,"primaryLanguage":"QML","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-07-12T09:30:15Z","pushedAt":"2026-12-12T09:16:36Z","archived":false,"owner":{"login":"LUCKYS1NGHH","name":"LUCKY","type":"User","url":"https://github.com/LUCKYS1NGHH","location":"kiTTY","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNjk2MjgyOA==","name":"Kademlia","nameWithOwner":"JoshuaKissoon/Kademlia","url":"https://github.com/JoshuaKissoon/Kademlia","description":"A Java implementation of Kademlia Routing Protocol and DHT","stars":198,"forks":71,"primaryLanguage":"Java","license":{"spdxId":"MIT"},"createdAt":"2014-02-18T20:35:43Z","pushedAt":"2018-12-13T15:50:52Z","archived":false,"owner":{"login":"JoshuaKissoon","name":"Joshua Kissoon","type":"User","url":"https://github.com/JoshuaKissoon","location":"Georgetown, Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk2NzcwMzY1Mw==","name":"hello-world","nameWithOwner":"DevinNaraine/hello-world","url":"https://github.com/DevinNaraine/hello-world","description":"Testing out GitHub","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2016-09-08T13:03:04Z","pushedAt":"2016-09-08T13:14:59Z","archived":false,"owner":{"login":"DevinNaraine","name":null,"type":"User","url":"https://github.com/DevinNaraine","location":"Georgetown, Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOTcN4aA","name":"devondavis790.github.io","nameWithOwner":"devondavis790/devondavis790.github.io","url":"https://github.com/devondavis790/devondavis790.github.io","description":null,"stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2026-07-18T06:21:08Z","pushedAt":"2026-07-18T09:50:04Z","archived":false,"owner":{"login":"devondavis790","name":"[email]","type":"User","url":"https://github.com/devondavis790","location":"33 wisroc housing scheme wismar linden guyana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "54cd645af7765172",
-"updatedAt": "2026-12-13T23:31:21.105Z",
+"contentHash": "e67b98c3c55598ad",
+"updatedAt": "2026-12-14T00:27:15.221Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-13T23:31:21.105Z"
+"generatedAt": "2026-12-14T00:27:15.221Z"
 }

@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/dhecaptain"><img src="https://avatars.githubusercontent.com/u/133240337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhecaptain"><b>David Wambua</b></a><br><sub>&#64;dhecaptain · 22 followers</sub></td>
-<td align="right"><b>410</b></td>
-<td align="right">320</td>
-<td align="right">46</td>
+<td align="right"><b>481</b></td>
+<td align="right">360</td>
+<td align="right">77</td>
 <td align="right">8</td>
 <td align="right">8</td>
 </tr>
@@ -963,7 +963,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **228** | #2 |
-| 🥈 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **46** | #5 |
+| 🥈 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **77** | #5 |
 | 🥉 | [Vongsi](https://github.com/Vongsi) <sub>&#64;Vongsi</sub> | **46** | #15 |
 | 4 | [Ketsadaphone BOUTPANYDA](https://github.com/JarnKet) <sub>&#64;JarnKet</sub> | **26** | #14 |
 | 5 | [Lohn Xongmixay](https://github.com/lohnxongmixay) <sub>&#64;lohnxongmixay</sub> | **24** | #35 |

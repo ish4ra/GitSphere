@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 964</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 149</sub> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 149</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -126,11 +126,11 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/kpavlov"><img src="https://avatars.githubusercontent.com/u/1517853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpavlov"><b>Konstantin Pavlov</b></a><br><sub>&#64;kpavlov · 131 followers</sub></td>
-<td align="right"><b>2,857</b></td>
-<td align="right">1,360</td>
-<td align="right">726</td>
-<td align="right">583</td>
-<td align="right">135</td>
+<td align="right"><b>2,966</b></td>
+<td align="right">1,462</td>
+<td align="right">733</td>
+<td align="right">581</td>
+<td align="right">134</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -171,11 +171,11 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/asolntsev"><img src="https://avatars.githubusercontent.com/u/279773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asolntsev"><b>Andrei Solntsev</b></a><br><sub>&#64;asolntsev · 458 followers</sub></td>
-<td align="right"><b>2,372</b></td>
-<td align="right">1,810</td>
-<td align="right">326</td>
-<td align="right">210</td>
-<td align="right">22</td>
+<td align="right"><b>2,407</b></td>
+<td align="right">1,818</td>
+<td align="right">341</td>
+<td align="right">225</td>
+<td align="right">20</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -999,7 +999,7 @@
 | 4 | [Paramanantham Harrison](https://github.com/Param-Harrison) <sub>&#64;Param-Harrison</sub> | **953** | #8 |
 | 5 | [Thomas Klemm](https://github.com/thomasklemm) <sub>&#64;thomasklemm</sub> | **793** | #4 |
 | 6 | [Iman Tumorang](https://github.com/bxcodec) <sub>&#64;bxcodec</sub> | **768** | #5 |
-| 7 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **726** | #12 |
+| 7 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **733** | #12 |
 | 8 | [Pearu Peterson](https://github.com/pearu) <sub>&#64;pearu</sub> | **557** | #15 |
 | 9 | [Trevor I. Lasn](https://github.com/trevorlasn) <sub>&#64;trevorlasn</sub> | **553** | #25 |
 | 10 | [Andris Reinman](https://github.com/andris9) <sub>&#64;andris9</sub> | **542** | #3 |
@@ -1012,11 +1012,11 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Andrii Bodnar](https://github.com/andrii-bodnar) <sub>&#64;andrii-bodnar</sub> | **930** | #20 |
-| 🥈 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **583** | #12 |
+| 🥈 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **581** | #12 |
 | 🥉 | [Madis Pink](https://github.com/madisp) <sub>&#64;madisp</sub> | **419** | #37 |
 | 4 | [Ersin KOÇ](https://github.com/ersinkoc) <sub>&#64;ersinkoc</sub> | **317** | #1 |
 | 5 | [Mart Sõmermaa](https://github.com/mrts) <sub>&#64;mrts</sub> | **240** | #62 |
-| 6 | [Andrei Solntsev](https://github.com/asolntsev) <sub>&#64;asolntsev</sub> | **210** | #17 |
+| 6 | [Andrei Solntsev](https://github.com/asolntsev) <sub>&#64;asolntsev</sub> | **225** | #17 |
 | 7 | [Rasmus Widing](https://github.com/Wirasm) <sub>&#64;Wirasm</sub> | **172** | #2 |
 | 8 | [Simmo Saan](https://github.com/sim642) <sub>&#64;sim642</sub> | **163** | #21 |
 | 9 | [Denys Smirnov](https://github.com/dennwc) <sub>&#64;dennwc</sub> | **119** | #55 |
@@ -1036,7 +1036,7 @@
 | 5 | [Ersin KOÇ](https://github.com/ersinkoc) <sub>&#64;ersinkoc</sub> | **219** | #1 |
 | 6 | [Kateryna](https://github.com/krambertech) <sub>&#64;krambertech</sub> | **182** | #18 |
 | 7 | [Trevor I. Lasn](https://github.com/trevorlasn) <sub>&#64;trevorlasn</sub> | **160** | #25 |
-| 8 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **135** | #12 |
+| 8 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **134** | #12 |
 | 9 | [Andrii Bodnar](https://github.com/andrii-bodnar) <sub>&#64;andrii-bodnar</sub> | **117** | #20 |
 | 10 | [Simmo Saan](https://github.com/sim642) <sub>&#64;sim642</sub> | **112** | #21 |
 
@@ -1046,7 +1046,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 179 of 964 discovered developers (785 awaiting measurement).
+- **Measured:** 179 of 1,233 discovered developers (1,054 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 142 in round 1.

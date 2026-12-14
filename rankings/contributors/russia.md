@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/vladilenm"><img src="https://avatars.githubusercontent.com/u/11278675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladilenm"><b>Vladilen Minin</b></a><br><sub>&#64;vladilenm · 4,305 followers</sub></td>
+<td><a href="https://github.com/vladilenm"><img src="https://avatars.githubusercontent.com/u/11278675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladilenm"><b>Vladilen Minin</b></a><br><sub>&#64;vladilenm · 4,306 followers</sub></td>
 <td align="right"><b>1,099</b></td>
 <td align="right">1,066</td>
 <td align="right">11</td>
@@ -351,8 +351,8 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/agricolamz"><img src="https://avatars.githubusercontent.com/u/15956515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agricolamz"><b>George Moroz</b></a><br><sub>&#64;agricolamz · 189 followers</sub></td>
-<td align="right"><b>742</b></td>
-<td align="right">705</td>
+<td align="right"><b>740</b></td>
+<td align="right">708</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">11</td>
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/antontuzov"><img src="https://avatars.githubusercontent.com/u/12977048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antontuzov"><b>Anton Tuzov</b></a><br><sub>&#64;antontuzov · 352 followers</sub></td>
+<td><a href="https://github.com/antontuzov"><img src="https://avatars.githubusercontent.com/u/12977048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antontuzov"><b>Anton Tuzov</b></a><br><sub>&#64;antontuzov · 351 followers</sub></td>
 <td align="right"><b>636</b></td>
 <td align="right">494</td>
 <td align="right">53</td>
@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/rolloerro"><img src="https://avatars.githubusercontent.com/u/227835230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rolloerro"><b>Medical Science Liaison</b></a><br><sub>&#64;rolloerro · 361 followers</sub></td>
+<td><a href="https://github.com/rolloerro"><img src="https://avatars.githubusercontent.com/u/227835230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rolloerro"><b>Medical Science Liaison</b></a><br><sub>&#64;rolloerro · 364 followers</sub></td>
 <td align="right"><b>519</b></td>
 <td align="right">265</td>
 <td align="right">145</td>
@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/Blueberryy"><img src="https://avatars.githubusercontent.com/u/36592509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blueberryy"><b>Blueberryy</b></a><br><sub>&#64;Blueberryy · 381 followers</sub></td>
+<td><a href="https://github.com/Blueberryy"><img src="https://avatars.githubusercontent.com/u/36592509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blueberryy"><b>Blueberryy</b></a><br><sub>&#64;Blueberryy · 379 followers</sub></td>
 <td align="right"><b>281</b></td>
 <td align="right">144</td>
 <td align="right">27</td>
@@ -737,9 +737,9 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/meteoritt"><img src="https://avatars.githubusercontent.com/u/1287586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meteoritt"><b>Sergey Chudakov</b></a><br><sub>&#64;meteoritt · 143 followers</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">112</td>
+<td><a href="https://github.com/meteoritt"><img src="https://avatars.githubusercontent.com/u/1287586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meteoritt"><b>Sergey Chudakov</b></a><br><sub>&#64;meteoritt · 141 followers</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">111</td>
 <td align="right">5</td>
 <td align="right">1</td>
 <td align="right">5</td>
@@ -836,12 +836,12 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/mediaexplorer74"><img src="https://avatars.githubusercontent.com/u/12032735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mediaexplorer74"><b>Media Explorer</b></a><br><sub>&#64;mediaexplorer74 · 239 followers</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">86</td>
+<td><a href="https://github.com/mediaexplorer74"><img src="https://avatars.githubusercontent.com/u/12032735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mediaexplorer74"><b>Media Explorer</b></a><br><sub>&#64;mediaexplorer74 · 238 followers</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">77</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -1034,7 +1034,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 1,335 discovered developers (1,178 awaiting measurement).
+- **Measured:** 157 of 1,338 discovered developers (1,181 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 200 in round 1.

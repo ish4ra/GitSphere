@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/mo9a7i"><img src="https://avatars.githubusercontent.com/u/1753262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mo9a7i"><b>Mohannad Faihan Otaibi</b></a><br><sub>&#64;mo9a7i · 432 followers</sub></td>
+<td><a href="https://github.com/mo9a7i"><img src="https://avatars.githubusercontent.com/u/1753262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mo9a7i"><b>Mohannad Faihan Otaibi</b></a><br><sub>&#64;mo9a7i · 431 followers</sub></td>
 <td align="right"><b>21,261</b></td>
 <td align="right">6,652</td>
 <td align="right">2,344</td>
@@ -90,27 +90,27 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Dramex"><img src="https://avatars.githubusercontent.com/u/14023814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dramex"><b>Dramex</b></a><br><sub>&#64;Dramex · 164 followers</sub></td>
-<td align="right"><b>1,329</b></td>
-<td align="right">991</td>
-<td align="right">269</td>
+<td align="right"><b>1,371</b></td>
+<td align="right">1,012</td>
+<td align="right">290</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/Sol0420"><img src="https://avatars.githubusercontent.com/u/276679400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sol0420"><b>Senior Backend &amp; Distributed Systems Engineer &#124; Senior AI/ML Software Engineer</b></a><br><sub>&#64;Sol0420 · 477 followers</sub></td>
-<td align="right"><b>1,194</b></td>
-<td align="right">1,182</td>
-<td align="right">2</td>
+<td><a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FarisHijazi"><b>Faris Hijazi</b></a><br><sub>&#64;FarisHijazi · 162 followers</sub></td>
+<td align="right"><b>1,218</b></td>
+<td align="right">1,069</td>
+<td align="right">119</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/FarisHijazi"><img src="https://avatars.githubusercontent.com/u/47270244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FarisHijazi"><b>Faris Hijazi</b></a><br><sub>&#64;FarisHijazi · 161 followers</sub></td>
-<td align="right"><b>1,083</b></td>
-<td align="right">974</td>
-<td align="right">78</td>
+<td><a href="https://github.com/Sol0420"><img src="https://avatars.githubusercontent.com/u/276679400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sol0420"><b>Senior Backend &amp; Distributed Systems Engineer &#124; Senior AI/ML Software Engineer</b></a><br><sub>&#64;Sol0420 · 477 followers</sub></td>
+<td align="right"><b>1,194</b></td>
+<td align="right">1,182</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -198,11 +198,11 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/xlmnxp"><img src="https://avatars.githubusercontent.com/u/20779154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xlmnxp"><b>Salem Yaslem</b></a><br><sub>&#64;xlmnxp · 165 followers</sub></td>
-<td align="right"><b>573</b></td>
-<td align="right">542</td>
-<td align="right">15</td>
+<td align="right"><b>565</b></td>
+<td align="right">537</td>
+<td align="right">14</td>
 <td align="right">0</td>
-<td align="right">4</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -973,14 +973,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mohannad Faihan Otaibi](https://github.com/mo9a7i) <sub>&#64;mo9a7i</sub> | **2,344** | #2 |
 | 🥈 | [nn6n](https://github.com/nn6n) <sub>&#64;nn6n</sub> | **1,401** | #6 |
-| 🥉 | [Dramex](https://github.com/Dramex) <sub>&#64;Dramex</sub> | **269** | #8 |
+| 🥉 | [Dramex](https://github.com/Dramex) <sub>&#64;Dramex</sub> | **290** | #8 |
 | 4 | [Fouad Almalki](https://github.com/Eng-Fouad) <sub>&#64;Eng-Fouad</sub> | **242** | #3 |
 | 5 | [DEV.Sumayyah](https://github.com/Semsemq) <sub>&#64;Semsemq</sub> | **198** | #33 |
 | 6 | [smashah](https://github.com/smashah) <sub>&#64;smashah</sub> | **167** | #4 |
 | 7 | [Timofey Mukha](https://github.com/timofeymukha) <sub>&#64;timofeymukha</sub> | **136** | #17 |
-| 8 | [Abdullah Alqahtani](https://github.com/anqorithm) <sub>&#64;anqorithm</sub> | **112** | #29 |
-| 9 | [Lisandro Dalcin](https://github.com/dalcinl) <sub>&#64;dalcinl</sub> | **97** | #13 |
-| 10 | [Faris Hijazi](https://github.com/FarisHijazi) <sub>&#64;FarisHijazi</sub> | **78** | #10 |
+| 8 | [Faris Hijazi](https://github.com/FarisHijazi) <sub>&#64;FarisHijazi</sub> | **119** | #9 |
+| 9 | [Abdullah Alqahtani](https://github.com/anqorithm) <sub>&#64;anqorithm</sub> | **112** | #29 |
+| 10 | [Lisandro Dalcin](https://github.com/dalcinl) <sub>&#64;dalcinl</sub> | **97** | #13 |
 
 </details>
 
@@ -1024,7 +1024,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 1,027 discovered developers (871 awaiting measurement).
+- **Measured:** 156 of 1,029 discovered developers (873 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 141 in round 1.

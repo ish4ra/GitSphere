@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 424</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 142</sub> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 429</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 142</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -170,21 +170,21 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/savely-krasovsky"><img src="https://avatars.githubusercontent.com/u/5345489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/savely-krasovsky"><b>Savely Krasovsky</b></a><br><sub>&#64;savely-krasovsky · 163 followers</sub></td>
+<td align="right"><b>1,659</b></td>
+<td align="right">1,549</td>
+<td align="right">62</td>
+<td align="right">2</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/wiresock"><img src="https://avatars.githubusercontent.com/u/20592735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wiresock"><b>Vadim Smirnov</b></a><br><sub>&#64;wiresock · 276 followers</sub></td>
 <td align="right"><b>1,606</b></td>
 <td align="right">1,050</td>
 <td align="right">512</td>
 <td align="right">16</td>
 <td align="right">12</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/savely-krasovsky"><img src="https://avatars.githubusercontent.com/u/5345489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/savely-krasovsky"><b>Savely Krasovsky</b></a><br><sub>&#64;savely-krasovsky · 164 followers</sub></td>
-<td align="right"><b>1,577</b></td>
-<td align="right">1,474</td>
-<td align="right">58</td>
-<td align="right">1</td>
-<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -225,8 +225,8 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/KonH"><img src="https://avatars.githubusercontent.com/u/2193940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KonH"><b>KonH</b></a><br><sub>&#64;KonH · 129 followers</sub></td>
-<td align="right"><b>1,275</b></td>
-<td align="right">1,060</td>
+<td align="right"><b>1,297</b></td>
+<td align="right">1,081</td>
 <td align="right">155</td>
 <td align="right">0</td>
 <td align="right">50</td>
@@ -990,7 +990,7 @@
 | 🥈 | [Nikola Milojević](https://github.com/nklmilojevic) <sub>&#64;nklmilojevic</sub> | **1,059** | #2 |
 | 🥉 | [Dragan Spiridonov](https://github.com/proffesor-for-testing) <sub>&#64;proffesor-for-testing</sub> | **916** | #5 |
 | 4 | [Goran Mekić](https://github.com/mekanix) <sub>&#64;mekanix</sub> | **664** | #14 |
-| 5 | [Vadim Smirnov](https://github.com/wiresock) <sub>&#64;wiresock</sub> | **512** | #17 |
+| 5 | [Vadim Smirnov](https://github.com/wiresock) <sub>&#64;wiresock</sub> | **512** | #18 |
 | 6 | [Kristijan Husak](https://github.com/kristijanhusak) <sub>&#64;kristijanhusak</sub> | **495** | #19 |
 | 7 | [rakita](https://github.com/rakita) <sub>&#64;rakita</sub> | **404** | #26 |
 | 8 | [Zeljko](https://github.com/zeljkoX) <sub>&#64;zeljkoX</sub> | **273** | #28 |
@@ -1039,7 +1039,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 424 discovered developers (268 awaiting measurement).
+- **Measured:** 156 of 429 discovered developers (273 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 148 in round 2.

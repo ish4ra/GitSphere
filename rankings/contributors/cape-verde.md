@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Brocy"><img src="https://avatars.githubusercontent.com/u/7512554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brocy"><b>Brocy Centeio</b></a><br><sub>&#64;Brocy · 22 followers</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">164</td>
+<td align="right"><b>235</b></td>
+<td align="right">160</td>
 <td align="right">74</td>
 <td align="right">0</td>
 <td align="right">0</td>

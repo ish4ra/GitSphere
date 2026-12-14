@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/dominican-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 869</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 138</sub> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/dominican-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 138</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;44k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DO.json">JSON</a>
 
 </div>
 
@@ -36,10 +36,10 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jesusantguerrero"><img src="https://avatars.githubusercontent.com/u/17421742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesusantguerrero"><b>Jesus Guerrero Álvarez</b></a><br><sub>&#64;jesusantguerrero · 89 followers</sub></td>
-<td align="right"><b>2,264</b></td>
-<td align="right">1,624</td>
-<td align="right">605</td>
-<td align="right">33</td>
+<td align="right"><b>2,321</b></td>
+<td align="right">1,649</td>
+<td align="right">642</td>
+<td align="right">28</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -98,6 +98,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/SentenciaSQL"><img src="https://avatars.githubusercontent.com/u/24904492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SentenciaSQL"><b>Andrés Frías</b></a><br><sub>&#64;SentenciaSQL · 4 followers</sub></td>
+<td align="right"><b>1,094</b></td>
+<td align="right">774</td>
+<td align="right">270</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/Jadhielv"><img src="https://avatars.githubusercontent.com/u/24376900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jadhielv"><b>Jadhiel Vélez</b></a><br><sub>&#64;Jadhielv · 218 followers</sub></td>
 <td align="right"><b>1,035</b></td>
 <td align="right">670</td>
@@ -106,7 +115,7 @@
 <td align="right">20</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/AbelRomann"><img src="https://avatars.githubusercontent.com/u/183033183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbelRomann"><b>AbelRomann</b></a><br><sub>&#64;AbelRomann · 0 followers</sub></td>
 <td align="right"><b>1,020</b></td>
 <td align="right">987</td>
@@ -115,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/xeno097"><img src="https://avatars.githubusercontent.com/u/42520800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeno097"><b>xeno097</b></a><br><sub>&#64;xeno097 · 101 followers</sub></td>
 <td align="right"><b>980</b></td>
 <td align="right">180</td>
@@ -124,22 +133,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/Rudxain"><img src="https://avatars.githubusercontent.com/u/76864299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rudxain"><b>Ricardo Fernández Serrata</b></a><br><sub>&#64;Rudxain · 91 followers</sub></td>
 <td align="right"><b>955</b></td>
 <td align="right">754</td>
 <td align="right">59</td>
 <td align="right">29</td>
 <td align="right">90</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/SentenciaSQL"><img src="https://avatars.githubusercontent.com/u/24904492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SentenciaSQL"><b>Andrés Frías</b></a><br><sub>&#64;SentenciaSQL · 4 followers</sub></td>
-<td align="right"><b>938</b></td>
-<td align="right">681</td>
-<td align="right">209</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -983,13 +983,13 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Max Castro](https://github.com/kaioken) <sub>&#64;kaioken</sub> | **2,918** | #1 |
-| 🥈 | [Jesus Guerrero Álvarez](https://github.com/jesusantguerrero) <sub>&#64;jesusantguerrero</sub> | **605** | #2 |
+| 🥈 | [Jesus Guerrero Álvarez](https://github.com/jesusantguerrero) <sub>&#64;jesusantguerrero</sub> | **642** | #2 |
 | 🥉 | [Kelvis Guerrero](https://github.com/Kelvis123456) <sub>&#64;Kelvis123456</sub> | **368** | #6 |
 | 4 | [Alan Hamlett](https://github.com/alanhamlett) <sub>&#64;alanhamlett</sub> | **337** | #8 |
 | 5 | [Pedro Hernández](https://github.com/peopleworks) <sub>&#64;peopleworks</sub> | **328** | #4 |
-| 6 | [Christian Vasquez](https://github.com/chrisvasqm) <sub>&#64;chrisvasqm</sub> | **266** | #18 |
-| 7 | [xeno097](https://github.com/xeno097) <sub>&#64;xeno097</sub> | **212** | #11 |
-| 8 | [Andrés Frías](https://github.com/SentenciaSQL) <sub>&#64;SentenciaSQL</sub> | **209** | #13 |
+| 6 | [Andrés Frías](https://github.com/SentenciaSQL) <sub>&#64;SentenciaSQL</sub> | **270** | #9 |
+| 7 | [Christian Vasquez](https://github.com/chrisvasqm) <sub>&#64;chrisvasqm</sub> | **266** | #18 |
+| 8 | [xeno097](https://github.com/xeno097) <sub>&#64;xeno097</sub> | **212** | #12 |
 | 9 | [Victor Rosario](https://github.com/Victor1890) <sub>&#64;Victor1890</sub> | **198** | #14 |
 | 10 | [Gerlin Miguel Nolasco Hernandez](https://github.com/gntech-dev) <sub>&#64;gntech-dev</sub> | **157** | #17 |
 
@@ -1001,13 +1001,13 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Max Castro](https://github.com/kaioken) <sub>&#64;kaioken</sub> | **974** | #1 |
-| 🥈 | [xeno097](https://github.com/xeno097) <sub>&#64;xeno097</sub> | **587** | #11 |
-| 🥉 | [Jadhiel Vélez](https://github.com/Jadhielv) <sub>&#64;Jadhielv</sub> | **280** | #9 |
+| 🥈 | [xeno097](https://github.com/xeno097) <sub>&#64;xeno097</sub> | **587** | #12 |
+| 🥉 | [Jadhiel Vélez](https://github.com/Jadhielv) <sub>&#64;Jadhielv</sub> | **280** | #10 |
 | 4 | [Joel Alberto B.V.](https://github.com/JoelAlBenitez) <sub>&#64;JoelAlBenitez</sub> | **61** | #16 |
 | 5 | [Alan Hamlett](https://github.com/alanhamlett) <sub>&#64;alanhamlett</sub> | **40** | #8 |
-| 6 | [Jesus Guerrero Álvarez](https://github.com/jesusantguerrero) <sub>&#64;jesusantguerrero</sub> | **33** | #2 |
-| 7 | [Christopher Méndez](https://github.com/mcmchris) <sub>&#64;mcmchris</sub> | **30** | #21 |
-| 8 | [Ricardo Fernández Serrata](https://github.com/Rudxain) <sub>&#64;Rudxain</sub> | **29** | #12 |
+| 6 | [Christopher Méndez](https://github.com/mcmchris) <sub>&#64;mcmchris</sub> | **30** | #21 |
+| 7 | [Ricardo Fernández Serrata](https://github.com/Rudxain) <sub>&#64;Rudxain</sub> | **29** | #13 |
+| 8 | [Jesus Guerrero Álvarez](https://github.com/jesusantguerrero) <sub>&#64;jesusantguerrero</sub> | **28** | #2 |
 | 9 | [Javis V. Pérez](https://github.com/javisperez) <sub>&#64;javisperez</sub> | **27** | #42 |
 | 10 | [Enel Almonte](https://github.com/enelramon) <sub>&#64;enelramon</sub> | **13** | #44 |
 
@@ -1022,11 +1022,11 @@
 | 🥈 | [Victor Rosario](https://github.com/Victor1890) <sub>&#64;Victor1890</sub> | **206** | #14 |
 | 🥉 | [Jorge Acosta](https://github.com/JLAcostaEC) <sub>&#64;JLAcostaEC</sub> | **99** | #23 |
 | 4 | [Eudris Cabrera Rodriguez](https://github.com/ecabrerar) <sub>&#64;ecabrerar</sub> | **93** | #39 |
-| 5 | [Ricardo Fernández Serrata](https://github.com/Rudxain) <sub>&#64;Rudxain</sub> | **90** | #12 |
+| 5 | [Ricardo Fernández Serrata](https://github.com/Rudxain) <sub>&#64;Rudxain</sub> | **90** | #13 |
 | 6 | [DenisseDelaCruz12](https://github.com/DenisseDelaCruz12) <sub>&#64;DenisseDelaCruz12</sub> | **84** | #45 |
 | 7 | [Pedro Hernández](https://github.com/peopleworks) <sub>&#64;peopleworks</sub> | **56** | #4 |
 | 8 | [Jorysniel Mata Núñez](https://github.com/mataHash) <sub>&#64;mataHash</sub> | **33** | #25 |
-| 9 | [Jadhiel Vélez](https://github.com/Jadhielv) <sub>&#64;Jadhielv</sub> | **20** | #9 |
+| 9 | [Jadhiel Vélez](https://github.com/Jadhielv) <sub>&#64;Jadhielv</sub> | **20** | #10 |
 | 10 | [Graviel Peralta Vásquez](https://github.com/GravielPV) <sub>&#64;GravielPV</sub> | **19** | #27 |
 
 </details>
@@ -1035,7 +1035,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 182 of 869 discovered developers (687 awaiting measurement).
+- **Measured:** 182 of 1,112 discovered developers (930 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 134 in round 1.

@@ -80,15 +80,6 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/DillerOFire"><img src="https://avatars.githubusercontent.com/u/47590233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DillerOFire"><b>VerpaSRP</b></a><br><sub>&#64;DillerOFire · 14 followers</sub></td>
-<td align="right"><b>207</b></td>
-<td align="right">198</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/VisionVerse"><img src="https://avatars.githubusercontent.com/u/154716884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VisionVerse"><b>Vision Verse</b></a><br><sub>&#64;VisionVerse · 15 followers</sub></td>
 <td align="right"><b>206</b></td>
 <td align="right">196</td>
@@ -97,7 +88,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/advanced-rising"><img src="https://avatars.githubusercontent.com/u/34502254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/advanced-rising"><b>risingcore</b></a><br><sub>&#64;advanced-rising · 56 followers</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">193</td>
@@ -106,10 +97,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/AkulaD"><img src="https://avatars.githubusercontent.com/u/142792940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkulaD"><b>shaka banuasta</b></a><br><sub>&#64;AkulaD · 11 followers</sub></td>
-<td align="right"><b>170</b></td>
-<td align="right">149</td>
+<td align="right"><b>188</b></td>
+<td align="right">165</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/DillerOFire"><img src="https://avatars.githubusercontent.com/u/47590233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DillerOFire"><b>VerpaSRP</b></a><br><sub>&#64;DillerOFire · 14 followers</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">171</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -189,8 +189,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/uferis"><img src="https://avatars.githubusercontent.com/u/129547584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uferis"><b>Emka</b></a><br><sub>&#64;uferis · 0 followers</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">63</td>
+<td align="right"><b>95</b></td>
+<td align="right">60</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/lijiaxing1997"><img src="https://avatars.githubusercontent.com/u/34918652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lijiaxing1997"><b>lijiaxing1997</b></a><br><sub>&#64;lijiaxing1997 · 218 followers</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">25</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/qunalpha"><img src="https://avatars.githubusercontent.com/u/194751071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qunalpha"><b>Quna</b></a><br><sub>&#64;qunalpha · 2 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">38</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/stupiddev23"><img src="https://avatars.githubusercontent.com/u/257037844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stupiddev23"><b>stupiddev</b></a><br><sub>&#64;stupiddev23 · 0 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">36</td>
@@ -268,22 +277,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Evan0706"><img src="https://avatars.githubusercontent.com/u/224360741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Evan0706"><b>Yifan Wang</b></a><br><sub>&#64;Evan0706 · 2 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">25</td>
 <td align="right">6</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/lijiaxing1997"><img src="https://avatars.githubusercontent.com/u/34918652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lijiaxing1997"><b>lijiaxing1997</b></a><br><sub>&#64;lijiaxing1997 · 218 followers</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">26</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -757,7 +757,7 @@
 | 🥇 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **24** | #12 |
 | 🥈 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **15** | #36 |
 | 🥉 | [lavrent](https://github.com/lavrentious) <sub>&#64;lavrentious</sub> | **9** | #13 |
-| 4 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **6** | #28 |
+| 4 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **6** | #29 |
 | 5 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **6** | #45 |
 | 6 | [Namit Kaushik](https://github.com/Foxtrot81) <sub>&#64;Foxtrot81</sub> | **5** | #35 |
 | 7 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **3** | #25 |
@@ -774,7 +774,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #36 |
 | 🥈 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **2** | #25 |
-| 🥉 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **1** | #28 |
+| 🥉 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **1** | #29 |
 
 </details>
 
@@ -788,11 +788,11 @@
 | 🥉 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **5** | #45 |
 | 4 | [Radless0](https://github.com/Radless0) <sub>&#64;Radless0</sub> | **3** | #23 |
 | 5 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **3** | #25 |
-| 6 | [dl4194](https://github.com/dl4194) <sub>&#64;dl4194</sub> | **2** | #14 |
-| 7 | [Meresye](https://github.com/Meresye) <sub>&#64;Meresye</sub> | **2** | #17 |
-| 8 | [Tsung](https://github.com/tsung-sc) <sub>&#64;tsung-sc</sub> | **2** | #34 |
-| 9 | [Koekenpan333](https://github.com/Koekenpan333) <sub>&#64;Koekenpan333</sub> | **2** | #38 |
-| 10 | [JOHNXTOPS](https://github.com/johnxedge) <sub>&#64;johnxedge</sub> | **2** | #57 |
+| 6 | [lijiaxing1997](https://github.com/lijiaxing1997) <sub>&#64;lijiaxing1997</sub> | **3** | #26 |
+| 7 | [dl4194](https://github.com/dl4194) <sub>&#64;dl4194</sub> | **2** | #14 |
+| 8 | [Meresye](https://github.com/Meresye) <sub>&#64;Meresye</sub> | **2** | #17 |
+| 9 | [Tsung](https://github.com/tsung-sc) <sub>&#64;tsung-sc</sub> | **2** | #34 |
+| 10 | [Koekenpan333](https://github.com/Koekenpan333) <sub>&#64;Koekenpan333</sub> | **2** | #38 |
 
 </details>
 

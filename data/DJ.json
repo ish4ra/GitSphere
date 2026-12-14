@@ -5,7 +5,7 @@
 "country": {"code":"DJ","name":"Djibouti","slug":"djibouti"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":147,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":25,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":147,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":37,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQwlCNg","name":"sakinah","nameWithOwner":"moustapha-aden/sakinah","url":"https://github.com/moustapha-aden/sakinah","description":"Sakīnah est Une application mobile dédiée aux invocations et adkâr islamiques, conçue pour faciliter l'accès aux invocations authentiques et vous aider à les i…","stars":10,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-12-29T12:33:25Z","pushedAt":"2026-10-28T08:18:19Z","archived":false,"owner":{"login":"moustapha-aden","name":"MOUSTAPHA ADEN DIRIYEH","type":"User","url":"https://github.com/moustapha-aden","location":"Djibouti Dj","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMzg4OTEwMA==","name":"csharpdiameterstack","nameWithOwner":"inamkhosa/csharpdiameterstack","url":"https://github.com/inamkhosa/csharpdiameterstack","description":"Diameter Protocol Stack Implemented in C#. Supports Diameter Base RFC 6733 and RFC 4006). This implementation contains Sample Diameter Credit Control Requests…","stars":5,"forks":2,"primaryLanguage":"C#","license":null,"createdAt":"2013-10-26T18:55:05Z","pushedAt":"2017-05-29T11:33:41Z","archived":false,"owner":{"login":"inamkhosa","name":"Inam","type":"User","url":"https://github.com/inamkhosa","location":"Dubai, Islamabad, Djibouti","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOH5iDAQ","name":"astro-design-system","nameWithOwner":"kadra229/astro-design-system","url":"https://github.com/kadra229/astro-design-system","description":null,"stars":0,"forks":0,"primaryLanguage":"Astro","license":{"spdxId":"MIT"},"createdAt":"2022-08-29T06:11:19Z","pushedAt":"2022-08-29T06:11:59Z","archived":false,"owner":{"login":"kadra229","name":"Kadra Hassan","type":"User","url":"https://github.com/kadra229","location":"djibouti","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOH5kyTA","name":"shopify-react-astro","nameWithOwner":"kaltounqali/shopify-react-astro","url":"https://github.com/kaltounqali/shopify-react-astro","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2022-08-29T08:36:40Z","pushedAt":"2022-08-29T08:36:40Z","archived":false,"owner":{"login":"kaltounqali","name":"Kaltoun ismael","type":"User","url":"https://github.com/kaltounqali","location":"DJIBOUTI","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "38ffdbd23de46dc3",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "7ea195e901eaca7d",
+"updatedAt": "2026-12-14T00:27:15.221Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-14T00:27:15.221Z"
 }

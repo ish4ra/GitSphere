@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 897</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 115</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 898</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 115</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>897</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>898</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
 
 </div>
 
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/nezvers"><img src="https://avatars.githubusercontent.com/u/26794315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nezvers"><b>Agnis Aldiņš &quot;NeZvērs&quot;</b></a><br><sub>&#64;nezvers</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">65</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/abdulhakim-altunkaya"><img src="https://avatars.githubusercontent.com/u/83095824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulhakim-altunkaya"><b>Abdulhakim</b></a><br><sub>&#64;abdulhakim-altunkaya</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>127</b></td>
 <td align="right">116</td>
 <td><sub>Riga</sub></td>
 </tr>
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–897
+### Ranks 101–898
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1185,374 +1185,375 @@
 | 535 | [Ernests Kečko](https://github.com/banesto) <sub>&#64;banesto</sub> | **6** | 0 | <sub>Riga, Latvia</sub> |
 | 536 | [Dmitrij Smirnov](https://github.com/DimaSmirnov) <sub>&#64;DimaSmirnov</sub> | **6** | 0 | <sub>Riga, Latvia</sub> |
 | 537 | [Raivis Lancetovs](https://github.com/emoRaivis) <sub>&#64;emoRaivis</sub> | **6** | 0 | <sub>Riga, Latvia</sub> |
-| 538 | [Artem Murugov](https://github.com/foroco) <sub>&#64;foroco</sub> | **5** | 1 | <sub>Riga, Latvia</sub> |
-| 539 | [&#91;aka&#93;bomb](https://github.com/b0mbie) <sub>&#64;b0mbie</sub> | **4** | 42 | <sub>Latvia</sub> |
-| 540 | [Dainis Brjuhoveckis](https://github.com/dainis-brjuhoveckis) <sub>&#64;dainis-brjuhoveckis</sub> | **4** | 42 | <sub>Latvia</sub> |
-| 541 | [Alexander Petrenko](https://github.com/petrenko-alex) <sub>&#64;petrenko-alex</sub> | **4** | 25 | <sub>Riga, Latvia</sub> |
-| 542 | [Anna Samborska](https://github.com/AnnaSam48) <sub>&#64;AnnaSam48</sub> | **4** | 24 | <sub>Riga, Latvia</sub> |
-| 543 | [Sofia Dyshlovaya](https://github.com/mechanical-echo) <sub>&#64;mechanical-echo</sub> | **4** | 19 | <sub>Latvia</sub> |
-| 544 | [Zeus](https://github.com/ZeusDevv) <sub>&#64;ZeusDevv</sub> | **4** | 19 | <sub>Latvia</sub> |
-| 545 | [AndrejsGrocs](https://github.com/AndrejsGrocs) <sub>&#64;AndrejsGrocs</sub> | **4** | 18 | <sub>Latvia</sub> |
-| 546 | [Deniss](https://github.com/TiPSYDiPSY) <sub>&#64;TiPSYDiPSY</sub> | **4** | 15 | <sub>Latvia, Riga</sub> |
-| 547 | [KV](https://github.com/vinters768) <sub>&#64;vinters768</sub> | **4** | 12 | <sub>Riga, Latvia</sub> |
-| 548 | [Valentins Jegorovs](https://github.com/vjegorovs) <sub>&#64;vjegorovs</sub> | **4** | 12 | <sub>Riga, Latvia</sub> |
-| 549 | [Gennady Samsonov](https://github.com/gennadys) <sub>&#64;gennadys</sub> | **4** | 10 | <sub>Riga, Latvia</sub> |
-| 550 | [Elias Nichupienko](https://github.com/hanggard) <sub>&#64;hanggard</sub> | **4** | 9 | <sub>Latvia</sub> |
-| 551 | [Andrejs Semovs](https://github.com/andrejs) <sub>&#64;andrejs</sub> | **4** | 8 | <sub>Riga, Latvia</sub> |
-| 552 | [Gatis Saulitis](https://github.com/sitags3) <sub>&#64;sitags3</sub> | **4** | 8 | <sub>Latvia</sub> |
-| 553 | [Andrejs Kijonoks](https://github.com/Andralisimus) <sub>&#64;Andralisimus</sub> | **4** | 7 | <sub>Latvia</sub> |
-| 554 | [Andrey V Kravchuk](https://github.com/andrey-vk) <sub>&#64;andrey-vk</sub> | **4** | 4 | <sub>Riga, Latvia</sub> |
-| 555 | [Marija Isupova](https://github.com/misupova) <sub>&#64;misupova</sub> | **4** | 4 | <sub>Latvia</sub> |
-| 556 | [Alexander Udodov](https://github.com/alexanderudodov) <sub>&#64;alexanderudodov</sub> | **4** | 3 | <sub>Latvia, Riga</sub> |
-| 557 | [Nika](https://github.com/alienxnymph) <sub>&#64;alienxnymph</sub> | **4** | 2 | <sub>Latvia</sub> |
-| 558 | [diza](https://github.com/dizanskyy) <sub>&#64;dizanskyy</sub> | **4** | 2 | <sub>latvia</sub> |
-| 559 | [Arthur](https://github.com/IntracellularDark10) <sub>&#64;IntracellularDark10</sub> | **4** | 2 | <sub>Latvia</sub> |
-| 560 | [strazyyy](https://github.com/strazyyy) <sub>&#64;strazyyy</sub> | **4** | 2 | <sub>Latvia</sub> |
-| 561 | [mx](https://github.com/mx-alex) <sub>&#64;mx-alex</sub> | **4** | 1 | <sub>Latvia Liepaya</sub> |
-| 562 | [Janis Lapins](https://github.com/a4webdev) <sub>&#64;a4webdev</sub> | **4** | 0 | <sub>Riga, Latvia</sub> |
-| 563 | [Dāgs Grīnbergs](https://github.com/NomadicDaggy) <sub>&#64;NomadicDaggy</sub> | **4** | 0 | <sub>Olaine, Latvia</sub> |
-| 564 | [Illia Chupryna](https://github.com/oneslaught) <sub>&#64;oneslaught</sub> | **4** | 0 | <sub>Latvia, Riga</sub> |
-| 565 | [Denis](https://github.com/apprell) <sub>&#64;apprell</sub> | **3** | 0 | <sub>Latvia, Riga</sub> |
-| 566 | [Edgars](https://github.com/Edgarins29) <sub>&#64;Edgarins29</sub> | **3** | 0 | <sub>Riga, Latvia</sub> |
-| 567 | [Jecis](https://github.com/jecis-repos) <sub>&#64;jecis-repos</sub> | **3** | 0 | <sub>Latvia</sub> |
-| 568 | [Kaspars](https://github.com/Kasiits) <sub>&#64;Kasiits</sub> | **3** | 0 | <sub>Latvia</sub> |
-| 569 | [Nandhana Pushpakaran](https://github.com/nandhanapushpakaran) <sub>&#64;nandhanapushpakaran</sub> | **2** | 10 | <sub>Latvia</sub> |
-| 570 | [Mikhail Esemchik](https://github.com/mikhailesemchik-ui) <sub>&#64;mikhailesemchik-ui</sub> | **1** | 8 | <sub>Latvia</sub> |
-| 571 | [Alens Aleksandrs](https://github.com/AlensAleksandrs) <sub>&#64;AlensAleksandrs</sub> | **1** | 7 | <sub>Riga, Latvia</sub> |
-| 572 | [Abhijith Sivakumar](https://github.com/Abhijith-Sivakumar-Rekha) <sub>&#64;Abhijith-Sivakumar-Rekha</sub> | **1** | 6 | <sub>Latvia, riga</sub> |
-| 573 | [Leons](https://github.com/leoleoniids) <sub>&#64;leoleoniids</sub> | **1** | 1 | <sub>Latvia</sub> |
-| 574 | [Nizami Islamovs](https://github.com/nislamovs) <sub>&#64;nislamovs</sub> | **0** | 55 | <sub>Riga, Latvia</sub> |
-| 575 | [Ilja Karpovs](https://github.com/19th) <sub>&#64;19th</sub> | **0** | 47 | <sub>Latvia, Riga</sub> |
-| 576 | [Liene Krista Neimane](https://github.com/LucyferYX) <sub>&#64;LucyferYX</sub> | **0** | 40 | <sub>Latvia</sub> |
-| 577 | [Agris Engelis](https://github.com/Artifiction1) <sub>&#64;Artifiction1</sub> | **0** | 39 | <sub>Latvia Riga</sub> |
-| 578 | [Dzintars](https://github.com/dzintars-magons) <sub>&#64;dzintars-magons</sub> | **0** | 34 | <sub>Riga, Latvia</sub> |
-| 579 | [Vitalij Karpusha](https://github.com/karpusa) <sub>&#64;karpusa</sub> | **0** | 34 | <sub>Riga, Latvia</sub> |
-| 580 | [Edgar Puce](https://github.com/PuceEdgar) <sub>&#64;PuceEdgar</sub> | **0** | 33 | <sub>Latvia</sub> |
-| 581 | [Ronalds](https://github.com/lv88h) <sub>&#64;lv88h</sub> | **0** | 32 | <sub>Jūrmala, Latvia</sub> |
-| 582 | [Aleksis Ūdris](https://github.com/aleksis-udris) <sub>&#64;aleksis-udris</sub> | **0** | 29 | <sub>Latvia</sub> |
-| 583 | [Juris Kucinskis](https://github.com/jilvins) <sub>&#64;jilvins</sub> | **0** | 29 | <sub>Latvia</sub> |
-| 584 | [Reinis Detlavs](https://github.com/ReinisD3) <sub>&#64;ReinisD3</sub> | **0** | 29 | <sub>Riga, Latvia</sub> |
-| 585 | [Toufic Jandah](https://github.com/TAJKING10) <sub>&#64;TAJKING10</sub> | **0** | 29 | <sub>LATVIA,RIGA</sub> |
-| 586 | [Gowrish Bhandary](https://github.com/gowrishsbhandary) <sub>&#64;gowrishsbhandary</sub> | **0** | 28 | <sub>Riga, Latvia</sub> |
-| 587 | [anazalu](https://github.com/anazalu) <sub>&#64;anazalu</sub> | **0** | 26 | <sub>Latvia</sub> |
-| 588 | [David Amirkhanov](https://github.com/davidamirkhanov) <sub>&#64;davidamirkhanov</sub> | **0** | 26 | <sub>Riga, Latvia</sub> |
-| 589 | [Daniel Varava](https://github.com/dvarava) <sub>&#64;dvarava</sub> | **0** | 26 | <sub>Riga, Latvia</sub> |
-| 590 | [Mirali Mammadzada](https://github.com/miralimammadzada) <sub>&#64;miralimammadzada</sub> | **0** | 25 | <sub>Latvia</sub> |
-| 591 | [Mihails Smirnovs](https://github.com/msmirnovs) <sub>&#64;msmirnovs</sub> | **0** | 25 | <sub>Riga, Latvia</sub> |
-| 592 | [Yerbol Alimbaev](https://github.com/a1imbaev) <sub>&#64;a1imbaev</sub> | **0** | 24 | <sub>Riga, Latvia</sub> |
-| 593 | [Valda B.](https://github.com/Valda1) <sub>&#64;Valda1</sub> | **0** | 24 | <sub>Latvia</sub> |
-| 594 | [adrianskalvis](https://github.com/adrianskalvis) <sub>&#64;adrianskalvis</sub> | **0** | 23 | <sub>Latvia</sub> |
-| 595 | [Andris](https://github.com/andrisdru) <sub>&#64;andrisdru</sub> | **0** | 22 | <sub>Latvia /</sub> |
-| 596 | [Vlad Sergy](https://github.com/drylb) <sub>&#64;drylb</sub> | **0** | 22 | <sub>Riga, Latvia</sub> |
-| 597 | [ilvis](https://github.com/IlvisFaulbaums) <sub>&#64;IlvisFaulbaums</sub> | **0** | 22 | <sub>Latvia</sub> |
-| 598 | [Mārtiņš](https://github.com/liepumartins) <sub>&#64;liepumartins</sub> | **0** | 22 | <sub>Latvia</sub> |
-| 599 | [Vadim Grunenko](https://github.com/vadigru) <sub>&#64;vadigru</sub> | **0** | 22 | <sub>Riga, Latvia</sub> |
-| 600 | [Aigars Kaufelds](https://github.com/Aigars95) <sub>&#64;Aigars95</sub> | **0** | 21 | <sub>Latvia</sub> |
-| 601 | [Alish Vankawala](https://github.com/alish22) <sub>&#64;alish22</sub> | **0** | 21 | <sub>Riga, Latvia</sub> |
-| 602 | [Andrey Makeyev](https://github.com/andrey-makeyev) <sub>&#64;andrey-makeyev</sub> | **0** | 21 | <sub>Riga, Latvia</sub> |
-| 603 | [balabanas](https://github.com/balabanas) <sub>&#64;balabanas</sub> | **0** | 21 | <sub>Latvia</sub> |
-| 604 | [Ivars Briedis](https://github.com/IvarsGoldingen) <sub>&#64;IvarsGoldingen</sub> | **0** | 21 | <sub>Latvia</sub> |
-| 605 | [Sriram](https://github.com/Lord-Ram) <sub>&#64;Lord-Ram</sub> | **0** | 21 | <sub>Latvia</sub> |
-| 606 | [Aleksandrs](https://github.com/sabreatom) <sub>&#64;sabreatom</sub> | **0** | 21 | <sub>Riga, Latvia</sub> |
-| 607 | [Andris Paškovskis](https://github.com/TheAliter) <sub>&#64;TheAliter</sub> | **0** | 21 | <sub>Latvia</sub> |
-| 608 | [AARON SEBASTIAN](https://github.com/aaronsebast) <sub>&#64;aaronsebast</sub> | **0** | 20 | <sub>RIGA, LATVIA</sub> |
-| 609 | [Anna Kos](https://github.com/hahatanka) <sub>&#64;hahatanka</sub> | **0** | 20 | <sub>Latvia</sub> |
-| 610 | [lubuger](https://github.com/lubuger) <sub>&#64;lubuger</sub> | **0** | 20 | <sub>Latvia</sub> |
-| 611 | [Artūrs Tkačenko](https://github.com/arturs03) <sub>&#64;arturs03</sub> | **0** | 19 | <sub>Latvia</sub> |
-| 612 | [Guntars Strogonovs](https://github.com/gun4as) <sub>&#64;gun4as</sub> | **0** | 19 | <sub>Latvia</sub> |
-| 613 | [AlekseiDiadiaev](https://github.com/AlekseiDiadiaev) <sub>&#64;AlekseiDiadiaev</sub> | **0** | 18 | <sub>Riga, Latvia</sub> |
-| 614 | [Ilze Savicka](https://github.com/Altyelf) <sub>&#64;Altyelf</sub> | **0** | 18 | <sub>Riga, Latvia</sub> |
-| 615 | [Dagnis Iljins](https://github.com/dagnisiljins) <sub>&#64;dagnisiljins</sub> | **0** | 18 | <sub>Riga, Latvia</sub> |
-| 616 | [Egor Iakobson](https://github.com/NellasTerton) <sub>&#64;NellasTerton</sub> | **0** | 18 | <sub>Riga, Latvia</sub> |
-| 617 | [zshstacks](https://github.com/zshstacks) <sub>&#64;zshstacks</sub> | **0** | 18 | <sub>Latvia, Riga</sub> |
-| 618 | [Alina Zumente](https://github.com/AlinaZumente) <sub>&#64;AlinaZumente</sub> | **0** | 17 | <sub>Riga, Latvia</sub> |
-| 619 | [Martin](https://github.com/blteblte) <sub>&#64;blteblte</sub> | **0** | 17 | <sub>Latvia</sub> |
-| 620 | [dan&#95;bar](https://github.com/Daniils12334) <sub>&#64;Daniils12334</sub> | **0** | 17 | <sub>Riga, Latvia</sub> |
-| 621 | [Kaspars Cernovskis](https://github.com/KC1987) <sub>&#64;KC1987</sub> | **0** | 17 | <sub>Riga, Latvia</sub> |
-| 622 | [Mikus Riekstins](https://github.com/mikusriekstins) <sub>&#64;mikusriekstins</sub> | **0** | 17 | <sub>Riga, Latvia</sub> |
-| 623 | [Edisyo](https://github.com/edisyo) <sub>&#64;edisyo</sub> | **0** | 16 | <sub>Latvia, Riga</sub> |
-| 624 | [Ivo capins](https://github.com/hotabics) <sub>&#64;hotabics</sub> | **0** | 16 | <sub>Latvia</sub> |
-| 625 | [Daniel](https://github.com/23DP2DVeli) <sub>&#64;23DP2DVeli</sub> | **0** | 15 | <sub>Latvia</sub> |
-| 626 | [Andris Dirins](https://github.com/adirins) <sub>&#64;adirins</sub> | **0** | 15 | <sub>Latvia</sub> |
-| 627 | [Aleksandra Rjabova](https://github.com/alexarjabova) <sub>&#64;alexarjabova</sub> | **0** | 15 | <sub>Latvia, Daugavpils</sub> |
-| 628 | [Dainis Berzins](https://github.com/db533) <sub>&#64;db533</sub> | **0** | 15 | <sub>Riga, Latvia</sub> |
-| 629 | [Sidorcenko](https://github.com/Deather2) <sub>&#64;Deather2</sub> | **0** | 15 | <sub>Latvia, Liepaja</sub> |
-| 630 | [Gerda Diteriha](https://github.com/Hexal16) <sub>&#64;Hexal16</sub> | **0** | 15 | <sub>Riga, Latvia</sub> |
-| 631 | [Martins Kalnins](https://github.com/kalninsmartins1) <sub>&#64;kalninsmartins1</sub> | **0** | 15 | <sub>Latvia</sub> |
-| 632 | [Liene Spalvina](https://github.com/LieneSpalvina) <sub>&#64;LieneSpalvina</sub> | **0** | 15 | <sub>Latvia</sub> |
-| 633 | [Aleksejs](https://github.com/Alekseylv) <sub>&#64;Alekseylv</sub> | **0** | 14 | <sub>Riga, Latvia</sub> |
-| 634 | [AlexeyZrelov](https://github.com/AlexeyZrelov) <sub>&#64;AlexeyZrelov</sub> | **0** | 14 | <sub>Latvia</sub> |
-| 635 | [Arthur Ziemelis](https://github.com/arturiklive) <sub>&#64;arturiklive</sub> | **0** | 14 | <sub>Latvia, Riga</sub> |
-| 636 | [Aleksandrs Stahovskis](https://github.com/belikellwyd) <sub>&#64;belikellwyd</sub> | **0** | 14 | <sub>Latvia, Riga</sub> |
-| 637 | [Davids](https://github.com/daavids) <sub>&#64;daavids</sub> | **0** | 14 | <sub>Latvia</sub> |
-| 638 | [Davis T.](https://github.com/JoyPlays) <sub>&#64;JoyPlays</sub> | **0** | 14 | <sub>Latvia</sub> |
-| 639 | [P. Huhrjanskis](https://github.com/neizek) <sub>&#64;neizek</sub> | **0** | 14 | <sub>Riga, Latvia</sub> |
-| 640 | [vladimir gaidar](https://github.com/vladimir1956) <sub>&#64;vladimir1956</sub> | **0** | 14 | <sub>latvia</sub> |
-| 641 | [Alise](https://github.com/alisev) <sub>&#64;alisev</sub> | **0** | 13 | <sub>Latvia</sub> |
-| 642 | [KarlisLauris](https://github.com/KarlisLauris) <sub>&#64;KarlisLauris</sub> | **0** | 13 | <sub>Riga, Latvia</sub> |
-| 643 | [Dmitrijs Samsins](https://github.com/AccentureMacr0s) <sub>&#64;AccentureMacr0s</sub> | **0** | 12 | <sub>Latvia</sub> |
-| 644 | [Adilbek Ramazanov](https://github.com/adilbekramazanov) <sub>&#64;adilbekramazanov</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
-| 645 | [Artis Leilands](https://github.com/ALeilands) <sub>&#64;ALeilands</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
-| 646 | [Alyona Yefymenko](https://github.com/alena-yefymenko) <sub>&#64;alena-yefymenko</sub> | **0** | 12 | <sub>Latvia</sub> |
-| 647 | [Aleshazy](https://github.com/Aleshazy) <sub>&#64;Aleshazy</sub> | **0** | 12 | <sub>Latvia</sub> |
-| 648 | [Alex](https://github.com/Alexshl) <sub>&#64;Alexshl</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
-| 649 | [Valdis Arelis](https://github.com/Areulius) <sub>&#64;Areulius</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
-| 650 | [brul1ka!!](https://github.com/brul1ka) <sub>&#64;brul1ka</sub> | **0** | 12 | <sub>Latvia</sub> |
-| 651 | [edgazele](https://github.com/edgazele) <sub>&#64;edgazele</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
-| 652 | [LightSrc](https://github.com/LightSrc) <sub>&#64;LightSrc</sub> | **0** | 12 | <sub>Rīga, Latvia</sub> |
-| 653 | [Alexander Kvasa](https://github.com/nordex2333) <sub>&#64;nordex2333</sub> | **0** | 12 | <sub>Riga/Latvia</sub> |
-| 654 | [Muhammadqodir Olimjonov](https://github.com/olimjonof) <sub>&#64;olimjonof</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
-| 655 | [opsktl](https://github.com/opsktl) <sub>&#64;opsktl</sub> | **0** | 12 | <sub>Latvia</sub> |
-| 656 | [Eriks](https://github.com/orthrus2106) <sub>&#64;orthrus2106</sub> | **0** | 12 | <sub>Latvia, Riga</sub> |
-| 657 | [sniegs](https://github.com/oskarsVismanis) <sub>&#64;oskarsVismanis</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
-| 658 | [Romāns Prokopjevs](https://github.com/Romans-Sleepwalking) <sub>&#64;Romans-Sleepwalking</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
-| 659 | [Roman](https://github.com/romazura) <sub>&#64;romazura</sub> | **0** | 12 | <sub>Latvia, Riga</sub> |
-| 660 | [Daniils](https://github.com/Spector255) <sub>&#64;Spector255</sub> | **0** | 12 | <sub>Latvia</sub> |
-| 661 | [Renārs Pilāns](https://github.com/23DP4RPila) <sub>&#64;23DP4RPila</sub> | **0** | 11 | <sub>Latvia</sub> |
-| 662 | [Aleksandra Červinska](https://github.com/a13xa) <sub>&#64;a13xa</sub> | **0** | 11 | <sub>Riga, Latvia</sub> |
-| 663 | [Abhishek Bisht](https://github.com/abhishekbisht0027) <sub>&#64;abhishekbisht0027</sub> | **0** | 11 | <sub>Latvia</sub> |
-| 664 | [Jevgēnijs Šenderovičs](https://github.com/Eugenio36) <sub>&#64;Eugenio36</sub> | **0** | 11 | <sub>Latvia</sub> |
-| 665 | [Firad56A](https://github.com/Firad56A) <sub>&#64;Firad56A</sub> | **0** | 11 | <sub>Latvia</sub> |
-| 666 | [Gints](https://github.com/goo-oog) <sub>&#64;goo-oog</sub> | **0** | 11 | <sub>Latvia, Jūrmala</sub> |
-| 667 | [Pavels Sharkels](https://github.com/pavels-s) <sub>&#64;pavels-s</sub> | **0** | 11 | <sub>Riga, Latvia</sub> |
-| 668 | [Nikolass Sakovics](https://github.com/SAKOLAJ) <sub>&#64;SAKOLAJ</sub> | **0** | 11 | <sub>Latvia</sub> |
-| 669 | [Igor](https://github.com/st93642) <sub>&#64;st93642</sub> | **0** | 11 | <sub>Latvia</sub> |
-| 670 | [uldiskk](https://github.com/uldiskk) <sub>&#64;uldiskk</sub> | **0** | 11 | <sub>Riga, Latvia</sub> |
-| 671 | [Guntis Endzelis](https://github.com/xguntis) <sub>&#64;xguntis</sub> | **0** | 11 | <sub>Latvia</sub> |
-| 672 | [equaalw](https://github.com/eql1) <sub>&#64;eql1</sub> | **0** | 10 | <sub>Latvia</sub> |
-| 673 | [Serhii Havrylov](https://github.com/Havrylov-Serhii) <sub>&#64;Havrylov-Serhii</sub> | **0** | 10 | <sub>Jelgava, Latvia</sub> |
-| 674 | [John T](https://github.com/Hunter-sThompson) <sub>&#64;Hunter-sThompson</sub> | **0** | 10 | <sub>Riga, Latvia</sub> |
-| 675 | [Igoryok95](https://github.com/Igoryok95) <sub>&#64;Igoryok95</sub> | **0** | 10 | <sub>Latvia, Liepaja</sub> |
-| 676 | [Vladimirs Fedorovičs](https://github.com/MACTEP-ETF) <sub>&#64;MACTEP-ETF</sub> | **0** | 10 | <sub>Latvia</sub> |
-| 677 | [Vlad Mashko](https://github.com/mnyef) <sub>&#64;mnyef</sub> | **0** | 10 | <sub>Riga, Latvia</sub> |
-| 678 | [Moxnt](https://github.com/moxnt) <sub>&#64;moxnt</sub> | **0** | 10 | <sub>Baldone, Latvia</sub> |
-| 679 | [Janis Kurpnieks](https://github.com/mumnik) <sub>&#64;mumnik</sub> | **0** | 10 | <sub>Riga, Latvia</sub> |
-| 680 | [Norbert Kakste](https://github.com/norbertskakste) <sub>&#64;norbertskakste</sub> | **0** | 10 | <sub>Riga, Latvia</sub> |
-| 681 | [Roberts Turks](https://github.com/roberts-t) <sub>&#64;roberts-t</sub> | **0** | 10 | <sub>Latvia</sub> |
-| 682 | [Aivis](https://github.com/aiviskless) <sub>&#64;aiviskless</sub> | **0** | 9 | <sub>Rīga, Latvia</sub> |
-| 683 | [Aleksey](https://github.com/alexeysav) <sub>&#64;alexeysav</sub> | **0** | 9 | <sub>Riga, Latvia</sub> |
-| 684 | [Alvis Balodis](https://github.com/AlvisBalodis) <sub>&#64;AlvisBalodis</sub> | **0** | 9 | <sub>Riga, Latvia, Nordic, EU</sub> |
-| 685 | [carti6ix](https://github.com/carti6ix) <sub>&#64;carti6ix</sub> | **0** | 9 | <sub>Latvia</sub> |
-| 686 | [Davis Martuzans](https://github.com/DavisMartuzans) <sub>&#64;DavisMartuzans</sub> | **0** | 9 | <sub>Latvia</sub> |
-| 687 | [Kristaps Kohs](https://github.com/kkohs) <sub>&#64;kkohs</sub> | **0** | 9 | <sub>Latvia</sub> |
-| 688 | [mksmpc](https://github.com/mksmpc) <sub>&#64;mksmpc</sub> | **0** | 9 | <sub>Latvia</sub> |
-| 689 | [Mr.Alnis](https://github.com/mralnis) <sub>&#64;mralnis</sub> | **0** | 9 | <sub>Latvia</sub> |
-| 690 | [Diana Kozule](https://github.com/rudzupuke) <sub>&#64;rudzupuke</sub> | **0** | 9 | <sub>Latvia</sub> |
-| 691 | [Yuri UTKIN](https://github.com/yu-2023) <sub>&#64;yu-2023</sub> | **0** | 9 | <sub>Latvia , Riga</sub> |
-| 692 | [Oleksii](https://github.com/0leksii) <sub>&#64;0leksii</sub> | **0** | 8 | <sub>Latvia</sub> |
-| 693 | [3045](https://github.com/3045) <sub>&#64;3045</sub> | **0** | 8 | <sub>Latvia</sub> |
-| 694 | [Mirabbos Omonboev](https://github.com/abbos77) <sub>&#64;abbos77</sub> | **0** | 8 | <sub>Riga, Latvia</sub> |
-| 695 | [Kazuki Kimura](https://github.com/Adhamura) <sub>&#64;Adhamura</sub> | **0** | 8 | <sub>Latvia</sub> |
-| 696 | [Adwaith Krishna Anishkumar](https://github.com/adwaith11366) <sub>&#64;adwaith11366</sub> | **0** | 8 | <sub>Latvia</sub> |
-| 697 | [Aleksandrs Korņijenko](https://github.com/akorny) <sub>&#64;akorny</sub> | **0** | 8 | <sub>Latvia, Riga</sub> |
-| 698 | [Aleksandrs](https://github.com/aleksrunder) <sub>&#64;aleksrunder</sub> | **0** | 8 | <sub>Latvia</sub> |
-| 699 | [Alla](https://github.com/Alimik86) <sub>&#64;Alimik86</sub> | **0** | 8 | <sub>Latvia</sub> |
-| 700 | [Alina Krutajeva](https://github.com/AlinaKrutajeva) <sub>&#64;AlinaKrutajeva</sub> | **0** | 8 | <sub>Latvia, Riga</sub> |
-| 701 | [Alvis Apins](https://github.com/Alvis-Apins) <sub>&#64;Alvis-Apins</sub> | **0** | 8 | <sub>Riga, Latvia</sub> |
-| 702 | [Alyona Moskalets](https://github.com/alyonamoskalets) <sub>&#64;alyonamoskalets</sub> | **0** | 8 | <sub>Riga, Latvia</sub> |
-| 703 | [Imants Čekušins](https://github.com/ciez) <sub>&#64;ciez</sub> | **0** | 8 | <sub>Riga, Latvia</sub> |
-| 704 | [Marks](https://github.com/dvoje) <sub>&#64;dvoje</sub> | **0** | 8 | <sub>Latvia</sub> |
-| 705 | [Jānis Ozoliņš](https://github.com/janisozo) <sub>&#64;janisozo</sub> | **0** | 8 | <sub>Latvia, Riga</sub> |
-| 706 | [Kārlis Kociņš](https://github.com/KarlisKocins) <sub>&#64;KarlisKocins</sub> | **0** | 8 | <sub>Latvia</sub> |
-| 707 | [manualmapped](https://github.com/manualmapped) <sub>&#64;manualmapped</sub> | **0** | 8 | <sub>Latvia</sub> |
-| 708 | [Emin](https://github.com/realbazer) <sub>&#64;realbazer</sub> | **0** | 8 | <sub>Latvia, Rīga</sub> |
-| 709 | [Vilhelms](https://github.com/villhelmms) <sub>&#64;villhelmms</sub> | **0** | 8 | <sub>Latvia</sub> |
-| 710 | [Dmitrijs](https://github.com/vindmi) <sub>&#64;vindmi</sub> | **0** | 8 | <sub>Latvia</sub> |
-| 711 | [Vladimir Kuznetsov](https://github.com/vkuz-dev) <sub>&#64;vkuz-dev</sub> | **0** | 8 | <sub>Latvia</sub> |
-| 712 | [24hq](https://github.com/24hq) <sub>&#64;24hq</sub> | **0** | 7 | <sub>Latvia</sub> |
-| 713 | [Ainars Arhipovs](https://github.com/AinarsArhipovs) <sub>&#64;AinarsArhipovs</sub> | **0** | 7 | <sub>Latvia</sub> |
-| 714 | [Aleksandr](https://github.com/aleksandr-shch) <sub>&#64;aleksandr-shch</sub> | **0** | 7 | <sub>Latvia, Riga</sub> |
-| 715 | [AlekM](https://github.com/aleksejm) <sub>&#64;aleksejm</sub> | **0** | 7 | <sub>Riga, Latvia</sub> |
-| 716 | [AlexGiiit](https://github.com/AlexGiiit) <sub>&#64;AlexGiiit</sub> | **0** | 7 | <sub>Latvia</sub> |
-| 717 | [Maksims](https://github.com/astratenko) <sub>&#64;astratenko</sub> | **0** | 7 | <sub>Riga, Latvia</sub> |
-| 718 | [Austris A](https://github.com/AustrisAugusts) <sub>&#64;AustrisAugusts</sub> | **0** | 7 | <sub>Latvia, Riga</sub> |
-| 719 | [Edgars Bautra](https://github.com/BautraE) <sub>&#64;BautraE</sub> | **0** | 7 | <sub>Latvia</sub> |
-| 720 | [Dmitrijs Miftahovs](https://github.com/Dr3xel) <sub>&#64;Dr3xel</sub> | **0** | 7 | <sub>Latvia</sub> |
-| 721 | [drinkits](https://github.com/drinkits) <sub>&#64;drinkits</sub> | **0** | 7 | <sub>Latvia, Riga</sub> |
-| 722 | [Ekaterina Barakhvostova](https://github.com/ekbarakhvostova) <sub>&#64;ekbarakhvostova</sub> | **0** | 7 | <sub>Riga, Latvia</sub> |
-| 723 | [Ilja Polanskis](https://github.com/iljapolanskis) <sub>&#64;iljapolanskis</sub> | **0** | 7 | <sub>Riga, Latvia</sub> |
-| 724 | [Filips Vaicis](https://github.com/justfilips) <sub>&#64;justfilips</sub> | **0** | 7 | <sub>Latvia</sub> |
-| 725 | [Nikita Kiss](https://github.com/kisshere69) <sub>&#64;kisshere69</sub> | **0** | 7 | <sub>Riga, Latvia</sub> |
-| 726 | [Rostislavs Belovs](https://github.com/KnyazLV) <sub>&#64;KnyazLV</sub> | **0** | 7 | <sub>Riga, Latvia</sub> |
-| 727 | [Liene Saulīte](https://github.com/LieneSaulite6) <sub>&#64;LieneSaulite6</sub> | **0** | 7 | <sub>Riga, Latvia</sub> |
-| 728 | [Liiggaa](https://github.com/Liiggaa) <sub>&#64;Liiggaa</sub> | **0** | 7 | <sub>Latvia</sub> |
-| 729 | [Normunds Viksna](https://github.com/4maxla) <sub>&#64;4maxla</sub> | **0** | 6 | <sub>Latvia, Riga</sub> |
-| 730 | [aargidanshhh](https://github.com/aargidanshhh) <sub>&#64;aargidanshhh</sub> | **0** | 6 | <sub>Latvia</sub> |
-| 731 | [Aleksey Kovalenko](https://github.com/AleksTwin) <sub>&#64;AleksTwin</sub> | **0** | 6 | <sub>Latvia, Riga</sub> |
-| 732 | [Alex Popov](https://github.com/AlexPopovs) <sub>&#64;AlexPopovs</sub> | **0** | 6 | <sub>Latvia, Riga</sub> |
-| 733 | [Entire all nodibinajums](https://github.com/alkindli) <sub>&#64;alkindli</sub> | **0** | 6 | <sub>Latvia</sub> |
-| 734 | [Dmitriy Eliseev](https://github.com/Dmitriy-Eliseev) <sub>&#64;Dmitriy-Eliseev</sub> | **0** | 6 | <sub>Latvia</sub> |
-| 735 | [Elgun Mirza](https://github.com/elgunmirze) <sub>&#64;elgunmirze</sub> | **0** | 6 | <sub>Riga / Latvia</sub> |
-| 736 | [Evgeny Bubnov](https://github.com/Fargesta) <sub>&#64;Fargesta</sub> | **0** | 6 | <sub>Riga, Latvia</sub> |
-| 737 | [GatisOzols](https://github.com/GatisOzols) <sub>&#64;GatisOzols</sub> | **0** | 6 | <sub>Latvia</sub> |
-| 738 | [Georgs Sorokins](https://github.com/georgslatdev) <sub>&#64;georgslatdev</sub> | **0** | 6 | <sub>Latvia</sub> |
-| 739 | [Gustavs Kalvis Auniņš](https://github.com/gustavskalvisaunins) <sub>&#64;gustavskalvisaunins</sub> | **0** | 6 | <sub>Riga, Latvia</sub> |
-| 740 | [Iablunoshka](https://github.com/Iablunoshka) <sub>&#64;Iablunoshka</sub> | **0** | 6 | <sub>Latvia</sub> |
-| 741 | [Alexander Ivanov](https://github.com/Kahuord) <sub>&#64;Kahuord</sub> | **0** | 6 | <sub>Latvia</sub> |
-| 742 | [karolx](https://github.com/karolxxx) <sub>&#64;karolxxx</sub> | **0** | 6 | <sub>Latvia</sub> |
-| 743 | [Sandra Nonberga](https://github.com/sandranonberga) <sub>&#64;sandranonberga</sub> | **0** | 6 | <sub>Latvia</sub> |
-| 744 | [Signija](https://github.com/signijalv52) <sub>&#64;signijalv52</sub> | **0** | 6 | <sub>Jekabpils, Latvia</sub> |
-| 745 | [EdTsunsky](https://github.com/tejnica) <sub>&#64;tejnica</sub> | **0** | 6 | <sub>Riga/Latvia</sub> |
-| 746 | [Uldis Alksnis](https://github.com/UldisAlksnis) <sub>&#64;UldisAlksnis</sub> | **0** | 6 | <sub>Latvia</sub> |
-| 747 | [Walt Walter](https://github.com/WaltWalter) <sub>&#64;WaltWalter</sub> | **0** | 6 | <sub>Latvia</sub> |
-| 748 | [Matīss Volrāts](https://github.com/0MV0) <sub>&#64;0MV0</sub> | **0** | 5 | <sub>Latvia, Riga</sub> |
-| 749 | [Mārtiņš Rudevics](https://github.com/1987martins) <sub>&#64;1987martins</sub> | **0** | 5 | <sub>Riga, Latvia</sub> |
-| 750 | [2JZ](https://github.com/2JZE) <sub>&#64;2JZE</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 538 | [Lauris Vāvere](https://github.com/vavere) <sub>&#64;vavere</sub> | **6** | 0 | <sub>Rīga, Latvia</sub> |
+| 539 | [Artem Murugov](https://github.com/foroco) <sub>&#64;foroco</sub> | **5** | 1 | <sub>Riga, Latvia</sub> |
+| 540 | [&#91;aka&#93;bomb](https://github.com/b0mbie) <sub>&#64;b0mbie</sub> | **4** | 42 | <sub>Latvia</sub> |
+| 541 | [Dainis Brjuhoveckis](https://github.com/dainis-brjuhoveckis) <sub>&#64;dainis-brjuhoveckis</sub> | **4** | 42 | <sub>Latvia</sub> |
+| 542 | [Alexander Petrenko](https://github.com/petrenko-alex) <sub>&#64;petrenko-alex</sub> | **4** | 25 | <sub>Riga, Latvia</sub> |
+| 543 | [Anna Samborska](https://github.com/AnnaSam48) <sub>&#64;AnnaSam48</sub> | **4** | 24 | <sub>Riga, Latvia</sub> |
+| 544 | [Sofia Dyshlovaya](https://github.com/mechanical-echo) <sub>&#64;mechanical-echo</sub> | **4** | 19 | <sub>Latvia</sub> |
+| 545 | [Zeus](https://github.com/ZeusDevv) <sub>&#64;ZeusDevv</sub> | **4** | 19 | <sub>Latvia</sub> |
+| 546 | [AndrejsGrocs](https://github.com/AndrejsGrocs) <sub>&#64;AndrejsGrocs</sub> | **4** | 18 | <sub>Latvia</sub> |
+| 547 | [Deniss](https://github.com/TiPSYDiPSY) <sub>&#64;TiPSYDiPSY</sub> | **4** | 15 | <sub>Latvia, Riga</sub> |
+| 548 | [KV](https://github.com/vinters768) <sub>&#64;vinters768</sub> | **4** | 12 | <sub>Riga, Latvia</sub> |
+| 549 | [Valentins Jegorovs](https://github.com/vjegorovs) <sub>&#64;vjegorovs</sub> | **4** | 12 | <sub>Riga, Latvia</sub> |
+| 550 | [Gennady Samsonov](https://github.com/gennadys) <sub>&#64;gennadys</sub> | **4** | 10 | <sub>Riga, Latvia</sub> |
+| 551 | [Elias Nichupienko](https://github.com/hanggard) <sub>&#64;hanggard</sub> | **4** | 9 | <sub>Latvia</sub> |
+| 552 | [Andrejs Semovs](https://github.com/andrejs) <sub>&#64;andrejs</sub> | **4** | 8 | <sub>Riga, Latvia</sub> |
+| 553 | [Gatis Saulitis](https://github.com/sitags3) <sub>&#64;sitags3</sub> | **4** | 8 | <sub>Latvia</sub> |
+| 554 | [Andrejs Kijonoks](https://github.com/Andralisimus) <sub>&#64;Andralisimus</sub> | **4** | 7 | <sub>Latvia</sub> |
+| 555 | [Andrey V Kravchuk](https://github.com/andrey-vk) <sub>&#64;andrey-vk</sub> | **4** | 4 | <sub>Riga, Latvia</sub> |
+| 556 | [Marija Isupova](https://github.com/misupova) <sub>&#64;misupova</sub> | **4** | 4 | <sub>Latvia</sub> |
+| 557 | [Alexander Udodov](https://github.com/alexanderudodov) <sub>&#64;alexanderudodov</sub> | **4** | 3 | <sub>Latvia, Riga</sub> |
+| 558 | [Nika](https://github.com/alienxnymph) <sub>&#64;alienxnymph</sub> | **4** | 2 | <sub>Latvia</sub> |
+| 559 | [diza](https://github.com/dizanskyy) <sub>&#64;dizanskyy</sub> | **4** | 2 | <sub>latvia</sub> |
+| 560 | [Arthur](https://github.com/IntracellularDark10) <sub>&#64;IntracellularDark10</sub> | **4** | 2 | <sub>Latvia</sub> |
+| 561 | [strazyyy](https://github.com/strazyyy) <sub>&#64;strazyyy</sub> | **4** | 2 | <sub>Latvia</sub> |
+| 562 | [mx](https://github.com/mx-alex) <sub>&#64;mx-alex</sub> | **4** | 1 | <sub>Latvia Liepaya</sub> |
+| 563 | [Janis Lapins](https://github.com/a4webdev) <sub>&#64;a4webdev</sub> | **4** | 0 | <sub>Riga, Latvia</sub> |
+| 564 | [Dāgs Grīnbergs](https://github.com/NomadicDaggy) <sub>&#64;NomadicDaggy</sub> | **4** | 0 | <sub>Olaine, Latvia</sub> |
+| 565 | [Illia Chupryna](https://github.com/oneslaught) <sub>&#64;oneslaught</sub> | **4** | 0 | <sub>Latvia, Riga</sub> |
+| 566 | [Denis](https://github.com/apprell) <sub>&#64;apprell</sub> | **3** | 0 | <sub>Latvia, Riga</sub> |
+| 567 | [Edgars](https://github.com/Edgarins29) <sub>&#64;Edgarins29</sub> | **3** | 0 | <sub>Riga, Latvia</sub> |
+| 568 | [Jecis](https://github.com/jecis-repos) <sub>&#64;jecis-repos</sub> | **3** | 0 | <sub>Latvia</sub> |
+| 569 | [Kaspars](https://github.com/Kasiits) <sub>&#64;Kasiits</sub> | **3** | 0 | <sub>Latvia</sub> |
+| 570 | [Nandhana Pushpakaran](https://github.com/nandhanapushpakaran) <sub>&#64;nandhanapushpakaran</sub> | **2** | 10 | <sub>Latvia</sub> |
+| 571 | [Mikhail Esemchik](https://github.com/mikhailesemchik-ui) <sub>&#64;mikhailesemchik-ui</sub> | **1** | 8 | <sub>Latvia</sub> |
+| 572 | [Alens Aleksandrs](https://github.com/AlensAleksandrs) <sub>&#64;AlensAleksandrs</sub> | **1** | 7 | <sub>Riga, Latvia</sub> |
+| 573 | [Abhijith Sivakumar](https://github.com/Abhijith-Sivakumar-Rekha) <sub>&#64;Abhijith-Sivakumar-Rekha</sub> | **1** | 6 | <sub>Latvia, riga</sub> |
+| 574 | [Leons](https://github.com/leoleoniids) <sub>&#64;leoleoniids</sub> | **1** | 1 | <sub>Latvia</sub> |
+| 575 | [Nizami Islamovs](https://github.com/nislamovs) <sub>&#64;nislamovs</sub> | **0** | 55 | <sub>Riga, Latvia</sub> |
+| 576 | [Ilja Karpovs](https://github.com/19th) <sub>&#64;19th</sub> | **0** | 47 | <sub>Latvia, Riga</sub> |
+| 577 | [Liene Krista Neimane](https://github.com/LucyferYX) <sub>&#64;LucyferYX</sub> | **0** | 40 | <sub>Latvia</sub> |
+| 578 | [Agris Engelis](https://github.com/Artifiction1) <sub>&#64;Artifiction1</sub> | **0** | 39 | <sub>Latvia Riga</sub> |
+| 579 | [Dzintars](https://github.com/dzintars-magons) <sub>&#64;dzintars-magons</sub> | **0** | 34 | <sub>Riga, Latvia</sub> |
+| 580 | [Vitalij Karpusha](https://github.com/karpusa) <sub>&#64;karpusa</sub> | **0** | 34 | <sub>Riga, Latvia</sub> |
+| 581 | [Edgar Puce](https://github.com/PuceEdgar) <sub>&#64;PuceEdgar</sub> | **0** | 33 | <sub>Latvia</sub> |
+| 582 | [Ronalds](https://github.com/lv88h) <sub>&#64;lv88h</sub> | **0** | 32 | <sub>Jūrmala, Latvia</sub> |
+| 583 | [Aleksis Ūdris](https://github.com/aleksis-udris) <sub>&#64;aleksis-udris</sub> | **0** | 29 | <sub>Latvia</sub> |
+| 584 | [Juris Kucinskis](https://github.com/jilvins) <sub>&#64;jilvins</sub> | **0** | 29 | <sub>Latvia</sub> |
+| 585 | [Reinis Detlavs](https://github.com/ReinisD3) <sub>&#64;ReinisD3</sub> | **0** | 29 | <sub>Riga, Latvia</sub> |
+| 586 | [Toufic Jandah](https://github.com/TAJKING10) <sub>&#64;TAJKING10</sub> | **0** | 29 | <sub>LATVIA,RIGA</sub> |
+| 587 | [Gowrish Bhandary](https://github.com/gowrishsbhandary) <sub>&#64;gowrishsbhandary</sub> | **0** | 28 | <sub>Riga, Latvia</sub> |
+| 588 | [anazalu](https://github.com/anazalu) <sub>&#64;anazalu</sub> | **0** | 26 | <sub>Latvia</sub> |
+| 589 | [David Amirkhanov](https://github.com/davidamirkhanov) <sub>&#64;davidamirkhanov</sub> | **0** | 26 | <sub>Riga, Latvia</sub> |
+| 590 | [Daniel Varava](https://github.com/dvarava) <sub>&#64;dvarava</sub> | **0** | 26 | <sub>Riga, Latvia</sub> |
+| 591 | [Mirali Mammadzada](https://github.com/miralimammadzada) <sub>&#64;miralimammadzada</sub> | **0** | 25 | <sub>Latvia</sub> |
+| 592 | [Mihails Smirnovs](https://github.com/msmirnovs) <sub>&#64;msmirnovs</sub> | **0** | 25 | <sub>Riga, Latvia</sub> |
+| 593 | [Yerbol Alimbaev](https://github.com/a1imbaev) <sub>&#64;a1imbaev</sub> | **0** | 24 | <sub>Riga, Latvia</sub> |
+| 594 | [Valda B.](https://github.com/Valda1) <sub>&#64;Valda1</sub> | **0** | 24 | <sub>Latvia</sub> |
+| 595 | [adrianskalvis](https://github.com/adrianskalvis) <sub>&#64;adrianskalvis</sub> | **0** | 23 | <sub>Latvia</sub> |
+| 596 | [Andris](https://github.com/andrisdru) <sub>&#64;andrisdru</sub> | **0** | 22 | <sub>Latvia /</sub> |
+| 597 | [Vlad Sergy](https://github.com/drylb) <sub>&#64;drylb</sub> | **0** | 22 | <sub>Riga, Latvia</sub> |
+| 598 | [ilvis](https://github.com/IlvisFaulbaums) <sub>&#64;IlvisFaulbaums</sub> | **0** | 22 | <sub>Latvia</sub> |
+| 599 | [Mārtiņš](https://github.com/liepumartins) <sub>&#64;liepumartins</sub> | **0** | 22 | <sub>Latvia</sub> |
+| 600 | [Vadim Grunenko](https://github.com/vadigru) <sub>&#64;vadigru</sub> | **0** | 22 | <sub>Riga, Latvia</sub> |
+| 601 | [Aigars Kaufelds](https://github.com/Aigars95) <sub>&#64;Aigars95</sub> | **0** | 21 | <sub>Latvia</sub> |
+| 602 | [Alish Vankawala](https://github.com/alish22) <sub>&#64;alish22</sub> | **0** | 21 | <sub>Riga, Latvia</sub> |
+| 603 | [Andrey Makeyev](https://github.com/andrey-makeyev) <sub>&#64;andrey-makeyev</sub> | **0** | 21 | <sub>Riga, Latvia</sub> |
+| 604 | [balabanas](https://github.com/balabanas) <sub>&#64;balabanas</sub> | **0** | 21 | <sub>Latvia</sub> |
+| 605 | [Ivars Briedis](https://github.com/IvarsGoldingen) <sub>&#64;IvarsGoldingen</sub> | **0** | 21 | <sub>Latvia</sub> |
+| 606 | [Sriram](https://github.com/Lord-Ram) <sub>&#64;Lord-Ram</sub> | **0** | 21 | <sub>Latvia</sub> |
+| 607 | [Aleksandrs](https://github.com/sabreatom) <sub>&#64;sabreatom</sub> | **0** | 21 | <sub>Riga, Latvia</sub> |
+| 608 | [Andris Paškovskis](https://github.com/TheAliter) <sub>&#64;TheAliter</sub> | **0** | 21 | <sub>Latvia</sub> |
+| 609 | [AARON SEBASTIAN](https://github.com/aaronsebast) <sub>&#64;aaronsebast</sub> | **0** | 20 | <sub>RIGA, LATVIA</sub> |
+| 610 | [Anna Kos](https://github.com/hahatanka) <sub>&#64;hahatanka</sub> | **0** | 20 | <sub>Latvia</sub> |
+| 611 | [lubuger](https://github.com/lubuger) <sub>&#64;lubuger</sub> | **0** | 20 | <sub>Latvia</sub> |
+| 612 | [Artūrs Tkačenko](https://github.com/arturs03) <sub>&#64;arturs03</sub> | **0** | 19 | <sub>Latvia</sub> |
+| 613 | [Guntars Strogonovs](https://github.com/gun4as) <sub>&#64;gun4as</sub> | **0** | 19 | <sub>Latvia</sub> |
+| 614 | [AlekseiDiadiaev](https://github.com/AlekseiDiadiaev) <sub>&#64;AlekseiDiadiaev</sub> | **0** | 18 | <sub>Riga, Latvia</sub> |
+| 615 | [Ilze Savicka](https://github.com/Altyelf) <sub>&#64;Altyelf</sub> | **0** | 18 | <sub>Riga, Latvia</sub> |
+| 616 | [Dagnis Iljins](https://github.com/dagnisiljins) <sub>&#64;dagnisiljins</sub> | **0** | 18 | <sub>Riga, Latvia</sub> |
+| 617 | [Egor Iakobson](https://github.com/NellasTerton) <sub>&#64;NellasTerton</sub> | **0** | 18 | <sub>Riga, Latvia</sub> |
+| 618 | [zshstacks](https://github.com/zshstacks) <sub>&#64;zshstacks</sub> | **0** | 18 | <sub>Latvia, Riga</sub> |
+| 619 | [Alina Zumente](https://github.com/AlinaZumente) <sub>&#64;AlinaZumente</sub> | **0** | 17 | <sub>Riga, Latvia</sub> |
+| 620 | [Martin](https://github.com/blteblte) <sub>&#64;blteblte</sub> | **0** | 17 | <sub>Latvia</sub> |
+| 621 | [dan&#95;bar](https://github.com/Daniils12334) <sub>&#64;Daniils12334</sub> | **0** | 17 | <sub>Riga, Latvia</sub> |
+| 622 | [Kaspars Cernovskis](https://github.com/KC1987) <sub>&#64;KC1987</sub> | **0** | 17 | <sub>Riga, Latvia</sub> |
+| 623 | [Mikus Riekstins](https://github.com/mikusriekstins) <sub>&#64;mikusriekstins</sub> | **0** | 17 | <sub>Riga, Latvia</sub> |
+| 624 | [Edisyo](https://github.com/edisyo) <sub>&#64;edisyo</sub> | **0** | 16 | <sub>Latvia, Riga</sub> |
+| 625 | [Ivo capins](https://github.com/hotabics) <sub>&#64;hotabics</sub> | **0** | 16 | <sub>Latvia</sub> |
+| 626 | [Daniel](https://github.com/23DP2DVeli) <sub>&#64;23DP2DVeli</sub> | **0** | 15 | <sub>Latvia</sub> |
+| 627 | [Andris Dirins](https://github.com/adirins) <sub>&#64;adirins</sub> | **0** | 15 | <sub>Latvia</sub> |
+| 628 | [Aleksandra Rjabova](https://github.com/alexarjabova) <sub>&#64;alexarjabova</sub> | **0** | 15 | <sub>Latvia, Daugavpils</sub> |
+| 629 | [Dainis Berzins](https://github.com/db533) <sub>&#64;db533</sub> | **0** | 15 | <sub>Riga, Latvia</sub> |
+| 630 | [Sidorcenko](https://github.com/Deather2) <sub>&#64;Deather2</sub> | **0** | 15 | <sub>Latvia, Liepaja</sub> |
+| 631 | [Gerda Diteriha](https://github.com/Hexal16) <sub>&#64;Hexal16</sub> | **0** | 15 | <sub>Riga, Latvia</sub> |
+| 632 | [Martins Kalnins](https://github.com/kalninsmartins1) <sub>&#64;kalninsmartins1</sub> | **0** | 15 | <sub>Latvia</sub> |
+| 633 | [Liene Spalvina](https://github.com/LieneSpalvina) <sub>&#64;LieneSpalvina</sub> | **0** | 15 | <sub>Latvia</sub> |
+| 634 | [Aleksejs](https://github.com/Alekseylv) <sub>&#64;Alekseylv</sub> | **0** | 14 | <sub>Riga, Latvia</sub> |
+| 635 | [AlexeyZrelov](https://github.com/AlexeyZrelov) <sub>&#64;AlexeyZrelov</sub> | **0** | 14 | <sub>Latvia</sub> |
+| 636 | [Arthur Ziemelis](https://github.com/arturiklive) <sub>&#64;arturiklive</sub> | **0** | 14 | <sub>Latvia, Riga</sub> |
+| 637 | [Aleksandrs Stahovskis](https://github.com/belikellwyd) <sub>&#64;belikellwyd</sub> | **0** | 14 | <sub>Latvia, Riga</sub> |
+| 638 | [Davids](https://github.com/daavids) <sub>&#64;daavids</sub> | **0** | 14 | <sub>Latvia</sub> |
+| 639 | [Davis T.](https://github.com/JoyPlays) <sub>&#64;JoyPlays</sub> | **0** | 14 | <sub>Latvia</sub> |
+| 640 | [P. Huhrjanskis](https://github.com/neizek) <sub>&#64;neizek</sub> | **0** | 14 | <sub>Riga, Latvia</sub> |
+| 641 | [vladimir gaidar](https://github.com/vladimir1956) <sub>&#64;vladimir1956</sub> | **0** | 14 | <sub>latvia</sub> |
+| 642 | [Alise](https://github.com/alisev) <sub>&#64;alisev</sub> | **0** | 13 | <sub>Latvia</sub> |
+| 643 | [KarlisLauris](https://github.com/KarlisLauris) <sub>&#64;KarlisLauris</sub> | **0** | 13 | <sub>Riga, Latvia</sub> |
+| 644 | [Dmitrijs Samsins](https://github.com/AccentureMacr0s) <sub>&#64;AccentureMacr0s</sub> | **0** | 12 | <sub>Latvia</sub> |
+| 645 | [Adilbek Ramazanov](https://github.com/adilbekramazanov) <sub>&#64;adilbekramazanov</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
+| 646 | [Artis Leilands](https://github.com/ALeilands) <sub>&#64;ALeilands</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
+| 647 | [Alyona Yefymenko](https://github.com/alena-yefymenko) <sub>&#64;alena-yefymenko</sub> | **0** | 12 | <sub>Latvia</sub> |
+| 648 | [Aleshazy](https://github.com/Aleshazy) <sub>&#64;Aleshazy</sub> | **0** | 12 | <sub>Latvia</sub> |
+| 649 | [Alex](https://github.com/Alexshl) <sub>&#64;Alexshl</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
+| 650 | [Valdis Arelis](https://github.com/Areulius) <sub>&#64;Areulius</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
+| 651 | [brul1ka!!](https://github.com/brul1ka) <sub>&#64;brul1ka</sub> | **0** | 12 | <sub>Latvia</sub> |
+| 652 | [edgazele](https://github.com/edgazele) <sub>&#64;edgazele</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
+| 653 | [LightSrc](https://github.com/LightSrc) <sub>&#64;LightSrc</sub> | **0** | 12 | <sub>Rīga, Latvia</sub> |
+| 654 | [Alexander Kvasa](https://github.com/nordex2333) <sub>&#64;nordex2333</sub> | **0** | 12 | <sub>Riga/Latvia</sub> |
+| 655 | [Muhammadqodir Olimjonov](https://github.com/olimjonof) <sub>&#64;olimjonof</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
+| 656 | [opsktl](https://github.com/opsktl) <sub>&#64;opsktl</sub> | **0** | 12 | <sub>Latvia</sub> |
+| 657 | [Eriks](https://github.com/orthrus2106) <sub>&#64;orthrus2106</sub> | **0** | 12 | <sub>Latvia, Riga</sub> |
+| 658 | [sniegs](https://github.com/oskarsVismanis) <sub>&#64;oskarsVismanis</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
+| 659 | [Romāns Prokopjevs](https://github.com/Romans-Sleepwalking) <sub>&#64;Romans-Sleepwalking</sub> | **0** | 12 | <sub>Riga, Latvia</sub> |
+| 660 | [Roman](https://github.com/romazura) <sub>&#64;romazura</sub> | **0** | 12 | <sub>Latvia, Riga</sub> |
+| 661 | [Daniils](https://github.com/Spector255) <sub>&#64;Spector255</sub> | **0** | 12 | <sub>Latvia</sub> |
+| 662 | [Renārs Pilāns](https://github.com/23DP4RPila) <sub>&#64;23DP4RPila</sub> | **0** | 11 | <sub>Latvia</sub> |
+| 663 | [Aleksandra Červinska](https://github.com/a13xa) <sub>&#64;a13xa</sub> | **0** | 11 | <sub>Riga, Latvia</sub> |
+| 664 | [Abhishek Bisht](https://github.com/abhishekbisht0027) <sub>&#64;abhishekbisht0027</sub> | **0** | 11 | <sub>Latvia</sub> |
+| 665 | [Jevgēnijs Šenderovičs](https://github.com/Eugenio36) <sub>&#64;Eugenio36</sub> | **0** | 11 | <sub>Latvia</sub> |
+| 666 | [Firad56A](https://github.com/Firad56A) <sub>&#64;Firad56A</sub> | **0** | 11 | <sub>Latvia</sub> |
+| 667 | [Gints](https://github.com/goo-oog) <sub>&#64;goo-oog</sub> | **0** | 11 | <sub>Latvia, Jūrmala</sub> |
+| 668 | [Pavels Sharkels](https://github.com/pavels-s) <sub>&#64;pavels-s</sub> | **0** | 11 | <sub>Riga, Latvia</sub> |
+| 669 | [Nikolass Sakovics](https://github.com/SAKOLAJ) <sub>&#64;SAKOLAJ</sub> | **0** | 11 | <sub>Latvia</sub> |
+| 670 | [Igor](https://github.com/st93642) <sub>&#64;st93642</sub> | **0** | 11 | <sub>Latvia</sub> |
+| 671 | [uldiskk](https://github.com/uldiskk) <sub>&#64;uldiskk</sub> | **0** | 11 | <sub>Riga, Latvia</sub> |
+| 672 | [Guntis Endzelis](https://github.com/xguntis) <sub>&#64;xguntis</sub> | **0** | 11 | <sub>Latvia</sub> |
+| 673 | [equaalw](https://github.com/eql1) <sub>&#64;eql1</sub> | **0** | 10 | <sub>Latvia</sub> |
+| 674 | [Serhii Havrylov](https://github.com/Havrylov-Serhii) <sub>&#64;Havrylov-Serhii</sub> | **0** | 10 | <sub>Jelgava, Latvia</sub> |
+| 675 | [John T](https://github.com/Hunter-sThompson) <sub>&#64;Hunter-sThompson</sub> | **0** | 10 | <sub>Riga, Latvia</sub> |
+| 676 | [Igoryok95](https://github.com/Igoryok95) <sub>&#64;Igoryok95</sub> | **0** | 10 | <sub>Latvia, Liepaja</sub> |
+| 677 | [Vladimirs Fedorovičs](https://github.com/MACTEP-ETF) <sub>&#64;MACTEP-ETF</sub> | **0** | 10 | <sub>Latvia</sub> |
+| 678 | [Vlad Mashko](https://github.com/mnyef) <sub>&#64;mnyef</sub> | **0** | 10 | <sub>Riga, Latvia</sub> |
+| 679 | [Moxnt](https://github.com/moxnt) <sub>&#64;moxnt</sub> | **0** | 10 | <sub>Baldone, Latvia</sub> |
+| 680 | [Janis Kurpnieks](https://github.com/mumnik) <sub>&#64;mumnik</sub> | **0** | 10 | <sub>Riga, Latvia</sub> |
+| 681 | [Norbert Kakste](https://github.com/norbertskakste) <sub>&#64;norbertskakste</sub> | **0** | 10 | <sub>Riga, Latvia</sub> |
+| 682 | [Roberts Turks](https://github.com/roberts-t) <sub>&#64;roberts-t</sub> | **0** | 10 | <sub>Latvia</sub> |
+| 683 | [Aivis](https://github.com/aiviskless) <sub>&#64;aiviskless</sub> | **0** | 9 | <sub>Rīga, Latvia</sub> |
+| 684 | [Aleksey](https://github.com/alexeysav) <sub>&#64;alexeysav</sub> | **0** | 9 | <sub>Riga, Latvia</sub> |
+| 685 | [Alvis Balodis](https://github.com/AlvisBalodis) <sub>&#64;AlvisBalodis</sub> | **0** | 9 | <sub>Riga, Latvia, Nordic, EU</sub> |
+| 686 | [carti6ix](https://github.com/carti6ix) <sub>&#64;carti6ix</sub> | **0** | 9 | <sub>Latvia</sub> |
+| 687 | [Davis Martuzans](https://github.com/DavisMartuzans) <sub>&#64;DavisMartuzans</sub> | **0** | 9 | <sub>Latvia</sub> |
+| 688 | [Kristaps Kohs](https://github.com/kkohs) <sub>&#64;kkohs</sub> | **0** | 9 | <sub>Latvia</sub> |
+| 689 | [mksmpc](https://github.com/mksmpc) <sub>&#64;mksmpc</sub> | **0** | 9 | <sub>Latvia</sub> |
+| 690 | [Mr.Alnis](https://github.com/mralnis) <sub>&#64;mralnis</sub> | **0** | 9 | <sub>Latvia</sub> |
+| 691 | [Diana Kozule](https://github.com/rudzupuke) <sub>&#64;rudzupuke</sub> | **0** | 9 | <sub>Latvia</sub> |
+| 692 | [Yuri UTKIN](https://github.com/yu-2023) <sub>&#64;yu-2023</sub> | **0** | 9 | <sub>Latvia , Riga</sub> |
+| 693 | [Oleksii](https://github.com/0leksii) <sub>&#64;0leksii</sub> | **0** | 8 | <sub>Latvia</sub> |
+| 694 | [3045](https://github.com/3045) <sub>&#64;3045</sub> | **0** | 8 | <sub>Latvia</sub> |
+| 695 | [Mirabbos Omonboev](https://github.com/abbos77) <sub>&#64;abbos77</sub> | **0** | 8 | <sub>Riga, Latvia</sub> |
+| 696 | [Kazuki Kimura](https://github.com/Adhamura) <sub>&#64;Adhamura</sub> | **0** | 8 | <sub>Latvia</sub> |
+| 697 | [Adwaith Krishna Anishkumar](https://github.com/adwaith11366) <sub>&#64;adwaith11366</sub> | **0** | 8 | <sub>Latvia</sub> |
+| 698 | [Aleksandrs Korņijenko](https://github.com/akorny) <sub>&#64;akorny</sub> | **0** | 8 | <sub>Latvia, Riga</sub> |
+| 699 | [Aleksandrs](https://github.com/aleksrunder) <sub>&#64;aleksrunder</sub> | **0** | 8 | <sub>Latvia</sub> |
+| 700 | [Alla](https://github.com/Alimik86) <sub>&#64;Alimik86</sub> | **0** | 8 | <sub>Latvia</sub> |
+| 701 | [Alina Krutajeva](https://github.com/AlinaKrutajeva) <sub>&#64;AlinaKrutajeva</sub> | **0** | 8 | <sub>Latvia, Riga</sub> |
+| 702 | [Alvis Apins](https://github.com/Alvis-Apins) <sub>&#64;Alvis-Apins</sub> | **0** | 8 | <sub>Riga, Latvia</sub> |
+| 703 | [Alyona Moskalets](https://github.com/alyonamoskalets) <sub>&#64;alyonamoskalets</sub> | **0** | 8 | <sub>Riga, Latvia</sub> |
+| 704 | [Imants Čekušins](https://github.com/ciez) <sub>&#64;ciez</sub> | **0** | 8 | <sub>Riga, Latvia</sub> |
+| 705 | [Marks](https://github.com/dvoje) <sub>&#64;dvoje</sub> | **0** | 8 | <sub>Latvia</sub> |
+| 706 | [Jānis Ozoliņš](https://github.com/janisozo) <sub>&#64;janisozo</sub> | **0** | 8 | <sub>Latvia, Riga</sub> |
+| 707 | [Kārlis Kociņš](https://github.com/KarlisKocins) <sub>&#64;KarlisKocins</sub> | **0** | 8 | <sub>Latvia</sub> |
+| 708 | [manualmapped](https://github.com/manualmapped) <sub>&#64;manualmapped</sub> | **0** | 8 | <sub>Latvia</sub> |
+| 709 | [Emin](https://github.com/realbazer) <sub>&#64;realbazer</sub> | **0** | 8 | <sub>Latvia, Rīga</sub> |
+| 710 | [Vilhelms](https://github.com/villhelmms) <sub>&#64;villhelmms</sub> | **0** | 8 | <sub>Latvia</sub> |
+| 711 | [Dmitrijs](https://github.com/vindmi) <sub>&#64;vindmi</sub> | **0** | 8 | <sub>Latvia</sub> |
+| 712 | [Vladimir Kuznetsov](https://github.com/vkuz-dev) <sub>&#64;vkuz-dev</sub> | **0** | 8 | <sub>Latvia</sub> |
+| 713 | [24hq](https://github.com/24hq) <sub>&#64;24hq</sub> | **0** | 7 | <sub>Latvia</sub> |
+| 714 | [Ainars Arhipovs](https://github.com/AinarsArhipovs) <sub>&#64;AinarsArhipovs</sub> | **0** | 7 | <sub>Latvia</sub> |
+| 715 | [Aleksandr](https://github.com/aleksandr-shch) <sub>&#64;aleksandr-shch</sub> | **0** | 7 | <sub>Latvia, Riga</sub> |
+| 716 | [AlekM](https://github.com/aleksejm) <sub>&#64;aleksejm</sub> | **0** | 7 | <sub>Riga, Latvia</sub> |
+| 717 | [AlexGiiit](https://github.com/AlexGiiit) <sub>&#64;AlexGiiit</sub> | **0** | 7 | <sub>Latvia</sub> |
+| 718 | [Maksims](https://github.com/astratenko) <sub>&#64;astratenko</sub> | **0** | 7 | <sub>Riga, Latvia</sub> |
+| 719 | [Austris A](https://github.com/AustrisAugusts) <sub>&#64;AustrisAugusts</sub> | **0** | 7 | <sub>Latvia, Riga</sub> |
+| 720 | [Edgars Bautra](https://github.com/BautraE) <sub>&#64;BautraE</sub> | **0** | 7 | <sub>Latvia</sub> |
+| 721 | [Dmitrijs Miftahovs](https://github.com/Dr3xel) <sub>&#64;Dr3xel</sub> | **0** | 7 | <sub>Latvia</sub> |
+| 722 | [drinkits](https://github.com/drinkits) <sub>&#64;drinkits</sub> | **0** | 7 | <sub>Latvia, Riga</sub> |
+| 723 | [Ekaterina Barakhvostova](https://github.com/ekbarakhvostova) <sub>&#64;ekbarakhvostova</sub> | **0** | 7 | <sub>Riga, Latvia</sub> |
+| 724 | [Ilja Polanskis](https://github.com/iljapolanskis) <sub>&#64;iljapolanskis</sub> | **0** | 7 | <sub>Riga, Latvia</sub> |
+| 725 | [Filips Vaicis](https://github.com/justfilips) <sub>&#64;justfilips</sub> | **0** | 7 | <sub>Latvia</sub> |
+| 726 | [Nikita Kiss](https://github.com/kisshere69) <sub>&#64;kisshere69</sub> | **0** | 7 | <sub>Riga, Latvia</sub> |
+| 727 | [Rostislavs Belovs](https://github.com/KnyazLV) <sub>&#64;KnyazLV</sub> | **0** | 7 | <sub>Riga, Latvia</sub> |
+| 728 | [Liene Saulīte](https://github.com/LieneSaulite6) <sub>&#64;LieneSaulite6</sub> | **0** | 7 | <sub>Riga, Latvia</sub> |
+| 729 | [Liiggaa](https://github.com/Liiggaa) <sub>&#64;Liiggaa</sub> | **0** | 7 | <sub>Latvia</sub> |
+| 730 | [Normunds Viksna](https://github.com/4maxla) <sub>&#64;4maxla</sub> | **0** | 6 | <sub>Latvia, Riga</sub> |
+| 731 | [aargidanshhh](https://github.com/aargidanshhh) <sub>&#64;aargidanshhh</sub> | **0** | 6 | <sub>Latvia</sub> |
+| 732 | [Aleksey Kovalenko](https://github.com/AleksTwin) <sub>&#64;AleksTwin</sub> | **0** | 6 | <sub>Latvia, Riga</sub> |
+| 733 | [Alex Popov](https://github.com/AlexPopovs) <sub>&#64;AlexPopovs</sub> | **0** | 6 | <sub>Latvia, Riga</sub> |
+| 734 | [Entire all nodibinajums](https://github.com/alkindli) <sub>&#64;alkindli</sub> | **0** | 6 | <sub>Latvia</sub> |
+| 735 | [Dmitriy Eliseev](https://github.com/Dmitriy-Eliseev) <sub>&#64;Dmitriy-Eliseev</sub> | **0** | 6 | <sub>Latvia</sub> |
+| 736 | [Elgun Mirza](https://github.com/elgunmirze) <sub>&#64;elgunmirze</sub> | **0** | 6 | <sub>Riga / Latvia</sub> |
+| 737 | [Evgeny Bubnov](https://github.com/Fargesta) <sub>&#64;Fargesta</sub> | **0** | 6 | <sub>Riga, Latvia</sub> |
+| 738 | [GatisOzols](https://github.com/GatisOzols) <sub>&#64;GatisOzols</sub> | **0** | 6 | <sub>Latvia</sub> |
+| 739 | [Georgs Sorokins](https://github.com/georgslatdev) <sub>&#64;georgslatdev</sub> | **0** | 6 | <sub>Latvia</sub> |
+| 740 | [Gustavs Kalvis Auniņš](https://github.com/gustavskalvisaunins) <sub>&#64;gustavskalvisaunins</sub> | **0** | 6 | <sub>Riga, Latvia</sub> |
+| 741 | [Iablunoshka](https://github.com/Iablunoshka) <sub>&#64;Iablunoshka</sub> | **0** | 6 | <sub>Latvia</sub> |
+| 742 | [Alexander Ivanov](https://github.com/Kahuord) <sub>&#64;Kahuord</sub> | **0** | 6 | <sub>Latvia</sub> |
+| 743 | [karolx](https://github.com/karolxxx) <sub>&#64;karolxxx</sub> | **0** | 6 | <sub>Latvia</sub> |
+| 744 | [Sandra Nonberga](https://github.com/sandranonberga) <sub>&#64;sandranonberga</sub> | **0** | 6 | <sub>Latvia</sub> |
+| 745 | [Signija](https://github.com/signijalv52) <sub>&#64;signijalv52</sub> | **0** | 6 | <sub>Jekabpils, Latvia</sub> |
+| 746 | [EdTsunsky](https://github.com/tejnica) <sub>&#64;tejnica</sub> | **0** | 6 | <sub>Riga/Latvia</sub> |
+| 747 | [Uldis Alksnis](https://github.com/UldisAlksnis) <sub>&#64;UldisAlksnis</sub> | **0** | 6 | <sub>Latvia</sub> |
+| 748 | [Walt Walter](https://github.com/WaltWalter) <sub>&#64;WaltWalter</sub> | **0** | 6 | <sub>Latvia</sub> |
+| 749 | [Matīss Volrāts](https://github.com/0MV0) <sub>&#64;0MV0</sub> | **0** | 5 | <sub>Latvia, Riga</sub> |
+| 750 | [Mārtiņš Rudevics](https://github.com/1987martins) <sub>&#64;1987martins</sub> | **0** | 5 | <sub>Riga, Latvia</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 751–897</b></summary>
+<summary><b>Ranks 751–898</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Tomass Rusiņš](https://github.com/5AMO7) <sub>&#64;5AMO7</sub> | **0** | 5 | <sub>Latvia</sub> |
-| 752 | [Abdulaziz](https://github.com/Abualibek) <sub>&#64;Abualibek</sub> | **0** | 5 | <sub>Latvia, Riga</sub> |
-| 753 | [Artyem Dyachenko](https://github.com/adageme) <sub>&#64;adageme</sub> | **0** | 5 | <sub>Latvia</sub> |
-| 754 | [Adrians Babra](https://github.com/AdriansBabra) <sub>&#64;AdriansBabra</sub> | **0** | 5 | <sub>Latvia, Sigulda</sub> |
-| 755 | [Alan Thomas](https://github.com/ALANTHOMAS98) <sub>&#64;ALANTHOMAS98</sub> | **0** | 5 | <sub>Riga,Latvia</sub> |
-| 756 | [Aleksandrs Kuzmičovs](https://github.com/alizerlv) <sub>&#64;alizerlv</sub> | **0** | 5 | <sub>Latvia</sub> |
-| 757 | [Allwin Edward](https://github.com/Allwin0368) <sub>&#64;Allwin0368</sub> | **0** | 5 | <sub>Riga, Latvia</sub> |
-| 758 | [Christina Tim](https://github.com/Christi-na) <sub>&#64;Christi-na</sub> | **0** | 5 | <sub>Latvia</sub> |
-| 759 | [flowzy](https://github.com/flowzy) <sub>&#64;flowzy</sub> | **0** | 5 | <sub>Latvia</sub> |
-| 760 | [Andis Savickis](https://github.com/FyFire) <sub>&#64;FyFire</sub> | **0** | 5 | <sub>Latvia</sub> |
-| 761 | [Gundars Kokins](https://github.com/gundarskokins) <sub>&#64;gundarskokins</sub> | **0** | 5 | <sub>Latvia</sub> |
-| 762 | [Ieva](https://github.com/Ideee1) <sub>&#64;Ideee1</sub> | **0** | 5 | <sub>Latvia</sub> |
-| 763 | [Jēkabs Iļķēns](https://github.com/JekabsIlkens) <sub>&#64;JekabsIlkens</sub> | **0** | 5 | <sub>Riga, Latvia</sub> |
-| 764 | [Jopseh-maker](https://github.com/Jopseh-maker) <sub>&#64;Jopseh-maker</sub> | **0** | 5 | <sub>latvia</sub> |
-| 765 | [JSource](https://github.com/JSourceDev) <sub>&#64;JSourceDev</sub> | **0** | 5 | <sub>Riga, Latvia</sub> |
-| 766 | [lvgzz](https://github.com/lvgzz) <sub>&#64;lvgzz</sub> | **0** | 5 | <sub>Latvia</sub> |
-| 767 | [Gustavs&#95;Paškevičs](https://github.com/NotGraced) <sub>&#64;NotGraced</sub> | **0** | 5 | <sub>Latvia</sub> |
-| 768 | [MysteryX - Nexas](https://github.com/OneHunderGame) <sub>&#64;OneHunderGame</sub> | **0** | 5 | <sub>Latvia, Riga</sub> |
-| 769 | [Pavel Khokhlov](https://github.com/pavel-hp) <sub>&#64;pavel-hp</sub> | **0** | 5 | <sub>Riga, Latvia</sub> |
-| 770 | [Pēteris Zvejnieks](https://github.com/Peteris-Zvejnieks) <sub>&#64;Peteris-Zvejnieks</sub> | **0** | 5 | <sub>Latvia</sub> |
-| 771 | [Rick Scratch](https://github.com/RickScratch1117) <sub>&#64;RickScratch1117</sub> | **0** | 5 | <sub>Latvia</sub> |
-| 772 | [Rolaaaa](https://github.com/RmeKLV) <sub>&#64;RmeKLV</sub> | **0** | 5 | <sub>Latvia</sub> |
-| 773 | [Sergey](https://github.com/serzhshakur) <sub>&#64;serzhshakur</sub> | **0** | 5 | <sub>Riga, Latvia</sub> |
-| 774 | [Igor K](https://github.com/sierpito) <sub>&#64;sierpito</sub> | **0** | 5 | <sub>Riga, Latvia</sub> |
-| 775 | [UODEFF](https://github.com/uodef) <sub>&#64;uodef</sub> | **0** | 5 | <sub>Riga Latvia</sub> |
-| 776 | [Vitaly Pushkov](https://github.com/vitalypushkov) <sub>&#64;vitalypushkov</sub> | **0** | 5 | <sub>Latvia, Riga</sub> |
-| 777 | [Arban Ahmed Nizam](https://github.com/8igpony) <sub>&#64;8igpony</sub> | **0** | 4 | <sub>Latvia</sub> |
-| 778 | [Akashkumar Golakiya](https://github.com/akashgolakiya) <sub>&#64;akashgolakiya</sub> | **0** | 4 | <sub>Riga,Latvia</sub> |
-| 779 | [Alex](https://github.com/AlexT0k) <sub>&#64;AlexT0k</sub> | **0** | 4 | <sub>Riga, Latvia</sub> |
-| 780 | [Gvido](https://github.com/Alfinieks) <sub>&#64;Alfinieks</sub> | **0** | 4 | <sub>Latvia</sub> |
-| 781 | [Arturs Kalnins](https://github.com/artka54) <sub>&#64;artka54</sub> | **0** | 4 | <sub>Riga, Latvia</sub> |
-| 782 | [ZAVARKA](https://github.com/bananan11s) <sub>&#64;bananan11s</sub> | **0** | 4 | <sub>Latvia</sub> |
-| 783 | [Jaroslavs](https://github.com/BRUTAXA) <sub>&#64;BRUTAXA</sub> | **0** | 4 | <sub>Latvia, Riga</sub> |
-| 784 | [Eugene](https://github.com/chuguniy) <sub>&#64;chuguniy</sub> | **0** | 4 | <sub>Latvia</sub> |
-| 785 | [Dmitrijs Sitovs](https://github.com/dsitovs) <sub>&#64;dsitovs</sub> | **0** | 4 | <sub>Riga, Latvia</sub> |
-| 786 | [Yuri Vinogradov](https://github.com/JurisVin) <sub>&#64;JurisVin</sub> | **0** | 4 | <sub>Latvia / Europe</sub> |
-| 787 | [jvabole](https://github.com/jvabole) <sub>&#64;jvabole</sub> | **0** | 4 | <sub>Latvia</sub> |
-| 788 | [Kefflo](https://github.com/Kefflo) <sub>&#64;Kefflo</sub> | **0** | 4 | <sub>Latvia</sub> |
-| 789 | [Dmitrijs Latņikovs](https://github.com/latnikovs) <sub>&#64;latnikovs</sub> | **0** | 4 | <sub>Latvia, Riga</sub> |
-| 790 | [Laura Svikule](https://github.com/lauraShv) <sub>&#64;lauraShv</sub> | **0** | 4 | <sub>Riga, Latvia</sub> |
-| 791 | [Lora Egle](https://github.com/loraegle) <sub>&#64;loraegle</sub> | **0** | 4 | <sub>Riga, Latvia</sub> |
-| 792 | [Aleksandrs](https://github.com/mouuijs) <sub>&#64;mouuijs</sub> | **0** | 4 | <sub>Latvia/Riga</sub> |
-| 793 | [Riyad Ilyasov](https://github.com/ridik-il) <sub>&#64;ridik-il</sub> | **0** | 4 | <sub>Riga Latvia</sub> |
-| 794 | [Andrejs Sokolovs](https://github.com/sandrejs) <sub>&#64;sandrejs</sub> | **0** | 4 | <sub>Riga, Latvia</sub> |
-| 795 | [Edgars Alberts](https://github.com/sencis82) <sub>&#64;sencis82</sub> | **0** | 4 | <sub>Latvia</sub> |
-| 796 | [Timurs](https://github.com/TimursMaksjuks) <sub>&#64;TimursMaksjuks</sub> | **0** | 4 | <sub>Riga, Latvia</sub> |
-| 797 | [Edgars](https://github.com/xeandr) <sub>&#64;xeandr</sub> | **0** | 4 | <sub>Latvia</sub> |
-| 798 | [Jurijs Holms](https://github.com/zzeid) <sub>&#64;zzeid</sub> | **0** | 4 | <sub>Latvia</sub> |
-| 799 | [Adham](https://github.com/adhamxushmurodov) <sub>&#64;adhamxushmurodov</sub> | **0** | 3 | <sub>Ranka Dambis 31, Riga, Latvia</sub> |
-| 800 | [Aivis](https://github.com/AivisReinholds) <sub>&#64;AivisReinholds</sub> | **0** | 3 | <sub>Latvia</sub> |
-| 801 | [Alise&#95;Plinta](https://github.com/Ajnien) <sub>&#64;Ajnien</sub> | **0** | 3 | <sub>Latvia</sub> |
-| 802 | [Matin](https://github.com/akbarli1514) <sub>&#64;akbarli1514</sub> | **0** | 3 | <sub>Riga, Latvia</sub> |
-| 803 | [Anton](https://github.com/Alefers) <sub>&#64;Alefers</sub> | **0** | 3 | <sub>Latvia. Riga</sub> |
-| 804 | [Александр Фадеев](https://github.com/Aleksandr92Latvia) <sub>&#64;Aleksandr92Latvia</sub> | **0** | 3 | <sub>Latvia, Rezekne</sub> |
-| 805 | [Aleksandr](https://github.com/Aleksandrs2016) <sub>&#64;Aleksandrs2016</sub> | **0** | 3 | <sub>Latvia</sub> |
-| 806 | [andziks](https://github.com/andziks) <sub>&#64;andziks</sub> | **0** | 3 | <sub>Latvia</sub> |
-| 807 | [aboba](https://github.com/artjomsrotanovs-cpu) <sub>&#64;artjomsrotanovs-cpu</sub> | **0** | 3 | <sub>latvia</sub> |
-| 808 | [Kuzņecovs&#95;Rostislavs&#95;241RDB318](https://github.com/DemiZED5) <sub>&#64;DemiZED5</sub> | **0** | 3 | <sub>Latvia, Riga</sub> |
-| 809 | [DENJI900](https://github.com/Denji900) <sub>&#64;Denji900</sub> | **0** | 3 | <sub>Latvia</sub> |
-| 810 | [Gustavs Gūtmanis](https://github.com/gustavs-gutmanis) <sub>&#64;gustavs-gutmanis</sub> | **0** | 3 | <sub>Riga, Latvia</sub> |
-| 811 | [HenrijsL](https://github.com/HenrijsL) <sub>&#64;HenrijsL</sub> | **0** | 3 | <sub>Latvia</sub> |
-| 812 | [Dmitry Pomazanov](https://github.com/ideemas) <sub>&#64;ideemas</sub> | **0** | 3 | <sub>Riga, Latvia</sub> |
-| 813 | [Juris Vaiders](https://github.com/jur4x) <sub>&#64;jur4x</sub> | **0** | 3 | <sub>Latvia</sub> |
-| 814 | [Kaktus-Kidala](https://github.com/Kaktus-Kidala) <sub>&#64;Kaktus-Kidala</sub> | **0** | 3 | <sub>Latvia</sub> |
-| 815 | [Khojiakbar](https://github.com/Khojiakbarcode) <sub>&#64;Khojiakbarcode</sub> | **0** | 3 | <sub>Riga, Latvia</sub> |
-| 816 | [Nauris Krūmiņš](https://github.com/Narusi) <sub>&#64;Narusi</sub> | **0** | 3 | <sub>Latvia</sub> |
-| 817 | [Santa G](https://github.com/PurraSG) <sub>&#64;PurraSG</sub> | **0** | 3 | <sub>Latvia</sub> |
-| 818 | [Tosbs](https://github.com/Tosberino) <sub>&#64;Tosberino</sub> | **0** | 3 | <sub>Somewhere in Latvia</sub> |
-| 819 | [Viri](https://github.com/ViridiLV) <sub>&#64;ViridiLV</sub> | **0** | 3 | <sub>Latvia</sub> |
-| 820 | [Daniels Siriks](https://github.com/060209-20005) <sub>&#64;060209-20005</sub> | **0** | 2 | <sub>Latvia</sub> |
-| 821 | [0xF808F40](https://github.com/0xF808F40) <sub>&#64;0xF808F40</sub> | **0** | 2 | <sub>Latvia</sub> |
-| 822 | [AbdulazizSindorov](https://github.com/AbdulazizSindorov) <sub>&#64;AbdulazizSindorov</sub> | **0** | 2 | <sub>Riga,Latvia</sub> |
-| 823 | [Olegs Sprugis](https://github.com/admin0009353) <sub>&#64;admin0009353</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
-| 824 | [aetherchase](https://github.com/aetherchase) <sub>&#64;aetherchase</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
-| 825 | [Afzal Mohmood Anat Sakkeer](https://github.com/afzal-mohmood) <sub>&#64;afzal-mohmood</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
-| 826 | [Aigars](https://github.com/aigars-stg) <sub>&#64;aigars-stg</sub> | **0** | 2 | <sub>Latvia</sub> |
-| 827 | [Arseni Ivanou](https://github.com/aivabtw) <sub>&#64;aivabtw</sub> | **0** | 2 | <sub>Latvia, Riga</sub> |
-| 828 | [Aiva Gazina](https://github.com/aivuks12) <sub>&#64;aivuks12</sub> | **0** | 2 | <sub>Latvia</sub> |
-| 829 | [Akim](https://github.com/AkimJS) <sub>&#64;AkimJS</sub> | **0** | 2 | <sub>Latvia</sub> |
-| 830 | [MrK1ng](https://github.com/alekssjasinskis-netizen) <sub>&#64;alekssjasinskis-netizen</sub> | **0** | 2 | <sub>Riga. Latvia</sub> |
-| 831 | [alexxdiorr](https://github.com/alexxdiorr) <sub>&#64;alexxdiorr</sub> | **0** | 2 | <sub>Latvia</sub> |
-| 832 | [Ambuja](https://github.com/AmbujaSrinivasa) <sub>&#64;AmbujaSrinivasa</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
-| 833 | [AnitaLaima](https://github.com/AnitaLaima) <sub>&#64;AnitaLaima</sub> | **0** | 2 | <sub>Latvia</sub> |
-| 834 | [ArtjomsJersovs](https://github.com/ArtjomsJersovs) <sub>&#64;ArtjomsJersovs</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
-| 835 | [Anatolijs Petjko](https://github.com/bettercalltolya) <sub>&#64;bettercalltolya</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
-| 836 | [Kristaps Balodis](https://github.com/ChrisB1828) <sub>&#64;ChrisB1828</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
-| 837 | [Deniss](https://github.com/DanyDant01) <sub>&#64;DanyDant01</sub> | **0** | 2 | <sub>Latvia</sub> |
-| 838 | [Ecowebdesign](https://github.com/ecowebdesign) <sub>&#64;ecowebdesign</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
-| 839 | [Gundars Alksnis](https://github.com/galksnis) <sub>&#64;galksnis</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
-| 840 | [Klinta Aploka](https://github.com/klintakodere) <sub>&#64;klintakodere</sub> | **0** | 2 | <sub>Latvia</sub> |
-| 841 | [Janis Baumanis](https://github.com/krotow) <sub>&#64;krotow</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
-| 842 | [Maris Cilitis](https://github.com/mtheMar4a) <sub>&#64;mtheMar4a</sub> | **0** | 2 | <sub>Valmiera, Latvia</sub> |
-| 843 | [Stella Tida](https://github.com/naginny) <sub>&#64;naginny</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
-| 844 | [Daniils](https://github.com/NeFuture) <sub>&#64;NeFuture</sub> | **0** | 2 | <sub>Latvia</sub> |
-| 845 | [Otto](https://github.com/Orthocrime) <sub>&#64;Orthocrime</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
-| 846 | [Roman](https://github.com/sapiens-arbore) <sub>&#64;sapiens-arbore</sub> | **0** | 2 | <sub>Latvia, Riga</sub> |
-| 847 | [Sebastians Štāls](https://github.com/sebastiansstals) <sub>&#64;sebastiansstals</sub> | **0** | 2 | <sub>Latvia</sub> |
-| 848 | [Suncore.lv](https://github.com/suncorelv) <sub>&#64;suncorelv</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
-| 849 | [Rolands](https://github.com/tower9) <sub>&#64;tower9</sub> | **0** | 2 | <sub>Latvia</sub> |
-| 850 | [Jānis Sniķers](https://github.com/061REB235) <sub>&#64;061REB235</sub> | **0** | 1 | <sub>Latvia, Riga</sub> |
-| 851 | [lora](https://github.com/0xlora) <sub>&#64;0xlora</sub> | **0** | 1 | <sub>Jelgava, Latvia</sub> |
-| 852 | [1K56](https://github.com/1K56) <sub>&#64;1K56</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 853 | [MrArk](https://github.com/1MrArk) <sub>&#64;1MrArk</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 854 | [Viktor K.](https://github.com/3tears) <sub>&#64;3tears</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 855 | [Andrey Ivanov](https://github.com/aaandris) <sub>&#64;aaandris</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 856 | [Amanda](https://github.com/aamandhha) <sub>&#64;aamandhha</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 857 | [Abdulaziz](https://github.com/AbdulazizSW) <sub>&#64;AbdulazizSW</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 858 | [AEG Tech user](https://github.com/aegtechuser) <sub>&#64;aegtechuser</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 859 | [Agnese Steinberga](https://github.com/AgneseSh) <sub>&#64;AgneseSh</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 860 | [AiKlient](https://github.com/aiklient) <sub>&#64;aiklient</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 861 | [Ainars](https://github.com/Ainars) <sub>&#64;Ainars</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 862 | [Anastasija Jarceva](https://github.com/ajarceva) <sub>&#64;ajarceva</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 863 | [Aleksandrs Karevs](https://github.com/akarevs) <sub>&#64;akarevs</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 864 | [Akycmuk](https://github.com/Akycmuk) <sub>&#64;Akycmuk</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 865 | [Alberts](https://github.com/Alberts-Kobzevs) <sub>&#64;Alberts-Kobzevs</sub> | **0** | 1 | <sub>Mārupe, Latvia</sub> |
-| 866 | [Aleksandra Bubnova](https://github.com/aleksandrabubnova) <sub>&#64;aleksandrabubnova</sub> | **0** | 1 | <sub>Latvia, Riga</sub> |
-| 867 | [Aleksandrs Zaicevs](https://github.com/AleksandrsZaicevs) <sub>&#64;AleksandrsZaicevs</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 868 | [Aleks](https://github.com/AlekseySharypin) <sub>&#64;AlekseySharypin</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 869 | [alekuz297](https://github.com/alekuz297) <sub>&#64;alekuz297</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 870 | [Alexandro Ali](https://github.com/alexandrojwan2011-ship) <sub>&#64;alexandrojwan2011-ship</sub> | **0** | 1 | <sub>Latvia, Riga</sub> |
-| 871 | [Ruth Cox](https://github.com/AlexinaFischels) <sub>&#64;AlexinaFischels</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 872 | [Aliaksei](https://github.com/aliakseiivanouski) <sub>&#64;aliakseiivanouski</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 873 | [Алексей](https://github.com/Allex0001) <sub>&#64;Allex0001</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 874 | [AloneStrangerr](https://github.com/AloneStrangerr) <sub>&#64;AloneStrangerr</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 875 | [Artis Ozoliņš](https://github.com/Artiso) <sub>&#64;Artiso</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 876 | [Baltic Homesteaders](https://github.com/baltichomesteaders) <sub>&#64;baltichomesteaders</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 877 | [Dmitry Kondratyev](https://github.com/dmitkond) <sub>&#64;dmitkond</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 878 | [Enter](https://github.com/EnterCreate) <sub>&#64;EnterCreate</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 879 | [Kirill Ch](https://github.com/INDEXOFME) <sub>&#64;INDEXOFME</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 880 | [Kārlis Andersons](https://github.com/keiei) <sub>&#64;keiei</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 881 | [kusiniek](https://github.com/kusiniek) <sub>&#64;kusiniek</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 882 | [Maira](https://github.com/MairaLV) <sub>&#64;MairaLV</sub> | **0** | 1 | <sub>Rēzekne, Latvia</sub> |
-| 883 | [Mārtiņš Piternieks](https://github.com/MartinsP9) <sub>&#64;MartinsP9</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 884 | [Sergejs](https://github.com/mrserikus) <sub>&#64;mrserikus</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 885 | [Niklavs Gerkens](https://github.com/NiklavsGerkens) <sub>&#64;NiklavsGerkens</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 886 | [Vladislav](https://github.com/qannje) <sub>&#64;qannje</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 887 | [qflux](https://github.com/qflux) <sub>&#64;qflux</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 888 | [Robert P.](https://github.com/RobPz) <sub>&#64;RobPz</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 889 | [Royalaty](https://github.com/Royalaty) <sub>&#64;Royalaty</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 890 | [Vladimir](https://github.com/sia-zepp) <sub>&#64;sia-zepp</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
-| 891 | [Danuta Mitule-Leite](https://github.com/stirnas) <sub>&#64;stirnas</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 892 | [Syno](https://github.com/SynoFPS) <sub>&#64;SynoFPS</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 893 | [Girish Chandrappa](https://github.com/Twinmodel) <sub>&#64;Twinmodel</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 894 | [viks77](https://github.com/viks77) <sub>&#64;viks77</sub> | **0** | 1 | <sub>Latvia</sub> |
-| 895 | [Ilya Rastopchin](https://github.com/xenobagraphics) <sub>&#64;xenobagraphics</sub> | **0** | 1 | <sub>Latvia, Rīga</sub> |
-| 896 | [Artis Kirsteins](https://github.com/artiskirsteins) <sub>&#64;artiskirsteins</sub> | **0** | 0 | <sub>Latvia</sub> |
-| 897 | [Ivanna](https://github.com/evanca) <sub>&#64;evanca</sub> | **0** | 0 | <sub>Latvia</sub> |
+| 751 | [2JZ](https://github.com/2JZE) <sub>&#64;2JZE</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 752 | [Tomass Rusiņš](https://github.com/5AMO7) <sub>&#64;5AMO7</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 753 | [Abdulaziz](https://github.com/Abualibek) <sub>&#64;Abualibek</sub> | **0** | 5 | <sub>Latvia, Riga</sub> |
+| 754 | [Artyem Dyachenko](https://github.com/adageme) <sub>&#64;adageme</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 755 | [Adrians Babra](https://github.com/AdriansBabra) <sub>&#64;AdriansBabra</sub> | **0** | 5 | <sub>Latvia, Sigulda</sub> |
+| 756 | [Alan Thomas](https://github.com/ALANTHOMAS98) <sub>&#64;ALANTHOMAS98</sub> | **0** | 5 | <sub>Riga,Latvia</sub> |
+| 757 | [Aleksandrs Kuzmičovs](https://github.com/alizerlv) <sub>&#64;alizerlv</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 758 | [Allwin Edward](https://github.com/Allwin0368) <sub>&#64;Allwin0368</sub> | **0** | 5 | <sub>Riga, Latvia</sub> |
+| 759 | [Christina Tim](https://github.com/Christi-na) <sub>&#64;Christi-na</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 760 | [flowzy](https://github.com/flowzy) <sub>&#64;flowzy</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 761 | [Andis Savickis](https://github.com/FyFire) <sub>&#64;FyFire</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 762 | [Gundars Kokins](https://github.com/gundarskokins) <sub>&#64;gundarskokins</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 763 | [Ieva](https://github.com/Ideee1) <sub>&#64;Ideee1</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 764 | [Jēkabs Iļķēns](https://github.com/JekabsIlkens) <sub>&#64;JekabsIlkens</sub> | **0** | 5 | <sub>Riga, Latvia</sub> |
+| 765 | [Jopseh-maker](https://github.com/Jopseh-maker) <sub>&#64;Jopseh-maker</sub> | **0** | 5 | <sub>latvia</sub> |
+| 766 | [JSource](https://github.com/JSourceDev) <sub>&#64;JSourceDev</sub> | **0** | 5 | <sub>Riga, Latvia</sub> |
+| 767 | [lvgzz](https://github.com/lvgzz) <sub>&#64;lvgzz</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 768 | [Gustavs&#95;Paškevičs](https://github.com/NotGraced) <sub>&#64;NotGraced</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 769 | [MysteryX - Nexas](https://github.com/OneHunderGame) <sub>&#64;OneHunderGame</sub> | **0** | 5 | <sub>Latvia, Riga</sub> |
+| 770 | [Pavel Khokhlov](https://github.com/pavel-hp) <sub>&#64;pavel-hp</sub> | **0** | 5 | <sub>Riga, Latvia</sub> |
+| 771 | [Pēteris Zvejnieks](https://github.com/Peteris-Zvejnieks) <sub>&#64;Peteris-Zvejnieks</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 772 | [Rick Scratch](https://github.com/RickScratch1117) <sub>&#64;RickScratch1117</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 773 | [Rolaaaa](https://github.com/RmeKLV) <sub>&#64;RmeKLV</sub> | **0** | 5 | <sub>Latvia</sub> |
+| 774 | [Sergey](https://github.com/serzhshakur) <sub>&#64;serzhshakur</sub> | **0** | 5 | <sub>Riga, Latvia</sub> |
+| 775 | [Igor K](https://github.com/sierpito) <sub>&#64;sierpito</sub> | **0** | 5 | <sub>Riga, Latvia</sub> |
+| 776 | [UODEFF](https://github.com/uodef) <sub>&#64;uodef</sub> | **0** | 5 | <sub>Riga Latvia</sub> |
+| 777 | [Vitaly Pushkov](https://github.com/vitalypushkov) <sub>&#64;vitalypushkov</sub> | **0** | 5 | <sub>Latvia, Riga</sub> |
+| 778 | [Arban Ahmed Nizam](https://github.com/8igpony) <sub>&#64;8igpony</sub> | **0** | 4 | <sub>Latvia</sub> |
+| 779 | [Akashkumar Golakiya](https://github.com/akashgolakiya) <sub>&#64;akashgolakiya</sub> | **0** | 4 | <sub>Riga,Latvia</sub> |
+| 780 | [Alex](https://github.com/AlexT0k) <sub>&#64;AlexT0k</sub> | **0** | 4 | <sub>Riga, Latvia</sub> |
+| 781 | [Gvido](https://github.com/Alfinieks) <sub>&#64;Alfinieks</sub> | **0** | 4 | <sub>Latvia</sub> |
+| 782 | [Arturs Kalnins](https://github.com/artka54) <sub>&#64;artka54</sub> | **0** | 4 | <sub>Riga, Latvia</sub> |
+| 783 | [ZAVARKA](https://github.com/bananan11s) <sub>&#64;bananan11s</sub> | **0** | 4 | <sub>Latvia</sub> |
+| 784 | [Jaroslavs](https://github.com/BRUTAXA) <sub>&#64;BRUTAXA</sub> | **0** | 4 | <sub>Latvia, Riga</sub> |
+| 785 | [Eugene](https://github.com/chuguniy) <sub>&#64;chuguniy</sub> | **0** | 4 | <sub>Latvia</sub> |
+| 786 | [Dmitrijs Sitovs](https://github.com/dsitovs) <sub>&#64;dsitovs</sub> | **0** | 4 | <sub>Riga, Latvia</sub> |
+| 787 | [Yuri Vinogradov](https://github.com/JurisVin) <sub>&#64;JurisVin</sub> | **0** | 4 | <sub>Latvia / Europe</sub> |
+| 788 | [jvabole](https://github.com/jvabole) <sub>&#64;jvabole</sub> | **0** | 4 | <sub>Latvia</sub> |
+| 789 | [Kefflo](https://github.com/Kefflo) <sub>&#64;Kefflo</sub> | **0** | 4 | <sub>Latvia</sub> |
+| 790 | [Dmitrijs Latņikovs](https://github.com/latnikovs) <sub>&#64;latnikovs</sub> | **0** | 4 | <sub>Latvia, Riga</sub> |
+| 791 | [Laura Svikule](https://github.com/lauraShv) <sub>&#64;lauraShv</sub> | **0** | 4 | <sub>Riga, Latvia</sub> |
+| 792 | [Lora Egle](https://github.com/loraegle) <sub>&#64;loraegle</sub> | **0** | 4 | <sub>Riga, Latvia</sub> |
+| 793 | [Aleksandrs](https://github.com/mouuijs) <sub>&#64;mouuijs</sub> | **0** | 4 | <sub>Latvia/Riga</sub> |
+| 794 | [Riyad Ilyasov](https://github.com/ridik-il) <sub>&#64;ridik-il</sub> | **0** | 4 | <sub>Riga Latvia</sub> |
+| 795 | [Andrejs Sokolovs](https://github.com/sandrejs) <sub>&#64;sandrejs</sub> | **0** | 4 | <sub>Riga, Latvia</sub> |
+| 796 | [Edgars Alberts](https://github.com/sencis82) <sub>&#64;sencis82</sub> | **0** | 4 | <sub>Latvia</sub> |
+| 797 | [Timurs](https://github.com/TimursMaksjuks) <sub>&#64;TimursMaksjuks</sub> | **0** | 4 | <sub>Riga, Latvia</sub> |
+| 798 | [Edgars](https://github.com/xeandr) <sub>&#64;xeandr</sub> | **0** | 4 | <sub>Latvia</sub> |
+| 799 | [Jurijs Holms](https://github.com/zzeid) <sub>&#64;zzeid</sub> | **0** | 4 | <sub>Latvia</sub> |
+| 800 | [Adham](https://github.com/adhamxushmurodov) <sub>&#64;adhamxushmurodov</sub> | **0** | 3 | <sub>Ranka Dambis 31, Riga, Latvia</sub> |
+| 801 | [Aivis](https://github.com/AivisReinholds) <sub>&#64;AivisReinholds</sub> | **0** | 3 | <sub>Latvia</sub> |
+| 802 | [Alise&#95;Plinta](https://github.com/Ajnien) <sub>&#64;Ajnien</sub> | **0** | 3 | <sub>Latvia</sub> |
+| 803 | [Matin](https://github.com/akbarli1514) <sub>&#64;akbarli1514</sub> | **0** | 3 | <sub>Riga, Latvia</sub> |
+| 804 | [Anton](https://github.com/Alefers) <sub>&#64;Alefers</sub> | **0** | 3 | <sub>Latvia. Riga</sub> |
+| 805 | [Александр Фадеев](https://github.com/Aleksandr92Latvia) <sub>&#64;Aleksandr92Latvia</sub> | **0** | 3 | <sub>Latvia, Rezekne</sub> |
+| 806 | [Aleksandr](https://github.com/Aleksandrs2016) <sub>&#64;Aleksandrs2016</sub> | **0** | 3 | <sub>Latvia</sub> |
+| 807 | [andziks](https://github.com/andziks) <sub>&#64;andziks</sub> | **0** | 3 | <sub>Latvia</sub> |
+| 808 | [aboba](https://github.com/artjomsrotanovs-cpu) <sub>&#64;artjomsrotanovs-cpu</sub> | **0** | 3 | <sub>latvia</sub> |
+| 809 | [Kuzņecovs&#95;Rostislavs&#95;241RDB318](https://github.com/DemiZED5) <sub>&#64;DemiZED5</sub> | **0** | 3 | <sub>Latvia, Riga</sub> |
+| 810 | [DENJI900](https://github.com/Denji900) <sub>&#64;Denji900</sub> | **0** | 3 | <sub>Latvia</sub> |
+| 811 | [Gustavs Gūtmanis](https://github.com/gustavs-gutmanis) <sub>&#64;gustavs-gutmanis</sub> | **0** | 3 | <sub>Riga, Latvia</sub> |
+| 812 | [HenrijsL](https://github.com/HenrijsL) <sub>&#64;HenrijsL</sub> | **0** | 3 | <sub>Latvia</sub> |
+| 813 | [Dmitry Pomazanov](https://github.com/ideemas) <sub>&#64;ideemas</sub> | **0** | 3 | <sub>Riga, Latvia</sub> |
+| 814 | [Juris Vaiders](https://github.com/jur4x) <sub>&#64;jur4x</sub> | **0** | 3 | <sub>Latvia</sub> |
+| 815 | [Kaktus-Kidala](https://github.com/Kaktus-Kidala) <sub>&#64;Kaktus-Kidala</sub> | **0** | 3 | <sub>Latvia</sub> |
+| 816 | [Khojiakbar](https://github.com/Khojiakbarcode) <sub>&#64;Khojiakbarcode</sub> | **0** | 3 | <sub>Riga, Latvia</sub> |
+| 817 | [Nauris Krūmiņš](https://github.com/Narusi) <sub>&#64;Narusi</sub> | **0** | 3 | <sub>Latvia</sub> |
+| 818 | [Santa G](https://github.com/PurraSG) <sub>&#64;PurraSG</sub> | **0** | 3 | <sub>Latvia</sub> |
+| 819 | [Tosbs](https://github.com/Tosberino) <sub>&#64;Tosberino</sub> | **0** | 3 | <sub>Somewhere in Latvia</sub> |
+| 820 | [Viri](https://github.com/ViridiLV) <sub>&#64;ViridiLV</sub> | **0** | 3 | <sub>Latvia</sub> |
+| 821 | [Daniels Siriks](https://github.com/060209-20005) <sub>&#64;060209-20005</sub> | **0** | 2 | <sub>Latvia</sub> |
+| 822 | [0xF808F40](https://github.com/0xF808F40) <sub>&#64;0xF808F40</sub> | **0** | 2 | <sub>Latvia</sub> |
+| 823 | [AbdulazizSindorov](https://github.com/AbdulazizSindorov) <sub>&#64;AbdulazizSindorov</sub> | **0** | 2 | <sub>Riga,Latvia</sub> |
+| 824 | [Olegs Sprugis](https://github.com/admin0009353) <sub>&#64;admin0009353</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
+| 825 | [aetherchase](https://github.com/aetherchase) <sub>&#64;aetherchase</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
+| 826 | [Afzal Mohmood Anat Sakkeer](https://github.com/afzal-mohmood) <sub>&#64;afzal-mohmood</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
+| 827 | [Aigars](https://github.com/aigars-stg) <sub>&#64;aigars-stg</sub> | **0** | 2 | <sub>Latvia</sub> |
+| 828 | [Arseni Ivanou](https://github.com/aivabtw) <sub>&#64;aivabtw</sub> | **0** | 2 | <sub>Latvia, Riga</sub> |
+| 829 | [Aiva Gazina](https://github.com/aivuks12) <sub>&#64;aivuks12</sub> | **0** | 2 | <sub>Latvia</sub> |
+| 830 | [Akim](https://github.com/AkimJS) <sub>&#64;AkimJS</sub> | **0** | 2 | <sub>Latvia</sub> |
+| 831 | [MrK1ng](https://github.com/alekssjasinskis-netizen) <sub>&#64;alekssjasinskis-netizen</sub> | **0** | 2 | <sub>Riga. Latvia</sub> |
+| 832 | [alexxdiorr](https://github.com/alexxdiorr) <sub>&#64;alexxdiorr</sub> | **0** | 2 | <sub>Latvia</sub> |
+| 833 | [Ambuja](https://github.com/AmbujaSrinivasa) <sub>&#64;AmbujaSrinivasa</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
+| 834 | [AnitaLaima](https://github.com/AnitaLaima) <sub>&#64;AnitaLaima</sub> | **0** | 2 | <sub>Latvia</sub> |
+| 835 | [ArtjomsJersovs](https://github.com/ArtjomsJersovs) <sub>&#64;ArtjomsJersovs</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
+| 836 | [Anatolijs Petjko](https://github.com/bettercalltolya) <sub>&#64;bettercalltolya</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
+| 837 | [Kristaps Balodis](https://github.com/ChrisB1828) <sub>&#64;ChrisB1828</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
+| 838 | [Deniss](https://github.com/DanyDant01) <sub>&#64;DanyDant01</sub> | **0** | 2 | <sub>Latvia</sub> |
+| 839 | [Ecowebdesign](https://github.com/ecowebdesign) <sub>&#64;ecowebdesign</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
+| 840 | [Gundars Alksnis](https://github.com/galksnis) <sub>&#64;galksnis</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
+| 841 | [Klinta Aploka](https://github.com/klintakodere) <sub>&#64;klintakodere</sub> | **0** | 2 | <sub>Latvia</sub> |
+| 842 | [Janis Baumanis](https://github.com/krotow) <sub>&#64;krotow</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
+| 843 | [Maris Cilitis](https://github.com/mtheMar4a) <sub>&#64;mtheMar4a</sub> | **0** | 2 | <sub>Valmiera, Latvia</sub> |
+| 844 | [Stella Tida](https://github.com/naginny) <sub>&#64;naginny</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
+| 845 | [Daniils](https://github.com/NeFuture) <sub>&#64;NeFuture</sub> | **0** | 2 | <sub>Latvia</sub> |
+| 846 | [Otto](https://github.com/Orthocrime) <sub>&#64;Orthocrime</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
+| 847 | [Roman](https://github.com/sapiens-arbore) <sub>&#64;sapiens-arbore</sub> | **0** | 2 | <sub>Latvia, Riga</sub> |
+| 848 | [Sebastians Štāls](https://github.com/sebastiansstals) <sub>&#64;sebastiansstals</sub> | **0** | 2 | <sub>Latvia</sub> |
+| 849 | [Suncore.lv](https://github.com/suncorelv) <sub>&#64;suncorelv</sub> | **0** | 2 | <sub>Riga, Latvia</sub> |
+| 850 | [Rolands](https://github.com/tower9) <sub>&#64;tower9</sub> | **0** | 2 | <sub>Latvia</sub> |
+| 851 | [Jānis Sniķers](https://github.com/061REB235) <sub>&#64;061REB235</sub> | **0** | 1 | <sub>Latvia, Riga</sub> |
+| 852 | [lora](https://github.com/0xlora) <sub>&#64;0xlora</sub> | **0** | 1 | <sub>Jelgava, Latvia</sub> |
+| 853 | [1K56](https://github.com/1K56) <sub>&#64;1K56</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 854 | [MrArk](https://github.com/1MrArk) <sub>&#64;1MrArk</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 855 | [Viktor K.](https://github.com/3tears) <sub>&#64;3tears</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 856 | [Andrey Ivanov](https://github.com/aaandris) <sub>&#64;aaandris</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 857 | [Amanda](https://github.com/aamandhha) <sub>&#64;aamandhha</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 858 | [Abdulaziz](https://github.com/AbdulazizSW) <sub>&#64;AbdulazizSW</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 859 | [AEG Tech user](https://github.com/aegtechuser) <sub>&#64;aegtechuser</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 860 | [Agnese Steinberga](https://github.com/AgneseSh) <sub>&#64;AgneseSh</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 861 | [AiKlient](https://github.com/aiklient) <sub>&#64;aiklient</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 862 | [Ainars](https://github.com/Ainars) <sub>&#64;Ainars</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 863 | [Anastasija Jarceva](https://github.com/ajarceva) <sub>&#64;ajarceva</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 864 | [Aleksandrs Karevs](https://github.com/akarevs) <sub>&#64;akarevs</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 865 | [Akycmuk](https://github.com/Akycmuk) <sub>&#64;Akycmuk</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 866 | [Alberts](https://github.com/Alberts-Kobzevs) <sub>&#64;Alberts-Kobzevs</sub> | **0** | 1 | <sub>Mārupe, Latvia</sub> |
+| 867 | [Aleksandra Bubnova](https://github.com/aleksandrabubnova) <sub>&#64;aleksandrabubnova</sub> | **0** | 1 | <sub>Latvia, Riga</sub> |
+| 868 | [Aleksandrs Zaicevs](https://github.com/AleksandrsZaicevs) <sub>&#64;AleksandrsZaicevs</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 869 | [Aleks](https://github.com/AlekseySharypin) <sub>&#64;AlekseySharypin</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 870 | [alekuz297](https://github.com/alekuz297) <sub>&#64;alekuz297</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 871 | [Alexandro Ali](https://github.com/alexandrojwan2011-ship) <sub>&#64;alexandrojwan2011-ship</sub> | **0** | 1 | <sub>Latvia, Riga</sub> |
+| 872 | [Ruth Cox](https://github.com/AlexinaFischels) <sub>&#64;AlexinaFischels</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 873 | [Aliaksei](https://github.com/aliakseiivanouski) <sub>&#64;aliakseiivanouski</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 874 | [Алексей](https://github.com/Allex0001) <sub>&#64;Allex0001</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 875 | [AloneStrangerr](https://github.com/AloneStrangerr) <sub>&#64;AloneStrangerr</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 876 | [Artis Ozoliņš](https://github.com/Artiso) <sub>&#64;Artiso</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 877 | [Baltic Homesteaders](https://github.com/baltichomesteaders) <sub>&#64;baltichomesteaders</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 878 | [Dmitry Kondratyev](https://github.com/dmitkond) <sub>&#64;dmitkond</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 879 | [Enter](https://github.com/EnterCreate) <sub>&#64;EnterCreate</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 880 | [Kirill Ch](https://github.com/INDEXOFME) <sub>&#64;INDEXOFME</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 881 | [Kārlis Andersons](https://github.com/keiei) <sub>&#64;keiei</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 882 | [kusiniek](https://github.com/kusiniek) <sub>&#64;kusiniek</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 883 | [Maira](https://github.com/MairaLV) <sub>&#64;MairaLV</sub> | **0** | 1 | <sub>Rēzekne, Latvia</sub> |
+| 884 | [Mārtiņš Piternieks](https://github.com/MartinsP9) <sub>&#64;MartinsP9</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 885 | [Sergejs](https://github.com/mrserikus) <sub>&#64;mrserikus</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 886 | [Niklavs Gerkens](https://github.com/NiklavsGerkens) <sub>&#64;NiklavsGerkens</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 887 | [Vladislav](https://github.com/qannje) <sub>&#64;qannje</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 888 | [qflux](https://github.com/qflux) <sub>&#64;qflux</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 889 | [Robert P.](https://github.com/RobPz) <sub>&#64;RobPz</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 890 | [Royalaty](https://github.com/Royalaty) <sub>&#64;Royalaty</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 891 | [Vladimir](https://github.com/sia-zepp) <sub>&#64;sia-zepp</sub> | **0** | 1 | <sub>Riga, Latvia</sub> |
+| 892 | [Danuta Mitule-Leite](https://github.com/stirnas) <sub>&#64;stirnas</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 893 | [Syno](https://github.com/SynoFPS) <sub>&#64;SynoFPS</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 894 | [Girish Chandrappa](https://github.com/Twinmodel) <sub>&#64;Twinmodel</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 895 | [viks77](https://github.com/viks77) <sub>&#64;viks77</sub> | **0** | 1 | <sub>Latvia</sub> |
+| 896 | [Ilya Rastopchin](https://github.com/xenobagraphics) <sub>&#64;xenobagraphics</sub> | **0** | 1 | <sub>Latvia, Rīga</sub> |
+| 897 | [Artis Kirsteins](https://github.com/artiskirsteins) <sub>&#64;artiskirsteins</sub> | **0** | 0 | <sub>Latvia</sub> |
+| 898 | [Ivanna](https://github.com/evanca) <sub>&#64;evanca</sub> | **0** | 0 | <sub>Latvia</sub> |
 
 </details>
 
@@ -1564,7 +1565,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Riga | 357 | ████████ | #1 <a href="https://github.com/GrayMamoru">&#64;GrayMamoru</a> |
-| Rīga | 14 | ▍ | #46 <a href="https://github.com/martinsbalodis">&#64;martinsbalodis</a> |
+| Rīga | 15 | ▍ | #46 <a href="https://github.com/martinsbalodis">&#64;martinsbalodis</a> |
 | Riga Latvia | 6 | ▏ | #77 <a href="https://github.com/RobzLegz">&#64;RobzLegz</a> |
 | Jelgava | 5 | ▏ | #55 <a href="https://github.com/aivarsk">&#64;aivarsk</a> |
 | Daugavpils | 5 | ▏ | #171 <a href="https://github.com/defo89">&#64;defo89</a> |
@@ -1580,7 +1581,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 897 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 898 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

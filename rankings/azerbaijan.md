@@ -178,31 +178,31 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/clevis"><b>nazarli-shabnam/clevis</b></a><br><sub>Self-hosted GitHub security dashboard — tracks org security checks (MFA, branch protection, scanning) with score trends…</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">142</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><img src="https://github.com/nicefaa6waa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicefaa6waa/genshin-sddm-theme"><b>nicefaa6waa/genshin-sddm-theme</b></a><br><sub>Animated Genshin Log in screen theme for SDMM</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">12</td>
 <td>QML</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><img src="https://github.com/aghayeffemin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aghayeffemin/aspnetcore.ntier"><b>aghayeffemin/aspnetcore.ntier</b></a><br><sub>.NET Core N-Tier architecture Web Api sample project.</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">35</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><img src="https://github.com/kamranbekirovyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kamranbekirovyz/skills"><b>kamranbekirovyz/skills</b></a><br><sub>🤖 Agentic skills for building beautiful Flutter apps</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">5</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/clevis"><b>nazarli-shabnam/clevis</b></a><br><sub>Self-hosted GitHub security dashboard — tracks org security checks (MFA, branch protection, scanning) with score trends…</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">112</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -542,185 +542,185 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/ReadAble"><b>nazarli-shabnam/ReadAble</b></a><br><sub>Mobile assistive reading app that uses on-device OCR, summarization, and TTS to make printed text easier to read for pe…</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">24</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/git-explain"><b>nazarli-shabnam/git-explain</b></a><br><sub>Commit smarter, not harder. Suggests git add and git commit from your changes-local heuristics or optional AI. Fast, pr…</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">30</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/nazarli-shabnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nazarli-shabnam/devkit"><b>nazarli-shabnam/devkit</b></a><br><sub>CLI to set up local dev environments from a single config: dependencies, DB migrations, seed, and docker-compose genera…</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">27</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/AfigAliyev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AfigAliyev/Cinemax-CMP"><b>AfigAliyev/Cinemax-CMP</b></a><br><sub>Cinemax is a Movies &amp; TV Shows application for Android and iOS, built with Compose Multiplatform.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">9</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/VOID"><b>theahmadov/VOID</b></a><br><sub>VOID is for scanning and hacking. There is many popular tools in VOID. You can scan web databases and vulnerabilities.…</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/efops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/efops/packer-ubuntu20.04"><b>efops/packer-ubuntu20.04</b></a><br><sub>Packer vsphere-iso builder for Ubuntu-20.04</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">21</td>
 <td>HCL</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/enc"><b>martian56/enc</b></a><br><sub>Encrypt your files and directories with enc</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Kenan2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenan2000/Secronom-Zombies"><b>Kenan2000/Secronom-Zombies</b></a></td>
 <td align="right"><b>35</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Kenan2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenan2000/BL9"><b>Kenan2000/BL9</b></a><br><sub>A huge content mod for Cataclysm Dark Days Ahead greatly inspired by Resident Evil series by Capcom along with Half Lif…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/rustfuzz"><b>martian56/rustfuzz</b></a><br><sub>Website fuzzer written in Rust</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/quantadb"><b>martian56/quantadb</b></a><br><sub>A modern, fast database management system built with Rust</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/rook"><b>martian56/rook</b></a><br><sub>A terminal coding agent written in Raven, with tools, subagents, skills, MCP, and multiple LLM providers.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">14</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/edevsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edevsh/blueskysdk"><b>edevsh/blueskysdk</b></a><br><sub>BlueSky SDK is a comprehensive PHP library designed to seamlessly integrate with the BlueSky social network.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/NijatZeynalov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NijatZeynalov/image_to_handwriting_az"><b>NijatZeynalov/image&#95;to&#95;handwriting&#95;az</b></a><br><sub>This project allows you to convert image into Azerbaijani handwriting</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/bookery"><b>martian56/bookery</b></a><br><sub>Bookery is a Content Management System for bookshops.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/DISCOS"><b>theahmadov/DISCOS</b></a><br><sub>Hacking tools for different operating systems. (Linux/Windows/Android)</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/turalmehrali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turalmehrali/e-olymp-solutions"><b>turalmehrali/e-olymp-solutions</b></a><br><sub>📌 📚 Solutions to E-olymp problems</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/KhanbalaRashidov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhanbalaRashidov/Go-Azerbaijan"><b>KhanbalaRashidov/Go-Azerbaijan</b></a></td>
 <td align="right"><b>29</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/Totalrecall"><b>martian56/Totalrecall</b></a><br><sub>This tool extracts and displays data from the Recall feature in Windows 11, providing an easy way to access information…</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/thanos"><b>theahmadov/thanos</b></a><br><sub>Thanos is open source website vulnerability scanner.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/bloc"><b>martian56/bloc</b></a><br><sub>Git-like version control tool</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">3</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/cleanium"><b>martian56/cleanium</b></a><br><sub>A desktop app that finds developer junk on your disk</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/martian56"><b>martian56/martian56</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/rustyxor"><b>martian56/rustyxor</b></a><br><sub>RustyXOR is a command-line tool for encrypting and decrypting files using the XOR cipher in ECB mode. It features a use…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/vsmhell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vsmhell/release"><b>vsmhell/release</b></a><br><sub>Magisk Manager MD2 Updates</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/LinkUp"><b>martian56/LinkUp</b></a><br><sub>Connect instantly with your team. Modern video meetings for up to 10 people.</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/portfolio"><b>martian56/portfolio</b></a><br><sub>My portfolio created with makefolio python lib.</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/HikmatAsifli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HikmatAsifli/ddos_project"><b>HikmatAsifli/ddos&#95;project</b></a><br><sub>A Python-based DDoS testing script designed for authorized testing purposes. This tool allows users to evaluate the res…</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">7</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/onesms-sdk"><b>martian56/onesms-sdk</b></a><br><sub>Python client for the 1sms.az SMS API, with sync and async interfaces.</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">3</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,29 +728,29 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by Python (27 repositories)</summary>
+<summary><b>19 languages</b> — led by Python (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 27 | ████████ | 5.6k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
-| No language detected | 11 | ███▎ | 913 | #16 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
-| TypeScript | 9 | ██▋ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
-| Rust | 6 | █▊ | 812 | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
-| C# | 6 | █▊ | 752 | #12 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
-| Dart | 6 | █▊ | 714 | #13 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
-| Swift | 6 | █▊ | 552 | #28 <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater">Nijat-Hamid/Debloatfy-Android&#95;App&#95;Deblo…</a> |
-| Kotlin | 4 | █▏ | 519 | #15 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
-| C | 4 | █▏ | 225 | #35 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
-| JavaScript | 4 | █▏ | 213 | #48 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
+| Python | 26 | ████████ | 5.6k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
+| TypeScript | 10 | ███▏ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
+| No language detected | 10 | ███▏ | 886 | #16 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
+| Rust | 6 | █▉ | 812 | #7 <a href="https://github.com/r14dd/patent">r14dd/patent</a> |
+| C# | 6 | █▉ | 752 | #12 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
+| Dart | 6 | █▉ | 714 | #13 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
+| Swift | 6 | █▉ | 552 | #28 <a href="https://github.com/Nijat-Hamid/Debloatfy-Android_App_Debloater">Nijat-Hamid/Debloatfy-Android&#95;App&#95;Deblo…</a> |
+| JavaScript | 5 | █▌ | 258 | #48 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |
+| Kotlin | 4 | █▎ | 519 | #15 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
+| C | 4 | █▎ | 225 | #35 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | Astro | 3 | ▉ | 1.7k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
 | Go | 3 | ▉ | 918 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | Java | 3 | ▉ | 318 | #17 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
 | PHP | 2 | ▋ | 422 | #10 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
 | HTML | 2 | ▋ | 333 | #14 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
-| QML | 1 | ▎ | 165 | #24 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
+| QML | 1 | ▎ | 165 | #23 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
 | CSS | 1 | ▎ | 63 | #59 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
 | EJS | 1 | ▎ | 52 | #70 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |
-| HCL | 1 | ▎ | 38 | #77 <a href="https://github.com/efops/packer-ubuntu20.04">efops/packer-ubuntu20.04</a> |
+| HCL | 1 | ▎ | 38 | #80 <a href="https://github.com/efops/packer-ubuntu20.04">efops/packer-ubuntu20.04</a> |
 
 </details>
 
@@ -759,8 +759,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 26 stars; 150 attributed candidates are tracked.
-- 137 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 27 stars; 150 attributed candidates are tracked.
+- 132 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

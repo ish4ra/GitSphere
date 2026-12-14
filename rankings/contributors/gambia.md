@@ -773,15 +773,6 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/mbaldeh1"><img src="https://avatars.githubusercontent.com/u/82321373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbaldeh1"><b>Muhammed Baldeh</b></a><br><sub>&#64;mbaldeh1 · 57 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/deedevs"><img src="https://avatars.githubusercontent.com/u/64803207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deedevs"><b>David Ladipo</b></a><br><sub>&#64;deedevs · 25 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">10</td>
@@ -790,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/bmjallow"><img src="https://avatars.githubusercontent.com/u/73576672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmjallow"><b>Bubacarr M Jallow</b></a><br><sub>&#64;bmjallow · 1 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
@@ -799,7 +790,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/alhusainoumibah"><img src="https://avatars.githubusercontent.com/u/304144836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alhusainoumibah"><b>Alhusainou Mi Bah</b></a><br><sub>&#64;alhusainoumibah · 1 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">5</td>
@@ -808,7 +799,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Baraski-jr"><img src="https://avatars.githubusercontent.com/u/78673626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baraski-jr"><b>Omar Barra</b></a><br><sub>&#64;Baraski-jr · 2 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
@@ -817,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/sheriffoadarboe31-lab"><img src="https://avatars.githubusercontent.com/u/267627188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sheriffoadarboe31-lab"><b>Sheriffo A Darboe</b></a><br><sub>&#64;sheriffoadarboe31-lab · 1 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
@@ -826,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/ibrahimceesay"><img src="https://avatars.githubusercontent.com/u/141939959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahimceesay"><b>Ibrahim Ceesay</b></a><br><sub>&#64;ibrahimceesay · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
@@ -835,10 +826,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/tinkoprofnew"><img src="https://avatars.githubusercontent.com/u/217206167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tinkoprofnew"><b>Tinkoprof</b></a><br><sub>&#64;tinkoprofnew · 6 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/mbaldeh1"><img src="https://avatars.githubusercontent.com/u/82321373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbaldeh1"><b>Muhammed Baldeh</b></a><br><sub>&#64;mbaldeh1 · 57 followers</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -939,9 +939,9 @@
 | 103 | [Aji Fatou Gai](https://github.com/afgai) <sub>&#64;afgai</sub> | **4** | 3 | 0 | 0 | 0 |
 | 104 | [Musa Joof](https://github.com/musajoof) <sub>&#64;musajoof</sub> | **4** | 2 | 0 | 0 | 0 |
 | 105 | [ismaila turner](https://github.com/ismaila-turner) <sub>&#64;ismaila-turner</sub> | **3** | 2 | 0 | 0 | 0 |
-| 106 | [Jordan Nwabuike](https://github.com/Jordanlopez546) <sub>&#64;Jordanlopez546</sub> | **3** | 2 | 0 | 0 | 0 |
-| 107 | [KASSA BAH](https://github.com/kassabah) <sub>&#64;kassabah</sub> | **3** | 1 | 0 | 0 | 0 |
-| 108 | [Sheriff Ahmed Fadil Sonko](https://github.com/Riff911) <sub>&#64;Riff911</sub> | **2** | 1 | 0 | 0 | 0 |
+| 106 | [KASSA BAH](https://github.com/kassabah) <sub>&#64;kassabah</sub> | **3** | 1 | 0 | 0 | 0 |
+| 107 | [Sheriff Ahmed Fadil Sonko](https://github.com/Riff911) <sub>&#64;Riff911</sub> | **2** | 1 | 0 | 0 | 0 |
+| 108 | [Jordan Nwabuike](https://github.com/Jordanlopez546) <sub>&#64;Jordanlopez546</sub> | **2** | 1 | 0 | 0 | 0 |
 | 109 | [Lax](https://github.com/laxtechs) <sub>&#64;laxtechs</sub> | **2** | 1 | 0 | 0 | 0 |
 | 110 | [Yusupha Sinjanka](https://github.com/YusuphaSinjanka) <sub>&#64;YusuphaSinjanka</sub> | **2** | 1 | 0 | 0 | 0 |
 | 111 | [Abdoulie Jallow](https://github.com/marijawo) <sub>&#64;marijawo</sub> | **1** | 1 | 0 | 0 | 0 |
@@ -1015,7 +1015,7 @@
 - **Measured:** 175 of 426 discovered developers (251 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 22 of 108 in round 1.
+- **Location discovery:** term 25 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

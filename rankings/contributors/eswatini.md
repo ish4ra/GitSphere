@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mayo23-06-02"><img src="https://avatars.githubusercontent.com/u/81683339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayo23-06-02"><b>Mayo</b></a><br><sub>&#64;mayo23-06-02 · 2 followers</sub></td>
-<td align="right"><b>540</b></td>
-<td align="right">494</td>
+<td align="right"><b>520</b></td>
+<td align="right">475</td>
 <td align="right">36</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -548,6 +548,15 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/nathoe"><img src="https://avatars.githubusercontent.com/u/34287378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathoe"><b>Nathoe</b></a><br><sub>&#64;nathoe · 2 followers</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/Zweli-Sa"><img src="https://avatars.githubusercontent.com/u/78607664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zweli-Sa"><b>Zweli</b></a><br><sub>&#64;Zweli-Sa · 2 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
@@ -556,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/CJay-Chukwu"><img src="https://avatars.githubusercontent.com/u/142497808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJay-Chukwu"><b>Chibueze Jude Chukwu</b></a><br><sub>&#64;CJay-Chukwu · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
@@ -565,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/rfk-solutions"><img src="https://avatars.githubusercontent.com/u/314661771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rfk-solutions"><b>RFK Solutions</b></a><br><sub>&#64;rfk-solutions · 1 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
@@ -574,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/lungisanimanyatsi0523-cyber"><img src="https://avatars.githubusercontent.com/u/263310289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lungisanimanyatsi0523-cyber"><b>Lungisani Manyatsi</b></a><br><sub>&#64;lungisanimanyatsi0523-cyber · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
@@ -583,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/mayibongweshongwe"><img src="https://avatars.githubusercontent.com/u/74796045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayibongweshongwe"><b>Mkhuleko Shongwe</b></a><br><sub>&#64;mayibongweshongwe · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
@@ -592,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/MadamGlowSZ"><img src="https://avatars.githubusercontent.com/u/307167108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MadamGlowSZ"><b>Siphelele Tsabedze</b></a><br><sub>&#64;MadamGlowSZ · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
@@ -601,19 +610,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/nzimamaybongwe-sudo"><img src="https://avatars.githubusercontent.com/u/244245246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nzimamaybongwe-sudo"><b>nzimamaybongwe-sudo</b></a><br><sub>&#64;nzimamaybongwe-sudo · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/nathoe"><img src="https://avatars.githubusercontent.com/u/34287378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathoe"><b>Nathoe</b></a><br><sub>&#64;nathoe · 2 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

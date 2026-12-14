@@ -98,9 +98,9 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/lukehefson"><img src="https://avatars.githubusercontent.com/u/1469659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukehefson"><b>Luke Hefson</b></a><br><sub>&#64;lukehefson · 272 followers</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">175</td>
+<td><a href="https://github.com/lukehefson"><img src="https://avatars.githubusercontent.com/u/1469659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukehefson"><b>Luke Hefson</b></a><br><sub>&#64;lukehefson · 271 followers</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">174</td>
 <td align="right">26</td>
 <td align="right">1</td>
 <td align="right">16</td>
@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/toonkii"><img src="https://avatars.githubusercontent.com/u/1540302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toonkii"><b>Thomas Clarke</b></a><br><sub>&#64;toonkii · 0 followers</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">161</td>
+<td align="right"><b>169</b></td>
+<td align="right">164</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

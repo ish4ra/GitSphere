@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/linder3hs"><img src="https://avatars.githubusercontent.com/u/20673011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linder3hs"><b>Linder Hassinger</b></a><br><sub>&#64;linder3hs · 359 followers</sub></td>
+<td><a href="https://github.com/linder3hs"><img src="https://avatars.githubusercontent.com/u/20673011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linder3hs"><b>Linder Hassinger</b></a><br><sub>&#64;linder3hs · 358 followers</sub></td>
 <td align="right"><b>474</b></td>
 <td align="right">433</td>
 <td align="right">17</td>
@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/BracoZS"><img src="https://avatars.githubusercontent.com/u/100613002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BracoZS"><b>BracoZS</b></a><br><sub>&#64;BracoZS · 401 followers</sub></td>
+<td><a href="https://github.com/BracoZS"><img src="https://avatars.githubusercontent.com/u/100613002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BracoZS"><b>BracoZS</b></a><br><sub>&#64;BracoZS · 402 followers</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">193</td>
 <td align="right">5</td>
@@ -558,8 +558,8 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/collectivecloudperu"><img src="https://avatars.githubusercontent.com/u/11830789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/collectivecloudperu"><b>Nube Colectiva</b></a><br><sub>&#64;collectivecloudperu · 136 followers</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">101</td>
+<td align="right"><b>110</b></td>
+<td align="right">102</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -683,7 +683,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/PuercoPop"><img src="https://avatars.githubusercontent.com/u/387111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PuercoPop"><b>Javier Olaechea</b></a><br><sub>&#64;PuercoPop · 229 followers</sub></td>
+<td><a href="https://github.com/PuercoPop"><img src="https://avatars.githubusercontent.com/u/387111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PuercoPop"><b>Javier Olaechea</b></a><br><sub>&#64;PuercoPop · 228 followers</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">28</td>
 <td align="right">22</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/ghondar"><img src="https://avatars.githubusercontent.com/u/6628637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghondar"><b>Anthony Bryan Gavilan Vinces</b></a><br><sub>&#64;ghondar · 105 followers</sub></td>
+<td><a href="https://github.com/ghondar"><img src="https://avatars.githubusercontent.com/u/6628637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghondar"><b>Anthony Bryan Gavilan Vinces</b></a><br><sub>&#64;ghondar · 104 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">32</td>
 <td align="right">0</td>

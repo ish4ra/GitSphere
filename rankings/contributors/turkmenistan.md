@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/fihdeveloper"><img src="https://avatars.githubusercontent.com/u/173264306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fihdeveloper"><b>Merdan Jumamyradov &#124; fihdeveloper</b></a><br><sub>&#64;fihdeveloper · 10 followers</sub></td>
-<td align="right"><b>1,571</b></td>
-<td align="right">965</td>
-<td align="right">358</td>
+<td align="right"><b>1,596</b></td>
+<td align="right">968</td>
+<td align="right">374</td>
 <td align="right">2</td>
-<td align="right">220</td>
+<td align="right">227</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -368,15 +368,6 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/RahymCharyyev"><img src="https://avatars.githubusercontent.com/u/62890688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahymCharyyev"><b>Rahym Charyyev</b></a><br><sub>&#64;RahymCharyyev · 32 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">58</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/AzatSayatov"><img src="https://avatars.githubusercontent.com/u/184947340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzatSayatov"><b>Azat</b></a><br><sub>&#64;AzatSayatov · 1 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">46</td>
@@ -385,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/gylychmedov"><img src="https://avatars.githubusercontent.com/u/78946365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gylychmedov"><b>Dagdan</b></a><br><sub>&#64;gylychmedov · 22 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">56</td>
@@ -394,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/0xEZIZ"><img src="https://avatars.githubusercontent.com/u/180925776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xEZIZ"><b>Eziz Ysmailov</b></a><br><sub>&#64;0xEZIZ · 5 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">52</td>
@@ -403,10 +394,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Myrat204209"><img src="https://avatars.githubusercontent.com/u/138607217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Myrat204209"><b>Myrat.A</b></a><br><sub>&#64;Myrat204209 · 9 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">46</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/RahymCharyyev"><img src="https://avatars.githubusercontent.com/u/62890688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahymCharyyev"><b>Rahym Charyyev</b></a><br><sub>&#64;RahymCharyyev · 32 followers</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">48</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -957,7 +957,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,459** | #2 |
-| 🥈 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **358** | #3 |
+| 🥈 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **374** | #3 |
 | 🥉 | [Mekan Baymyradov](https://github.com/mekanbaymyradov) <sub>&#64;mekanbaymyradov</sub> | **84** | #9 |
 | 4 | [Yusup](https://github.com/yusup-rd) <sub>&#64;yusup-rd</sub> | **72** | #4 |
 | 5 | [Babamurad](https://github.com/babamurad) <sub>&#64;babamurad</sub> | **57** | #8 |
@@ -989,7 +989,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Meylis](https://github.com/realmeylisdev) <sub>&#64;realmeylisdev</sub> | **1,018** | #2 |
-| 🥈 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **220** | #3 |
+| 🥈 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **227** | #3 |
 | 🥉 | [Aky](https://github.com/Akmyrat03) <sub>&#64;Akmyrat03</sub> | **102** | #25 |
 | 4 | [Kerim](https://github.com/Kerim002) <sub>&#64;Kerim002</sub> | **25** | #29 |
 | 5 | [Merdan Gochmuradov](https://github.com/mgochmuradov) <sub>&#64;mgochmuradov</sub> | **14** | #70 |

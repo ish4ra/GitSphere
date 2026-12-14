@@ -207,9 +207,9 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/chandachewe10"><img src="https://avatars.githubusercontent.com/u/82529756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chandachewe10"><b>Chanda Chewe</b></a><br><sub>&#64;chandachewe10 · 73 followers</sub></td>
-<td align="right"><b>395</b></td>
-<td align="right">315</td>
-<td align="right">57</td>
+<td align="right"><b>399</b></td>
+<td align="right">309</td>
+<td align="right">67</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -485,19 +485,19 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/GiftBanda"><img src="https://avatars.githubusercontent.com/u/43656421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiftBanda"><b>Gift Banda</b></a><br><sub>&#64;GiftBanda · 66 followers</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">85</td>
+<td><a href="https://github.com/Abdul-alt-tech"><img src="https://avatars.githubusercontent.com/u/213130827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdul-alt-tech"><b>Abdul Rahman</b></a><br><sub>&#64;Abdul-alt-tech · 0 followers</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">88</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/Abdul-alt-tech"><img src="https://avatars.githubusercontent.com/u/213130827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdul-alt-tech"><b>Abdul Rahman</b></a><br><sub>&#64;Abdul-alt-tech · 0 followers</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">88</td>
-<td align="right">1</td>
+<td><a href="https://github.com/GiftBanda"><img src="https://avatars.githubusercontent.com/u/43656421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiftBanda"><b>Gift Banda</b></a><br><sub>&#64;GiftBanda · 66 followers</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">83</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -551,7 +551,7 @@
 <td><a href="https://github.com/kondwani0099"><img src="https://avatars.githubusercontent.com/u/101860589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kondwani0099"><b>Kondwani Nyirenda</b></a><br><sub>&#64;kondwani0099 · 61 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">61</td>
-<td align="right">4</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -975,7 +975,7 @@
 | 🥉 | [Amos Chanza Sikazwe](https://github.com/ACSprog) <sub>&#64;ACSprog</sub> | **103** | #31 |
 | 4 | [Leo mabuku](https://github.com/leomabuku) <sub>&#64;leomabuku</sub> | **84** | #22 |
 | 5 | [Frank Nyambe](https://github.com/BoNyambe-sudo) <sub>&#64;BoNyambe-sudo</sub> | **76** | #15 |
-| 6 | [Chanda Chewe](https://github.com/chandachewe10) <sub>&#64;chandachewe10</sub> | **57** | #21 |
+| 6 | [Chanda Chewe](https://github.com/chandachewe10) <sub>&#64;chandachewe10</sub> | **67** | #21 |
 | 7 | [Boniface Kabaso](https://github.com/boniface) <sub>&#64;boniface</sub> | **53** | #27 |
 | 8 | [Elijahhhh](https://github.com/ElijahMwambazi) <sub>&#64;ElijahMwambazi</sub> | **46** | #8 |
 | 9 | [Ritchie Mwewa](https://github.com/ritchiemwewa) <sub>&#64;ritchiemwewa</sub> | **36** | #7 |

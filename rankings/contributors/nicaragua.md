@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 761</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 128</sub> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 762</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 128</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Crdzbird"><img src="https://avatars.githubusercontent.com/u/7727498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crdzbird"><b>Luis Cardoza Bird</b></a><br><sub>&#64;Crdzbird · 51 followers</sub></td>
+<td><a href="https://github.com/Crdzbird"><img src="https://avatars.githubusercontent.com/u/7727498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Crdzbird"><b>Luis Cardoza Bird</b></a><br><sub>&#64;Crdzbird · 50 followers</sub></td>
 <td align="right"><b>1,595</b></td>
 <td align="right">1,519</td>
 <td align="right">43</td>
@@ -80,21 +80,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/Benchav"><img src="https://avatars.githubusercontent.com/u/146676177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benchav"><b>Joshua Chávez Lau</b></a><br><sub>&#64;Benchav · 4 followers</sub></td>
+<td align="right"><b>1,089</b></td>
+<td align="right">978</td>
+<td align="right">83</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/donmanueldev"><img src="https://avatars.githubusercontent.com/u/46093689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donmanueldev"><b>Manuel Duarte 🌋</b></a><br><sub>&#64;donmanueldev · 96 followers</sub></td>
 <td align="right"><b>1,065</b></td>
 <td align="right">911</td>
 <td align="right">131</td>
 <td align="right">0</td>
 <td align="right">13</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/Benchav"><img src="https://avatars.githubusercontent.com/u/146676177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benchav"><b>Joshua Chávez Lau</b></a><br><sub>&#64;Benchav · 4 followers</sub></td>
-<td align="right"><b>1,024</b></td>
-<td align="right">923</td>
-<td align="right">73</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -476,6 +476,15 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/jonathanquehay"><img src="https://avatars.githubusercontent.com/u/4674114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanquehay"><b>Jonathán Moreno</b></a><br><sub>&#64;jonathanquehay · 60 followers</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">64</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/reymundotenorio"><img src="https://avatars.githubusercontent.com/u/14797730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reymundotenorio"><b>Reymundo Tenorio</b></a><br><sub>&#64;reymundotenorio · 42 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">78</td>
@@ -484,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/HeidyLuna250"><img src="https://avatars.githubusercontent.com/u/139278593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeidyLuna250"><b>HeidyLuna250</b></a><br><sub>&#64;HeidyLuna250 · 3 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">71</td>
@@ -493,22 +502,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/devbenja"><img src="https://avatars.githubusercontent.com/u/106096245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devbenja"><b>Benjamin Carías</b></a><br><sub>&#64;devbenja · 4 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">60</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/jonathanquehay"><img src="https://avatars.githubusercontent.com/u/4674114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanquehay"><b>Jonathán Moreno</b></a><br><sub>&#64;jonathanquehay · 60 followers</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">54</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -975,11 +975,11 @@
 | 🥇 | [Carlos Hernandez](https://github.com/carlosrenatohr) <sub>&#64;carlosrenatohr</sub> | **452** | #5 |
 | 🥈 | [Geovanny Lacayo](https://github.com/glacayo) <sub>&#64;glacayo</sub> | **165** | #10 |
 | 🥉 | [Daniel Pérez Morales](https://github.com/D4nitrix13) <sub>&#64;D4nitrix13</sub> | **150** | #2 |
-| 4 | [Manuel Duarte 🌋](https://github.com/donmanueldev) <sub>&#64;donmanueldev</sub> | **131** | #7 |
+| 4 | [Manuel Duarte 🌋](https://github.com/donmanueldev) <sub>&#64;donmanueldev</sub> | **131** | #8 |
 | 5 | [Cris Lottz](https://github.com/CrisLottz) <sub>&#64;CrisLottz</sub> | **112** | #15 |
 | 6 | [Bryan&#95;Alvarado](https://github.com/Bryan18-Alvarado) <sub>&#64;Bryan18-Alvarado</sub> | **101** | #9 |
 | 7 | [Maycoll Jaramillo](https://github.com/MaycollJaramillo01) <sub>&#64;MaycollJaramillo01</sub> | **95** | #3 |
-| 8 | [Joshua Chávez Lau](https://github.com/Benchav) <sub>&#64;Benchav</sub> | **73** | #8 |
+| 8 | [Joshua Chávez Lau](https://github.com/Benchav) <sub>&#64;Benchav</sub> | **83** | #7 |
 | 9 | [Alexander Sanchez](https://github.com/alexandersr92) <sub>&#64;alexandersr92</sub> | **69** | #18 |
 | 10 | [Franccesco Orozco](https://github.com/franccesco) <sub>&#64;franccesco</sub> | **64** | #39 |
 
@@ -995,7 +995,7 @@
 | 🥉 | [Lenz Moraga](https://github.com/lenz-moraga) <sub>&#64;lenz-moraga</sub> | **3** | #75 |
 | 4 | [Maycoll Jaramillo](https://github.com/MaycollJaramillo01) <sub>&#64;MaycollJaramillo01</sub> | **1** | #3 |
 | 5 | [Carlos M](https://github.com/Cema2019) <sub>&#64;Cema2019</sub> | **1** | #42 |
-| 6 | [Reymundo Tenorio](https://github.com/reymundotenorio) <sub>&#64;reymundotenorio</sub> | **1** | #51 |
+| 6 | [Reymundo Tenorio](https://github.com/reymundotenorio) <sub>&#64;reymundotenorio</sub> | **1** | #52 |
 | 7 | [Alexandra Salazar](https://github.com/alexxandraSalazar) <sub>&#64;alexxandraSalazar</sub> | **1** | #58 |
 
 </details>
@@ -1009,7 +1009,7 @@
 | 🥈 | [Geovanny Lacayo](https://github.com/glacayo) <sub>&#64;glacayo</sub> | **97** | #10 |
 | 🥉 | [Cris Lottz](https://github.com/CrisLottz) <sub>&#64;CrisLottz</sub> | **77** | #15 |
 | 4 | [Johan](https://github.com/johs7) <sub>&#64;johs7</sub> | **32** | #38 |
-| 5 | [Manuel Duarte 🌋](https://github.com/donmanueldev) <sub>&#64;donmanueldev</sub> | **13** | #7 |
+| 5 | [Manuel Duarte 🌋](https://github.com/donmanueldev) <sub>&#64;donmanueldev</sub> | **13** | #8 |
 | 6 | [Felix Icaza](https://github.com/felixicaza) <sub>&#64;felixicaza</sub> | **11** | #13 |
 | 7 | [Luis Cardoza Bird](https://github.com/Crdzbird) <sub>&#64;Crdzbird</sub> | **9** | #4 |
 | 8 | [Franccesco Orozco](https://github.com/franccesco) <sub>&#64;franccesco</sub> | **6** | #39 |
@@ -1022,7 +1022,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 160 of 761 discovered developers (601 awaiting measurement).
+- **Measured:** 160 of 762 discovered developers (602 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 112 in round 1.

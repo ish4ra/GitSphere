@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 427</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 116</sub> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 428</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 116</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,10 +27,10 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/texpert"><img src="https://avatars.githubusercontent.com/u/2990033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/texpert"><b>Aurel Branzeanu</b></a><br><sub>&#64;texpert · 56 followers</sub></td>
-<td align="right"><b>5,096</b></td>
-<td align="right">4,696</td>
-<td align="right">387</td>
-<td align="right">3</td>
+<td align="right"><b>5,524</b></td>
+<td align="right">5,102</td>
+<td align="right">408</td>
+<td align="right">4</td>
 <td align="right">5</td>
 </tr>
 <tr>
@@ -90,11 +90,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/kron4eg"><img src="https://avatars.githubusercontent.com/u/30984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kron4eg"><b>Artiom Diomin</b></a><br><sub>&#64;kron4eg · 96 followers</sub></td>
-<td align="right"><b>1,000</b></td>
-<td align="right">317</td>
-<td align="right">237</td>
-<td align="right">389</td>
-<td align="right">51</td>
+<td align="right"><b>1,029</b></td>
+<td align="right">330</td>
+<td align="right">251</td>
+<td align="right">392</td>
+<td align="right">50</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -648,10 +648,10 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/PlugaruT"><img src="https://avatars.githubusercontent.com/u/6437932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PlugaruT"><b>Tudor Plugaru</b></a><br><sub>&#64;PlugaruT · 49 followers</sub></td>
-<td align="right"><b>46</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">22</td>
 <td align="right">12</td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -701,6 +701,15 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/Grigore147"><img src="https://avatars.githubusercontent.com/u/574469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Grigore147"><b>Grigore Dutcovici</b></a><br><sub>&#64;Grigore147 · 65 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/DanTheDev22"><img src="https://avatars.githubusercontent.com/u/175792526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanTheDev22"><b>Daniel</b></a><br><sub>&#64;DanTheDev22 · 0 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">29</td>
@@ -709,22 +718,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/duemti"><img src="https://avatars.githubusercontent.com/u/20670448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duemti"><b>Petrov Dumitru</b></a><br><sub>&#64;duemti · 0 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/Grigore147"><img src="https://avatars.githubusercontent.com/u/574469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Grigore147"><b>Grigore Dutcovici</b></a><br><sub>&#64;Grigore147 · 66 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">13</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -963,8 +963,8 @@
 | 🥇 | [Vitaliy Unguryan](https://github.com/Magistrus) <sub>&#64;Magistrus</sub> | **737** | #4 |
 | 🥈 | [Maxim Masiutin](https://github.com/maximmasiutin) <sub>&#64;maximmasiutin</sub> | **703** | #7 |
 | 🥉 | [Vitalii Mikhailov](https://github.com/Aragas) <sub>&#64;Aragas</sub> | **422** | #5 |
-| 4 | [Aurel Branzeanu](https://github.com/texpert) <sub>&#64;texpert</sub> | **387** | #1 |
-| 5 | [Artiom Diomin](https://github.com/kron4eg) <sub>&#64;kron4eg</sub> | **237** | #8 |
+| 4 | [Aurel Branzeanu](https://github.com/texpert) <sub>&#64;texpert</sub> | **408** | #1 |
+| 5 | [Artiom Diomin](https://github.com/kron4eg) <sub>&#64;kron4eg</sub> | **251** | #8 |
 | 6 | [Евгений Степанов](https://github.com/only1stumpy) <sub>&#64;only1stumpy</sub> | **171** | #14 |
 | 7 | [Lucian](https://github.com/Lucian2403) <sub>&#64;Lucian2403</sub> | **106** | #3 |
 | 8 | [Dragoș Străinu](https://github.com/strdr4605) <sub>&#64;strdr4605</sub> | **75** | #13 |
@@ -979,15 +979,15 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Vitalii Mikhailov](https://github.com/Aragas) <sub>&#64;Aragas</sub> | **586** | #5 |
-| 🥈 | [Artiom Diomin](https://github.com/kron4eg) <sub>&#64;kron4eg</sub> | **389** | #8 |
+| 🥈 | [Artiom Diomin](https://github.com/kron4eg) <sub>&#64;kron4eg</sub> | **392** | #8 |
 | 🥉 | [Vitaliy Unguryan](https://github.com/Magistrus) <sub>&#64;Magistrus</sub> | **70** | #4 |
 | 4 | [Kirill Podoprigora](https://github.com/Eclips4) <sub>&#64;Eclips4</sub> | **48** | #50 |
 | 5 | [Maxim Vasiliev](https://github.com/codru) <sub>&#64;codru</sub> | **30** | #72 |
 | 6 | [Vladimir Panteleev](https://github.com/CyberShadow) <sub>&#64;CyberShadow</sub> | **26** | #6 |
 | 7 | [Vladimir Mihailenco](https://github.com/vmihailenco) <sub>&#64;vmihailenco</sub> | **11** | #18 |
 | 8 | [Vlad GURDIGA](https://github.com/gurdiga) <sub>&#64;gurdiga</sub> | **10** | #10 |
-| 9 | [Veaceslav](https://github.com/vCaisim) <sub>&#64;vCaisim</sub> | **9** | #64 |
-| 10 | [Tudor Plugaru](https://github.com/PlugaruT) <sub>&#64;PlugaruT</sub> | **9** | #70 |
+| 9 | [Tudor Plugaru](https://github.com/PlugaruT) <sub>&#64;PlugaruT</sub> | **10** | #70 |
+| 10 | [Veaceslav](https://github.com/vCaisim) <sub>&#64;vCaisim</sub> | **9** | #64 |
 
 </details>
 
@@ -998,7 +998,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Alexandru Bereghici](https://github.com/abereghici) <sub>&#64;abereghici</sub> | **123** | #9 |
 | 🥈 | [Alex Savca](https://github.com/sighook) <sub>&#64;sighook</sub> | **106** | #2 |
-| 🥉 | [Artiom Diomin](https://github.com/kron4eg) <sub>&#64;kron4eg</sub> | **51** | #8 |
+| 🥉 | [Artiom Diomin](https://github.com/kron4eg) <sub>&#64;kron4eg</sub> | **50** | #8 |
 | 4 | [Maxim Masiutin](https://github.com/maximmasiutin) <sub>&#64;maximmasiutin</sub> | **29** | #7 |
 | 5 | [Dragoș Străinu](https://github.com/strdr4605) <sub>&#64;strdr4605</sub> | **27** | #13 |
 | 6 | [Vladimir Panteleev](https://github.com/CyberShadow) <sub>&#64;CyberShadow</sub> | **25** | #6 |
@@ -1013,7 +1013,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 427 discovered developers (263 awaiting measurement).
+- **Measured:** 164 of 428 discovered developers (264 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 126 in round 2.

@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/1amageek"><img src="https://avatars.githubusercontent.com/u/11146538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1amageek"><b>1amageek</b></a><br><sub>&#64;1amageek · 366 followers</sub></td>
+<td><a href="https://github.com/1amageek"><img src="https://avatars.githubusercontent.com/u/11146538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1amageek"><b>1amageek</b></a><br><sub>&#64;1amageek · 365 followers</sub></td>
 <td align="right"><b>11,635</b></td>
 <td align="right">11,504</td>
 <td align="right">18</td>
@@ -251,7 +251,7 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/mattn"><img src="https://avatars.githubusercontent.com/u/10111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattn"><b>mattn</b></a><br><sub>&#64;mattn · 13,523 followers</sub></td>
+<td><a href="https://github.com/mattn"><img src="https://avatars.githubusercontent.com/u/10111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattn"><b>mattn</b></a><br><sub>&#64;mattn · 13,525 followers</sub></td>
 <td align="right"><b>8,173</b></td>
 <td align="right">6,117</td>
 <td align="right">1,889</td>
@@ -432,15 +432,15 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/katahiromz"><img src="https://avatars.githubusercontent.com/u/2107452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katahiromz"><b>Katayama Hirofumi MZ</b></a><br><sub>&#64;katahiromz · 194 followers</sub></td>
-<td align="right"><b>4,531</b></td>
-<td align="right">4,041</td>
-<td align="right">237</td>
-<td align="right">123</td>
-<td align="right">61</td>
+<td align="right"><b>4,843</b></td>
+<td align="right">4,300</td>
+<td align="right">330</td>
+<td align="right">117</td>
+<td align="right">45</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/sevenc-nanashi"><img src="https://avatars.githubusercontent.com/u/59691627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sevenc-nanashi"><b>Nanashi.</b></a><br><sub>&#64;sevenc-nanashi · 431 followers</sub></td>
+<td><a href="https://github.com/sevenc-nanashi"><img src="https://avatars.githubusercontent.com/u/59691627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sevenc-nanashi"><b>Nanashi.</b></a><br><sub>&#64;sevenc-nanashi · 429 followers</sub></td>
 <td align="right"><b>4,126</b></td>
 <td align="right">3,481</td>
 <td align="right">160</td>
@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/koron"><img src="https://avatars.githubusercontent.com/u/468368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koron"><b>MURAOKA Taro</b></a><br><sub>&#64;koron · 373 followers</sub></td>
+<td><a href="https://github.com/koron"><img src="https://avatars.githubusercontent.com/u/468368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koron"><b>MURAOKA Taro</b></a><br><sub>&#64;koron · 371 followers</sub></td>
 <td align="right"><b>2,574</b></td>
 <td align="right">2,200</td>
 <td align="right">267</td>
@@ -674,15 +674,6 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/pocke"><img src="https://avatars.githubusercontent.com/u/4361134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pocke"><b>Masataka Pocke Kuwabara</b></a><br><sub>&#64;pocke · 475 followers</sub></td>
-<td align="right"><b>2,078</b></td>
-<td align="right">1,550</td>
-<td align="right">426</td>
-<td align="right">10</td>
-<td align="right">73</td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/Narazaka"><img src="https://avatars.githubusercontent.com/u/1712548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Narazaka"><b>Narazaka</b></a><br><sub>&#64;Narazaka · 148 followers</sub></td>
 <td align="right"><b>2,017</b></td>
 <td align="right">1,836</td>
@@ -691,13 +682,22 @@
 <td align="right">110</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/bouzuya"><img src="https://avatars.githubusercontent.com/u/1221346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bouzuya"><b>bouzuya</b></a><br><sub>&#64;bouzuya · 142 followers</sub></td>
-<td align="right"><b>1,992</b></td>
-<td align="right">1,955</td>
+<td align="right"><b>1,998</b></td>
+<td align="right">1,959</td>
 <td align="right">23</td>
 <td align="right">0</td>
 <td align="right">7</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/pocke"><img src="https://avatars.githubusercontent.com/u/4361134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pocke"><b>Masataka Pocke Kuwabara</b></a><br><sub>&#64;pocke · 475 followers</sub></td>
+<td align="right"><b>1,978</b></td>
+<td align="right">1,474</td>
+<td align="right">406</td>
+<td align="right">10</td>
+<td align="right">69</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/GOROman"><img src="https://avatars.githubusercontent.com/u/159089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GOROman"><b>GOROman</b></a><br><sub>&#64;GOROman · 410 followers</sub></td>
+<td><a href="https://github.com/GOROman"><img src="https://avatars.githubusercontent.com/u/159089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GOROman"><b>GOROman</b></a><br><sub>&#64;GOROman · 411 followers</sub></td>
 <td align="right"><b>1,392</b></td>
 <td align="right">1,227</td>
 <td align="right">64</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/miya0001"><img src="https://avatars.githubusercontent.com/u/309946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miya0001"><b>Takayuki Miyauchi</b></a><br><sub>&#64;miya0001 · 394 followers</sub></td>
+<td><a href="https://github.com/miya0001"><img src="https://avatars.githubusercontent.com/u/309946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miya0001"><b>Takayuki Miyauchi</b></a><br><sub>&#64;miya0001 · 393 followers</sub></td>
 <td align="right"><b>1,372</b></td>
 <td align="right">799</td>
 <td align="right">408</td>

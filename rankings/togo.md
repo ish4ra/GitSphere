@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TG.json">JSON</a>
 
 </div>
 
@@ -423,304 +423,304 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/JeanKouss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JeanKouss/one-at-a-time"><b>JeanKouss/one-at-a-time</b></a><br><sub>A game on the theme &quot;One at a time&quot;, made during a game jam organized on MKDIR discord server channel.</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>GDScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/Kossi-stack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kossi-stack/Math-Magicians"><b>Kossi-stack/Math-Magicians</b></a><br><sub>Math magicians is a website for all fans of mathematics. It is a Single Page App (SPA) that allows users to make simple…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/lessan-cyber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lessan-cyber/Auris"><b>lessan-cyber/Auris</b></a><br><sub>A self-hostable audio recognition engine. Upload your own songs to build a fingerprint library, then identify any audio…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/lily4178993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lily4178993/Leaderboard"><b>lily4178993/Leaderboard</b></a><br><sub>The leaderboard website displays scores submitted by different players. It also allows you to submit your score. All da…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/PALOUKI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PALOUKI/tic_tac_toe_game"><b>PALOUKI/tic&#95;tac&#95;toe&#95;game</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Donchaminade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Donchaminade/ai228-hub"><b>Donchaminade/ai228-hub</b></a><br><sub>AI228 Hub (Artificial Intelligence 228) est un projet communautaire togolais visant à : Mettre en avant les IA utiles e…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/JeanJAKK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JeanJAKK/Dev-lab-Mini-r-seau-social-"><b>JeanJAKK/Dev-lab-Mini-r-seau-social-</b></a><br><sub>📌 Projet Mini réseau social développé par une équipe de 5 membres. L’application permet l’inscription, la connexion, l…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/dadesso17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dadesso17/RJ-PINNs"><b>dadesso17/RJ-PINNs</b></a><br><sub>RJ-PINNs, introduced by Dadoyi Dadesso, is a novel framework that reformulates traditional PINN optimization as a resid…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/horacioskrp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/horacioskrp/architecto"><b>horacioskrp/architecto</b></a><br><sub>Architecto est un agent IA « Software Architect » : il assiste la conception logicielle (analyse de besoins, choix d&#39;ar…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
+<td><img src="https://github.com/JeanKouss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JeanKouss/godot-node-tree-shell"><b>JeanKouss/godot-node-tree-shell</b></a><br><sub>Godot tree node feels like a file system, so I attached a terminal to it. This is an in-game shell terminal for inspect…</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>GDScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/joekakone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joekakone/style-transfer-gradio"><b>joekakone/style-transfer-gradio</b></a><br><sub>Une implémentation simple du Image Style Transfer avec TFHub magenta/arbitrary-image-stylization-v1-256</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Pre-Abalo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pre-Abalo/QuantumLearningTDL"><b>Pre-Abalo/QuantumLearningTDL</b></a><br><sub>This repository gathers my notes, guided exercises, and small projects developed during a &quot;Quantum Computing &amp; Machine…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/tdevcommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tdevcommunity/h23_team_13"><b>tdevcommunity/h23&#95;team&#95;13</b></a><br><sub>Repertoire pour le hacktoberfest Lome de l&#39;équipe 13</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/tiger-githubb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiger-githubb/copilot-tasks"><b>tiger-githubb/copilot-tasks</b></a><br><sub>A next-generation Markdown-based task manager integrated into VS Code, designed for professional development teams. Sea…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/yawoayite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yawoayite/SIAD-DATAWAREHOUSE-PROJECT"><b>yawoayite/SIAD-DATAWAREHOUSE-PROJECT</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TSQL</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Airkid29.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Airkid29/tech_arena_hackaton"><b>Airkid29/tech&#95;arena&#95;hackaton</b></a><br><sub>lorem</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/BenKL404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenKL404/lkm-player"><b>BenKL404/lkm-player</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Bouda-Bissari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bouda-Bissari/laravel-make-pattern"><b>Bouda-Bissari/laravel-make-pattern</b></a><br><sub>Laravel package that generates a full CRUD scaffold (Model, Repository, Service, Controller, Requests, Resource, Policy…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/clarkhawk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clarkhawk/todo"><b>clarkhawk/todo</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/CyrilleValentin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyrilleValentin/WordDetective_Flutter"><b>CyrilleValentin/WordDetective&#95;Flutter</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/digino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digino/pikro"><b>digino/pikro</b></a><br><sub>A modern MikroTik hotspot manager</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Fried-06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fried-06/Dashboard-Datavisualisation"><b>Fried-06/Dashboard-Datavisualisation</b></a><br><sub>Outil d’analyse de données permettant d’explorer et visualiser des datasets à partir de fichiers CSV/Excel. • Analyse a…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Gbessaya-joseph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gbessaya-joseph/n8n_workflows"><b>Gbessaya-joseph/n8n&#95;workflows</b></a><br><sub>this repositorie is for n8n worrkflows json</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/henocn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henocn/youtube-downloader"><b>henocn/youtube-downloader</b></a><br><sub>Package Python pour l&#39;extraction et le téléchargement de vidéos ou de playlists YouTube.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/hi3ris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hi3ris/atlas-si"><b>hi3ris/atlas-si</b></a><br><sub>Open-source IT architecture editor: flows, racks, attack paths, drift against firewall rules. MCP server for your AI ag…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/iamwinner422.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamwinner422/yt-clip-downloader"><b>iamwinner422/yt-clip-downloader</b></a><br><sub>Youtube Clip Downloader is a NodeJS/NestJS-based tool that allows you to download specific video clips from YouTube by…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/idrivano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/idrivano/ixipick"><b>idrivano/ixipick</b></a><br><sub>Mobile app to : Remove bg, upscaly picture and converter image.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Igorballo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Igorballo/Real-Estate-App"><b>Igorballo/Real-Estate-App</b></a><br><sub>You already have your dream house? Sam Building will help you find the perfect home.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Maxime015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maxime015/Nexus"><b>Maxime015/Nexus</b></a><br><sub>Nexus est une application de réseau social moderne permettant aux utilisateurs de se connecter, partager leurs pensées…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/ojotemi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ojotemi/react-native-steps-modal"><b>ojotemi/react-native-steps-modal</b></a><br><sub>React Native steps with indicator in a modal</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/vicpro2162.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vicpro2162/Tech_final_project"><b>vicpro2162/Tech&#95;final&#95;project</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Cirecodeur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cirecodeur/ecom"><b>Cirecodeur/ecom</b></a><br><sub>Un site ecommerce basique avec intégration paypal</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/ahjoel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahjoel/redevance-surete-portuaire"><b>ahjoel/redevance-surete-portuaire</b></a><br><sub>Logiciel web métier réalisé avec Delphi &#124; UniGUI</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/francis-tg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francis-tg/QrCodeApp"><b>francis-tg/QrCodeApp</b></a><br><sub>Generate and scan QrCode App</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/BENLK404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BENLK404/lkm-player"><b>BENLK404/lkm-player</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/EmD-228.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EmD-228/commit-bot"><b>EmD-228/commit-bot</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/0xbignuel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xbignuel/togo-geo-spring-boot-starter"><b>0xbignuel/togo-geo-spring-boot-starter</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Amedon-Roland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amedon-Roland/organize_dowload_folder"><b>Amedon-Roland/organize&#95;dowload&#95;folder</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/djabiridrissou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djabiridrissou/nazbu"><b>djabiridrissou/nazbu</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/honoredev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/honoredev7/FullStack-MERN-TodoList"><b>honoredev7/FullStack-MERN-TodoList</b></a><br><sub>A TodoList with Front-End React.js and Back-End Express.js</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
+<td><img src="https://github.com/JeanKouss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JeanKouss/selectance"><b>JeanKouss/selectance</b></a><br><sub>A backend and frontend friendly way to make your select html tag select multiple options.</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/KodjoTouglo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KodjoTouglo/gli"><b>KodjoTouglo/gli</b></a><br><sub>Configure, secure, and provision a Linux VPS from one declarative file. Single Rust binary: idempotent, previewed, reve…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/MaFlore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaFlore/file-upload-spring-boot"><b>MaFlore/file-upload-spring-boot</b></a><br><sub>Petit projet pour la gestion des fichiers en Spring. Il nous permet d&#39;enregistrer les fichiers au niveau du back-end sa…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Rodrigue-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rodrigue-k/s_contact"><b>Rodrigue-k/s&#95;contact</b></a><br><sub>S-Contact : Partagez vos contacts via QR code avec cette app Flutter open-source !</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Singosirutonamikaze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Singosirutonamikaze/medibloc_new_version"><b>Singosirutonamikaze/medibloc&#95;new&#95;version</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ABP01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ABP01/streamy"><b>ABP01/streamy</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Dart</td>
 </tr>
 </tbody>
 </table>
@@ -733,27 +733,27 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 17 | ████████ | 159 | #7 <a href="https://github.com/agnilondapakou/helloWorld">agnilondapakou/helloWorld</a> |
-| Dart | 17 | ████████ | 141 | #15 <a href="https://github.com/gausoft/flutter-mvc-s-riverpod-example">gausoft/flutter-mvc-s-riverpod-example</a> |
-| TypeScript | 14 | ██████▋ | 162 | #12 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
+| Dart | 15 | ███████ | 135 | #15 <a href="https://github.com/gausoft/flutter-mvc-s-riverpod-example">gausoft/flutter-mvc-s-riverpod-example</a> |
+| TypeScript | 13 | ██████▏ | 159 | #12 <a href="https://github.com/Docteur-Parfait/os228">Docteur-Parfait/os228</a> |
 | Python | 11 | █████▏ | 194 | #4 <a href="https://github.com/AllDotPy/FletX">AllDotPy/FletX</a> |
 | Java | 7 | ███▎ | 115 | #6 <a href="https://github.com/HackermanMe/spring-flashapi">HackermanMe/spring-flashapi</a> |
 | PHP | 5 | ██▍ | 30 | #33 <a href="https://github.com/maxolex/Facemash">maxolex/Facemash</a> |
 | Rust | 4 | █▉ | 110 | #3 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |
 | HTML | 4 | █▉ | 78 | #9 <a href="https://github.com/tchagau/Introduction-to-Data-Science-in-Python">tchagau/Introduction-to-Data-Science-in…</a> |
 | No language detected | 4 | █▉ | 24 | #35 <a href="https://github.com/skpassegna/USSD-Togo">skpassegna/USSD-Togo</a> |
+| GDScript | 3 | █▍ | 195 | #2 <a href="https://github.com/JeanKouss/godot-third-person-camera">JeanKouss/godot-third-person-camera</a> |
 | Shell | 3 | █▍ | 59 | #8 <a href="https://github.com/gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-SN">gsmadjaa05/BYPASS-HELLO-NO-NEED-CHANGE-…</a> |
 | Kotlin | 2 | █ | 39 | #11 <a href="https://github.com/Godark14/coroutine-leak-detector">Godark14/coroutine-leak-detector</a> |
-| Vue | 2 | █ | 7 | #76 <a href="https://github.com/digino/pikro">digino/pikro</a> |
+| CSS | 2 | █ | 10 | #42 <a href="https://github.com/Matthieu96Code/portfolio-setup-mobile-first">Matthieu96Code/portfolio-setup-mobile-f…</a> |
+| Vue | 2 | █ | 7 | #78 <a href="https://github.com/digino/pikro">digino/pikro</a> |
 | C | 1 | ▌ | 236 | #1 <a href="https://github.com/Is-Daouda/is-Engine">Is-Daouda/is-Engine</a> |
-| GDScript | 1 | ▌ | 186 | #2 <a href="https://github.com/JeanKouss/godot-third-person-camera">JeanKouss/godot-third-person-camera</a> |
 | QML | 1 | ▌ | 73 | #5 <a href="https://github.com/Einswilli/KivymdStudio">Einswilli/KivymdStudio</a> |
 | C++ | 1 | ▌ | 14 | #25 <a href="https://github.com/MaximeKELI/AFRILANG">MaximeKELI/AFRILANG</a> |
 | Go | 1 | ▌ | 14 | #24 <a href="https://github.com/Godwinh19/gotorch">Godwinh19/gotorch</a> |
-| CSS | 1 | ▌ | 7 | #42 <a href="https://github.com/Matthieu96Code/portfolio-setup-mobile-first">Matthieu96Code/portfolio-setup-mobile-f…</a> |
 | Blade | 1 | ▌ | 6 | #46 <a href="https://github.com/Marshall-IronSide/covoiturage">Marshall-IronSide/covoiturage</a> |
-| Jupyter Notebook | 1 | ▌ | 4 | #67 <a href="https://github.com/Pre-Abalo/QuantumLearningTDL">Pre-Abalo/QuantumLearningTDL</a> |
-| TSQL | 1 | ▌ | 4 | #70 <a href="https://github.com/yawoayite/SIAD-DATAWAREHOUSE-PROJECT">yawoayite/SIAD-DATAWAREHOUSE-PROJECT</a> |
-| Pascal | 1 | ▌ | 3 | #88 <a href="https://github.com/ahjoel/redevance-surete-portuaire">ahjoel/redevance-surete-portuaire</a> |
+| Jupyter Notebook | 1 | ▌ | 4 | #69 <a href="https://github.com/Pre-Abalo/QuantumLearningTDL">Pre-Abalo/QuantumLearningTDL</a> |
+| TSQL | 1 | ▌ | 4 | #72 <a href="https://github.com/yawoayite/SIAD-DATAWAREHOUSE-PROJECT">yawoayite/SIAD-DATAWAREHOUSE-PROJECT</a> |
+| Pascal | 1 | ▌ | 3 | #90 <a href="https://github.com/ahjoel/redevance-surete-portuaire">ahjoel/redevance-surete-portuaire</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
-- 150 multi-repository owners are queued for expansion.
+- 149 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

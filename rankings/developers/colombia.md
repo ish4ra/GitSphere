@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/gndx"><img src="https://avatars.githubusercontent.com/u/10554486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gndx"><b>Oscar Barajas Tavares</b></a><br><sub>&#64;gndx</sub></td>
-<td align="right"><b>3,274</b></td>
+<td align="right"><b>3,273</b></td>
 <td align="right">171</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/paladinescamila"><img src="https://avatars.githubusercontent.com/u/38636399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paladinescamila"><b>Camila Paladines</b></a><br><sub>&#64;paladinescamila</sub></td>
-<td align="right"><b>412</b></td>
+<td align="right"><b>409</b></td>
 <td align="right">53</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Barmadmim"><img src="https://avatars.githubusercontent.com/u/176044194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Barmadmim"><b>Bryan Andres Ramírez Márquez</b></a><br><sub>&#64;Barmadmim</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">10</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/judlup"><img src="https://avatars.githubusercontent.com/u/3951903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judlup"><b>Judlup Luna</b></a><br><sub>&#64;judlup</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>385</b></td>
 <td align="right">65</td>
 <td><sub>Bucaramanga</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/alexlondon07"><img src="https://avatars.githubusercontent.com/u/5550470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexlondon07"><b>Alexander Londoño Espejo</b></a><br><sub>&#64;alexlondon07</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">460</td>
 <td><sub>Medellín - Colombia</sub></td>
 </tr>
@@ -334,22 +334,22 @@
 <td align="right">45</td>
 <td><a href="https://github.com/victor291201"><img src="https://avatars.githubusercontent.com/u/63429860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victor291201"><b>Victor Hugo Cervantes Anaya</b></a><br><sub>&#64;victor291201</sub></td>
 <td align="right"><b>360</b></td>
-<td align="right">123</td>
+<td align="right">124</td>
 <td><sub>santa marta (colombia)</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/mfcaicedo"><img src="https://avatars.githubusercontent.com/u/67482617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfcaicedo"><b>Milthon Caicedo</b></a><br><sub>&#64;mfcaicedo</sub></td>
+<td align="right"><b>357</b></td>
+<td align="right">52</td>
+<td><sub>Popayán Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/alexyslozada"><img src="https://avatars.githubusercontent.com/u/2720556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexyslozada"><b>Alexys Lozada</b></a><br><sub>&#64;alexyslozada</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">50</td>
 <td><sub>Bogotá, Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/mfcaicedo"><img src="https://avatars.githubusercontent.com/u/67482617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfcaicedo"><b>Milthon Caicedo</b></a><br><sub>&#64;mfcaicedo</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">52</td>
-<td><sub>Popayán Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/edwin1113"><img src="https://avatars.githubusercontent.com/u/175374632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwin1113"><b>Edwin Ardila</b></a><br><sub>&#64;edwin1113</sub></td>
-<td align="right"><b>343</b></td>
-<td align="right">2</td>
-<td><sub>Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/germanescobar"><img src="https://avatars.githubusercontent.com/u/166389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/germanescobar"><b>German Escobar</b></a><br><sub>&#64;germanescobar</sub></td>
 <td align="right"><b>341</b></td>
 <td align="right">253</td>
 <td><sub>Medellín, Colombia</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/edwin1113"><img src="https://avatars.githubusercontent.com/u/175374632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwin1113"><b>Edwin Ardila</b></a><br><sub>&#64;edwin1113</sub></td>
+<td align="right"><b>341</b></td>
+<td align="right">2</td>
+<td><sub>Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

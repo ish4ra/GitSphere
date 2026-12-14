@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/MikeCHOKKI"><img src="https://avatars.githubusercontent.com/u/76479445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeCHOKKI"><b>&#64;Ekim&#39;s</b></a><br><sub>&#64;MikeCHOKKI</sub></td>
-<td align="right"><b>375</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">13</td>
 <td><sub>Bénin</sub></td>
 </tr>

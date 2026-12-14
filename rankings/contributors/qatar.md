@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/qtrcipher"><img src="https://avatars.githubusercontent.com/u/19561096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qtrcipher"><b>Hamam AI</b></a><br><sub>&#64;qtrcipher · 2 followers</sub></td>
-<td align="right"><b>535</b></td>
-<td align="right">482</td>
+<td align="right"><b>541</b></td>
+<td align="right">489</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">6</td>
@@ -422,6 +422,15 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/muratyaman"><img src="https://avatars.githubusercontent.com/u/1333990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratyaman"><b>Haci Murat Yaman</b></a><br><sub>&#64;muratyaman · 107 followers</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">93</td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/m-hamzak"><img src="https://avatars.githubusercontent.com/u/46857881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-hamzak"><b>Muhammad Hamza Khalid</b></a><br><sub>&#64;m-hamzak · 3 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">104</td>
@@ -430,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/JoshuaShalim"><img src="https://avatars.githubusercontent.com/u/89259536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshuaShalim"><b>Joshua Shalim</b></a><br><sub>&#64;JoshuaShalim · 1 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">94</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Santshoe"><img src="https://avatars.githubusercontent.com/u/240300575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Santshoe"><b>Sanele Ayanda Ndebele</b></a><br><sub>&#64;Santshoe · 0 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">99</td>
@@ -448,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Behram-Khattak"><img src="https://avatars.githubusercontent.com/u/81041662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Behram-Khattak"><b>Behram Khattak</b></a><br><sub>&#64;Behram-Khattak · 88 followers</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">88</td>
@@ -457,21 +466,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Idris7umed"><img src="https://avatars.githubusercontent.com/u/45285120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Idris7umed"><b>Idriss</b></a><br><sub>&#64;Idris7umed · 3 followers</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">72</td>
 <td align="right">3</td>
 <td align="right">12</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/muratyaman"><img src="https://avatars.githubusercontent.com/u/1333990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratyaman"><b>Haci Murat Yaman</b></a><br><sub>&#64;muratyaman · 113 followers</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">87</td>
-<td align="right">19</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/gracekabaghe"><img src="https://avatars.githubusercontent.com/u/5285109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gracekabaghe"><b>Grace Kabaghe</b></a><br><sub>&#64;gracekabaghe · 94 followers</sub></td>
+<td><a href="https://github.com/gracekabaghe"><img src="https://avatars.githubusercontent.com/u/5285109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gracekabaghe"><b>Grace Kabaghe</b></a><br><sub>&#64;gracekabaghe · 93 followers</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">58</td>
 <td align="right">0</td>
@@ -991,7 +991,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Atick Faisal](https://github.com/atick-faisal) <sub>&#64;atick-faisal</sub> | **213** | #9 |
 | 🥈 | [Erastus Kirui](https://github.com/Engineersticity) <sub>&#64;Engineersticity</sub> | **57** | #3 |
-| 🥉 | [Idriss](https://github.com/Idris7umed) <sub>&#64;Idris7umed</sub> | **12** | #49 |
+| 🥉 | [Idriss](https://github.com/Idris7umed) <sub>&#64;Idris7umed</sub> | **12** | #50 |
 | 4 | [ABHISHEK PATHAK](https://github.com/myofficework000) <sub>&#64;myofficework000</sub> | **4** | #32 |
 | 5 | [Muhammed Shafeeh](https://github.com/shafeehhecker) <sub>&#64;shafeehhecker</sub> | **3** | #10 |
 | 6 | [M.F.M Fazrin](https://github.com/nirzaf) <sub>&#64;nirzaf</sub> | **2** | #1 |

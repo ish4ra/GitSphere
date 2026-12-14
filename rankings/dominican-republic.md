@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dominican-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 869</sub></a> | <a href="./contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dominican-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/valentineg8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valentineg8/FashionStore"><b>valentineg8/FashionStore</b></a></td>
+<td align="right"><b>59</b></td>
+<td align="right">18</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/rdelrosario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdelrosario/ChatUIXForms"><b>rdelrosario/ChatUIXForms</b></a></td>
+<td align="right"><b>57</b></td>
+<td align="right">36</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/avbdr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avbdr/php-bootstrap-form"><b>avbdr/php-bootstrap-form</b></a><br><sub>Continuation of php-form-builder-class (PFBC) development as a fork. Docs (http://smarttechdo.com/~avb/pfbc/)</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">34</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/itsalb3rt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsalb3rt/savycart-app"><b>itsalb3rt/savycart-app</b></a><br><sub>Track personal purchases, No more paper and pencil to go to the supermarket 🏬</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">14</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/DannyFeliz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DannyFeliz/Datos-Rep-Dom"><b>DannyFeliz/Datos-Rep-Dom</b></a><br><sub>Provincias, Municipios y Sectores de República Dominicana en formato JSON y SQL</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/GlitchyPSIX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GlitchyPSIX/VEGASRPC"><b>GlitchyPSIX/VEGASRPC</b></a><br><sub>Discord Rich Presence for VEGAS Pro</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/robertlluberes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlluberes/SisVentas"><b>robertlluberes/SisVentas</b></a><br><sub>Learning project: C# Windows Forms sales and inventory system using layered architecture, ADO.NET and SQL Server.</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">27</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/rmariuzzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmariuzzo/github-banner"><b>rmariuzzo/github-banner</b></a><br><sub>⚡️ Generate a GitHub banner for your repo!</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/edgarnadal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edgarnadal/vue-tidyroutes"><b>edgarnadal/vue-tidyroutes</b></a><br><sub>Tidy routes definitions across your entire project</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/eduardoejp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eduardoejp/clj-orient"><b>eduardoejp/clj-orient</b></a><br><sub>Wrapper for the OrientDB Native APIs. It supports version 1.1 of the APIs.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">14</td>
 <td>Clojure</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/xenomuta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenomuta/caraweb"><b>xenomuta/caraweb</b></a><br><sub>Face Detection With HTML5&#39;s WebSockets, WebRTC&#39;s getUserMedia() and OpenCV on Node.js</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">27</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/wm3ndez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wm3ndez/realestate"><b>wm3ndez/realestate</b></a><br><sub>Very basic realestate app, built on Django</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">22</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>25 languages</b> — led by C# (29 repositories)</summary>
+<summary><b>25 languages</b> — led by C# (31 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| C# | 29 | ████████ | 4.5k | #6 <a href="https://github.com/juliourena/SharpNoPSExec">juliourena/SharpNoPSExec</a> |
-| JavaScript | 17 | ████▊ | 3.8k | #2 <a href="https://github.com/adonismendozaperez/33-js-conceptos">adonismendozaperez/33-js-conceptos</a> |
-| Python | 11 | ███ | 4.2k | #1 <a href="https://github.com/KevRojo/Dulus">KevRojo/Dulus</a> |
-| TypeScript | 8 | ██▎ | 1.9k | #4 <a href="https://github.com/crewdevio/Trex">crewdevio/Trex</a> |
-| Vue | 4 | █▏ | 1.0k | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
-| Go | 3 | ▉ | 911 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |
-| PHP | 3 | ▉ | 736 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
-| No language detected | 3 | ▉ | 260 | #37 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
+| C# | 31 | ████████ | 4.6k | #6 <a href="https://github.com/juliourena/SharpNoPSExec">juliourena/SharpNoPSExec</a> |
+| JavaScript | 16 | ████▏ | 3.8k | #2 <a href="https://github.com/adonismendozaperez/33-js-conceptos">adonismendozaperez/33-js-conceptos</a> |
+| Python | 11 | ██▉ | 4.2k | #1 <a href="https://github.com/KevRojo/Dulus">KevRojo/Dulus</a> |
+| TypeScript | 8 | ██▏ | 1.9k | #4 <a href="https://github.com/crewdevio/Trex">crewdevio/Trex</a> |
+| Vue | 4 | █ | 1.0k | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
+| Go | 3 | ▊ | 911 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |
+| PHP | 3 | ▊ | 736 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
+| No language detected | 3 | ▊ | 260 | #37 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
 | Shell | 2 | ▌ | 672 | #12 <a href="https://github.com/edwin170/downr1n">edwin170/downr1n</a> |
-| HTML | 2 | ▌ | 423 | #11 <a href="https://github.com/sgermosen/DocumentosUniversitarios">sgermosen/DocumentosUniversitarios</a> |
 | Lua | 2 | ▌ | 302 | #31 <a href="https://github.com/piXelicidio/locas-ants">piXelicidio/locas-ants</a> |
 | C++ | 2 | ▌ | 188 | #52 <a href="https://github.com/lab-cosmo/sphericart">lab-cosmo/sphericart</a> |
 | Dart | 2 | ▌ | 186 | #41 <a href="https://github.com/Gr3gorywolf/Yamata-launcher">Gr3gorywolf/Yamata-launcher</a> |
+| HTML | 1 | ▎ | 376 | #11 <a href="https://github.com/sgermosen/DocumentosUniversitarios">sgermosen/DocumentosUniversitarios</a> |
 | PowerShell | 1 | ▎ | 183 | #28 <a href="https://github.com/juliourena/plaintext">juliourena/plaintext</a> |
 | Objective-C | 1 | ▎ | 162 | #32 <a href="https://github.com/gbaldera/ShoppingCartExample">gbaldera/ShoppingCartExample</a> |
 | Batchfile | 1 | ▎ | 149 | #33 <a href="https://github.com/juliourena/CursoIntroHacking">juliourena/CursoIntroHacking</a> |
@@ -756,7 +756,7 @@
 | Kotlin | 1 | ▎ | 74 | #71 <a href="https://github.com/Animetailapp/AniTail">Animetailapp/AniTail</a> |
 | Assembly | 1 | ▎ | 72 | #73 <a href="https://github.com/sgermosen/PocketDex">sgermosen/PocketDex</a> |
 | MAXScript | 1 | ▎ | 65 | #82 <a href="https://github.com/piXelicidio/pxMaxScript">piXelicidio/pxMaxScript</a> |
-| Clojure | 1 | ▎ | 48 | #98 <a href="https://github.com/eduardoejp/clj-orient">eduardoejp/clj-orient</a> |
+| Clojure | 1 | ▎ | 48 | #100 <a href="https://github.com/eduardoejp/clj-orient">eduardoejp/clj-orient</a> |
 
 </details>
 
@@ -765,8 +765,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 47 stars; 150 attributed candidates are tracked.
-- 139 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 48 stars; 150 attributed candidates are tracked.
+- 130 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

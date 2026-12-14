@@ -5,7 +5,7 @@
 "country": {"code":"HU","name":"Hungary","slug":"hungary"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":599,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":105,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":153,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":599,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":153,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyOTExMjA0OQ==","name":"ZeroNet","nameWithOwner":"HelloZeroNet/ZeroNet","url":"https://github.com/HelloZeroNet/ZeroNet","description":"ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network","stars":18770,"forks":2280,"primaryLanguage":"JavaScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2015-01-12T00:41:38Z","pushedAt":"2024-01-31T07:47:58Z","archived":false,"owner":{"login":"HelloZeroNet","name":"ZeroNet","type":"User","url":"https://github.com/HelloZeroNet","location":"Budapest, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk4MDQ2NTAxMQ==","name":"wuzz","nameWithOwner":"asciimoo/wuzz","url":"https://github.com/asciimoo/wuzz","description":"Interactive cli tool for HTTP inspection","stars":10773,"forks":410,"primaryLanguage":"Go","license":{"spdxId":"AGPL-3.0"},"createdAt":"2017-01-30T21:22:00Z","pushedAt":"2026-08-04T12:36:56Z","archived":false,"owner":{"login":"asciimoo","name":"Adam Tauber","type":"User","url":"https://github.com/asciimoo","location":"Budapest, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzMzY4NDc1MA==","name":"mstch","nameWithOwner":"no1msd/mstch","url":"https://github.com/no1msd/mstch","description":"mstch is a complete implementation of {{mustache}} templates using modern C++","stars":600,"forks":89,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2015-04-09T18:14:43Z","pushedAt":"2021-08-19T11:57:57Z","archived":false,"owner":{"login":"no1msd","name":"Daniel Sipka","type":"User","url":"https://github.com/no1msd","location":"Budapest, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-11"},
   {"rank":100,"id":"R_kgDOPI1_Dg","name":"JwtAuditor","nameWithOwner":"dr34mhacks/JwtAuditor","url":"https://github.com/dr34mhacks/JwtAuditor","description":"JWT Auditor – Analyze, break, and understand your tokens like a pro.","stars":599,"forks":92,"primaryLanguage":"HTML","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-07-08T07:56:26Z","pushedAt":"2026-10-14T11:46:11Z","archived":false,"owner":{"login":"dr34mhacks","name":"Siddharth Joshi","type":"User","url":"https://github.com/dr34mhacks","location":"Desk","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-11"}
 ],
-"contentHash": "05beb62ee1bd2a4a",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "d0df4598b7bed87a",
+"updatedAt": "2026-12-14T00:27:15.221Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-14T00:27:15.221Z"
 }

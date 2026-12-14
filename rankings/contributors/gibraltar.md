@@ -44,21 +44,21 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/sproates"><img src="https://avatars.githubusercontent.com/u/218187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sproates"><b>sproates</b></a><br><sub>&#64;sproates · 4 followers</sub></td>
+<td align="right"><b>2,568</b></td>
+<td align="right">1,184</td>
+<td align="right">1,219</td>
+<td align="right">27</td>
+<td align="right">126</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/harrynortham"><img src="https://avatars.githubusercontent.com/u/40062105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harrynortham"><b>Harry Northam</b></a><br><sub>&#64;harrynortham · 0 followers</sub></td>
 <td align="right"><b>2,294</b></td>
 <td align="right">1,752</td>
 <td align="right">541</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/sproates"><img src="https://avatars.githubusercontent.com/u/218187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sproates"><b>sproates</b></a><br><sub>&#64;sproates · 4 followers</sub></td>
-<td align="right"><b>2,060</b></td>
-<td align="right">942</td>
-<td align="right">965</td>
-<td align="right">27</td>
-<td align="right">115</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -224,19 +224,19 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/thebaubau"><img src="https://avatars.githubusercontent.com/u/18289629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thebaubau"><b>Daniel Fintinariu</b></a><br><sub>&#64;thebaubau · 2 followers</sub></td>
+<td><a href="https://github.com/jonathanpennell"><img src="https://avatars.githubusercontent.com/u/110996916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanpennell"><b>Jonathan Pennell</b></a><br><sub>&#64;jonathanpennell · 2 followers</sub></td>
 <td align="right"><b>40</b></td>
-<td align="right">39</td>
-<td align="right">0</td>
+<td align="right">37</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/jonathanpennell"><img src="https://avatars.githubusercontent.com/u/110996916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathanpennell"><b>Jonathan Pennell</b></a><br><sub>&#64;jonathanpennell · 2 followers</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">37</td>
-<td align="right">3</td>
+<td><a href="https://github.com/thebaubau"><img src="https://avatars.githubusercontent.com/u/18289629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thebaubau"><b>Daniel Fintinariu</b></a><br><sub>&#64;thebaubau · 2 followers</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">38</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -611,9 +611,9 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **2,224** | #1 |
-| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **965** | #4 |
+| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **1,219** | #3 |
 | 🥉 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **743** | #2 |
-| 4 | [Harry Northam](https://github.com/harrynortham) <sub>&#64;harrynortham</sub> | **541** | #3 |
+| 4 | [Harry Northam](https://github.com/harrynortham) <sub>&#64;harrynortham</sub> | **541** | #4 |
 | 5 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **80** | #8 |
 | 6 | [Artem Soldatkin](https://github.com/ArtemSoldatkin) <sub>&#64;ArtemSoldatkin</sub> | **73** | #6 |
 | 7 | [ZedsArcade](https://github.com/ZedsArcade) <sub>&#64;ZedsArcade</sub> | **72** | #12 |
@@ -628,7 +628,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **27** | #4 |
+| 🥇 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **27** | #3 |
 | 🥈 | [Natalie Mclaren](https://github.com/nats12) <sub>&#64;nats12</sub> | **21** | #21 |
 | 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **7** | #1 |
 | 4 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **2** | #8 |
@@ -642,7 +642,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Tom Wieland](https://github.com/Industrial) <sub>&#64;Industrial</sub> | **670** | #2 |
-| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **115** | #4 |
+| 🥈 | [sproates](https://github.com/sproates) <sub>&#64;sproates</sub> | **126** | #3 |
 | 🥉 | [Mikko Ohtamaa](https://github.com/miohtama) <sub>&#64;miohtama</sub> | **33** | #1 |
 | 4 | [Kieren](https://github.com/kierennicolas) <sub>&#64;kierennicolas</sub> | **13** | #20 |
 | 5 | [James Caruana](https://github.com/jcaruana09) <sub>&#64;jcaruana09</sub> | **11** | #25 |

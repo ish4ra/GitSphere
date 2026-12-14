@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/pylover"><img src="https://avatars.githubusercontent.com/u/1302253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pylover"><b>Vahid</b></a><br><sub>&#64;pylover</sub></td>
-<td align="right"><b>428</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">207</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
@@ -47,13 +47,13 @@
 <td align="right">4</td>
 <td><a href="https://github.com/prp-e"><img src="https://avatars.githubusercontent.com/u/1078404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prp-e"><b>Muhammadreza Haghiri</b></a><br><sub>&#64;prp-e</sub></td>
 <td align="right"><b>398</b></td>
-<td align="right">334</td>
+<td align="right">336</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/sweelam"><img src="https://avatars.githubusercontent.com/u/8615066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweelam"><b>Sweelam</b></a><br><sub>&#64;sweelam</sub></td>
-<td align="right"><b>388</b></td>
+<td align="right"><b>387</b></td>
 <td align="right">35</td>
 <td><sub>Oman</sub></td>
 </tr>

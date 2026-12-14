@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 870</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 120</sub> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 871</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 120</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,9 +144,9 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/bwoebi"><img src="https://avatars.githubusercontent.com/u/3154871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bwoebi"><b>Bob Weinand</b></a><br><sub>&#64;bwoebi · 192 followers</sub></td>
-<td align="right"><b>1,156</b></td>
-<td align="right">381</td>
-<td align="right">252</td>
+<td align="right"><b>1,158</b></td>
+<td align="right">382</td>
+<td align="right">253</td>
 <td align="right">516</td>
 <td align="right">3</td>
 </tr>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/zit0cod3z"><img src="https://avatars.githubusercontent.com/u/169397314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zit0cod3z"><b>Kizito Daka</b></a><br><sub>&#64;zit0cod3z · 391 followers</sub></td>
+<td><a href="https://github.com/zit0cod3z"><img src="https://avatars.githubusercontent.com/u/169397314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zit0cod3z"><b>Kizito Daka</b></a><br><sub>&#64;zit0cod3z · 395 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">84</td>
 <td align="right">0</td>
@@ -968,7 +968,7 @@
 | 🥈 | [Bruno Rodrigues](https://github.com/b-rodrigues) <sub>&#64;b-rodrigues</sub> | **567** | #1 |
 | 🥉 | [Martin Simon](https://github.com/barnumbirr) <sub>&#64;barnumbirr</sub> | **356** | #6 |
 | 4 | [Jack S. Hale](https://github.com/jhale) <sub>&#64;jhale</sub> | **322** | #8 |
-| 5 | [Bob Weinand](https://github.com/bwoebi) <sub>&#64;bwoebi</sub> | **252** | #14 |
+| 5 | [Bob Weinand](https://github.com/bwoebi) <sub>&#64;bwoebi</sub> | **253** | #14 |
 | 6 | [Geoffrey Crofte](https://github.com/geoffreycrofte) <sub>&#64;geoffreycrofte</sub> | **232** | #13 |
 | 7 | [Quentin JEROME](https://github.com/qjerome) <sub>&#64;qjerome</sub> | **176** | #18 |
 | 8 | [Médéric Hurier (Fmind)](https://github.com/fmind) <sub>&#64;fmind</sub> | **110** | #2 |
@@ -1017,7 +1017,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 870 discovered developers (705 awaiting measurement).
+- **Measured:** 165 of 871 discovered developers (706 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

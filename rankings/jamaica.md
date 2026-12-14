@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;20k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;21k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JM.json">JSON</a>
 
 </div>
 
@@ -500,227 +500,227 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/bravecollective.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bravecollective/core"><b>bravecollective/core</b></a> <sub>archived</sub><br><sub>Authentication, Authorization, and API Proxy Service</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">40</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/profConradi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/profConradi/ALife"><b>profConradi/ALife</b></a><br><sub>Artificial Life simulations</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">8</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><img src="https://github.com/HotCakeX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HotCakeX/WinSecureDNSMgr"><b>HotCakeX/WinSecureDNSMgr</b></a><br><sub>WinSecureDNSMgr module &#124; Quick, proper and automatic way to configure Secure DNS in Windows with multiple available ope…</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">7</td>
+<td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><img src="https://github.com/profConradi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/profConradi/Fractals"><b>profConradi/Fractals</b></a><br><sub>In the last few years, I have developed a lot of Jupyter notebooks to draw fractals. In this repository, I will gradual…</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">7</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/LeaveManagementWeb.NET"><b>trevoirwilliams/LeaveManagementWeb.NET</b></a> <sub>archived</sub><br><sub>Leave Management System Built with .NET 6 for Educational Purposes</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">41</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">74</td>
 <td><img src="https://github.com/IceDragon200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IceDragon200/oui-blendish"><b>IceDragon200/oui-blendish</b></a><br><sub>Fork of the duangle/oui-blendish, with a few fixes</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">7</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">75</td>
 <td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/HotelListing-API-dotnet5"><b>trevoirwilliams/HotelListing-API-dotnet5</b></a> <sub>archived</sub><br><sub>An Educational Web API built using .NET Core 5.0. We look at REST principles, connecting to a database, using swagger a…</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">41</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">76</td>
 <td><img src="https://github.com/VektorTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VektorTech/jones-store"><b>VektorTech/jones-store</b></a><br><sub>An e-commerce application for purchasing Nike Jordan Ones — Built with Next.js &amp; Typescript.</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Fortnite-API.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fortnite-API/py-wrapper"><b>Fortnite-API/py-wrapper</b></a><br><sub>Python implementation for https://fortnite-api.com</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">78</td>
 <td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/Tile-Breaker-Plugin"><b>SIsilicon/Tile-Breaker-Plugin</b></a><br><sub>A plugin for Godot 3.2 that enhances textured materials.</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">5</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">79</td>
 <td><img src="https://github.com/JavonDavis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JavonDavis/Android-View-Controller"><b>JavonDavis/Android-View-Controller</b></a><br><sub>An Android library for changing views through animations.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">80</td>
 <td><img src="https://github.com/jordanliu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jordanliu/made-in-jamaica"><b>jordanliu/made-in-jamaica</b></a><br><sub>A curation of tools and projects built by Jamaican developers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">23</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">81</td>
 <td><img src="https://github.com/jondoescoding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jondoescoding/awesome-ai-agents"><b>jondoescoding/awesome-ai-agents</b></a><br><sub>A collection of awesome web2 and web3 AI agents and workflows using OpenAI compatible LLMs.</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">82</td>
 <td><img src="https://github.com/dons20.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dons20/steam-review-editor"><b>dons20/steam-review-editor</b></a><br><sub>Easily create, format and preview your Steam reviews in real-time</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">83</td>
 <td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/BookStoreApp-Blazor-NET6"><b>trevoirwilliams/BookStoreApp-Blazor-NET6</b></a><br><sub>ASP.NET 6 Blazor and API app built for Educaitonal Purposes</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">24</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">84</td>
 <td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/CarListApp.Maui"><b>trevoirwilliams/CarListApp.Maui</b></a><br><sub>A .NET MAUI Application designed to show the fundamentals of app creation, including an SQLite database</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">15</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">85</td>
 <td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/SM64-recreated-in-Godot"><b>SIsilicon/SM64-recreated-in-Godot</b></a> <sub>archived</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">5</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">86</td>
 <td><img src="https://github.com/tiannaparris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiannaparris/PortfolioProjects"><b>tiannaparris/PortfolioProjects</b></a></td>
 <td align="right"><b>36</b></td>
 <td align="right">20</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">87</td>
 <td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/Godot-Ocean-Demo"><b>SIsilicon/Godot-Ocean-Demo</b></a> <sub>archived</sub><br><sub>An ocean demo in Godot 3.0.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">8</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">88</td>
 <td><img src="https://github.com/JonCooperWorks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonCooperWorks/burp-filefuzzer"><b>JonCooperWorks/burp-filefuzzer</b></a></td>
 <td align="right"><b>31</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">89</td>
 <td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/attendance-php"><b>trevoirwilliams/attendance-php</b></a><br><sub>Code used for PHP Bootstrap 4 Form and CRUD Application Development Exercises.</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">27</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/marcamillion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcamillion/craigslist-ruby-crawler"><b>marcamillion/craigslist-ruby-crawler</b></a><br><sub>Ruby Crawler that crawls Craigslist for specific keywords and returns HTML output with a list of links</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">11</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/W-A-James.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/W-A-James/cellular"><b>W-A-James/cellular</b></a><br><sub>A simple command-line tool that generates gif images and animations from elementary cellular automata</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/SPHater-Godot-Demo"><b>SIsilicon/SPHater-Godot-Demo</b></a><br><sub>Particle based water simulation demo in Godot 3.0</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">2</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/EntityFrameworkCore"><b>trevoirwilliams/EntityFrameworkCore</b></a> <sub>archived</sub><br><sub>A quick introduction to Entity Framework and the main features you need to know about to use this as your ORM for any .…</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">27</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/TDD-With-CSharp-RoomBookingApp"><b>trevoirwilliams/TDD-With-CSharp-RoomBookingApp</b></a><br><sub>Educational Project to demonstrate Test Driven Development in C#</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">25</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">95</td>
 <td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/RoomBookingApp-DotNetCore-TDD"><b>trevoirwilliams/RoomBookingApp-DotNetCore-TDD</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">13</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
 <td><img src="https://github.com/chenshuiluke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chenshuiluke/jresume"><b>chenshuiluke/jresume</b></a><br><sub>A simple program that uses JSON to generate web resumes.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">11</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><img src="https://github.com/frazras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frazras/contentscribe"><b>frazras/contentscribe</b></a><br><sub>Interactive AI Content Creation platform</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/JamarTG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JamarTG/litrainer"><b>JamarTG/litrainer</b></a><br><sub>Open-source tool using Chess.com’s error classification to correct Lichess game mistakes</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/GDNative-Helper"><b>SIsilicon/GDNative-Helper</b></a><br><sub>A Godot plugin that&#39;ll make creating Native scripts easier (WIP)</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">5</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/jordanliu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jordanliu/openjamaica"><b>jordanliu/openjamaica</b></a> <sub>archived</sub><br><sub>Resources for Jamaican Developers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Kode4Hue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kode4Hue/Plugin.Maui.TvDPad"><b>Kode4Hue/Plugin.Maui.TvDPad</b></a></td>
-<td align="right"><b>21</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/NickgotGitHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NickgotGitHub/notebooklm-watermark-remover"><b>NickgotGitHub/notebooklm-watermark-remover</b></a></td>
-<td align="right"><b>20</b></td>
-<td align="right">4</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/CarRentalManagement-Blazor-WASM"><b>trevoirwilliams/CarRentalManagement-Blazor-WASM</b></a><br><sub>An Educational Blazor Web Application built using .NET Core 5.0</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">12</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/SIsilicon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIsilicon/Goddard-ImportExport-Project"><b>SIsilicon/Goddard-ImportExport-Project</b></a><br><sub>A blender addon to allow the editing of the mario goddard head in SM64 decompilation projects.</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">4</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,31 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by C# (19 repositories)</summary>
+<summary><b>21 languages</b> — led by JavaScript (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| C# | 19 | ████████ | 6.3k | #1 <a href="https://github.com/HotCakeX/Harden-Windows-Security">HotCakeX/Harden-Windows-Security</a> |
-| JavaScript | 18 | ███████▋ | 5.6k | #2 <a href="https://github.com/ntfargo/Relapse-Exploit">ntfargo/Relapse-Exploit</a> |
-| Python | 11 | ████▋ | 779 | #26 <a href="https://github.com/0xNslabs/CanaryTokenScanner">0xNslabs/CanaryTokenScanner</a> |
+| JavaScript | 19 | ████████ | 5.6k | #2 <a href="https://github.com/ntfargo/Relapse-Exploit">ntfargo/Relapse-Exploit</a> |
+| C# | 17 | ███████▏ | 6.2k | #1 <a href="https://github.com/HotCakeX/Harden-Windows-Security">HotCakeX/Harden-Windows-Security</a> |
 | GDScript | 10 | ████▎ | 944 | #8 <a href="https://github.com/SIsilicon/Godot-Volumetrics-Plugin">SIsilicon/Godot-Volumetrics-Plugin</a> |
+| Python | 9 | ███▊ | 740 | #26 <a href="https://github.com/0xNslabs/CanaryTokenScanner">0xNslabs/CanaryTokenScanner</a> |
 | TypeScript | 8 | ███▍ | 1.2k | #6 <a href="https://github.com/SIsilicon/WorldEdit-BE">SIsilicon/WorldEdit-BE</a> |
+| Jupyter Notebook | 5 | ██▏ | 487 | #20 <a href="https://github.com/profConradi/eigenfish">profConradi/eigenfish</a> |
 | HTML | 3 | █▎ | 1.3k | #3 <a href="https://github.com/marchof/java-almanac">marchof/java-almanac</a> |
 | Shell | 3 | █▎ | 702 | #7 <a href="https://github.com/Gr1mmie/sumrecon">Gr1mmie/sumrecon</a> |
 | Go | 3 | █▎ | 499 | #12 <a href="https://github.com/JonCooperWorks/judas">JonCooperWorks/judas</a> |
-| Jupyter Notebook | 3 | █▎ | 369 | #20 <a href="https://github.com/profConradi/eigenfish">profConradi/eigenfish</a> |
 | PHP | 3 | █▎ | 294 | #18 <a href="https://github.com/michaelmior/zotero-remarkable">michaelmior/zotero-remarkable</a> |
 | C | 3 | █▎ | 291 | #30 <a href="https://github.com/lab11/polypoint">lab11/polypoint</a> |
+| PowerShell | 3 | █▎ | 208 | #50 <a href="https://github.com/HotCakeX/Privacy-Anonymity-Compartmentalization">HotCakeX/Privacy-Anonymity-Compartmenta…</a> |
 | Java | 3 | █▎ | 183 | #32 <a href="https://github.com/marchof/javabubble">marchof/javabubble</a> |
 | C++ | 2 | ▉ | 1.0k | #4 <a href="https://github.com/njbrown/texturelab">njbrown/texturelab</a> |
 | No language detected | 2 | ▉ | 341 | #10 <a href="https://github.com/tiannaparris/Data-Analysis-Portfolio">tiannaparris/Data-Analysis-Portfolio</a> |
-| PowerShell | 2 | ▉ | 149 | #50 <a href="https://github.com/HotCakeX/Privacy-Anonymity-Compartmentalization">HotCakeX/Privacy-Anonymity-Compartmenta…</a> |
 | Rust | 2 | ▉ | 130 | #40 <a href="https://github.com/HotCakeX/Official-IANA-IP-blocks">HotCakeX/Official-IANA-IP-blocks</a> |
 | Svelte | 1 | ▍ | 149 | #29 <a href="https://github.com/erskingardner/nostr-how">erskingardner/nostr-how</a> |
 | CSS | 1 | ▍ | 97 | #43 <a href="https://github.com/lab11/signpost">lab11/signpost</a> |
 | TSQL | 1 | ▍ | 73 | #56 <a href="https://github.com/CodeYourFuture/syllabus-archive">CodeYourFuture/syllabus-archive</a> |
-| Kotlin | 1 | ▍ | 31 | #84 <a href="https://github.com/JonCooperWorks/burp-filefuzzer">JonCooperWorks/burp-filefuzzer</a> |
-| Ruby | 1 | ▍ | 29 | #86 <a href="https://github.com/marcamillion/craigslist-ruby-crawler">marcamillion/craigslist-ruby-crawler</a> |
+| Kotlin | 1 | ▍ | 31 | #88 <a href="https://github.com/JonCooperWorks/burp-filefuzzer">JonCooperWorks/burp-filefuzzer</a> |
+| Ruby | 1 | ▍ | 29 | #90 <a href="https://github.com/marcamillion/craigslist-ruby-crawler">marcamillion/craigslist-ruby-crawler</a> |
 
 </details>
 
@@ -761,8 +761,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
+- 141 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 70 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

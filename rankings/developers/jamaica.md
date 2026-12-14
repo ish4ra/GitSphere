@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/HotCakeX"><img src="https://avatars.githubusercontent.com/u/118815227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HotCakeX"><b>Violet Hansen</b></a><br><sub>&#64;HotCakeX</sub></td>
-<td align="right"><b>1,293</b></td>
+<td align="right"><b>1,294</b></td>
 <td align="right">8</td>
 <td><sub>Silent Hill</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/m-oniqu3"><img src="https://avatars.githubusercontent.com/u/55692227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-oniqu3"><b>monique</b></a><br><sub>&#64;m-oniqu3</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>224</b></td>
 <td align="right">116</td>
 <td><sub>Jamaica</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Frulko"><img src="https://avatars.githubusercontent.com/u/1645157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frulko"><b>Guillaume Dumoulin</b></a><br><sub>&#64;Frulko</sub></td>
-<td align="right"><b>175</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">112</td>
 <td><sub>In the Alps</sub></td>
 </tr>

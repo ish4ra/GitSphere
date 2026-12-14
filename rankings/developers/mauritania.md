@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Ziyadsk"><img src="https://avatars.githubusercontent.com/u/17749851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ziyadsk"><b>Ziyad</b></a><br><sub>&#64;Ziyadsk</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">21</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>

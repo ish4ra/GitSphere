@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 968</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 86</sub> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 969</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 86</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daedalus"><b>Darío Clavijo</b></a><br><sub>&#64;daedalus · 395 followers</sub></td>
+<td><a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daedalus"><b>Darío Clavijo</b></a><br><sub>&#64;daedalus · 394 followers</sub></td>
 <td align="right"><b>7,633</b></td>
 <td align="right">6,880</td>
 <td align="right">647</td>
@@ -134,9 +134,9 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/ignacionr"><img src="https://avatars.githubusercontent.com/u/1210985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ignacionr"><b>Ignacio Rodríguez</b></a><br><sub>&#64;ignacionr · 106 followers</sub></td>
-<td align="right"><b>1,043</b></td>
-<td align="right">1,024</td>
+<td><a href="https://github.com/ignacionr"><img src="https://avatars.githubusercontent.com/u/1210985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ignacionr"><b>Ignacio Rodríguez</b></a><br><sub>&#64;ignacionr · 105 followers</sub></td>
+<td align="right"><b>1,045</b></td>
+<td align="right">1,026</td>
 <td align="right">0</td>
 <td align="right">7</td>
 <td align="right">3</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Maypoo"><img src="https://avatars.githubusercontent.com/u/117490665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maypoo"><b>Mauro</b></a><br><sub>&#64;Maypoo · 440 followers</sub></td>
+<td><a href="https://github.com/Maypoo"><img src="https://avatars.githubusercontent.com/u/117490665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maypoo"><b>Mauro</b></a><br><sub>&#64;Maypoo · 436 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">85</td>
 <td align="right">0</td>
@@ -440,15 +440,6 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/jpmonettas"><img src="https://avatars.githubusercontent.com/u/786299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpmonettas"><b>Juan Monetta</b></a><br><sub>&#64;jpmonettas · 158 followers</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">51</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/i5o"><img src="https://avatars.githubusercontent.com/u/2650479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i5o"><b>Ignacio Rodríguez</b></a><br><sub>&#64;i5o · 195 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">28</td>
@@ -457,7 +448,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/n1colasf"><img src="https://avatars.githubusercontent.com/u/82982815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n1colasf"><b>Nicolas</b></a><br><sub>&#64;n1colasf · 118 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">34</td>
@@ -466,13 +457,22 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/mollerjorge"><img src="https://avatars.githubusercontent.com/u/7807521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mollerjorge"><b>Jorge Moller</b></a><br><sub>&#64;mollerjorge · 105 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">45</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/jpmonettas"><img src="https://avatars.githubusercontent.com/u/786299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpmonettas"><b>Juan Monetta</b></a><br><sub>&#64;jpmonettas · 158 followers</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">43</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -861,7 +861,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 145 of 968 discovered developers (823 awaiting measurement).
+- **Measured:** 145 of 969 discovered developers (824 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 80 in round 1.

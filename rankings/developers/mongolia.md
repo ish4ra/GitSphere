@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot</sub></td>
-<td align="right"><b>393</b></td>
+<td align="right"><b>391</b></td>
 <td align="right">40</td>
 <td><sub>Ulaanbaatar</sub></td>
 </tr>

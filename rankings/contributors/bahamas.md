@@ -152,15 +152,6 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/SamSepiol266"><img src="https://avatars.githubusercontent.com/u/8377384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamSepiol266"><b>Sam Sepiol</b></a><br><sub>&#64;SamSepiol266 · 9 followers</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">68</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/ejay010"><img src="https://avatars.githubusercontent.com/u/6069216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ejay010"><b>Eulond Kelly III</b></a><br><sub>&#64;ejay010 · 7 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">67</td>
@@ -169,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/tayteadderley"><img src="https://avatars.githubusercontent.com/u/27514533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tayteadderley"><b>Tayte M. Adderley</b></a><br><sub>&#64;tayteadderley · 2 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">71</td>
@@ -178,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/henryvprwv"><img src="https://avatars.githubusercontent.com/u/151407721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henryvprwv"><b>Henry</b></a><br><sub>&#64;henryvprwv · 2 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">68</td>
@@ -187,7 +178,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/242willy"><img src="https://avatars.githubusercontent.com/u/282427171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/242willy"><b>Joel William Wilson</b></a><br><sub>&#64;242willy · 0 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">57</td>
@@ -196,11 +187,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/GustavoHRX"><img src="https://avatars.githubusercontent.com/u/126605730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GustavoHRX"><b>Gustavo Rodrigues</b></a><br><sub>&#64;GustavoHRX · 4 followers</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">49</td>
 <td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/SamSepiol266"><img src="https://avatars.githubusercontent.com/u/8377384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamSepiol266"><b>Sam Sepiol</b></a><br><sub>&#64;SamSepiol266 · 9 followers</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">48</td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -706,8 +706,8 @@
 | 4 | [Ty Wells](https://github.com/gtsbahamas) <sub>&#64;gtsbahamas</sub> | **18** | #5 |
 | 5 | [Caynetic](https://github.com/caynetic) <sub>&#64;caynetic</sub> | **17** | #30 |
 | 6 | [Just&#95;Nardo](https://github.com/justnardo) <sub>&#64;justnardo</sub> | **14** | #21 |
-| 7 | [Sam Sepiol](https://github.com/SamSepiol266) <sub>&#64;SamSepiol266</sub> | **10** | #15 |
-| 8 | [Gustavo Rodrigues](https://github.com/GustavoHRX) <sub>&#64;GustavoHRX</sub> | **3** | #20 |
+| 7 | [Sam Sepiol](https://github.com/SamSepiol266) <sub>&#64;SamSepiol266</sub> | **10** | #20 |
+| 8 | [Gustavo Rodrigues](https://github.com/GustavoHRX) <sub>&#64;GustavoHRX</sub> | **3** | #19 |
 | 9 | [Emmanuel Alcime](https://github.com/EmmanuelAlcime) <sub>&#64;EmmanuelAlcime</sub> | **3** | #27 |
 | 10 | [Arvin Wilderink](https://github.com/awilderink) <sub>&#64;awilderink</sub> | **3** | #35 |
 

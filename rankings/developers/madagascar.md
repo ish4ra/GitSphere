@@ -53,30 +53,30 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mattnix4"><img src="https://avatars.githubusercontent.com/u/60849130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattnix4"><b>Nix Ra</b></a><br><sub>&#64;mattnix4</sub></td>
-<td align="right"><b>417</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">117</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/hatixntsoa"><img src="https://avatars.githubusercontent.com/u/76181981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatixntsoa"><b>Hatix Ntsoa</b></a><br><sub>&#64;hatixntsoa</sub></td>
-<td align="right"><b>389</b></td>
-<td align="right">76</td>
+<td align="right"><b>392</b></td>
+<td align="right">77</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/lahatra3"><img src="https://avatars.githubusercontent.com/u/89080737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahatra3"><b>Lahatra Anjara RAVELONARIVO</b></a><br><sub>&#64;lahatra3</sub></td>
-<td align="right"><b>350</b></td>
-<td align="right">118</td>
-<td><sub>Madagascar-Antananarivo</sub></td>
+<td><a href="https://github.com/ThierryRakotomanana"><img src="https://avatars.githubusercontent.com/u/105288252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThierryRakotomanana"><b>ThierryRakt</b></a><br><sub>&#64;ThierryRakotomanana</sub></td>
+<td align="right"><b>345</b></td>
+<td align="right">58</td>
+<td><sub>Antananarivo</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/ThierryRakotomanana"><img src="https://avatars.githubusercontent.com/u/105288252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThierryRakotomanana"><b>ThierryRakt</b></a><br><sub>&#64;ThierryRakotomanana</sub></td>
-<td align="right"><b>342</b></td>
-<td align="right">58</td>
-<td><sub>Antananarivo</sub></td>
+<td><a href="https://github.com/lahatra3"><img src="https://avatars.githubusercontent.com/u/89080737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahatra3"><b>Lahatra Anjara RAVELONARIVO</b></a><br><sub>&#64;lahatra3</sub></td>
+<td align="right"><b>341</b></td>
+<td align="right">118</td>
+<td><sub>Madagascar-Antananarivo</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathieu-bot"><b>Tafita Mathieu</b></a><br><sub>&#64;Mathieu-bot</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>191</b></td>
 <td align="right">84</td>
 <td><sub>Madagascar</sub></td>
 </tr>
@@ -1502,7 +1502,7 @@
 | Toamasina | 11 | ▌ | #16 <a href="https://github.com/gaetan1903">&#64;gaetan1903</a> |
 | Fianarantsoa Madagascar | 10 | ▌ | #52 <a href="https://github.com/alijuvance">&#64;alijuvance</a> |
 | Madagascar Antananarivo | 5 | ▎ | #110 <a href="https://github.com/RAHARINJATOMALALA">&#64;RAHARINJATOMALALA</a> |
-| Madagascar-Antananarivo | 3 | ▏ | #7 <a href="https://github.com/lahatra3">&#64;lahatra3</a> |
+| Madagascar-Antananarivo | 3 | ▏ | #8 <a href="https://github.com/lahatra3">&#64;lahatra3</a> |
 | Antananarivo-Madagascar | 3 | ▏ | #306 <a href="https://github.com/tomefydirk">&#64;tomefydirk</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

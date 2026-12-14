@@ -542,24 +542,24 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Anivexa-API"><b>walterwhite-69/Anivexa-API</b></a><br><sub>Anime streaming aggregator API — episodes &amp; stream links from multiple providers via a single AniList ID.</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">198</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/sketch-icons"><b>nvk/sketch-icons</b></a><br><sub>All kinds of icons</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">15</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/nekuroporisu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nekuroporisu/rxassertions"><b>nekuroporisu/rxassertions</b></a> <sub>archived</sub><br><sub>&#91;DEPRECATED&#93; Nice AssertJ assertions for RxJava</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">8</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Anivexa-API"><b>walterwhite-69/Anivexa-API</b></a><br><sub>Anime streaming aggregator API — episodes &amp; stream links from multiple providers via a single AniList ID.</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">196</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 108 stars; 150 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- 108 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 14 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

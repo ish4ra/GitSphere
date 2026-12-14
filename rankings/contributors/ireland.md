@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>162</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;270k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>162</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;274k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IE.json">JSON</a>
 
 </div>
 
@@ -44,21 +44,21 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/v0l"><img src="https://avatars.githubusercontent.com/u/1172179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v0l"><b>Kieran</b></a><br><sub>&#64;v0l · 230 followers</sub></td>
+<td align="right"><b>16,928</b></td>
+<td align="right">15,849</td>
+<td align="right">373</td>
+<td align="right">51</td>
+<td align="right">563</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/kevinheavey"><img src="https://avatars.githubusercontent.com/u/24635973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinheavey"><b>Kevin Heavey</b></a><br><sub>&#64;kevinheavey · 343 followers</sub></td>
 <td align="right"><b>15,508</b></td>
 <td align="right">15,475</td>
 <td align="right">25</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/v0l"><img src="https://avatars.githubusercontent.com/u/1172179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v0l"><b>Kieran</b></a><br><sub>&#64;v0l · 230 followers</sub></td>
-<td align="right"><b>13,292</b></td>
-<td align="right">12,227</td>
-<td align="right">361</td>
-<td align="right">54</td>
-<td align="right">565</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -117,10 +117,10 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/stack72"><img src="https://avatars.githubusercontent.com/u/227823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stack72"><b>Paul Stack</b></a><br><sub>&#64;stack72 · 496 followers</sub></td>
-<td align="right"><b>6,396</b></td>
-<td align="right">3,284</td>
-<td align="right">2,741</td>
-<td align="right">156</td>
+<td align="right"><b>6,689</b></td>
+<td align="right">3,462</td>
+<td align="right">2,902</td>
+<td align="right">110</td>
 <td align="right">207</td>
 </tr>
 <tr>
@@ -440,21 +440,21 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/miguelgrinberg"><img src="https://avatars.githubusercontent.com/u/2715854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelgrinberg"><b>Miguel Grinberg</b></a><br><sub>&#64;miguelgrinberg · 12,971 followers</sub></td>
-<td align="right"><b>887</b></td>
-<td align="right">464</td>
-<td align="right">125</td>
-<td align="right">259</td>
-<td align="right">31</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/filipesilva"><img src="https://avatars.githubusercontent.com/u/4172079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filipesilva"><b>Filipe Silva</b></a><br><sub>&#64;filipesilva · 1,159 followers</sub></td>
 <td align="right"><b>863</b></td>
 <td align="right">651</td>
 <td align="right">135</td>
 <td align="right">31</td>
 <td align="right">26</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/miguelgrinberg"><img src="https://avatars.githubusercontent.com/u/2715854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelgrinberg"><b>Miguel Grinberg</b></a><br><sub>&#64;miguelgrinberg · 12,971 followers</sub></td>
+<td align="right"><b>852</b></td>
+<td align="right">465</td>
+<td align="right">110</td>
+<td align="right">238</td>
+<td align="right">31</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -1009,7 +1009,7 @@
 | 🥇 | [Morgan McGuire](https://github.com/morganmcg1) <sub>&#64;morganmcg1</sub> | **7,760** | #8 |
 | 🥈 | [Richard Rodger](https://github.com/rjrodger) <sub>&#64;rjrodger</sub> | **6,859** | #1 |
 | 🥉 | [Chirag Aggarwal](https://github.com/ChiragAgg5k) <sub>&#64;ChiragAgg5k</sub> | **4,312** | #2 |
-| 4 | [Paul Stack](https://github.com/stack72) <sub>&#64;stack72</sub> | **2,741** | #11 |
+| 4 | [Paul Stack](https://github.com/stack72) <sub>&#64;stack72</sub> | **2,902** | #11 |
 | 5 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **2,632** | #7 |
 | 6 | [Alice V.](https://github.com/oisee) <sub>&#64;oisee</sub> | **2,052** | #6 |
 | 7 | [Andrew Maguire](https://github.com/andrewm4894) <sub>&#64;andrewm4894</sub> | **1,349** | #9 |
@@ -1047,7 +1047,7 @@
 | 🥉 | [Andrew Maguire](https://github.com/andrewm4894) <sub>&#64;andrewm4894</sub> | **977** | #9 |
 | 4 | [Mark McLoughlin](https://github.com/markmc) <sub>&#64;markmc</sub> | **853** | #12 |
 | 5 | [Mihai Criveti](https://github.com/crivetimihai) <sub>&#64;crivetimihai</sub> | **739** | #21 |
-| 6 | [Kieran](https://github.com/v0l) <sub>&#64;v0l</sub> | **565** | #4 |
+| 6 | [Kieran](https://github.com/v0l) <sub>&#64;v0l</sub> | **563** | #3 |
 | 7 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **344** | #7 |
 | 8 | [Michel Lind](https://github.com/michel-slm) <sub>&#64;michel-slm</sub> | **318** | #24 |
 | 9 | [Will Foster](https://github.com/sadsfae) <sub>&#64;sadsfae</sub> | **274** | #26 |

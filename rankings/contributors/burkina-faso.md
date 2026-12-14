@@ -54,18 +54,18 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/traoreera"><img src="https://avatars.githubusercontent.com/u/68350805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/traoreera"><b>Eliezer Traore</b></a><br><sub>&#64;traoreera · 13 followers</sub></td>
-<td align="right"><b>1,650</b></td>
-<td align="right">1,136</td>
-<td align="right">385</td>
+<td align="right"><b>1,717</b></td>
+<td align="right">1,189</td>
+<td align="right">398</td>
 <td align="right">1</td>
-<td align="right">88</td>
+<td align="right">89</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mibienpanjoe"><img src="https://avatars.githubusercontent.com/u/221641553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mibienpanjoe"><b>PARE Mibienpan Joseph</b></a><br><sub>&#64;mibienpanjoe · 19 followers</sub></td>
-<td align="right"><b>1,508</b></td>
-<td align="right">1,375</td>
-<td align="right">90</td>
+<td align="right"><b>1,665</b></td>
+<td align="right">1,502</td>
+<td align="right">122</td>
 <td align="right">6</td>
 <td align="right">3</td>
 </tr>
@@ -1006,11 +1006,11 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Eliezer Traore](https://github.com/traoreera) <sub>&#64;traoreera</sub> | **385** | #4 |
+| 🥇 | [Eliezer Traore](https://github.com/traoreera) <sub>&#64;traoreera</sub> | **398** | #4 |
 | 🥈 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **315** | #2 |
 | 🥉 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **191** | #1 |
 | 4 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **191** | #9 |
-| 5 | [PARE Mibienpan Joseph](https://github.com/mibienpanjoe) <sub>&#64;mibienpanjoe</sub> | **90** | #5 |
+| 5 | [PARE Mibienpan Joseph](https://github.com/mibienpanjoe) <sub>&#64;mibienpanjoe</sub> | **122** | #5 |
 | 6 | [koanda chekib](https://github.com/jomvick) <sub>&#64;jomvick</sub> | **68** | #10 |
 | 7 | [Shadow](https://github.com/ezekielncm) <sub>&#64;ezekielncm</sub> | **66** | #23 |
 | 8 | [Dan Kafando](https://github.com/avatGit) <sub>&#64;avatGit</sub> | **57** | #22 |
@@ -1044,7 +1044,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **292** | #1 |
 | 🥈 | [Enokdev](https://github.com/tky0065) <sub>&#64;tky0065</sub> | **131** | #3 |
-| 🥉 | [Eliezer Traore](https://github.com/traoreera) <sub>&#64;traoreera</sub> | **88** | #4 |
+| 🥉 | [Eliezer Traore](https://github.com/traoreera) <sub>&#64;traoreera</sub> | **89** | #4 |
 | 4 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **85** | #2 |
 | 5 | [Zangafigué Mathias TRAORE](https://github.com/Zangafigue) <sub>&#64;Zangafigue</sub> | **79** | #13 |
 | 6 | [koanda chekib](https://github.com/jomvick) <sub>&#64;jomvick</sub> | **45** | #10 |

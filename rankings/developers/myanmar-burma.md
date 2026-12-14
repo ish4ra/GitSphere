@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/KhunHtetzNaing"><img src="https://avatars.githubusercontent.com/u/12862097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhunHtetzNaing"><b>Khun Htetz Naing</b></a><br><sub>&#64;KhunHtetzNaing</sub></td>
-<td align="right"><b>420</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">152</td>
 <td><sub>HsiHseng, Myanmar</sub></td>
 </tr>
@@ -101,16 +101,16 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/MinKhantNaung"><img src="https://avatars.githubusercontent.com/u/117900000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MinKhantNaung"><b>Min Khant Naung</b></a><br><sub>&#64;MinKhantNaung</sub></td>
+<td><a href="https://github.com/phpcrazy"><img src="https://avatars.githubusercontent.com/u/2139919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phpcrazy"><b>THIHA</b></a><br><sub>&#64;phpcrazy</sub></td>
 <td align="right"><b>388</b></td>
-<td align="right">50</td>
+<td align="right">36</td>
 <td><sub>Yangon</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/phpcrazy"><img src="https://avatars.githubusercontent.com/u/2139919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phpcrazy"><b>THIHA</b></a><br><sub>&#64;phpcrazy</sub></td>
-<td align="right"><b>388</b></td>
-<td align="right">36</td>
+<td><a href="https://github.com/MinKhantNaung"><img src="https://avatars.githubusercontent.com/u/117900000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MinKhantNaung"><b>Min Khant Naung</b></a><br><sub>&#64;MinKhantNaung</sub></td>
+<td align="right"><b>381</b></td>
+<td align="right">50</td>
 <td><sub>Yangon</sub></td>
 </tr>
 <tr>
@@ -367,24 +367,24 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/wintun-devop"><img src="https://avatars.githubusercontent.com/u/71956577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wintun-devop"><b>Win Tun Hlaing</b></a><br><sub>&#64;wintun-devop</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">81</td>
-<td><sub>Myanmar(Burma)</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/kirankarki"><img src="https://avatars.githubusercontent.com/u/5351916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirankarki"><b>Aung Kyaw Phyo</b></a><br><sub>&#64;kirankarki</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">172</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/jin-kaung-1919"><img src="https://avatars.githubusercontent.com/u/63915059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jin-kaung-1919"><b>GK</b></a><br><sub>&#64;jin-kaung-1919</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">24</td>
 <td><sub>Yangon, Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/wintun-devop"><img src="https://avatars.githubusercontent.com/u/71956577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wintun-devop"><b>Win Tun Hlaing</b></a><br><sub>&#64;wintun-devop</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">81</td>
+<td><sub>Myanmar(Burma)</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -945,7 +945,7 @@
 | :-- | --: | :-- | :-- |
 | Yangon | 94 | ████████ | #1 <a href="https://github.com/eimg">&#64;eimg</a> |
 | Myanmar | 24 | ██ | #5 <a href="https://github.com/sailay1996">&#64;sailay1996</a> |
-| Myanmar(Burma) | 12 | █ | #50 <a href="https://github.com/wintun-devop">&#64;wintun-devop</a> |
+| Myanmar(Burma) | 12 | █ | #52 <a href="https://github.com/wintun-devop">&#64;wintun-devop</a> |
 | Mandalay | 6 | ▌ | #11 <a href="https://github.com/datalandtechnology">&#64;datalandtechnology</a> |
 | Rangoon | 5 | ▍ | #85 <a href="https://github.com/0xL30N3">&#64;0xL30N3</a> |
 | Myanmar (Burma) (MM) | 5 | ▍ | #180 <a href="https://github.com/pitstopssexypanda">&#64;pitstopssexypanda</a> |

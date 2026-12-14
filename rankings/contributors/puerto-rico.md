@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/rebelinux"><img src="https://avatars.githubusercontent.com/u/1002783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebelinux"><b>Jonathan Colon</b></a><br><sub>&#64;rebelinux · 45 followers</sub></td>
+<td align="right"><b>1,871</b></td>
+<td align="right">1,589</td>
+<td align="right">202</td>
+<td align="right">12</td>
+<td align="right">38</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/ricardojuanmorales"><img src="https://avatars.githubusercontent.com/u/180411925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricardojuanmorales"><b>Ricardo Juan Morales De Jesús</b></a><br><sub>&#64;ricardojuanmorales · 2 followers</sub></td>
 <td align="right"><b>1,842</b></td>
 <td align="right">1,682</td>
 <td align="right">135</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/rebelinux"><img src="https://avatars.githubusercontent.com/u/1002783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebelinux"><b>Jonathan Colon</b></a><br><sub>&#64;rebelinux · 45 followers</sub></td>
-<td align="right"><b>1,804</b></td>
-<td align="right">1,527</td>
-<td align="right">196</td>
-<td align="right">12</td>
-<td align="right">39</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -513,8 +513,8 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/absolemlee"><img src="https://avatars.githubusercontent.com/u/83130100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/absolemlee"><b>Absolem Lee</b></a><br><sub>&#64;absolemlee · 0 followers</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">8</td>
+<td align="right"><b>42</b></td>
+<td align="right">7</td>
 <td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -955,10 +955,10 @@
 | 🥉 | [Théophile Delmas](https://github.com/thdelmas) <sub>&#64;thdelmas</sub> | **434** | #9 |
 | 4 | [Jefferson González](https://github.com/jgmdev) <sub>&#64;jgmdev</sub> | **267** | #11 |
 | 5 | [Dylan Barrell](https://github.com/dylanb) <sub>&#64;dylanb</sub> | **216** | #13 |
-| 6 | [Victor Sanchez](https://github.com/juaniquillo) <sub>&#64;juaniquillo</sub> | **200** | #8 |
-| 7 | [Jonathan Colon](https://github.com/rebelinux) <sub>&#64;rebelinux</sub> | **196** | #6 |
+| 6 | [Jonathan Colon](https://github.com/rebelinux) <sub>&#64;rebelinux</sub> | **202** | #5 |
+| 7 | [Victor Sanchez](https://github.com/juaniquillo) <sub>&#64;juaniquillo</sub> | **200** | #8 |
 | 8 | [ooovenenoso](https://github.com/ooovenenoso) <sub>&#64;ooovenenoso</sub> | **195** | #18 |
-| 9 | [Ricardo Juan Morales De Jesús](https://github.com/ricardojuanmorales) <sub>&#64;ricardojuanmorales</sub> | **135** | #5 |
+| 9 | [Ricardo Juan Morales De Jesús](https://github.com/ricardojuanmorales) <sub>&#64;ricardojuanmorales</sub> | **135** | #6 |
 | 10 | [Alianis Reyes Reyes](https://github.com/alianisreyesr) <sub>&#64;alianisreyesr</sub> | **132** | #14 |
 
 </details>
@@ -974,7 +974,7 @@
 | 4 | [Jaxel Rojas Lopez](https://github.com/Jaxelr) <sub>&#64;Jaxelr</sub> | **57** | #12 |
 | 5 | [Kevin J. Gomez](https://github.com/kevgom018) <sub>&#64;kevgom018</sub> | **40** | #30 |
 | 6 | [Danny Rosado Castro (Drakus)](https://github.com/drosadocastro-bit) <sub>&#64;drosadocastro-bit</sub> | **17** | #10 |
-| 7 | [Jonathan Colon](https://github.com/rebelinux) <sub>&#64;rebelinux</sub> | **12** | #6 |
+| 7 | [Jonathan Colon](https://github.com/rebelinux) <sub>&#64;rebelinux</sub> | **12** | #5 |
 | 8 | [John Anderson](https://github.com/sontek) <sub>&#64;sontek</sub> | **11** | #1 |
 | 9 | [Alianis Reyes Reyes](https://github.com/alianisreyesr) <sub>&#64;alianisreyesr</sub> | **10** | #14 |
 | 10 | [AJ Yawn](https://github.com/ajy0127) <sub>&#64;ajy0127</sub> | **10** | #38 |
@@ -991,7 +991,7 @@
 | 🥉 | [Dylan Barrell](https://github.com/dylanb) <sub>&#64;dylanb</sub> | **121** | #13 |
 | 4 | [Jorge A Ortiz](https://github.com/jorgeortiz41) <sub>&#64;jorgeortiz41</sub> | **89** | #25 |
 | 5 | [Joseph Krug](https://github.com/joeykrug) <sub>&#64;joeykrug</sub> | **71** | #42 |
-| 6 | [Jonathan Colon](https://github.com/rebelinux) <sub>&#64;rebelinux</sub> | **39** | #6 |
+| 6 | [Jonathan Colon](https://github.com/rebelinux) <sub>&#64;rebelinux</sub> | **38** | #5 |
 | 7 | [Jaime Vélez](https://github.com/Sacarianos) <sub>&#64;Sacarianos</sub> | **31** | #27 |
 | 8 | [Jaxel Rojas Lopez](https://github.com/Jaxelr) <sub>&#64;Jaxelr</sub> | **30** | #12 |
 | 9 | [Jefferson González](https://github.com/jgmdev) <sub>&#64;jgmdev</sub> | **24** | #11 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 15</sub></a> | <a href="../developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 216</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 65</sub> |
+| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 26</sub></a> | <a href="../developers/timor-leste.md">👥<br><sub>Developers</sub><br><sub>🟡 216</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 65</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -99,9 +99,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/zemalay"><img src="https://avatars.githubusercontent.com/u/11711338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zemalay"><b>Geovannio Frederico de Jesus Vinhas</b></a><br><sub>&#64;zemalay · 13 followers</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">197</td>
-<td align="right">28</td>
+<td align="right"><b>232</b></td>
+<td align="right">201</td>
+<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -626,8 +626,8 @@
 | 5 | [Florentino Pinto](https://github.com/Floren-pinto) <sub>&#64;Floren-pinto</sub> | **38** | #12 |
 | 6 | [Onorio de Jesus Afonso](https://github.com/marobo) <sub>&#64;marobo</sub> | **36** | #8 |
 | 7 | [Hugo Moniz do Rego](https://github.com/hugomonizdorego) <sub>&#64;hugomonizdorego</sub> | **32** | #15 |
-| 8 | [Onósio Aleixo da Conceição](https://github.com/Odoly23) <sub>&#64;Odoly23</sub> | **30** | #13 |
-| 9 | [Geovannio Frederico de Jesus Vinhas](https://github.com/zemalay) <sub>&#64;zemalay</sub> | **28** | #9 |
+| 8 | [Geovannio Frederico de Jesus Vinhas](https://github.com/zemalay) <sub>&#64;zemalay</sub> | **30** | #9 |
+| 9 | [Onósio Aleixo da Conceição](https://github.com/Odoly23) <sub>&#64;Odoly23</sub> | **30** | #13 |
 | 10 | [Julião Martins](https://github.com/juliaomartins) <sub>&#64;juliaomartins</sub> | **13** | #2 |
 
 </details>

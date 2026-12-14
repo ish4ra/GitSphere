@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../greenland.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 172</sub> | <a href="../contributors/greenland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 48</sub></a> |
+| <a href="../greenland.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 173</sub> | <a href="../contributors/greenland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 48</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>172</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GL.json">JSON</a>
 
 </div>
 
@@ -725,10 +725,10 @@
 </tbody>
 </table>
 
-### Ranks 101–172
+### Ranks 101–173
 
 <details>
-<summary><b>Ranks 101–172</b></summary>
+<summary><b>Ranks 101–173</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -787,35 +787,37 @@
 | 153 | [kvistrup](https://github.com/kvistrup) <sub>&#64;kvistrup</sub> | **0** | 0 | <sub>Greenland</sub> |
 | 154 | [kwanghuee](https://github.com/kwanghuee) <sub>&#64;kwanghuee</sub> | **0** | 0 | <sub>Greenland</sub> |
 | 155 | [Legolastica](https://github.com/Legolastica) <sub>&#64;Legolastica</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 156 | [Litare](https://github.com/Litare) <sub>&#64;Litare</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 157 | [LOParty](https://github.com/LOParty) <sub>&#64;LOParty</sub> | **0** | 0 | <sub>Nuuk</sub> |
-| 158 | [Mads Hnedriksen](https://github.com/madhendry) <sub>&#64;madhendry</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 159 | [martinchemnitz](https://github.com/mchemnuuk) <sub>&#64;mchemnuuk</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
-| 160 | [Morgan Luftspejling](https://github.com/morganievgsen) <sub>&#64;morganievgsen</sub> | **0** | 0 | <sub>B-3719( Piloq ), 2300 Nuuk(Godt…</sub> |
-| 161 | [Nexkex](https://github.com/nexkex-1337) <sub>&#64;nexkex-1337</sub> | **0** | 0 | <sub>Nuuk</sub> |
-| 162 | [NikolajChristoffersen](https://github.com/NikolajChristoffersen) <sub>&#64;NikolajChristoffersen</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 163 | [Ternival deSouza](https://github.com/noonejdoe) <sub>&#64;noonejdoe</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 164 | [Raughie](https://github.com/Raughie) <sub>&#64;Raughie</sub> | **0** | 0 | <sub>Greenland, Nuuk</sub> |
-| 165 | [⸸𝕽𝖊𝖙𝖚𝖗𝖓𝖘𝖟⸸](https://github.com/returnszbr) <sub>&#64;returnszbr</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 166 | [Samayō Manatī](https://github.com/SamayoManati) <sub>&#64;SamayoManati</sub> | **0** | 0 | <sub>Riding a caribou, somewhere in…</sub> |
-| 167 | [Torben Vestergaard](https://github.com/SHV-CIO) <sub>&#64;SHV-CIO</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
-| 168 | [tomtom13298](https://github.com/tomtom13298) <sub>&#64;tomtom13298</sub> | **0** | 0 | <sub>Sisimiut, Greenland</sub> |
-| 169 | [Inunnguaq Johansen](https://github.com/tusassijo) <sub>&#64;tusassijo</sub> | **0** | 0 | <sub>Nuuk</sub> |
-| 170 | [VvhaaYi](https://github.com/VvhaaYi) <sub>&#64;VvhaaYi</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 171 | [Zachary Sean](https://github.com/Zasen5510) <sub>&#64;Zasen5510</sub> | **0** | 0 | <sub>Greenland</sub> |
-| 172 | [Jonathan Zhang](https://github.com/zhangjunfei611-netizen) <sub>&#64;zhangjunfei611-netizen</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 156 | [Lis](https://github.com/lismlarsen) <sub>&#64;lismlarsen</sub> | **0** | 0 | <sub>Qaqortoq</sub> |
+| 157 | [Litare](https://github.com/Litare) <sub>&#64;Litare</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 158 | [LOParty](https://github.com/LOParty) <sub>&#64;LOParty</sub> | **0** | 0 | <sub>Nuuk</sub> |
+| 159 | [Mads Hnedriksen](https://github.com/madhendry) <sub>&#64;madhendry</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 160 | [martinchemnitz](https://github.com/mchemnuuk) <sub>&#64;mchemnuuk</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
+| 161 | [Morgan Luftspejling](https://github.com/morganievgsen) <sub>&#64;morganievgsen</sub> | **0** | 0 | <sub>B-3719( Piloq ), 2300 Nuuk(Godt…</sub> |
+| 162 | [Nexkex](https://github.com/nexkex-1337) <sub>&#64;nexkex-1337</sub> | **0** | 0 | <sub>Nuuk</sub> |
+| 163 | [NikolajChristoffersen](https://github.com/NikolajChristoffersen) <sub>&#64;NikolajChristoffersen</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 164 | [Ternival deSouza](https://github.com/noonejdoe) <sub>&#64;noonejdoe</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 165 | [Raughie](https://github.com/Raughie) <sub>&#64;Raughie</sub> | **0** | 0 | <sub>Greenland, Nuuk</sub> |
+| 166 | [⸸𝕽𝖊𝖙𝖚𝖗𝖓𝖘𝖟⸸](https://github.com/returnszbr) <sub>&#64;returnszbr</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 167 | [Samayō Manatī](https://github.com/SamayoManati) <sub>&#64;SamayoManati</sub> | **0** | 0 | <sub>Riding a caribou, somewhere in…</sub> |
+| 168 | [Torben Vestergaard](https://github.com/SHV-CIO) <sub>&#64;SHV-CIO</sub> | **0** | 0 | <sub>Nuuk, Greenland</sub> |
+| 169 | [tomtom13298](https://github.com/tomtom13298) <sub>&#64;tomtom13298</sub> | **0** | 0 | <sub>Sisimiut, Greenland</sub> |
+| 170 | [Inunnguaq Johansen](https://github.com/tusassijo) <sub>&#64;tusassijo</sub> | **0** | 0 | <sub>Nuuk</sub> |
+| 171 | [VvhaaYi](https://github.com/VvhaaYi) <sub>&#64;VvhaaYi</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 172 | [Zachary Sean](https://github.com/Zasen5510) <sub>&#64;Zasen5510</sub> | **0** | 0 | <sub>Greenland</sub> |
+| 173 | [Jonathan Zhang](https://github.com/zhangjunfei611-netizen) <sub>&#64;zhangjunfei611-netizen</sub> | **0** | 0 | <sub>Greenland</sub> |
 
 </details>
 
 ## 📍 By city
 
 <details>
-<summary><b>Top 4 cities</b> — from the location developers write on their profiles</summary>
+<summary><b>Top 5 cities</b> — from the location developers write on their profiles</summary>
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Nuuk | 37 | ████████ | #9 <a href="https://github.com/PennyHow">&#64;PennyHow</a> |
 | Greenland (GL) | 4 | ▉ | #75 <a href="https://github.com/prixyelqutlaptor">&#64;prixyelqutlaptor</a> |
+| Qaqortoq | 3 | ▋ | #20 <a href="https://github.com/Sniperkaos">&#64;Sniperkaos</a> |
 | Groenland | 3 | ▋ | #35 <a href="https://github.com/maxfyne">&#64;maxfyne</a> |
 | Earth | 3 | ▋ | #36 <a href="https://github.com/valdsullyvan">&#64;valdsullyvan</a> |
 
@@ -828,8 +830,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 172 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 25 of 36 in round 1.
+- Organizations are excluded. 173 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 28 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

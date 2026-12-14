@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/josephpoon"><img src="https://avatars.githubusercontent.com/u/13424781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josephpoon"><b>Joseph Poon</b></a><br><sub>&#64;josephpoon</sub></td>
-<td align="right"><b>342</b></td>
+<td align="right"><b>341</b></td>
 <td align="right">1</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/SevenworksDev"><img src="https://avatars.githubusercontent.com/u/91027492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SevenworksDev"><b>Sevenworks</b></a><br><sub>&#64;SevenworksDev</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>76</b></td>
 <td align="right">8</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -570,16 +570,16 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/rpxgit"><img src="https://avatars.githubusercontent.com/u/59430183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rpxgit"><b>ExcaliBeaR</b></a><br><sub>&#64;rpxgit</sub></td>
+<td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">9</td>
+<td align="right">136</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">136</td>
+<td><a href="https://github.com/rpxgit"><img src="https://avatars.githubusercontent.com/u/59430183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rpxgit"><b>ExcaliBeaR</b></a><br><sub>&#64;rpxgit</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">9</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

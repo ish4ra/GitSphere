@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 52</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 95</sub> | <a href="../contributors/solomon-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 25</sub></a> |
+| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 55</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 95</sub> | <a href="../contributors/solomon-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 25</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

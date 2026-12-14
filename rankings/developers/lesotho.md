@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/KamoheloKoali"><img src="https://avatars.githubusercontent.com/u/152155388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamoheloKoali"><b>Kamohelo Koali</b></a><br><sub>&#64;KamoheloKoali</sub></td>
-<td align="right"><b>245</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">43</td>
 <td><sub>Lesotho</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/ntholi"><img src="https://avatars.githubusercontent.com/u/19797741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntholi"><b>Ntholi Nkhatho</b></a><br><sub>&#64;ntholi</sub></td>
-<td align="right"><b>31</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">40</td>
 <td><sub>Maseru</sub></td>
 </tr>

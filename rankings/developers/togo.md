@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/bekmarc"><img src="https://avatars.githubusercontent.com/u/104980306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekmarc"><b>K. Marco BEKOUTARE</b></a><br><sub>&#64;bekmarc</sub></td>
-<td align="right"><b>381</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">124</td>
 <td><sub>Togo</sub></td>
 </tr>
@@ -269,16 +269,16 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/Donchaminade"><img src="https://avatars.githubusercontent.com/u/160006595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donchaminade"><b>chaminade Dondah Adjolou</b></a><br><sub>&#64;Donchaminade</sub></td>
+<td><a href="https://github.com/Paskod121"><img src="https://avatars.githubusercontent.com/u/191648297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paskod121"><b>PasKod</b></a><br><sub>&#64;Paskod121</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">172</td>
+<td align="right">53</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Paskod121"><img src="https://avatars.githubusercontent.com/u/191648297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paskod121"><b>PasKod</b></a><br><sub>&#64;Paskod121</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">53</td>
+<td><a href="https://github.com/Donchaminade"><img src="https://avatars.githubusercontent.com/u/160006595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donchaminade"><b>chaminade Dondah Adjolou</b></a><br><sub>&#64;Donchaminade</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">172</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>

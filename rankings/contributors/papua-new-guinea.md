@@ -233,15 +233,6 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/Valdaz007"><img src="https://avatars.githubusercontent.com/u/59840456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valdaz007"><b>Victor Volsavai</b></a><br><sub>&#64;Valdaz007 · 3 followers</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">116</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/Amesi"><img src="https://avatars.githubusercontent.com/u/51464486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amesi"><b>Victor Temokang</b></a><br><sub>&#64;Amesi · 3 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">58</td>
@@ -250,7 +241,7 @@
 <td align="right">51</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/meverickmala-cpu"><img src="https://avatars.githubusercontent.com/u/262492275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meverickmala-cpu"><b>Vincent Mala</b></a><br><sub>&#64;meverickmala-cpu · 0 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">96</td>
@@ -259,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/Kialakun"><img src="https://avatars.githubusercontent.com/u/20167142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kialakun"><b>K!a</b></a><br><sub>&#64;Kialakun · 1 followers</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">95</td>
@@ -268,10 +259,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/mxmdev98"><img src="https://avatars.githubusercontent.com/u/259889873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxmdev98"><b>Michael Moutu</b></a><br><sub>&#64;mxmdev98 · 0 followers</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">94</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/Valdaz007"><img src="https://avatars.githubusercontent.com/u/59840456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valdaz007"><b>Victor Volsavai</b></a><br><sub>&#64;Valdaz007 · 3 followers</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">90</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -893,7 +893,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Victor Temokang](https://github.com/Amesi) <sub>&#64;Amesi</sub> | **51** | #25 |
+| 🥇 | [Victor Temokang](https://github.com/Amesi) <sub>&#64;Amesi</sub> | **51** | #24 |
 | 🥈 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **25** | #15 |
 | 🥉 | [Neo Malesa](https://github.com/n30dyn4m1c) <sub>&#64;n30dyn4m1c</sub> | **9** | #2 |
 | 4 | [Jamill Naipao](https://github.com/Thafundraiser007) <sub>&#64;Thafundraiser007</sub> | **2** | #9 |

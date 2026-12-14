@@ -451,275 +451,275 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/vodtv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vodtv/LunaTV"><b>vodtv/LunaTV</b></a></td>
+<td align="right"><b>16</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/stablecoin-t1-arbitrage"><b>byteball/stablecoin-t1-arbitrage</b></a><br><sub>Arbitrage bot for trading between T1 and the reserve currency on bonded stablecoins</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/counterstake-bridge"><b>byteball/counterstake-bridge</b></a><br><sub>Assistant/watchdog for Counterstake Bridge https://counterstake.org</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/stablecoin-interest-arbitrage"><b>byteball/stablecoin-interest-arbitrage</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/aebytecode"><b>aeternity/aebytecode</b></a><br><sub>Aeternity virtual machines byte code modules</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">5</td>
 <td>Erlang</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/awesome-aeternity"><b>aeternity/awesome-aeternity</b></a><br><sub>A curated list of resources for the æternity blockchain</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/obyte-witness"><b>byteball/obyte-witness</b></a><br><sub>Order provider (witness) for Obyte network</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/tutorials"><b>aeternity/tutorials</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">18</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/vad-babushkin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vad-babushkin/prefuse-ext"><b>vad-babushkin/prefuse-ext</b></a><br><sub>This project is a aims a collection of examples revealing the rich possibilities of the library Prefuse. Prefuse is a s…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/go-byteballcore"><b>byteball/go-byteballcore</b></a><br><sub>Golang implementation of byteballcore</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/ParetoSecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParetoSecurity/aremykeyssafe"><b>ParetoSecurity/aremykeyssafe</b></a><br><sub>Find out if your SSH keys are safe!</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">6</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
+<td><img src="https://github.com/niklasfrick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niklasfrick/zeroclaw-helm"><b>niklasfrick/zeroclaw-helm</b></a><br><sub>A Helm Chart for ZeroClaw to deploy on Kubernetes</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">5</td>
+<td>Go Template</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/TOLDOTECHNIK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TOLDOTECHNIK/avrdude-gpio-autoreset"><b>TOLDOTECHNIK/avrdude-gpio-autoreset</b></a><br><sub>avrdude auto reset capability when connecting an Arduino directly to ttyAMA0</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/odex-frontend"><b>byteball/odex-frontend</b></a><br><sub>Frontend for ODEX decentralized exchange https://odex.ooo</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/counterstake-sdk"><b>byteball/counterstake-sdk</b></a><br><sub>Counterstake SDK for integrating cross-chain transactions in your dapps https://counterstake.org</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/danheron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danheron/Heron.MudTotalCalendar"><b>danheron/Heron.MudTotalCalendar</b></a><br><sub>Calendar component for MudBlazor that shows week/month totals</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/aepp-contracts"><b>aeternity/aepp-contracts</b></a><br><sub>æternity contracts editor</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/TOLDOTECHNIK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TOLDOTECHNIK/Raspberry-Pi-Video-Looper"><b>TOLDOTECHNIK/Raspberry-Pi-Video-Looper</b></a><br><sub>Simple, fast and small video looper for the Raspberry Pi.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/AEXs"><b>aeternity/AEXs</b></a><br><sub>Aeternity expansions repository — application layer standards</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">24</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/sports-oracle"><b>byteball/sports-oracle</b></a><br><sub>An oracle that posts results of sports events into Byteball database</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/aescan"><b>aeternity/aescan</b></a><br><sub>Block Explorer and Analytics Platform</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
+<td><img src="https://github.com/IDNI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDNI/parser"><b>IDNI/parser</b></a><br><sub>IDNI&#39;s parser library</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">5</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/dex-ui"><b>aeternity/dex-ui</b></a><br><sub>Superhero DEX - the official UI for the first automated market maker (AMM) on æternity.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/aesophia_cli"><b>aeternity/aesophia&#95;cli</b></a><br><sub>Aeternity Sophia CLI</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Erlang</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
+<td><img src="https://github.com/IDNI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDNI/tau-testnet"><b>IDNI/tau-testnet</b></a><br><sub>This project is the codebase for the Tau Testnet Alpha Blockchain</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">35</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/aa-hooks"><b>byteball/aa-hooks</b></a><br><sub>Library for working with autonomous agent events</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">88</td>
 <td><img src="https://github.com/danheron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danheron/Heron.BlazorQRScanner"><b>danheron/Heron.BlazorQRScanner</b></a><br><sub>Simple QR code scanner for Blazor</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">89</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/btc-exchange"><b>byteball/btc-exchange</b></a><br><sub>Exchange between Bytes and BTC in chatbot interface</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/swarmfund.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swarmfund/swarm-compliant-contract"><b>swarmfund/swarm-compliant-contract</b></a><br><sub>This is the whole Ethereum contract infrastructure used for deploying regulatory compliant tokens though Swarm&#39;s Infras…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/gufertum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gufertum/docker-regexr"><b>gufertum/docker-regexr</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/XOXNO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XOXNO/rs-lending"><b>XOXNO/rs-lending</b></a><br><sub>Lending &amp; Borrowing protocol for &#64;MultiversX</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
+<td><img src="https://github.com/IDNI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDNI/Tau-Alpha"><b>IDNI/Tau-Alpha</b></a></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/anonymouslyanonymous1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anonymouslyanonymous1/Edexcel-Finder"><b>anonymouslyanonymous1/Edexcel-Finder</b></a><br><sub>A search engine that goes through a vast library of Edexcel IAL Past Papers (January 2005 to January 2025). A sleek way…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">95</td>
 <td><img src="https://github.com/rogerherger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogerherger/rclone-apple-m1"><b>rogerherger/rclone-apple-m1</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">96</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/obyte-web"><b>byteball/obyte-web</b></a><br><sub>Obyte.org website</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">37</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">97</td>
 <td><img src="https://github.com/flash-coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flash-coin/flash-fullnode"><b>flash-coin/flash-fullnode</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">98</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/buy-with-card"><b>byteball/buy-with-card</b></a><br><sub>This bot helps to buy Bytes with Visa or Mastercard</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">99</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/obyte-exchange"><b>byteball/obyte-exchange</b></a><br><sub>Trustless exchange of public assets issued on Byteball platform</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">100</td>
 <td><img src="https://github.com/sonderformat-llc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sonderformat-llc/release-please-prerelease-example"><b>sonderformat-llc/release-please-prerelease-example</b></a><br><sub>This repository demonstrates how to implement a SOC 2 compliant release workflow using the release-please-action. The w…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/btc-oracle"><b>byteball/btc-oracle</b></a><br><sub>An oracle that posts data about recent Bitcoin payments into Obyte distributed ledger</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/counterstake-bridge-ui"><b>byteball/counterstake-bridge-ui</b></a><br><sub>Cross-chain bridge based on Counterstake protocol https://counterstake.org</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/FeeJai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FeeJai/Tux-Racer-4-iOS"><b>FeeJai/Tux-Racer-4-iOS</b></a><br><sub>This is an attempt to build a non-commerical Version of Tux Racer for iOS devices , forking TuxRider World Challenge -…</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">3</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/VertiaXD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VertiaXD/Deprem-Discord-Botu"><b>VertiaXD/Deprem-Discord-Botu</b></a><br><sub>Türkiyedeki Depremleri Anlık Olarak USGS(https://earthquake.usgs.gov) ile Discord Botu Aracılığı</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">3</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Hujun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hujun/blog"><b>Hujun/blog</b></a><br><sub>post in issues</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
 <td>—</td>
 </tr>
 </tbody>
@@ -728,32 +728,33 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by JavaScript (24 repositories)</summary>
+<summary><b>23 languages</b> — led by JavaScript (23 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 24 | ████████ | 1.1k | #4 <a href="https://github.com/byteball/obyte-gui-wallet">byteball/obyte-gui-wallet</a> |
-| Python | 12 | ████ | 2.2k | #1 <a href="https://github.com/msanft/CVE-2025-55182">msanft/CVE-2025-55182</a> |
-| Erlang | 8 | ██▋ | 1.4k | #2 <a href="https://github.com/aeternity/aeternity">aeternity/aeternity</a> |
+| JavaScript | 23 | ████████ | 1.1k | #4 <a href="https://github.com/byteball/obyte-gui-wallet">byteball/obyte-gui-wallet</a> |
+| Python | 12 | ████▏ | 2.2k | #1 <a href="https://github.com/msanft/CVE-2025-55182">msanft/CVE-2025-55182</a> |
+| Erlang | 8 | ██▊ | 1.4k | #2 <a href="https://github.com/aeternity/aeternity">aeternity/aeternity</a> |
 | Vue | 7 | ██▍ | 159 | #29 <a href="https://github.com/aeternity/aepp-base">aeternity/aepp-base</a> |
-| No language detected | 7 | ██▍ | 144 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |
-| Go | 6 | ██ | 156 | #27 <a href="https://github.com/ParetoSecurity/agent">ParetoSecurity/agent</a> |
-| C++ | 5 | █▋ | 268 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
+| C++ | 6 | ██▏ | 278 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
+| Go | 6 | ██▏ | 156 | #27 <a href="https://github.com/ParetoSecurity/agent">ParetoSecurity/agent</a> |
+| No language detected | 6 | ██▏ | 137 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |
+| TypeScript | 4 | █▍ | 488 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
 | Shell | 4 | █▍ | 359 | #6 <a href="https://github.com/TOLDOTECHNIK/buildroot-webkit">TOLDOTECHNIK/buildroot-webkit</a> |
 | Swift | 3 | █ | 566 | #3 <a href="https://github.com/ParetoSecurity/pareto-mac">ParetoSecurity/pareto-mac</a> |
-| TypeScript | 3 | █ | 472 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
 | Elixir | 3 | █ | 260 | #9 <a href="https://github.com/aeternity/elixir-node">aeternity/elixir-node</a> |
 | Java | 3 | █ | 72 | #32 <a href="https://github.com/pitschr/knx-core">pitschr/knx-core</a> |
-| C# | 2 | ▋ | 344 | #5 <a href="https://github.com/danheron/Heron.MudCalendar">danheron/Heron.MudCalendar</a> |
-| Makefile | 2 | ▋ | 120 | #16 <a href="https://github.com/teamniteo/handbook">teamniteo/handbook</a> |
-| Nix | 2 | ▋ | 63 | #33 <a href="https://github.com/msanft/ida-pro-overlay">msanft/ida-pro-overlay</a> |
-| C | 2 | ▋ | 38 | #35 <a href="https://github.com/secures92/CADMouse">secures92/CADMouse</a> |
-| HTML | 2 | ▋ | 18 | #75 <a href="https://github.com/danheron/Heron.MudTotalCalendar">danheron/Heron.MudTotalCalendar</a> |
+| C# | 2 | ▊ | 344 | #5 <a href="https://github.com/danheron/Heron.MudCalendar">danheron/Heron.MudCalendar</a> |
+| Makefile | 2 | ▊ | 120 | #16 <a href="https://github.com/teamniteo/handbook">teamniteo/handbook</a> |
+| Nix | 2 | ▊ | 63 | #33 <a href="https://github.com/msanft/ida-pro-overlay">msanft/ida-pro-overlay</a> |
+| HTML | 2 | ▊ | 18 | #77 <a href="https://github.com/danheron/Heron.MudTotalCalendar">danheron/Heron.MudTotalCalendar</a> |
+| C | 1 | ▍ | 31 | #35 <a href="https://github.com/secures92/CADMouse">secures92/CADMouse</a> |
 | Dart | 1 | ▍ | 30 | #38 <a href="https://github.com/PhilippHGerber/textf">PhilippHGerber/textf</a> |
 | F# | 1 | ▍ | 30 | #37 <a href="https://github.com/OwnMarket/OwnBlockchain">OwnMarket/OwnBlockchain</a> |
 | TeX | 1 | ▍ | 27 | #42 <a href="https://github.com/aeternity/whitepaper">aeternity/whitepaper</a> |
-| Rust | 1 | ▍ | 8 | #88 <a href="https://github.com/XOXNO/rs-lending">XOXNO/rs-lending</a> |
-| Solidity | 1 | ▍ | 8 | #86 <a href="https://github.com/swarmfund/swarm-compliant-contract">swarmfund/swarm-compliant-contract</a> |
+| Go Template | 1 | ▍ | 12 | #73 <a href="https://github.com/niklasfrick/zeroclaw-helm">niklasfrick/zeroclaw-helm</a> |
+| Rust | 1 | ▍ | 8 | #92 <a href="https://github.com/XOXNO/rs-lending">XOXNO/rs-lending</a> |
+| Solidity | 1 | ▍ | 8 | #90 <a href="https://github.com/swarmfund/swarm-compliant-contract">swarmfund/swarm-compliant-contract</a> |
 
 </details>
 
@@ -763,7 +764,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 140 multi-repository owners are queued for expansion.
 - **Location discovery:** term 23 of 24 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

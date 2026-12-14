@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>128</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>128</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TG.json">JSON</a>
 
 </div>
 
@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/Donchaminade"><img src="https://avatars.githubusercontent.com/u/160006595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donchaminade"><b>chaminade Dondah Adjolou</b></a><br><sub>&#64;Donchaminade · 33 followers</sub></td>
+<td align="right"><b>1,165</b></td>
+<td align="right">817</td>
+<td align="right">271</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/Docteur-Parfait"><img src="https://avatars.githubusercontent.com/u/77333941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Docteur-Parfait"><b>Tech Pastor</b></a><br><sub>&#64;Docteur-Parfait · 136 followers</sub></td>
 <td align="right"><b>1,150</b></td>
 <td align="right">960</td>
 <td align="right">162</td>
 <td align="right">7</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/Donchaminade"><img src="https://avatars.githubusercontent.com/u/160006595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donchaminade"><b>chaminade Dondah Adjolou</b></a><br><sub>&#64;Donchaminade · 34 followers</sub></td>
-<td align="right"><b>1,097</b></td>
-<td align="right">753</td>
-<td align="right">270</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -684,11 +684,11 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/paulpascal"><img src="https://avatars.githubusercontent.com/u/16521690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulpascal"><b>paulpascal</b></a><br><sub>&#64;paulpascal · 11 followers</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">49</td>
-<td align="right">16</td>
+<td align="right"><b>71</b></td>
+<td align="right">45</td>
+<td align="right">13</td>
 <td align="right">9</td>
-<td align="right">3</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/bekmarc"><img src="https://avatars.githubusercontent.com/u/104980306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekmarc"><b>K. Marco BEKOUTARE</b></a><br><sub>&#64;bekmarc · 381 followers</sub></td>
+<td><a href="https://github.com/bekmarc"><img src="https://avatars.githubusercontent.com/u/104980306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekmarc"><b>K. Marco BEKOUTARE</b></a><br><sub>&#64;bekmarc · 380 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">14</td>
 <td align="right">15</td>
@@ -975,9 +975,9 @@
 | 🥇 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **487** | #2 |
 | 🥈 | [AMADOU AROUNA](https://github.com/kodesonik) <sub>&#64;kodesonik</sub> | **374** | #9 |
 | 🥉 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **277** | #3 |
-| 4 | [chaminade Dondah Adjolou](https://github.com/Donchaminade) <sub>&#64;Donchaminade</sub> | **270** | #7 |
+| 4 | [chaminade Dondah Adjolou](https://github.com/Donchaminade) <sub>&#64;Donchaminade</sub> | **271** | #6 |
 | 5 | [Henoc N&#39;GASAMA](https://github.com/henocn) <sub>&#64;henocn</sub> | **200** | #5 |
-| 6 | [Tech Pastor](https://github.com/Docteur-Parfait) <sub>&#64;Docteur-Parfait</sub> | **162** | #6 |
+| 6 | [Tech Pastor](https://github.com/Docteur-Parfait) <sub>&#64;Docteur-Parfait</sub> | **162** | #7 |
 | 7 | [Omar farouk KOUGBADA](https://github.com/omarfarouk228) <sub>&#64;omarfarouk228</sub> | **159** | #10 |
 | 8 | [Juniorleriche27](https://github.com/Juniorleriche27) <sub>&#64;Juniorleriche27</sub> | **136** | #4 |
 | 9 | [KOUTSAVA Epiphane](https://github.com/kkepiphane) <sub>&#64;kkepiphane</sub> | **49** | #27 |
@@ -993,7 +993,7 @@
 | 🥇 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **268** | #2 |
 | 🥈 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **32** | #3 |
 | 🥉 | [paulpascal](https://github.com/paulpascal) <sub>&#64;paulpascal</sub> | **9** | #74 |
-| 4 | [Tech Pastor](https://github.com/Docteur-Parfait) <sub>&#64;Docteur-Parfait</sub> | **7** | #6 |
+| 4 | [Tech Pastor](https://github.com/Docteur-Parfait) <sub>&#64;Docteur-Parfait</sub> | **7** | #7 |
 | 5 | [Armel Bogue](https://github.com/ABP01) <sub>&#64;ABP01</sub> | **3** | #48 |
 | 6 | [Ghislin](https://github.com/ica1010) <sub>&#64;ica1010</sub> | **3** | #102 |
 | 7 | [Juniorleriche27](https://github.com/Juniorleriche27) <sub>&#64;Juniorleriche27</sub> | **1** | #4 |

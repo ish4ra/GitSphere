@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/alistairholmes"><img src="https://avatars.githubusercontent.com/u/22801227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alistairholmes"><b>Alistair Holmes</b></a><br><sub>&#64;alistairholmes</sub></td>
 <td align="right"><b>183</b></td>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><sub>Bulawayo, Zimbabwe</sub></td>
 </tr>
 <tr>
@@ -563,31 +563,31 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/mikeyny"><img src="https://avatars.githubusercontent.com/u/18025235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeyny"><b>Michael Nyamande</b></a><br><sub>&#64;mikeyny</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">66</td>
-<td><sub>Harare,Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/lordskyzw"><img src="https://avatars.githubusercontent.com/u/68661064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordskyzw"><b>Tarmica</b></a><br><sub>&#64;lordskyzw</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">58</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/englishextra"><img src="https://avatars.githubusercontent.com/u/537127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/englishextra"><b>englishextra</b></a><br><sub>&#64;englishextra</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td><sub>Harare</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/eisax"><img src="https://avatars.githubusercontent.com/u/122221192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eisax"><b>Josphat Ndhlovu</b></a><br><sub>&#64;eisax</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">194</td>
 <td><sub>Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/mikeyny"><img src="https://avatars.githubusercontent.com/u/18025235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeyny"><b>Michael Nyamande</b></a><br><sub>&#64;mikeyny</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">66</td>
+<td><sub>Harare,Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>

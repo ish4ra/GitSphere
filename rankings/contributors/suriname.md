@@ -305,6 +305,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/rowellfortune"><img src="https://avatars.githubusercontent.com/u/14199186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rowellfortune"><b>rowellfortune</b></a><br><sub>&#64;rowellfortune · 4 followers</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">27</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/themike900"><img src="https://avatars.githubusercontent.com/u/124839176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themike900"><b>Michael</b></a><br><sub>&#64;themike900 · 0 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">30</td>
@@ -313,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/BeefyDrewy"><img src="https://avatars.githubusercontent.com/u/113204351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeefyDrewy"><b>Andrew Atmonadi</b></a><br><sub>&#64;BeefyDrewy · 3 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">28</td>
@@ -322,19 +331,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Karel95"><img src="https://avatars.githubusercontent.com/u/162202243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Karel95"><b>Karel Hernández</b></a><br><sub>&#64;Karel95 · 34 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">26</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/rowellfortune"><img src="https://avatars.githubusercontent.com/u/14199186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rowellfortune"><b>rowellfortune</b></a><br><sub>&#64;rowellfortune · 4 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 21</sub> | <a href="./developers/eritrea.md">👥<br><sub>Developers</sub><br><sub>🟡 27</sub></a> | <a href="./contributors/eritrea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 6</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 22</sub> | <a href="./developers/eritrea.md">👥<br><sub>Developers</sub><br><sub>🟡 27</sub></a> | <a href="./contributors/eritrea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 6</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ER.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>22</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ER.json">JSON</a>
 
 </div>
 
@@ -73,97 +73,104 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><img src="https://github.com/elpewpew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elpewpew/PewTify"><b>elpewpew/PewTify</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/EStudioApps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EStudioApps/Ripebanana"><b>EStudioApps/Ripebanana</b></a><br><sub>This is a VB.net based windows desktop software made with pretty much plain VB.net language and forms. It was made for…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><img src="https://github.com/kudustekle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kudustekle/chatbot-complaint-tracker"><b>kudustekle/chatbot-complaint-tracker</b></a><br><sub>This is an AI-powered Customer Support Chatbot built using Flask, GPT-2, and SQL Server. It allows users to query compl…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/LowkeyEditing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LowkeyEditing/.github"><b>LowkeyEditing/.github</b></a><br><sub>The team responsible for Lowkey™ editing software</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/maryosu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maryosu/skinhub"><b>maryosu/skinhub</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/Pan-African-bitcoin-Academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pan-African-bitcoin-Academy/pan-africa-bitcoin-academy"><b>Pan-African-bitcoin-Academy/pan-africa-bitcoin-academy</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/rami-star.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rami-star/gdp-dashboard"><b>rami-star/gdp-dashboard</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/robelzemicheal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robelzemicheal/foramting-disk-using-cmd"><b>robelzemicheal/foramting-disk-using-cmd</b></a><br><sub>formatting using cmd and changing disk file name.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/SamoneII.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamoneII/githubsample.io"><b>SamoneII/githubsample.io</b></a><br><sub>A test website in gihub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/temesghen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/temesghen/propitious-octo-turtle"><b>temesghen/propitious-octo-turtle</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/tesitsolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tesitsolutions/android-traffic-rules-for-Eritrea"><b>tesitsolutions/android-traffic-rules-for-Eritrea</b></a><br><sub>Android Mobile app for Eritrea traffic rules. It has all the international standard Traffic rules as a question and ans…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/teszen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teszen/teszen"><b>teszen/teszen</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/thespacelink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thespacelink/notes"><b>thespacelink/notes</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/Utikeles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Utikeles/MiscMinecraft"><b>Utikeles/MiscMinecraft</b></a><br><sub>Random things for minecraft such as my texture packs / schematics / image2map source images</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/zeroprinmrzadrot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeroprinmrzadrot/zeroprinmrzadrot"><b>zeroprinmrzadrot/zeroprinmrzadrot</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -175,7 +182,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>6 languages</b> — led by No language detected (15 repositories)</summary>
+<summary><b>7 languages</b> — led by No language detected (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -184,7 +191,8 @@
 | CSS | 1 | ▌ | 4 | #1 <a href="https://github.com/ituknown/GitBook">ituknown/GitBook</a> |
 | Jupyter Notebook | 1 | ▌ | 2 | #2 <a href="https://github.com/negusebf/Machine-Learning---The-Best-Classifier">negusebf/Machine-Learning---The-Best-Cl…</a> |
 | Java | 1 | ▌ | 1 | #3 <a href="https://github.com/aigemito/WAP-FinalProject">aigemito/WAP-FinalProject</a> |
-| TypeScript | 1 | ▌ | 0 | #12 <a href="https://github.com/Pan-African-bitcoin-Academy/pan-africa-bitcoin-academy">Pan-African-bitcoin-Academy/pan-africa-…</a> |
+| HTML | 1 | ▌ | 0 | #8 <a href="https://github.com/elpewpew/PewTify">elpewpew/PewTify</a> |
+| TypeScript | 1 | ▌ | 0 | #13 <a href="https://github.com/Pan-African-bitcoin-Academy/pan-africa-bitcoin-academy">Pan-African-bitcoin-Academy/pan-africa-…</a> |
 
 </details>
 
@@ -193,9 +201,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 21 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 22 attributed candidates are tracked.
 - 24 multi-repository owners are queued for expansion.
-- **Location discovery:** term 27 of 34 in round 1.
+- **Location discovery:** term 30 of 34 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

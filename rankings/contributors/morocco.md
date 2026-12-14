@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/aminelebrini"><img src="https://avatars.githubusercontent.com/u/113290995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aminelebrini"><b>AMINE LEBRINI</b></a><br><sub>&#64;aminelebrini · 372 followers</sub></td>
+<td><a href="https://github.com/aminelebrini"><img src="https://avatars.githubusercontent.com/u/113290995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aminelebrini"><b>AMINE LEBRINI</b></a><br><sub>&#64;aminelebrini · 373 followers</sub></td>
 <td align="right"><b>1,855</b></td>
 <td align="right">1,595</td>
 <td align="right">79</td>
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/Ayoub-glitsh"><img src="https://avatars.githubusercontent.com/u/187273527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoub-glitsh"><b>Ayoub Aguezar</b></a><br><sub>&#64;Ayoub-glitsh · 368 followers</sub></td>
+<td><a href="https://github.com/Ayoub-glitsh"><img src="https://avatars.githubusercontent.com/u/187273527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoub-glitsh"><b>Ayoub Aguezar</b></a><br><sub>&#64;Ayoub-glitsh · 371 followers</sub></td>
 <td align="right"><b>1,550</b></td>
 <td align="right">1,454</td>
 <td align="right">22</td>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/kardasch404"><img src="https://avatars.githubusercontent.com/u/89345718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kardasch404"><b>Kardache Zakaria</b></a><br><sub>&#64;kardasch404 · 348 followers</sub></td>
+<td><a href="https://github.com/kardasch404"><img src="https://avatars.githubusercontent.com/u/89345718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kardasch404"><b>Kardache Zakaria</b></a><br><sub>&#64;kardasch404 · 346 followers</sub></td>
 <td align="right"><b>1,054</b></td>
 <td align="right">814</td>
 <td align="right">230</td>
@@ -278,9 +278,9 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/harunnoir"><img src="https://avatars.githubusercontent.com/u/152083466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harunnoir"><b>𝗛𝗔𝗥𝗨𝗡 Noir</b></a><br><sub>&#64;harunnoir · 171 followers</sub></td>
+<td><a href="https://github.com/harunnoir"><img src="https://avatars.githubusercontent.com/u/152083466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harunnoir"><b>𝗛𝗔𝗥𝗨𝗡 Noir</b></a><br><sub>&#64;harunnoir · 170 followers</sub></td>
 <td align="right"><b>457</b></td>
-<td align="right">408</td>
+<td align="right">407</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/mdbentaleb"><img src="https://avatars.githubusercontent.com/u/132714803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdbentaleb"><b>Mohamed Bentaleb</b></a><br><sub>&#64;mdbentaleb · 370 followers</sub></td>
+<td><a href="https://github.com/mdbentaleb"><img src="https://avatars.githubusercontent.com/u/132714803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdbentaleb"><b>Mohamed Bentaleb</b></a><br><sub>&#64;mdbentaleb · 374 followers</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">381</td>
 <td align="right">4</td>
@@ -881,7 +881,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/Joknaa"><img src="https://avatars.githubusercontent.com/u/54961980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joknaa"><b>Mohammad Laadidaoui</b></a><br><sub>&#64;Joknaa · 255 followers</sub></td>
+<td><a href="https://github.com/Joknaa"><img src="https://avatars.githubusercontent.com/u/54961980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joknaa"><b>Mohammad Laadidaoui</b></a><br><sub>&#64;Joknaa · 254 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">19</td>
 <td align="right">0</td>
@@ -1037,7 +1037,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 1,243 discovered developers (1,079 awaiting measurement).
+- **Measured:** 164 of 1,244 discovered developers (1,080 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 173 in round 1.

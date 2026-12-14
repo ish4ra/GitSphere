@@ -296,21 +296,21 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/gideonzozingao"><img src="https://avatars.githubusercontent.com/u/126525621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gideonzozingao"><b>Gideon Zozingao</b></a><br><sub>&#64;gideonzozingao · 3 followers</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">43</td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/Alfredveve"><img src="https://avatars.githubusercontent.com/u/128948530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfredveve"><b>BEAVOGUI</b></a><br><sub>&#64;Alfredveve · 2 followers</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">74</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/gideonzozingao"><img src="https://avatars.githubusercontent.com/u/126525621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gideonzozingao"><b>Gideon Zozingao</b></a><br><sub>&#64;gideonzozingao · 3 followers</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">41</td>
-<td align="right">14</td>
-<td align="right">0</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -960,8 +960,8 @@
 | 5 | [Pathé PK Diallo](https://github.com/ftd6435) <sub>&#64;ftd6435</sub> | **18** | #9 |
 | 6 | [Youssouf](https://github.com/DialloYoussef) <sub>&#64;DialloYoussef</sub> | **16** | #10 |
 | 7 | [Harouna Diallo](https://github.com/hadpro24) <sub>&#64;hadpro24</sub> | **16** | #29 |
-| 8 | [Amadou Kourahoye](https://github.com/Kourahoye) <sub>&#64;Kourahoye</sub> | **14** | #26 |
-| 9 | [Gideon Zozingao](https://github.com/gideonzozingao) <sub>&#64;gideonzozingao</sub> | **14** | #32 |
+| 8 | [Gideon Zozingao](https://github.com/gideonzozingao) <sub>&#64;gideonzozingao</sub> | **15** | #31 |
+| 9 | [Amadou Kourahoye](https://github.com/Kourahoye) <sub>&#64;Kourahoye</sub> | **14** | #26 |
 | 10 | [Jeanos Ouamouno](https://github.com/Jeanos2004) <sub>&#64;Jeanos2004</sub> | **11** | #12 |
 
 </details>
@@ -984,7 +984,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **126** | #1 |
-| 🥈 | [Gideon Zozingao](https://github.com/gideonzozingao) <sub>&#64;gideonzozingao</sub> | **8** | #32 |
+| 🥈 | [Gideon Zozingao](https://github.com/gideonzozingao) <sub>&#64;gideonzozingao</sub> | **8** | #31 |
 | 🥉 | [Mamoudou Diallo](https://github.com/moudjames23) <sub>&#64;moudjames23</sub> | **8** | #45 |
 | 4 | [Sita Bérété](https://github.com/sitatec) <sub>&#64;sitatec</sub> | **6** | #4 |
 | 5 | [Guy Olivier Millimouno](https://github.com/GYOM15) <sub>&#64;GYOM15</sub> | **3** | #3 |

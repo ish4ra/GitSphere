@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Pericena"><img src="https://avatars.githubusercontent.com/u/24308878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pericena"><b>Luishiño</b></a><br><sub>&#64;Pericena</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">91</td>
 <td><sub>Bolivia, Santa Cruz</sub></td>
 </tr>
@@ -242,8 +242,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/QuantumCode2000"><img src="https://avatars.githubusercontent.com/u/64666591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QuantumCode2000"><b>Jorge Luis Tancara Nina</b></a><br><sub>&#64;QuantumCode2000</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">119</td>
+<td align="right"><b>81</b></td>
+<td align="right">120</td>
 <td><sub>Bolivia - La Paz</sub></td>
 </tr>
 <tr>

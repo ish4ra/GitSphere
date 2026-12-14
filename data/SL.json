@@ -5,7 +5,7 @@
 "country": {"code":"SL","name":"Sierra Leone","slug":"sierra-leone"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":69,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":149,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":69,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTM4ODUxNg==","name":"homepage","nameWithOwner":"gokoururi/homepage","url":"https://github.com/gokoururi/homepage","description":"Cute girls doing cute things (on my homepage)","stars":132,"forks":45,"primaryLanguage":"CSS","license":{"spdxId":"NOASSERTION"},"createdAt":"2014-05-02T21:02:28Z","pushedAt":"2015-01-10T16:17:19Z","archived":false,"owner":{"login":"gokoururi","name":"Gokou Ruri","type":"User","url":"https://github.com/gokoururi","location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNDA2NDc3","name":"Soundcard-RFID","nameWithOwner":"aempirei/Soundcard-RFID","url":"https://github.com/aempirei/Soundcard-RFID","description":"Soundcard RFID decoder for 125KHZ HID cards.","stars":27,"forks":11,"primaryLanguage":"C","license":null,"createdAt":"2012-02-10T11:02:29Z","pushedAt":"2016-04-02T09:23:11Z","archived":false,"owner":{"login":"aempirei","name":"Christopher Abad","type":"User","url":"https://github.com/aempirei","location":"Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOIcwEbA","name":"Dev-Ahmad001","nameWithOwner":"Dev-Ahmad001/Dev-Ahmad001","url":"https://github.com/Dev-Ahmad001/Dev-Ahmad001","description":"Config files for my GitHub profile.","stars":1,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2022-11-16T22:33:29Z","pushedAt":"2024-10-14T15:11:48Z","archived":false,"owner":{"login":"Dev-Ahmad001","name":"Mohamed Ahmad Conteh","type":"User","url":"https://github.com/Dev-Ahmad001","location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOTdpk2A","name":"EcoTrace-Intelligent-Electronic-Waste-Recovery-and-Circular-Economy-Management-System","nameWithOwner":"EcoTraces/EcoTrace-Intelligent-Electronic-Waste-Recovery-and-Circular-Economy-Management-System","url":"https://github.com/EcoTraces/EcoTrace-Intelligent-Electronic-Waste-Recovery-and-Circular-Economy-Management-System","description":null,"stars":1,"forks":0,"primaryLanguage":"TeX","license":null,"createdAt":"2026-07-20T02:49:58Z","pushedAt":"2026-08-12T19:39:14Z","archived":false,"owner":{"login":"EcoTraces","name":"Davidson David","type":"User","url":"https://github.com/EcoTraces","location":"Freetown Sierra Leone 🇸🇱","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "97f903aafc5febb8",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "66d660f1ad7e75b3",
+"updatedAt": "2026-12-14T00:27:15.221Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-14T00:27:15.221Z"
 }

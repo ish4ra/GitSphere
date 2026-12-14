@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;230k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;232k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TN.json">JSON</a>
 
 </div>
 
@@ -62,6 +62,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anis-marrouchi"><b>Anis Marrouchi</b></a><br><sub>&#64;anis-marrouchi · 142 followers</sub></td>
+<td align="right"><b>6,850</b></td>
+<td align="right">3,159</td>
+<td align="right">2,429</td>
+<td align="right">254</td>
+<td align="right">966</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/FindMalek"><img src="https://avatars.githubusercontent.com/u/74460583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FindMalek"><b>Malek Gara-Hellal</b></a><br><sub>&#64;FindMalek · 99 followers</sub></td>
 <td align="right"><b>6,181</b></td>
 <td align="right">1,945</td>
@@ -70,19 +79,10 @@
 <td align="right">2,287</td>
 </tr>
 <tr>
-<td align="right">6</td>
-<td><a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anis-marrouchi"><b>Anis Marrouchi</b></a><br><sub>&#64;anis-marrouchi · 142 followers</sub></td>
-<td align="right"><b>5,082</b></td>
-<td align="right">2,526</td>
-<td align="right">1,776</td>
-<td align="right">49</td>
-<td align="right">692</td>
-</tr>
-<tr>
 <td align="right">7</td>
-<td><a href="https://github.com/anas1412"><img src="https://avatars.githubusercontent.com/u/29773651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anas1412"><b>Anas B.</b></a><br><sub>&#64;anas1412 · 249 followers</sub></td>
-<td align="right"><b>3,618</b></td>
-<td align="right">3,562</td>
+<td><a href="https://github.com/anas1412"><img src="https://avatars.githubusercontent.com/u/29773651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anas1412"><b>Anas B.</b></a><br><sub>&#64;anas1412 · 252 followers</sub></td>
+<td align="right"><b>3,776</b></td>
+<td align="right">3,720</td>
 <td align="right">7</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Goodnight77"><img src="https://avatars.githubusercontent.com/u/117648012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goodnight77"><b>Mohamed Arbi</b></a><br><sub>&#64;Goodnight77 · 110 followers</sub></td>
+<td><a href="https://github.com/Goodnight77"><img src="https://avatars.githubusercontent.com/u/117648012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goodnight77"><b>Mohamed Arbi</b></a><br><sub>&#64;Goodnight77 · 109 followers</sub></td>
 <td align="right"><b>903</b></td>
 <td align="right">512</td>
 <td align="right">229</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl · 3,206 followers</sub></td>
+<td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl · 3,208 followers</sub></td>
 <td align="right"><b>335</b></td>
 <td align="right">291</td>
 <td align="right">42</td>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Ademking"><img src="https://avatars.githubusercontent.com/u/12462188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ademking"><b>Adem Kouki</b></a><br><sub>&#64;Ademking · 432 followers</sub></td>
+<td><a href="https://github.com/Ademking"><img src="https://avatars.githubusercontent.com/u/12462188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ademking"><b>Adem Kouki</b></a><br><sub>&#64;Ademking · 431 followers</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">182</td>
 <td align="right">11</td>
@@ -836,7 +836,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/medaminefh"><img src="https://avatars.githubusercontent.com/u/37845480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medaminefh"><b>Mohamed Amine Fh</b></a><br><sub>&#64;medaminefh · 153 followers</sub></td>
+<td><a href="https://github.com/medaminefh"><img src="https://avatars.githubusercontent.com/u/37845480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medaminefh"><b>Mohamed Amine Fh</b></a><br><sub>&#64;medaminefh · 152 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">25</td>
 <td align="right">0</td>
@@ -968,8 +968,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Anis Marrouchi](https://github.com/anis-marrouchi) <sub>&#64;anis-marrouchi</sub> | **1,776** | #6 |
-| 🥈 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **1,657** | #5 |
+| 🥇 | [Anis Marrouchi](https://github.com/anis-marrouchi) <sub>&#64;anis-marrouchi</sub> | **2,429** | #5 |
+| 🥈 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **1,657** | #6 |
 | 🥉 | [Nour-Yahyaoui](https://github.com/Nour-yahyaoui) <sub>&#64;Nour-yahyaoui</sub> | **254** | #2 |
 | 4 | [Mohamed Rejeb](https://github.com/MohamedRejeb) <sub>&#64;MohamedRejeb</sub> | **240** | #11 |
 | 5 | [Mohamed Arbi](https://github.com/Goodnight77) <sub>&#64;Goodnight77</sub> | **229** | #16 |
@@ -986,9 +986,9 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **263** | #5 |
-| 🥈 | [Nour-Yahyaoui](https://github.com/Nour-yahyaoui) <sub>&#64;Nour-yahyaoui</sub> | **69** | #2 |
-| 🥉 | [Anis Marrouchi](https://github.com/anis-marrouchi) <sub>&#64;anis-marrouchi</sub> | **49** | #6 |
+| 🥇 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **263** | #6 |
+| 🥈 | [Anis Marrouchi](https://github.com/anis-marrouchi) <sub>&#64;anis-marrouchi</sub> | **254** | #5 |
+| 🥉 | [Nour-Yahyaoui](https://github.com/Nour-yahyaoui) <sub>&#64;Nour-yahyaoui</sub> | **69** | #2 |
 | 4 | [Mohammed Aziz Hammemi](https://github.com/AzyzHm) <sub>&#64;AzyzHm</sub> | **21** | #9 |
 | 5 | [Mohamed Rejeb](https://github.com/MohamedRejeb) <sub>&#64;MohamedRejeb</sub> | **18** | #11 |
 | 6 | [chaher dridi](https://github.com/chahe-dridi) <sub>&#64;chahe-dridi</sub> | **18** | #18 |
@@ -1004,9 +1004,9 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **2,287** | #5 |
+| 🥇 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **2,287** | #6 |
 | 🥈 | [Nour-Yahyaoui](https://github.com/Nour-yahyaoui) <sub>&#64;Nour-yahyaoui</sub> | **1,696** | #2 |
-| 🥉 | [Anis Marrouchi](https://github.com/anis-marrouchi) <sub>&#64;anis-marrouchi</sub> | **692** | #6 |
+| 🥉 | [Anis Marrouchi](https://github.com/anis-marrouchi) <sub>&#64;anis-marrouchi</sub> | **966** | #5 |
 | 4 | [Mohammed Aziz Hammemi](https://github.com/AzyzHm) <sub>&#64;AzyzHm</sub> | **165** | #9 |
 | 5 | [Omar Bounawara](https://github.com/omarbounawarapy) <sub>&#64;omarbounawarapy</sub> | **145** | #8 |
 | 6 | [chaher dridi](https://github.com/chahe-dridi) <sub>&#64;chahe-dridi</sub> | **145** | #18 |

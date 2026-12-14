@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/sealsoro"><img src="https://avatars.githubusercontent.com/u/190374577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sealsoro"><b>kino / soro , FROGGYDUDE&#39;S NUMBER #1 GLAZER</b></a><br><sub>&#64;sealsoro</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>434</b></td>
 <td align="right">9</td>
 <td><sub>DW, FSKN, MCYT, or with oomfs °0°</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/demonbell3"><img src="https://avatars.githubusercontent.com/u/243238607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demonbell3"><b>🪓 . 𝓒𝓱𝓪𝓻𝓵𝓸𝓽𝓽𝓮 ⸝⸝ &gt;ᴗ&lt;</b></a><br><sub>&#64;demonbell3</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">3</td>
 <td><sub>Hellaverse, Forsaken/DW, CRK or Fnaf ! &#124; 🌈</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Sapsfi"><img src="https://avatars.githubusercontent.com/u/159664792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sapsfi"><b>Sapsfi</b></a><br><sub>&#64;Sapsfi</sub></td>
-<td align="right"><b>352</b></td>
+<td align="right"><b>353</b></td>
 <td align="right">3</td>
 <td><sub>Spanish + Eng ノ mcyt/ DW / jjk /roblox ⠀ ⠀⠀⠀ ⠀⠀…</sub></td>
 </tr>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/attaryz"><img src="https://avatars.githubusercontent.com/u/37246509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/attaryz"><b>Abdullah Ali</b></a><br><sub>&#64;attaryz</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">90</td>
-<td><sub>Khartoum, Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/Amar-Dev1"><img src="https://avatars.githubusercontent.com/u/172403664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amar-Dev1"><b>Amar</b></a><br><sub>&#64;Amar-Dev1</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">47</td>
 <td><sub>Sudan, Khartoum</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/attaryz"><img src="https://avatars.githubusercontent.com/u/37246509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/attaryz"><b>Abdullah Ali</b></a><br><sub>&#64;attaryz</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">90</td>
+<td><sub>Khartoum, Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/asimsharf"><img src="https://avatars.githubusercontent.com/u/19869586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asimsharf"><b>Asim Abdelgadir</b></a><br><sub>&#64;asimsharf</sub></td>
 <td align="right"><b>42</b></td>
-<td align="right">132</td>
+<td align="right">131</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>

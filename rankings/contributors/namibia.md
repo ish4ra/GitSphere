@@ -206,15 +206,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/sein-pr"><img src="https://avatars.githubusercontent.com/u/73616003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sein-pr"><b>Sein Muwana</b></a><br><sub>&#64;sein-pr · 1 followers</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">142</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/Eckhardt-D"><img src="https://avatars.githubusercontent.com/u/37825447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eckhardt-D"><b>Eckhardt Scheffer</b></a><br><sub>&#64;Eckhardt-D · 107 followers</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">148</td>
@@ -223,7 +214,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/frans-nekongo"><img src="https://avatars.githubusercontent.com/u/83214738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frans-nekongo"><b>frans nekongo</b></a><br><sub>&#64;frans-nekongo · 7 followers</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">148</td>
@@ -232,7 +223,25 @@
 <td align="right">1</td>
 </tr>
 <tr>
+<td align="right">23</td>
+<td><a href="https://github.com/mtjikuzu"><img src="https://avatars.githubusercontent.com/u/1013140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtjikuzu"><b>Mbaunguraije Tjikuzu</b></a><br><sub>&#64;mtjikuzu · 9 followers</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">104</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">33</td>
+</tr>
+<tr>
 <td align="right">24</td>
+<td><a href="https://github.com/sein-pr"><img src="https://avatars.githubusercontent.com/u/73616003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sein-pr"><b>Sein Muwana</b></a><br><sub>&#64;sein-pr · 1 followers</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">132</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/alisonKYoung"><img src="https://avatars.githubusercontent.com/u/75290000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alisonKYoung"><b>alisonKYoung</b></a><br><sub>&#64;alisonKYoung · 2 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">110</td>
@@ -241,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/kimnanuseb"><img src="https://avatars.githubusercontent.com/u/118797039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimnanuseb"><b>Dr Kim Giovanni Nanuseb</b></a><br><sub>&#64;kimnanuseb · 0 followers</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">127</td>
@@ -250,22 +259,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/sekhubede"><img src="https://avatars.githubusercontent.com/u/43635891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sekhubede"><b>Michael Sekhubede</b></a><br><sub>&#64;sekhubede · 84 followers</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">38</td>
 <td align="right">48</td>
 <td align="right">0</td>
 <td align="right">52</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/mtjikuzu"><img src="https://avatars.githubusercontent.com/u/1013140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtjikuzu"><b>Mbaunguraije Tjikuzu</b></a><br><sub>&#64;mtjikuzu · 9 followers</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">85</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">33</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -966,11 +966,11 @@
 | 🥉 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **104** | #3 |
 | 4 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **96** | #5 |
 | 5 | [Bonan](https://github.com/ContradNamiseb) <sub>&#64;ContradNamiseb</sub> | **66** | #10 |
-| 6 | [Michael Sekhubede](https://github.com/sekhubede) <sub>&#64;sekhubede</sub> | **48** | #26 |
+| 6 | [Michael Sekhubede](https://github.com/sekhubede) <sub>&#64;sekhubede</sub> | **48** | #27 |
 | 7 | [Moureen](https://github.com/mou-rush) <sub>&#64;mou-rush</sub> | **47** | #8 |
 | 8 | [Jason](https://github.com/yaasoniii) <sub>&#64;yaasoniii</sub> | **34** | #14 |
 | 9 | [Luke Cloete](https://github.com/LukeCloete) <sub>&#64;LukeCloete</sub> | **33** | #16 |
-| 10 | [alisonKYoung](https://github.com/alisonKYoung) <sub>&#64;alisonKYoung</sub> | **33** | #24 |
+| 10 | [alisonKYoung](https://github.com/alisonKYoung) <sub>&#64;alisonKYoung</sub> | **33** | #25 |
 
 </details>
 
@@ -987,7 +987,7 @@
 | 6 | [Jason](https://github.com/yaasoniii) <sub>&#64;yaasoniii</sub> | **2** | #14 |
 | 7 | [ELLI N SHITUNA](https://github.com/ellin72) <sub>&#64;ellin72</sub> | **2** | #34 |
 | 8 | [alvan](https://github.com/AKChumba) <sub>&#64;AKChumba</sub> | **1** | #20 |
-| 9 | [Eckhardt Scheffer](https://github.com/Eckhardt-D) <sub>&#64;Eckhardt-D</sub> | **1** | #22 |
+| 9 | [Eckhardt Scheffer](https://github.com/Eckhardt-D) <sub>&#64;Eckhardt-D</sub> | **1** | #21 |
 | 10 | [MAX](https://github.com/themaxempire23) <sub>&#64;themaxempire23</sub> | **1** | #42 |
 
 </details>
@@ -1001,9 +1001,9 @@
 | 🥈 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **254** | #5 |
 | 🥉 | [Luke Cloete](https://github.com/LukeCloete) <sub>&#64;LukeCloete</sub> | **66** | #16 |
 | 4 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **60** | #2 |
-| 5 | [Michael Sekhubede](https://github.com/sekhubede) <sub>&#64;sekhubede</sub> | **52** | #26 |
+| 5 | [Michael Sekhubede](https://github.com/sekhubede) <sub>&#64;sekhubede</sub> | **52** | #27 |
 | 6 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **43** | #3 |
-| 7 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **33** | #27 |
+| 7 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **33** | #23 |
 | 8 | [Jason-Mendes](https://github.com/Jason-Mendes) <sub>&#64;Jason-Mendes</sub> | **7** | #15 |
 | 9 | [Declan](https://github.com/DeclanRiedel) <sub>&#64;DeclanRiedel</sub> | **6** | #4 |
 | 10 | [Moureen](https://github.com/mou-rush) <sub>&#64;mou-rush</sub> | **5** | #8 |

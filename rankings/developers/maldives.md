@@ -290,16 +290,16 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/wadday"><img src="https://avatars.githubusercontent.com/u/194339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wadday"><b>Wadday hassan</b></a><br><sub>&#64;wadday</sub></td>
+<td><a href="https://github.com/yaambe"><img src="https://avatars.githubusercontent.com/u/101970278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaambe"><b>Yaambe</b></a><br><sub>&#64;yaambe</sub></td>
 <td align="right"><b>30</b></td>
-<td align="right">77</td>
+<td align="right">8</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/yaambe"><img src="https://avatars.githubusercontent.com/u/101970278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaambe"><b>Yaambe</b></a><br><sub>&#64;yaambe</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">8</td>
+<td><a href="https://github.com/wadday"><img src="https://avatars.githubusercontent.com/u/194339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wadday"><b>Wadday hassan</b></a><br><sub>&#64;wadday</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">77</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sabiou"><img src="https://avatars.githubusercontent.com/u/25927652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabiou"><b>Farouk Sabiou</b></a><br><sub>&#64;sabiou</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">63</td>
 <td><sub>Maradi</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/AjayiMike"><img src="https://avatars.githubusercontent.com/u/48073701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AjayiMike"><b>Ajayi Adekunle Michael</b></a><br><sub>&#64;AjayiMike</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">100</td>
 <td><sub>Abuja, Federal Capital Territory, Nigera</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/bkina1"><img src="https://avatars.githubusercontent.com/u/124517876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bkina1"><b>Boubacar Kina</b></a><br><sub>&#64;bkina1</sub></td>
-<td align="right"><b>27</b></td>
+<td align="right"><b>26</b></td>
 <td align="right">66</td>
 <td><sub>Niger</sub></td>
 </tr>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><a href="https://github.com/barayaa"><img src="https://avatars.githubusercontent.com/u/57943808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barayaa"><b>barayaa</b></a><br><sub>&#64;barayaa</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>

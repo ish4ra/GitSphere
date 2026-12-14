@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jamilhelal37"><img src="https://avatars.githubusercontent.com/u/239214190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamilhelal37"><b>Jamil Helal</b></a><br><sub>&#64;jamilhelal37</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>361</b></td>
 <td align="right">8</td>
 <td><sub>SYRIA - ALEPPO</sub></td>
 </tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/Abdalqader27"><img src="https://avatars.githubusercontent.com/u/46373332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdalqader27"><b>Abd Alqader Alnajjar</b></a><br><sub>&#64;Abdalqader27</sub></td>
 <td align="right"><b>60</b></td>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><sub>Dubai - Syria</sub></td>
 </tr>
 <tr>

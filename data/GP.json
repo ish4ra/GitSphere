@@ -5,7 +5,7 @@
 "country": {"code":"GP","name":"Guadeloupe","slug":"guadeloupe"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":148,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":23,"terms":25,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":148,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":25,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk3OTY3NjI2MQ==","name":"snowden-archive","nameWithOwner":"iamcryptoki/snowden-archive","url":"https://github.com/iamcryptoki/snowden-archive","description":"💥 A collection of all documents leaked by former NSA contractor and whistleblower Edward Snowden.","stars":1446,"forks":203,"primaryLanguage":null,"license":null,"createdAt":"2017-01-21T22:15:48Z","pushedAt":"2020-01-14T12:59:22Z","archived":false,"owner":{"login":"iamcryptoki","name":"Gael Gentil","type":"User","url":"https://github.com/iamcryptoki","location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMjE3MzYz","name":"twmn","nameWithOwner":"sboli/twmn","url":"https://github.com/sboli/twmn","description":"A notification system for tiling window managers","stars":533,"forks":46,"primaryLanguage":"C++","license":{"spdxId":"LGPL-3.0"},"createdAt":"2011-08-16T18:17:09Z","pushedAt":"2025-10-23T11:07:05Z","archived":false,"owner":{"login":"sboli","name":"Bolivar Stephen","type":"User","url":"https://github.com/sboli","location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyODM3MTA4ODE=","name":"mon-siteweb","nameWithOwner":"GeraldineCodes/mon-siteweb","url":"https://github.com/GeraldineCodes/mon-siteweb","description":null,"stars":0,"forks":0,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2020-07-30T08:14:43Z","pushedAt":"2020-07-30T08:18:09Z","archived":false,"owner":{"login":"GeraldineCodes","name":"Geraldine Galvani","type":"User","url":"https://github.com/GeraldineCodes","location":"Guadeloupe, FR","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDORVqGuA","name":"KARUKIA","nameWithOwner":"getkarukia/KARUKIA","url":"https://github.com/getkarukia/KARUKIA","description":"AI-assisted development methodology for highly regulated industries · Made in Guadeloupe 🇬🇵","stars":0,"forks":0,"primaryLanguage":null,"license":{"spdxId":"NOASSERTION"},"createdAt":"2026-02-21T20:16:14Z","pushedAt":"2026-04-02T22:20:13Z","archived":false,"owner":{"login":"getkarukia","name":"KARUK IA Solutions","type":"Organization","url":"https://github.com/getkarukia","location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "8c0a5b6d0e015ee5",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "13722d97639f6feb",
+"updatedAt": "2026-12-14T00:27:15.221Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-14T00:27:15.221Z"
 }

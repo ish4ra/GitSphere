@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/typeofweb"><img src="https://avatars.githubusercontent.com/u/1338731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/typeofweb"><b>Michał Miszczyszyn</b></a><br><sub>&#64;typeofweb · 424 followers</sub></td>
+<td><a href="https://github.com/typeofweb"><img src="https://avatars.githubusercontent.com/u/1338731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/typeofweb"><b>Michał Miszczyszyn</b></a><br><sub>&#64;typeofweb · 423 followers</sub></td>
 <td align="right"><b>860</b></td>
 <td align="right">837</td>
 <td align="right">4</td>
@@ -566,6 +566,15 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/adampielak"><img src="https://avatars.githubusercontent.com/u/12827483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adampielak"><b>Adam Pielak</b></a><br><sub>&#64;adampielak · 132 followers</sub></td>
+<td align="right"><b>824</b></td>
+<td align="right">714</td>
+<td align="right">10</td>
+<td align="right">2</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/asiekierka"><img src="https://avatars.githubusercontent.com/u/113514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asiekierka"><b>Adrian &quot;asie&quot; Siekierka</b></a><br><sub>&#64;asiekierka · 734 followers</sub></td>
 <td align="right"><b>800</b></td>
 <td align="right">712</td>
@@ -574,7 +583,7 @@
 <td align="right">19</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/polubis"><img src="https://avatars.githubusercontent.com/u/22937810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polubis"><b>Adrian Połubiński</b></a><br><sub>&#64;polubis · 155 followers</sub></td>
 <td align="right"><b>796</b></td>
 <td align="right">517</td>
@@ -583,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/cederom"><img src="https://avatars.githubusercontent.com/u/3051832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cederom"><b>CeDeROM</b></a><br><sub>&#64;cederom · 120 followers</sub></td>
 <td align="right"><b>759</b></td>
 <td align="right">28</td>
@@ -592,22 +601,13 @@
 <td align="right">29</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/kamilkisiela"><img src="https://avatars.githubusercontent.com/u/8167190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamilkisiela"><b>Kamil Kisiela</b></a><br><sub>&#64;kamilkisiela · 666 followers</sub></td>
 <td align="right"><b>758</b></td>
 <td align="right">290</td>
 <td align="right">284</td>
 <td align="right">173</td>
 <td align="right">6</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/adampielak"><img src="https://avatars.githubusercontent.com/u/12827483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adampielak"><b>Adam Pielak</b></a><br><sub>&#64;adampielak · 132 followers</sub></td>
-<td align="right"><b>757</b></td>
-<td align="right">651</td>
-<td align="right">7</td>
-<td align="right">1</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/hauleth"><img src="https://avatars.githubusercontent.com/u/291639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hauleth"><b>Łukasz Jan Niemier</b></a><br><sub>&#64;hauleth · 350 followers</sub></td>
+<td><a href="https://github.com/hauleth"><img src="https://avatars.githubusercontent.com/u/291639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hauleth"><b>Łukasz Jan Niemier</b></a><br><sub>&#64;hauleth · 349 followers</sub></td>
 <td align="right"><b>508</b></td>
 <td align="right">278</td>
 <td align="right">199</td>
@@ -864,11 +864,11 @@
 <tr>
 <td align="right">94</td>
 <td><a href="https://github.com/wtrocki"><img src="https://avatars.githubusercontent.com/u/981838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wtrocki"><b>Wojciech Trocki</b></a><br><sub>&#64;wtrocki · 206 followers</sub></td>
-<td align="right"><b>338</b></td>
-<td align="right">176</td>
-<td align="right">35</td>
-<td align="right">114</td>
-<td align="right">5</td>
+<td align="right"><b>325</b></td>
+<td align="right">169</td>
+<td align="right">32</td>
+<td align="right">113</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -940,7 +940,7 @@
 | 104 | [Michał Budzyński](https://github.com/michalbe) <sub>&#64;michalbe</sub> | **206** | 197 | 1 | 0 | 0 |
 | 105 | [Tomasz Cichocinski](https://github.com/baransu) <sub>&#64;baransu</sub> | **203** | 151 | 45 | 2 | 0 |
 | 106 | [Mariusz Kryński](https://github.com/mrk-its) <sub>&#64;mrk-its</sub> | **181** | 108 | 51 | 4 | 10 |
-| 107 | [Alexander Zaitsev](https://github.com/zamazan4ik) <sub>&#64;zamazan4ik</sub> | **177** | 11 | 19 | 1 | 121 |
+| 107 | [Alexander Zaitsev](https://github.com/zamazan4ik) <sub>&#64;zamazan4ik</sub> | **175** | 11 | 19 | 1 | 119 |
 | 108 | [Piotr Błażejewicz (Peter Blazejewicz)](https://github.com/peterblazejewicz) <sub>&#64;peterblazejewicz</sub> | **166** | 140 | 3 | 0 | 0 |
 | 109 | [Paweł Konior](https://github.com/pawelkonior) <sub>&#64;pawelkonior</sub> | **155** | 110 | 15 | 20 | 0 |
 | 110 | [Oksana Jarantowska](https://github.com/oxica) <sub>&#64;oxica</sub> | **144** | 142 | 0 | 0 | 0 |
@@ -951,9 +951,9 @@
 | 115 | [Kasper J. Seweryn](https://github.com/wvffle) <sub>&#64;wvffle</sub> | **129** | 83 | 2 | 17 | 24 |
 | 116 | [Radek Szymczyszyn](https://github.com/erszcz) <sub>&#64;erszcz</sub> | **128** | 80 | 25 | 2 | 4 |
 | 117 | [Michał Burdukiewicz](https://github.com/michbur) <sub>&#64;michbur</sub> | **123** | 115 | 1 | 0 | 0 |
-| 118 | [Daniel Lewan](https://github.com/TeddyDD) <sub>&#64;TeddyDD</sub> | **122** | 56 | 55 | 0 | 10 |
-| 119 | [Jakub Wąsik](https://github.com/Eghizio) <sub>&#64;Eghizio</sub> | **119** | 32 | 12 | 54 | 2 |
-| 120 | [Maciek Palmowski](https://github.com/palmiak) <sub>&#64;palmiak</sub> | **118** | 93 | 13 | 0 | 2 |
+| 118 | [Maciek Palmowski](https://github.com/palmiak) <sub>&#64;palmiak</sub> | **122** | 96 | 13 | 0 | 2 |
+| 119 | [Daniel Lewan](https://github.com/TeddyDD) <sub>&#64;TeddyDD</sub> | **122** | 56 | 55 | 0 | 10 |
+| 120 | [Jakub Wąsik](https://github.com/Eghizio) <sub>&#64;Eghizio</sub> | **119** | 32 | 12 | 54 | 2 |
 | 121 | [Oleg Kovalov](https://github.com/cristaloleg) <sub>&#64;cristaloleg</sub> | **111** | 47 | 27 | 30 | 5 |
 | 122 | [Michal Papis](https://github.com/mpapis) <sub>&#64;mpapis</sub> | **92** | 72 | 12 | 1 | 2 |
 | 123 | [Dariusz Rybicki](https://github.com/darrarski) <sub>&#64;darrarski</sub> | **91** | 68 | 15 | 0 | 3 |
@@ -1020,7 +1020,7 @@
 | 7 | [Mateusz Konieczny](https://github.com/matkoniecz) <sub>&#64;matkoniecz</sub> | **722** | #17 |
 | 8 | [Piotr Findeisen](https://github.com/findepi) <sub>&#64;findepi</sub> | **711** | #29 |
 | 9 | [Zbigniew Jędrzejewski-Szmek](https://github.com/keszybz) <sub>&#64;keszybz</sub> | **655** | #16 |
-| 10 | [CeDeROM](https://github.com/cederom) <sub>&#64;cederom</sub> | **654** | #63 |
+| 10 | [CeDeROM](https://github.com/cederom) <sub>&#64;cederom</sub> | **654** | #64 |
 
 </details>
 

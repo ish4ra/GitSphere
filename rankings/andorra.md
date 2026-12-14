@@ -430,297 +430,297 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/XaviTorello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XaviTorello/mail2googlegroup"><b>XaviTorello/mail2googlegroup</b></a><br><sub>Import email to Google Groups. Migration tool (imap and mbox)</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/bockp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bockp/Edge-Detection-project"><b>bockp/Edge-Detection-project</b></a><br><sub>Tiny Image in Javascript - Edge Detection Algorithms</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/astro-cloudinary-image"><b>ericrisco/astro-cloudinary-image</b></a><br><sub>This Astro component makes it easy to wrap the Cloudinary URL Generator library to dynamically generate and optimize im…</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">5</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/ollama-admin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ollama-admin/ollama-admin"><b>ollama-admin/ollama-admin</b></a><br><sub>Ollama Admin gives you visibility and control over what&#39;s actually happening on your GPUs: which models are loaded, how…</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/glslang.js"><b>AlexAltea/glslang.js</b></a><br><sub>Real-time GLSL to SPIR-V, powered by Glslang</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">5</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/matchilling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matchilling/gatsby-remark-emojis"><b>matchilling/gatsby-remark-emojis</b></a><br><sub>:rocket: Processes emoji in markdown and inlines &lt;img&gt; tags with the corresponding base64 representation of the image.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/cadetill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cadetill/gmlib_v2"><b>cadetill/gmlib&#95;v2</b></a><br><sub>Google Maps Library v2 is an open source library that encapsulates the Google Maps API.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">9</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/acastellana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acastellana/marble-curriculum"><b>acastellana/marble-curriculum</b></a><br><sub>Marble Skill Taxonomy as a read-only GenSwarms object (curriculum graph: topics, prerequisites, learning frontier)</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">3</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/deep-js-research"><b>ericrisco/deep-js-research</b></a><br><sub>Una alternativa open source a DeepResearch de OpenAI (200$/mes) que permite investigar cualquier tema y generar documen…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/trebormc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trebormc/ddev-ai-workspace"><b>trebormc/ddev-ai-workspace</b></a><br><sub>AI-powered Drupal development workspace: orchestrates DDEV add-ons for OpenCode, Claude Code, and Ralph</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/loixlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loixlab/google-datastore-blog-app"><b>loixlab/google-datastore-blog-app</b></a><br><sub>Google Datastore Blog Application (demo)</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/niwinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niwinz/djorm-ext-core"><b>niwinz/djorm-ext-core</b></a><br><sub>Core module of django orm extensions package. (Collection of third party plugins build in one unified package)</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/2stable.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2stable/Meow"><b>2stable/Meow</b></a> <sub>archived</sub><br><sub>A tiny app that will check your recent subscriptions on RevenueCat and will &quot;Meow&quot; when someone new has subscribed.</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/alexcastano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexcastano/fluid"><b>alexcastano/fluid</b></a><br><sub>Fluid is a library to create meaningful IDs easily in Elixir</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">3</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/libelf.js"><b>AlexAltea/libelf.js</b></a><br><sub>LibELF port for JavaScript</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/jorge07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorge07/hollywood"><b>jorge07/hollywood</b></a><br><sub>Hollywood-js is a Framework for building very modular and high scalable server side applications following CQRS (Comman…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/AdrianMastronardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrianMastronardi/bookwright"><b>AdrianMastronardi/bookwright</b></a><br><sub>A six-phase pipeline for long-form nonfiction writing, packaged as a Claude Code skill</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">2</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/lv1-reversing"><b>AlexAltea/lv1-reversing</b></a><br><sub>CellOS LV-1 Reverse Engineering</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/loixlab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loixlab/promised-hooks"><b>loixlab/promised-hooks</b></a><br><sub>Middleware utility for your Promises</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/niwinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niwinz/django-sites"><b>niwinz/django-sites</b></a><br><sub>Alternative implementation of django &quot;sites&quot; framework based on settings instead of models.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/insanerask77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insanerask77/headscale-easy"><b>insanerask77/headscale-easy</b></a><br><sub>A simple, self-hosted way to deploy and manage Headscale — with a web UI, authentication, HTTPS, DNS, ACLs, backups, an…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/madmongo1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madmongo1/boost_channels"><b>madmongo1/boost&#95;channels</b></a><br><sub>Experimental library to test feasabiltity of go-like channels built on Asio</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/niwinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niwinz/django-greenqueue"><b>niwinz/django-greenqueue</b></a><br><sub>Asynchronous task task/job queue based on distributed message passing.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/John-Lluch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/John-Lluch/Encoder"><b>John-Lluch/Encoder</b></a><br><sub>Arduino Rotary Encoder library using fast timer interrupts that actually works</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/pedro-seo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedro-seo/skills-seo-claude"><b>pedro-seo/skills-seo-claude</b></a><br><sub>Skills de SEO para Claude</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/iuriaranda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iuriaranda/venus-docker"><b>iuriaranda/venus-docker</b></a><br><sub>Running Victron VenusOS packages in Docker</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">4</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/twitch-chat-toxicity"><b>ericrisco/twitch-chat-toxicity</b></a><br><sub>The Twitch Toxic Tracker is an innovative application that provides real-time monitoring and analysis of Twitch chat me…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/jorge07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorge07/billing-api"><b>jorge07/billing-api</b></a><br><sub>Billing API - Killing a fly with a cannon</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/ntypes"><b>AlexAltea/ntypes</b></a><br><sub>Emulate native integer and floating-point types in Python</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/JMariadlcs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JMariadlcs/audits"><b>JMariadlcs/audits</b></a><br><sub>Smart Contract Audits conducted by JMariadlcs - devScrooge</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/hasher"><b>AlexAltea/hasher</b></a><br><sub>Automatic detection of hashing algorithms</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/embeddinggemma2-localsearch"><b>ericrisco/embeddinggemma2-localsearch</b></a><br><sub>Search your photos, screenshots and PDFs by what&#39;s inside them — locally and offline, with EmbeddingGemma 2. Demo folde…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/nerve"><b>AlexAltea/nerve</b></a> <sub>archived</sub><br><sub>Front-end for debuggers and disassemblers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/niwinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niwinz/tornado-webtools"><b>niwinz/tornado-webtools</b></a><br><sub>Microframework for python 3 based on tornado, jinja2 and sqlalchemy.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Danziger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Danziger/starsjs"><b>Danziger/starsjs</b></a><br><sub>✨ Generate a rotating galaxy in a canvas.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/medical-gemma-3n"><b>ericrisco/medical-gemma-3n</b></a><br><sub>A comprehensive pipeline for training and deploying medical AI models for offline emergency assistance. This project fi…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">6</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/niwinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niwinz/Green-Mine"><b>niwinz/Green-Mine</b></a><br><sub>Project management web application with scrum in the mind! Build on top of Django</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
+<td><img src="https://github.com/viewstools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viewstools/use-masked-input"><b>viewstools/use-masked-input</b></a><br><sub>A React hook to mask an input using text-mask.</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">3</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/DownToWorld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DownToWorld/laravel-devops"><b>DownToWorld/laravel-devops</b></a><br><sub>Laravel Cloudflare Tunnels Based Production Docker-Compose</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/ps3autotests"><b>AlexAltea/ps3autotests</b></a><br><sub>Automated PS3 integration tests for emulators</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/gneotux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gneotux/spray-swagger-slick-seed"><b>gneotux/spray-swagger-slick-seed</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/blockmaker-academy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blockmaker-academy/repositorios-de-codigo"><b>blockmaker-academy/repositorios-de-codigo</b></a><br><sub>Este repositorio contiene un proyecto base para que los estudiantes puedan practicar con los conceptos fundamentales de…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">81</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/invoice"><b>AlexAltea/invoice</b></a><br><sub>Template to generate HTML/PDF invoices</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">7</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/pfs-fuse"><b>AlexAltea/pfs-fuse</b></a> <sub>archived</sub><br><sub>FUSE driver for the PlayStation File System</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">1</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>27 languages</b> — led by Python (20 repositories)</summary>
+<summary><b>27 languages</b> — led by Python (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 20 | ████████ | 1.7k | #12 <a href="https://github.com/niwinz/django-jinja">niwinz/django-jinja</a> |
-| JavaScript | 19 | ███████▋ | 2.6k | #4 <a href="https://github.com/ericrisco/rsc-harness">ericrisco/rsc-harness</a> |
-| TypeScript | 9 | ███▋ | 590 | #16 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
-| C++ | 6 | ██▍ | 934 | #5 <a href="https://github.com/niwinz/phantompy">niwinz/phantompy</a> |
-| Elixir | 6 | ██▍ | 430 | #27 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
-| PHP | 5 | ██ | 2.2k | #3 <a href="https://github.com/jorge07/symfony-7-es-cqrs-boilerplate">jorge07/symfony-7-es-cqrs-boilerplate</a> |
-| C | 4 | █▋ | 3.8k | #2 <a href="https://github.com/AlexAltea/orbital">AlexAltea/orbital</a> |
-| Dockerfile | 4 | █▋ | 420 | #19 <a href="https://github.com/roboticswithjulia/ros2_rust_workshop">roboticswithjulia/ros2&#95;rust&#95;workshop</a> |
-| HTML | 4 | █▋ | 178 | #32 <a href="https://github.com/AlexAltea/keystone.js">AlexAltea/keystone.js</a> |
-| No language detected | 3 | █▎ | 56 | #82 <a href="https://github.com/pedro-seo/skills-seo-claude">pedro-seo/skills-seo-claude</a> |
+| Python | 21 | ████████ | 1.7k | #12 <a href="https://github.com/niwinz/django-jinja">niwinz/django-jinja</a> |
+| JavaScript | 19 | ███████▎ | 2.6k | #4 <a href="https://github.com/ericrisco/rsc-harness">ericrisco/rsc-harness</a> |
+| TypeScript | 9 | ███▍ | 590 | #16 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
+| C++ | 6 | ██▎ | 934 | #5 <a href="https://github.com/niwinz/phantompy">niwinz/phantompy</a> |
+| Elixir | 6 | ██▎ | 430 | #27 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
+| PHP | 5 | █▉ | 2.2k | #3 <a href="https://github.com/jorge07/symfony-7-es-cqrs-boilerplate">jorge07/symfony-7-es-cqrs-boilerplate</a> |
+| C | 4 | █▌ | 3.8k | #2 <a href="https://github.com/AlexAltea/orbital">AlexAltea/orbital</a> |
+| Dockerfile | 4 | █▌ | 420 | #19 <a href="https://github.com/roboticswithjulia/ros2_rust_workshop">roboticswithjulia/ros2&#95;rust&#95;workshop</a> |
+| HTML | 4 | █▌ | 178 | #32 <a href="https://github.com/AlexAltea/keystone.js">AlexAltea/keystone.js</a> |
 | Objective-C | 2 | ▊ | 4.9k | #1 <a href="https://github.com/John-Lluch/SWRevealViewController">John-Lluch/SWRevealViewController</a> |
 | Java | 2 | ▊ | 418 | #15 <a href="https://github.com/facundomedica/fast_qr_reader_view">facundomedica/fast&#95;qr&#95;reader&#95;view</a> |
 | Ruby | 2 | ▊ | 106 | #41 <a href="https://github.com/solso/source2swagger">solso/source2swagger</a> |
+| No language detected | 2 | ▊ | 42 | #83 <a href="https://github.com/pedro-seo/skills-seo-claude">pedro-seo/skills-seo-claude</a> |
 | Go | 1 | ▍ | 553 | #8 <a href="https://github.com/jmpsec/osctrl">jmpsec/osctrl</a> |
 | CSS | 1 | ▍ | 302 | #13 <a href="https://github.com/Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot">Cinderella-Man/hands-on-elixir-and-otp-…</a> |
 | Rust | 1 | ▍ | 140 | #22 <a href="https://github.com/AlexAltea/milli-py">AlexAltea/milli-py</a> |
@@ -752,13 +752,13 @@
 | Lua | 1 | ▍ | 92 | #30 <a href="https://github.com/solso/api-aggregator">solso/api-aggregator</a> |
 | Groovy | 1 | ▍ | 65 | #42 <a href="https://github.com/ysb33r/groovy-vfs">ysb33r/groovy-vfs</a> |
 | C# | 1 | ▍ | 44 | #54 <a href="https://github.com/alpine-sec/SPECTR3">alpine-sec/SPECTR3</a> |
-| Astro | 1 | ▍ | 36 | #60 <a href="https://github.com/ericrisco/astro-cloudinary-image">ericrisco/astro-cloudinary-image</a> |
-| Pascal | 1 | ▍ | 30 | #64 <a href="https://github.com/cadetill/gmlib_v2">cadetill/gmlib&#95;v2</a> |
-| Shell | 1 | ▍ | 30 | #67 <a href="https://github.com/trebormc/ddev-ai-workspace">trebormc/ddev-ai-workspace</a> |
-| Swift | 1 | ▍ | 27 | #70 <a href="https://github.com/2stable/Meow">2stable/Meow</a> |
-| TeX | 1 | ▍ | 26 | #74 <a href="https://github.com/AdrianMastronardi/bookwright">AdrianMastronardi/bookwright</a> |
-| Jupyter Notebook | 1 | ▍ | 16 | #93 <a href="https://github.com/ericrisco/medical-gemma-3n">ericrisco/medical-gemma-3n</a> |
-| Scala | 1 | ▍ | 15 | #97 <a href="https://github.com/gneotux/spray-swagger-slick-seed">gneotux/spray-swagger-slick-seed</a> |
+| Astro | 1 | ▍ | 36 | #61 <a href="https://github.com/ericrisco/astro-cloudinary-image">ericrisco/astro-cloudinary-image</a> |
+| Pascal | 1 | ▍ | 30 | #65 <a href="https://github.com/cadetill/gmlib_v2">cadetill/gmlib&#95;v2</a> |
+| Shell | 1 | ▍ | 30 | #68 <a href="https://github.com/trebormc/ddev-ai-workspace">trebormc/ddev-ai-workspace</a> |
+| Swift | 1 | ▍ | 27 | #71 <a href="https://github.com/2stable/Meow">2stable/Meow</a> |
+| TeX | 1 | ▍ | 26 | #75 <a href="https://github.com/AdrianMastronardi/bookwright">AdrianMastronardi/bookwright</a> |
+| Jupyter Notebook | 1 | ▍ | 16 | #94 <a href="https://github.com/ericrisco/medical-gemma-3n">ericrisco/medical-gemma-3n</a> |
+| Scala | 1 | ▍ | 15 | #99 <a href="https://github.com/gneotux/spray-swagger-slick-seed">gneotux/spray-swagger-slick-seed</a> |
 
 </details>
 
@@ -768,7 +768,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 14 stars; 150 attributed candidates are tracked.
-- 139 multi-repository owners are queued for expansion.
+- 136 multi-repository owners are queued for expansion.
 - **Location discovery:** term 23 of 23 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

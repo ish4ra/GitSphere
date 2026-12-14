@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;28k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;29k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ME.json">JSON</a>
 
 </div>
 
@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/stevyhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevyhacker/LokalBot"><b>stevyhacker/LokalBot</b></a><br><sub>Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS,…</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">23</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/scrypt-async-js"><b>dchest/scrypt-async-js</b></a><br><sub>Fast &quot;async&quot; scrypt implementation in JavaScript</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/stevyhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevyhacker/LokalBot"><b>stevyhacker/LokalBot</b></a><br><sub>Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS,…</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">21</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -528,199 +528,199 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/RobertSkalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertSkalko/Age-of-Exile"><b>RobertSkalko/Age-of-Exile</b></a><br><sub>Diablo in Minecraft!</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">21</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/maffi44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maffi44/slice-4d-shooter"><b>maffi44/slice-4d-shooter</b></a><br><sub>Slice: 4D Shooter - the first multiplayer action shooter set in four-dimensional space</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/olegos76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olegos76/nimble_kbdhid_example"><b>olegos76/nimble&#95;kbdhid&#95;example</b></a><br><sub>Bluetooth Low Energy (BLE) HID keyboard and mouse example for ESP32 using Apache NimBLE stack on ESP-IDF framework.</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">14</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/vis_avs_dx"><b>Const-me/vis&#95;avs&#95;dx</b></a><br><sub>Direct3D 11 port of Advanced Visualization Studio, a music visualization plugin for Winamp.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">12</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/masksshow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/masksshow/Thinkpad-E14-15-AMD-Gen-2-FIX"><b>masksshow/Thinkpad-E14-15-AMD-Gen-2-FIX</b></a><br><sub>Fn-keys not working - Thinkpad E14-15 AMD Gen 2</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">8</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
+<td><img src="https://github.com/aparshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aparshin/leaflet-GIBS"><b>aparshin/leaflet-GIBS</b></a><br><sub>Leaflet plugin for NASA GIBS Imagery integration</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">17</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/StevanCakic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevanCakic/js-hard-parts"><b>StevanCakic/js-hard-parts</b></a><br><sub>Completed Exercises from http://csbin.io - JS hard parts (frontendmasters)</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/cblp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cblp/crdt"><b>cblp/crdt</b></a></td>
 <td align="right"><b>44</b></td>
 <td align="right">5</td>
 <td>Haskell</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/lockie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lockie/racket-sdl2"><b>lockie/racket-sdl2</b></a><br><sub>Racket language bindings to the Simple DirectMedia Layer 2 library: the full package.</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">4</td>
 <td>Racket</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/cblp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cblp/funlangs"><b>cblp/funlangs</b></a><br><sub>Functional languages index</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">3</td>
 <td>Haskell</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/kostafey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kostafey/organic-green-theme"><b>kostafey/organic-green-theme</b></a><br><sub>Bright green color theme for Emacs.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">5</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
+<td><img src="https://github.com/RobertSkalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertSkalko/Old-Mine-and-Slash"><b>RobertSkalko/Old-Mine-and-Slash</b></a><br><sub>Repo for my minecraft mod</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">30</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/pyblake2"><b>dchest/pyblake2</b></a> <sub>archived</sub><br><sub>Python extension module implementing BLAKE2 hash function</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/nacl-stream-js"><b>dchest/nacl-stream-js</b></a><br><sub>Streaming encryption based on TweetNaCl.js</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
+<td><img src="https://github.com/RobertSkalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertSkalko/Mine-And-Slash-Rework"><b>RobertSkalko/Mine-And-Slash-Rework</b></a><br><sub>Mine and Slash Minecraft Mod</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">54</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/scrypt"><b>dchest/scrypt</b></a><br><sub>Go package scrypt implements the scrypt key derivation function as defined in Colin Percival&#39;s paper &quot;Stronger Key Deri…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">89</td>
 <td><img src="https://github.com/arikon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikon/npm2debian"><b>arikon/npm2debian</b></a> <sub>archived</sub><br><sub>Utility to convert npm packages to Debian packages</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Skyggedans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Skyggedans/SonicMaster"><b>Skyggedans/SonicMaster</b></a><br><sub>Preset editor, NAM and IR importer for Sonicake Pocket Master/Smart Box</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/ak4nv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ak4nv/mkb10"><b>ak4nv/mkb10</b></a><br><sub>Международный классификатор болезней МКБ10</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">5</td>
 <td>Jinja</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/pybayesantispam"><b>dchest/pybayesantispam</b></a><br><sub>Simple Bayesian spam rating in Python that is easy to use, small, contained in a single file, and doesn&#39;t require any e…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><img src="https://github.com/olegkoval.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olegkoval/php-user_info"><b>olegkoval/php-user&#95;info</b></a><br><sub>PHP class to get information about the site visitor (IP, reverse DNS, referer, OS, etc...)</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">19</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><img src="https://github.com/kostafey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kostafey/popup-switcher"><b>kostafey/popup-switcher</b></a><br><sub>Switch to other buffers, files and functions in emacs via popup</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">8</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">95</td>
 <td><img src="https://github.com/anlar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anlar/prismriver-lyrics"><b>anlar/prismriver-lyrics</b></a><br><sub>A CLI and terminal UI for searching song lyrics across multiple sources via a plugin system.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
 <td><img src="https://github.com/yury-egorenkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yury-egorenkov/claude-code-docker"><b>yury-egorenkov/claude-code-docker</b></a><br><sub>Quickly run Claude code in a container—minimal setup required.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">4</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
+<td><img src="https://github.com/hedza06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hedza06/jpa-cursor-based-pagination"><b>hedza06/jpa-cursor-based-pagination</b></a><br><sub>Cursor Based Pagination with Spring Boot and JPA</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">6</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/EsentSerialize"><b>Const-me/EsentSerialize</b></a><br><sub>ESENT Serialization class library is built above Managed ESENT. It allows you to store your objects in the underlying e…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">5</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">99</td>
 <td><img src="https://github.com/krstopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krstopro/quantum-computing-cheat-sheet"><b>krstopro/quantum-computing-cheat-sheet</b></a><br><sub>Quantum Computing Cheat Sheet</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">2</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/LookupTables"><b>Const-me/LookupTables</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/dalrankov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalrankov/FluentChoco"><b>dalrankov/FluentChoco</b></a><br><sub>FluentValidation middleware for HotChocolate GraphQL</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">3</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/bergoom"><b>dchest/bergoom</b></a><br><sub>Open source font inspired by Bloomberg Prop</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Xandir150.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xandir150/Xplayer2"><b>Xandir150/Xplayer2</b></a></td>
-<td align="right"><b>22</b></td>
-<td align="right">5</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/SlowsieNT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SlowsieNT/Genshin-Impact"><b>SlowsieNT/Genshin-Impact</b></a> <sub>archived</sub><br><sub>A place for free to play PC users that want to save keyboard and mouse from breaking!</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">3</td>
-<td>AutoHotkey</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/AirLinkVPN1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AirLinkVPN1/AirLinkVPN"><b>AirLinkVPN1/AirLinkVPN</b></a><br><sub>Бесплатный обход глушилок (белых списков)</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">2</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,37 +728,36 @@
 ## 🧩 By language
 
 <details>
-<summary><b>27 languages</b> — led by JavaScript (17 repositories)</summary>
+<summary><b>26 languages</b> — led by JavaScript (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 17 | ████████ | 3.8k | #3 <a href="https://github.com/dchest/tweetnacl-js">dchest/tweetnacl-js</a> |
-| C++ | 11 | █████▏ | 12k | #1 <a href="https://github.com/Const-me/Whisper">Const-me/Whisper</a> |
-| Go | 11 | █████▏ | 4.1k | #2 <a href="https://github.com/dchest/captcha">dchest/captcha</a> |
-| Python | 10 | ████▊ | 2.4k | #4 <a href="https://github.com/mifth/mifthtools">mifth/mifthtools</a> |
-| Java | 7 | ███▎ | 794 | #17 <a href="https://github.com/amelentev/java-oo">amelentev/java-oo</a> |
-| TypeScript | 5 | ██▍ | 997 | #7 <a href="https://github.com/gornostay25/svelte-adapter-bun">gornostay25/svelte-adapter-bun</a> |
-| C# | 5 | ██▍ | 285 | #35 <a href="https://github.com/Const-me/Vrmac">Const-me/Vrmac</a> |
-| Shell | 4 | █▉ | 884 | #8 <a href="https://github.com/cblp/yaml-sucks">cblp/yaml-sucks</a> |
+| JavaScript | 18 | ████████ | 3.8k | #3 <a href="https://github.com/dchest/tweetnacl-js">dchest/tweetnacl-js</a> |
+| C++ | 11 | ████▉ | 12k | #1 <a href="https://github.com/Const-me/Whisper">Const-me/Whisper</a> |
+| Go | 11 | ████▉ | 4.1k | #2 <a href="https://github.com/dchest/captcha">dchest/captcha</a> |
+| Java | 11 | ████▉ | 944 | #17 <a href="https://github.com/amelentev/java-oo">amelentev/java-oo</a> |
+| Python | 10 | ████▌ | 2.4k | #4 <a href="https://github.com/mifth/mifthtools">mifth/mifthtools</a> |
+| TypeScript | 5 | ██▎ | 997 | #7 <a href="https://github.com/gornostay25/svelte-adapter-bun">gornostay25/svelte-adapter-bun</a> |
+| Shell | 4 | █▊ | 884 | #8 <a href="https://github.com/cblp/yaml-sucks">cblp/yaml-sucks</a> |
+| C# | 4 | █▊ | 262 | #35 <a href="https://github.com/Const-me/Vrmac">Const-me/Vrmac</a> |
 | PHP | 3 | █▍ | 522 | #11 <a href="https://github.com/olegkoval/magento2-regenerate_url_rewrites">olegkoval/magento2-regenerate&#95;url&#95;rewri…</a> |
 | C | 3 | █▍ | 484 | #16 <a href="https://github.com/dchest/webp-quicklook">dchest/webp-quicklook</a> |
-| Kotlin | 3 | █▍ | 291 | #21 <a href="https://github.com/mladenrakonjac/ModernAndroidApp">mladenrakonjac/ModernAndroidApp</a> |
-| HTML | 2 | █ | 252 | #19 <a href="https://github.com/vladignatyev/crx-extractor">vladignatyev/crx-extractor</a> |
-| Rust | 2 | █ | 229 | #23 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
-| No language detected | 2 | █ | 154 | #33 <a href="https://github.com/ArthurGareginyan/privacy-policy-template">ArthurGareginyan/privacy-policy-template</a> |
-| Haskell | 2 | █ | 86 | #78 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |
-| Emacs Lisp | 2 | █ | 69 | #81 <a href="https://github.com/kostafey/organic-green-theme">kostafey/organic-green-theme</a> |
+| Kotlin | 2 | ▉ | 269 | #21 <a href="https://github.com/mladenrakonjac/ModernAndroidApp">mladenrakonjac/ModernAndroidApp</a> |
+| Rust | 2 | ▉ | 229 | #23 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
+| Haskell | 2 | ▉ | 86 | #80 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |
+| Emacs Lisp | 2 | ▉ | 69 | #83 <a href="https://github.com/kostafey/organic-green-theme">kostafey/organic-green-theme</a> |
 | Clojure | 1 | ▌ | 322 | #14 <a href="https://github.com/kostafey/ejc-sql">kostafey/ejc-sql</a> |
-| Swift | 1 | ▌ | 141 | #31 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
+| HTML | 1 | ▌ | 229 | #19 <a href="https://github.com/vladignatyev/crx-extractor">vladignatyev/crx-extractor</a> |
+| Swift | 1 | ▌ | 144 | #30 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
+| No language detected | 1 | ▌ | 132 | #33 <a href="https://github.com/ArthurGareginyan/privacy-policy-template">ArthurGareginyan/privacy-policy-template</a> |
 | MQL5 | 1 | ▌ | 100 | #44 <a href="https://github.com/mikha-dev/mt5-rest">mikha-dev/mt5-rest</a> |
 | Lua | 1 | ▌ | 72 | #53 <a href="https://github.com/ivansergeev/gfxp">ivansergeev/gfxp</a> |
 | Objective-C | 1 | ▌ | 70 | #54 <a href="https://github.com/dchest/ellipticlicense">dchest/ellipticlicense</a> |
 | Rebol | 1 | ▌ | 53 | #68 <a href="https://github.com/dockimbel/cheyenne">dockimbel/cheyenne</a> |
-| Racket | 1 | ▌ | 43 | #79 <a href="https://github.com/lockie/racket-sdl2">lockie/racket-sdl2</a> |
-| Dart | 1 | ▌ | 32 | #86 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
-| Jinja | 1 | ▌ | 30 | #87 <a href="https://github.com/ak4nv/mkb10">ak4nv/mkb10</a> |
-| TeX | 1 | ▌ | 26 | #94 <a href="https://github.com/krstopro/quantum-computing-cheat-sheet">krstopro/quantum-computing-cheat-sheet</a> |
-| AutoHotkey | 1 | ▌ | 22 | #99 <a href="https://github.com/SlowsieNT/Genshin-Impact">SlowsieNT/Genshin-Impact</a> |
+| Racket | 1 | ▌ | 43 | #81 <a href="https://github.com/lockie/racket-sdl2">lockie/racket-sdl2</a> |
+| Dart | 1 | ▌ | 32 | #90 <a href="https://github.com/Skyggedans/SonicMaster">Skyggedans/SonicMaster</a> |
+| Jinja | 1 | ▌ | 30 | #91 <a href="https://github.com/ak4nv/mkb10">ak4nv/mkb10</a> |
+| TeX | 1 | ▌ | 26 | #99 <a href="https://github.com/krstopro/quantum-computing-cheat-sheet">krstopro/quantum-computing-cheat-sheet</a> |
 
 </details>
 
@@ -767,8 +766,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
-- 136 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 25 stars; 150 attributed candidates are tracked.
+- 128 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 44 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

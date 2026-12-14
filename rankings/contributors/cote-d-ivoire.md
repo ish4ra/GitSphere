@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Langageneo"><img src="https://avatars.githubusercontent.com/u/215563629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Langageneo"><b>Parfait Guiri</b></a><br><sub>&#64;Langageneo · 406 followers</sub></td>
+<td><a href="https://github.com/Langageneo"><img src="https://avatars.githubusercontent.com/u/215563629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Langageneo"><b>Parfait Guiri</b></a><br><sub>&#64;Langageneo · 398 followers</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">284</td>
 <td align="right">0</td>
@@ -539,18 +539,18 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/07Manfaily"><img src="https://avatars.githubusercontent.com/u/68975545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/07Manfaily"><b>Manfaily Roland Yao</b></a><br><sub>&#64;07Manfaily · 3 followers</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">73</td>
+<td><a href="https://github.com/WillElvire"><img src="https://avatars.githubusercontent.com/u/59749493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WillElvire"><b>Koua Wilfried elvire</b></a><br><sub>&#64;WillElvire · 11 followers</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">52</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/WillElvire"><img src="https://avatars.githubusercontent.com/u/59749493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WillElvire"><b>Koua Wilfried elvire</b></a><br><sub>&#64;WillElvire · 11 followers</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">51</td>
+<td><a href="https://github.com/07Manfaily"><img src="https://avatars.githubusercontent.com/u/68975545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/07Manfaily"><b>Manfaily Roland Yao</b></a><br><sub>&#64;07Manfaily · 3 followers</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">73</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -737,6 +737,15 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/nionsisre"><img src="https://avatars.githubusercontent.com/u/29159464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nionsisre"><b>Patrick N&#39;DRI</b></a><br><sub>&#64;nionsisre · 8 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/freddydrodev"><img src="https://avatars.githubusercontent.com/u/33545132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freddydrodev"><b>Freddy Dro</b></a><br><sub>&#64;freddydrodev · 11 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">27</td>
@@ -745,19 +754,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/rolandassale"><img src="https://avatars.githubusercontent.com/u/22590722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rolandassale"><b>Guy-roland ASSALE</b></a><br><sub>&#64;rolandassale · 3 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">17</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/nionsisre"><img src="https://avatars.githubusercontent.com/u/29159464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nionsisre"><b>Patrick N&#39;DRI</b></a><br><sub>&#64;nionsisre · 8 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

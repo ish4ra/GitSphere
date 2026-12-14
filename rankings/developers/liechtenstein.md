@@ -129,23 +129,23 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/oscardvs"><img src="https://avatars.githubusercontent.com/u/59517821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscardvs"><b>Oscar Devos</b></a><br><sub>&#64;oscardvs</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">26</td>
-<td><sub>Liechtenstein</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/fabiankeller"><img src="https://avatars.githubusercontent.com/u/9975255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabiankeller"><b>Fabian Keller</b></a><br><sub>&#64;fabiankeller</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">19</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/anonymouslyanonymous1"><img src="https://avatars.githubusercontent.com/u/99310000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonymouslyanonymous1"><b>Anonymously Anonymous</b></a><br><sub>&#64;anonymouslyanonymous1</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">11</td>
+<td><sub>Liechtenstein</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/oscardvs"><img src="https://avatars.githubusercontent.com/u/59517821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oscardvs"><b>Oscar Devos</b></a><br><sub>&#64;oscardvs</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">26</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/niklasfrick"><img src="https://avatars.githubusercontent.com/u/19509178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niklasfrick"><b>Niklas Frick</b></a><br><sub>&#64;niklasfrick</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>

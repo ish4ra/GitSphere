@@ -109,35 +109,35 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/uwenayoallain"><img src="https://avatars.githubusercontent.com/u/66881609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uwenayoallain"><b>Alain Pacifique UWENAYO</b></a><br><sub>&#64;uwenayoallain</sub></td>
-<td align="right"><b>429</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">47</td>
 <td><sub>Kigali,Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/neoscratchteam"><img src="https://avatars.githubusercontent.com/u/264497402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neoscratchteam"><b>NeoScratch</b></a><br><sub>&#64;neoscratchteam</sub></td>
-<td align="right"><b>401</b></td>
+<td align="right"><b>403</b></td>
 <td align="right">2</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Mucyo-chris"><img src="https://avatars.githubusercontent.com/u/183734587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mucyo-chris"><b>Christian MUCYO</b></a><br><sub>&#64;Mucyo-chris</sub></td>
-<td align="right"><b>387</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">20</td>
 <td><sub>KIGALI-RWANDA</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Goal651"><img src="https://avatars.githubusercontent.com/u/151470917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goal651"><b>Wilson Goal BUGIRI</b></a><br><sub>&#64;Goal651</sub></td>
-<td align="right"><b>386</b></td>
+<td align="right"><b>375</b></td>
 <td align="right">59</td>
 <td><sub>Rwanda-Kigali</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/regis-mucyo"><img src="https://avatars.githubusercontent.com/u/176018348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/regis-mucyo"><b>Regis Mucyo</b></a><br><sub>&#64;regis-mucyo</sub></td>
-<td align="right"><b>349</b></td>
+<td align="right"><b>351</b></td>
 <td align="right">32</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/ISONIC0788"><img src="https://avatars.githubusercontent.com/u/134501684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ISONIC0788"><b>ITUZE Agacyo Ebed Meleck</b></a><br><sub>&#64;ISONIC0788</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>137</b></td>
 <td align="right">78</td>
 <td><sub>Kigali Rwanda</sub></td>
 </tr>

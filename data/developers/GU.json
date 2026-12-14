@@ -5,7 +5,7 @@
 "country": {"code":"GU","name":"Guam","slug":"guam"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":183,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":25,"terms":34,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":183,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":34,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjY2OTE3OTgw","login":"cshellz","name":"Antara","url":"https://github.com/cshellz","avatarUrl":"https://avatars.githubusercontent.com/u/66917980?s=80&v=4","followers":218,"publicRepos":11,"location":"Marianas Trench, Guam","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"U_kgDOBXZoSw","login":"ReyBan82","name":"Renante B Baniaga","url":"https://github.com/ReyBan82","avatarUrl":"https://avatars.githubusercontent.com/u/91646027?s=80&v=4","followers":65,"publicRepos":147,"location":"Guam, United, States","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -191,8 +191,8 @@
   {"rank":182,"id":"U_kgDOBtZW6A","login":"WERI-GHS","name":"Guam Hydrologic Survey","url":"https://github.com/WERI-GHS","avatarUrl":"https://avatars.githubusercontent.com/u/114710248?s=80&v=4","followers":0,"publicRepos":0,"location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"},
   {"rank":183,"id":"MDQ6VXNlcjUyODUwODg=","login":"xXIOSGAMERXx","name":"Kurt Cayabyab","url":"https://github.com/xXIOSGAMERXx","avatarUrl":"https://avatars.githubusercontent.com/u/5285088?s=80&v=4","followers":0,"publicRepos":0,"location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-09"}
 ],
-"contentHash": "6cf86658bae562b7",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "afa93457c8ce3b14",
+"updatedAt": "2026-12-14T00:27:15.221Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-14T00:27:15.221Z"
 }

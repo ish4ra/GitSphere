@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 427</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 116</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 428</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 116</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;40k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;40k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MD.json">JSON</a>
 
 </div>
 
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/egor-n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egor-n/gunnner"><b>egor-n/gunnner</b></a><br><sub>A handy Dribbble client for Android.</sub></td>
+<td><img src="https://github.com/gophertuts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gophertuts/reminders-cli"><b>gophertuts/reminders-cli</b></a><br><sub>Reminders CLI app in Go</sub></td>
 <td align="right"><b>59</b></td>
-<td align="right">9</td>
-<td>Java</td>
+<td align="right">24</td>
+<td>Go</td>
 </tr>
 </tbody>
 </table>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 17 | ████████ | 2.2k | #20 <a href="https://github.com/alexeisavca/webtorrentapp">alexeisavca/webtorrentapp</a> |
-| Go | 13 | ██████▏ | 15k | #1 <a href="https://github.com/uptrace/bun">uptrace/bun</a> |
+| Go | 14 | ██████▋ | 16k | #1 <a href="https://github.com/uptrace/bun">uptrace/bun</a> |
 | Python | 10 | ████▊ | 1.5k | #32 <a href="https://github.com/andrei-zgirvaci/Arbitrage-Bot">andrei-zgirvaci/Arbitrage-Bot</a> |
 | TypeScript | 9 | ████▎ | 1.8k | #14 <a href="https://github.com/face-hh/bussin">face-hh/bussin</a> |
 | D | 7 | ███▎ | 2.5k | #13 <a href="https://github.com/CyberShadow/btdu">CyberShadow/btdu</a> |
@@ -745,7 +745,6 @@
 | Pascal | 2 | █ | 294 | #41 <a href="https://github.com/madorin/fibplus">madorin/fibplus</a> |
 | No language detected | 2 | █ | 211 | #55 <a href="https://github.com/gregurco/jobeet-tutorial">gregurco/jobeet-tutorial</a> |
 | C++ | 2 | █ | 163 | #71 <a href="https://github.com/face-hh/galaxy">face-hh/galaxy</a> |
-| Java | 2 | █ | 159 | #68 <a href="https://github.com/blainepwnz/AndroidContacts">blainepwnz/AndroidContacts</a> |
 | Vala | 2 | █ | 158 | #77 <a href="https://github.com/PlugaruT/wingpanel-indicator-sys-monitor">PlugaruT/wingpanel-indicator-sys-monitor</a> |
 | CSS | 1 | ▌ | 2.3k | #4 <a href="https://github.com/Rudolf-Barbu/Ward">Rudolf-Barbu/Ward</a> |
 | Lua | 1 | ▌ | 2.2k | #5 <a href="https://github.com/face-hh/griddycode">face-hh/griddycode</a> |
@@ -759,6 +758,7 @@
 | Kotlin | 1 | ▌ | 130 | #54 <a href="https://github.com/vgaidarji/ci-matters">vgaidarji/ci-matters</a> |
 | C | 1 | ▌ | 129 | #56 <a href="https://github.com/CyberShadow/hax11">CyberShadow/hax11</a> |
 | HTML | 1 | ▌ | 128 | #57 <a href="https://github.com/face-hh/fuck">face-hh/fuck</a> |
+| Java | 1 | ▌ | 100 | #68 <a href="https://github.com/blainepwnz/AndroidContacts">blainepwnz/AndroidContacts</a> |
 | Jupyter Notebook | 1 | ▌ | 76 | #87 <a href="https://github.com/johnsmithm/handwritten-tf-1.0">johnsmithm/handwritten-tf-1.0</a> |
 
 </details>
@@ -766,10 +766,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 59 stars; 150 attributed candidates are tracked.
-- 140 multi-repository owners are queued for expansion.
+- 135 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/abdullokhonz"><img src="https://avatars.githubusercontent.com/u/153506949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullokhonz"><b>Abdullokhon Ghaibulloev</b></a><br><sub>&#64;abdullokhonz</sub></td>
-<td align="right"><b>431</b></td>
+<td align="right"><b>423</b></td>
 <td align="right">23</td>
 <td><sub>Khujand, Tajikistan</sub></td>
 </tr>

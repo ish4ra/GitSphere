@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟡 478</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟡 621</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -62,15 +62,6 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/alexwoo79"><img src="https://avatars.githubusercontent.com/u/62610579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexwoo79"><b>Alex&#95;Woo</b></a><br><sub>&#64;alexwoo79 · 4 followers</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">304</td>
-<td align="right">0</td>
-<td align="right">2</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/aryann-7"><img src="https://avatars.githubusercontent.com/u/201594176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aryann-7"><b>Aryan Singh</b></a><br><sub>&#64;aryann-7 · 73 followers</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">264</td>
@@ -79,7 +70,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/LangfordKuo"><img src="https://avatars.githubusercontent.com/u/77762632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LangfordKuo"><b>Langford</b></a><br><sub>&#64;LangfordKuo · 4 followers</sub></td>
 <td align="right"><b>321</b></td>
 <td align="right">304</td>
@@ -88,13 +79,22 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/SRVSRR"><img src="https://avatars.githubusercontent.com/u/135499024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SRVSRR"><b>Rohan Nandan</b></a><br><sub>&#64;SRVSRR · 17 followers</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">295</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/alexwoo79"><img src="https://avatars.githubusercontent.com/u/62610579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexwoo79"><b>Alex&#95;Woo</b></a><br><sub>&#64;alexwoo79 · 4 followers</sub></td>
+<td align="right"><b>306</b></td>
+<td align="right">283</td>
+<td align="right">0</td>
+<td align="right">2</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/kunz398"><img src="https://avatars.githubusercontent.com/u/22246144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kunz398"><b>Kunal Singh</b></a><br><sub>&#64;kunz398 · 22 followers</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">112</td>
-<td align="right">50</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/rudrprasad05"><img src="https://avatars.githubusercontent.com/u/84302015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rudrprasad05"><b>Rudr Prasad</b></a><br><sub>&#64;rudrprasad05 · 23 followers</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">149</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/kunz398"><img src="https://avatars.githubusercontent.com/u/22246144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kunz398"><b>Kunal Singh</b></a><br><sub>&#64;kunz398 · 22 followers</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">94</td>
+<td align="right">40</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -962,15 +962,15 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **52** | #15 |
-| 🥈 | [Kunal Singh](https://github.com/kunz398) <sub>&#64;kunz398</sub> | **50** | #12 |
-| 🥉 | [Shiva Mani Goundar](https://github.com/SMani0547) <sub>&#64;SMani0547</sub> | **46** | #3 |
+| 🥈 | [Shiva Mani Goundar](https://github.com/SMani0547) <sub>&#64;SMani0547</sub> | **46** | #3 |
+| 🥉 | [Kunal Singh](https://github.com/kunz398) <sub>&#64;kunz398</sub> | **40** | #13 |
 | 4 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **34** | #2 |
 | 5 | [Boxser567](https://github.com/Boxser567) <sub>&#64;Boxser567</sub> | **31** | #34 |
 | 6 | [phpoh](https://github.com/phpoh) <sub>&#64;phpoh</sub> | **25** | #14 |
 | 7 | [anlostyle](https://github.com/anlostyle) <sub>&#64;anlostyle</sub> | **20** | #22 |
 | 8 | [Awei](https://github.com/Awei2020) <sub>&#64;Awei2020</sub> | **20** | #47 |
 | 9 | [Vikash Chand](https://github.com/vikichand) <sub>&#64;vikichand</sub> | **18** | #19 |
-| 10 | [Aryan Singh](https://github.com/aryann-7) <sub>&#64;aryann-7</sub> | **17** | #6 |
+| 10 | [Aryan Singh](https://github.com/aryann-7) <sub>&#64;aryann-7</sub> | **17** | #5 |
 
 </details>
 
@@ -980,7 +980,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **15** | #2 |
-| 🥈 | [Alex&#95;Woo](https://github.com/alexwoo79) <sub>&#64;alexwoo79</sub> | **2** | #5 |
+| 🥈 | [Alex&#95;Woo](https://github.com/alexwoo79) <sub>&#64;alexwoo79</sub> | **2** | #8 |
 | 🥉 | [jiangjinlei](https://github.com/jsjjl) <sub>&#64;jsjjl</sub> | **1** | #45 |
 
 </details>
@@ -995,7 +995,7 @@
 | 🥉 | [xubo](https://github.com/helloxubo) <sub>&#64;helloxubo</sub> | **14** | #36 |
 | 4 | [Cooper](https://github.com/Amdeo) <sub>&#64;Amdeo</sub> | **5** | #1 |
 | 5 | [Gin Group](https://github.com/xiamulo) <sub>&#64;xiamulo</sub> | **5** | #56 |
-| 6 | [Rudr Prasad](https://github.com/rudrprasad05) <sub>&#64;rudrprasad05</sub> | **4** | #13 |
+| 6 | [Rudr Prasad](https://github.com/rudrprasad05) <sub>&#64;rudrprasad05</sub> | **4** | #12 |
 | 7 | [phpoh](https://github.com/phpoh) <sub>&#64;phpoh</sub> | **4** | #14 |
 | 8 | [Mike Wojcik](https://github.com/panyy0) <sub>&#64;panyy0</sub> | **4** | #42 |
 | 9 | [KUKHUA](https://github.com/KUKHUA) <sub>&#64;KUKHUA</sub> | **4** | #69 |
@@ -1007,7 +1007,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 177 of 478 discovered developers (301 awaiting measurement).
+- **Measured:** 177 of 621 discovered developers (444 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 32 in round 1.

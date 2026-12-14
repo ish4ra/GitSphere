@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/kelvindecosta"><img src="https://avatars.githubusercontent.com/u/38982451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelvindecosta"><b>Kelvin DeCosta</b></a><br><sub>&#64;kelvindecosta</sub></td>
-<td align="right"><b>92</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">21</td>
 <td><sub>Bahrain</sub></td>
 </tr>

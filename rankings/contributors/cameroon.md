@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice · 354 followers</sub></td>
+<td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice · 346 followers</sub></td>
 <td align="right"><b>738</b></td>
 <td align="right">708</td>
 <td align="right">2</td>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><img src="https://avatars.githubusercontent.com/u/180976800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><b>&#64;Nkwenti &#64;Severian</b></a><br><sub>&#64;Nkwenti-Severian-Ndongtsop · 355 followers</sub></td>
+<td><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><img src="https://avatars.githubusercontent.com/u/180976800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><b>&#64;Nkwenti &#64;Severian</b></a><br><sub>&#64;Nkwenti-Severian-Ndongtsop · 353 followers</sub></td>
 <td align="right"><b>503</b></td>
 <td align="right">344</td>
 <td align="right">70</td>
@@ -440,6 +440,15 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/RMPR"><img src="https://avatars.githubusercontent.com/u/23162145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RMPR"><b>Paul Mairo</b></a><br><sub>&#64;RMPR · 122 followers</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">136</td>
+<td align="right">24</td>
+<td align="right">25</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/BryZeNtZa"><img src="https://avatars.githubusercontent.com/u/5372900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BryZeNtZa"><b>BryZe NtZa</b></a><br><sub>&#64;BryZeNtZa · 0 followers</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">157</td>
@@ -448,22 +457,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/xSavitar"><img src="https://avatars.githubusercontent.com/u/4872561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xSavitar"><b>Derick Alangi</b></a><br><sub>&#64;xSavitar · 224 followers</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">177</td>
 <td align="right">9</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/RMPR"><img src="https://avatars.githubusercontent.com/u/23162145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RMPR"><b>Paul Mairo</b></a><br><sub>&#64;RMPR · 122 followers</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">130</td>
-<td align="right">21</td>
-<td align="right">25</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -665,21 +665,21 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/Wandji69"><img src="https://avatars.githubusercontent.com/u/30343223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wandji69"><b>Collins Wandji</b></a><br><sub>&#64;Wandji69 · 118 followers</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">43</td>
-<td align="right">2</td>
-<td align="right">7</td>
-<td align="right">16</td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/solonkonora"><img src="https://avatars.githubusercontent.com/u/79814497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solonkonora"><b>Nkwada Nora Solonko</b></a><br><sub>&#64;solonkonora · 129 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">73</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/Wandji69"><img src="https://avatars.githubusercontent.com/u/30343223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wandji69"><b>Collins Wandji</b></a><br><sub>&#64;Wandji69 · 118 followers</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">43</td>
+<td align="right">2</td>
+<td align="right">7</td>
+<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -702,8 +702,8 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/kamdjouduplex"><img src="https://avatars.githubusercontent.com/u/7534464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamdjouduplex"><b>Duplex</b></a><br><sub>&#64;kamdjouduplex · 109 followers</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">71</td>
+<td align="right"><b>74</b></td>
+<td align="right">72</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

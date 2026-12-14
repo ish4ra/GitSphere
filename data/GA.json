@@ -5,7 +5,7 @@
 "country": {"code":"GA","name":"Gabon","slug":"gabon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":147,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":23,"terms":45,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":147,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":45,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOIwjWqw","name":"my_quick_stater_nodejs","nameWithOwner":"Steeven1995/my_quick_stater_nodejs","url":"https://github.com/Steeven1995/my_quick_stater_nodejs","description":"Apres plusieurs projets de développement sur NodeJs ! je vous met en open source mon Quick start Node js","stars":15,"forks":6,"primaryLanguage":"JavaScript","license":null,"createdAt":"2023-01-11T15:17:48Z","pushedAt":"2024-01-24T11:15:41Z","archived":false,"owner":{"login":"Steeven1995","name":"Gabin Moundziegou","type":"User","url":"https://github.com/Steeven1995","location":"Libreville, Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOO2QS7g","name":"TERRA-XMD","nameWithOwner":"Crazynotdev/TERRA-XMD","url":"https://github.com/Crazynotdev/TERRA-XMD","description":"MULTI DEVICE WHATSAPP BOT 💫","stars":6,"forks":19,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2025-06-04T23:20:24Z","pushedAt":"2025-06-26T17:31:56Z","archived":false,"owner":{"login":"Crazynotdev","name":"ZynXx","type":"User","url":"https://github.com/Crazynotdev","location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk2MDkwMjA1OA==","name":"mor","nameWithOwner":"atumachimela/mor","url":"https://github.com/atumachimela/mor","description":null,"stars":0,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2016-06-11T10:26:29Z","pushedAt":"2016-06-18T11:17:45Z","archived":false,"owner":{"login":"atumachimela","name":"Will","type":"User","url":"https://github.com/atumachimela","location":"Port-Gentil, Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOT3pafw","name":"AR","nameWithOwner":"auritech0/AR","url":"https://github.com/auritech0/AR","description":"réalité augmentée","stars":0,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2026-08-13T18:22:56Z","pushedAt":"2026-08-14T07:21:59Z","archived":false,"owner":{"login":"auritech0","name":"AuriTech","type":"User","url":"https://github.com/auritech0","location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "73f6b8593ceb2cf0",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "874715c1e5d62b78",
+"updatedAt": "2026-12-14T00:27:15.221Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-14T00:27:15.221Z"
 }

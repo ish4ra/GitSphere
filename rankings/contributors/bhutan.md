@@ -242,21 +242,21 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/ChetanTimsina"><img src="https://avatars.githubusercontent.com/u/148625967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChetanTimsina"><b>Chetan Timsina</b></a><br><sub>&#64;ChetanTimsina · 0 followers</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">97</td>
+<td align="right">12</td>
+<td align="right">1</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/KN-Thinley"><img src="https://avatars.githubusercontent.com/u/107961944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KN-Thinley"><b>Kinley Norbu Thinley</b></a><br><sub>&#64;KN-Thinley · 11 followers</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">110</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/ChetanTimsina"><img src="https://avatars.githubusercontent.com/u/148625967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChetanTimsina"><b>Chetan Timsina</b></a><br><sub>&#64;ChetanTimsina · 0 followers</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">90</td>
-<td align="right">8</td>
-<td align="right">1</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -278,6 +278,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/Tshewang2022"><img src="https://avatars.githubusercontent.com/u/118587238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tshewang2022"><b>Tshewang Gyaltshen</b></a><br><sub>&#64;Tshewang2022 · 3 followers</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">98</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/Tasshi"><img src="https://avatars.githubusercontent.com/u/100692735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tasshi"><b>Tashi Phuntsho</b></a><br><sub>&#64;Tasshi · 0 followers</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">80</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Art-sys-86"><img src="https://avatars.githubusercontent.com/u/209493092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Art-sys-86"><b>Art</b></a><br><sub>&#64;Art-sys-86 · 1 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">93</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/AmitPokhrel05082002"><img src="https://avatars.githubusercontent.com/u/129354623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmitPokhrel05082002"><b>Amit Sharma</b></a><br><sub>&#64;AmitPokhrel05082002 · 6 followers</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">82</td>
@@ -304,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/pemawangchuk2023"><img src="https://avatars.githubusercontent.com/u/140195033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pemawangchuk2023"><b>Pema Wangchuk</b></a><br><sub>&#64;pemawangchuk2023 · 16 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">78</td>
@@ -313,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/shidaruta"><img src="https://avatars.githubusercontent.com/u/153885974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shidaruta"><b>sidartha subba</b></a><br><sub>&#64;shidaruta · 4 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">68</td>
@@ -322,7 +331,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/b1swa25"><img src="https://avatars.githubusercontent.com/u/236040244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b1swa25"><b>Sandip Biswa</b></a><br><sub>&#64;b1swa25 · 1 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">73</td>
@@ -331,19 +340,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/tenztshering"><img src="https://avatars.githubusercontent.com/u/89956683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tenztshering"><b>Tenzin Tshering</b></a><br><sub>&#64;tenztshering · 10 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">81</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/Tshewang2022"><img src="https://avatars.githubusercontent.com/u/118587238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tshewang2022"><b>Tshewang Gyaltshen</b></a><br><sub>&#64;Tshewang2022 · 3 followers</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">76</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1001,7 +1001,7 @@
 | 🥉 | [Nyendrak Yoezer Zangmo](https://github.com/Ny3ndrak) <sub>&#64;Ny3ndrak</sub> | **23** | #15 |
 | 4 | [Karma Wangchuk Titung](https://github.com/karma96-WT) <sub>&#64;karma96-WT</sub> | **13** | #22 |
 | 5 | [SALIM PRADHAN](https://github.com/salim-bt) <sub>&#64;salim-bt</sub> | **13** | #52 |
-| 6 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **4** | #33 |
+| 6 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **4** | #34 |
 | 7 | [Joi Ito](https://github.com/Joi) <sub>&#64;Joi</sub> | **3** | #3 |
 | 8 | [Eshan Basnet](https://github.com/EshanB101) <sub>&#64;EshanB101</sub> | **3** | #89 |
 | 9 | [ThuktenSingye](https://github.com/ThuktenSingye) <sub>&#64;ThuktenSingye</sub> | **2** | #119 |
@@ -1020,8 +1020,8 @@
 | 4 | [Karma Zoepa Yoezer](https://github.com/Kzoeps) <sub>&#64;Kzoeps</sub> | **43** | #2 |
 | 5 | [Dev](https://github.com/devdgna) <sub>&#64;devdgna</sub> | **13** | #12 |
 | 6 | [Karma Wangchuk Titung](https://github.com/karma96-WT) <sub>&#64;karma96-WT</sub> | **3** | #22 |
-| 7 | [Chetan Timsina](https://github.com/ChetanTimsina) <sub>&#64;ChetanTimsina</sub> | **3** | #26 |
-| 8 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **3** | #33 |
+| 7 | [Chetan Timsina](https://github.com/ChetanTimsina) <sub>&#64;ChetanTimsina</sub> | **3** | #25 |
+| 8 | [sidartha subba](https://github.com/shidaruta) <sub>&#64;shidaruta</sub> | **3** | #34 |
 | 9 | [JigmeZ](https://github.com/JigmeZ) <sub>&#64;JigmeZ</sub> | **2** | #18 |
 | 10 | [Guru Wangchuk](https://github.com/guruwangchuk7) <sub>&#64;guruwangchuk7</sub> | **1** | #1 |
 

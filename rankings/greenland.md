@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/greenland.md">👥<br><sub>Developers</sub><br><sub>🟡 172</sub></a> | <a href="./contributors/greenland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 48</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/greenland.md">👥<br><sub>Developers</sub><br><sub>🟡 173</sub></a> | <a href="./contributors/greenland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 48</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
-- **Location discovery:** term 25 of 36 in round 1.
+- **Location discovery:** term 28 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

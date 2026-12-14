@@ -13,23 +13,23 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;102k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;99k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco · 282 followers</sub></td>
-<td align="right"><b>59,699</b></td>
-<td align="right">59,194</td>
-<td align="right">488</td>
+<td><a href="https://github.com/ericrisco"><img src="https://avatars.githubusercontent.com/u/20164590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericrisco"><b>Eric Risco de la Torre</b></a><br><sub>&#64;ericrisco · 283 followers</sub></td>
+<td align="right"><b>59,717</b></td>
+<td align="right">59,205</td>
+<td align="right">495</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
@@ -44,15 +44,6 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/acastellana"><img src="https://avatars.githubusercontent.com/u/4104509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acastellana"><b>Albert Castellana</b></a><br><sub>&#64;acastellana · 54 followers</sub></td>
-<td align="right"><b>4,234</b></td>
-<td align="right">3,955</td>
-<td align="right">227</td>
-<td align="right">3</td>
-<td align="right">9</td>
-</tr>
-<tr>
-<td align="right">4</td>
 <td><a href="https://github.com/niwinz"><img src="https://avatars.githubusercontent.com/u/843689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niwinz"><b>Andrey Antukh</b></a><br><sub>&#64;niwinz · 893 followers</sub></td>
 <td align="right"><b>3,225</b></td>
 <td align="right">2,080</td>
@@ -61,13 +52,22 @@
 <td align="right">390</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">4</td>
 <td><a href="https://github.com/znat"><img src="https://avatars.githubusercontent.com/u/3694634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/znat"><b>Nathan Zylbersztejn</b></a><br><sub>&#64;znat · 53 followers</sub></td>
 <td align="right"><b>1,284</b></td>
 <td align="right">790</td>
 <td align="right">437</td>
 <td align="right">1</td>
 <td align="right">45</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><a href="https://github.com/acastellana"><img src="https://avatars.githubusercontent.com/u/4104509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acastellana"><b>Albert Castellana</b></a><br><sub>&#64;acastellana · 54 followers</sub></td>
+<td align="right"><b>1,201</b></td>
+<td align="right">700</td>
+<td align="right">440</td>
+<td align="right">2</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -968,11 +968,11 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **563** | #4 |
-| 🥈 | [Eric Risco de la Torre](https://github.com/ericrisco) <sub>&#64;ericrisco</sub> | **488** | #1 |
-| 🥉 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **437** | #5 |
-| 4 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **261** | #6 |
-| 5 | [Albert Castellana](https://github.com/acastellana) <sub>&#64;acastellana</sub> | **227** | #3 |
+| 🥇 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **563** | #3 |
+| 🥈 | [Eric Risco de la Torre](https://github.com/ericrisco) <sub>&#64;ericrisco</sub> | **495** | #1 |
+| 🥉 | [Albert Castellana](https://github.com/acastellana) <sub>&#64;acastellana</sub> | **440** | #5 |
+| 4 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **437** | #4 |
+| 5 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **261** | #6 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **211** | #8 |
 | 7 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **185** | #11 |
 | 8 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **183** | #12 |
@@ -988,7 +988,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **367** | #8 |
 | 🥈 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **310** | #12 |
-| 🥉 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **187** | #4 |
+| 🥉 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **187** | #3 |
 | 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **117** | #20 |
 | 5 | [Mykola Marzhan](https://github.com/delgod) <sub>&#64;delgod</sub> | **37** | #43 |
 | 6 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #32 |
@@ -1004,11 +1004,11 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **390** | #4 |
+| 🥇 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **390** | #3 |
 | 🥈 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **223** | #6 |
 | 🥉 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **146** | #25 |
 | 4 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **135** | #11 |
-| 5 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **45** | #5 |
+| 5 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **45** | #4 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **40** | #8 |
 | 7 | [estemobs](https://github.com/Estemobs) <sub>&#64;Estemobs</sub> | **22** | #9 |
 | 8 | [Kopenkin Dmitrii](https://github.com/kopenkinda) <sub>&#64;kopenkinda</sub> | **15** | #16 |

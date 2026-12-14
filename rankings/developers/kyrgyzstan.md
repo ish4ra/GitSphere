@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Maksbicoin"><img src="https://avatars.githubusercontent.com/u/55776817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maksbicoin"><b>Cryptopunk13(soon1)</b></a><br><sub>&#64;Maksbicoin</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>378</b></td>
 <td align="right">16</td>
 <td><sub>Kyrgyzstan</sub></td>
 </tr>

@@ -53,30 +53,30 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/alwyn974"><img src="https://avatars.githubusercontent.com/u/47529956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alwyn974"><b>Alwyn974</b></a><br><sub>&#64;alwyn974 · 51 followers</sub></td>
+<td align="right"><b>1,573</b></td>
+<td align="right">1,496</td>
+<td align="right">76</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><a href="https://github.com/HarenaFiantso"><img src="https://avatars.githubusercontent.com/u/124450883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HarenaFiantso"><b>Fiantso Harena</b></a><br><sub>&#64;HarenaFiantso · 47 followers</sub></td>
+<td align="right"><b>1,272</b></td>
+<td align="right">1,116</td>
+<td align="right">120</td>
+<td align="right">6</td>
+<td align="right">13</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/elmarco"><img src="https://avatars.githubusercontent.com/u/9381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmarco"><b>Marc-André Lureau</b></a><br><sub>&#64;elmarco · 97 followers</sub></td>
 <td align="right"><b>1,207</b></td>
 <td align="right">1,089</td>
 <td align="right">72</td>
 <td align="right">6</td>
 <td align="right">10</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/HarenaFiantso"><img src="https://avatars.githubusercontent.com/u/124450883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HarenaFiantso"><b>Fiantso Harena</b></a><br><sub>&#64;HarenaFiantso · 47 followers</sub></td>
-<td align="right"><b>1,111</b></td>
-<td align="right">957</td>
-<td align="right">119</td>
-<td align="right">6</td>
-<td align="right">13</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/alwyn974"><img src="https://avatars.githubusercontent.com/u/47529956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alwyn974"><b>Alwyn974</b></a><br><sub>&#64;alwyn974 · 51 followers</sub></td>
-<td align="right"><b>984</b></td>
-<td align="right">950</td>
-<td align="right">33</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/em-majowska"><img src="https://avatars.githubusercontent.com/u/74716532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/em-majowska"><b>Ewa Majowska</b></a><br><sub>&#64;em-majowska · 0 followers</sub></td>
-<td align="right"><b>442</b></td>
-<td align="right">364</td>
+<td align="right"><b>440</b></td>
+<td align="right">362</td>
 <td align="right">28</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -189,8 +189,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/pjsebastien"><img src="https://avatars.githubusercontent.com/u/77431104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pjsebastien"><b>sebastien PIERREJEAN</b></a><br><sub>&#64;pjsebastien · 1 followers</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">259</td>
+<td align="right"><b>283</b></td>
+<td align="right">260</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -952,10 +952,10 @@
 | 4 | [Quentin Pradet](https://github.com/pquentin) <sub>&#64;pquentin</sub> | **188** | #9 |
 | 5 | [Lionel Bataille](https://github.com/Popwers) <sub>&#64;Popwers</sub> | **183** | #7 |
 | 6 | [Michael](https://github.com/michaelwautier) <sub>&#64;michaelwautier</sub> | **125** | #14 |
-| 7 | [Fiantso Harena](https://github.com/HarenaFiantso) <sub>&#64;HarenaFiantso</sub> | **119** | #5 |
+| 7 | [Fiantso Harena](https://github.com/HarenaFiantso) <sub>&#64;HarenaFiantso</sub> | **120** | #5 |
 | 8 | [Hoareau Cédric](https://github.com/Ingeniir) <sub>&#64;Ingeniir</sub> | **106** | #8 |
-| 9 | [Marc-André Lureau](https://github.com/elmarco) <sub>&#64;elmarco</sub> | **72** | #4 |
-| 10 | [Florens Verschelde](https://github.com/fvsch) <sub>&#64;fvsch</sub> | **52** | #31 |
+| 9 | [Alwyn974](https://github.com/alwyn974) <sub>&#64;alwyn974</sub> | **76** | #4 |
+| 10 | [Marc-André Lureau](https://github.com/elmarco) <sub>&#64;elmarco</sub> | **72** | #6 |
 
 </details>
 
@@ -973,7 +973,7 @@
 | 7 | [Aymeric Robert](https://github.com/N3ur0sis) <sub>&#64;N3ur0sis</sub> | **10** | #37 |
 | 8 | [Gaël EDMOND](https://github.com/GryphusOneSeven) <sub>&#64;GryphusOneSeven</sub> | **7** | #24 |
 | 9 | [v2f806](https://github.com/vincelhx) <sub>&#64;vincelhx</sub> | **7** | #32 |
-| 10 | [Marc-André Lureau](https://github.com/elmarco) <sub>&#64;elmarco</sub> | **6** | #4 |
+| 10 | [Fiantso Harena](https://github.com/HarenaFiantso) <sub>&#64;HarenaFiantso</sub> | **6** | #5 |
 
 </details>
 

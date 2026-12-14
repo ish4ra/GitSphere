@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 964</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 119</sub> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 965</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 119</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -63,11 +63,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/titpetric"><img src="https://avatars.githubusercontent.com/u/233360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/titpetric"><b>Tit Petric</b></a><br><sub>&#64;titpetric · 261 followers</sub></td>
-<td align="right"><b>4,981</b></td>
-<td align="right">4,583</td>
-<td align="right">233</td>
+<td align="right"><b>5,355</b></td>
+<td align="right">4,949</td>
+<td align="right">239</td>
 <td align="right">13</td>
-<td align="right">141</td>
+<td align="right">143</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -467,21 +467,21 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/tomaztk"><img src="https://avatars.githubusercontent.com/u/16327468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomaztk"><b>Tomaz Kastrun</b></a><br><sub>&#64;tomaztk · 166 followers</sub></td>
+<td align="right"><b>202</b></td>
+<td align="right">197</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/alesj"><img src="https://avatars.githubusercontent.com/u/331896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alesj"><b>Aleš Justin</b></a><br><sub>&#64;alesj · 87 followers</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">138</td>
 <td align="right">29</td>
 <td align="right">25</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/tomaztk"><img src="https://avatars.githubusercontent.com/u/16327468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomaztk"><b>Tomaz Kastrun</b></a><br><sub>&#64;tomaztk · 166 followers</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">192</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -513,11 +513,11 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/Meemaw"><img src="https://avatars.githubusercontent.com/u/8524109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meemaw"><b>Matej Šnuderl</b></a><br><sub>&#64;Meemaw · 125 followers</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">52</td>
-<td align="right">62</td>
+<td align="right"><b>153</b></td>
+<td align="right">53</td>
+<td align="right">63</td>
 <td align="right">1</td>
-<td align="right">16</td>
+<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -710,21 +710,21 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/DavidKarlas"><img src="https://avatars.githubusercontent.com/u/774791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidKarlas"><b>David Karlaš</b></a><br><sub>&#64;DavidKarlas · 109 followers</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">33</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/Aleksandar-Brodschneider"><img src="https://avatars.githubusercontent.com/u/86557366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aleksandar-Brodschneider"><b>Aleksandar Brodschneider</b></a><br><sub>&#64;Aleksandar-Brodschneider · 0 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">38</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/DavidKarlas"><img src="https://avatars.githubusercontent.com/u/774791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidKarlas"><b>David Karlaš</b></a><br><sub>&#64;DavidKarlas · 110 followers</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">32</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -970,7 +970,7 @@
 | 5 | [Milan Zivkovic](https://github.com/zmilan) <sub>&#64;zmilan</sub> | **344** | #21 |
 | 6 | [Din Mušić](https://github.com/MusicDin) <sub>&#64;MusicDin</sub> | **254** | #10 |
 | 7 | [SkBlaz](https://github.com/SkBlaz) <sub>&#64;SkBlaz</sub> | **247** | #13 |
-| 8 | [Tit Petric](https://github.com/titpetric) <sub>&#64;titpetric</sub> | **233** | #5 |
+| 8 | [Tit Petric](https://github.com/titpetric) <sub>&#64;titpetric</sub> | **239** | #5 |
 | 9 | [Peter Pisljar](https://github.com/ppisljar) <sub>&#64;ppisljar</sub> | **165** | #28 |
 | 10 | [Janez Troha](https://github.com/dz0ny) <sub>&#64;dz0ny</sub> | **155** | #8 |
 
@@ -1003,7 +1003,7 @@
 | 🥈 | [SkBlaz](https://github.com/SkBlaz) <sub>&#64;SkBlaz</sub> | **367** | #13 |
 | 🥉 | [Andrew Poženel](https://github.com/anderlli0053) <sub>&#64;anderlli0053</sub> | **156** | #34 |
 | 4 | [Jost Prevc](https://github.com/jprevc) <sub>&#64;jprevc</sub> | **151** | #17 |
-| 5 | [Tit Petric](https://github.com/titpetric) <sub>&#64;titpetric</sub> | **141** | #5 |
+| 5 | [Tit Petric](https://github.com/titpetric) <sub>&#64;titpetric</sub> | **143** | #5 |
 | 6 | [Matej Drobnič](https://github.com/matejdro) <sub>&#64;matejdro</sub> | **108** | #7 |
 | 7 | [Tadej Fius](https://github.com/tfius) <sub>&#64;tfius</sub> | **50** | #33 |
 | 8 | [Igor](https://github.com/igorpecovnik) <sub>&#64;igorpecovnik</sub> | **42** | #2 |
@@ -1016,7 +1016,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 964 discovered developers (808 awaiting measurement).
+- **Measured:** 156 of 965 discovered developers (809 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 220 in round 1.

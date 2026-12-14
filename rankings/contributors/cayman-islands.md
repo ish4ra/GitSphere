@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/dcimring"><img src="https://avatars.githubusercontent.com/u/3776891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcimring"><b>Daniel</b></a><br><sub>&#64;dcimring · 15 followers</sub></td>
-<td align="right"><b>1,140</b></td>
-<td align="right">1,099</td>
+<td align="right"><b>1,141</b></td>
+<td align="right">1,100</td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -206,15 +206,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/HamoonSoleimani"><img src="https://avatars.githubusercontent.com/u/24842101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HamoonSoleimani"><b>Hamoon Soleimani</b></a><br><sub>&#64;HamoonSoleimani · 18 followers</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">125</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/NazgulT"><img src="https://avatars.githubusercontent.com/u/29123182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NazgulT"><b>Nazgul Sagatova</b></a><br><sub>&#64;NazgulT · 4 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">104</td>
@@ -223,10 +214,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/Ch-E"><img src="https://avatars.githubusercontent.com/u/44103601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ch-E"><b>Charl Esterhuysen</b></a><br><sub>&#64;Ch-E · 1 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">87</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/HamoonSoleimani"><img src="https://avatars.githubusercontent.com/u/24842101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HamoonSoleimani"><b>Hamoon Soleimani</b></a><br><sub>&#64;HamoonSoleimani · 18 followers</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">79</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -270,9 +270,9 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/shinchann221"><img src="https://avatars.githubusercontent.com/u/54511328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shinchann221"><b>Paras Jain</b></a><br><sub>&#64;shinchann221 · 4 followers</sub></td>
-<td align="right"><b>47</b></td>
+<td align="right"><b>45</b></td>
+<td align="right">16</td>
 <td align="right">17</td>
-<td align="right">18</td>
 <td align="right">9</td>
 <td align="right">0</td>
 </tr>

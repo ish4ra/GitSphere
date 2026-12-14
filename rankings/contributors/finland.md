@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;236k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;237k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FI.json">JSON</a>
 
 </div>
 
@@ -45,15 +45,15 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/akaihola"><img src="https://avatars.githubusercontent.com/u/13725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akaihola"><b>Antti Kaihola</b></a><br><sub>&#64;akaihola · 132 followers</sub></td>
-<td align="right"><b>8,245</b></td>
-<td align="right">7,990</td>
-<td align="right">66</td>
+<td align="right"><b>8,400</b></td>
+<td align="right">8,140</td>
+<td align="right">71</td>
 <td align="right">0</td>
-<td align="right">124</td>
+<td align="right">123</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/lahma"><img src="https://avatars.githubusercontent.com/u/171892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahma"><b>Marko Lahma</b></a><br><sub>&#64;lahma · 382 followers</sub></td>
+<td><a href="https://github.com/lahma"><img src="https://avatars.githubusercontent.com/u/171892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahma"><b>Marko Lahma</b></a><br><sub>&#64;lahma · 383 followers</sub></td>
 <td align="right"><b>8,006</b></td>
 <td align="right">4,096</td>
 <td align="right">2,722</td>
@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/rollecode"><img src="https://avatars.githubusercontent.com/u/1534150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rollecode"><b>Rolle Laukkarinen</b></a><br><sub>&#64;rollecode · 350 followers</sub></td>
+<td><a href="https://github.com/rollecode"><img src="https://avatars.githubusercontent.com/u/1534150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rollecode"><b>Rolle Laukkarinen</b></a><br><sub>&#64;rollecode · 349 followers</sub></td>
 <td align="right"><b>6,495</b></td>
 <td align="right">6,198</td>
 <td align="right">185</td>
@@ -252,11 +252,11 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/mikesol"><img src="https://avatars.githubusercontent.com/u/525350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikesol"><b>Mike Solomon</b></a><br><sub>&#64;mikesol · 127 followers</sub></td>
-<td align="right"><b>2,187</b></td>
-<td align="right">1,496</td>
+<td align="right"><b>2,179</b></td>
+<td align="right">1,490</td>
 <td align="right">280</td>
 <td align="right">2</td>
-<td align="right">386</td>
+<td align="right">387</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -522,11 +522,11 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/mz2"><img src="https://avatars.githubusercontent.com/u/71363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mz2"><b>Matias Piipari</b></a><br><sub>&#64;mz2 · 132 followers</sub></td>
-<td align="right"><b>751</b></td>
-<td align="right">429</td>
-<td align="right">227</td>
+<td align="right"><b>790</b></td>
+<td align="right">455</td>
+<td align="right">238</td>
 <td align="right">17</td>
-<td align="right">41</td>
+<td align="right">42</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -836,7 +836,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/adhorn"><img src="https://avatars.githubusercontent.com/u/900174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adhorn"><b>Adrian Hornsby</b></a><br><sub>&#64;adhorn · 410 followers</sub></td>
+<td><a href="https://github.com/adhorn"><img src="https://avatars.githubusercontent.com/u/900174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adhorn"><b>Adrian Hornsby</b></a><br><sub>&#64;adhorn · 409 followers</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">177</td>
 <td align="right">108</td>
@@ -986,9 +986,9 @@
 | 150 | [Ilmari Vacklin](https://github.com/wolverian) <sub>&#64;wolverian</sub> | **40** | 18 | 12 | 0 | 9 |
 | 151 | [Esa Kian](https://github.com/esa-kian) <sub>&#64;esa-kian</sub> | **38** | 33 | 0 | 0 | 0 |
 | 152 | [Jan Ekström](https://github.com/jeeb) <sub>&#64;jeeb</sub> | **37** | 27 | 2 | 1 | 1 |
-| 153 | [Muhammad Awais](https://github.com/muhammadawaisshaikh) <sub>&#64;muhammadawaisshaikh</sub> | **29** | 17 | 5 | 1 | 0 |
-| 154 | [Jarkko](https://github.com/jarkko-hautakorpi) <sub>&#64;jarkko-hautakorpi</sub> | **29** | 4 | 3 | 0 | 4 |
-| 155 | [Mavi](https://github.com/mavi888) <sub>&#64;mavi888</sub> | **27** | 20 | 0 | 0 | 0 |
+| 153 | [Jarkko](https://github.com/jarkko-hautakorpi) <sub>&#64;jarkko-hautakorpi</sub> | **29** | 4 | 3 | 0 | 4 |
+| 154 | [Mavi](https://github.com/mavi888) <sub>&#64;mavi888</sub> | **27** | 20 | 0 | 0 | 0 |
+| 155 | [Muhammad Awais](https://github.com/muhammadawaisshaikh) <sub>&#64;muhammadawaisshaikh</sub> | **27** | 15 | 5 | 1 | 0 |
 | 156 | [Matti Pastell](https://github.com/mpastell) <sub>&#64;mpastell</sub> | **25** | 17 | 2 | 0 | 0 |
 | 157 | [Marko Klemetti](https://github.com/mrako) <sub>&#64;mrako</sub> | **24** | 22 | 0 | 0 | 0 |
 | 158 | [Matti Virkkunen](https://github.com/mvirkkunen) <sub>&#64;mvirkkunen</sub> | **21** | 14 | 4 | 0 | 0 |
@@ -1057,7 +1057,7 @@
 | 🥇 | [Brylie](https://github.com/brylie) <sub>&#64;brylie</sub> | **1,211** | #13 |
 | 🥈 | [Marko Lahma](https://github.com/lahma) <sub>&#64;lahma</sub> | **876** | #4 |
 | 🥉 | [Juan Antonio Osorio](https://github.com/JAORMX) <sub>&#64;JAORMX</sub> | **574** | #8 |
-| 4 | [Mike Solomon](https://github.com/mikesol) <sub>&#64;mikesol</sub> | **386** | #26 |
+| 4 | [Mike Solomon](https://github.com/mikesol) <sub>&#64;mikesol</sub> | **387** | #26 |
 | 5 | [Asko Soukka](https://github.com/datakurre) <sub>&#64;datakurre</sub> | **280** | #11 |
 | 6 | [Onni Wahlberg](https://github.com/onnimonni) <sub>&#64;onnimonni</sub> | **271** | #23 |
 | 7 | [Steve Kemp](https://github.com/skx) <sub>&#64;skx</sub> | **261** | #22 |

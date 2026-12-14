@@ -89,12 +89,12 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/deathbeam"><img src="https://avatars.githubusercontent.com/u/5115805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deathbeam"><b>Tomas Slusny</b></a><br><sub>&#64;deathbeam · 152 followers</sub></td>
-<td align="right"><b>2,166</b></td>
-<td align="right">2,069</td>
-<td align="right">63</td>
+<td><a href="https://github.com/deathbeam"><img src="https://avatars.githubusercontent.com/u/5115805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deathbeam"><b>Tomas Slusny</b></a><br><sub>&#64;deathbeam · 153 followers</sub></td>
+<td align="right"><b>2,090</b></td>
+<td align="right">2,005</td>
+<td align="right">59</td>
 <td align="right">10</td>
-<td align="right">8</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -332,20 +332,20 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/miroslav-reiter"><img src="https://avatars.githubusercontent.com/u/24510943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroslav-reiter"><b>Miroslav Reiter</b></a><br><sub>&#64;miroslav-reiter · 151 followers</sub></td>
+<td align="right"><b>578</b></td>
+<td align="right">557</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/amoledwatchfaces"><img src="https://avatars.githubusercontent.com/u/92080649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoledwatchfaces"><b>Tomas Marcincin</b></a><br><sub>&#64;amoledwatchfaces · 140 followers</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">567</td>
 <td align="right">2</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/miroslav-reiter"><img src="https://avatars.githubusercontent.com/u/24510943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroslav-reiter"><b>Miroslav Reiter</b></a><br><sub>&#64;miroslav-reiter · 150 followers</sub></td>
-<td align="right"><b>523</b></td>
-<td align="right">506</td>
-<td align="right">2</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -773,9 +773,9 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/mauron85"><img src="https://avatars.githubusercontent.com/u/359450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauron85"><b>Marián Hello</b></a><br><sub>&#64;mauron85 · 172 followers</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">62</td>
+<td><a href="https://github.com/mauron85"><img src="https://avatars.githubusercontent.com/u/359450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauron85"><b>Marián Hello</b></a><br><sub>&#64;mauron85 · 171 followers</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">63</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -1024,7 +1024,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 156 of 1,024 discovered developers (868 awaiting measurement).
+- **Measured:** 156 of 1,026 discovered developers (870 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

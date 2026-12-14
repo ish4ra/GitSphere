@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/nabilhassen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nabilhassen/laravel-usage-limiter"><b>nabilhassen/laravel-usage-limiter</b></a><br><sub>A Laravel package to track, limit, &amp; restrict usages of users, accounts, or any other model.</sub></td>
-<td align="right"><b>186</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">12</td>
 <td>PHP</td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/daveragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daveragos/telegrive"><b>daveragos/telegrive</b></a><br><sub>Your Telegram account as an unlimited drive, with automatic photo backup.</sub></td>
-<td align="right"><b>127</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">14</td>
 <td>Dart</td>
 </tr>
@@ -619,108 +619,108 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/dsharew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dsharew/responsive-miller-column"><b>dsharew/responsive-miller-column</b></a><br><sub>jQuery plugin that implements Miller Columns with responsive design</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">7</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/MERDOKYOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MERDOKYOS/WINDOWS_11_MERDOKYOS"><b>MERDOKYOS/WINDOWS&#95;11&#95;MERDOKYOS</b></a><br><sub>Windows 11 Merdokyos semeneh BDU1602091</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/solo3412.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/solo3412/Openindiana-OS_solomon_ayenew"><b>solo3412/Openindiana-OS&#95;solomon&#95;ayenew</b></a></td>
 <td align="right"><b>60</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/tinsaeabebaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinsaeabebaw/-OS_Project"><b>tinsaeabebaw/-OS&#95;Project</b></a></td>
 <td align="right"><b>60</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
+<td><img src="https://github.com/hmhard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmhard/ethiopian-books"><b>hmhard/ethiopian-books</b></a><br><sub>Ethiopian books pdf</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">26</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/BeamlakAschalew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BeamlakAschalew/flixquest-api"><b>BeamlakAschalew/flixquest-api</b></a></td>
 <td align="right"><b>59</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
+<td><img src="https://github.com/Rick1330.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rick1330/ibex-harness"><b>Rick1330/ibex-harness</b></a><br><sub>Open-source, self-hosted memory and context infrastructure for AI agents.</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">4</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/dunyety.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dunyety/calculateLinux-os"><b>dunyety/calculateLinux-os</b></a></td>
+<td align="right"><b>58</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/balewgize.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balewgize/background-remover"><b>balewgize/background-remover</b></a><br><sub>Remove background from images using pre-trained ML models.</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">20</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/yaredow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yaredow/next-starter"><b>yaredow/next-starter</b></a><br><sub>A feature rich Next.js starter template</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">96</td>
+<td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/php-to-do-list"><b>codingWithElias/php-to-do-list</b></a><br><sub>PHP (PDO), MYSQL and JQuery AJAX Full Project from Scratch.</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">57</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/online-book-store"><b>codingWithElias/online-book-store</b></a><br><sub>Online Book Store - Full PHP &amp; MYSQL Project</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">38</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/hawire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hawire/Xubuntu-OS-24.04"><b>hawire/Xubuntu-OS-24.04</b></a></td>
+<td align="right"><b>54</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/0xfke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xfke/Malware-Detection-and-Analysis-using-Machine-Learning"><b>0xfke/Malware-Detection-and-Analysis-using-Machine-Learning</b></a><br><sub>Malware🦠 Detection and Analysis using Machine Learning (MDAML) is designed to provide users with an intuitive interfac…</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">21</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">100</td>
 <td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/awesome-ethiopian-startup-guide"><b>frectonz/awesome-ethiopian-startup-guide</b></a> <sub>archived</sub><br><sub>Information for ethiopian startups</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">15</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/mintesnot-teshome.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mintesnot-teshome/llm-verify"><b>mintesnot-teshome/llm-verify</b></a><br><sub>Detect fake AI APIs — Verify if an LLM API is actually serving the model it claims. Catch resellers selling &quot;Claude&quot; or…</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">4</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/abela12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abela12/made-in-ethiopia"><b>abela12/made-in-ethiopia</b></a><br><sub>A collection of awesome projects created by Ethiopians that are accessible to everyone worldwide.</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">11</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/ephremdeme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ephremdeme/data-structure-and-algorithms"><b>ephremdeme/data-structure-and-algorithms</b></a><br><sub>Implement most data structures and algorithms in different programming languages.</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">143</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/yonasleykun27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yonasleykun27/printf"><b>yonasleykun27/printf</b></a><br><sub>team project printf</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">68</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/BisratYalew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BisratYalew/Real-Time-Public-Chat"><b>BisratYalew/Real-Time-Public-Chat</b></a><br><sub>This program show how to create a public chat using socket.io</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/TheSecondChance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheSecondChance/freeflow-llm"><b>TheSecondChance/freeflow-llm</b></a></td>
-<td align="right"><b>47</b></td>
-<td align="right">10</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/pg-when"><b>frectonz/pg-when</b></a><br><sub>Just say when.</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">2</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/rep.et"><b>frectonz/rep.et</b></a><br><sub>Know who your representative in HoPR is.</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">3</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,19 +728,19 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by C (16 repositories)</summary>
+<summary><b>19 languages</b> — led by C (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| C | 16 | ████████ | 1.1k | #34 <a href="https://github.com/degnethab/Ubuntu-25.04-Server-OS">degnethab/Ubuntu-25.04-Server-OS</a> |
+| C | 16 | ████████ | 1.2k | #34 <a href="https://github.com/degnethab/Ubuntu-25.04-Server-OS">degnethab/Ubuntu-25.04-Server-OS</a> |
 | Dart | 15 | ███████▌ | 2.9k | #2 <a href="https://github.com/devefy/Flutter-Story-App-UI">devefy/Flutter-Story-App-UI</a> |
+| PHP | 13 | ██████▌ | 1.1k | #16 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | Python | 11 | █████▌ | 2.6k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
-| TypeScript | 11 | █████▌ | 1.1k | #11 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
-| PHP | 11 | █████▌ | 995 | #16 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
-| No language detected | 10 | █████ | 849 | #14 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
-| Rust | 6 | ███ | 5.1k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
-| C++ | 5 | ██▌ | 306 | #72 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
-| JavaScript | 4 | ██ | 349 | #19 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
+| TypeScript | 10 | █████ | 1.1k | #11 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
+| No language detected | 9 | ████▌ | 798 | #14 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
+| Rust | 5 | ██▌ | 5.1k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
+| C++ | 5 | ██▌ | 314 | #72 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
+| JavaScript | 4 | ██ | 360 | #19 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █ | 941 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █ | 192 | #32 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
 | Nix | 1 | ▌ | 836 | #4 <a href="https://github.com/frectonz/pglite-fusion">frectonz/pglite-fusion</a> |
@@ -749,7 +749,8 @@
 | Go | 1 | ▌ | 92 | #39 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |
 | Elm | 1 | ▌ | 89 | #41 <a href="https://github.com/frectonz/octopod">frectonz/octopod</a> |
 | HTML | 1 | ▌ | 77 | #50 <a href="https://github.com/Ab-Abu-21/OSSP_Project">Ab-Abu-21/OSSP&#95;Project</a> |
-| Jupyter Notebook | 1 | ▌ | 52 | #91 <a href="https://github.com/0xfke/Malware-Detection-and-Analysis-using-Machine-Learning">0xfke/Malware-Detection-and-Analysis-us…</a> |
+| Shell | 1 | ▌ | 59 | #90 <a href="https://github.com/hmhard/ethiopian-books">hmhard/ethiopian-books</a> |
+| Jupyter Notebook | 1 | ▌ | 52 | #99 <a href="https://github.com/0xfke/Malware-Detection-and-Analysis-using-Machine-Learning">0xfke/Malware-Detection-and-Analysis-us…</a> |
 
 </details>
 
@@ -758,8 +759,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 44 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 52 stars; 150 attributed candidates are tracked.
+- 134 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -45,15 +45,15 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/CREDO23"><img src="https://avatars.githubusercontent.com/u/103337221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CREDO23"><b>Thierry CH.</b></a><br><sub>&#64;CREDO23 · 163 followers</sub></td>
-<td align="right"><b>3,692</b></td>
-<td align="right">3,392</td>
-<td align="right">272</td>
-<td align="right">8</td>
-<td align="right">11</td>
+<td align="right"><b>3,626</b></td>
+<td align="right">3,293</td>
+<td align="right">269</td>
+<td align="right">12</td>
+<td align="right">45</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Goal651"><img src="https://avatars.githubusercontent.com/u/151470917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goal651"><b>Wilson Goal BUGIRI</b></a><br><sub>&#64;Goal651 · 386 followers</sub></td>
+<td><a href="https://github.com/Goal651"><img src="https://avatars.githubusercontent.com/u/151470917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goal651"><b>Wilson Goal BUGIRI</b></a><br><sub>&#64;Goal651 · 375 followers</sub></td>
 <td align="right"><b>2,248</b></td>
 <td align="right">2,034</td>
 <td align="right">189</td>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Mucyo-chris"><img src="https://avatars.githubusercontent.com/u/183734587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mucyo-chris"><b>Christian MUCYO</b></a><br><sub>&#64;Mucyo-chris · 387 followers</sub></td>
+<td><a href="https://github.com/Mucyo-chris"><img src="https://avatars.githubusercontent.com/u/183734587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mucyo-chris"><b>Christian MUCYO</b></a><br><sub>&#64;Mucyo-chris · 386 followers</sub></td>
 <td align="right"><b>1,124</b></td>
 <td align="right">1,055</td>
 <td align="right">42</td>
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/uwenayoallain"><img src="https://avatars.githubusercontent.com/u/66881609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uwenayoallain"><b>Alain Pacifique UWENAYO</b></a><br><sub>&#64;uwenayoallain · 429 followers</sub></td>
+<td><a href="https://github.com/uwenayoallain"><img src="https://avatars.githubusercontent.com/u/66881609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uwenayoallain"><b>Alain Pacifique UWENAYO</b></a><br><sub>&#64;uwenayoallain · 427 followers</sub></td>
 <td align="right"><b>729</b></td>
 <td align="right">708</td>
 <td align="right">10</td>
@@ -233,9 +233,9 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/ISONIC0788"><img src="https://avatars.githubusercontent.com/u/134501684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ISONIC0788"><b>ITUZE Agacyo Ebed Meleck</b></a><br><sub>&#64;ISONIC0788 · 138 followers</sub></td>
-<td align="right"><b>539</b></td>
-<td align="right">376</td>
+<td><a href="https://github.com/ISONIC0788"><img src="https://avatars.githubusercontent.com/u/134501684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ISONIC0788"><b>ITUZE Agacyo Ebed Meleck</b></a><br><sub>&#64;ISONIC0788 · 137 followers</sub></td>
+<td align="right"><b>543</b></td>
+<td align="right">377</td>
 <td align="right">110</td>
 <td align="right">10</td>
 <td align="right">24</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/regis-mucyo"><img src="https://avatars.githubusercontent.com/u/176018348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/regis-mucyo"><b>Regis Mucyo</b></a><br><sub>&#64;regis-mucyo · 349 followers</sub></td>
+<td><a href="https://github.com/regis-mucyo"><img src="https://avatars.githubusercontent.com/u/176018348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/regis-mucyo"><b>Regis Mucyo</b></a><br><sub>&#64;regis-mucyo · 351 followers</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">274</td>
 <td align="right">9</td>
@@ -963,7 +963,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Josephat Sangwa](https://github.com/Josephat-S) <sub>&#64;Josephat-S</sub> | **319** | #11 |
-| 🥈 | [Thierry CH.](https://github.com/CREDO23) <sub>&#64;CREDO23</sub> | **272** | #3 |
+| 🥈 | [Thierry CH.](https://github.com/CREDO23) <sub>&#64;CREDO23</sub> | **269** | #3 |
 | 🥉 | [Wilson Goal BUGIRI](https://github.com/Goal651) <sub>&#64;Goal651</sub> | **189** | #4 |
 | 4 | [Ndungutse Charles](https://github.com/ndungtse) <sub>&#64;ndungtse</sub> | **117** | #28 |
 | 5 | [Emmanuel Gatwech](https://github.com/Emmanuel-Melon) <sub>&#64;Emmanuel-Melon</sub> | **111** | #19 |
@@ -984,9 +984,9 @@
 | 🥈 | [Josephat Sangwa](https://github.com/Josephat-S) <sub>&#64;Josephat-S</sub> | **18** | #11 |
 | 🥉 | [Angelo Verlain](https://github.com/vixalien) <sub>&#64;vixalien</sub> | **16** | #32 |
 | 4 | [Murangwa Pacifique](https://github.com/pacifiquem) <sub>&#64;pacifiquem</sub> | **15** | #23 |
-| 5 | [Pelin Mutanguha](https://github.com/iPelino) <sub>&#64;iPelino</sub> | **12** | #37 |
-| 6 | [ITUZE Agacyo Ebed Meleck](https://github.com/ISONIC0788) <sub>&#64;ISONIC0788</sub> | **10** | #24 |
-| 7 | [Thierry CH.](https://github.com/CREDO23) <sub>&#64;CREDO23</sub> | **8** | #3 |
+| 5 | [Thierry CH.](https://github.com/CREDO23) <sub>&#64;CREDO23</sub> | **12** | #3 |
+| 6 | [Pelin Mutanguha](https://github.com/iPelino) <sub>&#64;iPelino</sub> | **12** | #37 |
+| 7 | [ITUZE Agacyo Ebed Meleck](https://github.com/ISONIC0788) <sub>&#64;ISONIC0788</sub> | **10** | #24 |
 | 8 | [Clarance Liberiste Ntwari](https://github.com/claranceliberi) <sub>&#64;claranceliberi</sub> | **8** | #44 |
 | 9 | [Hirwa Blessing](https://github.com/hirwablessing) <sub>&#64;hirwablessing</sub> | **4** | #50 |
 | 10 | [Elysée NIYIBIZI](https://github.com/elyse502) <sub>&#64;elyse502</sub> | **3** | #10 |
@@ -1003,9 +1003,9 @@
 | 🥉 | [Josephat Sangwa](https://github.com/Josephat-S) <sub>&#64;Josephat-S</sub> | **136** | #11 |
 | 4 | [Angelo Verlain](https://github.com/vixalien) <sub>&#64;vixalien</sub> | **91** | #32 |
 | 5 | [Pelin Mutanguha](https://github.com/iPelino) <sub>&#64;iPelino</sub> | **85** | #37 |
-| 6 | [TUYIZERE Philemon](https://github.com/PhilemonTuyizere) <sub>&#64;PhilemonTuyizere</sub> | **31** | #72 |
-| 7 | [ITUZE Agacyo Ebed Meleck](https://github.com/ISONIC0788) <sub>&#64;ISONIC0788</sub> | **24** | #24 |
-| 8 | [Thierry CH.](https://github.com/CREDO23) <sub>&#64;CREDO23</sub> | **11** | #3 |
+| 6 | [Thierry CH.](https://github.com/CREDO23) <sub>&#64;CREDO23</sub> | **45** | #3 |
+| 7 | [TUYIZERE Philemon](https://github.com/PhilemonTuyizere) <sub>&#64;PhilemonTuyizere</sub> | **31** | #72 |
+| 8 | [ITUZE Agacyo Ebed Meleck](https://github.com/ISONIC0788) <sub>&#64;ISONIC0788</sub> | **24** | #24 |
 | 9 | [Edouard](https://github.com/Edouard144) <sub>&#64;Edouard144</sub> | **7** | #12 |
 | 10 | [David Ndizeye](https://github.com/ndizeyedavid) <sub>&#64;ndizeyedavid</sub> | **5** | #5 |
 

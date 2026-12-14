@@ -458,269 +458,269 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/NADEEF"><b>qcri/NADEEF</b></a><br><sub>A Generalized Data Cleaning System</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">23</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/rabiul-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rabiul-ai/Arrhythmia_Classification"><b>rabiul-ai/Arrhythmia&#95;Classification</b></a><br><sub>CNN, Attention and Transformer based Hybrid Model for ECG Arrhythmia Classification</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">7</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/NestJS-NextJS-blog-turborepo"><b>vahid-nejad/NestJS-NextJS-blog-turborepo</b></a></td>
 <td align="right"><b>51</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/.NET_PROFILER_DLL_LOADING"><b>Offensive-Panda/.NET&#95;PROFILER&#95;DLL&#95;LOADING</b></a><br><sub>.NET profiler DLL loading can be abused to make a legit .NET application load a malicious DLL using environment variabl…</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">13</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/heliphix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heliphix/btc_data"><b>heliphix/btc&#95;data</b></a><br><sub>This repository contains the code and datasets for creating the machine learning models in the research paper titled &quot;T…</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">27</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/telsayed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telsayed/IR-in-Arabic"><b>telsayed/IR-in-Arabic</b></a></td>
 <td align="right"><b>49</b></td>
 <td align="right">21</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/DV_NEW"><b>Offensive-Panda/DV&#95;NEW</b></a><br><sub>This is the combination of multiple evasion techniques to evade defenses. (Dirty Vanity)</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">14</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/google-provider-next-auth"><b>vahid-nejad/google-provider-next-auth</b></a></td>
 <td align="right"><b>49</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/pdftk-php"><b>andrewheiss/pdftk-php</b></a><br><sub>A collection of functions that make it easy to use pdftk and PHP together to fill and serve PDF forms.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">22</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/nest-crash-course"><b>vahid-nejad/nest-crash-course</b></a></td>
 <td align="right"><b>47</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/NextAuth_v5"><b>vahid-nejad/NextAuth&#95;v5</b></a></td>
 <td align="right"><b>45</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/C2_Elevated_Shell_DLL_Hijcking"><b>Offensive-Panda/C2&#95;Elevated&#95;Shell&#95;DLL&#95;Hijcking</b></a><br><sub>DLL Hijacking and Mock directories technique to bypass Windows UAC security feature and getting high-level privileged r…</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">8</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/malfp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malfp/tormalwarefp"><b>malfp/tormalwarefp</b></a><br><sub>Traffic analysis for Tor-based malware detection and classification</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/heiss-causal-inference"><b>andrewheiss/heiss-causal-inference</b></a><br><sub>Chapter on causal inference for &#42;R for Political Data Science: A Practical Guide&#42;</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">11</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/bayesf22.classes.andrewheiss.com"><b>andrewheiss/bayesf22.classes.andrewheiss.com</b></a><br><sub>📊 🌐 🧑🏫 Website for PhD-level independent readings course on Bayesian statistics with R and Stan, built with Quarto</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">2</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/System-CTL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/System-CTL/CEH_CHEAT_SHEET"><b>System-CTL/CEH&#95;CHEAT&#95;SHEET</b></a><br><sub>CEH Practical Exam</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">20</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/Role-Based-Authorization-with-Next-auth-google-provider-and-prisma"><b>vahid-nejad/Role-Based-Authorization-with-Next-auth-google-provider-and-prisma</b></a></td>
 <td align="right"><b>41</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/akhalil-qa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akhalil-qa/SecurityPlus"><b>akhalil-qa/SecurityPlus</b></a><br><sub>تجربتي مع اختبار CompTIA Security+</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
+<td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/dialectID"><b>qcri/dialectID</b></a><br><sub>Automatic Dialect Detection Repository</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">16</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/datavizs21.classes.andrewheiss.com"><b>andrewheiss/datavizs21.classes.andrewheiss.com</b></a></td>
 <td align="right"><b>40</b></td>
 <td align="right">11</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/reconPlots"><b>andrewheiss/reconPlots</b></a><br><sub>Convenient functions for plotting economics-style supply/demand curves in R</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">5</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/Drizzle-ORM-NestJS"><b>vahid-nejad/Drizzle-ORM-NestJS</b></a></td>
 <td align="right"><b>40</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/kattaliraees.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kattaliraees/flutter_esp32_ble_ota"><b>kattaliraees/flutter&#95;esp32&#95;ble&#95;ota</b></a><br><sub>ESP32 OTA via BLE Flutter App</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/elorm116.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elorm116/devsecops-pipeline"><b>elorm116/devsecops-pipeline</b></a></td>
 <td align="right"><b>38</b></td>
 <td align="right">26</td>
 <td>HCL</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/noxvix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noxvix/Xss-Exploitation"><b>noxvix/Xss-Exploitation</b></a><br><sub>A PHP script demonstrating cookie stealing by capturing and logging request information, including the victim&#39;s cookie,…</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/TarikKaanKoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TarikKaanKoc/Java-React-Bootcamp"><b>TarikKaanKoc/Java-React-Bootcamp</b></a><br><sub>Education from zero to advanced</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/redux-toolkit-example"><b>vahid-nejad/redux-toolkit-example</b></a></td>
 <td align="right"><b>35</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/vipyoung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vipyoung/kharita"><b>vipyoung/kharita</b></a><br><sub>Robust and online map inference from gps data</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE"><b>Offensive-Panda/NT-AUTHORITY-SYSTEM-CONTEXT-RTCORE</b></a><br><sub>This exploit rebuilds and exploit the CVE-2019-16098 which is in driver Micro-Star MSI Afterburner 4.6.2.15658 (aka RTC…</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">9</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/datavizs23.classes.andrewheiss.com"><b>andrewheiss/datavizs23.classes.andrewheiss.com</b></a><br><sub>📊 🌐 🧑🏫 Website for graduate-level course on data visualization using R and ggplot2, built with Quarto</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">5</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/murka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/murka/outlinevpn-api"><b>murka/outlinevpn-api</b></a><br><sub>Nodejs Client package for Jigsaw-Code/outline-server</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
+<td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/DeepER"><b>qcri/DeepER</b></a><br><sub>End-to-End Deep Entity Resolution</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">8</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/quRan"><b>andrewheiss/quRan</b></a><br><sub>📖 An R package for the complete text of the Qur&#39;an</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">7</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/vahid-nejad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahid-nejad/NestJS-Microservice-with-gRPC"><b>vahid-nejad/NestJS-Microservice-with-gRPC</b></a></td>
 <td align="right"><b>33</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
+<td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/ArabicASRChallenge2016"><b>qcri/ArabicASRChallenge2016</b></a><br><sub>This repository</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">18</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/Aliskhan7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aliskhan7/sphere"><b>Aliskhan7/sphere</b></a></td>
 <td align="right"><b>31</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/tanweerdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tanweerdev/fat_ecto"><b>tanweerdev/fat&#95;ecto</b></a><br><sub>Query mechanism for Ecto</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">4</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/m2ncef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m2ncef/Streak"><b>m2ncef/Streak</b></a><br><sub>Movies/Shows streaming webapp 📺</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">11</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/diff-means-half-dozen-ways"><b>andrewheiss/diff-means-half-dozen-ways</b></a><br><sub>Run standard t-tests, simulations, and Bayesian difference in means tests with R and Stan</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">9</td>
-<td>Stan</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/atick-faisal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atick-faisal/PIC16F877a"><b>atick-faisal/PIC16F877a</b></a><br><sub>PIC16f877a basics with MPLAB X IDE and XC8 compiler</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">9</td>
-<td>Makefile</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/AzharAnwar9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzharAnwar9/Security-Event-Analysis-Automation-Tool"><b>AzharAnwar9/Security-Event-Analysis-Automation-Tool</b></a><br><sub>A SOC Analyst&#39;s tool to automate the investigation &amp; validation of possible Indicators of Compromise (IOCs) and perform…</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">6</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Offensive-Panda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Offensive-Panda/D3MPSEC"><b>Offensive-Panda/D3MPSEC</b></a><br><sub>&quot;D3MPSEC&quot; is a memory dumping tool designed to extract memory dump from Lsass process using various techniques, includi…</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">6</td>
-<td>C++</td>
+<td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/DeepBlocker"><b>qcri/DeepBlocker</b></a><br><sub>Repository for performing Blocking using Deep Learning based on the paper &quot;Deep Learning for Blocking in Entity Matchin…</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">15</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,18 +728,18 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by TypeScript (25 repositories)</summary>
+<summary><b>22 languages</b> — led by TypeScript (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 25 | ████████ | 2.2k | #8 <a href="https://github.com/Abrar74774/FossFLOW">Abrar74774/FossFLOW</a> |
 | Python | 12 | ███▉ | 926 | #12 <a href="https://github.com/qcri/codebadger">qcri/codebadger</a> |
-| C++ | 10 | ███▎ | 2.0k | #1 <a href="https://github.com/Offensive-Panda/ShadowDumper">Offensive-Panda/ShadowDumper</a> |
-| JavaScript | 7 | ██▎ | 626 | #18 <a href="https://github.com/alotaiba/FlyJSONP">alotaiba/FlyJSONP</a> |
-| Jupyter Notebook | 6 | █▉ | 665 | #6 <a href="https://github.com/Samimust/predictive-maintenance">Samimust/predictive-maintenance</a> |
+| C++ | 9 | ██▉ | 1.9k | #1 <a href="https://github.com/Offensive-Panda/ShadowDumper">Offensive-Panda/ShadowDumper</a> |
+| Jupyter Notebook | 7 | ██▎ | 705 | #6 <a href="https://github.com/Samimust/predictive-maintenance">Samimust/predictive-maintenance</a> |
+| JavaScript | 7 | ██▎ | 648 | #18 <a href="https://github.com/alotaiba/FlyJSONP">alotaiba/FlyJSONP</a> |
 | HTML | 6 | █▉ | 536 | #17 <a href="https://github.com/andrewheiss/ath-quarto">andrewheiss/ath-quarto</a> |
 | R | 6 | █▉ | 431 | #19 <a href="https://github.com/andrewheiss/quarto-wordcount">andrewheiss/quarto-wordcount</a> |
-| Java | 5 | █▋ | 369 | #30 <a href="https://github.com/qcri-social/AIDR">qcri-social/AIDR</a> |
+| Java | 6 | █▉ | 401 | #30 <a href="https://github.com/qcri-social/AIDR">qcri-social/AIDR</a> |
 | No language detected | 5 | █▋ | 312 | #27 <a href="https://github.com/andrewheiss/ME-GIS">andrewheiss/ME-GIS</a> |
 | Kotlin | 3 | █ | 602 | #7 <a href="https://github.com/myofficework000/Jetpack-Compose-All-in-one-Guide">myofficework000/Jetpack-Compose-All-in-…</a> |
 | PHP | 3 | █ | 147 | #51 <a href="https://github.com/iamwebwiz/staff-management-system">iamwebwiz/staff-management-system</a> |
@@ -750,11 +750,10 @@
 | CSS | 1 | ▍ | 65 | #47 <a href="https://github.com/andrewheiss/Global-Pandoc-files">andrewheiss/Global-Pandoc-files</a> |
 | TeX | 1 | ▍ | 64 | #49 <a href="https://github.com/andrewheiss/portable-pandoc-magic">andrewheiss/portable-pandoc-magic</a> |
 | C# | 1 | ▍ | 56 | #60 <a href="https://github.com/nirzaf/merconiq">nirzaf/merconiq</a> |
-| C | 1 | ▍ | 39 | #83 <a href="https://github.com/kattaliraees/flutter_esp32_ble_ota">kattaliraees/flutter&#95;esp32&#95;ble&#95;ota</a> |
-| HCL | 1 | ▍ | 38 | #84 <a href="https://github.com/elorm116/devsecops-pipeline">elorm116/devsecops-pipeline</a> |
-| Elixir | 1 | ▍ | 31 | #95 <a href="https://github.com/tanweerdev/fat_ecto">tanweerdev/fat&#95;ecto</a> |
-| Makefile | 1 | ▍ | 30 | #98 <a href="https://github.com/atick-faisal/PIC16F877a">atick-faisal/PIC16F877a</a> |
-| Stan | 1 | ▍ | 30 | #97 <a href="https://github.com/andrewheiss/diff-means-half-dozen-ways">andrewheiss/diff-means-half-dozen-ways</a> |
+| C | 1 | ▍ | 39 | #85 <a href="https://github.com/kattaliraees/flutter_esp32_ble_ota">kattaliraees/flutter&#95;esp32&#95;ble&#95;ota</a> |
+| HCL | 1 | ▍ | 38 | #86 <a href="https://github.com/elorm116/devsecops-pipeline">elorm116/devsecops-pipeline</a> |
+| Lua | 1 | ▍ | 33 | #94 <a href="https://github.com/qcri/DeepER">qcri/DeepER</a> |
+| Elixir | 1 | ▍ | 31 | #99 <a href="https://github.com/tanweerdev/fat_ecto">tanweerdev/fat&#95;ecto</a> |
 
 </details>
 
@@ -763,8 +762,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 29 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 30 stars; 150 attributed candidates are tracked.
+- 138 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 43 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

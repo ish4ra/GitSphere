@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/terranc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terranc/claude-telegram-bot-bridge"><b>terranc/claude-telegram-bot-bridge</b></a><br><sub>A lightweight Telegram bot that bridges Claude Code to any local folder, with autostart support for remote mobile devel…</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>138</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
@@ -764,7 +764,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 69 stars; 150 attributed candidates are tracked.
-- 120 multi-repository owners are queued for expansion.
+- 110 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

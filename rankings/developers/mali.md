@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Dioman-Keita"><img src="https://avatars.githubusercontent.com/u/179656446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dioman-Keita"><b>Dioman Keïta</b></a><br><sub>&#64;Dioman-Keita</sub></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>23</b></td>
 <td align="right">58</td>
 <td><sub>Bamako/Mali</sub></td>
 </tr>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/kontere-tienou"><img src="https://avatars.githubusercontent.com/u/52404761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kontere-tienou"><b>Kontere TIENOU</b></a><br><sub>&#64;kontere-tienou</sub></td>
 <td align="right"><b>13</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>

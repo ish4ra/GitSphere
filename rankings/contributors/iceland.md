@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 967</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 132</sub> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 969</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 132</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -117,10 +117,10 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/egil"><img src="https://avatars.githubusercontent.com/u/105649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egil"><b>Egil Hansen</b></a><br><sub>&#64;egil · 277 followers</sub></td>
-<td align="right"><b>2,180</b></td>
-<td align="right">1,346</td>
-<td align="right">431</td>
-<td align="right">47</td>
+<td align="right"><b>2,177</b></td>
+<td align="right">1,347</td>
+<td align="right">433</td>
+<td align="right">41</td>
 <td align="right">349</td>
 </tr>
 <tr>
@@ -143,6 +143,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/zveinn"><img src="https://avatars.githubusercontent.com/u/20964930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zveinn"><b>Sveinn ( keyb1nd )</b></a><br><sub>&#64;zveinn · 240 followers</sub></td>
+<td align="right"><b>1,431</b></td>
+<td align="right">1,381</td>
+<td align="right">14</td>
+<td align="right">10</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/jamestomasino"><img src="https://avatars.githubusercontent.com/u/201422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamestomasino"><b>James Tomasino</b></a><br><sub>&#64;jamestomasino · 168 followers</sub></td>
 <td align="right"><b>1,187</b></td>
 <td align="right">1,024</td>
@@ -151,22 +160,13 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/gunnartorfis"><img src="https://avatars.githubusercontent.com/u/5333875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gunnartorfis"><b>Gunnar Torfi Steinarsson</b></a><br><sub>&#64;gunnartorfis · 55 followers</sub></td>
 <td align="right"><b>1,180</b></td>
 <td align="right">705</td>
 <td align="right">400</td>
 <td align="right">13</td>
 <td align="right">57</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/zveinn"><img src="https://avatars.githubusercontent.com/u/20964930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zveinn"><b>Sveinn ( keyb1nd )</b></a><br><sub>&#64;zveinn · 240 followers</sub></td>
-<td align="right"><b>1,112</b></td>
-<td align="right">1,054</td>
-<td align="right">17</td>
-<td align="right">13</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/YexuanXiao"><img src="https://avatars.githubusercontent.com/u/20025591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YexuanXiao"><b>Yexuan Xiao</b></a><br><sub>&#64;YexuanXiao · 120 followers</sub></td>
+<td><a href="https://github.com/YexuanXiao"><img src="https://avatars.githubusercontent.com/u/20025591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YexuanXiao"><b>Yexuan Xiao</b></a><br><sub>&#64;YexuanXiao · 121 followers</sub></td>
 <td align="right"><b>789</b></td>
 <td align="right">526</td>
 <td align="right">131</td>
@@ -287,12 +287,12 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/Abbe98"><img src="https://avatars.githubusercontent.com/u/2631719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abbe98"><b>Albin Larsson</b></a><br><sub>&#64;Abbe98 · 132 followers</sub></td>
-<td align="right"><b>521</b></td>
-<td align="right">458</td>
-<td align="right">22</td>
-<td align="right">13</td>
+<td><a href="https://github.com/Abbe98"><img src="https://avatars.githubusercontent.com/u/2631719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abbe98"><b>Albin Larsson</b></a><br><sub>&#64;Abbe98 · 131 followers</sub></td>
+<td align="right"><b>509</b></td>
+<td align="right">455</td>
+<td align="right">21</td>
 <td align="right">12</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -981,9 +981,9 @@
 | 🥉 | [Gustavo De Souza](https://github.com/gusthavosouza) <sub>&#64;gusthavosouza</sub> | **669** | #5 |
 | 4 | [Gunnar Thor Gestsson](https://github.com/gunnargestsson) <sub>&#64;gunnargestsson</sub> | **567** | #6 |
 | 5 | [Hermann Björgvin](https://github.com/HermannBjorgvin) <sub>&#64;HermannBjorgvin</sub> | **449** | #7 |
-| 6 | [Egil Hansen](https://github.com/egil) <sub>&#64;egil</sub> | **431** | #11 |
+| 6 | [Egil Hansen](https://github.com/egil) <sub>&#64;egil</sub> | **433** | #11 |
 | 7 | [Hugi Hlynsson](https://github.com/hugihlynsson) <sub>&#64;hugihlynsson</sub> | **401** | #20 |
-| 8 | [Gunnar Torfi Steinarsson](https://github.com/gunnartorfis) <sub>&#64;gunnartorfis</sub> | **400** | #15 |
+| 8 | [Gunnar Torfi Steinarsson](https://github.com/gunnartorfis) <sub>&#64;gunnartorfis</sub> | **400** | #16 |
 | 9 | [Andri](https://github.com/AndriGitDev) <sub>&#64;AndriGitDev</sub> | **332** | #13 |
 | 10 | [Kristján Oddsson](https://github.com/koddsson) <sub>&#64;koddsson</sub> | **240** | #17 |
 
@@ -1003,7 +1003,7 @@
 | 7 | [omg-xtao](https://github.com/omg-xtao) <sub>&#64;omg-xtao</sub> | **122** | #18 |
 | 8 | [Eiríkur Heiðar Nilsson](https://github.com/eirikurn) <sub>&#64;eirikurn</sub> | **103** | #57 |
 | 9 | [Borgar](https://github.com/borgar) <sub>&#64;borgar</sub> | **55** | #23 |
-| 10 | [Egil Hansen](https://github.com/egil) <sub>&#64;egil</sub> | **47** | #11 |
+| 10 | [Egil Hansen](https://github.com/egil) <sub>&#64;egil</sub> | **41** | #11 |
 
 </details>
 
@@ -1029,7 +1029,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 170 of 967 discovered developers (797 awaiting measurement).
+- **Measured:** 170 of 969 discovered developers (799 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 107 in round 1.

@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Zombie-01"><img src="https://avatars.githubusercontent.com/u/91112558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zombie-01"><b>adiyadorj badamsereejid</b></a><br><sub>&#64;Zombie-01 · 2 followers</sub></td>
-<td align="right"><b>443</b></td>
-<td align="right">412</td>
+<td align="right"><b>442</b></td>
+<td align="right">413</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot · 393 followers</sub></td>
+<td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot · 391 followers</sub></td>
 <td align="right"><b>276</b></td>
 <td align="right">234</td>
 <td align="right">15</td>
@@ -449,6 +449,15 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/bilguun0203"><img src="https://avatars.githubusercontent.com/u/8552387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilguun0203"><b>Bilguun Ochirbat</b></a><br><sub>&#64;bilguun0203 · 38 followers</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">78</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/V01D-404"><img src="https://avatars.githubusercontent.com/u/259594396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/V01D-404"><b>Chris&#95;403</b></a><br><sub>&#64;V01D-404 · 3 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">62</td>
@@ -457,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/iluvya-bb"><img src="https://avatars.githubusercontent.com/u/56338760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iluvya-bb"><b>Лувсанням</b></a><br><sub>&#64;iluvya-bb · 2 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">78</td>
@@ -466,20 +475,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/saintbdrh"><img src="https://avatars.githubusercontent.com/u/209576743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saintbdrh"><b>Dorjbymba Uuganbadrakh</b></a><br><sub>&#64;saintbdrh · 1 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">47</td>
 <td align="right">19</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/bilguun0203"><img src="https://avatars.githubusercontent.com/u/8552387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bilguun0203"><b>Bilguun Ochirbat</b></a><br><sub>&#64;bilguun0203 · 38 followers</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">74</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -620,15 +620,6 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/dulmandakh"><img src="https://avatars.githubusercontent.com/u/178494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dulmandakh"><b>Dulmandakh</b></a><br><sub>&#64;dulmandakh · 270 followers</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">13</td>
-<td align="right">23</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/batsoyombo-dev"><img src="https://avatars.githubusercontent.com/u/81015577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/batsoyombo-dev"><b>Batsoyombo Khishigbaatar</b></a><br><sub>&#64;batsoyombo-dev · 4 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">39</td>
@@ -637,11 +628,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/kiseroo"><img src="https://avatars.githubusercontent.com/u/135713671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiseroo"><b>Temuulen Gantulga</b></a><br><sub>&#64;kiseroo · 2 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">33</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/dulmandakh"><img src="https://avatars.githubusercontent.com/u/178494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dulmandakh"><b>Dulmandakh</b></a><br><sub>&#64;dulmandakh · 270 followers</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">11</td>
+<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

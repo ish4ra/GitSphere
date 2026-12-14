@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/yangfengzzz"><img src="https://avatars.githubusercontent.com/u/5378042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yangfengzzz"><b>yangfengzzz</b></a><br><sub>&#64;yangfengzzz</sub></td>
-<td align="right"><b>211</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">92</td>
 <td><sub>Macau</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/zhiyzuo"><img src="https://avatars.githubusercontent.com/u/7501149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhiyzuo"><b>Zhiya Zuo</b></a><br><sub>&#64;zhiyzuo</sub></td>
-<td align="right"><b>94</b></td>
+<td align="right"><b>93</b></td>
 <td align="right">44</td>
 <td><sub>Macau</sub></td>
 </tr>

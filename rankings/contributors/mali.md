@@ -35,10 +35,10 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/Dioman-Keita"><img src="https://avatars.githubusercontent.com/u/179656446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dioman-Keita"><b>Dioman Keïta</b></a><br><sub>&#64;Dioman-Keita · 24 followers</sub></td>
-<td align="right"><b>1,526</b></td>
-<td align="right">1,134</td>
-<td align="right">273</td>
+<td><a href="https://github.com/Dioman-Keita"><img src="https://avatars.githubusercontent.com/u/179656446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dioman-Keita"><b>Dioman Keïta</b></a><br><sub>&#64;Dioman-Keita · 23 followers</sub></td>
+<td align="right"><b>1,530</b></td>
+<td align="right">1,137</td>
+<td align="right">274</td>
 <td align="right">20</td>
 <td align="right">46</td>
 </tr>
@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/kontere-tienou"><img src="https://avatars.githubusercontent.com/u/52404761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kontere-tienou"><b>Kontere TIENOU</b></a><br><sub>&#64;kontere-tienou · 13 followers</sub></td>
-<td align="right"><b>234</b></td>
-<td align="right">201</td>
+<td align="right"><b>240</b></td>
+<td align="right">207</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -970,7 +970,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Dioman Keïta](https://github.com/Dioman-Keita) <sub>&#64;Dioman-Keita</sub> | **273** | #2 |
+| 🥇 | [Dioman Keïta](https://github.com/Dioman-Keita) <sub>&#64;Dioman-Keita</sub> | **274** | #2 |
 | 🥈 | [Boureima MAIGA](https://github.com/Babasky) <sub>&#64;Babasky</sub> | **73** | #13 |
 | 🥉 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **72** | #3 |
 | 4 | [Younouss Boré](https://github.com/Abbv75) <sub>&#64;Abbv75</sub> | **59** | #5 |

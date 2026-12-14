@@ -751,7 +751,7 @@
 <td align="right">4</td>
 <td align="right">9</td>
 <td align="right">1</td>
-<td align="right">8</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -900,8 +900,8 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/umarmw"><img src="https://avatars.githubusercontent.com/u/7967815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umarmw"><b>Umar Waliyullah</b></a><br><sub>&#64;umarmw · 64 followers</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">17</td>
+<td align="right"><b>16</b></td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

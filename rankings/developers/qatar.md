@@ -143,37 +143,37 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/muratyaman"><img src="https://avatars.githubusercontent.com/u/1333990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratyaman"><b>Haci Murat Yaman</b></a><br><sub>&#64;muratyaman</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">105</td>
-<td><sub>Doha, Qatar</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/sahar-chatti"><img src="https://avatars.githubusercontent.com/u/109481343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sahar-chatti"><b>Sahar Chatti</b></a><br><sub>&#64;sahar-chatti</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">12</td>
 <td><sub>Qatar</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/th8alm0y"><img src="https://avatars.githubusercontent.com/u/87685785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/th8alm0y"><b>Danya</b></a><br><sub>&#64;th8alm0y</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">6</td>
 <td><sub>Katar</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/akhalil-qa"><img src="https://avatars.githubusercontent.com/u/2948785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akhalil-qa"><b>Ahmed Khalil</b></a><br><sub>&#64;akhalil-qa</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">19</td>
 <td><sub>Qatar</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/thouseef-hamza"><img src="https://avatars.githubusercontent.com/u/119723781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thouseef-hamza"><b>Thouseef Hamza T P</b></a><br><sub>&#64;thouseef-hamza</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">67</td>
+<td><sub>Doha, Qatar</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/muratyaman"><img src="https://avatars.githubusercontent.com/u/1333990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muratyaman"><b>Haci Murat Yaman</b></a><br><sub>&#64;muratyaman</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">105</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/gracekabaghe"><img src="https://avatars.githubusercontent.com/u/5285109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gracekabaghe"><b>Grace Kabaghe</b></a><br><sub>&#64;gracekabaghe</sub></td>
-<td align="right"><b>94</b></td>
+<td align="right"><b>93</b></td>
 <td align="right">74</td>
 <td><sub>Qatar</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/ZahraShahid"><img src="https://avatars.githubusercontent.com/u/65255043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZahraShahid"><b>Zahra Shahid</b></a><br><sub>&#64;ZahraShahid</sub></td>
-<td align="right"><b>81</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">65</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>

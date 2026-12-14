@@ -99,7 +99,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Teryn-Guzman"><img src="https://avatars.githubusercontent.com/u/123287038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Teryn-Guzman"><b>Teryn-Guzman</b></a><br><sub>&#64;Teryn-Guzman · 2 followers</sub></td>
-<td align="right"><b>351</b></td>
+<td align="right"><b>350</b></td>
 <td align="right">307</td>
 <td align="right">21</td>
 <td align="right">0</td>
@@ -153,9 +153,9 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ReynerioSamos"><img src="https://avatars.githubusercontent.com/u/132478955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReynerioSamos"><b>Reynerio Samos</b></a><br><sub>&#64;ReynerioSamos · 0 followers</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">98</td>
-<td align="right">15</td>
+<td align="right"><b>137</b></td>
+<td align="right">101</td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">7</td>
 </tr>

@@ -72,11 +72,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Johnson-Berisha"><img src="https://avatars.githubusercontent.com/u/66844751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johnson-Berisha"><b>Johnson</b></a><br><sub>&#64;Johnson-Berisha · 37 followers</sub></td>
-<td align="right"><b>734</b></td>
-<td align="right">634</td>
+<td align="right"><b>723</b></td>
+<td align="right">625</td>
 <td align="right">16</td>
 <td align="right">1</td>
-<td align="right">73</td>
+<td align="right">71</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -1009,7 +1009,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Gezim Basha](https://github.com/gezibash) <sub>&#64;gezibash</sub> | **152** | #2 |
 | 🥈 | [Defrim Hasani](https://github.com/defrimhasani) <sub>&#64;defrimhasani</sub> | **78** | #36 |
-| 🥉 | [Johnson](https://github.com/Johnson-Berisha) <sub>&#64;Johnson-Berisha</sub> | **73** | #6 |
+| 🥉 | [Johnson](https://github.com/Johnson-Berisha) <sub>&#64;Johnson-Berisha</sub> | **71** | #6 |
 | 4 | [Gegë Dobruna](https://github.com/gegedobruna) <sub>&#64;gegedobruna</sub> | **64** | #16 |
 | 5 | [Armend Ukëhaxhaj](https://github.com/armendu) <sub>&#64;armendu</sub> | **17** | #9 |
 | 6 | [Adnit Kamberi](https://github.com/adnit) <sub>&#64;adnit</sub> | **14** | #37 |

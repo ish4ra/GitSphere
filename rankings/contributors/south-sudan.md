@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 73</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 375</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 93</sub> |
+| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 74</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 375</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 93</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maiz27"><b>Maged Faiz</b></a><br><sub>&#64;Maiz27 · 437 followers</sub></td>
+<td><a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maiz27"><b>Maged Faiz</b></a><br><sub>&#64;Maiz27 · 434 followers</sub></td>
 <td align="right"><b>1,349</b></td>
 <td align="right">1,184</td>
 <td align="right">82</td>
@@ -161,17 +161,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Konson22"><img src="https://avatars.githubusercontent.com/u/76453981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Konson22"><b>Kon Akech</b></a><br><sub>&#64;Konson22 · 20 followers</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">202</td>
+<td><a href="https://github.com/Lul24"><img src="https://avatars.githubusercontent.com/u/206753390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lul24"><b>Lul Gatwech</b></a><br><sub>&#64;Lul24 · 0 followers</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">197</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Lul24"><img src="https://avatars.githubusercontent.com/u/206753390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lul24"><b>Lul Gatwech</b></a><br><sub>&#64;Lul24 · 0 followers</sub></td>
-<td align="right"><b>207</b></td>
+<td><a href="https://github.com/Konson22"><img src="https://avatars.githubusercontent.com/u/76453981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Konson22"><b>Kon Akech</b></a><br><sub>&#64;Konson22 · 20 followers</sub></td>
+<td align="right"><b>204</b></td>
 <td align="right">197</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -674,6 +674,15 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/AtulSmahale"><img src="https://avatars.githubusercontent.com/u/66073724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtulSmahale"><b>ATUL S MAHALE</b></a><br><sub>&#64;AtulSmahale · 1 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/kosekaku"><img src="https://avatars.githubusercontent.com/u/18526493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kosekaku"><b>Kose</b></a><br><sub>&#64;kosekaku · 11 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
@@ -682,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/kilataban"><img src="https://avatars.githubusercontent.com/u/16798547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kilataban"><b>Kila Taban</b></a><br><sub>&#64;kilataban · 39 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
@@ -691,19 +700,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/danielsmatthew233-web"><img src="https://avatars.githubusercontent.com/u/282578306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielsmatthew233-web"><b>SmartBalancejobs</b></a><br><sub>&#64;danielsmatthew233-web · 0 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/AtulSmahale"><img src="https://avatars.githubusercontent.com/u/66073724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtulSmahale"><b>ATUL S MAHALE</b></a><br><sub>&#64;AtulSmahale · 1 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

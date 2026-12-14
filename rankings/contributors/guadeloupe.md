@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../guadeloupe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guadeloupe.md">👥<br><sub>Developers</sub><br><sub>🟡 271</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 69</sub> |
+| <a href="../guadeloupe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guadeloupe.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 69</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Gaelle-charles"><img src="https://avatars.githubusercontent.com/u/54911761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gaelle-charles"><b>Gaëlle CHARLES-BELAMOUR</b></a><br><sub>&#64;Gaelle-charles · 7 followers</sub></td>
-<td align="right"><b>1,396</b></td>
-<td align="right">1,374</td>
-<td align="right">18</td>
+<td align="right"><b>1,401</b></td>
+<td align="right">1,377</td>
+<td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -206,21 +206,21 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/sype"><img src="https://avatars.githubusercontent.com/u/1100203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sype"><b>Sebastien Pincemail</b></a><br><sub>&#64;sype · 7 followers</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">32</td>
+<td align="right">24</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/RomainLAU"><img src="https://avatars.githubusercontent.com/u/91966189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomainLAU"><b>Romain LAURENT</b></a><br><sub>&#64;RomainLAU · 9 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">49</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/sype"><img src="https://avatars.githubusercontent.com/u/1100203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sype"><b>Sebastien Pincemail</b></a><br><sub>&#64;sype · 7 followers</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">22</td>
-<td align="right">21</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -661,9 +661,9 @@
 | 4 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **237** | #8 |
 | 5 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **112** | #7 |
 | 6 | [Nobody](https://github.com/TearsOfCloud) <sub>&#64;TearsOfCloud</sub> | **81** | #11 |
-| 7 | [Sebastien Pincemail](https://github.com/sype) <sub>&#64;sype</sub> | **21** | #22 |
-| 8 | [FWICSS](https://github.com/FWICSS) <sub>&#64;FWICSS</sub> | **19** | #4 |
-| 9 | [Gaëlle CHARLES-BELAMOUR](https://github.com/Gaelle-charles) <sub>&#64;Gaelle-charles</sub> | **18** | #3 |
+| 7 | [Sebastien Pincemail](https://github.com/sype) <sub>&#64;sype</sub> | **24** | #21 |
+| 8 | [Gaëlle CHARLES-BELAMOUR](https://github.com/Gaelle-charles) <sub>&#64;Gaelle-charles</sub> | **21** | #3 |
+| 9 | [FWICSS](https://github.com/FWICSS) <sub>&#64;FWICSS</sub> | **19** | #4 |
 | 10 | [Tomy DACALOR](https://github.com/Tomc1x) <sub>&#64;Tomc1x</sub> | **18** | #20 |
 
 </details>
@@ -692,9 +692,9 @@
 | 🥉 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **48** | #2 |
 | 4 | [Julie Galendo](https://github.com/juliegalendo-cpu) <sub>&#64;juliegalendo-cpu</sub> | **7** | #39 |
 | 5 | [Sébastien Guyader](https://github.com/sguyader) <sub>&#64;sguyader</sub> | **5** | #36 |
-| 6 | [Sebastien Pincemail](https://github.com/sype) <sub>&#64;sype</sub> | **3** | #22 |
+| 6 | [Sebastien Pincemail](https://github.com/sype) <sub>&#64;sype</sub> | **3** | #21 |
 | 7 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **2** | #8 |
-| 8 | [Romain LAURENT](https://github.com/RomainLAU) <sub>&#64;RomainLAU</sub> | **2** | #21 |
+| 8 | [Romain LAURENT](https://github.com/RomainLAU) <sub>&#64;RomainLAU</sub> | **2** | #22 |
 | 9 | [FWICSS](https://github.com/FWICSS) <sub>&#64;FWICSS</sub> | **1** | #4 |
 | 10 | [Selbonne](https://github.com/Sion971) <sub>&#64;Sion971</sub> | **1** | #6 |
 
@@ -704,10 +704,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 172 of 271 discovered developers (99 awaiting measurement).
+- **Measured:** 172 of 272 discovered developers (100 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 23 of 25 in round 1.
+- **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

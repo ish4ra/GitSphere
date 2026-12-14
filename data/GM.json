@@ -5,7 +5,7 @@
 "country": {"code":"GM","name":"Gambia","slug":"gambia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":145,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":22,"terms":108,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":145,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":25,"terms":108,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOSHEg8w","name":"plan-and-build","nameWithOwner":"jattanjie21/plan-and-build","url":"https://github.com/jattanjie21/plan-and-build","description":"A Claude Code skill that turns a vague feature idea or bug report into working, tested code.","stars":18,"forks":7,"primaryLanguage":"Shell","license":null,"createdAt":"2026-04-19T20:37:45Z","pushedAt":"2026-10-15T07:25:48Z","archived":false,"owner":{"login":"jattanjie21","name":"Modou Lamin","type":"User","url":"https://github.com/jattanjie21","location":"The Gambia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOLBJzJw","name":"awwwards-landing-page-next-framermotion-gsap","nameWithOwner":"PaAmatJow/awwwards-landing-page-next-framermotion-gsap","url":"https://github.com/PaAmatJow/awwwards-landing-page-next-framermotion-gsap","description":null,"stars":18,"forks":1,"primaryLanguage":"TypeScript","license":null,"createdAt":"2024-01-05T13:46:42Z","pushedAt":"2024-01-05T13:47:21Z","archived":false,"owner":{"login":"PaAmatJow","name":"Pa Amat Jow","type":"User","url":"https://github.com/PaAmatJow","location":"Banjul, The Gambia.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOOxgC8w","name":"Heart-Failure","nameWithOwner":"afgai/Heart-Failure","url":"https://github.com/afgai/Heart-Failure","description":null,"stars":0,"forks":0,"primaryLanguage":"R","license":null,"createdAt":"2025-05-27T15:58:00Z","pushedAt":"2025-05-27T16:18:34Z","archived":false,"owner":{"login":"afgai","name":"Aji Fatou Gai","type":"User","url":"https://github.com/afgai","location":"The Gambia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOPTWW0Q","name":"coming-soon","nameWithOwner":"africsinc/coming-soon","url":"https://github.com/africsinc/coming-soon","description":"Coming Soon Website","stars":0,"forks":0,"primaryLanguage":"CSS","license":null,"createdAt":"2025-07-26T23:01:21Z","pushedAt":"2025-07-26T23:46:20Z","archived":false,"owner":{"login":"africsinc","name":"Africs Inc","type":"Organization","url":"https://github.com/africsinc","location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "03ba1f6d1561e3b8",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "86bab3948b0ac1a7",
+"updatedAt": "2026-12-14T00:27:15.221Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-14T00:27:15.221Z"
 }

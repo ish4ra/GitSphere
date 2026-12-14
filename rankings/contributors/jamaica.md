@@ -44,10 +44,10 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Frulko"><img src="https://avatars.githubusercontent.com/u/1645157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frulko"><b>Guillaume Dumoulin</b></a><br><sub>&#64;Frulko · 175 followers</sub></td>
+<td><a href="https://github.com/Frulko"><img src="https://avatars.githubusercontent.com/u/1645157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frulko"><b>Guillaume Dumoulin</b></a><br><sub>&#64;Frulko · 174 followers</sub></td>
 <td align="right"><b>5,008</b></td>
-<td align="right">4,982</td>
-<td align="right">4</td>
+<td align="right">4,986</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -117,9 +117,9 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/theonlychant"><img src="https://avatars.githubusercontent.com/u/126305902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theonlychant"><b>chant(ψαλμός)</b></a><br><sub>&#64;theonlychant · 19 followers</sub></td>
-<td align="right"><b>494</b></td>
-<td align="right">387</td>
-<td align="right">50</td>
+<td align="right"><b>506</b></td>
+<td align="right">396</td>
+<td align="right">52</td>
 <td align="right">5</td>
 <td align="right">6</td>
 </tr>
@@ -206,21 +206,21 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/m-oniqu3"><img src="https://avatars.githubusercontent.com/u/55692227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-oniqu3"><b>monique</b></a><br><sub>&#64;m-oniqu3 · 226 followers</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">246</td>
-<td align="right">17</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/crypto-cmd"><img src="https://avatars.githubusercontent.com/u/54287503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crypto-cmd"><b>Orville Daley</b></a><br><sub>&#64;crypto-cmd · 18 followers</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">219</td>
 <td align="right">30</td>
 <td align="right">0</td>
 <td align="right">6</td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/m-oniqu3"><img src="https://avatars.githubusercontent.com/u/55692227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-oniqu3"><b>monique</b></a><br><sub>&#64;m-oniqu3 · 224 followers</sub></td>
+<td align="right"><b>255</b></td>
+<td align="right">234</td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">23</td>

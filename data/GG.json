@@ -5,7 +5,7 @@
 "country": {"code":"GG","name":"Guernsey","slug":"guernsey"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":138,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":24,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":138,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":24,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOK9-v8A","name":"precognition.nvim","nameWithOwner":"tris203/precognition.nvim","url":"https://github.com/tris203/precognition.nvim","description":"💭👀precognition.nvim - Precognition uses virtual text and gutter signs to show available motions.","stars":1392,"forks":18,"primaryLanguage":"Lua","license":{"spdxId":"MIT"},"createdAt":"2023-12-26T23:49:41Z","pushedAt":"2026-12-12T10:00:24Z","archived":false,"owner":{"login":"tris203","name":"Tristan Knight","type":"User","url":"https://github.com/tris203","location":"Guernsey","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNzkxNzQ1","name":"DamienGKit","nameWithOwner":"damieng/DamienGKit","url":"https://github.com/damieng/DamienGKit","description":"Useful utility classes and helpers from DamienG.com","stars":264,"forks":159,"primaryLanguage":"C#","license":{"spdxId":"NOASSERTION"},"createdAt":"2011-05-24T04:49:03Z","pushedAt":"2026-05-21T14:09:06Z","archived":false,"owner":{"login":"damieng","name":"Damien Guard","type":"User","url":"https://github.com/damieng","location":"Guernsey","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNjA3MTg1MA==","name":"PHP-App-Engine-patch-for-DrEdit","nameWithOwner":"IanGSYOLD/PHP-App-Engine-patch-for-DrEdit","url":"https://github.com/IanGSYOLD/PHP-App-Engine-patch-for-DrEdit","description":"A patch for the DrEdit (Google Drive Editor) example code, to allow it to run on Google App Engine","stars":0,"forks":0,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2014-01-20T13:47:36Z","pushedAt":"2014-01-20T14:43:19Z","archived":false,"owner":{"login":"IanGSYOLD","name":null,"type":"User","url":"https://github.com/IanGSYOLD","location":"Guernsey","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOS7Iq4g","name":"Jundie","nameWithOwner":"jligtas/Jundie","url":"https://github.com/jligtas/Jundie","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-06-15T09:04:48Z","pushedAt":"2026-06-15T09:04:49Z","archived":false,"owner":{"login":"jligtas","name":"Jundie","type":"User","url":"https://github.com/jligtas","location":"guernsey","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "7f1b68b181587e35",
-"updatedAt": "2026-12-13T23:31:21.105Z",
+"contentHash": "f801e031b7fc3428",
+"updatedAt": "2026-12-14T00:27:15.221Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T23:31:21.105Z"
+"generatedAt": "2026-12-14T00:27:15.221Z"
 }

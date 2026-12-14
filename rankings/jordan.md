@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/AliOsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliOsm/Harvard-CS50"><b>AliOsm/Harvard-CS50</b></a><br><sub>Here is all CS50 problem sets solutions</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">26</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/hussc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hussc/DimensionsPickerView"><b>hussc/DimensionsPickerView</b></a></td>
 <td align="right"><b>53</b></td>
 <td align="right">7</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/IbraheemTuffaha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IbraheemTuffaha/python-fastapi-template"><b>IbraheemTuffaha/python-fastapi-template</b></a><br><sub>A template for a Python FastAPI service with uv &amp; Devcontainer</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/mohaidr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohaidr/lps-tool"><b>mohaidr/lps-tool</b></a><br><sub>Load Performance Stress Testing Tool</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-trpc-shield-generator"><b>omar-dulaimi/prisma-trpc-shield-generator</b></a><br><sub>Prisma +2 generator to emit a tRPC shield from your Prisma schema</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/TasksTracker.ContainerApps"><b>tjoudeh/TasksTracker.ContainerApps</b></a><br><sub>Sample repository to cover Azure Container Apps and Dapr Integration. Detailed tutorial can be found on the link below</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">25</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -736,15 +736,15 @@
 | Python | 16 | ███████▌ | 2.1k | #22 <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k">tamerthamoqa/facenet-pytorch-glint360k</a> |
 | TypeScript | 11 | █████▏ | 3.3k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
 | JavaScript | 11 | █████▏ | 1.8k | #8 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
-| C# | 9 | ████▎ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
+| C# | 8 | ███▊ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
 | No language detected | 7 | ███▎ | 968 | #15 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
 | Java | 6 | ██▉ | 1.5k | #13 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
 | Jupyter Notebook | 5 | ██▍ | 349 | #58 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
 | Go | 3 | █▍ | 453 | #30 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
+| C | 3 | █▍ | 220 | #66 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
 | C++ | 2 | █ | 273 | #45 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
 | Kotlin | 2 | █ | 267 | #41 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
 | Ruby | 2 | █ | 198 | #50 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
-| C | 2 | █ | 167 | #66 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
 | AutoHotkey | 1 | ▌ | 290 | #17 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
 | PHP | 1 | ▌ | 254 | #21 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
 | PowerShell | 1 | ▌ | 125 | #48 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |
@@ -760,8 +760,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 50 stars; 150 attributed candidates are tracked.
-- 130 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 52 stars; 150 attributed candidates are tracked.
+- 120 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

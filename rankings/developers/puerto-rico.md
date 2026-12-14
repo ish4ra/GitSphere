@@ -654,58 +654,58 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/gerardojbaez"><img src="https://avatars.githubusercontent.com/u/11788389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gerardojbaez"><b>Gerardo Baez</b></a><br><sub>&#64;gerardojbaez</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">23</td>
-<td><sub>Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/MelodyHSong"><img src="https://avatars.githubusercontent.com/u/55931729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelodyHSong"><b>𖤐 Melody H. Song 𖤐</b></a><br><sub>&#64;MelodyHSong</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">17</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/rbenitezpagan"><img src="https://avatars.githubusercontent.com/u/11214492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbenitezpagan"><b>Ramon Benitez-Pagan</b></a><br><sub>&#64;rbenitezpagan</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">9</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/josequinonesborrero"><img src="https://avatars.githubusercontent.com/u/4913274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josequinonesborrero"><b>JQ</b></a><br><sub>&#64;josequinonesborrero</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">7</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/ChristianPerez34"><img src="https://avatars.githubusercontent.com/u/22486123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristianPerez34"><b>Christian Perez Villanueva</b></a><br><sub>&#64;ChristianPerez34</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">51</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/nashalysf"><img src="https://avatars.githubusercontent.com/u/107204057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nashalysf"><b>Nashalys Fernandez</b></a><br><sub>&#64;nashalysf</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">51</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/diegofigs"><img src="https://avatars.githubusercontent.com/u/12281609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegofigs"><b>Diego Figueroa</b></a><br><sub>&#64;diegofigs</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">38</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/M4rqu1705"><img src="https://avatars.githubusercontent.com/u/16637062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M4rqu1705"><b>Marcos R. Pesante Colón</b></a><br><sub>&#64;M4rqu1705</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">29</td>
+<td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/gerardojbaez"><img src="https://avatars.githubusercontent.com/u/11788389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gerardojbaez"><b>Gerardo Baez</b></a><br><sub>&#64;gerardojbaez</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">23</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>

@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/mtjikuzu"><img src="https://avatars.githubusercontent.com/u/1013140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtjikuzu"><b>Mbaunguraije Tjikuzu</b></a><br><sub>&#64;mtjikuzu</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>

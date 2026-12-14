@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea-bissau.md">⭐<br><sub>Repositories</sub><br><sub>🟡 16</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 57</sub> | <a href="../contributors/guinea-bissau.md">🔥<br><sub>Contributors</sub><br><sub>🟡 23</sub></a> |
+| <a href="../guinea-bissau.md">⭐<br><sub>Repositories</sub><br><sub>🟡 22</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 58</sub> | <a href="../contributors/guinea-bissau.md">🔥<br><sub>Contributors</sub><br><sub>🟡 23</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>57</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;146 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;146 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GW.json">JSON</a>
 
 </div>
 
@@ -395,27 +395,34 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/izequielnanque"><img src="https://avatars.githubusercontent.com/u/11791732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izequielnanque"><b>nizequiel</b></a><br><sub>&#64;izequielnanque</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>canchungo</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/jailsonpeti"><img src="https://avatars.githubusercontent.com/u/163205800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jailsonpeti"><b>jailsonpeti</b></a><br><sub>&#64;jailsonpeti</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Bissau, Guinea Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Marcio966-boop"><img src="https://avatars.githubusercontent.com/u/215594319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcio966-boop"><b>Marcio</b></a><br><sub>&#64;Marcio966-boop</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guinea-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/MDjaloTech"><img src="https://avatars.githubusercontent.com/u/110613138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MDjaloTech"><b>Mamadu Mutar S Djalo</b></a><br><sub>&#64;MDjaloTech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Bissau, Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/quintinoramalho"><img src="https://avatars.githubusercontent.com/u/201829791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quintinoramalho"><b>quintinoramalho</b></a><br><sub>&#64;quintinoramalho</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -446,8 +453,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 57 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 25 of 49 in round 1.
+- Organizations are excluded. 58 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 28 of 49 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -89,21 +89,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/cheikhtourad19"><img src="https://avatars.githubusercontent.com/u/123180393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheikhtourad19"><b>Gheith</b></a><br><sub>&#64;cheikhtourad19 · 3 followers</sub></td>
-<td align="right"><b>338</b></td>
-<td align="right">315</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/AymanMady"><img src="https://avatars.githubusercontent.com/u/126827455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AymanMady"><b>Bechir Mady</b></a><br><sub>&#64;AymanMady · 157 followers</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">291</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/cheikhtourad19"><img src="https://avatars.githubusercontent.com/u/123180393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheikhtourad19"><b>Gheith</b></a><br><sub>&#64;cheikhtourad19 · 3 followers</sub></td>
+<td align="right"><b>317</b></td>
+<td align="right">296</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/LeminEly"><img src="https://avatars.githubusercontent.com/u/208537302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeminEly"><b>Lemin</b></a><br><sub>&#64;LeminEly · 33 followers</sub></td>
-<td align="right"><b>254</b></td>
-<td align="right">186</td>
-<td align="right">25</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/abdallahisouvi"><img src="https://avatars.githubusercontent.com/u/146297467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallahisouvi"><b>Abdallahisouvi</b></a><br><sub>&#64;abdallahisouvi · 1 followers</sub></td>
 <td align="right"><b>246</b></td>
 <td align="right">240</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/LeminEly"><img src="https://avatars.githubusercontent.com/u/208537302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeminEly"><b>Lemin</b></a><br><sub>&#64;LeminEly · 33 followers</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">175</td>
+<td align="right">25</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -973,7 +973,7 @@
 | 6 | [Amar](https://github.com/amarjedou1993) <sub>&#64;amarjedou1993</sub> | **33** | #19 |
 | 7 | [saeedbark](https://github.com/saeedbark) <sub>&#64;saeedbark</sub> | **31** | #25 |
 | 8 | [Lhacen Med](https://github.com/LhacenMed) <sub>&#64;LhacenMed</sub> | **29** | #5 |
-| 9 | [Lemin](https://github.com/LeminEly) <sub>&#64;LeminEly</sub> | **25** | #12 |
+| 9 | [Lemin](https://github.com/LeminEly) <sub>&#64;LeminEly</sub> | **25** | #13 |
 | 10 | [Cheikh Nahoui Sidi Mohamed](https://github.com/Cheikhnahoui) <sub>&#64;Cheikhnahoui</sub> | **18** | #11 |
 
 </details>
@@ -1004,9 +1004,9 @@
 | 5 | [Sidi Eyel](https://github.com/SidiEyel) <sub>&#64;SidiEyel</sub> | **7** | #44 |
 | 6 | [secret-moctar](https://github.com/secret-moctar) <sub>&#64;secret-moctar</sub> | **4** | #27 |
 | 7 | [Mamadou Aly Sy](https://github.com/MamadouAlySy) <sub>&#64;MamadouAlySy</sub> | **4** | #47 |
-| 8 | [Gheith](https://github.com/cheikhtourad19) <sub>&#64;cheikhtourad19</sub> | **3** | #8 |
-| 9 | [Aziz](https://github.com/aziz0x00) <sub>&#64;aziz0x00</sub> | **3** | #55 |
-| 10 | [Lhacen Med](https://github.com/LhacenMed) <sub>&#64;LhacenMed</sub> | **2** | #5 |
+| 8 | [Aziz](https://github.com/aziz0x00) <sub>&#64;aziz0x00</sub> | **3** | #55 |
+| 9 | [Lhacen Med](https://github.com/LhacenMed) <sub>&#64;LhacenMed</sub> | **2** | #5 |
+| 10 | [Mohamed Sabbar](https://github.com/medsabbar) <sub>&#64;medsabbar</sub> | **2** | #58 |
 
 </details>
 

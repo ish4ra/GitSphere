@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 70</sub> | <a href="./developers/curacao.md">👥<br><sub>Developers</sub><br><sub>🟢 84</sub></a> | <a href="./contributors/curacao.md">🔥<br><sub>Contributors</sub><br><sub>🟢 37</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 72</sub> | <a href="./developers/curacao.md">👥<br><sub>Developers</sub><br><sub>🟢 84</sub></a> | <a href="./contributors/curacao.md">🔥<br><sub>Contributors</sub><br><sub>🟢 37</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>70</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;602 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>72</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;603 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CW.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/spreadpaper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spreadpaper/SpreadPaper"><b>spreadpaper/SpreadPaper</b></a><br><sub>macOS utility to spread one high resolution wallpaper over multiple monitors</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">9</td>
 <td>Swift</td>
 </tr>
@@ -479,34 +479,48 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/spreadpaper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spreadpaper/spreadpaper.github.io"><b>spreadpaper/spreadpaper.github.io</b></a><br><sub>Redirects the retired GitHub Pages addresses to spreadpaper.app</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/spreadpaper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spreadpaper/website"><b>spreadpaper/website</b></a><br><sub>The SpreadPaper website</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Astro</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/Stargue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stargue/docker-rainloop"><b>Stargue/docker-rainloop</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/sunliferealtyllc-creator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunliferealtyllc-creator/Sunlife"><b>sunliferealtyllc-creator/Sunlife</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/theowlsden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theowlsden/portfolio"><b>theowlsden/portfolio</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Tigerannaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tigerannaid/Chuchubi-festivo"><b>Tigerannaid/Chuchubi-festivo</b></a><br><sub>first code trainings</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/VerticalStudio-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VerticalStudio-ai/vertai-token"><b>VerticalStudio-ai/vertai-token</b></a><br><sub>This is the official source code of the $VERTAI token deployment.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -518,26 +532,27 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by No language detected (23 repositories)</summary>
+<summary><b>18 languages</b> — led by No language detected (23 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 23 | ████████ | 136 | #1 <a href="https://github.com/Whale-io/lets-play-a-game">Whale-io/lets-play-a-game</a> |
 | JavaScript | 12 | ████▏ | 117 | #3 <a href="https://github.com/schroef/AnimDessin2">schroef/AnimDessin2</a> |
 | TypeScript | 9 | ███▏ | 11 | #10 <a href="https://github.com/Kolektivo/geonft-registry-monorepo">Kolektivo/geonft-registry-monorepo</a> |
-| HTML | 6 | ██▏ | 0 | #25 <a href="https://github.com/Iceberg-Multiservices/Iceberg-Multiservices.github.io">Iceberg-Multiservices/Iceberg-Multiserv…</a> |
+| HTML | 7 | ██▍ | 0 | #25 <a href="https://github.com/Iceberg-Multiservices/Iceberg-Multiservices.github.io">Iceberg-Multiservices/Iceberg-Multiserv…</a> |
 | Python | 4 | █▍ | 78 | #5 <a href="https://github.com/schroef/Extra-Image-List">schroef/Extra-Image-List</a> |
 | C# | 2 | ▊ | 8 | #7 <a href="https://github.com/rust-app-io/plugin">rust-app-io/plugin</a> |
 | Solidity | 2 | ▊ | 2 | #12 <a href="https://github.com/EcoLabsHQ/Ecosystem-Accounts">EcoLabsHQ/Ecosystem-Accounts</a> |
 | Java | 2 | ▊ | 0 | #53 <a href="https://github.com/MaicaLoui/patternAPI">MaicaLoui/patternAPI</a> |
 | PHP | 2 | ▊ | 0 | #35 <a href="https://github.com/cattlea/HTML_Template_IT">cattlea/HTML&#95;Template&#95;IT</a> |
-| Swift | 1 | ▍ | 119 | #2 <a href="https://github.com/spreadpaper/SpreadPaper">spreadpaper/SpreadPaper</a> |
+| Swift | 1 | ▍ | 120 | #2 <a href="https://github.com/spreadpaper/SpreadPaper">spreadpaper/SpreadPaper</a> |
 | ASP | 1 | ▍ | 91 | #4 <a href="https://github.com/RubenCUR/ShaderGraph-Examples">RubenCUR/ShaderGraph-Examples</a> |
 | Kotlin | 1 | ▍ | 32 | #6 <a href="https://github.com/JObersi10/apple-music-tv">JObersi10/apple-music-tv</a> |
 | Pascal | 1 | ▍ | 6 | #8 <a href="https://github.com/dwarfland/Steps">dwarfland/Steps</a> |
 | Shell | 1 | ▍ | 1 | #23 <a href="https://github.com/Smart-Outsourcing-Business-Consulting/odoo_iot_research">Smart-Outsourcing-Business-Consulting/o…</a> |
 | Vim Script | 1 | ▍ | 1 | #21 <a href="https://github.com/r3c4ll/my-vim-config">r3c4ll/my-vim-config</a> |
-| Dockerfile | 1 | ▍ | 0 | #66 <a href="https://github.com/Stargue/docker-rainloop">Stargue/docker-rainloop</a> |
+| Astro | 1 | ▍ | 0 | #67 <a href="https://github.com/spreadpaper/website">spreadpaper/website</a> |
+| Dockerfile | 1 | ▍ | 0 | #68 <a href="https://github.com/Stargue/docker-rainloop">Stargue/docker-rainloop</a> |
 | Rust | 1 | ▍ | 0 | #44 <a href="https://github.com/drasil-apps/storacha-ucan">drasil-apps/storacha-ucan</a> |
 
 </details>
@@ -547,8 +562,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 70 attributed candidates are tracked.
-- 76 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 72 attributed candidates are tracked.
+- 75 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 06 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

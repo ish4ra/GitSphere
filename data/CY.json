@@ -5,7 +5,7 @@
 "country": {"code":"CY","name":"Cyprus","slug":"cyprus"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":331,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":111,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":105,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":331,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":110,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":105,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk2MjcxMjg5OQ==","name":"AdGuardHome","nameWithOwner":"AdguardTeam/AdGuardHome","url":"https://github.com/AdguardTeam/AdGuardHome","description":"Network-wide ads & trackers blocking DNS server","stars":39265,"forks":2670,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2016-07-06T10:31:47Z","pushedAt":"2026-12-11T13:07:49Z","archived":false,"owner":{"login":"AdguardTeam","name":"AdGuard","type":"Organization","url":"https://github.com/AdguardTeam","location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTQ4MTMzOA==","name":"core-js","nameWithOwner":"zloirock/core-js","url":"https://github.com/zloirock/core-js","description":"Standard Library","stars":25513,"forks":1668,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2013-07-17T16:32:27Z","pushedAt":"2026-12-12T19:35:23Z","archived":false,"owner":{"login":"zloirock","name":"Denis Pushkarev","type":"User","url":"https://github.com/zloirock","location":"Cyprus, Larnaca","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk0NDU5NzM0OQ==","name":"AdguardForMac","nameWithOwner":"AdguardTeam/AdguardForMac","url":"https://github.com/AdguardTeam/AdguardForMac","description":"Open bug tracker for Mac version of AdGuard","stars":332,"forks":18,"primaryLanguage":null,"license":null,"createdAt":"2015-10-20T09:55:57Z","pushedAt":"2026-12-09T10:39:06Z","archived":false,"owner":{"login":"AdguardTeam","name":"AdGuard","type":"Organization","url":"https://github.com/AdguardTeam","location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMTQwNTAxOTY=","name":"backendinterview","nameWithOwner":"arturpanteleev/backendinterview","url":"https://github.com/arturpanteleev/backendinterview","description":"Памятка Backend разработчика по прохождению собеседованй","stars":331,"forks":59,"primaryLanguage":"CSS","license":null,"createdAt":"2017-12-12T23:31:48Z","pushedAt":"2025-03-16T11:08:17Z","archived":false,"owner":{"login":"arturpanteleev","name":"Artur Panteleev","type":"User","url":"https://github.com/arturpanteleev","location":"Limassol","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "ee0750e2835ddd8b",
-"updatedAt": "2026-12-13T22:43:05.912Z",
+"contentHash": "33f0948c978a316d",
+"updatedAt": "2026-12-14T00:27:15.221Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T22:43:05.912Z"
+"generatedAt": "2026-12-14T00:27:15.221Z"
 }

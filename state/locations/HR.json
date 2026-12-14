@@ -6,9 +6,9 @@
 "terms": {"count":145,"fingerprint":"145:f56f93a7"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Croatia","kind":"users","queue":[{"metric":[12,23],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:00:12.714Z","stats":{"splits":23,"leaves":22,"pages":31}},
+"active": {"term":"Croatia","kind":"users","queue":[{"metric":[12,23],"created":null,"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:00:12.714Z","stats":{"splits":23,"leaves":22,"pages":37}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":54,"pages":31,"accounts":564},
+"stats": {"requests":60,"pages":37,"accounts":864},
 "updatedAt": "2026-11-23T03:00:12.714Z"
 }
