@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/jeasoft"><img src="https://avatars.githubusercontent.com/u/424073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeasoft"><b>Jearel Alcantara</b></a><br><sub>&#64;jeasoft · 86 followers</sub></td>
+<td><a href="https://github.com/jeasoft"><img src="https://avatars.githubusercontent.com/u/424073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeasoft"><b>Jearel Alcantara</b></a><br><sub>&#64;jeasoft · 85 followers</sub></td>
 <td align="right"><b>661</b></td>
 <td align="right">657</td>
 <td align="right">2</td>
@@ -368,21 +368,21 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/ecabrerar"><img src="https://avatars.githubusercontent.com/u/2789130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ecabrerar"><b>Eudris Cabrera Rodriguez</b></a><br><sub>&#64;ecabrerar · 109 followers</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">83</td>
-<td align="right">22</td>
-<td align="right">0</td>
-<td align="right">93</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/jpatryck04"><img src="https://avatars.githubusercontent.com/u/150725883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jpatryck04"><b>Patryck Yandell Jimenez Ogando</b></a><br><sub>&#64;jpatryck04 · 0 followers</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">153</td>
 <td align="right">34</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/ecabrerar"><img src="https://avatars.githubusercontent.com/u/2789130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ecabrerar"><b>Eudris Cabrera Rodriguez</b></a><br><sub>&#64;ecabrerar · 109 followers</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">76</td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">93</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -467,6 +467,15 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/vacax"><img src="https://avatars.githubusercontent.com/u/4897458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vacax"><b>Carlos Camacho</b></a><br><sub>&#64;vacax · 120 followers</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">84</td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/Bencosme039498"><img src="https://avatars.githubusercontent.com/u/102877991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bencosme039498"><b>Juan Alejandro BENCOSME DIAZ</b></a><br><sub>&#64;Bencosme039498 · 3 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">90</td>
@@ -475,7 +484,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/eduardotejeda"><img src="https://avatars.githubusercontent.com/u/30300333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eduardotejeda"><b>Eduardo Tejeda</b></a><br><sub>&#64;eduardotejeda · 105 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">113</td>
@@ -484,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/ElvisGarcia009"><img src="https://avatars.githubusercontent.com/u/190746316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElvisGarcia009"><b>Elvis García</b></a><br><sub>&#64;ElvisGarcia009 · 1 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">95</td>
@@ -493,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/elvladi15"><img src="https://avatars.githubusercontent.com/u/53945940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elvladi15"><b>Vladimir Francisco Díaz</b></a><br><sub>&#64;elvladi15 · 0 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">110</td>
@@ -502,22 +511,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/eduardoejp"><img src="https://avatars.githubusercontent.com/u/245700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eduardoejp"><b>Eduardo Julián</b></a><br><sub>&#64;eduardoejp · 93 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">107</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/vacax"><img src="https://avatars.githubusercontent.com/u/4897458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vacax"><b>Carlos Camacho</b></a><br><sub>&#64;vacax · 120 followers</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">74</td>
-<td align="right">18</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/luisvent"><img src="https://avatars.githubusercontent.com/u/16118002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisvent"><b>Luis Ventura</b></a><br><sub>&#64;luisvent · 69 followers</sub></td>
+<td><a href="https://github.com/luisvent"><img src="https://avatars.githubusercontent.com/u/16118002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisvent"><b>Luis Ventura</b></a><br><sub>&#64;luisvent · 68 followers</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">82</td>
 <td align="right">1</td>
@@ -1021,7 +1021,7 @@
 | 🥇 | [Adrian Alvarez Gonzalez](https://github.com/AlvaGonz) <sub>&#64;AlvaGonz</sub> | **223** | #3 |
 | 🥈 | [Victor Rosario](https://github.com/Victor1890) <sub>&#64;Victor1890</sub> | **206** | #14 |
 | 🥉 | [Jorge Acosta](https://github.com/JLAcostaEC) <sub>&#64;JLAcostaEC</sub> | **99** | #23 |
-| 4 | [Eudris Cabrera Rodriguez](https://github.com/ecabrerar) <sub>&#64;ecabrerar</sub> | **93** | #39 |
+| 4 | [Eudris Cabrera Rodriguez](https://github.com/ecabrerar) <sub>&#64;ecabrerar</sub> | **93** | #40 |
 | 5 | [Ricardo Fernández Serrata](https://github.com/Rudxain) <sub>&#64;Rudxain</sub> | **90** | #13 |
 | 6 | [DenisseDelaCruz12](https://github.com/DenisseDelaCruz12) <sub>&#64;DenisseDelaCruz12</sub> | **84** | #45 |
 | 7 | [Pedro Hernández](https://github.com/peopleworks) <sub>&#64;peopleworks</sub> | **56** | #4 |
@@ -1035,7 +1035,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 182 of 1,112 discovered developers (930 awaiting measurement).
+- **Measured:** 182 of 1,113 discovered developers (931 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 134 in round 1.

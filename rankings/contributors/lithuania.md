@@ -81,11 +81,11 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/savonarola"><img src="https://avatars.githubusercontent.com/u/4236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/savonarola"><b>Ilia Averianov</b></a><br><sub>&#64;savonarola · 121 followers</sub></td>
-<td align="right"><b>2,267</b></td>
-<td align="right">1,739</td>
-<td align="right">204</td>
-<td align="right">300</td>
-<td align="right">4</td>
+<td align="right"><b>2,075</b></td>
+<td align="right">1,540</td>
+<td align="right">199</td>
+<td align="right">312</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/p12tic"><img src="https://avatars.githubusercontent.com/u/1056711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p12tic"><b>Povilas Kanapickas</b></a><br><sub>&#64;p12tic · 257 followers</sub></td>
+<td><a href="https://github.com/p12tic"><img src="https://avatars.githubusercontent.com/u/1056711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p12tic"><b>Povilas Kanapickas</b></a><br><sub>&#64;p12tic · 256 followers</sub></td>
 <td align="right"><b>1,509</b></td>
 <td align="right">1,140</td>
 <td align="right">106</td>
@@ -243,10 +243,10 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/GiedriusS"><img src="https://avatars.githubusercontent.com/u/2377233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiedriusS"><b>Giedrius Statkevičius</b></a><br><sub>&#64;GiedriusS · 108 followers</sub></td>
-<td align="right"><b>630</b></td>
-<td align="right">343</td>
+<td align="right"><b>612</b></td>
+<td align="right">333</td>
 <td align="right">101</td>
-<td align="right">176</td>
+<td align="right">168</td>
 <td align="right">8</td>
 </tr>
 <tr>
@@ -958,7 +958,7 @@
 | 6 | [Arnas Donauskas](https://github.com/ArnasDon) <sub>&#64;ArnasDon</sub> | **376** | #19 |
 | 7 | [Donatas Abraitis](https://github.com/ton31337) <sub>&#64;ton31337</sub> | **275** | #12 |
 | 8 | [Roman Kelesidis](https://github.com/belomaxorka) <sub>&#64;belomaxorka</sub> | **252** | #15 |
-| 9 | [Ilia Averianov](https://github.com/savonarola) <sub>&#64;savonarola</sub> | **204** | #7 |
+| 9 | [Ilia Averianov](https://github.com/savonarola) <sub>&#64;savonarola</sub> | **199** | #7 |
 | 10 | [M](https://github.com/blinkinglight) <sub>&#64;blinkinglight</sub> | **157** | #4 |
 
 </details>
@@ -973,9 +973,9 @@
 | 🥉 | [Donatas Abraitis](https://github.com/ton31337) <sub>&#64;ton31337</sub> | **424** | #12 |
 | 4 | [Igor Savin](https://github.com/kibertoad) <sub>&#64;kibertoad</sub> | **340** | #1 |
 | 5 | [Keith Hall](https://github.com/keith-hall) <sub>&#64;keith-hall</sub> | **339** | #9 |
-| 6 | [Ilia Averianov](https://github.com/savonarola) <sub>&#64;savonarola</sub> | **300** | #7 |
+| 6 | [Ilia Averianov](https://github.com/savonarola) <sub>&#64;savonarola</sub> | **312** | #7 |
 | 7 | [Povilas Kanapickas](https://github.com/p12tic) <sub>&#64;p12tic</sub> | **229** | #13 |
-| 8 | [Giedrius Statkevičius](https://github.com/GiedriusS) <sub>&#64;GiedriusS</sub> | **176** | #25 |
+| 8 | [Giedrius Statkevičius](https://github.com/GiedriusS) <sub>&#64;GiedriusS</sub> | **168** | #25 |
 | 9 | [M](https://github.com/blinkinglight) <sub>&#64;blinkinglight</sub> | **117** | #4 |
 | 10 | [Andžej Maciusovič](https://github.com/anjmao) <sub>&#64;anjmao</sub> | **81** | #45 |
 
@@ -1003,7 +1003,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 1,231 discovered developers (1,066 awaiting measurement).
+- **Measured:** 165 of 1,233 discovered developers (1,068 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 135 in round 1.

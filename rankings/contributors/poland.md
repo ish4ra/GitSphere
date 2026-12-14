@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/dex4er"><img src="https://avatars.githubusercontent.com/u/174367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dex4er"><b>Piotr Roszatycki</b></a><br><sub>&#64;dex4er · 119 followers</sub></td>
+<td align="right"><b>4,239</b></td>
+<td align="right">2,323</td>
+<td align="right">1,212</td>
+<td align="right">30</td>
+<td align="right">629</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/Simek"><img src="https://avatars.githubusercontent.com/u/719641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simek"><b>Bartosz Kaszubowski</b></a><br><sub>&#64;Simek · 476 followers</sub></td>
 <td align="right"><b>4,187</b></td>
 <td align="right">2,033</td>
 <td align="right">1,201</td>
 <td align="right">891</td>
 <td align="right">21</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/dex4er"><img src="https://avatars.githubusercontent.com/u/174367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dex4er"><b>Piotr Roszatycki</b></a><br><sub>&#64;dex4er · 119 followers</sub></td>
-<td align="right"><b>4,069</b></td>
-<td align="right">2,202</td>
-<td align="right">1,183</td>
-<td align="right">24</td>
-<td align="right">613</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Andarist"><img src="https://avatars.githubusercontent.com/u/9800850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andarist"><b>Mateusz Burzyński</b></a><br><sub>&#64;Andarist · 2,326 followers</sub></td>
+<td><a href="https://github.com/Andarist"><img src="https://avatars.githubusercontent.com/u/9800850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andarist"><b>Mateusz Burzyński</b></a><br><sub>&#64;Andarist · 2,325 followers</sub></td>
 <td align="right"><b>2,258</b></td>
 <td align="right">578</td>
 <td align="right">1,112</td>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/thetarnav"><img src="https://avatars.githubusercontent.com/u/24491503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thetarnav"><b>Damian Tarnawski</b></a><br><sub>&#64;thetarnav · 251 followers</sub></td>
+<td><a href="https://github.com/thetarnav"><img src="https://avatars.githubusercontent.com/u/24491503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thetarnav"><b>Damian Tarnawski</b></a><br><sub>&#64;thetarnav · 250 followers</sub></td>
 <td align="right"><b>1,447</b></td>
 <td align="right">1,320</td>
 <td align="right">53</td>
@@ -467,21 +467,21 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/sulmar"><img src="https://avatars.githubusercontent.com/u/779025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sulmar"><b>Marcin Sulecki</b></a><br><sub>&#64;sulmar · 120 followers</sub></td>
-<td align="right"><b>1,007</b></td>
-<td align="right">921</td>
-<td align="right">5</td>
-<td align="right">1</td>
-<td align="right">56</td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/marcingrzejszczak"><img src="https://avatars.githubusercontent.com/u/3297437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcingrzejszczak"><b>Marcin Grzejszczak</b></a><br><sub>&#64;marcingrzejszczak · 894 followers</sub></td>
 <td align="right"><b>974</b></td>
 <td align="right">711</td>
 <td align="right">218</td>
 <td align="right">9</td>
 <td align="right">32</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/sulmar"><img src="https://avatars.githubusercontent.com/u/779025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sulmar"><b>Marcin Sulecki</b></a><br><sub>&#64;sulmar · 120 followers</sub></td>
+<td align="right"><b>906</b></td>
+<td align="right">816</td>
+<td align="right">8</td>
+<td align="right">1</td>
+<td align="right">56</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -958,7 +958,7 @@
 | 122 | [Michal Papis](https://github.com/mpapis) <sub>&#64;mpapis</sub> | **92** | 72 | 12 | 1 | 2 |
 | 123 | [Dariusz Rybicki](https://github.com/darrarski) <sub>&#64;darrarski</sub> | **91** | 68 | 15 | 0 | 3 |
 | 124 | [Jacek Złydach](https://github.com/TeMPOraL) <sub>&#64;TeMPOraL</sub> | **90** | 65 | 19 | 1 | 1 |
-| 125 | [Andrzej Śliwa](https://github.com/andrzejsliwa) <sub>&#64;andrzejsliwa</sub> | **80** | 68 | 0 | 0 | 0 |
+| 125 | [Andrzej Śliwa](https://github.com/andrzejsliwa) <sub>&#64;andrzejsliwa</sub> | **81** | 68 | 0 | 0 | 0 |
 | 126 | [Vitaly Shukela](https://github.com/vi) <sub>&#64;vi</sub> | **79** | 36 | 1 | 1 | 38 |
 | 127 | [hanks](https://github.com/hanks-zyh) <sub>&#64;hanks-zyh</sub> | **64** | 57 | 2 | 0 | 0 |
 | 128 | [Mariusz Nowak](https://github.com/medikoo) <sub>&#64;medikoo</sub> | **58** | 46 | 1 | 0 | 7 |
@@ -999,8 +999,8 @@
 | 4 | [Bartek Iwańczuk](https://github.com/bartlomieju) <sub>&#64;bartlomieju</sub> | **2,201** | #6 |
 | 5 | [Lukasz Gornicki](https://github.com/derberg) <sub>&#64;derberg</sub> | **1,584** | #10 |
 | 6 | [Piotr Monwid-Olechnowicz](https://github.com/hasparus) <sub>&#64;hasparus</sub> | **1,250** | #5 |
-| 7 | [Bartosz Kaszubowski](https://github.com/Simek) <sub>&#64;Simek</sub> | **1,201** | #11 |
-| 8 | [Piotr Roszatycki](https://github.com/dex4er) <sub>&#64;dex4er</sub> | **1,183** | #12 |
+| 7 | [Piotr Roszatycki](https://github.com/dex4er) <sub>&#64;dex4er</sub> | **1,212** | #11 |
+| 8 | [Bartosz Kaszubowski](https://github.com/Simek) <sub>&#64;Simek</sub> | **1,201** | #12 |
 | 9 | [Mateusz Burzyński](https://github.com/Andarist) <sub>&#64;Andarist</sub> | **1,112** | #28 |
 | 10 | [Piotr Kowalski](https://github.com/piecioshka) <sub>&#64;piecioshka</sub> | **1,001** | #9 |
 
@@ -1015,7 +1015,7 @@
 | 🥈 | [Robert Pająk](https://github.com/pellared) <sub>&#64;pellared</sub> | **1,798** | #15 |
 | 🥉 | [Bartek Iwańczuk](https://github.com/bartlomieju) <sub>&#64;bartlomieju</sub> | **1,767** | #6 |
 | 4 | [Slawomir Jaranowski](https://github.com/slawekjaranowski) <sub>&#64;slawekjaranowski</sub> | **1,068** | #18 |
-| 5 | [Bartosz Kaszubowski](https://github.com/Simek) <sub>&#64;Simek</sub> | **891** | #11 |
+| 5 | [Bartosz Kaszubowski](https://github.com/Simek) <sub>&#64;Simek</sub> | **891** | #12 |
 | 6 | [Maciej Szulik](https://github.com/soltysh) <sub>&#64;soltysh</sub> | **757** | #46 |
 | 7 | [Mateusz Konieczny](https://github.com/matkoniecz) <sub>&#64;matkoniecz</sub> | **722** | #17 |
 | 8 | [Piotr Findeisen](https://github.com/findepi) <sub>&#64;findepi</sub> | **711** | #29 |
@@ -1030,7 +1030,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Marcin Nowicki](https://github.com/pr0d1r2) <sub>&#64;pr0d1r2</sub> | **1,137** | #3 |
-| 🥈 | [Piotr Roszatycki](https://github.com/dex4er) <sub>&#64;dex4er</sub> | **613** | #12 |
+| 🥈 | [Piotr Roszatycki](https://github.com/dex4er) <sub>&#64;dex4er</sub> | **629** | #11 |
 | 🥉 | [Mateusz Konieczny](https://github.com/matkoniecz) <sub>&#64;matkoniecz</sub> | **611** | #17 |
 | 4 | [Mateusz Nowak](https://github.com/MateuszNaKodach) <sub>&#64;MateuszNaKodach</sub> | **409** | #23 |
 | 5 | [Jarek Potiuk](https://github.com/potiuk) <sub>&#64;potiuk</sub> | **335** | #4 |
@@ -1046,7 +1046,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 1,324 discovered developers (1,165 awaiting measurement).
+- **Measured:** 159 of 1,301 discovered developers (1,142 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 170 in round 1.

@@ -126,9 +126,9 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/josejuanqm"><img src="https://avatars.githubusercontent.com/u/7193708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josejuanqm"><b>Jose Quintero</b></a><br><sub>&#64;josejuanqm · 83 followers</sub></td>
-<td align="right"><b>473</b></td>
-<td align="right">417</td>
-<td align="right">46</td>
+<td align="right"><b>476</b></td>
+<td align="right">418</td>
+<td align="right">47</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
@@ -144,10 +144,10 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Guerra24"><img src="https://avatars.githubusercontent.com/u/9023392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Guerra24"><b>Lili</b></a><br><sub>&#64;Guerra24 · 75 followers</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">306</td>
+<td align="right"><b>404</b></td>
+<td align="right">303</td>
 <td align="right">62</td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td align="right">6</td>
 </tr>
 <tr>
@@ -824,7 +824,7 @@
 | 5 | [Jonathan Samines](https://github.com/jonathansamines) <sub>&#64;jonathansamines</sub> | **81** | #21 |
 | 6 | [Edwin Kestler](https://github.com/EdwinKestler) <sub>&#64;EdwinKestler</sub> | **76** | #8 |
 | 7 | [Lili](https://github.com/Guerra24) <sub>&#64;Guerra24</sub> | **62** | #14 |
-| 8 | [Jose Quintero](https://github.com/josejuanqm) <sub>&#64;josejuanqm</sub> | **46** | #12 |
+| 8 | [Jose Quintero](https://github.com/josejuanqm) <sub>&#64;josejuanqm</sub> | **47** | #12 |
 | 9 | [Oliver Schrenk](https://github.com/oschrenk) <sub>&#64;oschrenk</sub> | **34** | #1 |
 | 10 | [David Vargas](https://github.com/daviddevgt) <sub>&#64;daviddevgt</sub> | **26** | #9 |
 
@@ -835,7 +835,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Lili](https://github.com/Guerra24) <sub>&#64;Guerra24</sub> | **21** | #14 |
+| 🥇 | [Lili](https://github.com/Guerra24) <sub>&#64;Guerra24</sub> | **22** | #14 |
 | 🥈 | [Javier Batres](https://github.com/fjbatresv) <sub>&#64;fjbatresv</sub> | **13** | #11 |
 | 🥉 | [Glendy Tuyuc](https://github.com/GlendyT) <sub>&#64;GlendyT</sub> | **8** | #7 |
 | 4 | [Jonathan Samines](https://github.com/jonathansamines) <sub>&#64;jonathansamines</sub> | **8** | #21 |

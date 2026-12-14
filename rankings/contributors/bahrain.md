@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>154</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;49k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>154</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;49k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
 
 </div>
 
@@ -162,9 +162,9 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Msr7799"><img src="https://avatars.githubusercontent.com/u/172179837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Msr7799"><b>mohamed alromaihi</b></a><br><sub>&#64;Msr7799 · 15 followers</sub></td>
-<td align="right"><b>793</b></td>
-<td align="right">704</td>
-<td align="right">50</td>
+<td align="right"><b>770</b></td>
+<td align="right">681</td>
+<td align="right">51</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -224,15 +224,6 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/KhalilKhunji"><img src="https://avatars.githubusercontent.com/u/173595477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhalilKhunji"><b>Khalil Khunji</b></a><br><sub>&#64;KhalilKhunji · 9 followers</sub></td>
-<td align="right"><b>382</b></td>
-<td align="right">34</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">345</td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/dana12812"><img src="https://avatars.githubusercontent.com/u/202789588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dana12812"><b>Dana AlSaleh</b></a><br><sub>&#64;dana12812 · 2 followers</sub></td>
 <td align="right"><b>369</b></td>
 <td align="right">279</td>
@@ -241,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/iret33"><img src="https://avatars.githubusercontent.com/u/83872290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iret33"><b>iret33</b></a><br><sub>&#64;iret33 · 3 followers</sub></td>
 <td align="right"><b>368</b></td>
 <td align="right">255</td>
@@ -250,13 +241,22 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/waelisa"><img src="https://avatars.githubusercontent.com/u/24850589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waelisa"><b>Wael Isa</b></a><br><sub>&#64;waelisa · 18 followers</sub></td>
 <td align="right"><b>367</b></td>
 <td align="right">353</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/KhalilKhunji"><img src="https://avatars.githubusercontent.com/u/173595477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhalilKhunji"><b>Khalil Khunji</b></a><br><sub>&#64;KhalilKhunji · 9 followers</sub></td>
+<td align="right"><b>353</b></td>
+<td align="right">25</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">327</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -549,9 +549,9 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/bader1919"><img src="https://avatars.githubusercontent.com/u/106625104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bader1919"><b>Bader Abdulrahim</b></a><br><sub>&#64;bader1919 · 3 followers</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">93</td>
-<td align="right">15</td>
+<td align="right"><b>134</b></td>
+<td align="right">91</td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1007,7 +1007,7 @@
 | 7 | [Sayed Ali Alkamel](https://github.com/sayed3li97) <sub>&#64;sayed3li97</sub> | **94** | #48 |
 | 8 | [Hasan AlDoy](https://github.com/aldoyh) <sub>&#64;aldoyh</sub> | **83** | #13 |
 | 9 | [Ahmed](https://github.com/FnrDev) <sub>&#64;FnrDev</sub> | **83** | #17 |
-| 10 | [iret33](https://github.com/iret33) <sub>&#64;iret33</sub> | **82** | #25 |
+| 10 | [iret33](https://github.com/iret33) <sub>&#64;iret33</sub> | **82** | #24 |
 
 </details>
 
@@ -1034,7 +1034,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Khalil Khunji](https://github.com/KhalilKhunji) <sub>&#64;KhalilKhunji</sub> | **345** | #23 |
+| 🥇 | [Khalil Khunji](https://github.com/KhalilKhunji) <sub>&#64;KhalilKhunji</sub> | **327** | #26 |
 | 🥈 | [Muhammad Abubakar](https://github.com/Abubakarstu) <sub>&#64;Abubakarstu</sub> | **90** | #32 |
 | 🥉 | [Salman Murtaza](https://github.com/SalmanMurtazaMinhas) <sub>&#64;SalmanMurtazaMinhas</sub> | **72** | #50 |
 | 4 | [Baker](https://github.com/masterde) <sub>&#64;masterde</sub> | **55** | #7 |

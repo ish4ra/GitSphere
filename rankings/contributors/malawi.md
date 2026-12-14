@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/malawi.md">👥<br><sub>Developers</sub><br><sub>🟡 585</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 145</sub> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/malawi.md">👥<br><sub>Developers</sub><br><sub>🟡 743</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 145</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani · 2,832 followers</sub></td>
+<td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani · 2,833 followers</sub></td>
 <td align="right"><b>1,849</b></td>
 <td align="right">1,762</td>
 <td align="right">0</td>
@@ -278,15 +278,6 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/Ahfreddie"><img src="https://avatars.githubusercontent.com/u/159143691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahfreddie"><b>Fred</b></a><br><sub>&#64;Ahfreddie · 1 followers</sub></td>
-<td align="right"><b>257</b></td>
-<td align="right">208</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/bsc-44-21"><img src="https://avatars.githubusercontent.com/u/162346010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bsc-44-21"><b>bsc-44-21</b></a><br><sub>&#64;bsc-44-21 · 0 followers</sub></td>
 <td align="right"><b>256</b></td>
 <td align="right">216</td>
@@ -295,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/zikani"><img src="https://avatars.githubusercontent.com/u/46520540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zikani"><b>Zikani singini</b></a><br><sub>&#64;zikani · 73 followers</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">235</td>
@@ -304,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/MichaelKazembe"><img src="https://avatars.githubusercontent.com/u/122834780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichaelKazembe"><b>Michael Tatani Kazembe</b></a><br><sub>&#64;MichaelKazembe · 55 followers</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">192</td>
@@ -313,7 +304,7 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/mitosisX"><img src="https://avatars.githubusercontent.com/u/35676707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitosisX"><b>Omega Msiska</b></a><br><sub>&#64;mitosisX · 12 followers</sub></td>
 <td align="right"><b>248</b></td>
 <td align="right">238</td>
@@ -322,12 +313,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/MMphepo"><img src="https://avatars.githubusercontent.com/u/164493503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MMphepo"><b>Maath Mphepo</b></a><br><sub>&#64;MMphepo · 24 followers</sub></td>
 <td align="right"><b>248</b></td>
 <td align="right">192</td>
 <td align="right">49</td>
 <td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/Ahfreddie"><img src="https://avatars.githubusercontent.com/u/159143691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahfreddie"><b>Fred</b></a><br><sub>&#64;Ahfreddie · 1 followers</sub></td>
+<td align="right"><b>230</b></td>
+<td align="right">191</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/tsogollo"><img src="https://avatars.githubusercontent.com/u/233872701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsogollo"><b>Destyn</b></a><br><sub>&#64;tsogollo · 3 followers</sub></td>
+<td><a href="https://github.com/tsogollo"><img src="https://avatars.githubusercontent.com/u/233872701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsogollo"><b>tsogz</b></a><br><sub>&#64;tsogollo · 3 followers</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">165</td>
 <td align="right">0</td>
@@ -1033,7 +1033,7 @@
 | 6 | [Hope Kalitera](https://github.com/hopekali04) <sub>&#64;hopekali04</sub> | **37** | #12 |
 | 7 | [Patrick Solomon](https://github.com/Patisto) <sub>&#64;Patisto</sub> | **23** | #13 |
 | 8 | [Edward Chirwa](https://github.com/Cod3ddy) <sub>&#64;Cod3ddy</sub> | **17** | #52 |
-| 9 | [Michael Tatani Kazembe](https://github.com/MichaelKazembe) <sub>&#64;MichaelKazembe</sub> | **11** | #32 |
+| 9 | [Michael Tatani Kazembe](https://github.com/MichaelKazembe) <sub>&#64;MichaelKazembe</sub> | **11** | #31 |
 | 10 | [codaMW](https://github.com/codaMW) <sub>&#64;codaMW</sub> | **9** | #14 |
 
 </details>
@@ -1042,7 +1042,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 585 discovered developers (421 awaiting measurement).
+- **Measured:** 164 of 743 discovered developers (579 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 46 in round 1.

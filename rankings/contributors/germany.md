@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/sunsided"><img src="https://avatars.githubusercontent.com/u/495335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunsided"><b>Markus Mayer</b></a><br><sub>&#64;sunsided · 267 followers</sub></td>
+<td><a href="https://github.com/sunsided"><img src="https://avatars.githubusercontent.com/u/495335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunsided"><b>Markus Mayer</b></a><br><sub>&#64;sunsided · 268 followers</sub></td>
 <td align="right"><b>15,970</b></td>
 <td align="right">11,168</td>
 <td align="right">2,764</td>
@@ -251,12 +251,12 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/orhun"><img src="https://avatars.githubusercontent.com/u/24392180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orhun"><b>Orhun Parmaksız</b></a><br><sub>&#64;orhun · 5,595 followers</sub></td>
-<td align="right"><b>4,382</b></td>
-<td align="right">2,849</td>
-<td align="right">271</td>
-<td align="right">1,103</td>
-<td align="right">99</td>
+<td><a href="https://github.com/orhun"><img src="https://avatars.githubusercontent.com/u/24392180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orhun"><b>Orhun Parmaksız</b></a><br><sub>&#64;orhun · 5,594 followers</sub></td>
+<td align="right"><b>4,405</b></td>
+<td align="right">2,839</td>
+<td align="right">265</td>
+<td align="right">1,142</td>
+<td align="right">102</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/timfel"><img src="https://avatars.githubusercontent.com/u/46235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timfel"><b>Tim Felgentreff</b></a><br><sub>&#64;timfel · 266 followers</sub></td>
+<td><a href="https://github.com/timfel"><img src="https://avatars.githubusercontent.com/u/46235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timfel"><b>Tim Felgentreff</b></a><br><sub>&#64;timfel · 265 followers</sub></td>
 <td align="right"><b>2,639</b></td>
 <td align="right">2,474</td>
 <td align="right">78</td>
@@ -459,11 +459,11 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/ff6347"><img src="https://avatars.githubusercontent.com/u/315106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ff6347"><b>Fabian Morón Zirfas</b></a><br><sub>&#64;ff6347 · 463 followers</sub></td>
-<td align="right"><b>2,320</b></td>
-<td align="right">2,035</td>
-<td align="right">99</td>
+<td align="right"><b>2,368</b></td>
+<td align="right">2,060</td>
+<td align="right">111</td>
 <td align="right">25</td>
-<td align="right">140</td>
+<td align="right">150</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/dongzhuoyao"><img src="https://avatars.githubusercontent.com/u/13537104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dongzhuoyao"><b>Tao Hu</b></a><br><sub>&#64;dongzhuoyao · 209 followers</sub></td>
+<td><a href="https://github.com/dongzhuoyao"><img src="https://avatars.githubusercontent.com/u/13537104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dongzhuoyao"><b>Tao Hu</b></a><br><sub>&#64;dongzhuoyao · 208 followers</sub></td>
 <td align="right"><b>1,853</b></td>
 <td align="right">1,820</td>
 <td align="right">7</td>
@@ -1039,7 +1039,7 @@
 | 4 | [Bluefox](https://github.com/GermanBluefox) <sub>&#64;GermanBluefox</sub> | **1,214** | #8 |
 | 5 | [Ingo Fischer](https://github.com/Apollon77) <sub>&#64;Apollon77</sub> | **1,211** | #18 |
 | 6 | [Uwe L. Korn](https://github.com/xhochy) <sub>&#64;xhochy</sub> | **1,162** | #19 |
-| 7 | [Orhun Parmaksız](https://github.com/orhun) <sub>&#64;orhun</sub> | **1,103** | #26 |
+| 7 | [Orhun Parmaksız](https://github.com/orhun) <sub>&#64;orhun</sub> | **1,142** | #26 |
 | 8 | [Evgeni Golov](https://github.com/evgeni) <sub>&#64;evgeni</sub> | **1,017** | #40 |
 | 9 | [ligi](https://github.com/ligi) <sub>&#64;ligi</sub> | **936** | #73 |
 | 10 | [Markus Staab](https://github.com/staabm) <sub>&#64;staabm</sub> | **906** | #36 |

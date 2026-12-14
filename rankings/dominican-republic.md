@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/maxalmonte14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxalmonte14/phpcollections"><b>maxalmonte14/phpcollections</b></a><br><sub>A set of collections for PHP.</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">3</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/upperdo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/upperdo/backoffice-template"><b>upperdo/backoffice-template</b></a><br><sub>Clean Architecture Sveltekit Appwrite template include admin area, auth, protected routes, it use ShadCN-Svelte as base…</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/avbdr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avbdr/php-bootstrap-form"><b>avbdr/php-bootstrap-form</b></a><br><sub>Continuation of php-form-builder-class (PFBC) development as a fork. Docs (http://smarttechdo.com/~avb/pfbc/)</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">34</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/itsalb3rt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsalb3rt/savycart-app"><b>itsalb3rt/savycart-app</b></a><br><sub>Track personal purchases, No more paper and pencil to go to the supermarket 🏬</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">14</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/DannyFeliz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DannyFeliz/Datos-Rep-Dom"><b>DannyFeliz/Datos-Rep-Dom</b></a><br><sub>Provincias, Municipios y Sectores de República Dominicana en formato JSON y SQL</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">37</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/GlitchyPSIX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GlitchyPSIX/VEGASRPC"><b>GlitchyPSIX/VEGASRPC</b></a><br><sub>Discord Rich Presence for VEGAS Pro</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">4</td>
-<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -728,19 +728,19 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by C# (30 repositories)</summary>
+<summary><b>24 languages</b> — led by C# (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| C# | 30 | ████████ | 4.5k | #6 <a href="https://github.com/juliourena/SharpNoPSExec">juliourena/SharpNoPSExec</a> |
-| JavaScript | 14 | ███▊ | 3.7k | #2 <a href="https://github.com/adonismendozaperez/33-js-conceptos">adonismendozaperez/33-js-conceptos</a> |
-| Python | 12 | ███▎ | 4.2k | #1 <a href="https://github.com/KevRojo/Dulus">KevRojo/Dulus</a> |
-| TypeScript | 9 | ██▍ | 2.0k | #4 <a href="https://github.com/crewdevio/Trex">crewdevio/Trex</a> |
+| C# | 29 | ████████ | 4.5k | #6 <a href="https://github.com/juliourena/SharpNoPSExec">juliourena/SharpNoPSExec</a> |
+| JavaScript | 14 | ███▉ | 3.7k | #2 <a href="https://github.com/adonismendozaperez/33-js-conceptos">adonismendozaperez/33-js-conceptos</a> |
+| Python | 11 | ███ | 4.2k | #1 <a href="https://github.com/KevRojo/Dulus">KevRojo/Dulus</a> |
+| TypeScript | 10 | ██▊ | 2.1k | #4 <a href="https://github.com/crewdevio/Trex">crewdevio/Trex</a> |
 | Vue | 4 | █▏ | 1.0k | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
+| PHP | 4 | █▏ | 793 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
 | C++ | 4 | █▏ | 328 | #52 <a href="https://github.com/lab-cosmo/sphericart">lab-cosmo/sphericart</a> |
-| Go | 3 | ▊ | 911 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |
-| PHP | 3 | ▊ | 736 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
-| No language detected | 3 | ▊ | 260 | #37 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
+| Go | 3 | ▉ | 911 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |
+| No language detected | 3 | ▉ | 260 | #37 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
 | Shell | 2 | ▌ | 672 | #12 <a href="https://github.com/edwin170/downr1n">edwin170/downr1n</a> |
 | Lua | 2 | ▌ | 302 | #31 <a href="https://github.com/piXelicidio/locas-ants">piXelicidio/locas-ants</a> |
 | Dart | 2 | ▌ | 186 | #41 <a href="https://github.com/Gr3gorywolf/Yamata-launcher">Gr3gorywolf/Yamata-launcher</a> |
@@ -764,8 +764,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 53 stars; 150 attributed candidates are tracked.
-- 122 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 55 stars; 150 attributed candidates are tracked.
+- 111 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

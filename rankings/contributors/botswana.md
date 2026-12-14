@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>130</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>130</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BW.json">JSON</a>
 
 </div>
 
@@ -315,8 +315,8 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Chalebgwa"><img src="https://avatars.githubusercontent.com/u/15668752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chalebgwa"><b>Pako Chalebgwa</b></a><br><sub>&#64;Chalebgwa · 17 followers</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">72</td>
+<td align="right"><b>89</b></td>
+<td align="right">71</td>
 <td align="right">6</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/programmergeek"><img src="https://avatars.githubusercontent.com/u/17335426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/programmergeek"><b>Will Joseph</b></a><br><sub>&#64;programmergeek · 18 followers</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">59</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -647,19 +647,19 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/ditirodt"><img src="https://avatars.githubusercontent.com/u/22001301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ditirodt"><b>ditiro</b></a><br><sub>&#64;ditirodt · 17 followers</sub></td>
+<td><a href="https://github.com/kingzuru"><img src="https://avatars.githubusercontent.com/u/4331245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingzuru"><b>Phemelo Khetho</b></a><br><sub>&#64;kingzuru · 7 followers</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">21</td>
-<td align="right">1</td>
+<td align="right">20</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/kingzuru"><img src="https://avatars.githubusercontent.com/u/4331245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingzuru"><b>Phemelo Khetho</b></a><br><sub>&#64;kingzuru · 7 followers</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">20</td>
-<td align="right">2</td>
+<td><a href="https://github.com/ditirodt"><img src="https://avatars.githubusercontent.com/u/22001301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ditirodt"><b>ditiro</b></a><br><sub>&#64;ditirodt · 17 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">21</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

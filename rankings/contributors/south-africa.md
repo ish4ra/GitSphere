@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;175k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;175k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
 
 </div>
 
@@ -467,21 +467,21 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/rehno-lindeque"><img src="https://avatars.githubusercontent.com/u/337811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rehno-lindeque"><b>Rehno Lindeque</b></a><br><sub>&#64;rehno-lindeque · 122 followers</sub></td>
-<td align="right"><b>413</b></td>
-<td align="right">407</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/Mashiane"><img src="https://avatars.githubusercontent.com/u/5799306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mashiane"><b>Mashy</b></a><br><sub>&#64;Mashiane · 137 followers</sub></td>
 <td align="right"><b>413</b></td>
 <td align="right">287</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">81</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/rehno-lindeque"><img src="https://avatars.githubusercontent.com/u/337811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rehno-lindeque"><b>Rehno Lindeque</b></a><br><sub>&#64;rehno-lindeque · 122 followers</sub></td>
+<td align="right"><b>408</b></td>
+<td align="right">401</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -602,9 +602,9 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/Simacoder"><img src="https://avatars.githubusercontent.com/u/15520259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simacoder"><b>Simanga Mchunu</b></a><br><sub>&#64;Simacoder · 113 followers</sub></td>
-<td align="right"><b>212</b></td>
-<td align="right">177</td>
+<td><a href="https://github.com/Simacoder"><img src="https://avatars.githubusercontent.com/u/15520259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simacoder"><b>Simanga Mchunu</b></a><br><sub>&#64;Simacoder · 111 followers</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">174</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -1033,7 +1033,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 1,240 discovered developers (1,085 awaiting measurement).
+- **Measured:** 155 of 1,243 discovered developers (1,088 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

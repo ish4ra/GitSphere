@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>65</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>65</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
 
 </div>
 
@@ -135,11 +135,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Odoly23"><img src="https://avatars.githubusercontent.com/u/213057228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Odoly23"><b>Onósio Aleixo da Conceição</b></a><br><sub>&#64;Odoly23 · 0 followers</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">127</td>
+<td align="right"><b>192</b></td>
+<td align="right">133</td>
 <td align="right">30</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -655,7 +655,7 @@
 | 🥉 | [Brigida de Carvalho Carmo](https://github.com/abindacarmo) <sub>&#64;abindacarmo</sub> | **53** | #5 |
 | 4 | [Aersida](https://github.com/aersida) <sub>&#64;aersida</sub> | **10** | #20 |
 | 5 | [Roberto Nunes](https://github.com/Akokonunes) <sub>&#64;Akokonunes</sub> | **4** | #1 |
-| 6 | [Onósio Aleixo da Conceição](https://github.com/Odoly23) <sub>&#64;Odoly23</sub> | **2** | #13 |
+| 6 | [Onósio Aleixo da Conceição](https://github.com/Odoly23) <sub>&#64;Odoly23</sub> | **3** | #13 |
 | 7 | [Antonio Sarmento](https://github.com/antoniosarmento093-rgb) <sub>&#64;antoniosarmento093-rgb</sub> | **2** | #48 |
 | 8 | [Julião Martins](https://github.com/juliaomartins) <sub>&#64;juliaomartins</sub> | **1** | #2 |
 | 9 | [Guevara Viana](https://github.com/Dhax0311) <sub>&#64;Dhax0311</sub> | **1** | #42 |

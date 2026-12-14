@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VE.json">JSON</a>
 
 </div>
 
@@ -44,6 +44,15 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/jesusgraterol"><img src="https://avatars.githubusercontent.com/u/136823357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesusgraterol"><b>Jesus Graterol</b></a><br><sub>&#64;jesusgraterol · 109 followers</sub></td>
+<td align="right"><b>4,124</b></td>
+<td align="right">3,061</td>
+<td align="right">1,050</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/LuisAlejandro"><img src="https://avatars.githubusercontent.com/u/324683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisAlejandro"><b>Luis Alejandro Martínez</b></a><br><sub>&#64;LuisAlejandro · 140 followers</sub></td>
 <td align="right"><b>4,087</b></td>
 <td align="right">3,316</td>
@@ -52,31 +61,22 @@
 <td align="right">14</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/DtxdF"><img src="https://avatars.githubusercontent.com/u/40880686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DtxdF"><b>DtxdF</b></a><br><sub>&#64;DtxdF · 97 followers</sub></td>
-<td align="right"><b>4,034</b></td>
-<td align="right">3,974</td>
+<td align="right"><b>4,072</b></td>
+<td align="right">4,010</td>
 <td align="right">29</td>
 <td align="right">3</td>
-<td align="right">5</td>
+<td align="right">7</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/danestves"><img src="https://avatars.githubusercontent.com/u/31737273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danestves"><b>Daniel Esteves</b></a><br><sub>&#64;danestves · 264 followers</sub></td>
 <td align="right"><b>3,911</b></td>
 <td align="right">2,551</td>
 <td align="right">1,323</td>
 <td align="right">3</td>
 <td align="right">24</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/jesusgraterol"><img src="https://avatars.githubusercontent.com/u/136823357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesusgraterol"><b>Jesus Graterol</b></a><br><sub>&#64;jesusgraterol · 109 followers</sub></td>
-<td align="right"><b>3,665</b></td>
-<td align="right">2,939</td>
-<td align="right">713</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -745,11 +745,11 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Daniel Esteves](https://github.com/danestves) <sub>&#64;danestves</sub> | **1,323** | #5 |
-| 🥈 | [Samuel](https://github.com/Samueru-sama) <sub>&#64;Samueru-sama</sub> | **852** | #1 |
-| 🥉 | [Hermes Rodríguez](https://github.com/hrodrig) <sub>&#64;hrodrig</sub> | **772** | #2 |
-| 4 | [Jesus Graterol](https://github.com/jesusgraterol) <sub>&#64;jesusgraterol</sub> | **713** | #6 |
-| 5 | [Luis Alejandro Martínez](https://github.com/LuisAlejandro) <sub>&#64;LuisAlejandro</sub> | **261** | #3 |
+| 🥇 | [Daniel Esteves](https://github.com/danestves) <sub>&#64;danestves</sub> | **1,323** | #6 |
+| 🥈 | [Jesus Graterol](https://github.com/jesusgraterol) <sub>&#64;jesusgraterol</sub> | **1,050** | #3 |
+| 🥉 | [Samuel](https://github.com/Samueru-sama) <sub>&#64;Samueru-sama</sub> | **852** | #1 |
+| 4 | [Hermes Rodríguez](https://github.com/hrodrig) <sub>&#64;hrodrig</sub> | **772** | #2 |
+| 5 | [Luis Alejandro Martínez](https://github.com/LuisAlejandro) <sub>&#64;LuisAlejandro</sub> | **261** | #4 |
 | 6 | [Javier Jesus Martínez Fariñas](https://github.com/jlcarrascof) <sub>&#64;jlcarrascof</sub> | **181** | #7 |
 | 7 | [Alejandro Mujica](https://github.com/R3mmurd) <sub>&#64;R3mmurd</sub> | **103** | #13 |
 | 8 | [Alejandro](https://github.com/NTBBloodbath) <sub>&#64;NTBBloodbath</sub> | **79** | #11 |
@@ -763,15 +763,15 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Luis Alejandro Martínez](https://github.com/LuisAlejandro) <sub>&#64;LuisAlejandro</sub> | **486** | #3 |
+| 🥇 | [Luis Alejandro Martínez](https://github.com/LuisAlejandro) <sub>&#64;LuisAlejandro</sub> | **486** | #4 |
 | 🥈 | [Samuel](https://github.com/Samueru-sama) <sub>&#64;Samueru-sama</sub> | **94** | #1 |
 | 🥉 | [Martin Fasani](https://github.com/martinberlin) <sub>&#64;martinberlin</sub> | **22** | #17 |
 | 4 | [Alejandro](https://github.com/NTBBloodbath) <sub>&#64;NTBBloodbath</sub> | **20** | #11 |
 | 5 | [Edinson Requena](https://github.com/EdinsonRequena) <sub>&#64;EdinsonRequena</sub> | **18** | #36 |
 | 6 | [Christian](https://github.com/mardous) <sub>&#64;mardous</sub> | **13** | #10 |
 | 7 | [Hermes Rodríguez](https://github.com/hrodrig) <sub>&#64;hrodrig</sub> | **3** | #2 |
-| 8 | [DtxdF](https://github.com/DtxdF) <sub>&#64;DtxdF</sub> | **3** | #4 |
-| 9 | [Daniel Esteves](https://github.com/danestves) <sub>&#64;danestves</sub> | **3** | #5 |
+| 8 | [DtxdF](https://github.com/DtxdF) <sub>&#64;DtxdF</sub> | **3** | #5 |
+| 9 | [Daniel Esteves](https://github.com/danestves) <sub>&#64;danestves</sub> | **3** | #6 |
 | 10 | [Max](https://github.com/maxsteeel) <sub>&#64;maxsteeel</sub> | **3** | #9 |
 
 </details>
@@ -786,10 +786,10 @@
 | 🥉 | [Martin Fasani](https://github.com/martinberlin) <sub>&#64;martinberlin</sub> | **42** | #17 |
 | 4 | [Neftalí Yagua](https://github.com/NeftaliYagua) <sub>&#64;NeftaliYagua</sub> | **33** | #18 |
 | 5 | [Alejandro](https://github.com/NTBBloodbath) <sub>&#64;NTBBloodbath</sub> | **26** | #11 |
-| 6 | [Daniel Esteves](https://github.com/danestves) <sub>&#64;danestves</sub> | **24** | #5 |
-| 7 | [Luis Alejandro Martínez](https://github.com/LuisAlejandro) <sub>&#64;LuisAlejandro</sub> | **14** | #3 |
+| 6 | [Daniel Esteves](https://github.com/danestves) <sub>&#64;danestves</sub> | **24** | #6 |
+| 7 | [Luis Alejandro Martínez](https://github.com/LuisAlejandro) <sub>&#64;LuisAlejandro</sub> | **14** | #4 |
 | 8 | [Francisco Palm](https://github.com/map0logo) <sub>&#64;map0logo</sub> | **11** | #31 |
-| 9 | [DtxdF](https://github.com/DtxdF) <sub>&#64;DtxdF</sub> | **5** | #4 |
+| 9 | [DtxdF](https://github.com/DtxdF) <sub>&#64;DtxdF</sub> | **7** | #5 |
 | 10 | [Christian](https://github.com/mardous) <sub>&#64;mardous</sub> | **5** | #10 |
 
 </details>

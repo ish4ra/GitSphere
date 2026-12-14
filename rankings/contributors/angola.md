@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>125</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>125</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AO.json">JSON</a>
 
 </div>
 
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/srnunio"><img src="https://avatars.githubusercontent.com/u/32741642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srnunio"><b>Edvaldo Martins</b></a><br><sub>&#64;srnunio · 62 followers</sub></td>
+<td><a href="https://github.com/srnunio"><img src="https://avatars.githubusercontent.com/u/32741642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srnunio"><b>Edvaldo Martins</b></a><br><sub>&#64;srnunio · 63 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td align="right">2</td>

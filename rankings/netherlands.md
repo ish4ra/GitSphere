@@ -410,8 +410,8 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/boltgolt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boltgolt/howdy"><b>boltgolt/howdy</b></a><br><sub>🛡️ Windows Hello™ style facial authentication for Linux</sub></td>
-<td align="right"><b>7,919</b></td>
-<td align="right">449</td>
+<td align="right"><b>7,923</b></td>
+<td align="right">450</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -655,8 +655,8 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/lucaslorentz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucaslorentz/caddy-docker-proxy"><b>lucaslorentz/caddy-docker-proxy</b></a><br><sub>Caddy as a reverse proxy for Docker</sub></td>
-<td align="right"><b>4,779</b></td>
-<td align="right">231</td>
+<td align="right"><b>4,782</b></td>
+<td align="right">230</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -760,7 +760,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4,427 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

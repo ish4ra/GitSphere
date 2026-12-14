@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>113</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;64k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>113</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;64k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CR.json">JSON</a>
 
 </div>
 
@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/fmontes"><img src="https://avatars.githubusercontent.com/u/751424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmontes"><b>Freddy Montes</b></a><br><sub>&#64;fmontes · 262 followers</sub></td>
+<td><a href="https://github.com/fmontes"><img src="https://avatars.githubusercontent.com/u/751424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmontes"><b>Freddy Montes</b></a><br><sub>&#64;fmontes · 261 followers</sub></td>
 <td align="right"><b>1,649</b></td>
 <td align="right">1,186</td>
 <td align="right">167</td>
@@ -197,7 +197,16 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/dryajov"><img src="https://avatars.githubusercontent.com/u/1094341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dryajov"><b>Dmitriy Ryajov</b></a><br><sub>&#64;dryajov · 252 followers</sub></td>
+<td><a href="https://github.com/dbejarano820"><img src="https://avatars.githubusercontent.com/u/58019353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbejarano820"><b>Daniel Bejarano</b></a><br><sub>&#64;dbejarano820 · 87 followers</sub></td>
+<td align="right"><b>679</b></td>
+<td align="right">456</td>
+<td align="right">161</td>
+<td align="right">36</td>
+<td align="right">25</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><a href="https://github.com/dryajov"><img src="https://avatars.githubusercontent.com/u/1094341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dryajov"><b>Dmitriy Ryajov</b></a><br><sub>&#64;dryajov · 251 followers</sub></td>
 <td align="right"><b>648</b></td>
 <td align="right">471</td>
 <td align="right">123</td>
@@ -205,22 +214,13 @@
 <td align="right">42</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/tito"><img src="https://avatars.githubusercontent.com/u/37904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tito"><b>Mathieu Virbel</b></a><br><sub>&#64;tito · 537 followers</sub></td>
 <td align="right"><b>648</b></td>
 <td align="right">440</td>
 <td align="right">112</td>
 <td align="right">60</td>
 <td align="right">27</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/dbejarano820"><img src="https://avatars.githubusercontent.com/u/58019353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbejarano820"><b>Daniel Bejarano</b></a><br><sub>&#64;dbejarano820 · 87 followers</sub></td>
-<td align="right"><b>624</b></td>
-<td align="right">442</td>
-<td align="right">145</td>
-<td align="right">18</td>
-<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -341,9 +341,9 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/xandro2021"><img src="https://avatars.githubusercontent.com/u/88587370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xandro2021"><b>xandro2021</b></a><br><sub>&#64;xandro2021 · 105 followers</sub></td>
-<td align="right"><b>309</b></td>
-<td align="right">285</td>
+<td><a href="https://github.com/xandro2021"><img src="https://avatars.githubusercontent.com/u/88587370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xandro2021"><b>xandro2021</b></a><br><sub>&#64;xandro2021 · 108 followers</sub></td>
+<td align="right"><b>297</b></td>
+<td align="right">274</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -711,9 +711,9 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/tuto1902"><img src="https://avatars.githubusercontent.com/u/2152532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuto1902"><b>Arturo Rojas</b></a><br><sub>&#64;tuto1902 · 116 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">23</td>
-<td align="right">10</td>
+<td align="right"><b>32</b></td>
+<td align="right">22</td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -965,8 +965,8 @@
 | 6 | [Javier Tia](https://github.com/jetm) <sub>&#64;jetm</sub> | **488** | #3 |
 | 7 | [Manuel Vargas](https://github.com/mfvargas) <sub>&#64;mfvargas</sub> | **212** | #12 |
 | 8 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **167** | #8 |
-| 9 | [Alfredo Navas Fernandini](https://github.com/elpuas) <sub>&#64;elpuas</sub> | **155** | #19 |
-| 10 | [Angel Montenegro](https://github.com/amontenegro) <sub>&#64;amontenegro</sub> | **151** | #9 |
+| 9 | [Daniel Bejarano](https://github.com/dbejarano820) <sub>&#64;dbejarano820</sub> | **161** | #20 |
+| 10 | [Alfredo Navas Fernandini](https://github.com/elpuas) <sub>&#64;elpuas</sub> | **155** | #19 |
 
 </details>
 
@@ -984,7 +984,7 @@
 | 7 | [Freddy Montes](https://github.com/fmontes) <sub>&#64;fmontes</sub> | **107** | #8 |
 | 8 | [Kevin Porras](https://github.com/kporras07) <sub>&#64;kporras07</sub> | **91** | #30 |
 | 9 | [Andrés González Chavarría](https://github.com/AndresGC89) <sub>&#64;AndresGC89</sub> | **65** | #46 |
-| 10 | [Mathieu Virbel](https://github.com/tito) <sub>&#64;tito</sub> | **60** | #21 |
+| 10 | [Mathieu Virbel](https://github.com/tito) <sub>&#64;tito</sub> | **60** | #22 |
 
 </details>
 
@@ -1001,7 +1001,7 @@
 | 6 | [Javier Tia](https://github.com/jetm) <sub>&#64;jetm</sub> | **54** | #3 |
 | 7 | [Leonardo Arias Fonseca](https://github.com/come-maiz) <sub>&#64;come-maiz</sub> | **51** | #50 |
 | 8 | [Ronny Freites](https://github.com/ronnycoding) <sub>&#64;ronnycoding</sub> | **47** | #45 |
-| 9 | [Dmitriy Ryajov](https://github.com/dryajov) <sub>&#64;dryajov</sub> | **42** | #20 |
+| 9 | [Dmitriy Ryajov](https://github.com/dryajov) <sub>&#64;dryajov</sub> | **42** | #21 |
 | 10 | [Erick Andrés Obregón Fonseca](https://github.com/ErickOF) <sub>&#64;ErickOF</sub> | **32** | #15 |
 
 </details>
@@ -1010,7 +1010,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 183 of 1,132 discovered developers (949 awaiting measurement).
+- **Measured:** 183 of 1,134 discovered developers (951 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 58 in round 1.

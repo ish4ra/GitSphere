@@ -657,7 +657,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/tjmonsi"><img src="https://avatars.githubusercontent.com/u/2645718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tjmonsi"><b>Toni-Jan Keith Monserrat</b></a><br><sub>&#64;tjmonsi · 122 followers</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>296</b></td>
 <td align="right">276</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/johnasblasco"><img src="https://avatars.githubusercontent.com/u/147505768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnasblasco"><b>Johnas Blasco</b></a><br><sub>&#64;johnasblasco · 257 followers</sub></td>
+<td><a href="https://github.com/johnasblasco"><img src="https://avatars.githubusercontent.com/u/147505768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnasblasco"><b>Johnas Blasco</b></a><br><sub>&#64;johnasblasco · 260 followers</sub></td>
 <td align="right"><b>217</b></td>
 <td align="right">166</td>
 <td align="right">0</td>
@@ -863,21 +863,21 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><a href="https://github.com/beegee-tokyo"><img src="https://avatars.githubusercontent.com/u/512690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beegee-tokyo"><b>Bernd Giesecke</b></a><br><sub>&#64;beegee-tokyo · 175 followers</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">109</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/lloricode"><img src="https://avatars.githubusercontent.com/u/8251344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lloricode"><b>Lloric Mayuga Garcia</b></a><br><sub>&#64;lloricode · 128 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">97</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/beegee-tokyo"><img src="https://avatars.githubusercontent.com/u/512690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beegee-tokyo"><b>Bernd Giesecke</b></a><br><sub>&#64;beegee-tokyo · 175 followers</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">103</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -943,23 +943,23 @@
 | 107 | [ᜋᜃᜐ᜔ ᜀᜅ᜔ᜑᜒᜎᜓ ᜇᜉᜒᜆᜒᜎ᜔ᜌ ᜉᜒᜇᜒᜈ᜔](https://github.com/maxangelo987) <sub>&#64;maxangelo987</sub> | **53** | 48 | 1 | 0 | 0 |
 | 108 | [Mark Edzel Potane](https://github.com/mpotane) <sub>&#64;mpotane</sub> | **53** | 38 | 12 | 0 | 0 |
 | 109 | [MARK](https://github.com/marksantiago290) <sub>&#64;marksantiago290</sub> | **53** | 26 | 27 | 0 | 0 |
-| 110 | [John Emmanuel C. Villegas](https://github.com/Jevxtn) <sub>&#64;Jevxtn</sub> | **51** | 27 | 0 | 0 | 0 |
-| 111 | [Mark Steve Samson](https://github.com/marksteve) <sub>&#64;marksteve</sub> | **45** | 41 | 0 | 0 | 3 |
-| 112 | [Paula Isabel Signo](https://github.com/paulaxisabel) <sub>&#64;paulaxisabel</sub> | **45** | 39 | 0 | 0 | 0 |
-| 113 | [Mavericks Balitaan](https://github.com/mavericksbalitaan) <sub>&#64;mavericksbalitaan</sub> | **44** | 42 | 0 | 0 | 0 |
-| 114 | [MrValdez](https://github.com/MrValdez) <sub>&#64;MrValdez</sub> | **43** | 33 | 4 | 0 | 2 |
-| 115 | [kleo](https://github.com/kleo) <sub>&#64;kleo</sub> | **42** | 31 | 7 | 0 | 2 |
-| 116 | [June Domingo](https://github.com/junedomingo) <sub>&#64;junedomingo</sub> | **41** | 37 | 4 | 0 | 0 |
-| 117 | [Mart Salazar](https://github.com/mart-anthony-stark) <sub>&#64;mart-anthony-stark</sub> | **36** | 30 | 0 | 1 | 0 |
-| 118 | [Steven Ferrer](https://github.com/stevenferrer) <sub>&#64;stevenferrer</sub> | **36** | 21 | 1 | 0 | 4 |
-| 119 | [Jay Turla](https://github.com/shipcod3) <sub>&#64;shipcod3</sub> | **34** | 29 | 0 | 0 | 0 |
-| 120 | [PinoyFreeCoder](https://github.com/PinoyFreeCoder) <sub>&#64;PinoyFreeCoder</sub> | **34** | 11 | 1 | 0 | 0 |
-| 121 | [John Lester Legaspi](https://github.com/PseudoDevs) <sub>&#64;PseudoDevs</sub> | **30** | 22 | 0 | 0 | 0 |
-| 122 | [John Dave Decano](https://github.com/johndavedecano) <sub>&#64;johndavedecano</sub> | **29** | 26 | 0 | 0 | 0 |
-| 123 | [Abakus](https://github.com/TonYacapin) <sub>&#64;TonYacapin</sub> | **25** | 20 | 1 | 0 | 0 |
-| 124 | [Julian Lugod](https://github.com/akiraaisha) <sub>&#64;akiraaisha</sub> | **25** | 14 | 3 | 0 | 0 |
-| 125 | [Kevin Basina](https://github.com/rookiemonkey) <sub>&#64;rookiemonkey</sub> | **24** | 0 | 0 | 0 | 0 |
-| 126 | [Jovansonlee Cesar](https://github.com/ivanceras) <sub>&#64;ivanceras</sub> | **18** | 10 | 2 | 0 | 2 |
+| 110 | [Jovansonlee Cesar](https://github.com/ivanceras) <sub>&#64;ivanceras</sub> | **52** | 41 | 2 | 0 | 2 |
+| 111 | [John Emmanuel C. Villegas](https://github.com/Jevxtn) <sub>&#64;Jevxtn</sub> | **51** | 27 | 0 | 0 | 0 |
+| 112 | [Mark Steve Samson](https://github.com/marksteve) <sub>&#64;marksteve</sub> | **45** | 41 | 0 | 0 | 3 |
+| 113 | [Paula Isabel Signo](https://github.com/paulaxisabel) <sub>&#64;paulaxisabel</sub> | **45** | 39 | 0 | 0 | 0 |
+| 114 | [Mavericks Balitaan](https://github.com/mavericksbalitaan) <sub>&#64;mavericksbalitaan</sub> | **44** | 42 | 0 | 0 | 0 |
+| 115 | [MrValdez](https://github.com/MrValdez) <sub>&#64;MrValdez</sub> | **43** | 33 | 4 | 0 | 2 |
+| 116 | [kleo](https://github.com/kleo) <sub>&#64;kleo</sub> | **42** | 31 | 7 | 0 | 2 |
+| 117 | [June Domingo](https://github.com/junedomingo) <sub>&#64;junedomingo</sub> | **41** | 37 | 4 | 0 | 0 |
+| 118 | [Mart Salazar](https://github.com/mart-anthony-stark) <sub>&#64;mart-anthony-stark</sub> | **36** | 30 | 0 | 1 | 0 |
+| 119 | [Steven Ferrer](https://github.com/stevenferrer) <sub>&#64;stevenferrer</sub> | **36** | 21 | 1 | 0 | 4 |
+| 120 | [Jay Turla](https://github.com/shipcod3) <sub>&#64;shipcod3</sub> | **34** | 29 | 0 | 0 | 0 |
+| 121 | [PinoyFreeCoder](https://github.com/PinoyFreeCoder) <sub>&#64;PinoyFreeCoder</sub> | **34** | 11 | 1 | 0 | 0 |
+| 122 | [John Lester Legaspi](https://github.com/PseudoDevs) <sub>&#64;PseudoDevs</sub> | **30** | 22 | 0 | 0 | 0 |
+| 123 | [John Dave Decano](https://github.com/johndavedecano) <sub>&#64;johndavedecano</sub> | **29** | 26 | 0 | 0 | 0 |
+| 124 | [Abakus](https://github.com/TonYacapin) <sub>&#64;TonYacapin</sub> | **25** | 20 | 1 | 0 | 0 |
+| 125 | [Julian Lugod](https://github.com/akiraaisha) <sub>&#64;akiraaisha</sub> | **25** | 14 | 3 | 0 | 0 |
+| 126 | [Kevin Basina](https://github.com/rookiemonkey) <sub>&#64;rookiemonkey</sub> | **24** | 0 | 0 | 0 | 0 |
 | 127 | [Mac Chic](https://github.com/mharrvic) <sub>&#64;mharrvic</sub> | **17** | 16 | 0 | 0 | 0 |
 | 128 | [Rem &quot;Kuya Dev&quot; Lampa](https://github.com/RemLampa) <sub>&#64;RemLampa</sub> | **16** | 15 | 0 | 0 | 0 |
 | 129 | [Jaggy](https://github.com/jaggy) <sub>&#64;jaggy</sub> | **16** | 14 | 1 | 0 | 0 |
@@ -1049,7 +1049,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 1,283 discovered developers (1,124 awaiting measurement).
+- **Measured:** 159 of 1,300 discovered developers (1,141 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 210 in round 1.

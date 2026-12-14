@@ -5,7 +5,7 @@
 "country": {"code":"PG","name":"Papua New Guinea","slug":"papua-new-guinea"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":68,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":24,"terms":68,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKtelLw","name":"RUL-estimation-using-CVAE-and-UKF","nameWithOwner":"Kialakun/RUL-estimation-using-CVAE-and-UKF","url":"https://github.com/Kialakun/RUL-estimation-using-CVAE-and-UKF","description":"Remaining Useful Life estimation using Convolutional Variation Autoencoder and Unscented Kalman Filter","stars":3,"forks":2,"primaryLanguage":"Jupyter Notebook","license":{"spdxId":"MIT"},"createdAt":"2023-11-14T19:21:55Z","pushedAt":"2026-08-05T02:02:29Z","archived":false,"owner":{"login":"Kialakun","name":"K!a","type":"User","url":"https://github.com/Kialakun","location":"Papua New Guinea","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOQIOeUQ","name":"Nuture-AI","nameWithOwner":"31stmarketingmedia/Nuture-AI","url":"https://github.com/31stmarketingmedia/Nuture-AI","description":"Nuture AI","stars":1,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-10-24T06:21:07Z","pushedAt":"2025-11-04T06:20:21Z","archived":false,"owner":{"login":"31stmarketingmedia","name":"Malcolm Kewa","type":"User","url":"https://github.com/31stmarketingmedia","location":"Papua New Guinea","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOUZS_dA","name":"forum-plugin","nameWithOwner":"frost18qth/forum-plugin","url":"https://github.com/frost18qth/forum-plugin","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-09-13T17:59:57Z","pushedAt":"2026-09-13T17:59:58Z","archived":false,"owner":{"login":"frost18qth","name":"Bella Whitaker","type":"User","url":"https://github.com/frost18qth","location":"Port Moresby, Papua New Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOUhOXdA","name":"go-rest-api-starter","nameWithOwner":"frostq2hsd/go-rest-api-starter","url":"https://github.com/frostq2hsd/go-rest-api-starter","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-09-19T10:18:28Z","pushedAt":"2026-09-19T10:18:30Z","archived":false,"owner":{"login":"frostq2hsd","name":"Sanjiv Patel","type":"User","url":"https://github.com/frostq2hsd","location":"Port Moresby, Papua New Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "162dd69e50430105",
-"updatedAt": "2026-12-14T00:27:15.221Z",
+"contentHash": "a68325e98e51f132",
+"updatedAt": "2026-12-14T01:54:34.165Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-14T00:27:15.221Z"
+"generatedAt": "2026-12-14T01:54:34.165Z"
 }

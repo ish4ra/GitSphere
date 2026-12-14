@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kemalstudio"><b>Kemal Atayev</b></a><br><sub>&#64;Kemalstudio</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">27</td>
 <td><sub>Turkmenistan / Ashgabat</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/evgeniy-dammer"><img src="https://avatars.githubusercontent.com/u/57175456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evgeniy-dammer"><b>Evgeniy Dammer</b></a><br><sub>&#64;evgeniy-dammer</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>160</b></td>
 <td align="right">46</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>

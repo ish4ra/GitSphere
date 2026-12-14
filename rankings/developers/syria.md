@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 826</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 117</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 826</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 116</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Loay-zeid"><img src="https://avatars.githubusercontent.com/u/157035301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Loay-zeid"><b>Loay zeid</b></a><br><sub>&#64;Loay-zeid</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>277</b></td>
 <td align="right">16</td>
 <td><sub>Aleppo</sub></td>
 </tr>
@@ -402,17 +402,17 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/DMouayad"><img src="https://avatars.githubusercontent.com/u/82384138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DMouayad"><b>Mouayad Alhamwi</b></a><br><sub>&#64;DMouayad</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">47</td>
-<td><sub>Damascus, Syria</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/ZainMazloum"><img src="https://avatars.githubusercontent.com/u/211628282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZainMazloum"><b>ZainMazloum</b></a><br><sub>&#64;ZainMazloum</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">14</td>
 <td><sub>Lattakia , Syria</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/DMouayad"><img src="https://avatars.githubusercontent.com/u/82384138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DMouayad"><b>Mouayad Alhamwi</b></a><br><sub>&#64;DMouayad</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">47</td>
+<td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -1504,7 +1504,7 @@
 | Latakia | 5 | ▎ | #26 <a href="https://github.com/nebrassy">&#64;nebrassy</a> |
 | Syria - Lattakia | 5 | ▎ | #111 <a href="https://github.com/fatimabitar">&#64;fatimabitar</a> |
 | Syria-Aleppo | 5 | ▎ | #210 <a href="https://github.com/karammaarouf">&#64;karammaarouf</a> |
-| Lattakia | 4 | ▎ | #56 <a href="https://github.com/ZainMazloum">&#64;ZainMazloum</a> |
+| Lattakia | 4 | ▎ | #55 <a href="https://github.com/ZainMazloum">&#64;ZainMazloum</a> |
 | Hama | 4 | ▎ | #146 <a href="https://github.com/Daliaalkilani">&#64;Daliaalkilani</a> |
 | Syria-Homs | 4 | ▎ | #316 <a href="https://github.com/Kassem-Fahed-Dev">&#64;Kassem-Fahed-Dev</a> |
 

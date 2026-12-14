@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;133k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;133k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CL.json">JSON</a>
 
 </div>
 
@@ -629,15 +629,6 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/benjavicente"><img src="https://avatars.githubusercontent.com/u/62021328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benjavicente"><b>Benjamín Vicente</b></a><br><sub>&#64;benjavicente · 120 followers</sub></td>
-<td align="right"><b>345</b></td>
-<td align="right">171</td>
-<td align="right">91</td>
-<td align="right">8</td>
-<td align="right">19</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/lopezjurip"><img src="https://avatars.githubusercontent.com/u/7570744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lopezjurip"><b>Patricio López Juri</b></a><br><sub>&#64;lopezjurip · 226 followers</sub></td>
 <td align="right"><b>344</b></td>
 <td align="right">251</td>
@@ -646,13 +637,22 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/MiguelHigueraDev"><img src="https://avatars.githubusercontent.com/u/133175356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelHigueraDev"><b>Miguel Higuera</b></a><br><sub>&#64;MiguelHigueraDev · 101 followers</sub></td>
 <td align="right"><b>340</b></td>
 <td align="right">272</td>
 <td align="right">56</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/benjavicente"><img src="https://avatars.githubusercontent.com/u/62021328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benjavicente"><b>Benjamín Vicente</b></a><br><sub>&#64;benjavicente · 120 followers</sub></td>
+<td align="right"><b>334</b></td>
+<td align="right">163</td>
+<td align="right">91</td>
+<td align="right">8</td>
+<td align="right">19</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -692,21 +692,21 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/Alejandrehl"><img src="https://avatars.githubusercontent.com/u/18683071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alejandrehl"><b>Alejandro Exequiel Hernández Lara</b></a><br><sub>&#64;Alejandrehl · 116 followers</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">212</td>
+<td align="right">23</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/fernandosmither"><img src="https://avatars.githubusercontent.com/u/66154723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fernandosmither"><b>Fernando</b></a><br><sub>&#64;fernandosmither · 100 followers</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">199</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/Alejandrehl"><img src="https://avatars.githubusercontent.com/u/18683071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alejandrehl"><b>Alejandro Exequiel Hernández Lara</b></a><br><sub>&#64;Alejandrehl · 116 followers</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">211</td>
-<td align="right">23</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">77</td>

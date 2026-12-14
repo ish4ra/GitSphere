@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 808</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 146</sub> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 809</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 146</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>146</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>146</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BA.json">JSON</a>
 
 </div>
 
@@ -44,21 +44,21 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/sake92"><img src="https://avatars.githubusercontent.com/u/12010694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sake92"><b>Sakib Hadžiavdić</b></a><br><sub>&#64;sake92 · 120 followers</sub></td>
+<td align="right"><b>4,235</b></td>
+<td align="right">3,922</td>
+<td align="right">242</td>
+<td align="right">6</td>
+<td align="right">30</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/abjelosevic88"><img src="https://avatars.githubusercontent.com/u/9435800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abjelosevic88"><b>Aleksandar Bjelosevic</b></a><br><sub>&#64;abjelosevic88 · 7 followers</sub></td>
 <td align="right"><b>4,013</b></td>
 <td align="right">3,914</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/sake92"><img src="https://avatars.githubusercontent.com/u/12010694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sake92"><b>Sakib Hadžiavdić</b></a><br><sub>&#64;sake92 · 120 followers</sub></td>
-<td align="right"><b>3,766</b></td>
-<td align="right">3,474</td>
-<td align="right">225</td>
-<td align="right">8</td>
-<td align="right">28</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -947,8 +947,8 @@
 | 111 | [Denis](https://github.com/DenisKantic) <sub>&#64;DenisKantic</sub> | **9** | 6 | 1 | 0 | 0 |
 | 112 | [Said Rašinlić](https://github.com/SaidRasinlic) <sub>&#64;SaidRasinlic</sub> | **9** | 4 | 2 | 0 | 2 |
 | 113 | [Selim Salihovic](https://github.com/SelimSalihovic) <sub>&#64;SelimSalihovic</sub> | **9** | 1 | 5 | 0 | 1 |
-| 114 | [Filip Salamić](https://github.com/fsalamic) <sub>&#64;fsalamic</sub> | **9** | 0 | 1 | 0 | 1 |
-| 115 | [Emin Macanović](https://github.com/12emin34) <sub>&#64;12emin34</sub> | **8** | 5 | 1 | 0 | 0 |
+| 114 | [Emin Macanović](https://github.com/12emin34) <sub>&#64;12emin34</sub> | **8** | 5 | 1 | 0 | 0 |
+| 115 | [Filip Salamić](https://github.com/fsalamic) <sub>&#64;fsalamic</sub> | **8** | 0 | 1 | 0 | 1 |
 | 116 | [Izet Mulalic](https://github.com/kallefrombosnia) <sub>&#64;kallefrombosnia</sub> | **7** | 6 | 0 | 0 | 0 |
 | 117 | [Bojan Dević](https://github.com/bojandevic) <sub>&#64;bojandevic</sub> | **6** | 2 | 1 | 0 | 0 |
 | 118 | [Adnan Ademovic](https://github.com/adnanademovic) <sub>&#64;adnanademovic</sub> | **6** | 1 | 0 | 0 | 2 |
@@ -993,7 +993,7 @@
 | 🥇 | [Abdulah Proho](https://github.com/pr0h0) <sub>&#64;pr0h0</sub> | **742** | #2 |
 | 🥈 | [Omar Zunic](https://github.com/omznc) <sub>&#64;omznc</sub> | **318** | #7 |
 | 🥉 | [Zlatko Alomerovic](https://github.com/zalom) <sub>&#64;zalom</sub> | **256** | #5 |
-| 4 | [Sakib Hadžiavdić](https://github.com/sake92) <sub>&#64;sake92</sub> | **225** | #4 |
+| 4 | [Sakib Hadžiavdić](https://github.com/sake92) <sub>&#64;sake92</sub> | **242** | #3 |
 | 5 | [Aleksa Majkić](https://github.com/AleksaMCode) <sub>&#64;AleksaMCode</sub> | **224** | #8 |
 | 6 | [Denis Badurina](https://github.com/enisdenjo) <sub>&#64;enisdenjo</sub> | **217** | #13 |
 | 7 | [Goran Jović](https://github.com/goran1010) <sub>&#64;goran1010</sub> | **200** | #6 |
@@ -1033,7 +1033,7 @@
 | 5 | [Tajib Smajlović](https://github.com/TajibSmajlovic) <sub>&#64;TajibSmajlovic</sub> | **48** | #17 |
 | 6 | [Hasan Smajlović](https://github.com/Hasan-Smajlovic) <sub>&#64;Hasan-Smajlovic</sub> | **42** | #33 |
 | 7 | [Haris Osmanagić](https://github.com/hariso) <sub>&#64;hariso</sub> | **35** | #23 |
-| 8 | [Sakib Hadžiavdić](https://github.com/sake92) <sub>&#64;sake92</sub> | **28** | #4 |
+| 8 | [Sakib Hadžiavdić](https://github.com/sake92) <sub>&#64;sake92</sub> | **30** | #3 |
 | 9 | [Marko Stijak](https://github.com/mstijak) <sub>&#64;mstijak</sub> | **23** | #24 |
 | 10 | [Ernad Husremović](https://github.com/hernad) <sub>&#64;hernad</sub> | **20** | #14 |
 
@@ -1043,7 +1043,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 185 of 808 discovered developers (623 awaiting measurement).
+- **Measured:** 185 of 809 discovered developers (624 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

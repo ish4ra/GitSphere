@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;132k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>134</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;132k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TR.json">JSON</a>
 
 </div>
 
@@ -62,11 +62,11 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/sbalci"><img src="https://avatars.githubusercontent.com/u/7208830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sbalci"><b>Serdar Balcı</b></a><br><sub>&#64;sbalci · 149 followers</sub></td>
-<td align="right"><b>5,623</b></td>
-<td align="right">5,538</td>
-<td align="right">46</td>
-<td align="right">10</td>
+<td><a href="https://github.com/sbalci"><img src="https://avatars.githubusercontent.com/u/7208830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sbalci"><b>Serdar Balcı</b></a><br><sub>&#64;sbalci · 147 followers</sub></td>
+<td align="right"><b>5,944</b></td>
+<td align="right">5,850</td>
+<td align="right">53</td>
+<td align="right">11</td>
 <td align="right">9</td>
 </tr>
 <tr>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/kadirnar"><img src="https://avatars.githubusercontent.com/u/36204372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kadirnar"><b>Kadir Nar</b></a><br><sub>&#64;kadirnar · 1,185 followers</sub></td>
+<td><a href="https://github.com/kadirnar"><img src="https://avatars.githubusercontent.com/u/36204372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kadirnar"><b>Kadir Nar</b></a><br><sub>&#64;kadirnar · 1,184 followers</sub></td>
 <td align="right"><b>2,875</b></td>
 <td align="right">1,761</td>
 <td align="right">599</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/enisn"><img src="https://avatars.githubusercontent.com/u/23705418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enisn"><b>Enis Necipoglu</b></a><br><sub>&#64;enisn · 681 followers</sub></td>
+<td><a href="https://github.com/enisn"><img src="https://avatars.githubusercontent.com/u/23705418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enisn"><b>Enis Necipoglu</b></a><br><sub>&#64;enisn · 682 followers</sub></td>
 <td align="right"><b>1,143</b></td>
 <td align="right">809</td>
 <td align="right">157</td>
@@ -611,7 +611,7 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/mustafaguler3"><img src="https://avatars.githubusercontent.com/u/60480896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustafaguler3"><b>Mustafa Güler</b></a><br><sub>&#64;mustafaguler3 · 265 followers</sub></td>
+<td><a href="https://github.com/mustafaguler3"><img src="https://avatars.githubusercontent.com/u/60480896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustafaguler3"><b>Mustafa Güler</b></a><br><sub>&#64;mustafaguler3 · 266 followers</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">196</td>
 <td align="right">56</td>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/mikropsoft"><img src="https://avatars.githubusercontent.com/u/75412448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikropsoft"><b>𝗛𝗼𝗹𝗶</b></a><br><sub>&#64;mikropsoft · 247 followers</sub></td>
+<td><a href="https://github.com/mikropsoft"><img src="https://avatars.githubusercontent.com/u/75412448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikropsoft"><b>𝗛𝗼𝗹𝗶</b></a><br><sub>&#64;mikropsoft · 249 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">93</td>
 <td align="right">17</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/ramazansakin"><img src="https://avatars.githubusercontent.com/u/9968219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramazansakin"><b>Ramazan Sakin</b></a><br><sub>&#64;ramazansakin · 2,699 followers</sub></td>
+<td><a href="https://github.com/ramazansakin"><img src="https://avatars.githubusercontent.com/u/9968219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramazansakin"><b>Ramazan Sakin</b></a><br><sub>&#64;ramazansakin · 2,700 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">56</td>
 <td align="right">0</td>
@@ -943,14 +943,14 @@
 | 107 | [Emre Hamurcu](https://github.com/hamurcuabi) <sub>&#64;hamurcuabi</sub> | **34** | 31 | 0 | 0 | 0 |
 | 108 | [Uğur KILIÇ](https://github.com/ugrkilc) <sub>&#64;ugrkilc</sub> | **33** | 20 | 0 | 0 | 0 |
 | 109 | [Mustafa Ateş UZUN](https://github.com/0o001) <sub>&#64;0o001</sub> | **32** | 32 | 0 | 0 | 0 |
-| 110 | [yakintech](https://github.com/yakintech) <sub>&#64;yakintech</sub> | **31** | 26 | 0 | 0 | 0 |
-| 111 | [Alaettin UÇAN](https://github.com/aucan) <sub>&#64;aucan</sub> | **30** | 28 | 0 | 0 | 0 |
-| 112 | [salihayer](https://github.com/salihayer) <sub>&#64;salihayer</sub> | **30** | 25 | 0 | 0 | 0 |
-| 113 | [Andrey Deryabin](https://github.com/aderyabin) <sub>&#64;aderyabin</sub> | **30** | 22 | 7 | 0 | 0 |
-| 114 | [Gençay Yıldız](https://github.com/gncyyldz) <sub>&#64;gncyyldz</sub> | **28** | 10 | 1 | 0 | 0 |
-| 115 | [Atilla Aydogdu](https://github.com/atillaaydogdu) <sub>&#64;atillaaydogdu</sub> | **26** | 1 | 0 | 0 | 0 |
-| 116 | [Eda AYDIN](https://github.com/edaaydinea) <sub>&#64;edaaydinea</sub> | **25** | 22 | 0 | 0 | 0 |
-| 117 | [Mohamad J. Makki](https://github.com/mjmk3) <sub>&#64;mjmk3</sub> | **24** | 0 | 0 | 0 | 0 |
+| 110 | [Alaettin UÇAN](https://github.com/aucan) <sub>&#64;aucan</sub> | **30** | 28 | 0 | 0 | 0 |
+| 111 | [salihayer](https://github.com/salihayer) <sub>&#64;salihayer</sub> | **30** | 25 | 0 | 0 | 0 |
+| 112 | [Andrey Deryabin](https://github.com/aderyabin) <sub>&#64;aderyabin</sub> | **30** | 22 | 7 | 0 | 0 |
+| 113 | [Gençay Yıldız](https://github.com/gncyyldz) <sub>&#64;gncyyldz</sub> | **28** | 10 | 1 | 0 | 0 |
+| 114 | [Atilla Aydogdu](https://github.com/atillaaydogdu) <sub>&#64;atillaaydogdu</sub> | **26** | 1 | 0 | 0 | 0 |
+| 115 | [Eda AYDIN](https://github.com/edaaydinea) <sub>&#64;edaaydinea</sub> | **25** | 22 | 0 | 0 | 0 |
+| 116 | [Mohamad J. Makki](https://github.com/mjmk3) <sub>&#64;mjmk3</sub> | **24** | 0 | 0 | 0 | 0 |
+| 117 | [yakintech](https://github.com/yakintech) <sub>&#64;yakintech</sub> | **21** | 18 | 0 | 0 | 0 |
 | 118 | [ibrahim edib kokdemir](https://github.com/edib) <sub>&#64;edib</sub> | **21** | 15 | 2 | 1 | 2 |
 | 119 | [Tamer Ağaoğlu](https://github.com/tamert) <sub>&#64;tamert</sub> | **21** | 7 | 0 | 0 | 0 |
 | 120 | [Hüseyin Uslu](https://github.com/bonesoul) <sub>&#64;bonesoul</sub> | **20** | 4 | 0 | 0 | 6 |

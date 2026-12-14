@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/UltiRequiem"><img src="https://avatars.githubusercontent.com/u/71897736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UltiRequiem"><b>Eliaz Bobadilla</b></a><br><sub>&#64;UltiRequiem · 265 followers</sub></td>
+<td><a href="https://github.com/UltiRequiem"><img src="https://avatars.githubusercontent.com/u/71897736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UltiRequiem"><b>Eliaz Bobadilla</b></a><br><sub>&#64;UltiRequiem · 264 followers</sub></td>
 <td align="right"><b>5,530</b></td>
 <td align="right">4,275</td>
 <td align="right">718</td>
@@ -80,21 +80,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/JaimeTR"><img src="https://avatars.githubusercontent.com/u/38092883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaimeTR"><b>Jaime Tarazona</b></a><br><sub>&#64;JaimeTR · 119 followers</sub></td>
+<td align="right"><b>2,283</b></td>
+<td align="right">2,160</td>
+<td align="right">74</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/csaybar"><img src="https://avatars.githubusercontent.com/u/16768318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csaybar"><b>Cesar Aybar</b></a><br><sub>&#64;csaybar · 582 followers</sub></td>
 <td align="right"><b>2,067</b></td>
 <td align="right">2,021</td>
 <td align="right">23</td>
 <td align="right">0</td>
 <td align="right">13</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/JaimeTR"><img src="https://avatars.githubusercontent.com/u/38092883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaimeTR"><b>Jaime Tarazona</b></a><br><sub>&#64;JaimeTR · 119 followers</sub></td>
-<td align="right"><b>2,054</b></td>
-<td align="right">1,950</td>
-<td align="right">56</td>
-<td align="right">1</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/edelveart"><img src="https://avatars.githubusercontent.com/u/106992045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edelveart"><b>Edgar Delgado Vega</b></a><br><sub>&#64;edelveart · 256 followers</sub></td>
+<td><a href="https://github.com/edelveart"><img src="https://avatars.githubusercontent.com/u/106992045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edelveart"><b>Edgar Delgado Vega</b></a><br><sub>&#64;edelveart · 257 followers</sub></td>
 <td align="right"><b>1,264</b></td>
 <td align="right">1,263</td>
 <td align="right">0</td>
@@ -938,8 +938,8 @@
 | 102 | [Barthur Thomsen](https://github.com/bardurt) <sub>&#64;bardurt</sub> | **19** | 17 | 0 | 0 | 0 |
 | 103 | [Oscar Alejandro Flavio García Fuentes](https://github.com/UskoKruM) <sub>&#64;UskoKruM</sub> | **17** | 10 | 1 | 0 | 0 |
 | 104 | [Gustavo Mamani](https://github.com/gustarting) <sub>&#64;gustarting</sub> | **16** | 15 | 0 | 0 | 0 |
-| 105 | [Open Sec](https://github.com/Open-Sec) <sub>&#64;Open-Sec</sub> | **12** | 9 | 0 | 0 | 0 |
-| 106 | [Frank Moreno](https://github.com/kranfix) <sub>&#64;kranfix</sub> | **12** | 8 | 4 | 0 | 0 |
+| 105 | [Frank Moreno](https://github.com/kranfix) <sub>&#64;kranfix</sub> | **16** | 8 | 8 | 0 | 0 |
+| 106 | [Open Sec](https://github.com/Open-Sec) <sub>&#64;Open-Sec</sub> | **12** | 9 | 0 | 0 | 0 |
 | 107 | [Juan Carlos Ramón Condezo](https://github.com/rcjuancarlosuwu) <sub>&#64;rcjuancarlosuwu</sub> | **11** | 6 | 1 | 0 | 1 |
 | 108 | [Daniel Arturo Alejo Álvarez](https://github.com/DanielArturoAlejoAlvarez) <sub>&#64;DanielArturoAlejoAlvarez</sub> | **10** | 9 | 0 | 0 | 0 |
 | 109 | [Luis Miguel Domínguez Piel](https://github.com/luismdp05) <sub>&#64;luismdp05</sub> | **8** | 8 | 0 | 0 | 0 |
@@ -1030,7 +1030,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 160 of 1,078 discovered developers (918 awaiting measurement).
+- **Measured:** 160 of 1,285 discovered developers (1,125 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 118 in round 1.

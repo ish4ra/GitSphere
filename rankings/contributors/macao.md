@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟡 538</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 136</sub> |
+| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟡 591</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 136</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -161,15 +161,6 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/ygqygq2"><img src="https://avatars.githubusercontent.com/u/17672440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ygqygq2"><b>Chinge Yang</b></a><br><sub>&#64;ygqygq2 · 30 followers</sub></td>
-<td align="right"><b>689</b></td>
-<td align="right">632</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">44</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/DoongLi"><img src="https://avatars.githubusercontent.com/u/86915071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoongLi"><b>Frankie Dong Li</b></a><br><sub>&#64;DoongLi · 189 followers</sub></td>
 <td align="right"><b>687</b></td>
 <td align="right">664</td>
@@ -178,13 +169,22 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Boom5426"><img src="https://avatars.githubusercontent.com/u/83391363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Boom5426"><b>Bo li (李波)</b></a><br><sub>&#64;Boom5426 · 75 followers</sub></td>
 <td align="right"><b>680</b></td>
 <td align="right">604</td>
 <td align="right">60</td>
 <td align="right">2</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/ygqygq2"><img src="https://avatars.githubusercontent.com/u/17672440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ygqygq2"><b>Chinge Yang</b></a><br><sub>&#64;ygqygq2 · 30 followers</sub></td>
+<td align="right"><b>600</b></td>
+<td align="right">561</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">30</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/qyhsxdx"><img src="https://avatars.githubusercontent.com/u/21570179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qyhsxdx"><b>yongheng.qian</b></a><br><sub>&#64;qyhsxdx · 4 followers</sub></td>
-<td align="right"><b>347</b></td>
-<td align="right">344</td>
+<td align="right"><b>343</b></td>
+<td align="right">341</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -494,7 +494,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/yangfengzzz"><img src="https://avatars.githubusercontent.com/u/5378042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yangfengzzz"><b>yangfengzzz</b></a><br><sub>&#64;yangfengzzz · 210 followers</sub></td>
+<td><a href="https://github.com/yangfengzzz"><img src="https://avatars.githubusercontent.com/u/5378042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yangfengzzz"><b>yangfengzzz</b></a><br><sub>&#64;yangfengzzz · 209 followers</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">27</td>
 <td align="right">4</td>
@@ -985,7 +985,7 @@
 | 🥉 | [Shu Fai Cheung](https://github.com/sfcheung) <sub>&#64;sfcheung</sub> | **453** | #6 |
 | 4 | [peterchang](https://github.com/wahengchang) <sub>&#64;wahengchang</sub> | **388** | #12 |
 | 5 | [Simon Iong](https://github.com/simoniong) <sub>&#64;simoniong</sub> | **233** | #9 |
-| 6 | [Bo li (李波)](https://github.com/Boom5426) <sub>&#64;Boom5426</sub> | **60** | #18 |
+| 6 | [Bo li (李波)](https://github.com/Boom5426) <sub>&#64;Boom5426</sub> | **60** | #17 |
 | 7 | [Wai Teng Chong](https://github.com/WaiTengChong) <sub>&#64;WaiTengChong</sub> | **56** | #38 |
 | 8 | [hheei](https://github.com/hheei) <sub>&#64;hheei</sub> | **50** | #7 |
 | 9 | [Peng](https://github.com/mugpeng) <sub>&#64;mugpeng</sub> | **47** | #5 |
@@ -1002,7 +1002,7 @@
 | 🥈 | [KaLok Sam](https://github.com/K4Lok) <sub>&#64;K4Lok</sub> | **15** | #32 |
 | 🥉 | [peterchang](https://github.com/wahengchang) <sub>&#64;wahengchang</sub> | **3** | #12 |
 | 4 | [zayn](https://github.com/DSYZayn) <sub>&#64;DSYZayn</sub> | **3** | #26 |
-| 5 | [Bo li (李波)](https://github.com/Boom5426) <sub>&#64;Boom5426</sub> | **2** | #18 |
+| 5 | [Bo li (李波)](https://github.com/Boom5426) <sub>&#64;Boom5426</sub> | **2** | #17 |
 | 6 | [Yuzhang Zhong](https://github.com/yuzhang-zhong) <sub>&#64;yuzhang-zhong</sub> | **1** | #15 |
 | 7 | [Weng Long Pang](https://github.com/weng-pang) <sub>&#64;weng-pang</sub> | **1** | #21 |
 | 8 | [yang](https://github.com/yangzhongii) <sub>&#64;yangzhongii</sub> | **1** | #47 |
@@ -1021,10 +1021,10 @@
 | 🥉 | [peterchang](https://github.com/wahengchang) <sub>&#64;wahengchang</sub> | **95** | #12 |
 | 4 | [Yuzhang Zhong](https://github.com/yuzhang-zhong) <sub>&#64;yuzhang-zhong</sub> | **90** | #15 |
 | 5 | [hheei](https://github.com/hheei) <sub>&#64;hheei</sub> | **59** | #7 |
-| 6 | [Chinge Yang](https://github.com/ygqygq2) <sub>&#64;ygqygq2</sub> | **44** | #16 |
-| 7 | [zayn](https://github.com/DSYZayn) <sub>&#64;DSYZayn</sub> | **41** | #26 |
-| 8 | [Peng](https://github.com/mugpeng) <sub>&#64;mugpeng</sub> | **38** | #5 |
-| 9 | [Antonio Cheong](https://github.com/WindoC) <sub>&#64;WindoC</sub> | **37** | #33 |
+| 6 | [zayn](https://github.com/DSYZayn) <sub>&#64;DSYZayn</sub> | **41** | #26 |
+| 7 | [Peng](https://github.com/mugpeng) <sub>&#64;mugpeng</sub> | **38** | #5 |
+| 8 | [Antonio Cheong](https://github.com/WindoC) <sub>&#64;WindoC</sub> | **37** | #33 |
+| 9 | [Chinge Yang](https://github.com/ygqygq2) <sub>&#64;ygqygq2</sub> | **30** | #18 |
 | 10 | [comsaint](https://github.com/comsaint) <sub>&#64;comsaint</sub> | **27** | #14 |
 
 </details>
@@ -1033,7 +1033,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 165 of 538 discovered developers (373 awaiting measurement).
+- **Measured:** 165 of 591 discovered developers (426 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 1 of 16 in round 1.

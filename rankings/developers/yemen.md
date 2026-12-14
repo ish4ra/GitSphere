@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mbahomaid"><img src="https://avatars.githubusercontent.com/u/178747862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbahomaid"><b>Mustafa Bahomaid</b></a><br><sub>&#64;mbahomaid</sub></td>
-<td align="right"><b>7,513</b></td>
+<td align="right"><b>7,509</b></td>
 <td align="right">75</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/AymanAltairi73"><img src="https://avatars.githubusercontent.com/u/163068438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AymanAltairi73"><b>Ayman Ahmed Altairi</b></a><br><sub>&#64;AymanAltairi73</sub></td>
-<td align="right"><b>267</b></td>
+<td align="right"><b>265</b></td>
 <td align="right">102</td>
 <td><sub>Yemen/Mukalla</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/suaad997"><img src="https://avatars.githubusercontent.com/u/78461539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suaad997"><b>SuadAljuaid</b></a><br><sub>&#64;suaad997</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">45</td>
 <td><sub>yemen ,sana&#39;a</sub></td>
 </tr>

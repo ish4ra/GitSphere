@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl</sub></td>
-<td align="right"><b>3,209</b></td>
+<td align="right"><b>3,211</b></td>
 <td align="right">96</td>
 <td><sub>Tunis</sub></td>
 </tr>
@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/jaballah-dorsaf"><img src="https://avatars.githubusercontent.com/u/55697769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaballah-dorsaf"><b>jaballah dorsaf</b></a><br><sub>&#64;jaballah-dorsaf</sub></td>
-<td align="right"><b>276</b></td>
-<td align="right">45</td>
-<td><sub>Tunis/Tunisia</sub></td>
+<td><a href="https://github.com/hamdi4-beep"><img src="https://avatars.githubusercontent.com/u/75071205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamdi4-beep"><b>Hamdi Kamel</b></a><br><sub>&#64;hamdi4-beep</sub></td>
+<td align="right"><b>274</b></td>
+<td align="right">42</td>
+<td><sub>Tunisia, Bizert</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/hamdi4-beep"><img src="https://avatars.githubusercontent.com/u/75071205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamdi4-beep"><b>Hamdi Kamel</b></a><br><sub>&#64;hamdi4-beep</sub></td>
+<td><a href="https://github.com/jaballah-dorsaf"><img src="https://avatars.githubusercontent.com/u/55697769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaballah-dorsaf"><b>jaballah dorsaf</b></a><br><sub>&#64;jaballah-dorsaf</sub></td>
 <td align="right"><b>272</b></td>
-<td align="right">42</td>
-<td><sub>Tunisia, Bizert</sub></td>
+<td align="right">45</td>
+<td><sub>Tunis/Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/eminemahjoub"><img src="https://avatars.githubusercontent.com/u/31483078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eminemahjoub"><b>Amine Mahjoub</b></a><br><sub>&#64;eminemahjoub</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">88</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/KvRae"><img src="https://avatars.githubusercontent.com/u/58667227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KvRae"><b>Karam Mannai</b></a><br><sub>&#64;KvRae</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">104</td>
-<td><sub>127.0.0.1:8100, Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/haythemgalelem"><img src="https://avatars.githubusercontent.com/u/26298059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haythemgalelem"><b>HAGTIC</b></a><br><sub>&#64;haythemgalelem</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">64</td>
 <td><sub>Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/KvRae"><img src="https://avatars.githubusercontent.com/u/58667227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KvRae"><b>Karam Mannai</b></a><br><sub>&#64;KvRae</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">104</td>
+<td><sub>Tunis, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Tunis | 119 | ████████ | #2 <a href="https://github.com/JawherKl">&#64;JawherKl</a> |
+| Tunis | 120 | ████████ | #2 <a href="https://github.com/JawherKl">&#64;JawherKl</a> |
 | Sousse | 28 | █▉ | #243 <a href="https://github.com/datalink747">&#64;datalink747</a> |
 | Sfax | 18 | █▎ | #77 <a href="https://github.com/ysfmrbt">&#64;ysfmrbt</a> |
 | Ariana | 12 | ▊ | #16 <a href="https://github.com/ShaheenJawadi">&#64;ShaheenJawadi</a> |

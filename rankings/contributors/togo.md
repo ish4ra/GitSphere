@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>128</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>128</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TG.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/hermannleboss"><img src="https://avatars.githubusercontent.com/u/28951070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hermannleboss"><b>Hermann EHO</b></a><br><sub>&#64;hermannleboss · 21 followers</sub></td>
-<td align="right"><b>4,834</b></td>
-<td align="right">3,415</td>
-<td align="right">487</td>
-<td align="right">268</td>
-<td align="right">652</td>
+<td align="right"><b>4,704</b></td>
+<td align="right">3,307</td>
+<td align="right">485</td>
+<td align="right">252</td>
+<td align="right">649</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -233,21 +233,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/toutpuissantged"><img src="https://avatars.githubusercontent.com/u/58160473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toutpuissantged"><b>Gedeon AMOUSSOU</b></a><br><sub>&#64;toutpuissantged · 79 followers</sub></td>
+<td align="right"><b>320</b></td>
+<td align="right">299</td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/Giovidoh"><img src="https://avatars.githubusercontent.com/u/109474785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giovidoh"><b>ICGreborns</b></a><br><sub>&#64;Giovidoh · 16 followers</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">272</td>
 <td align="right">23</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/toutpuissantged"><img src="https://avatars.githubusercontent.com/u/58160473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toutpuissantged"><b>Gedeon AMOUSSOU</b></a><br><sub>&#64;toutpuissantged · 79 followers</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">297</td>
-<td align="right">18</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -972,7 +972,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **487** | #2 |
+| 🥇 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **485** | #2 |
 | 🥈 | [AMADOU AROUNA](https://github.com/kodesonik) <sub>&#64;kodesonik</sub> | **374** | #9 |
 | 🥉 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **277** | #3 |
 | 4 | [chaminade Dondah Adjolou](https://github.com/Donchaminade) <sub>&#64;Donchaminade</sub> | **271** | #6 |
@@ -990,7 +990,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **268** | #2 |
+| 🥇 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **252** | #2 |
 | 🥈 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **32** | #3 |
 | 🥉 | [paulpascal](https://github.com/paulpascal) <sub>&#64;paulpascal</sub> | **9** | #74 |
 | 4 | [Tech Pastor](https://github.com/Docteur-Parfait) <sub>&#64;Docteur-Parfait</sub> | **7** | #7 |
@@ -1008,7 +1008,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **652** | #2 |
+| 🥇 | [Hermann EHO](https://github.com/hermannleboss) <sub>&#64;hermannleboss</sub> | **649** | #2 |
 | 🥈 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **233** | #3 |
 | 🥉 | [SINGO Yao Dieu Donné](https://github.com/Singosirutonamikaze) <sub>&#64;Singosirutonamikaze</sub> | **145** | #30 |
 | 4 | [AMADOU AROUNA](https://github.com/kodesonik) <sub>&#64;kodesonik</sub> | **45** | #9 |

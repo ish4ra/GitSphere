@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZW.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/prjctimg"><img src="https://avatars.githubusercontent.com/u/104896135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prjctimg"><b>meraki 🐦⬛</b></a><br><sub>&#64;prjctimg · 283 followers</sub></td>
+<td><a href="https://github.com/prjctimg"><img src="https://avatars.githubusercontent.com/u/104896135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prjctimg"><b>meraki 🐦⬛</b></a><br><sub>&#64;prjctimg · 281 followers</sub></td>
 <td align="right"><b>2,457</b></td>
 <td align="right">2,364</td>
 <td align="right">47</td>
@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/TaqsBlaze"><img src="https://avatars.githubusercontent.com/u/33166177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaqsBlaze"><b>Tanaka Chinengundu</b></a><br><sub>&#64;TaqsBlaze · 61 followers</sub></td>
-<td align="right"><b>349</b></td>
-<td align="right">298</td>
-<td align="right">21</td>
-<td align="right">0</td>
-<td align="right">9</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/Muna18madzinga"><img src="https://avatars.githubusercontent.com/u/159920084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muna18madzinga"><b>Madzinga Theophelos Munashe</b></a><br><sub>&#64;Muna18madzinga · 0 followers</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">340</td>
 <td align="right">2</td>
 <td align="right">2</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/TaqsBlaze"><img src="https://avatars.githubusercontent.com/u/33166177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaqsBlaze"><b>Tanaka Chinengundu</b></a><br><sub>&#64;TaqsBlaze · 61 followers</sub></td>
+<td align="right"><b>346</b></td>
+<td align="right">295</td>
+<td align="right">21</td>
+<td align="right">0</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -323,6 +323,15 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/Ju99ernaut"><img src="https://avatars.githubusercontent.com/u/48953676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ju99ernaut"><b>Brendon Ngirazi</b></a><br><sub>&#64;Ju99ernaut · 111 followers</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">135</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/mrxdking"><img src="https://avatars.githubusercontent.com/u/206045384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrxdking"><b>Malvin King</b></a><br><sub>&#64;mrxdking · 257 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">128</td>
@@ -331,19 +340,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/keithnyathi"><img src="https://avatars.githubusercontent.com/u/81917466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithnyathi"><b>Tarzan Keith Nyathi</b></a><br><sub>&#64;keithnyathi · 0 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">120</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/Ju99ernaut"><img src="https://avatars.githubusercontent.com/u/48953676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ju99ernaut"><b>Brendon Ngirazi</b></a><br><sub>&#64;Ju99ernaut · 111 followers</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">125</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -969,7 +969,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Malvin T. Machingura](https://github.com/sehmaluva) <sub>&#64;sehmaluva</sub> | **192** | #9 |
 | 🥈 | [Ngonidzashe Mangudya](https://github.com/iamngoni) <sub>&#64;iamngoni</sub> | **7** | #2 |
-| 🥉 | [Madzinga Theophelos Munashe](https://github.com/Muna18madzinga) <sub>&#64;Muna18madzinga</sub> | **2** | #15 |
+| 🥉 | [Madzinga Theophelos Munashe](https://github.com/Muna18madzinga) <sub>&#64;Muna18madzinga</sub> | **2** | #14 |
 | 4 | [Danai Mlambo](https://github.com/Danai-Mlambo) <sub>&#64;Danai-Mlambo</sub> | **2** | #61 |
 | 5 | [meraki 🐦⬛](https://github.com/prjctimg) <sub>&#64;prjctimg</sub> | **1** | #4 |
 | 6 | [Lestiwege Mufutumari](https://github.com/mlestiwege-maker) <sub>&#64;mlestiwege-maker</sub> | **1** | #27 |
@@ -992,7 +992,7 @@
 | 5 | [meraki 🐦⬛](https://github.com/prjctimg) <sub>&#64;prjctimg</sub> | **20** | #4 |
 | 6 | [Donald Chinhuru](https://github.com/DonnC) <sub>&#64;DonnC</sub> | **14** | #6 |
 | 7 | [Victor Phos](https://github.com/phoscoder) <sub>&#64;phoscoder</sub> | **10** | #7 |
-| 8 | [Tanaka Chinengundu](https://github.com/TaqsBlaze) <sub>&#64;TaqsBlaze</sub> | **9** | #14 |
+| 8 | [Tanaka Chinengundu](https://github.com/TaqsBlaze) <sub>&#64;TaqsBlaze</sub> | **9** | #15 |
 | 9 | [Ronald Munjoma](https://github.com/ronna) <sub>&#64;ronna</sub> | **8** | #83 |
 | 10 | [Mayibongwe Khumalo](https://github.com/mayibongwekhumalo1) <sub>&#64;mayibongwekhumalo1</sub> | **7** | #50 |
 

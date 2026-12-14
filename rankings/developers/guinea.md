@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/mrrootc"><img src="https://avatars.githubusercontent.com/u/113844422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrrootc"><b>Abdoulaye Camara</b></a><br><sub>&#64;mrrootc</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">34</td>
-<td><sub>Guinea, Conakry</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/nlbkc2025-cell"><img src="https://avatars.githubusercontent.com/u/247511079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nlbkc2025-cell"><b>Nabybk</b></a><br><sub>&#64;nlbkc2025-cell</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td><sub>Conakry</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/mrrootc"><img src="https://avatars.githubusercontent.com/u/113844422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrrootc"><b>Abdoulaye Camara</b></a><br><sub>&#64;mrrootc</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">34</td>
+<td><sub>Guinea, Conakry</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>

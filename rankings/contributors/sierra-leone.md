@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>124</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SL.json">JSON</a>
 
 </div>
 
@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/walonCode"><img src="https://avatars.githubusercontent.com/u/193446375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walonCode"><b>Mohamed Lamin Walon Jalloh</b></a><br><sub>&#64;walonCode · 10 followers</sub></td>
-<td align="right"><b>1,984</b></td>
-<td align="right">1,807</td>
-<td align="right">150</td>
+<td align="right"><b>1,876</b></td>
+<td align="right">1,696</td>
+<td align="right">152</td>
 <td align="right">2</td>
 <td align="right">2</td>
 </tr>
@@ -513,8 +513,8 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/joshuacharley"><img src="https://avatars.githubusercontent.com/u/34540432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuacharley"><b>Joshuascharley</b></a><br><sub>&#64;joshuacharley · 14 followers</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">74</td>
+<td align="right"><b>78</b></td>
+<td align="right">77</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -972,7 +972,7 @@
 | 🥈 | [Alhaji Abu Koroma](https://github.com/koromaalhajiabu) <sub>&#64;koromaalhajiabu</sub> | **293** | #1 |
 | 🥉 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **218** | #5 |
 | 4 | [Hawa Kallon](https://github.com/HawaKallon) <sub>&#64;HawaKallon</sub> | **168** | #2 |
-| 5 | [Mohamed Lamin Walon Jalloh](https://github.com/walonCode) <sub>&#64;walonCode</sub> | **150** | #4 |
+| 5 | [Mohamed Lamin Walon Jalloh](https://github.com/walonCode) <sub>&#64;walonCode</sub> | **152** | #4 |
 | 6 | [Christiana Mabel Nyuma](https://github.com/Mabel007) <sub>&#64;Mabel007</sub> | **124** | #13 |
 | 7 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **95** | #6 |
 | 8 | [Saidu](https://github.com/saidubundukamara) <sub>&#64;saidubundukamara</sub> | **80** | #3 |

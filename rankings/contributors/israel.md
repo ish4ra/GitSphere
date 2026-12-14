@@ -657,8 +657,8 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/tmr232"><img src="https://avatars.githubusercontent.com/u/1386239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmr232"><b>Tamir Bahar</b></a><br><sub>&#64;tmr232 · 202 followers</sub></td>
-<td align="right"><b>473</b></td>
-<td align="right">433</td>
+<td align="right"><b>475</b></td>
+<td align="right">435</td>
 <td align="right">26</td>
 <td align="right">1</td>
 <td align="right">3</td>
@@ -873,8 +873,8 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/moshfeu"><img src="https://avatars.githubusercontent.com/u/3723951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moshfeu"><b>Mosh Feu</b></a><br><sub>&#64;moshfeu · 160 followers</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">126</td>
+<td align="right"><b>223</b></td>
+<td align="right">128</td>
 <td align="right">50</td>
 <td align="right">13</td>
 <td align="right">19</td>
@@ -1054,7 +1054,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 166 of 1,308 discovered developers (1,142 awaiting measurement).
+- **Measured:** 166 of 1,309 discovered developers (1,143 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/mikeyhodl"><img src="https://avatars.githubusercontent.com/u/49108305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeyhodl"><b>mikey</b></a><br><sub>&#64;mikeyhodl · 251 followers</sub></td>
+<td><a href="https://github.com/mikeyhodl"><img src="https://avatars.githubusercontent.com/u/49108305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeyhodl"><b>mikey</b></a><br><sub>&#64;mikeyhodl · 250 followers</sub></td>
 <td align="right"><b>15,684</b></td>
 <td align="right">15,683</td>
 <td align="right">0</td>
@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/benniematiko"><img src="https://avatars.githubusercontent.com/u/36801983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benniematiko"><b>Ben Matiko</b></a><br><sub>&#64;benniematiko · 148 followers</sub></td>
+<td><a href="https://github.com/benniematiko"><img src="https://avatars.githubusercontent.com/u/36801983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benniematiko"><b>Ben Matiko</b></a><br><sub>&#64;benniematiko · 147 followers</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">219</td>
 <td align="right">0</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/kaybrian"><img src="https://avatars.githubusercontent.com/u/46319683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaybrian"><b>Kayongo Johnson Brian</b></a><br><sub>&#64;kaybrian · 261 followers</sub></td>
+<td><a href="https://github.com/kaybrian"><img src="https://avatars.githubusercontent.com/u/46319683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaybrian"><b>Kayongo Johnson Brian</b></a><br><sub>&#64;kaybrian · 262 followers</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">52</td>
 <td align="right">1</td>
@@ -936,7 +936,7 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Casey Ochieng](https://github.com/CaseyOchieng) <sub>&#64;CaseyOchieng</sub> | **44** | 1 | 0 | 0 | 0 |
 | 102 | [Urandu Bildad Namawa](https://github.com/urandu) <sub>&#64;urandu</sub> | **43** | 23 | 1 | 2 | 0 |
-| 103 | [Otieno](https://github.com/otienosteve) <sub>&#64;otienosteve</sub> | **39** | 28 | 0 | 0 | 0 |
+| 103 | [Otieno](https://github.com/otienosteve) <sub>&#64;otienosteve</sub> | **37** | 28 | 0 | 0 | 0 |
 | 104 | [Khwilo Kabaka](https://github.com/khwilo) <sub>&#64;khwilo</sub> | **36** | 28 | 4 | 0 | 0 |
 | 105 | [Brian Kemboi](https://github.com/kemboi590) <sub>&#64;kemboi590</sub> | **34** | 30 | 0 | 0 | 0 |
 | 106 | [Douglas Rono](https://github.com/douglasrono) <sub>&#64;douglasrono</sub> | **33** | 20 | 1 | 0 | 0 |

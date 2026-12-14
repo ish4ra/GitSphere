@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>147</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>147</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;25k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CI.json">JSON</a>
 
 </div>
 
@@ -98,6 +98,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/flavien-hugs"><img src="https://avatars.githubusercontent.com/u/38668816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flavien-hugs"><b>Flavien HUGS</b></a><br><sub>&#64;flavien-hugs · 68 followers</sub></td>
+<td align="right"><b>633</b></td>
+<td align="right">339</td>
+<td align="right">150</td>
+<td align="right">2</td>
+<td align="right">126</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/juniorbrindou"><img src="https://avatars.githubusercontent.com/u/35270982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juniorbrindou"><b>Junior Brindou</b></a><br><sub>&#64;juniorbrindou · 21 followers</sub></td>
 <td align="right"><b>590</b></td>
 <td align="right">572</td>
@@ -106,7 +115,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/lambirou"><img src="https://avatars.githubusercontent.com/u/1428556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lambirou"><b>Roland Edi</b></a><br><sub>&#64;lambirou · 10 followers</sub></td>
 <td align="right"><b>576</b></td>
 <td align="right">446</td>
@@ -115,22 +124,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/kjlinux"><img src="https://avatars.githubusercontent.com/u/61022838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kjlinux"><b>Ghost</b></a><br><sub>&#64;kjlinux · 5 followers</sub></td>
 <td align="right"><b>557</b></td>
 <td align="right">540</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/flavien-hugs"><img src="https://avatars.githubusercontent.com/u/38668816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flavien-hugs"><b>Flavien HUGS</b></a><br><sub>&#64;flavien-hugs · 68 followers</sub></td>
-<td align="right"><b>534</b></td>
-<td align="right">306</td>
-<td align="right">139</td>
-<td align="right">2</td>
-<td align="right">72</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/houssenedao"><img src="https://avatars.githubusercontent.com/u/16049399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/houssenedao"><b>Houssene Dao</b></a><br><sub>&#64;houssenedao · 247 followers</sub></td>
+<td><a href="https://github.com/houssenedao"><img src="https://avatars.githubusercontent.com/u/16049399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/houssenedao"><b>Houssene Dao</b></a><br><sub>&#64;houssenedao · 245 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">79</td>
 <td align="right">72</td>
@@ -992,9 +992,9 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Franck DAKIA](https://github.com/papac) <sub>&#64;papac</sub> | **186** | #5 |
-| 🥈 | [Flavien HUGS](https://github.com/flavien-hugs) <sub>&#64;flavien-hugs</sub> | **139** | #12 |
+| 🥈 | [Flavien HUGS](https://github.com/flavien-hugs) <sub>&#64;flavien-hugs</sub> | **150** | #9 |
 | 🥉 | [Code Scooper](https://github.com/codescooper) <sub>&#64;codescooper</sub> | **132** | #3 |
-| 4 | [Roland Edi](https://github.com/lambirou) <sub>&#64;lambirou</sub> | **115** | #10 |
+| 4 | [Roland Edi](https://github.com/lambirou) <sub>&#64;lambirou</sub> | **115** | #11 |
 | 5 | [Al Moustapha](https://github.com/AlMoustapha01) <sub>&#64;AlMoustapha01</sub> | **110** | #7 |
 | 6 | [Godwill](https://github.com/Youngyz1) <sub>&#64;Youngyz1</sub> | **96** | #2 |
 | 7 | [Ben G. Seydou Ouattara](https://github.com/eshe-huli) <sub>&#64;eshe-huli</sub> | **78** | #19 |
@@ -1015,8 +1015,8 @@
 | 4 | [Yaya Mohamed](https://github.com/Yaya12085) <sub>&#64;Yaya12085</sub> | **5** | #29 |
 | 5 | [Elisée K. N&#39;Guessan](https://github.com/eliseekn) <sub>&#64;eliseekn</sub> | **4** | #27 |
 | 6 | [Franck DAKIA](https://github.com/papac) <sub>&#64;papac</sub> | **2** | #5 |
-| 7 | [Roland Edi](https://github.com/lambirou) <sub>&#64;lambirou</sub> | **2** | #10 |
-| 8 | [Flavien HUGS](https://github.com/flavien-hugs) <sub>&#64;flavien-hugs</sub> | **2** | #12 |
+| 7 | [Flavien HUGS](https://github.com/flavien-hugs) <sub>&#64;flavien-hugs</sub> | **2** | #9 |
+| 8 | [Roland Edi](https://github.com/lambirou) <sub>&#64;lambirou</sub> | **2** | #11 |
 | 9 | [Sana Yasfp](https://github.com/sanayasfp) <sub>&#64;sanayasfp</sub> | **2** | #50 |
 | 10 | [porquet jean](https://github.com/JFancis) <sub>&#64;JFancis</sub> | **2** | #99 |
 
@@ -1027,7 +1027,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Flavien HUGS](https://github.com/flavien-hugs) <sub>&#64;flavien-hugs</sub> | **72** | #12 |
+| 🥇 | [Flavien HUGS](https://github.com/flavien-hugs) <sub>&#64;flavien-hugs</sub> | **126** | #9 |
 | 🥈 | [Code Scooper](https://github.com/codescooper) <sub>&#64;codescooper</sub> | **34** | #3 |
 | 🥉 | [Ibrahim Bamba](https://github.com/Bambino48) <sub>&#64;Bambino48</sub> | **12** | #67 |
 | 4 | [Mohamed Doumbia](https://github.com/momostifler96) <sub>&#64;momostifler96</sub> | **5** | #47 |

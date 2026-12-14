@@ -367,360 +367,360 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/sumaiyanalukwago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sumaiyanalukwago/Tech-Events-in-Uganda"><b>sumaiyanalukwago/Tech-Events-in-Uganda</b></a><br><sub>This repository is a community-driven directory of upcoming conferences, meetups, hackathons, and workshops across the…</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">21</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/scikit-misc"><b>has2k1/scikit-misc</b></a><br><sub>Miscellaneous tools for data analysis and scientific computing</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">11</td>
 <td>Fortran</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Hussseinkizz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hussseinkizz/writter-desktop"><b>Hussseinkizz/writter-desktop</b></a><br><sub>The fully offline-first minimal desktop markdown editor for notes and thoughts!</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/godanaemiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godanaemiru/receipes-app"><b>godanaemiru/receipes-app</b></a></td>
 <td align="right"><b>45</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Building-APIS-with-DRF"><b>jod35/Building-APIS-with-DRF</b></a><br><sub>This is source code for a series of videos in which I cover the Django REST Framework.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/jessybiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jessybiru/biostatistics-health-research-resources"><b>jessybiru/biostatistics-health-research-resources</b></a><br><sub>A curated collection of free resources for biostatistics, epidemiology, statistical programming and health research.</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Introduction-to-SQLAlchemy"><b>jod35/Introduction-to-SQLAlchemy</b></a><br><sub>This is code I wrote in a video where I was teaching SQLAlchemy</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/fastapi-beyond-crud-docs"><b>jod35/fastapi-beyond-crud-docs</b></a><br><sub>This is the course website for FastAPI Beyond CRUD</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">22</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/KNehe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KNehe/liveup_web"><b>KNehe/liveup&#95;web</b></a><br><sub>A web application that enables doctors to track patient prescriptions, avoid redundancy and manual processes.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/amoprocedures.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amoprocedures/fastapi-with-google-oauth"><b>amoprocedures/fastapi-with-google-oauth</b></a></td>
 <td align="right"><b>31</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/ogwok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ogwok/mtn-momo"><b>ogwok/mtn-momo</b></a><br><sub>The MTN-Momo-API is an npm package that provides a convenient and simplified way to interact with the MoMo (Mobile Mone…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/ace411.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ace411/asyncify"><b>ace411/asyncify</b></a><br><sub>A simple library with which to run blocking I/O in a non-blocking fashion.</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Pizza-delivery-API-Django"><b>jod35/Pizza-delivery-API-Django</b></a><br><sub>This is a REST API for a Pizza delivery service implemented with Django.</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Noted-FastAPI"><b>jod35/Noted-FastAPI</b></a><br><sub>This is a REST API for a note taking service</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/MartinKalema.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinKalema/horizontal-scaling-convex"><b>MartinKalema/horizontal-scaling-convex</b></a><br><sub>Experimental Convex backend fork aiming to scale Convex horizontally while preserving its core semantics: reactive subs…</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">5</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Kye256.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kye256/tara-transport-assessment"><b>Kye256/tara-transport-assessment</b></a><br><sub>A tool to automate transport assessments</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/NatumanyaGuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NatumanyaGuy/ug-locations"><b>NatumanyaGuy/ug-locations</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/FastAPI-SQLModel-crash-course"><b>jod35/FastAPI-SQLModel-crash-course</b></a> <sub>archived</sub><br><sub>This is code for a video for a crash course on FastAPI and SQLModel.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/MUKE-coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUKE-coder/vibekit"><b>MUKE-coder/vibekit</b></a><br><sub>A structured framework for building production Next.js SaaS apps with AI tools like Lovable &amp; V0 — without burning $200…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Ronlin1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ronlin1/2026"><b>Ronlin1/2026</b></a><br><sub>2026 Opportunities</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/wkambale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wkambale/missingpersons"><b>wkambale/missingpersons</b></a><br><sub>This is a possible list of Ugandans who might get arrested, detained, kidnapped, or go missing following the planned #M…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">36</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/jim-junior.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jim-junior/reactjs-media"><b>jim-junior/reactjs-media</b></a><br><sub>Interactive media in React.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/ojaynico.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ojaynico/ojaynico-kotlin-react-native"><b>ojaynico/ojaynico-kotlin-react-native</b></a><br><sub>Kotlin Wrapper for React Native Components and APIs</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Chemistry2i.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chemistry2i/agribuddy-uganda"><b>Chemistry2i/agribuddy-uganda</b></a><br><sub>Tired of juggling spreadsheets and paperwork? Agribuddy-Uganda simplifies the complexities of running a modern farm. Ou…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
+<td><img src="https://github.com/Hussseinkizz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hussseinkizz/regist"><b>Hussseinkizz/regist</b></a><br><sub>A declarative, human readable and friendly syntax sugar for regex.</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/FREDVUNI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FREDVUNI/tailwind-react-landing"><b>FREDVUNI/tailwind-react-landing</b></a><br><sub>A react tailwind landing page for an education site</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/MichaelKasingye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MichaelKasingye/Jumia-clone"><b>MichaelKasingye/Jumia-clone</b></a><br><sub>Online shop web application Jumia clone (Front-end React-context API)</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/lib-api"><b>jod35/lib-api</b></a><br><sub>A simple book REST API for a Book management service built for a video on FastAPI, PostgreSQL and SQLModel.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/isaacpitwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isaacpitwa/flutter_google_maps"><b>isaacpitwa/flutter&#95;google&#95;maps</b></a><br><sub>Flutter google maps Example</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/Build-And-Deploy-A-REST-API-With-Flask"><b>jod35/Build-And-Deploy-A-REST-API-With-Flask</b></a><br><sub>This is a repository for a playlist of videos where I teach building RESTful API with Flask and Flask extensions.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/SQLAlchemy-2.0-ORM"><b>jod35/SQLAlchemy-2.0-ORM</b></a><br><sub>This is code for a video I am making on SQLAlchemy 2.0 mainly covering the ORM.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/MUKE-coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUKE-coder/multi-step-form-with-redux-and-nextjs"><b>MUKE-coder/multi-step-form-with-redux-and-nextjs</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/JWT-Auth-for-Flask"><b>jod35/JWT-Auth-for-Flask</b></a><br><sub>A repo I wrote demostrating how to implement JWT Authentication for Flask REST APIs</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/KubanjaElijahEldred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KubanjaElijahEldred/student-management-application"><b>KubanjaElijahEldred/student-management-application</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/MUKE-coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUKE-coder/flare-framework"><b>MUKE-coder/flare-framework</b></a><br><sub>Describe a resource once — Flare generates the table, REST API, validators and admin dashboard. Runs on Cloudflare Work…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/allannuwamanya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allannuwamanya/CS224N-Stanford-NLP-Study"><b>allannuwamanya/CS224N-Stanford-NLP-Study</b></a><br><sub>Stanford&#39;s CS224N: Natural Language Processing with Deep Learning (Winter/Spring 2024).</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/EGABO-TECH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EGABO-TECH/ESMS"><b>EGABO-TECH/ESMS</b></a><br><sub>A scalable, multi-tenant University Management System built with a modular layered architecture. Features robust RBAC,…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/osckampala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osckampala/geonsanga"><b>osckampala/geonsanga</b></a><br><sub>A microservice to provide Ugandan based geolocation data</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/davidofug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidofug/Manual-Currency-Pricing-for-WooCommerce-Products-mcpwp"><b>davidofug/Manual-Currency-Pricing-for-WooCommerce-Products-mcpwp</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/ikoote1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikoote1/Portfolio-Setup"><b>ikoote1/Portfolio-Setup</b></a><br><sub>I designed my portfolio website to help display my finished projects to customs. User can create a profile, save progre…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/jeslor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeslor/jeslor"><b>jeslor/jeslor</b></a><br><sub>my profile</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/ace411.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ace411/Bingo-Framework"><b>ace411/Bingo-Framework</b></a><br><sub>MVC framework for PHP</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ace411.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ace411/php-trie-ext"><b>ace411/php-trie-ext</b></a><br><sub>Trie data structures for PHP</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/kasimlyee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasimlyee/dotenv-gad"><b>kasimlyee/dotenv-gad</b></a><br><sub>Environment variable validation and type safety for Node.js, Bun and modern JavaScript applications</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Ashelycole1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ashelycole1/LAWBUDDY"><b>Ashelycole1/LAWBUDDY</b></a><br><sub>An intelligent AI based strictly on the Ugandan constitution to help citizens know their rights, law students easily ac…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/KabohaJeanMark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KabohaJeanMark/my-portfolio"><b>KabohaJeanMark/my-portfolio</b></a><br><sub>A repo for my professional portfolio website built with HTML5, CSS3, JavaScript, and SCSS.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mtvbrianking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtvbrianking/itil-4-foundation-practice-exams"><b>mtvbrianking/itil-4-foundation-practice-exams</b></a><br><sub>ITIL 4 Foundation Exam Prep</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/mtvbrianking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtvbrianking/laravel-ussd"><b>mtvbrianking/laravel-ussd</b></a><br><sub>Build USSD applications with ease.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">9</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
+<td><img src="https://github.com/sumaiyanalukwago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sumaiyanalukwago/Tech-Communities-in-Uganda"><b>sumaiyanalukwago/Tech-Communities-in-Uganda</b></a><br><sub>This repository is a curated, community-driven directory of active tech communities and user groups across Uganda. Comm…</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">8</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/codebender828.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codebender828/nuxt-mdx-poc"><b>codebender828/nuxt-mdx-poc</b></a><br><sub>Proof of concept for Nuxt.js Documentation with MDX + Vue live editor</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/FastAPI_firebase_auth"><b>jod35/FastAPI&#95;firebase&#95;auth</b></a><br><sub>A very simple REST API built to demonstrate how to use Firebase Authentication with FastAPI</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/kakairesteven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kakairesteven/CMP2103-OOP-with-C-"><b>kakairesteven/CMP2103-OOP-with-C-</b></a><br><sub>Introductory class to Object Oriented Programming with C++</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">161</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/MUKE-coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUKE-coder/pdf-chat"><b>MUKE-coder/pdf-chat</b></a></td>
-<td align="right"><b>14</b></td>
-<td align="right">6</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/abiiranathan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiiranathan/go-template-lsp"><b>abiiranathan/go-template-lsp</b></a><br><sub>A powerful VSCode extension and CLI tool for validating Go templates. It ensures your templates are type-safe by analyz…</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">0</td>
-<td>Go</td>
 </tr>
 </tbody>
 </table>
@@ -735,23 +735,23 @@
 | Python | 31 | ████████ | 8.0k | #1 <a href="https://github.com/has2k1/plotnine">has2k1/plotnine</a> |
 | JavaScript | 15 | ███▉ | 824 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
 | PHP | 13 | ███▍ | 953 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
-| TypeScript | 11 | ██▉ | 340 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
+| TypeScript | 11 | ██▉ | 347 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
+| No language detected | 5 | █▎ | 187 | #41 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
 | HTML | 4 | █ | 258 | #17 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
-| Go | 3 | ▊ | 305 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
-| No language detected | 3 | ▊ | 121 | #41 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
+| Go | 2 | ▌ | 291 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
 | C | 2 | ▌ | 237 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
 | C# | 2 | ▌ | 210 | #14 <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore">TimothyMeadows/reCAPTCHA.AspNetCore</a> |
 | Jupyter Notebook | 2 | ▌ | 189 | #15 <a href="https://github.com/has2k1/plotnine-examples">has2k1/plotnine-examples</a> |
 | Shell | 2 | ▌ | 187 | #16 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
 | Java | 2 | ▌ | 127 | #33 <a href="https://github.com/egimaben/WhatsappCloneAndroid">egimaben/WhatsappCloneAndroid</a> |
-| Dart | 2 | ▌ | 35 | #76 <a href="https://github.com/isaacpitwa/flutter_google_maps">isaacpitwa/flutter&#95;google&#95;maps</a> |
-| C++ | 2 | ▌ | 30 | #90 <a href="https://github.com/ace411/php-trie-ext">ace411/php-trie-ext</a> |
-| Fortran | 1 | ▎ | 50 | #50 <a href="https://github.com/has2k1/scikit-misc">has2k1/scikit-misc</a> |
-| Rust | 1 | ▎ | 29 | #63 <a href="https://github.com/MartinKalema/horizontal-scaling-convex">MartinKalema/horizontal-scaling-convex</a> |
-| Kotlin | 1 | ▎ | 22 | #71 <a href="https://github.com/ojaynico/ojaynico-kotlin-react-native">ojaynico/ojaynico-kotlin-react-native</a> |
-| CSS | 1 | ▎ | 17 | #87 <a href="https://github.com/ikoote1/Portfolio-Setup">ikoote1/Portfolio-Setup</a> |
-| SCSS | 1 | ▎ | 16 | #93 <a href="https://github.com/KabohaJeanMark/my-portfolio">KabohaJeanMark/my-portfolio</a> |
-| Vue | 1 | ▎ | 15 | #96 <a href="https://github.com/codebender828/nuxt-mdx-poc">codebender828/nuxt-mdx-poc</a> |
+| Dart | 2 | ▌ | 35 | #78 <a href="https://github.com/isaacpitwa/flutter_google_maps">isaacpitwa/flutter&#95;google&#95;maps</a> |
+| Fortran | 1 | ▎ | 50 | #51 <a href="https://github.com/has2k1/scikit-misc">has2k1/scikit-misc</a> |
+| Rust | 1 | ▎ | 29 | #64 <a href="https://github.com/MartinKalema/horizontal-scaling-convex">MartinKalema/horizontal-scaling-convex</a> |
+| Kotlin | 1 | ▎ | 22 | #72 <a href="https://github.com/ojaynico/ojaynico-kotlin-react-native">ojaynico/ojaynico-kotlin-react-native</a> |
+| CSS | 1 | ▎ | 17 | #89 <a href="https://github.com/ikoote1/Portfolio-Setup">ikoote1/Portfolio-Setup</a> |
+| C++ | 1 | ▎ | 16 | #92 <a href="https://github.com/ace411/php-trie-ext">ace411/php-trie-ext</a> |
+| SCSS | 1 | ▎ | 16 | #95 <a href="https://github.com/KabohaJeanMark/my-portfolio">KabohaJeanMark/my-portfolio</a> |
+| Vue | 1 | ▎ | 15 | #99 <a href="https://github.com/codebender828/nuxt-mdx-poc">codebender828/nuxt-mdx-poc</a> |
 
 </details>
 
@@ -760,8 +760,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 14 stars; 150 attributed candidates are tracked.
-- 136 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
+- 128 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -19,7 +19,7 @@
   {"rank":10,"id":"MDQ6VXNlcjU4NDI3ODc=","login":"Sun-Wukong","name":"Jason","url":"https://github.com/Sun-Wukong","avatarUrl":"https://avatars.githubusercontent.com/u/5842787?s=80&v=4","followers":45,"publicRepos":16,"location":"Dirty Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":11,"id":"MDQ6VXNlcjY4MjgyOTE=","login":"Adrian609","name":"Adrian","url":"https://github.com/Adrian609","avatarUrl":"https://avatars.githubusercontent.com/u/6828291?s=80&v=4","followers":44,"publicRepos":73,"location":"Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":12,"id":"MDQ6VXNlcjE2NTY2NA==","login":"dgautsch","name":"Dan Gautsch","url":"https://github.com/dgautsch","avatarUrl":"https://avatars.githubusercontent.com/u/165664?s=80&v=4","followers":41,"publicRepos":56,"location":"South Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
-  {"rank":13,"id":"MDQ6VXNlcjE2NzU2NTk=","login":"dmnapolitano","name":"Diane M. Napolitano","url":"https://github.com/dmnapolitano","avatarUrl":"https://avatars.githubusercontent.com/u/1675659?s=80&v=4","followers":40,"publicRepos":3,"location":"Central New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
+  {"rank":13,"id":"MDQ6VXNlcjE2NzU2NTk=","login":"dmnapolitano","name":"Diane M. Napolitano","url":"https://github.com/dmnapolitano","avatarUrl":"https://avatars.githubusercontent.com/u/1675659?s=80&v=4","followers":40,"publicRepos":3,"location":"Central New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":14,"id":"MDQ6VXNlcjQwOTg0Mg==","login":"cappadona","name":"Nick Cappadona","url":"https://github.com/cappadona","avatarUrl":"https://avatars.githubusercontent.com/u/409842?s=80&v=4","followers":38,"publicRepos":29,"location":"Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":15,"id":"MDQ6VXNlcjc2MjQ4OA==","login":"nunnsy","name":"Daniel Nunns","url":"https://github.com/nunnsy","avatarUrl":"https://avatars.githubusercontent.com/u/762488?s=80&v=4","followers":37,"publicRepos":30,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":16,"id":"MDQ6VXNlcjI0ODk3NjMz","login":"oidz1234","name":"Mark McNally","url":"https://github.com/oidz1234","avatarUrl":"https://avatars.githubusercontent.com/u/24897633?s=80&v=4","followers":35,"publicRepos":52,"location":"Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -113,8 +113,8 @@
   {"rank":104,"id":"MDQ6VXNlcjI2MjYwNjQw","login":"smkerstein","name":"Steven Kerstein","url":"https://github.com/smkerstein","avatarUrl":"https://avatars.githubusercontent.com/u/26260640?s=80&v=4","followers":0,"publicRepos":1,"location":"Northern New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":105,"id":"MDQ6VXNlcjI1NDU0MDEx","login":"sropert","name":"Simon Ropert","url":"https://github.com/sropert","avatarUrl":"https://avatars.githubusercontent.com/u/25454011?s=80&v=4","followers":0,"publicRepos":1,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "cef9764ce7017bd6",
-"updatedAt": "2026-12-14T01:10:59.084Z",
+"contentHash": "4b9b0d88df594ab7",
+"updatedAt": "2026-12-14T01:54:34.165Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T01:10:59.084Z"
+"generatedAt": "2026-12-14T01:54:34.165Z"
 }

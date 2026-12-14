@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;54k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>149</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;54k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
 
 </div>
 
@@ -251,11 +251,11 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/kabbagepatch"><img src="https://avatars.githubusercontent.com/u/23285466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kabbagepatch"><b>Kavish</b></a><br><sub>&#64;kabbagepatch · 6 followers</sub></td>
-<td align="right"><b>379</b></td>
-<td align="right">336</td>
+<td><a href="https://github.com/kabbagepatch"><img src="https://avatars.githubusercontent.com/u/23285466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kabbagepatch"><b>Kavish</b></a><br><sub>&#64;kabbagepatch · 5 followers</sub></td>
+<td align="right"><b>367</b></td>
+<td align="right">325</td>
 <td align="right">20</td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -269,21 +269,21 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/Rayrsn"><img src="https://avatars.githubusercontent.com/u/25773909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayrsn"><b>Rayr</b></a><br><sub>&#64;Rayrsn · 43 followers</sub></td>
+<td align="right"><b>350</b></td>
+<td align="right">328</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/FebryanShino"><img src="https://avatars.githubusercontent.com/u/49833582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FebryanShino"><b>FebryanS</b></a><br><sub>&#64;FebryanShino · 1 followers</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">341</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/Rayrsn"><img src="https://avatars.githubusercontent.com/u/25773909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayrsn"><b>Rayr</b></a><br><sub>&#64;Rayrsn · 43 followers</sub></td>
-<td align="right"><b>345</b></td>
-<td align="right">323</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -620,15 +620,6 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/Catrious"><img src="https://avatars.githubusercontent.com/u/139119578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Catrious"><b>Catrious</b></a><br><sub>&#64;Catrious · 2 followers</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">78</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">9</td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/tastydata0"><img src="https://avatars.githubusercontent.com/u/76962395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tastydata0"><b>Alex</b></a><br><sub>&#64;tastydata0 · 6 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">96</td>
@@ -637,13 +628,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/avmolaei"><img src="https://avatars.githubusercontent.com/u/32802803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avmolaei"><b>Avesta Molaei</b></a><br><sub>&#64;avmolaei · 6 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">91</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/Catrious"><img src="https://avatars.githubusercontent.com/u/139119578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Catrious"><b>Catrious</b></a><br><sub>&#64;Catrious · 2 followers</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">74</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -1019,7 +1019,7 @@
 | 6 | [Washi](https://github.com/Washi1337) <sub>&#64;Washi1337</sub> | **19** | #37 |
 | 7 | [Pavel Kasila](https://github.com/pkasila) <sub>&#64;pkasila</sub> | **16** | #41 |
 | 8 | [nvk](https://github.com/nvk) <sub>&#64;nvk</sub> | **14** | #11 |
-| 9 | [Kavish](https://github.com/kabbagepatch) <sub>&#64;kabbagepatch</sub> | **11** | #26 |
+| 9 | [Kavish](https://github.com/kabbagepatch) <sub>&#64;kabbagepatch</sub> | **12** | #26 |
 | 10 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **11** | #40 |
 
 </details>

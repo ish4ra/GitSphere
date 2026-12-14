@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/iam-veeramalla"><img src="https://avatars.githubusercontent.com/u/43399466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iam-veeramalla"><b>Abhishek Veeramalla</b></a><br><sub>&#64;iam-veeramalla</sub></td>
-<td align="right"><b>35,203</b></td>
+<td align="right"><b>35,204</b></td>
 <td align="right">115</td>
 <td><sub>Hyderabad, India</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/iampawan"><img src="https://avatars.githubusercontent.com/u/12619420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iampawan"><b>Pawan Kumar</b></a><br><sub>&#64;iampawan</sub></td>
-<td align="right"><b>11,538</b></td>
+<td align="right"><b>11,539</b></td>
 <td align="right">266</td>
 <td><sub>Faridabad, India</sub></td>
 </tr>
@@ -1303,7 +1303,7 @@
 | 653 | [Shivam Bhadani](https://github.com/shivam-bhadani) <sub>&#64;shivam-bhadani</sub> | **550** | 36 | <sub>India</sub> |
 | 654 | [Gaurav Ghai](https://github.com/gauravghai) <sub>&#64;gauravghai</sub> | **549** | 22 | <sub>India</sub> |
 | 655 | [Ankit Kumar](https://github.com/NSG650) <sub>&#64;NSG650</sub> | **548** | 31 | <sub>Bangalore, India</sub> |
-| 656 | [KC Sivaramakrishnan](https://github.com/kayceesrk) <sub>&#64;kayceesrk</sub> | **547** | 139 | <sub>Chennai, India</sub> |
+| 656 | [KC Sivaramakrishnan](https://github.com/kayceesrk) <sub>&#64;kayceesrk</sub> | **546** | 139 | <sub>Chennai, India</sub> |
 | 657 | [Soumik Rakshit](https://github.com/soumik12345) <sub>&#64;soumik12345</sub> | **545** | 208 | <sub>India</sub> |
 | 658 | [Saurav Hathi](https://github.com/sauravhathi) <sub>&#64;sauravhathi</sub> | **544** | 120 | <sub>India</sub> |
 | 659 | [Dev Khant](https://github.com/Dev-Khant) <sub>&#64;Dev-Khant</sub> | **544** | 67 | <sub>India</sub> |

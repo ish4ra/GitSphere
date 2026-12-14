@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;215k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>140</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;215k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
 
 </div>
 
@@ -396,11 +396,11 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/PoomSmart"><img src="https://avatars.githubusercontent.com/u/3608783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoomSmart"><b>Thatchapon Unprasert</b></a><br><sub>&#64;PoomSmart · 1,326 followers</sub></td>
-<td align="right"><b>803</b></td>
-<td align="right">752</td>
-<td align="right">17</td>
-<td align="right">11</td>
-<td align="right">4</td>
+<td align="right"><b>787</b></td>
+<td align="right">735</td>
+<td align="right">20</td>
+<td align="right">9</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -450,8 +450,8 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/piyushchauhan2011"><img src="https://avatars.githubusercontent.com/u/693487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piyushchauhan2011"><b>Piyush Chauhan</b></a><br><sub>&#64;piyushchauhan2011 · 156 followers</sub></td>
-<td align="right"><b>711</b></td>
-<td align="right">522</td>
+<td align="right"><b>714</b></td>
+<td align="right">524</td>
 <td align="right">118</td>
 <td align="right">1</td>
 <td align="right">1</td>
@@ -1037,7 +1037,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 153 of 1,249 discovered developers (1,096 awaiting measurement).
+- **Measured:** 153 of 1,255 discovered developers (1,102 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

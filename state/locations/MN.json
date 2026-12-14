@@ -6,9 +6,9 @@
 "terms": {"count":152,"fingerprint":"152:80a2b438"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Mongolia","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:49:19.219Z","stats":{"splits":25,"leaves":24,"pages":29}},
+"active": {"term":"Mongolia","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:49:19.219Z","stats":{"splits":26,"leaves":25,"pages":34}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":54,"pages":29,"accounts":410},
+"stats": {"requests":60,"pages":34,"accounts":631},
 "updatedAt": "2026-11-23T12:49:19.219Z"
 }

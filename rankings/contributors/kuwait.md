@@ -90,18 +90,18 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/knro"><img src="https://avatars.githubusercontent.com/u/5986347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knro"><b>Jasem Mutlaq</b></a><br><sub>&#64;knro · 103 followers</sub></td>
-<td align="right"><b>1,088</b></td>
-<td align="right">1,031</td>
+<td align="right"><b>1,112</b></td>
+<td align="right">1,049</td>
 <td align="right">22</td>
-<td align="right">23</td>
-<td align="right">5</td>
+<td align="right">32</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Mazyod"><img src="https://avatars.githubusercontent.com/u/860511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mazyod"><b>Maz</b></a><br><sub>&#64;Mazyod · 209 followers</sub></td>
-<td align="right"><b>664</b></td>
-<td align="right">562</td>
-<td align="right">76</td>
+<td align="right"><b>651</b></td>
+<td align="right">548</td>
+<td align="right">77</td>
 <td align="right">0</td>
 <td align="right">11</td>
 </tr>
@@ -956,8 +956,8 @@
 | 🥈 | [Synapse-Solutions](https://github.com/Synapsekw) <sub>&#64;Synapsekw</sub> | **391** | #1 |
 | 🥉 | [Abdulkader Safi](https://github.com/Abdulkader-Safi) <sub>&#64;Abdulkader-Safi</sub> | **134** | #4 |
 | 4 | [Ali AlEnezi](https://github.com/SiteQ8) <sub>&#64;SiteQ8</sub> | **105** | #3 |
-| 5 | [jamal xcode](https://github.com/jamalxcode) <sub>&#64;jamalxcode</sub> | **76** | #6 |
-| 6 | [Maz](https://github.com/Mazyod) <sub>&#64;Mazyod</sub> | **76** | #9 |
+| 5 | [Maz](https://github.com/Mazyod) <sub>&#64;Mazyod</sub> | **77** | #9 |
+| 6 | [jamal xcode](https://github.com/jamalxcode) <sub>&#64;jamalxcode</sub> | **76** | #6 |
 | 7 | [Muhammad Usman Al Haq](https://github.com/muhammadusmanalhaq) <sub>&#64;muhammadusmanalhaq</sub> | **58** | #13 |
 | 8 | [Tareq Alansari](https://github.com/tareqayz) <sub>&#64;tareqayz</sub> | **45** | #17 |
 | 9 | [Michele Cedolin, PhD](https://github.com/MicheleCedolin) <sub>&#64;MicheleCedolin</sub> | **44** | #11 |
@@ -971,7 +971,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Khalid Al-Mutawa](https://github.com/BAWES) <sub>&#64;BAWES</sub> | **518** | #2 |
-| 🥈 | [Jasem Mutlaq](https://github.com/knro) <sub>&#64;knro</sub> | **23** | #8 |
+| 🥈 | [Jasem Mutlaq](https://github.com/knro) <sub>&#64;knro</sub> | **32** | #8 |
 | 🥉 | [Ali AlEnezi](https://github.com/SiteQ8) <sub>&#64;SiteQ8</sub> | **7** | #3 |
 | 4 | [Abdulrazzaq Alhendi](https://github.com/aalhendi) <sub>&#64;aalhendi</sub> | **5** | #7 |
 | 5 | [Moath othman](https://github.com/MoathOthman) <sub>&#64;MoathOthman</sub> | **1** | #44 |
@@ -990,9 +990,9 @@
 | 5 | [Yusuf Qasem](https://github.com/BenjisCollector) <sub>&#64;BenjisCollector</sub> | **7** | #20 |
 | 6 | [Azalea](https://github.com/Azalea224) <sub>&#64;Azalea224</sub> | **6** | #34 |
 | 7 | [Abdulkader Safi](https://github.com/Abdulkader-Safi) <sub>&#64;Abdulkader-Safi</sub> | **5** | #4 |
-| 8 | [Jasem Mutlaq](https://github.com/knro) <sub>&#64;knro</sub> | **5** | #8 |
-| 9 | [Ali AlEnezi](https://github.com/SiteQ8) <sub>&#64;SiteQ8</sub> | **4** | #3 |
-| 10 | [Mostafa Elnagar](https://github.com/saskw2010) <sub>&#64;saskw2010</sub> | **4** | #5 |
+| 8 | [Ali AlEnezi](https://github.com/SiteQ8) <sub>&#64;SiteQ8</sub> | **4** | #3 |
+| 9 | [Mostafa Elnagar](https://github.com/saskw2010) <sub>&#64;saskw2010</sub> | **4** | #5 |
+| 10 | [Jasem Mutlaq](https://github.com/knro) <sub>&#64;knro</sub> | **4** | #8 |
 
 </details>
 

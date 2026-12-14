@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;59k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>144</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;59k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MG.json">JSON</a>
 
 </div>
 
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/mgcodeur"><img src="https://avatars.githubusercontent.com/u/91603608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgcodeur"><b>Jimmy Raphaël (Iharena)</b></a><br><sub>&#64;mgcodeur · 54 followers</sub></td>
+<td><a href="https://github.com/mgcodeur"><img src="https://avatars.githubusercontent.com/u/91603608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgcodeur"><b>Jimmy Raphaël (Iharena)</b></a><br><sub>&#64;mgcodeur · 52 followers</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">186</td>
 <td align="right">4</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/MarcHerilala"><img src="https://avatars.githubusercontent.com/u/127602616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcHerilala"><b>Marc RAZANAJATOVO</b></a><br><sub>&#64;MarcHerilala · 101 followers</sub></td>
+<td><a href="https://github.com/MarcHerilala"><img src="https://avatars.githubusercontent.com/u/127602616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcHerilala"><b>Marc RAZANAJATOVO</b></a><br><sub>&#64;MarcHerilala · 99 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">25</td>
 <td align="right">2</td>

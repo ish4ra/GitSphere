@@ -458,15 +458,6 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/SAMGREENHEAD"><img src="https://avatars.githubusercontent.com/u/114183848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SAMGREENHEAD"><b>Samkelo Msibi</b></a><br><sub>&#64;SAMGREENHEAD · 1 followers</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">14</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/BonganiMlotshwa"><img src="https://avatars.githubusercontent.com/u/114492926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BonganiMlotshwa"><b>Bongani Mlotshwa</b></a><br><sub>&#64;BonganiMlotshwa · 1 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">14</td>
@@ -475,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/LindelwaSfiso"><img src="https://avatars.githubusercontent.com/u/47903607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LindelwaSfiso"><b>Lindelwa Sifiso Dlamini</b></a><br><sub>&#64;LindelwaSfiso · 1 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">15</td>
@@ -484,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/Senkhosi"><img src="https://avatars.githubusercontent.com/u/77574031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Senkhosi"><b>Senkhosi Dlamini</b></a><br><sub>&#64;Senkhosi · 0 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">11</td>
@@ -493,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/chlemvelase"><img src="https://avatars.githubusercontent.com/u/117954889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chlemvelase"><b>Sihle Mthembu</b></a><br><sub>&#64;chlemvelase · 1 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">8</td>
@@ -502,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/iNshiva"><img src="https://avatars.githubusercontent.com/u/274268986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iNshiva"><b>Mlandvo Thwala</b></a><br><sub>&#64;iNshiva · 0 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">9</td>
@@ -511,10 +502,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/Dalubuhle-Dlamini"><img src="https://avatars.githubusercontent.com/u/68609913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dalubuhle-Dlamini"><b>Sihlelo Dalubuhle Dlamini</b></a><br><sub>&#64;Dalubuhle-Dlamini · 1 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/SAMGREENHEAD"><img src="https://avatars.githubusercontent.com/u/114183848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SAMGREENHEAD"><b>Samkelo Msibi</b></a><br><sub>&#64;SAMGREENHEAD · 1 followers</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

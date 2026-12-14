@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/CarlaMamaniChavez"><img src="https://avatars.githubusercontent.com/u/66276312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlaMamaniChavez"><b>Carla Vanesa Mamani Chavez</b></a><br><sub>&#64;CarlaMamaniChavez</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">60</td>
 <td><sub>La Paz, Bolivia</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/wolf-mtwo"><img src="https://avatars.githubusercontent.com/u/7588258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wolf-mtwo"><b>Rolf Mtwo</b></a><br><sub>&#64;wolf-mtwo</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">72</td>
 <td><sub>Cbba, Bolivia</sub></td>
 </tr>

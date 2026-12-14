@@ -278,15 +278,6 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/MoustaphaCheikhJidou"><img src="https://avatars.githubusercontent.com/u/115373052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoustaphaCheikhJidou"><b>EL Moustapha Cheikh Jiddou</b></a><br><sub>&#64;MoustaphaCheikhJidou · 9 followers</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">86</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/TAher-Ahmedou"><img src="https://avatars.githubusercontent.com/u/164791613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TAher-Ahmedou"><b>Taher Ahmedou</b></a><br><sub>&#64;TAher-Ahmedou · 0 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">84</td>
@@ -295,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Med-Abdellahi-07"><img src="https://avatars.githubusercontent.com/u/240247928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Med-Abdellahi-07"><b>Mohamed Abdellahi</b></a><br><sub>&#64;Med-Abdellahi-07 · 0 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">76</td>
@@ -304,11 +295,20 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/medabdellahihabib"><img src="https://avatars.githubusercontent.com/u/138921298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medabdellahihabib"><b>MED Habib</b></a><br><sub>&#64;medabdellahihabib · 5 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">78</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/MoustaphaCheikhJidou"><img src="https://avatars.githubusercontent.com/u/115373052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoustaphaCheikhJidou"><b>EL Moustapha Cheikh Jiddou</b></a><br><sub>&#64;MoustaphaCheikhJidou · 9 followers</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">76</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1017,7 +1017,7 @@
 - **Measured:** 164 of 365 discovered developers (201 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 23 of 104 in round 1.
+- **Location discovery:** term 26 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

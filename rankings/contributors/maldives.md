@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/maldives.md">👥<br><sub>Developers</sub><br><sub>🟡 884</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 129</sub> |
+| <a href="../maldives.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/maldives.md">👥<br><sub>Developers</sub><br><sub>🟡 885</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 129</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>129</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>129</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MV.json">JSON</a>
 
 </div>
 
@@ -197,6 +197,15 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/ameer1234567890"><img src="https://avatars.githubusercontent.com/u/160157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameer1234567890"><b>Ameer Dawood</b></a><br><sub>&#64;ameer1234567890 · 43 followers</sub></td>
+<td align="right"><b>310</b></td>
+<td align="right">252</td>
+<td align="right">18</td>
+<td align="right">1</td>
+<td align="right">17</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/reseachrandomv"><img src="https://avatars.githubusercontent.com/u/336549507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reseachrandomv"><b>Fathimath Malaak Jaufar</b></a><br><sub>&#64;reseachrandomv · 9 followers</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">242</td>
@@ -205,7 +214,7 @@
 <td align="right">21</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/aliaafee"><img src="https://avatars.githubusercontent.com/u/25876409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliaafee"><b>Ali Aafee</b></a><br><sub>&#64;aliaafee · 13 followers</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">254</td>
@@ -214,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/xahiru"><img src="https://avatars.githubusercontent.com/u/766198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xahiru"><b>Ahmed Zahir</b></a><br><sub>&#64;xahiru · 45 followers</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">160</td>
@@ -223,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/zxeenu"><img src="https://avatars.githubusercontent.com/u/51918847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zxeenu"><b>Ziaan</b></a><br><sub>&#64;zxeenu · 7 followers</sub></td>
 <td align="right"><b>227</b></td>
 <td align="right">217</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/WhoIsFishie"><img src="https://avatars.githubusercontent.com/u/83373559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WhoIsFishie"><b>fISHIE</b></a><br><sub>&#64;WhoIsFishie · 26 followers</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">196</td>
@@ -241,7 +250,7 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/WovenCoast"><img src="https://avatars.githubusercontent.com/u/44475239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WovenCoast"><b>FlameXode</b></a><br><sub>&#64;WovenCoast · 23 followers</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">208</td>
@@ -250,19 +259,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><a href="https://github.com/ameer1234567890"><img src="https://avatars.githubusercontent.com/u/160157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameer1234567890"><b>Ameer Dawood</b></a><br><sub>&#64;ameer1234567890 · 43 followers</sub></td>
-<td align="right"><b>214</b></td>
-<td align="right">156</td>
-<td align="right">18</td>
-<td align="right">1</td>
-<td align="right">17</td>
-</tr>
-<tr>
 <td align="right">27</td>
 <td><a href="https://github.com/dhihacker"><img src="https://avatars.githubusercontent.com/u/59767833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhihacker"><b>dhihacker</b></a><br><sub>&#64;dhihacker · 7 followers</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">126</td>
+<td align="right"><b>210</b></td>
+<td align="right">133</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">8</td>
@@ -975,7 +975,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **191** | #8 |
 | 🥈 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **158** | #5 |
-| 🥉 | [Ahmed Zahir](https://github.com/xahiru) <sub>&#64;xahiru</sub> | **62** | #22 |
+| 🥉 | [Ahmed Zahir](https://github.com/xahiru) <sub>&#64;xahiru</sub> | **62** | #23 |
 | 4 | [72](https://github.com/72sevenzy2) <sub>&#64;72sevenzy2</sub> | **53** | #3 |
 | 5 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **52** | #11 |
 | 6 | [Nattu Adnan](https://github.com/reallynattu) <sub>&#64;reallynattu</sub> | **47** | #57 |
@@ -996,10 +996,10 @@
 | 🥉 | [Sam Crooz](https://github.com/Samcrooz-007) <sub>&#64;Samcrooz-007</sub> | **6** | #71 |
 | 4 | [Athfan Khaleel](https://github.com/athphane) <sub>&#64;athphane</sub> | **5** | #18 |
 | 5 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **3** | #5 |
-| 6 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **3** | #20 |
+| 6 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **3** | #21 |
 | 7 | [Abdulla yamin](https://github.com/yaantow) <sub>&#64;yaantow</sub> | **3** | #43 |
 | 8 | [Mohamed Ashraaf Ibrahim](https://github.com/hadithmv) <sub>&#64;hadithmv</sub> | **2** | #4 |
-| 9 | [Ali Aafee](https://github.com/aliaafee) <sub>&#64;aliaafee</sub> | **2** | #21 |
+| 9 | [Ali Aafee](https://github.com/aliaafee) <sub>&#64;aliaafee</sub> | **2** | #22 |
 | 10 | [kit](https://github.com/kit-died) <sub>&#64;kit-died</sub> | **2** | #84 |
 
 </details>
@@ -1012,11 +1012,11 @@
 | 🥇 | [Naffah Abdulla Rasheed](https://github.com/n4ff4h) <sub>&#64;n4ff4h</sub> | **447** | #6 |
 | 🥈 | [Fauzaan Gasim](https://github.com/fauzaanu) <sub>&#64;fauzaanu</sub> | **119** | #16 |
 | 🥉 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **61** | #5 |
-| 4 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **21** | #20 |
+| 4 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **21** | #21 |
 | 5 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **17** | #11 |
-| 6 | [Ameer Dawood](https://github.com/ameer1234567890) <sub>&#64;ameer1234567890</sub> | **17** | #26 |
+| 6 | [Ameer Dawood](https://github.com/ameer1234567890) <sub>&#64;ameer1234567890</sub> | **17** | #20 |
 | 7 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **13** | #8 |
-| 8 | [fISHIE](https://github.com/WhoIsFishie) <sub>&#64;WhoIsFishie</sub> | **11** | #24 |
+| 8 | [fISHIE](https://github.com/WhoIsFishie) <sub>&#64;WhoIsFishie</sub> | **11** | #25 |
 | 9 | [dhihacker](https://github.com/dhihacker) <sub>&#64;dhihacker</sub> | **8** | #27 |
 | 10 | [F. Ahmed](https://github.com/hicka) <sub>&#64;hicka</sub> | **7** | #40 |
 
@@ -1026,10 +1026,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 163 of 884 discovered developers (721 awaiting measurement).
+- **Measured:** 163 of 885 discovered developers (722 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 16 of 68 in round 1.
+- **Location discovery:** term 19 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

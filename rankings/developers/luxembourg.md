@@ -138,13 +138,13 @@
 <td align="right">17</td>
 <td><a href="https://github.com/Sn0wAlice"><img src="https://avatars.githubusercontent.com/u/38856824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sn0wAlice"><b>Alice Snow</b></a><br><sub>&#64;Sn0wAlice</sub></td>
 <td align="right"><b>258</b></td>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/iglocska"><img src="https://avatars.githubusercontent.com/u/3668672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iglocska"><b>Andras Iklody</b></a><br><sub>&#64;iglocska</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>230</b></td>
 <td align="right">40</td>
 <td><sub>Luxembourg</sub></td>
 </tr>

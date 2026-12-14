@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>89</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>89</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
 
 </div>
 
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/wobqqq"><img src="https://avatars.githubusercontent.com/u/31685258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wobqqq"><b>Sergey Zakharevich</b></a><br><sub>&#64;wobqqq · 264 followers</sub></td>
+<td><a href="https://github.com/wobqqq"><img src="https://avatars.githubusercontent.com/u/31685258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wobqqq"><b>Sergey Zakharevich</b></a><br><sub>&#64;wobqqq · 265 followers</sub></td>
 <td align="right"><b>1,599</b></td>
 <td align="right">1,134</td>
 <td align="right">444</td>
@@ -485,6 +485,15 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/avodonosov"><img src="https://avatars.githubusercontent.com/u/2444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avodonosov"><b>Anton Vodonosov</b></a><br><sub>&#64;avodonosov · 102 followers</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">36</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/BaronGalileo"><img src="https://avatars.githubusercontent.com/u/138400521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaronGalileo"><b>Dima Barantsov</b></a><br><sub>&#64;BaronGalileo · 144 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">30</td>
@@ -493,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/Egorsos356"><img src="https://avatars.githubusercontent.com/u/65487551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Egorsos356"><b>Egor Slabodchikov</b></a><br><sub>&#64;Egorsos356 · 0 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">28</td>
@@ -502,21 +511,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/burakovski"><img src="https://avatars.githubusercontent.com/u/70508132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burakovski"><b>Siarhei Burakouski</b></a><br><sub>&#64;burakovski · 160 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">24</td>
 <td align="right">1</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/avodonosov"><img src="https://avatars.githubusercontent.com/u/2444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avodonosov"><b>Anton Vodonosov</b></a><br><sub>&#64;avodonosov · 102 followers</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">24</td>
-<td align="right">0</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -888,7 +888,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 187 of 1,107 discovered developers (920 awaiting measurement).
+- **Measured:** 187 of 1,108 discovered developers (921 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 159 in round 1.

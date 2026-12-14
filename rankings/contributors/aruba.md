@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../aruba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 97</sub></a> | <a href="../developers/aruba.md">👥<br><sub>Developers</sub><br><sub>🟢 156</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 51</sub> |
+| <a href="../aruba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/aruba.md">👥<br><sub>Developers</sub><br><sub>🟢 156</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 51</sub> |
 | :---: | :---: | :---: |
 
 </div>

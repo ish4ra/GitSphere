@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/skmp"><img src="https://avatars.githubusercontent.com/u/393266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skmp"><b>Stefanos Kornilios Mitsis Poiitidis</b></a><br><sub>&#64;skmp · 254 followers</sub></td>
+<td><a href="https://github.com/skmp"><img src="https://avatars.githubusercontent.com/u/393266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skmp"><b>Stefanos Kornilios Mitsis Poiitidis</b></a><br><sub>&#64;skmp · 255 followers</sub></td>
 <td align="right"><b>2,577</b></td>
 <td align="right">2,377</td>
 <td align="right">160</td>
@@ -423,8 +423,8 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/bergercookie"><img src="https://avatars.githubusercontent.com/u/5816719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bergercookie"><b>Nikos Koukis</b></a><br><sub>&#64;bergercookie · 134 followers</sub></td>
-<td align="right"><b>697</b></td>
-<td align="right">681</td>
+<td align="right"><b>729</b></td>
+<td align="right">712</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -449,21 +449,21 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/dspinellis"><img src="https://avatars.githubusercontent.com/u/1212716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dspinellis"><b>Diomidis Spinellis</b></a><br><sub>&#64;dspinellis · 1,713 followers</sub></td>
-<td align="right"><b>676</b></td>
-<td align="right">577</td>
-<td align="right">17</td>
-<td align="right">69</td>
-<td align="right">8</td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/georgesimos"><img src="https://avatars.githubusercontent.com/u/20260392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgesimos"><b>George Simos</b></a><br><sub>&#64;georgesimos · 118 followers</sub></td>
 <td align="right"><b>672</b></td>
 <td align="right">485</td>
 <td align="right">105</td>
 <td align="right">0</td>
 <td align="right">50</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/dspinellis"><img src="https://avatars.githubusercontent.com/u/1212716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dspinellis"><b>Diomidis Spinellis</b></a><br><sub>&#64;dspinellis · 1,712 followers</sub></td>
+<td align="right"><b>646</b></td>
+<td align="right">549</td>
+<td align="right">16</td>
+<td align="right">68</td>
+<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/ObserverOfTime"><img src="https://avatars.githubusercontent.com/u/24971970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ObserverOfTime"><b>ObserverOfTime</b></a><br><sub>&#64;ObserverOfTime · 184 followers</sub></td>
+<td><a href="https://github.com/ObserverOfTime"><img src="https://avatars.githubusercontent.com/u/24971970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ObserverOfTime"><b>ObserverOfTime</b></a><br><sub>&#64;ObserverOfTime · 183 followers</sub></td>
 <td align="right"><b>292</b></td>
 <td align="right">209</td>
 <td align="right">49</td>
@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/raphaelthegreat"><img src="https://avatars.githubusercontent.com/u/47210458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelthegreat"><b>TheTurtle</b></a><br><sub>&#64;raphaelthegreat · 262 followers</sub></td>
+<td><a href="https://github.com/raphaelthegreat"><img src="https://avatars.githubusercontent.com/u/47210458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelthegreat"><b>TheTurtle</b></a><br><sub>&#64;raphaelthegreat · 261 followers</sub></td>
 <td align="right"><b>270</b></td>
 <td align="right">115</td>
 <td align="right">46</td>
@@ -746,6 +746,15 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/wallymathieu"><img src="https://avatars.githubusercontent.com/u/88096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wallymathieu"><b>Oskar Mathieu Gewalli</b></a><br><sub>&#64;wallymathieu · 114 followers</sub></td>
+<td align="right"><b>225</b></td>
+<td align="right">133</td>
+<td align="right">33</td>
+<td align="right">42</td>
+<td align="right">12</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/maldevel"><img src="https://avatars.githubusercontent.com/u/3490557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maldevel"><b>maldevel</b></a><br><sub>&#64;maldevel · 1,407 followers</sub></td>
 <td align="right"><b>224</b></td>
 <td align="right">183</td>
@@ -754,22 +763,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/roipeker"><img src="https://avatars.githubusercontent.com/u/33768711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roipeker"><b>Roi Peker</b></a><br><sub>&#64;roipeker · 128 followers</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">209</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/wallymathieu"><img src="https://avatars.githubusercontent.com/u/88096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wallymathieu"><b>Oskar Mathieu Gewalli</b></a><br><sub>&#64;wallymathieu · 114 followers</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">118</td>
-<td align="right">32</td>
-<td align="right">45</td>
-<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">84</td>

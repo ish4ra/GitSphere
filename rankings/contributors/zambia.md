@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZM.json">JSON</a>
 
 </div>
 
@@ -278,21 +278,21 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/ikayz"><img src="https://avatars.githubusercontent.com/u/31007212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikayz"><b>Isaac Miti</b></a><br><sub>&#64;ikayz · 71 followers</sub></td>
+<td align="right"><b>254</b></td>
+<td align="right">191</td>
+<td align="right">9</td>
+<td align="right">1</td>
+<td align="right">31</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/Nightfall35"><img src="https://avatars.githubusercontent.com/u/162961287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nightfall35"><b>Ishmael D. Tembo</b></a><br><sub>&#64;Nightfall35 · 80 followers</sub></td>
 <td align="right"><b>248</b></td>
 <td align="right">235</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/ikayz"><img src="https://avatars.githubusercontent.com/u/31007212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikayz"><b>Isaac Miti</b></a><br><sub>&#64;ikayz · 71 followers</sub></td>
-<td align="right"><b>247</b></td>
-<td align="right">186</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">31</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -557,19 +557,19 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/nmbazima"><img src="https://avatars.githubusercontent.com/u/31067101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nmbazima"><b>Newton Mbazima</b></a><br><sub>&#64;nmbazima · 145 followers</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">59</td>
-<td align="right">9</td>
+<td><a href="https://github.com/Mutalenic"><img src="https://avatars.githubusercontent.com/u/19844175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mutalenic"><b>Nicholas Mutale</b></a><br><sub>&#64;Mutalenic · 74 followers</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">56</td>
+<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/Mutalenic"><img src="https://avatars.githubusercontent.com/u/19844175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mutalenic"><b>Nicholas Mutale</b></a><br><sub>&#64;Mutalenic · 74 followers</sub></td>
+<td><a href="https://github.com/nmbazima"><img src="https://avatars.githubusercontent.com/u/31067101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nmbazima"><b>Newton Mbazima</b></a><br><sub>&#64;nmbazima · 145 followers</sub></td>
 <td align="right"><b>73</b></td>
-<td align="right">55</td>
-<td align="right">12</td>
+<td align="right">59</td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/KMKCODER"><img src="https://avatars.githubusercontent.com/u/66021442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KMKCODER"><b>Kapembwa Kangali</b></a><br><sub>&#64;KMKCODER · 250 followers</sub></td>
+<td><a href="https://github.com/KMKCODER"><img src="https://avatars.githubusercontent.com/u/66021442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KMKCODER"><b>Kapembwa Kangali</b></a><br><sub>&#64;KMKCODER · 244 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">13</td>
 <td align="right">4</td>
@@ -1008,7 +1008,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Elton chiwala](https://github.com/Slade-creator) <sub>&#64;Slade-creator</sub> | **58** | #18 |
 | 🥈 | [CHISHIBE KABWE](https://github.com/chishibekabwe7) <sub>&#64;chishibekabwe7</sub> | **36** | #23 |
-| 🥉 | [Isaac Miti](https://github.com/ikayz) <sub>&#64;ikayz</sub> | **31** | #30 |
+| 🥉 | [Isaac Miti](https://github.com/ikayz) <sub>&#64;ikayz</sub> | **31** | #29 |
 | 4 | [Victor Miti](https://github.com/engineervix) <sub>&#64;engineervix</sub> | **29** | #1 |
 | 5 | [Elijahhhh](https://github.com/ElijahMwambazi) <sub>&#64;ElijahMwambazi</sub> | **21** | #8 |
 | 6 | [Cacious Siamunyanga](https://github.com/cacious7) <sub>&#64;cacious7</sub> | **9** | #46 |

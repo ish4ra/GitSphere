@@ -6,9 +6,9 @@
 "terms": {"count":92,"fingerprint":"92:89775872"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Mozambique","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:54.240Z","stats":{"splits":25,"leaves":24,"pages":29}},
+"active": {"term":"Mozambique","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:54.240Z","stats":{"splits":26,"leaves":25,"pages":34}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":54,"pages":29,"accounts":389},
+"stats": {"requests":60,"pages":34,"accounts":636},
 "updatedAt": "2026-11-23T12:51:54.240Z"
 }

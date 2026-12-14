@@ -5,7 +5,7 @@
 "country": {"code":"RO","name":"Romania","slug":"romania"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":782,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":107,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":154,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":782,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":106,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":154,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNzI1NjI0NzU=","name":"app-ideas","nameWithOwner":"florinpop17/app-ideas","url":"https://github.com/florinpop17/app-ideas","description":"A Collection of application ideas which can be used to improve your coding skills.","stars":98901,"forks":10667,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2019-02-25T18:36:56Z","pushedAt":"2025-10-11T14:51:21Z","archived":false,"owner":{"login":"florinpop17","name":"Florin Pop","type":"User","url":"https://github.com/florinpop17","location":"Romania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOMf15Pg","name":"react-bits","nameWithOwner":"DavidHDev/react-bits","url":"https://github.com/DavidHDev/react-bits","description":"The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built…","stars":54044,"forks":2752,"primaryLanguage":"JavaScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2024-08-06T06:54:54Z","pushedAt":"2026-12-06T21:38:46Z","archived":false,"owner":{"login":"DavidHDev","name":"David","type":"User","url":"https://github.com/DavidHDev","location":"Cluj-Napoca","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxOTA4Njg5NzI=","name":"flaskwebgui","nameWithOwner":"ClimenteA/flaskwebgui","url":"https://github.com/ClimenteA/flaskwebgui","description":"Create desktop applications with Flask/Django/FastAPI!","stars":785,"forks":75,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2019-06-08T09:23:50Z","pushedAt":"2026-12-02T08:35:41Z","archived":false,"owner":{"login":"ClimenteA","name":"Alin Climente","type":"User","url":"https://github.com/ClimenteA","location":"Romania, Iasi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-10"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNTgyMjkyOTI=","name":"html-templates","nameWithOwner":"georgebrata/html-templates","url":"https://github.com/georgebrata/html-templates","description":"100 simple & elegant HTML templates 💯","stars":782,"forks":130,"primaryLanguage":"HTML","license":null,"createdAt":"2018-11-19T13:38:37Z","pushedAt":"2026-08-27T16:22:53Z","archived":false,"owner":{"login":"georgebrata","name":"George Brata","type":"User","url":"https://github.com/georgebrata","location":"Romania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-10"}
 ],
-"contentHash": "c930860e6f61a4a9",
-"updatedAt": "2026-12-13T21:59:58.102Z",
+"contentHash": "c76f3d4d7e326056",
+"updatedAt": "2026-12-14T01:54:34.165Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-13T21:59:58.102Z"
+"generatedAt": "2026-12-14T01:54:34.165Z"
 }

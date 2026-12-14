@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>92</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>92</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
 
 </div>
 
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/koubra-gaby"><img src="https://avatars.githubusercontent.com/u/164637552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koubra-gaby"><b>Koubra Gaby</b></a><br><sub>&#64;koubra-gaby · 4 followers</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">150</td>
+<td align="right"><b>154</b></td>
+<td align="right">151</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

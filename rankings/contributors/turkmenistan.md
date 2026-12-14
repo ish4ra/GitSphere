@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>112</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>112</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TM.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kemalstudio"><b>Kemal Atayev</b></a><br><sub>&#64;Kemalstudio · 243 followers</sub></td>
+<td><a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kemalstudio"><b>Kemal Atayev</b></a><br><sub>&#64;Kemalstudio · 245 followers</sub></td>
 <td align="right"><b>13,694</b></td>
 <td align="right">13,679</td>
 <td align="right">1</td>
@@ -81,9 +81,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Bahram2006"><img src="https://avatars.githubusercontent.com/u/201134207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bahram2006"><b>Bahram Myradow</b></a><br><sub>&#64;Bahram2006 · 4 followers</sub></td>
-<td align="right"><b>692</b></td>
-<td align="right">647</td>
-<td align="right">8</td>
+<td align="right"><b>727</b></td>
+<td align="right">677</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -161,21 +161,21 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/Feruz00"><img src="https://avatars.githubusercontent.com/u/26331191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Feruz00"><b>Feruz Atamuradov</b></a><br><sub>&#64;Feruz00 · 10 followers</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">162</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/msoltanov"><img src="https://avatars.githubusercontent.com/u/9082494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msoltanov"><b>Mekan</b></a><br><sub>&#64;msoltanov · 23 followers</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">124</td>
 <td align="right">26</td>
 <td align="right">1</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/Feruz00"><img src="https://avatars.githubusercontent.com/u/26331191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Feruz00"><b>Feruz Atamuradov</b></a><br><sub>&#64;Feruz00 · 10 followers</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">159</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -557,7 +557,7 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/evgeniy-dammer"><img src="https://avatars.githubusercontent.com/u/57175456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evgeniy-dammer"><b>Evgeniy Dammer</b></a><br><sub>&#64;evgeniy-dammer · 161 followers</sub></td>
+<td><a href="https://github.com/evgeniy-dammer"><img src="https://avatars.githubusercontent.com/u/57175456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evgeniy-dammer"><b>Evgeniy Dammer</b></a><br><sub>&#64;evgeniy-dammer · 160 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">22</td>
 <td align="right">0</td>
@@ -962,10 +962,10 @@
 | 4 | [Yusup](https://github.com/yusup-rd) <sub>&#64;yusup-rd</sub> | **72** | #4 |
 | 5 | [Babamurad](https://github.com/babamurad) <sub>&#64;babamurad</sub> | **57** | #8 |
 | 6 | [Googa Dev](https://github.com/northernwolf00) <sub>&#64;northernwolf00</sub> | **40** | #11 |
-| 7 | [Mekan](https://github.com/msoltanov) <sub>&#64;msoltanov</sub> | **26** | #16 |
+| 7 | [Mekan](https://github.com/msoltanov) <sub>&#64;msoltanov</sub> | **26** | #17 |
 | 8 | [Leonid](https://github.com/leonid-belousov) <sub>&#64;leonid-belousov</sub> | **22** | #12 |
 | 9 | [Gadam Jumayev](https://github.com/hypergadam) <sub>&#64;hypergadam</sub> | **19** | #20 |
-| 10 | [Agamyrat](https://github.com/agamyratchariyev) <sub>&#64;agamyratchariyev</sub> | **11** | #28 |
+| 10 | [Bahram Myradow](https://github.com/Bahram2006) <sub>&#64;Bahram2006</sub> | **11** | #7 |
 
 </details>
 
@@ -979,7 +979,7 @@
 | 🥉 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **2** | #3 |
 | 4 | [Erkin Ovlyagulyyev](https://github.com/erknvl) <sub>&#64;erknvl</sub> | **2** | #44 |
 | 5 | [Mekan Baymyradov](https://github.com/mekanbaymyradov) <sub>&#64;mekanbaymyradov</sub> | **1** | #9 |
-| 6 | [Mekan](https://github.com/msoltanov) <sub>&#64;msoltanov</sub> | **1** | #16 |
+| 6 | [Mekan](https://github.com/msoltanov) <sub>&#64;msoltanov</sub> | **1** | #17 |
 
 </details>
 

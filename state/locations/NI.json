@@ -6,9 +6,9 @@
 "terms": {"count":112,"fingerprint":"112:f1b6c6a8"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Nicaragua","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:31.168Z","stats":{"splits":24,"leaves":23,"pages":30}},
+"active": {"term":"Nicaragua","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:31.168Z","stats":{"splits":25,"leaves":24,"pages":35}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":54,"pages":30,"accounts":407},
+"stats": {"requests":60,"pages":35,"accounts":614},
 "updatedAt": "2026-11-24T01:04:31.168Z"
 }

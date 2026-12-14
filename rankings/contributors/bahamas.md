@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>74</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>74</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
 
 </div>
 
@@ -179,19 +179,19 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/242willy"><img src="https://avatars.githubusercontent.com/u/282427171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/242willy"><b>Joel William Wilson</b></a><br><sub>&#64;242willy · 0 followers</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">57</td>
-<td align="right">0</td>
+<td><a href="https://github.com/GustavoHRX"><img src="https://avatars.githubusercontent.com/u/126605730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GustavoHRX"><b>Gustavo Rodrigues</b></a><br><sub>&#64;GustavoHRX · 4 followers</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">53</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/GustavoHRX"><img src="https://avatars.githubusercontent.com/u/126605730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GustavoHRX"><b>Gustavo Rodrigues</b></a><br><sub>&#64;GustavoHRX · 4 followers</sub></td>
+<td><a href="https://github.com/242willy"><img src="https://avatars.githubusercontent.com/u/282427171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/242willy"><b>Joel William Wilson</b></a><br><sub>&#64;242willy · 0 followers</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">49</td>
-<td align="right">3</td>
+<td align="right">57</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -707,7 +707,7 @@
 | 5 | [Caynetic](https://github.com/caynetic) <sub>&#64;caynetic</sub> | **17** | #30 |
 | 6 | [Just&#95;Nardo](https://github.com/justnardo) <sub>&#64;justnardo</sub> | **14** | #21 |
 | 7 | [Sam Sepiol](https://github.com/SamSepiol266) <sub>&#64;SamSepiol266</sub> | **10** | #20 |
-| 8 | [Gustavo Rodrigues](https://github.com/GustavoHRX) <sub>&#64;GustavoHRX</sub> | **3** | #19 |
+| 8 | [Gustavo Rodrigues](https://github.com/GustavoHRX) <sub>&#64;GustavoHRX</sub> | **3** | #18 |
 | 9 | [Emmanuel Alcime](https://github.com/EmmanuelAlcime) <sub>&#64;EmmanuelAlcime</sub> | **3** | #27 |
 | 10 | [Arvin Wilderink](https://github.com/awilderink) <sub>&#64;awilderink</sub> | **3** | #35 |
 

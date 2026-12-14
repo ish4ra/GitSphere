@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Zwane71"><img src="https://avatars.githubusercontent.com/u/178647738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zwane71"><b>Themba Makhohlisa</b></a><br><sub>&#64;Zwane71 · 0 followers</sub></td>
-<td align="right"><b>261</b></td>
-<td align="right">259</td>
+<td align="right"><b>265</b></td>
+<td align="right">263</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -278,15 +278,6 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/clibetoe"><img src="https://avatars.githubusercontent.com/u/226088584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clibetoe"><b>Liau Constantinus Libetoe</b></a><br><sub>&#64;clibetoe · 0 followers</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">29</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/panta-pii"><img src="https://avatars.githubusercontent.com/u/168495684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panta-pii"><b>Panta Pii</b></a><br><sub>&#64;panta-pii · 0 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">62</td>
@@ -295,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/khobatha"><img src="https://avatars.githubusercontent.com/u/1436791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khobatha"><b>Khobatha Setetemela</b></a><br><sub>&#64;khobatha · 38 followers</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">57</td>
@@ -304,11 +295,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/JanVanYaku"><img src="https://avatars.githubusercontent.com/u/114693599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JanVanYaku"><b>M4t0b4k3l3</b></a><br><sub>&#64;JanVanYaku · 2 followers</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">40</td>
 <td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/clibetoe"><img src="https://avatars.githubusercontent.com/u/226088584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clibetoe"><b>Liau Constantinus Libetoe</b></a><br><sub>&#64;clibetoe · 0 followers</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">27</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

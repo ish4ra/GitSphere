@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟡 746</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 126</sub> |
+| <a href="../mali.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mali.md">👥<br><sub>Developers</sub><br><sub>🟡 749</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 126</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ML.json">JSON</a>
 
 </div>
 
@@ -135,11 +135,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Babasky"><img src="https://avatars.githubusercontent.com/u/100451303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Babasky"><b>Boureima MAIGA</b></a><br><sub>&#64;Babasky · 2 followers</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">143</td>
-<td align="right">73</td>
+<td align="right"><b>230</b></td>
+<td align="right">145</td>
+<td align="right">72</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/akad97"><img src="https://avatars.githubusercontent.com/u/44268706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akad97"><b>Alou Koniba DEMBELE</b></a><br><sub>&#64;akad97 · 0 followers</sub></td>
-<td align="right"><b>211</b></td>
-<td align="right">157</td>
+<td align="right"><b>206</b></td>
+<td align="right">153</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -971,8 +971,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Dioman Keïta](https://github.com/Dioman-Keita) <sub>&#64;Dioman-Keita</sub> | **274** | #2 |
-| 🥈 | [Boureima MAIGA](https://github.com/Babasky) <sub>&#64;Babasky</sub> | **73** | #13 |
-| 🥉 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **72** | #3 |
+| 🥈 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **72** | #3 |
+| 🥉 | [Boureima MAIGA](https://github.com/Babasky) <sub>&#64;Babasky</sub> | **72** | #13 |
 | 4 | [Younouss Boré](https://github.com/Abbv75) <sub>&#64;Abbv75</sub> | **59** | #5 |
 | 5 | [Sékou Dayifourou KEITA](https://github.com/Dayifour) <sub>&#64;Dayifour</sub> | **40** | #8 |
 | 6 | [SKYPPER](https://github.com/skypper109) <sub>&#64;skypper109</sub> | **31** | #6 |
@@ -1023,10 +1023,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 746 discovered developers (582 awaiting measurement).
+- **Measured:** 164 of 749 discovered developers (585 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 15 of 80 in round 1.
+- **Location discovery:** term 18 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

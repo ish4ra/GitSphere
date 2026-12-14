@@ -409,36 +409,36 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Martin322s"><img src="https://avatars.githubusercontent.com/u/117728421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Martin322s"><b>Martin Sofroniev</b></a><br><sub>&#64;Martin322s</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">112</td>
-<td><sub>Sofia, Bulgaria</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/iproduct"><img src="https://avatars.githubusercontent.com/u/8014435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iproduct"><b>Trayan Iliev</b></a><br><sub>&#64;iproduct</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">85</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/hkdobrev"><img src="https://avatars.githubusercontent.com/u/506129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hkdobrev"><b>Harry Dobrev</b></a><br><sub>&#64;hkdobrev</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">74</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/yshashi"><img src="https://avatars.githubusercontent.com/u/21971232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yshashi"><b>Sashikumar Yadav</b></a><br><sub>&#64;yshashi</sub></td>
 <td align="right"><b>279</b></td>
 <td align="right">115</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
+<td align="right">59</td>
+<td><a href="https://github.com/Martin322s"><img src="https://avatars.githubusercontent.com/u/117728421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Martin322s"><b>Martin Sofroniev</b></a><br><sub>&#64;Martin322s</sub></td>
+<td align="right"><b>276</b></td>
+<td align="right">112</td>
+<td><sub>Sofia, Bulgaria</sub></td>
+</tr>
+<tr>
 <td align="right">60</td>
 <td><a href="https://github.com/tyxla"><img src="https://avatars.githubusercontent.com/u/8436925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyxla"><b>Marin Atanasov</b></a><br><sub>&#64;tyxla</sub></td>
-<td align="right"><b>276</b></td>
+<td align="right"><b>275</b></td>
 <td align="right">74</td>
 <td><sub>Varna, Bulgaria</sub></td>
 </tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><a href="https://github.com/wqweto"><img src="https://avatars.githubusercontent.com/u/987963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wqweto"><b>Vladimir Vissoultchev</b></a><br><sub>&#64;wqweto</sub></td>
 <td align="right"><b>258</b></td>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/kdankov"><img src="https://avatars.githubusercontent.com/u/147749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdankov"><b>Konstantin Dankov</b></a><br><sub>&#64;kdankov</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">14</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -740,7 +740,7 @@
 | 106 | [Petar Ivaylov Ivanov](https://github.com/petarivanovv9) <sub>&#64;petarivanovv9</sub> | **174** | 44 | <sub>Sofia, Bulgaria</sub> |
 | 107 | [Dobromir Hristov](https://github.com/dobromir-hristov) <sub>&#64;dobromir-hristov</sub> | **171** | 67 | <sub>Bulgaria</sub> |
 | 108 | [Vladimir Alexiev](https://github.com/VladimirAlexiev) <sub>&#64;VladimirAlexiev</sub> | **170** | 126 | <sub>Bulgaria</sub> |
-| 109 | [Salif Mehmed](https://github.com/salif) <sub>&#64;salif</sub> | **170** | 82 | <sub>Bulgaria</sub> |
+| 109 | [Salif Mehmed](https://github.com/salif) <sub>&#64;salif</sub> | **170** | 81 | <sub>Bulgaria</sub> |
 | 110 | [Trifon Trifonov](https://github.com/triffon) <sub>&#64;triffon</sub> | **169** | 124 | <sub>Sofia, Bulgaria</sub> |
 | 111 | [Ivan Yonkov](https://github.com/RoYaLBG) <sub>&#64;RoYaLBG</sub> | **164** | 36 | <sub>Sofia, Bulgaria</sub> |
 | 112 | [Slavomir Kaslev](https://github.com/skaslev) <sub>&#64;skaslev</sub> | **163** | 61 | <sub>Sofia, Bulgaria</sub> |
@@ -771,7 +771,7 @@
 | 137 | [Vasil Kolev](https://github.com/krokodilerian) <sub>&#64;krokodilerian</sub> | **140** | 39 | <sub>Sofia, Bulgaria</sub> |
 | 138 | [Stefka Vasileva](https://github.com/stefkavasileva) <sub>&#64;stefkavasileva</sub> | **140** | 8 | <sub>Pazardjik</sub> |
 | 139 | [Martin Nikolov](https://github.com/martin-nikolov) <sub>&#64;martin-nikolov</sub> | **140** | 4 | <sub>Sofia, Bulgaria</sub> |
-| 140 | [BuddyBoyVilla](https://github.com/BuddyNotFound) <sub>&#64;BuddyNotFound</sub> | **139** | 64 | <sub>Bulgaria</sub> |
+| 140 | [BuddyBoyVilla](https://github.com/BuddyNotFound) <sub>&#64;BuddyNotFound</sub> | **138** | 64 | <sub>Bulgaria</sub> |
 | 141 | [Evlogi](https://github.com/evlogihr) <sub>&#64;evlogihr</sub> | **137** | 20 | <sub>Sofia, Bulgaria</sub> |
 | 142 | [Yordan](https://github.com/ysanatomic) <sub>&#64;ysanatomic</sub> | **137** | 15 | <sub>Bulgaria</sub> |
 | 143 | [Ivan Rusanov](https://github.com/irusanov) <sub>&#64;irusanov</sub> | **136** | 47 | <sub>Sofia, Bulgaria</sub> |

@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/starkness"><img src="https://avatars.githubusercontent.com/u/430550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starkness"><b>starkness</b></a><br><sub>&#64;starkness</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">0</td>
 <td><sub>sf, ca</sub></td>
 </tr>

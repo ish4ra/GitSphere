@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fordimalanda"><b>Fordi Malanda</b></a><br><sub>&#64;fordimalanda</sub></td>
 <td align="right"><b>269</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Kinshasa, DRC</sub></td>
 </tr>
 <tr>
@@ -771,15 +771,15 @@
 | 137 | [Chris SALUMU](https://github.com/CHRISLeGURU) <sub>&#64;CHRISLeGURU</sub> | **12** | 45 | <sub>DRC</sub> |
 | 138 | [Daniel RAMAZANI](https://github.com/KUROYUKIHIME333) <sub>&#64;KUROYUKIHIME333</sub> | **12** | 33 | <sub>Kinshasa, Democratic Republic o…</sub> |
 | 139 | [Lazare Mburusakc](https://github.com/Mburusakc) <sub>&#64;Mburusakc</sub> | **12** | 3 | <sub>kinshasa - Republique Democrati…</sub> |
-| 140 | [donmbelembe](https://github.com/donmbelembe) <sub>&#64;donmbelembe</sub> | **11** | 76 | <sub>Kinshasa, DRC</sub> |
-| 141 | [assurance mbula](https://github.com/assu-2000) <sub>&#64;assu-2000</sub> | **11** | 65 | <sub>Congo Kinshasa</sub> |
-| 142 | [Méshak Ahoka](https://github.com/Meshak-okonda) <sub>&#64;Meshak-okonda</sub> | **11** | 51 | <sub>KINSHASA, DRC.</sub> |
-| 143 | [Claude Ben Kayumba (Systo)](https://github.com/claudeKayumba) <sub>&#64;claudeKayumba</sub> | **11** | 48 | <sub>Lubumbashi, DR Congo</sub> |
-| 144 | [Daniel Mwamba](https://github.com/DanielMwamba) <sub>&#64;DanielMwamba</sub> | **11** | 48 | <sub>Kinshasa DRC</sub> |
-| 145 | [Lane](https://github.com/jeremylanes) <sub>&#64;jeremylanes</sub> | **11** | 40 | <sub>Kinshasa</sub> |
-| 146 | [Seraphin Sk](https://github.com/Seraphin-Sk) <sub>&#64;Seraphin-Sk</sub> | **11** | 26 | <sub>RD Congo /kinshasa</sub> |
-| 147 | [Beryith Katanga](https://github.com/Beryith) <sub>&#64;Beryith</sub> | **11** | 24 | <sub>Kinshasa, DRC</sub> |
-| 148 | [EDOUARD MILABYO](https://github.com/EDMILABYO) <sub>&#64;EDMILABYO</sub> | **11** | 22 | <sub>DR CONGO, GOMA</sub> |
+| 140 | [assurance mbula](https://github.com/assu-2000) <sub>&#64;assu-2000</sub> | **11** | 65 | <sub>Congo Kinshasa</sub> |
+| 141 | [Méshak Ahoka](https://github.com/Meshak-okonda) <sub>&#64;Meshak-okonda</sub> | **11** | 51 | <sub>KINSHASA, DRC.</sub> |
+| 142 | [Claude Ben Kayumba (Systo)](https://github.com/claudeKayumba) <sub>&#64;claudeKayumba</sub> | **11** | 48 | <sub>Lubumbashi, DR Congo</sub> |
+| 143 | [Daniel Mwamba](https://github.com/DanielMwamba) <sub>&#64;DanielMwamba</sub> | **11** | 48 | <sub>Kinshasa DRC</sub> |
+| 144 | [Lane](https://github.com/jeremylanes) <sub>&#64;jeremylanes</sub> | **11** | 40 | <sub>Kinshasa</sub> |
+| 145 | [Seraphin Sk](https://github.com/Seraphin-Sk) <sub>&#64;Seraphin-Sk</sub> | **11** | 26 | <sub>RD Congo /kinshasa</sub> |
+| 146 | [Beryith Katanga](https://github.com/Beryith) <sub>&#64;Beryith</sub> | **11** | 24 | <sub>Kinshasa, DRC</sub> |
+| 147 | [EDOUARD MILABYO](https://github.com/EDMILABYO) <sub>&#64;EDMILABYO</sub> | **11** | 22 | <sub>DR CONGO, GOMA</sub> |
+| 148 | [donmbelembe](https://github.com/donmbelembe) <sub>&#64;donmbelembe</sub> | **11** | 20 | <sub>Kinshasa, DRC</sub> |
 | 149 | [Alain Cis](https://github.com/AlainCis) <sub>&#64;AlainCis</sub> | **11** | 18 | <sub>DRC/Bukavu</sub> |
 | 150 | [Marie-Reine Bigabwa](https://github.com/mariereine22) <sub>&#64;mariereine22</sub> | **11** | 7 | <sub>Bukavu</sub> |
 | 151 | [Jospin Ndagano](https://github.com/Jospin6) <sub>&#64;Jospin6</sub> | **10** | 66 | <sub>Bukavu</sub> |

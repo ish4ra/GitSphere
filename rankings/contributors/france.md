@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/samoht"><img src="https://avatars.githubusercontent.com/u/103693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samoht"><b>Thomas Gazagnaire</b></a><br><sub>&#64;samoht · 488 followers</sub></td>
+<td><a href="https://github.com/samoht"><img src="https://avatars.githubusercontent.com/u/103693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samoht"><b>Thomas Gazagnaire</b></a><br><sub>&#64;samoht · 487 followers</sub></td>
 <td align="right"><b>22,493</b></td>
 <td align="right">18,898</td>
 <td align="right">3,403</td>
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/samber"><img src="https://avatars.githubusercontent.com/u/2951285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samber"><b>Samuel Berthe</b></a><br><sub>&#64;samber · 2,410 followers</sub></td>
+<td><a href="https://github.com/samber"><img src="https://avatars.githubusercontent.com/u/2951285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samber"><b>Samuel Berthe</b></a><br><sub>&#64;samber · 2,409 followers</sub></td>
 <td align="right"><b>8,407</b></td>
 <td align="right">7,497</td>
 <td align="right">730</td>
@@ -261,11 +261,11 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/wikijm"><img src="https://avatars.githubusercontent.com/u/10724809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wikijm"><b>wikijm</b></a><br><sub>&#64;wikijm · 166 followers</sub></td>
-<td align="right"><b>5,276</b></td>
-<td align="right">5,228</td>
-<td align="right">20</td>
+<td align="right"><b>5,244</b></td>
+<td align="right">5,200</td>
+<td align="right">18</td>
 <td align="right">4</td>
-<td align="right">9</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/emmamarichal"><img src="https://avatars.githubusercontent.com/u/64773544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmamarichal"><b>Emma Marichal</b></a><br><sub>&#64;emmamarichal · 270 followers</sub></td>
+<td><a href="https://github.com/emmamarichal"><img src="https://avatars.githubusercontent.com/u/64773544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmamarichal"><b>Emma Marichal</b></a><br><sub>&#64;emmamarichal · 271 followers</sub></td>
 <td align="right"><b>1,914</b></td>
 <td align="right">1,496</td>
 <td align="right">291</td>
@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/greg0ire"><img src="https://avatars.githubusercontent.com/u/657779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/greg0ire"><b>Grégoire Paris</b></a><br><sub>&#64;greg0ire · 257 followers</sub></td>
+<td><a href="https://github.com/greg0ire"><img src="https://avatars.githubusercontent.com/u/657779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/greg0ire"><b>Grégoire Paris</b></a><br><sub>&#64;greg0ire · 258 followers</sub></td>
 <td align="right"><b>1,774</b></td>
 <td align="right">863</td>
 <td align="right">403</td>
@@ -854,21 +854,21 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/progval"><img src="https://avatars.githubusercontent.com/u/406946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/progval"><b>Val Lorentz</b></a><br><sub>&#64;progval · 229 followers</sub></td>
-<td align="right"><b>831</b></td>
-<td align="right">552</td>
-<td align="right">142</td>
-<td align="right">93</td>
-<td align="right">25</td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/barais"><img src="https://avatars.githubusercontent.com/u/598311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barais"><b>Barais</b></a><br><sub>&#64;barais · 113 followers</sub></td>
 <td align="right"><b>828</b></td>
 <td align="right">664</td>
 <td align="right">119</td>
 <td align="right">0</td>
 <td align="right">9</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/progval"><img src="https://avatars.githubusercontent.com/u/406946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/progval"><b>Val Lorentz</b></a><br><sub>&#64;progval · 229 followers</sub></td>
+<td align="right"><b>826</b></td>
+<td align="right">557</td>
+<td align="right">140</td>
+<td align="right">88</td>
+<td align="right">23</td>
 </tr>
 <tr>
 <td align="right">95</td>

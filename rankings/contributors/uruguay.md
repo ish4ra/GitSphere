@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>86</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/dcadenas"><img src="https://avatars.githubusercontent.com/u/18184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcadenas"><b>Daniel Cadenas</b></a><br><sub>&#64;dcadenas · 123 followers</sub></td>
-<td align="right"><b>6,115</b></td>
-<td align="right">3,696</td>
-<td align="right">564</td>
-<td align="right">1,519</td>
-<td align="right">318</td>
+<td align="right"><b>6,462</b></td>
+<td align="right">3,777</td>
+<td align="right">597</td>
+<td align="right">1,743</td>
+<td align="right">325</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -207,9 +207,9 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/devnacho"><img src="https://avatars.githubusercontent.com/u/623766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devnacho"><b>Ignacio Gutierrez</b></a><br><sub>&#64;devnacho · 107 followers</sub></td>
-<td align="right"><b>488</b></td>
-<td align="right">282</td>
-<td align="right">185</td>
+<td align="right"><b>499</b></td>
+<td align="right">288</td>
+<td align="right">190</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
@@ -602,8 +602,8 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/gonzalomelov"><img src="https://avatars.githubusercontent.com/u/1372744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gonzalomelov"><b>Gonzalo Melo</b></a><br><sub>&#64;gonzalomelov · 159 followers</sub></td>
-<td align="right"><b>14</b></td>
+<td><a href="https://github.com/gonzalomelov"><img src="https://avatars.githubusercontent.com/u/1372744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gonzalomelov"><b>Gonzalo Melo</b></a><br><sub>&#64;gonzalomelov · 158 followers</sub></td>
+<td align="right"><b>15</b></td>
 <td align="right">9</td>
 <td align="right">2</td>
 <td align="right">0</td>
@@ -812,12 +812,12 @@
 | 🥈 | [Sebastian](https://github.com/sebastianlujan) <sub>&#64;sebastianlujan</sub> | **674** | #6 |
 | 🥉 | [Darío Clavijo](https://github.com/daedalus) <sub>&#64;daedalus</sub> | **647** | #1 |
 | 4 | [Santiago Mattiauda](https://github.com/santimattius) <sub>&#64;santimattius</sub> | **624** | #8 |
-| 5 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **564** | #2 |
+| 5 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **597** | #2 |
 | 6 | [Ionésio Junior](https://github.com/IonesioJunior) <sub>&#64;IonesioJunior</sub> | **511** | #10 |
 | 7 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **457** | #11 |
 | 8 | [David Montero Crespo](https://github.com/davidmonterocrespo24) <sub>&#64;davidmonterocrespo24</sub> | **263** | #3 |
 | 9 | [Daniel Graña](https://github.com/dangra) <sub>&#64;dangra</sub> | **254** | #17 |
-| 10 | [Ignacio Gutierrez](https://github.com/devnacho) <sub>&#64;devnacho</sub> | **185** | #21 |
+| 10 | [Ignacio Gutierrez](https://github.com/devnacho) <sub>&#64;devnacho</sub> | **190** | #21 |
 
 </details>
 
@@ -826,7 +826,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **1,519** | #2 |
+| 🥇 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **1,743** | #2 |
 | 🥈 | [Felipe Zipitría](https://github.com/fzipi) <sub>&#64;fzipi</sub> | **905** | #4 |
 | 🥉 | [Itay Brenner](https://github.com/itaybre) <sub>&#64;itaybre</sub> | **645** | #11 |
 | 4 | [Marcelo Forets](https://github.com/mforets) <sub>&#64;mforets</sub> | **126** | #32 |
@@ -845,7 +845,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Sebastian](https://github.com/sebastianlujan) <sub>&#64;sebastianlujan</sub> | **375** | #6 |
-| 🥈 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **318** | #2 |
+| 🥈 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **325** | #2 |
 | 🥉 | [Felipe Zipitría](https://github.com/fzipi) <sub>&#64;fzipi</sub> | **190** | #4 |
 | 4 | [Leo Giovanetti](https://github.com/leog) <sub>&#64;leog</sub> | **108** | #16 |
 | 5 | [Santiago Mattiauda](https://github.com/santimattius) <sub>&#64;santimattius</sub> | **106** | #8 |

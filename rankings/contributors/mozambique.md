@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 562</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 734</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 117</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Uanela"><img src="https://avatars.githubusercontent.com/u/104281989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uanela"><b>Uanela Como</b></a><br><sub>&#64;Uanela · 86 followers</sub></td>
-<td align="right"><b>3,620</b></td>
-<td align="right">3,254</td>
-<td align="right">85</td>
+<td align="right"><b>3,521</b></td>
+<td align="right">3,209</td>
+<td align="right">82</td>
 <td align="right">13</td>
-<td align="right">204</td>
+<td align="right">157</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AghastyGD"><b>Augusto Domingos</b></a><br><sub>&#64;AghastyGD · 51 followers</sub></td>
+<td><a href="https://github.com/AghastyGD"><img src="https://avatars.githubusercontent.com/u/95558305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AghastyGD"><b>Augusto Domingos</b></a><br><sub>&#64;AghastyGD · 50 followers</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">300</td>
 <td align="right">32</td>
@@ -964,7 +964,7 @@
 | 🥇 | [Imre Eilertsen](https://github.com/DandelionSprout) <sub>&#64;DandelionSprout</sub> | **2,281** | #1 |
 | 🥈 | [Enoque Macanda](https://github.com/enoqueJonas) <sub>&#64;enoqueJonas</sub> | **423** | #3 |
 | 🥉 | [Jorge Augusto Mabuie](https://github.com/mabuie-test) <sub>&#64;mabuie-test</sub> | **346** | #5 |
-| 4 | [Uanela Como](https://github.com/Uanela) <sub>&#64;Uanela</sub> | **85** | #4 |
+| 4 | [Uanela Como](https://github.com/Uanela) <sub>&#64;Uanela</sub> | **82** | #4 |
 | 5 | [rurushu](https://github.com/rnrnshn) <sub>&#64;rnrnshn</sub> | **74** | #8 |
 | 6 | [Edson Michaque](https://github.com/edsonmichaque) <sub>&#64;edsonmichaque</sub> | **53** | #25 |
 | 7 | [Guimaraes Mahota Jr.](https://github.com/gmahota) <sub>&#64;gmahota</sub> | **50** | #24 |
@@ -998,7 +998,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Imre Eilertsen](https://github.com/DandelionSprout) <sub>&#64;DandelionSprout</sub> | **439** | #1 |
-| 🥈 | [Uanela Como](https://github.com/Uanela) <sub>&#64;Uanela</sub> | **204** | #4 |
+| 🥈 | [Uanela Como](https://github.com/Uanela) <sub>&#64;Uanela</sub> | **157** | #4 |
 | 🥉 | [Enoque Macanda](https://github.com/enoqueJonas) <sub>&#64;enoqueJonas</sub> | **79** | #3 |
 | 4 | [Augusto Domingos](https://github.com/AghastyGD) <sub>&#64;AghastyGD</sub> | **46** | #14 |
 | 5 | [rurushu](https://github.com/rnrnshn) <sub>&#64;rnrnshn</sub> | **35** | #8 |
@@ -1014,7 +1014,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 562 discovered developers (398 awaiting measurement).
+- **Measured:** 164 of 734 discovered developers (570 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 92 in round 1.

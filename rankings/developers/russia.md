@@ -796,50 +796,50 @@
 | 162 | [Viktor Solovev](https://github.com/dreddsa5dies) <sub>&#64;dreddsa5dies</sub> | **291** | 40 | <sub>Moscow</sub> |
 | 163 | [Lesovsky Alexey](https://github.com/lesovsky) <sub>&#64;lesovsky</sub> | **285** | 25 | <sub>Yekaterinburg, Russian Federati…</sub> |
 | 164 | [Mikhail Trofimov](https://github.com/geffy) <sub>&#64;geffy</sub> | **280** | 13 | <sub>Moscow</sub> |
-| 165 | [Sergey](https://github.com/ufocoder) <sub>&#64;ufocoder</sub> | **279** | 112 | <sub>Russia</sub> |
+| 165 | [Sergey](https://github.com/ufocoder) <sub>&#64;ufocoder</sub> | **279** | 113 | <sub>Russia</sub> |
 | 166 | [Arthur Stolyar](https://github.com/NekR) <sub>&#64;NekR</sub> | **279** | 95 | <sub>Russia, St. Petersburg</sub> |
-| 167 | [Dmitriy Afanasyev](https://github.com/Skeltex) <sub>&#64;Skeltex</sub> | **279** | 7 | <sub>Saratov, Russia</sub> |
-| 168 | [Vitalij Ryndin](https://github.com/crashmax-dev) <sub>&#64;crashmax-dev</sub> | **278** | 104 | <sub>Russia</sub> |
-| 169 | [Iliya Bolotov](https://github.com/I-Atlas) <sub>&#64;I-Atlas</sub> | **276** | 15 | <sub>Russia</sub> |
-| 170 | [Egor Koleda](https://github.com/radioegor146) <sub>&#64;radioegor146</sub> | **274** | 94 | <sub>Saint Petersburg, Russia</sub> |
-| 171 | [Peter Sovietov](https://github.com/true-grue) <sub>&#64;true-grue</sub> | **274** | 44 | <sub>Moscow, Russia</sub> |
-| 172 | [Alexandr Chernyaev](https://github.com/tabuna) <sub>&#64;tabuna</sub> | **272** | 84 | <sub>Russia Lipetsk</sub> |
-| 173 | [Artem Polikarpov](https://github.com/artpolikarpov) <sub>&#64;artpolikarpov</sub> | **272** | 45 | <sub>Saint Petersburg, Russia</sub> |
-| 174 | [Lex](https://github.com/xelvhk) <sub>&#64;xelvhk</sub> | **271** | 30 | <sub>Saint-Petersburg</sub> |
+| 167 | [Lex](https://github.com/xelvhk) <sub>&#64;xelvhk</sub> | **279** | 30 | <sub>Saint-Petersburg</sub> |
+| 168 | [Dmitriy Afanasyev](https://github.com/Skeltex) <sub>&#64;Skeltex</sub> | **279** | 7 | <sub>Saratov, Russia</sub> |
+| 169 | [Vitalij Ryndin](https://github.com/crashmax-dev) <sub>&#64;crashmax-dev</sub> | **278** | 104 | <sub>Russia</sub> |
+| 170 | [Iliya Bolotov](https://github.com/I-Atlas) <sub>&#64;I-Atlas</sub> | **276** | 16 | <sub>Russia</sub> |
+| 171 | [Egor Koleda](https://github.com/radioegor146) <sub>&#64;radioegor146</sub> | **274** | 94 | <sub>Saint Petersburg, Russia</sub> |
+| 172 | [Peter Sovietov](https://github.com/true-grue) <sub>&#64;true-grue</sub> | **274** | 44 | <sub>Moscow, Russia</sub> |
+| 173 | [Alexandr Chernyaev](https://github.com/tabuna) <sub>&#64;tabuna</sub> | **272** | 84 | <sub>Russia Lipetsk</sub> |
+| 174 | [Artem Polikarpov](https://github.com/artpolikarpov) <sub>&#64;artpolikarpov</sub> | **272** | 45 | <sub>Saint Petersburg, Russia</sub> |
 | 175 | [Tatyana Elizarova](https://github.com/EnjiRouz) <sub>&#64;EnjiRouz</sub> | **270** | 44 | <sub>Ekaterinburg</sub> |
-| 176 | [VK](https://github.com/vk-com) <sub>&#64;vk-com</sub> | **269** | 1 | <sub>St.Petersburg, Russia</sub> |
-| 177 | [CEO &#124; IT Mountain](https://github.com/Vadim-Matsul) <sub>&#64;Vadim-Matsul</sub> | **268** | 13 | <sub>Russia, Moscow</sub> |
+| 176 | [CEO &#124; IT Mountain](https://github.com/Vadim-Matsul) <sub>&#64;Vadim-Matsul</sub> | **270** | 13 | <sub>Russia, Moscow</sub> |
+| 177 | [VK](https://github.com/vk-com) <sub>&#64;vk-com</sub> | **269** | 1 | <sub>St.Petersburg, Russia</sub> |
 | 178 | [Dmitry](https://github.com/autowp) <sub>&#64;autowp</sub> | **267** | 82 | <sub>Moscow</sub> |
-| 179 | [Vadim Petrochenkov](https://github.com/petrochenkov) <sub>&#64;petrochenkov</sub> | **266** | 42 | <sub>Moscow, Russia</sub> |
+| 179 | [Vadim Petrochenkov](https://github.com/petrochenkov) <sub>&#64;petrochenkov</sub> | **267** | 42 | <sub>Moscow, Russia</sub> |
 | 180 | [Nedzvetskiy Ivan](https://github.com/stels-cs) <sub>&#64;stels-cs</sub> | **265** | 40 | <sub>Санкт-Петербург</sub> |
 | 181 | [Artur Kuzin](https://github.com/n01z3) <sub>&#64;n01z3</sub> | **261** | 24 | <sub>Moscow</sub> |
 | 182 | [Vladimir Dubrovin](https://github.com/z3APA3A) <sub>&#64;z3APA3A</sub> | **261** | 5 | <sub>Nizhny Novgorod, Russia</sub> |
-| 183 | [swwwolf](https://github.com/swwwolf) <sub>&#64;swwwolf</sub> | **259** | 4 | <sub>Russian Federation</sub> |
+| 183 | [Lilia](https://github.com/LiliaKhazieva) <sub>&#64;LiliaKhazieva</sub> | **260** | 22 | <sub>Yekaterinburg</sub> |
 | 184 | [Ilya Kurdyukov](https://github.com/ilyakurdyukov) <sub>&#64;ilyakurdyukov</sub> | **258** | 29 | <sub>Novosibirsk</sub> |
-| 185 | [Neonage](https://github.com/neon-age) <sub>&#64;neon-age</sub> | **258** | 17 | <sub>Novosibirsk, Russia</sub> |
-| 186 | [Dmitry Ananev](https://github.com/Demonrux) <sub>&#64;Demonrux</sub> | **255** | 23 | <sub>Moscow, Russia</sub> |
-| 187 | [Lilia](https://github.com/LiliaKhazieva) <sub>&#64;LiliaKhazieva</sub> | **255** | 22 | <sub>Yekaterinburg</sub> |
+| 185 | [Dmitry Ananev](https://github.com/Demonrux) <sub>&#64;Demonrux</sub> | **258** | 23 | <sub>Moscow, Russia</sub> |
+| 186 | [Neonage](https://github.com/neon-age) <sub>&#64;neon-age</sub> | **258** | 17 | <sub>Novosibirsk, Russia</sub> |
+| 187 | [swwwolf](https://github.com/swwwolf) <sub>&#64;swwwolf</sub> | **258** | 4 | <sub>Russian Federation</sub> |
 | 188 | [Yuri Rubinsky](https://github.com/Chaosus) <sub>&#64;Chaosus</sub> | **255** | 14 | <sub>Russia, Moscow</sub> |
-| 189 | [Yury Korolev](https://github.com/yury) <sub>&#64;yury</sub> | **254** | 152 | <sub>Vladimir</sub> |
-| 190 | [Ilya Smirnov](https://github.com/RAUH-WRLD) <sub>&#64;RAUH-WRLD</sub> | **254** | 61 | <sub>Russia, Moscow</sub> |
-| 191 | [Vasily Naumkin](https://github.com/bezumkin) <sub>&#64;bezumkin</sub> | **253** | 26 | <sub>Russia</sub> |
+| 189 | [Yury Korolev](https://github.com/yury) <sub>&#64;yury</sub> | **253** | 152 | <sub>Vladimir</sub> |
+| 190 | [Семён Давшиц](https://github.com/SeMe4K-0) <sub>&#64;SeMe4K-0</sub> | **253** | 35 | <sub>Moscow</sub> |
+| 191 | [Timur](https://github.com/Timur-marii8st) <sub>&#64;Timur-marii8st</sub> | **253** | 29 | <sub>Kazan</sub> |
 | 192 | [Marat Khusnetdinov](https://github.com/khusnetdinov) <sub>&#64;khusnetdinov</sub> | **252** | 147 | <sub>Voronezh, Russia</sub> |
-| 193 | [Семён Давшиц](https://github.com/SeMe4K-0) <sub>&#64;SeMe4K-0</sub> | **252** | 35 | <sub>Moscow</sub> |
-| 194 | [Timur](https://github.com/Timur-marii8st) <sub>&#64;Timur-marii8st</sub> | **252** | 29 | <sub>Kazan</sub> |
-| 195 | [K900](https://github.com/K900) <sub>&#64;K900</sub> | **251** | 143 | <sub>Moscow</sub> |
+| 193 | [Vasily Naumkin](https://github.com/bezumkin) <sub>&#64;bezumkin</sub> | **252** | 26 | <sub>Russia</sub> |
+| 194 | [Pavel Kudrya](https://github.com/Kudrya33) <sub>&#64;Kudrya33</sub> | **252** | 18 | <sub>Владимир</sub> |
+| 195 | [K900](https://github.com/K900) <sub>&#64;K900</sub> | **251** | 145 | <sub>Moscow</sub> |
 | 196 | [nin-jin](https://github.com/nin-jin) <sub>&#64;nin-jin</sub> | **251** | 117 | <sub>Saint-Petersburg</sub> |
 | 197 | [Anastasia Repina](https://github.com/arepina) <sub>&#64;arepina</sub> | **251** | 54 | <sub>Russia, Moscow</sub> |
 | 198 | [Denis Shevchenko](https://github.com/denisshevchenko) <sub>&#64;denisshevchenko</sub> | **251** | 32 | <sub>Russia</sub> |
-| 199 | [Lev Novitskiy](https://github.com/leffff) <sub>&#64;leffff</sub> | **250** | 53 | <sub>Moscow, Russia</sub> |
+| 199 | [Ilya Smirnov](https://github.com/RAUH-WRLD) <sub>&#64;RAUH-WRLD</sub> | **250** | 61 | <sub>Russia, Moscow</sub> |
 | 200 | [Игорь Симдянов](https://github.com/igorsimdyanov) <sub>&#64;igorsimdyanov</sub> | **250** | 36 | <sub>Moscow</sub> |
 | 201 | [Artur Ayukhanov](https://github.com/artbear) <sub>&#64;artbear</sub> | **249** | 273 | <sub>Moscow</sub> |
-| 202 | [Pavel Kudrya](https://github.com/Kudrya33) <sub>&#64;Kudrya33</sub> | **249** | 18 | <sub>Владимир</sub> |
-| 203 | [SANE5K](https://github.com/aleksandrresetnikov) <sub>&#64;aleksandrresetnikov</sub> | **249** | 16 | <sub>Russia</sub> |
-| 204 | [{JetBrain}](https://github.com/JetBrain2056) <sub>&#64;JetBrain2056</sub> | **249** | 6 | <sub>Russia, Novosibirsk</sub> |
-| 205 | [Vitaliy Novichkov](https://github.com/Wohlstand) <sub>&#64;Wohlstand</sub> | **248** | 123 | <sub>Moscow, Russia</sub> |
-| 206 | [Anton Nazarov](https://github.com/M0rtyMerr) <sub>&#64;M0rtyMerr</sub> | **248** | 26 | <sub>Saint-Petersburg, Russia</sub> |
-| 207 | [Artur Kryukov](https://github.com/BigKAA) <sub>&#64;BigKAA</sub> | **248** | 19 | <sub>Moscow</sub> |
-| 208 | [FSystem88](https://github.com/FSystem88) <sub>&#64;FSystem88</sub> | **246** | 49 | <sub>Moscow</sub> |
+| 202 | [Lev Novitskiy](https://github.com/leffff) <sub>&#64;leffff</sub> | **249** | 53 | <sub>Moscow, Russia</sub> |
+| 203 | [Vitaliy Novichkov](https://github.com/Wohlstand) <sub>&#64;Wohlstand</sub> | **248** | 123 | <sub>Moscow, Russia</sub> |
+| 204 | [Artur Kryukov](https://github.com/BigKAA) <sub>&#64;BigKAA</sub> | **248** | 19 | <sub>Moscow</sub> |
+| 205 | [{JetBrain}](https://github.com/JetBrain2056) <sub>&#64;JetBrain2056</sub> | **248** | 6 | <sub>Russia, Novosibirsk</sub> |
+| 206 | [FSystem88](https://github.com/FSystem88) <sub>&#64;FSystem88</sub> | **246** | 49 | <sub>Moscow</sub> |
+| 207 | [Anton Nazarov](https://github.com/M0rtyMerr) <sub>&#64;M0rtyMerr</sub> | **246** | 26 | <sub>Saint-Petersburg, Russia</sub> |
+| 208 | [SANE5K](https://github.com/aleksandrresetnikov) <sub>&#64;aleksandrresetnikov</sub> | **246** | 16 | <sub>Russia</sub> |
 | 209 | [Maxim Kochurov](https://github.com/ferrine) <sub>&#64;ferrine</sub> | **245** | 93 | <sub>Moscow</sub> |
 | 210 | [Dmitry](https://github.com/dilame) <sub>&#64;dilame</sub> | **244** | 47 | <sub>Россия, Москва</sub> |
 | 211 | [cattyn](https://github.com/cattyngmd) <sub>&#64;cattyngmd</sub> | **243** | 79 | <sub>Tambov, Russia</sub> |
@@ -1679,7 +1679,7 @@
 | Россия | 6 | ▎ | #95 <a href="https://github.com/Maximoff">&#64;Maximoff</a> |
 | Russia Moscow | 5 | ▏ | #89 <a href="https://github.com/shivaya-dav">&#64;shivaya-dav</a> |
 | Санкт-Петербург | 5 | ▏ | #110 <a href="https://github.com/JavaOPs">&#64;JavaOPs</a> |
-| St.Petersburg | 5 | ▏ | #176 <a href="https://github.com/vk-com">&#64;vk-com</a> |
+| St.Petersburg | 5 | ▏ | #177 <a href="https://github.com/vk-com">&#64;vk-com</a> |
 | Москва | 5 | ▏ | #228 <a href="https://github.com/sergree">&#64;sergree</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,342 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 1,431 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

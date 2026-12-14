@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/tfd-ed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfd-ed/tfd-blog"><b>tfd-ed/tfd-blog</b></a><br><sub>Multi-languages Blog with E-learning feature powered by nuxt-content and TailwindCss</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">20</td>
+<td>Vue</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/date-chooser"><b>DJ-Raven/date-chooser</b></a></td>
 <td align="right"><b>28</b></td>
 <td align="right">14</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/kruyvanna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kruyvanna/node-pumi"><b>kruyvanna/node-pumi</b></a><br><sub>API Server for querying administrative regions in Cambodia including Provinces, Districts, Communes and Villages</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">3</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by TypeScript (18 repositories)</summary>
+<summary><b>19 languages</b> — led by TypeScript (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 18 | ████████ | 1.3k | #15 <a href="https://github.com/cheat2001/angkorgit">cheat2001/angkorgit</a> |
-| Java | 16 | ███████▏ | 1.3k | #11 <a href="https://github.com/newVkDing2/coinc">newVkDing2/coinc</a> |
-| JavaScript | 14 | ██████▎ | 2.7k | #1 <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet">nysamnang/react-native-raw-bottom-sheet</a> |
-| Python | 12 | █████▍ | 1.9k | #4 <a href="https://github.com/amosjyng/langchain-visualizer">amosjyng/langchain-visualizer</a> |
-| Dart | 6 | ██▋ | 1.5k | #2 <a href="https://github.com/theachoem/storypad">theachoem/storypad</a> |
-| Ruby | 6 | ██▋ | 1.3k | #3 <a href="https://github.com/dwilkie/carrierwave_direct">dwilkie/carrierwave&#95;direct</a> |
-| HTML | 4 | █▊ | 633 | #6 <a href="https://github.com/0x1iii1ii/PPPwn-Luckfox">0x1iii1ii/PPPwn-Luckfox</a> |
-| No language detected | 4 | █▊ | 391 | #22 <a href="https://github.com/rotati/wiki">rotati/wiki</a> |
-| Vue | 4 | █▊ | 372 | #18 <a href="https://github.com/amvstrm/amvstrm">amvstrm/amvstrm</a> |
+| TypeScript | 17 | ████████ | 1.3k | #15 <a href="https://github.com/cheat2001/angkorgit">cheat2001/angkorgit</a> |
+| Java | 16 | ███████▌ | 1.3k | #11 <a href="https://github.com/newVkDing2/coinc">newVkDing2/coinc</a> |
+| JavaScript | 14 | ██████▋ | 2.7k | #1 <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet">nysamnang/react-native-raw-bottom-sheet</a> |
+| Python | 12 | █████▋ | 1.9k | #4 <a href="https://github.com/amosjyng/langchain-visualizer">amosjyng/langchain-visualizer</a> |
+| Dart | 6 | ██▉ | 1.5k | #2 <a href="https://github.com/theachoem/storypad">theachoem/storypad</a> |
+| Ruby | 6 | ██▉ | 1.3k | #3 <a href="https://github.com/dwilkie/carrierwave_direct">dwilkie/carrierwave&#95;direct</a> |
+| Vue | 5 | ██▍ | 401 | #18 <a href="https://github.com/amvstrm/amvstrm">amvstrm/amvstrm</a> |
+| HTML | 4 | █▉ | 633 | #6 <a href="https://github.com/0x1iii1ii/PPPwn-Luckfox">0x1iii1ii/PPPwn-Luckfox</a> |
+| No language detected | 4 | █▉ | 391 | #22 <a href="https://github.com/rotati/wiki">rotati/wiki</a> |
 | Lua | 3 | █▍ | 274 | #24 <a href="https://github.com/0x1iii1ii/ps4_autoLL">0x1iii1ii/ps4&#95;autoLL</a> |
 | C++ | 3 | █▍ | 192 | #49 <a href="https://github.com/ggonnella/gfaviz">ggonnella/gfaviz</a> |
-| PHP | 2 | ▉ | 597 | #5 <a href="https://github.com/angkosal/laravel-pos">angkosal/laravel-pos</a> |
-| Jupyter Notebook | 2 | ▉ | 283 | #10 <a href="https://github.com/lim-anggun/FgSegNet">lim-anggun/FgSegNet</a> |
+| PHP | 2 | █ | 597 | #5 <a href="https://github.com/angkosal/laravel-pos">angkosal/laravel-pos</a> |
+| Jupyter Notebook | 2 | █ | 283 | #10 <a href="https://github.com/lim-anggun/FgSegNet">lim-anggun/FgSegNet</a> |
 | C# | 1 | ▌ | 76 | #47 <a href="https://github.com/sophada/IPSW-to-iBoot">sophada/IPSW-to-iBoot</a> |
 | Objective-C | 1 | ▌ | 69 | #55 <a href="https://github.com/rathahin/RHRefreshControl">rathahin/RHRefreshControl</a> |
 | C | 1 | ▌ | 66 | #57 <a href="https://github.com/len/korg-prologue">len/korg-prologue</a> |
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 28 stars; 150 attributed candidates are tracked.
-- 133 multi-repository owners are queued for expansion.
+- 128 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

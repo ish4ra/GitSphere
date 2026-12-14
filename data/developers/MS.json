@@ -5,7 +5,7 @@
 "country": {"code":"MS","name":"Montserrat","slug":"montserrat"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":20,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":8,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":20,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":8,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjc5NzA0MzAy","login":"m3f157O","name":"m3f157O","url":"https://github.com/m3f157O","avatarUrl":"https://avatars.githubusercontent.com/u/79704302?s=80&v=4","followers":17,"publicRepos":26,"location":"Hell's gate","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"MDQ6VXNlcjEyMDUwMjY=","login":"manishval","name":null,"url":"https://github.com/manishval","avatarUrl":"https://avatars.githubusercontent.com/u/1205026?s=80&v=4","followers":14,"publicRepos":33,"location":"Montserrat","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -28,8 +28,8 @@
   {"rank":19,"id":"U_kgDOC0g4wQ","login":"Plata-ui","name":"Plata","url":"https://github.com/Plata-ui","avatarUrl":"https://avatars.githubusercontent.com/u/189282497?s=80&v=4","followers":0,"publicRepos":0,"location":"Carrer Verge de Montserrat, 8","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":20,"id":"MDQ6VXNlcjI4OTk3MTY5","login":"schiller89159","name":"Pietro Schiller","url":"https://github.com/schiller89159","avatarUrl":"https://avatars.githubusercontent.com/u/28997169?s=80&v=4","followers":0,"publicRepos":0,"location":"Montserrat","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "f22727a016eb43ba",
-"updatedAt": "2026-12-13T08:06:23.782Z",
+"contentHash": "41e8da031d21da54",
+"updatedAt": "2026-12-14T01:54:34.165Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-13T08:06:23.782Z"
+"generatedAt": "2026-12-14T01:54:34.165Z"
 }

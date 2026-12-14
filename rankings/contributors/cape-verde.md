@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>126</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
 
 </div>
 
@@ -234,7 +234,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/ceifeirocv"><img src="https://avatars.githubusercontent.com/u/20646833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceifeirocv"><b>Jair Almeida Oliveira</b></a><br><sub>&#64;ceifeirocv · 3 followers</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">107</td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -872,6 +872,15 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/Lauro1"><img src="https://avatars.githubusercontent.com/u/66017879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lauro1"><b>Lauro Miranda</b></a><br><sub>&#64;Lauro1 · 8 followers</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/GiovaniSantos9"><img src="https://avatars.githubusercontent.com/u/168835162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GiovaniSantos9"><b>GiovaniSantosDev</b></a><br><sub>&#64;GiovaniSantos9 · 11 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
@@ -880,7 +889,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/amazingandyyy"><img src="https://avatars.githubusercontent.com/u/7886068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amazingandyyy"><b>Andy Chen</b></a><br><sub>&#64;amazingandyyy · 417 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -889,7 +898,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/DevBernaldino-Fernandes"><img src="https://avatars.githubusercontent.com/u/195621416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevBernaldino-Fernandes"><b>Bernaldino centeio Fernandes</b></a><br><sub>&#64;DevBernaldino-Fernandes · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
@@ -898,7 +907,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/netchon"><img src="https://avatars.githubusercontent.com/u/20821335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/netchon"><b>Nelson Djony Ramalho Alves Oliveira</b></a><br><sub>&#64;netchon · 8 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
@@ -907,19 +916,10 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/EricksonVaz"><img src="https://avatars.githubusercontent.com/u/65202702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EricksonVaz"><b>Erickson de Carvalho Vaz</b></a><br><sub>&#64;EricksonVaz · 4 followers</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Lauro1"><img src="https://avatars.githubusercontent.com/u/66017879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lauro1"><b>Lauro Miranda</b></a><br><sub>&#64;Lauro1 · 8 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1011,7 +1011,7 @@
 | 🥉 | [Nicolay Santos](https://github.com/Madbug1401) <sub>&#64;Madbug1401</sub> | **37** | #11 |
 | 4 | [Birewa Audrey AMONA](https://github.com/Dreykovic) <sub>&#64;Dreykovic</sub> | **26** | #2 |
 | 5 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **15** | #3 |
-| 6 | [Nelson Djony Ramalho Alves Oliveira](https://github.com/netchon) <sub>&#64;netchon</sub> | **7** | #98 |
+| 6 | [Nelson Djony Ramalho Alves Oliveira](https://github.com/netchon) <sub>&#64;netchon</sub> | **7** | #99 |
 | 7 | [Nuno Lima](https://github.com/NunoLima10) <sub>&#64;NunoLima10</sub> | **5** | #7 |
 | 8 | [Héricles Lima](https://github.com/hericlesLima) <sub>&#64;hericlesLima</sub> | **5** | #103 |
 | 9 | [Marco Soares](https://github.com/Sengeki1) <sub>&#64;Sengeki1</sub> | **4** | #61 |

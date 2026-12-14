@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/itstaeyig"><img src="https://avatars.githubusercontent.com/u/176885528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itstaeyig"><b>ㅤㅤㅤㅤㅤ𝖙aey</b></a><br><sub>&#64;itstaeyig</sub></td>
-<td align="right"><b>259</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">1</td>
 <td><sub>viet / eng ꒰ -13 or 25+ dni, thanks . . .ㅤㅤㅤㅤㅤ♡…</sub></td>
 </tr>

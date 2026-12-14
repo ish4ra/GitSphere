@@ -16,7 +16,7 @@
   {"rank":7,"id":"MDQ6VXNlcjE2OTAzMTY=","login":"nukedbit","name":"Sebastian Faltoni","url":"https://github.com/nukedbit","avatarUrl":"https://avatars.githubusercontent.com/u/1690316?s=80&v=4","followers":17,"publicRepos":60,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":8,"id":"MDQ6VXNlcjUyNDQzNDg=","login":"gcardi","name":"Giuliano Cardinali","url":"https://github.com/gcardi","avatarUrl":"https://avatars.githubusercontent.com/u/5244348?s=80&v=4","followers":16,"publicRepos":44,"location":"Republic of San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":9,"id":"MDQ6VXNlcjI5MTM0MzU=","login":"giacomobartoli","name":"Giacomo Bartoli","url":"https://github.com/giacomobartoli","avatarUrl":"https://avatars.githubusercontent.com/u/2913435?s=80&v=4","followers":16,"publicRepos":28,"location":"San Marino, SMR","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
-  {"rank":10,"id":"MDQ6VXNlcjE5MjE1MjYw","login":"v1rx","name":"v1r","url":"https://github.com/v1rx","avatarUrl":"https://avatars.githubusercontent.com/u/19215260?s=80&v=4","followers":16,"publicRepos":14,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":10,"id":"MDQ6VXNlcjE5MjE1MjYw","login":"v1rx","name":"v1r","url":"https://github.com/v1rx","avatarUrl":"https://avatars.githubusercontent.com/u/19215260?s=80&v=4","followers":16,"publicRepos":14,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":11,"id":"MDQ6VXNlcjQ0MDkxMzk5","login":"simorina","name":"Simone Rinaldi","url":"https://github.com/simorina","avatarUrl":"https://avatars.githubusercontent.com/u/44091399?s=80&v=4","followers":14,"publicRepos":15,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":12,"id":"MDQ6VXNlcjI4MzA1OTQx","login":"NeedleCoin","name":"Needle Coin","url":"https://github.com/NeedleCoin","avatarUrl":"https://avatars.githubusercontent.com/u/28305941?s=80&v=4","followers":14,"publicRepos":1,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":13,"id":"MDQ6VXNlcjYwMDI5OTc3","login":"N1K0232","name":"Nico","url":"https://github.com/N1K0232","avatarUrl":"https://avatars.githubusercontent.com/u/60029977?s=80&v=4","followers":12,"publicRepos":62,"location":"Repubblica di San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -137,8 +137,8 @@
   {"rank":128,"id":"MDQ6VXNlcjMxNzMxOTAw","login":"TaraNico","name":"Nicola Lazzari","url":"https://github.com/TaraNico","avatarUrl":"https://avatars.githubusercontent.com/u/31731900?s=80&v=4","followers":0,"publicRepos":0,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"},
   {"rank":129,"id":"MDQ6VXNlcjEzODg0MDQ5","login":"willysm","name":"William","url":"https://github.com/willysm","avatarUrl":"https://avatars.githubusercontent.com/u/13884049?s=80&v=4","followers":0,"publicRepos":0,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-08"}
 ],
-"contentHash": "c5d9506a00b99c58",
-"updatedAt": "2026-12-14T01:10:59.084Z",
+"contentHash": "9393441037852fbb",
+"updatedAt": "2026-12-14T01:54:34.165Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-14T01:10:59.084Z"
+"generatedAt": "2026-12-14T01:54:34.165Z"
 }

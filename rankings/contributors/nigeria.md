@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/somtochiama"><img src="https://avatars.githubusercontent.com/u/34774756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/somtochiama"><b>Somtochi Onyekwere</b></a><br><sub>&#64;somtochiama · 262 followers</sub></td>
+<td><a href="https://github.com/somtochiama"><img src="https://avatars.githubusercontent.com/u/34774756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/somtochiama"><b>Somtochi Onyekwere</b></a><br><sub>&#64;somtochiama · 261 followers</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">92</td>
 <td align="right">90</td>
@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/RhymezxCode"><img src="https://avatars.githubusercontent.com/u/20394557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RhymezxCode"><b>Babajide Awodire Samuel</b></a><br><sub>&#64;RhymezxCode · 258 followers</sub></td>
+<td><a href="https://github.com/RhymezxCode"><img src="https://avatars.githubusercontent.com/u/20394557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RhymezxCode"><b>Babajide Awodire Samuel</b></a><br><sub>&#64;RhymezxCode · 261 followers</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">147</td>
 <td align="right">11</td>
@@ -809,19 +809,19 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/ezesundayeze"><img src="https://avatars.githubusercontent.com/u/12452884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezesundayeze"><b>Eze Sunday</b></a><br><sub>&#64;ezesundayeze · 149 followers</sub></td>
+<td><a href="https://github.com/Destiny-Ed"><img src="https://avatars.githubusercontent.com/u/58268579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Destiny-Ed"><b>Destiny Ed</b></a><br><sub>&#64;Destiny-Ed · 123 followers</sub></td>
 <td align="right"><b>151</b></td>
-<td align="right">138</td>
-<td align="right">9</td>
+<td align="right">119</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/Destiny-Ed"><img src="https://avatars.githubusercontent.com/u/58268579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Destiny-Ed"><b>Destiny Ed</b></a><br><sub>&#64;Destiny-Ed · 123 followers</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">119</td>
-<td align="right">1</td>
+<td><a href="https://github.com/ezesundayeze"><img src="https://avatars.githubusercontent.com/u/12452884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezesundayeze"><b>Eze Sunday</b></a><br><sub>&#64;ezesundayeze · 149 followers</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">132</td>
+<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1047,7 +1047,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 160 of 1,300 discovered developers (1,140 awaiting measurement).
+- **Measured:** 160 of 1,371 discovered developers (1,211 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 147 in round 1.

@@ -314,21 +314,21 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/alex-w"><img src="https://avatars.githubusercontent.com/u/88731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alex-w"><b>Alexander V. Wolf</b></a><br><sub>&#64;alex-w · 161 followers</sub></td>
+<td align="right"><b>919</b></td>
+<td align="right">689</td>
+<td align="right">23</td>
+<td align="right">128</td>
+<td align="right">22</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/crashmax-dev"><img src="https://avatars.githubusercontent.com/u/15673111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crashmax-dev"><b>Vitalij Ryndin</b></a><br><sub>&#64;crashmax-dev · 278 followers</sub></td>
 <td align="right"><b>880</b></td>
 <td align="right">854</td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/alex-w"><img src="https://avatars.githubusercontent.com/u/88731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alex-w"><b>Alexander V. Wolf</b></a><br><sub>&#64;alex-w · 161 followers</sub></td>
-<td align="right"><b>879</b></td>
-<td align="right">670</td>
-<td align="right">13</td>
-<td align="right">117</td>
-<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/yury"><img src="https://avatars.githubusercontent.com/u/5250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yury"><b>Yury Korolev</b></a><br><sub>&#64;yury · 254 followers</sub></td>
+<td><a href="https://github.com/yury"><img src="https://avatars.githubusercontent.com/u/5250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yury"><b>Yury Korolev</b></a><br><sub>&#64;yury · 253 followers</sub></td>
 <td align="right"><b>708</b></td>
 <td align="right">695</td>
 <td align="right">4</td>
@@ -431,21 +431,21 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Infarh"><img src="https://avatars.githubusercontent.com/u/595602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Infarh"><b>Pavel</b></a><br><sub>&#64;Infarh · 201 followers</sub></td>
-<td align="right"><b>537</b></td>
-<td align="right">487</td>
-<td align="right">26</td>
-<td align="right">6</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/rolloerro"><img src="https://avatars.githubusercontent.com/u/227835230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rolloerro"><b>Medical Science Liaison</b></a><br><sub>&#64;rolloerro · 364 followers</sub></td>
 <td align="right"><b>519</b></td>
 <td align="right">265</td>
 <td align="right">145</td>
 <td align="right">0</td>
 <td align="right">70</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/Infarh"><img src="https://avatars.githubusercontent.com/u/595602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Infarh"><b>Pavel</b></a><br><sub>&#64;Infarh · 201 followers</sub></td>
+<td align="right"><b>510</b></td>
+<td align="right">467</td>
+<td align="right">22</td>
+<td align="right">2</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -1003,7 +1003,7 @@
 | 🥈 | [Валентин Сичкар](https://github.com/sichkar-valentyn) <sub>&#64;sichkar-valentyn</sub> | **760** | #36 |
 | 🥉 | [Максим Иванов](https://github.com/splincode) <sub>&#64;splincode</sub> | **672** | #4 |
 | 4 | [WofWca](https://github.com/WofWca) <sub>&#64;WofWca</sub> | **426** | #11 |
-| 5 | [Alexander V. Wolf](https://github.com/alex-w) <sub>&#64;alex-w</sub> | **117** | #34 |
+| 5 | [Alexander V. Wolf](https://github.com/alex-w) <sub>&#64;alex-w</sub> | **128** | #33 |
 | 6 | [Vlad Shulcz](https://github.com/vshulcz) <sub>&#64;vshulcz</sub> | **114** | #1 |
 | 7 | [K900](https://github.com/K900) <sub>&#64;K900</sub> | **74** | #13 |
 | 8 | [Malik Mukhametzyanov](https://github.com/T8RIN) <sub>&#64;T8RIN</sub> | **72** | #5 |
@@ -1034,7 +1034,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 157 of 1,342 discovered developers (1,185 awaiting measurement).
+- **Measured:** 157 of 1,431 discovered developers (1,274 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 200 in round 1.

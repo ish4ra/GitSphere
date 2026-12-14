@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 870</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 117</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 117</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,325 +402,325 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><img src="https://github.com/imherrera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imherrera/compose-video-player"><b>imherrera/compose-video-player</b></a><br><sub>Video player for Jetpack Compose powered by ExoPlayer.</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">8</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/oscar0pavon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oscar0pavon/prufus"><b>oscar0pavon/prufus</b></a><br><sub>Create bootable USB drives in GNU/Linux</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">3</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/melizeche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melizeche/listaHu"><b>melizeche/listaHu</b></a><br><sub>A crowdsourced platform to blacklist sms spammers and blackmailers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><img src="https://github.com/hvoking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hvoking/geobots.xyz"><b>hvoking/geobots.xyz</b></a><br><sub>Open source Mapbox data visualization tool</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><img src="https://github.com/wcs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wcs/tepid"><b>wcs/tepid</b></a><br><sub>Theme I use in my blog</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">12</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
+<td><img src="https://github.com/oscarjiv91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oscarjiv91/Android-Check-Internet-Connection"><b>oscarjiv91/Android-Check-Internet-Connection</b></a><br><sub>Service that checks periodically if internet connection is available.</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">15</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/imroca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imroca/Bancard"><b>imroca/Bancard</b></a> <sub>archived</sub><br><sub>Abstract simple Bancard API Client for PHP.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">15</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">62</td>
 <td><img src="https://github.com/juancarlosmiranda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juancarlosmiranda/azure_kinect_notes"><b>juancarlosmiranda/azure&#95;kinect&#95;notes</b></a><br><sub>Give me a star please. This document contains instructions/notes on how to install the Azure Kinect camera. Here I coll…</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">5</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">63</td>
 <td><img src="https://github.com/jvcjunior.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvcjunior/login-react-redux"><b>jvcjunior/login-react-redux</b></a><br><sub>Login page with React + Redux + Firebase</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">64</td>
 <td><img src="https://github.com/garyservin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garyservin/serial-example"><b>garyservin/serial-example</b></a><br><sub>Simple use of http://wjwwood.io/serial/ library with ROS</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">24</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">65</td>
 <td><img src="https://github.com/replay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/replay/ngx_http_php_session"><b>replay/ngx&#95;http&#95;php&#95;session</b></a><br><sub>nginx module to parse php sessions</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">5</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">66</td>
 <td><img src="https://github.com/netsvetaev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netsvetaev/Old-Launchpad"><b>netsvetaev/Old-Launchpad</b></a><br><sub>Good Old Launchpad for MacOS 26 Tahoe</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">3</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">67</td>
 <td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/rust-v8worker2"><b>matiasinsaurralde/rust-v8worker2</b></a><br><sub>Minimal Rust binding to V8 (based on ry/libv8worker2)</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">68</td>
 <td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/cgo-channels"><b>matiasinsaurralde/cgo-channels</b></a><br><sub>A quick program to explore the idea of sending data to a Go channel from C.</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">6</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">69</td>
 <td><img src="https://github.com/replay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/replay/ngx_http_lower_upper_case"><b>replay/ngx&#95;http&#95;lower&#95;upper&#95;case</b></a><br><sub>simple module to uppercase/lowercase strings in the nginx config</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">13</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">70</td>
 <td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/wikipedia"><b>matiasinsaurralde/wikipedia</b></a><br><sub>Tool for extracting plain text from wikipedia data</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">4</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">71</td>
 <td><img src="https://github.com/prolic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prolic/HumusAmqpModule"><b>prolic/HumusAmqpModule</b></a><br><sub>AMQP module for Zend Framework 2 to integrate RabbitMQ</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">13</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">72</td>
 <td><img src="https://github.com/skyvanguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyvanguard/Kryon"><b>skyvanguard/Kryon</b></a><br><sub>Autonomous offensive-security agent: recon, authorized pentest, vuln hunting, DFIR &amp; multi-framework compliance from a…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Sligili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sligili/HDLethalCompany"><b>Sligili/HDLethalCompany</b></a><br><sub>Additional graphics settings for Lethal Company, such as resolution, anti-aliasing. fog quality etc.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">9</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">74</td>
 <td><img src="https://github.com/The-DiosBot-MD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/The-DiosBot-MD/The-MikuBot-MDV5"><b>The-DiosBot-MD/The-MikuBot-MDV5</b></a><br><sub>Hola un placer tenerte aqui en mi repositorio si te gusta puedes darme una estrellita para apoyar mi trabajo</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">33</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Karlheinzniebuhr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karlheinzniebuhr/ghpages-fileserver"><b>Karlheinzniebuhr/ghpages-fileserver</b></a> <sub>archived</sub><br><sub>A simple file-server which runs on top of Github pages</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">15</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">76</td>
 <td><img src="https://github.com/juanhuttemann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanhuttemann/go-server-monitor-api"><b>juanhuttemann/go-server-monitor-api</b></a><br><sub>Gathers and Publish information about the Hardware, OS, Network and Processes of the current running machine through a…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><img src="https://github.com/mathiasgrimm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathiasgrimm/arraypath"><b>mathiasgrimm/arraypath</b></a> <sub>archived</sub><br><sub>Easy array access</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/eeeds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eeeds/employees-attrition-mlops"><b>eeeds/employees-attrition-mlops</b></a><br><sub>Final Project of the MLOps Zoomcamp hosted by DataTalksClub.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">5</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/mauri-medina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauri-medina/pricemory"><b>mauri-medina/pricemory</b></a><br><sub>Tracking and display of price history of products from Paraguay</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/replay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/replay/ngx_http_secure_download"><b>replay/ngx&#95;http&#95;secure&#95;download</b></a><br><sub>module to verify expiring links</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">18</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/scraper-supermercados"><b>matiasinsaurralde/scraper-supermercados</b></a><br><sub>Pequeño programa para realizar scraping de precios de supermercados de Paraguay.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">7</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/olrtg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olrtg/nvim-rename-state"><b>olrtg/nvim-rename-state</b></a><br><sub>Rename the getter and the setter of a state hook in react/solidjs at the same time.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/go-web-shell"><b>matiasinsaurralde/go-web-shell</b></a><br><sub>Simple web shell (+web server). Got it running on a rooted Android (checkout Makefile for ARM settings).</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">10</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/prolic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prolic/PhpDisruptor"><b>prolic/PhpDisruptor</b></a> <sub>archived</sub><br><sub>High Performance Inter-Thread Messaging Library</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/tchx84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tchx84/linka"><b>tchx84/linka</b></a><br><sub>An open source service to record air quality data from community sensors</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/scanterog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scanterog/munin-plugin-docker"><b>scanterog/munin-plugin-docker</b></a><br><sub>Munin plugin for monitoring docker container memory and CPU usage</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">8</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
+<td><img src="https://github.com/luissalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luissalgueiro/rs-esrgan"><b>luissalgueiro/rs-esrgan</b></a></td>
+<td align="right"><b>22</b></td>
+<td align="right">6</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/prolic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prolic/HumusPHPUnitModule"><b>prolic/HumusPHPUnitModule</b></a> <sub>archived</sub><br><sub>module for Zend Framework 2 for unit testing, it is able to test all your zf2 modules and libraries at once</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Elias-Gill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elias-Gill/Walldo"><b>Elias-Gill/Walldo</b></a><br><sub>Walldo, a simple wallpaper changer written in Go</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/language"><b>matiasinsaurralde/language</b></a><br><sub>Experiments with letter frequencies, n-grams and language detection.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">3</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/blasferna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blasferna/django-calculation"><b>blasferna/django-calculation</b></a><br><sub>Make simple calculations in your django forms.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/melizeche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melizeche/comentaBOT"><b>melizeche/comentaBOT</b></a><br><sub>Twitter bot made using Markov Chains and powered through nonsensical garbage from the comments section of a local newsp…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><img src="https://github.com/nemesiscodex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nemesiscodex/hello-rocket"><b>nemesiscodex/hello-rocket</b></a><br><sub>Source code for the video &quot;Rust web development &#124; Boilerplate free with Rocket&quot;</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><img src="https://github.com/zot24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zot24/openclaw-docker"><b>zot24/openclaw-docker</b></a> <sub>archived</sub><br><sub>Docker image for OpenClaw (HAGI) - built for Umbrel</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">5</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">95</td>
 <td><img src="https://github.com/cabupy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cabupy/node-cotizaciones"><b>cabupy/node-cotizaciones</b></a><br><sub>Es una API REST desarrollada en NODE.JS para obtener cotizaciones de casas de cambio. En paraguay.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
 <td><img src="https://github.com/miguelmchavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelmchavez/laravel-bancard"><b>miguelmchavez/laravel-bancard</b></a><br><sub>Laravel Package that interacts with Bancard API vPOS 2.0</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">12</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><img src="https://github.com/diegostaPy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegostaPy/cursoIA"><b>diegostaPy/cursoIA</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/janparkio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janparkio/love2d-docs"><b>janparkio/love2d-docs</b></a><br><sub>An easy to follow tutorial for the LÖVE 2D game framework.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/prolic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prolic/awesomeness"><b>prolic/awesomeness</b></a><br><sub>Experimental new EventStore Implementation.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/abdelp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdelp/weather-app"><b>abdelp/weather-app</b></a><br><sub>Weather App written in JavaScript to search for the forecast of cities using the API of openweather.org</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/tchx84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tchx84/issuefy"><b>tchx84/issuefy</b></a><br><sub>Redmine plugin for creating issues from a spreadsheet file, and save a lot of time.</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">6</td>
-<td>Ruby</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/nelruk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nelruk/100-dias-de-codigo"><b>nelruk/100-dias-de-codigo</b></a><br><sub>Para realizar un desafío de 100 días de programación, esto te ayudará a mantener la ruta. Esta es una traducción del re…</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">6</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Walker088.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Walker088/tradePy"><b>Walker088/tradePy</b></a><br><sub>Project for auto trading in Taiwan Stock Price Index Futures</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">4</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/WilliBobadilla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WilliBobadilla/wakeApp2.0"><b>WilliBobadilla/wakeApp2.0</b></a><br><sub>App to alert when you are near of your stop(for example when you are sleeping in the bus)</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">3</td>
-<td>Dart</td>
 </tr>
 </tbody>
 </table>
@@ -736,28 +736,28 @@
 | PHP | 13 | ██████▌ | 943 | #10 <a href="https://github.com/prolic/fpp">prolic/fpp</a> |
 | JavaScript | 11 | █████▌ | 21k | #1 <a href="https://github.com/PavelDoGreat/WebGL-Fluid-Simulation">PavelDoGreat/WebGL-Fluid-Simulation</a> |
 | Go | 10 | █████ | 1.3k | #6 <a href="https://github.com/pwh-pwh/aiwechat-vercel">pwh-pwh/aiwechat-vercel</a> |
+| C | 6 | ███ | 356 | #20 <a href="https://github.com/replay/ngx_http_consistent_hash">replay/ngx&#95;http&#95;consistent&#95;hash</a> |
 | TypeScript | 5 | ██▌ | 1.1k | #8 <a href="https://github.com/olrtg/emmet-language-server">olrtg/emmet-language-server</a> |
-| C | 5 | ██▌ | 311 | #20 <a href="https://github.com/replay/ngx_http_consistent_hash">replay/ngx&#95;http&#95;consistent&#95;hash</a> |
 | Rust | 4 | ██ | 283 | #15 <a href="https://github.com/nemesiscodex/actix-todo">nemesiscodex/actix-todo</a> |
 | Shell | 4 | ██ | 249 | #23 <a href="https://github.com/NodesBlocks/Haqq-Network">NodesBlocks/Haqq-Network</a> |
 | HTML | 4 | ██ | 242 | #25 <a href="https://github.com/betofleitass/django_point_of_sale">betofleitass/django&#95;point&#95;of&#95;sale</a> |
 | C++ | 3 | █▌ | 569 | #7 <a href="https://github.com/matiasinsaurralde/go-dotnet">matiasinsaurralde/go-dotnet</a> |
+| Java | 3 | █▌ | 442 | #12 <a href="https://github.com/PavelDoGreat/Unity-Android-Live-Wallpaper">PavelDoGreat/Unity-Android-Live-Wallpap…</a> |
+| Kotlin | 3 | █▌ | 208 | #31 <a href="https://github.com/pwh-pwh/fuck_shake">pwh-pwh/fuck&#95;shake</a> |
 | Lua | 3 | █▌ | 154 | #28 <a href="https://github.com/olrtg/nvim-emmet">olrtg/nvim-emmet</a> |
-| Ruby | 3 | █▌ | 70 | #67 <a href="https://github.com/matiasinsaurralde/wikipedia">matiasinsaurralde/wikipedia</a> |
-| Java | 2 | █ | 400 | #12 <a href="https://github.com/PavelDoGreat/Unity-Android-Live-Wallpaper">PavelDoGreat/Unity-Android-Live-Wallpap…</a> |
-| Dart | 2 | █ | 299 | #11 <a href="https://github.com/vito-go/mywords">vito-go/mywords</a> |
 | Swift | 2 | █ | 160 | #22 <a href="https://github.com/AppsBoulevard/ABVideoRangeSlider">AppsBoulevard/ABVideoRangeSlider</a> |
-| Kotlin | 2 | █ | 157 | #31 <a href="https://github.com/pwh-pwh/fuck_shake">pwh-pwh/fuck&#95;shake</a> |
-| No language detected | 2 | █ | 93 | #39 <a href="https://github.com/NodesBlocks/NodesBlocks">NodesBlocks/NodesBlocks</a> |
+| Ruby | 2 | █ | 53 | #70 <a href="https://github.com/matiasinsaurralde/wikipedia">matiasinsaurralde/wikipedia</a> |
 | Roff | 1 | ▌ | 1.3k | #4 <a href="https://github.com/matiasinsaurralde/facebook-tunnel">matiasinsaurralde/facebook-tunnel</a> |
 | HLSL | 1 | ▌ | 1.1k | #5 <a href="https://github.com/PavelDoGreat/Super-Blur">PavelDoGreat/Super-Blur</a> |
+| Dart | 1 | ▌ | 283 | #11 <a href="https://github.com/vito-go/mywords">vito-go/mywords</a> |
 | CoffeeScript | 1 | ▌ | 84 | #33 <a href="https://github.com/softwarerero/meteor-accounts-t9n">softwarerero/meteor-accounts-t9n</a> |
 | Zig | 1 | ▌ | 84 | #34 <a href="https://github.com/PavelDoGreat/Fluid-Simulation">PavelDoGreat/Fluid-Simulation</a> |
+| No language detected | 1 | ▌ | 77 | #39 <a href="https://github.com/NodesBlocks/NodesBlocks">NodesBlocks/NodesBlocks</a> |
 | HCL | 1 | ▌ | 62 | #49 <a href="https://github.com/NodesBlocks/testnet-examples">NodesBlocks/testnet-examples</a> |
-| CSS | 1 | ▌ | 44 | #57 <a href="https://github.com/wcs/tepid">wcs/tepid</a> |
-| C# | 1 | ▌ | 28 | #70 <a href="https://github.com/Sligili/HDLethalCompany">Sligili/HDLethalCompany</a> |
-| Perl | 1 | ▌ | 22 | #83 <a href="https://github.com/scanterog/munin-plugin-docker">scanterog/munin-plugin-docker</a> |
-| Jupyter Notebook | 1 | ▌ | 18 | #93 <a href="https://github.com/diegostaPy/cursoIA">diegostaPy/cursoIA</a> |
+| CSS | 1 | ▌ | 44 | #59 <a href="https://github.com/wcs/tepid">wcs/tepid</a> |
+| C# | 1 | ▌ | 28 | #73 <a href="https://github.com/Sligili/HDLethalCompany">Sligili/HDLethalCompany</a> |
+| Perl | 1 | ▌ | 22 | #86 <a href="https://github.com/scanterog/munin-plugin-docker">scanterog/munin-plugin-docker</a> |
+| Jupyter Notebook | 1 | ▌ | 18 | #97 <a href="https://github.com/diegostaPy/cursoIA">diegostaPy/cursoIA</a> |
 
 </details>
 
@@ -766,8 +766,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 16 stars; 150 attributed candidates are tracked.
-- 134 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 18 stars; 150 attributed candidates are tracked.
+- 129 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

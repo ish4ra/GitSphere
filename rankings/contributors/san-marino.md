@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
 
 </div>
 
@@ -179,6 +179,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/v1rx"><img src="https://avatars.githubusercontent.com/u/19215260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v1rx"><b>v1r</b></a><br><sub>&#64;v1rx · 16 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">20</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/robertgasperoni"><img src="https://avatars.githubusercontent.com/u/38502586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertgasperoni"><b>Robert Gasperoni</b></a><br><sub>&#64;robertgasperoni · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">20</td>
@@ -187,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/gioele-santi"><img src="https://avatars.githubusercontent.com/u/23379041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gioele-santi"><b>gioele-santi</b></a><br><sub>&#64;gioele-santi · 2 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">22</td>
@@ -196,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/brunodotgg"><img src="https://avatars.githubusercontent.com/u/35509391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunodotgg"><b>Bruno</b></a><br><sub>&#64;brunodotgg · 1 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">17</td>
@@ -205,7 +214,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/AlessandroBenti"><img src="https://avatars.githubusercontent.com/u/6095166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlessandroBenti"><b>Alessandro</b></a><br><sub>&#64;AlessandroBenti · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">17</td>
@@ -214,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/CastFX"><img src="https://avatars.githubusercontent.com/u/13741570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CastFX"><b>Chris</b></a><br><sub>&#64;CastFX · 4 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">11</td>
@@ -223,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/giacomobartoli"><img src="https://avatars.githubusercontent.com/u/2913435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giacomobartoli"><b>Giacomo Bartoli</b></a><br><sub>&#64;giacomobartoli · 16 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/GBerardi"><img src="https://avatars.githubusercontent.com/u/24650716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GBerardi"><b>Gianluca</b></a><br><sub>&#64;GBerardi · 3 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
@@ -241,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/salugea"><img src="https://avatars.githubusercontent.com/u/239292711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salugea"><b>Salugea</b></a><br><sub>&#64;salugea · 1 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -250,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/ellenico77"><img src="https://avatars.githubusercontent.com/u/1744861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ellenico77"><b>Lorenzo Nicoletti</b></a><br><sub>&#64;ellenico77 · 18 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
@@ -259,7 +268,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/eliapasqualini"><img src="https://avatars.githubusercontent.com/u/14938275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliapasqualini"><b>Elia Pasqualini</b></a><br><sub>&#64;eliapasqualini · 1 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
@@ -268,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/N1K0232"><img src="https://avatars.githubusercontent.com/u/60029977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1K0232"><b>Nico</b></a><br><sub>&#64;N1K0232 · 12 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
@@ -277,7 +286,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/mirkoleardini"><img src="https://avatars.githubusercontent.com/u/42940511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirkoleardini"><b>Mirko Leardini</b></a><br><sub>&#64;mirkoleardini · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
@@ -286,7 +295,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/sarpatil"><img src="https://avatars.githubusercontent.com/u/296710475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarpatil"><b>sarpatil</b></a><br><sub>&#64;sarpatil · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/bio71"><img src="https://avatars.githubusercontent.com/u/57481438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bio71"><b>Marco Biordi</b></a><br><sub>&#64;bio71 · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -304,7 +313,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/GioeEng"><img src="https://avatars.githubusercontent.com/u/87013463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GioeEng"><b>GioeEng</b></a><br><sub>&#64;GioeEng · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -313,19 +322,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Goddari"><img src="https://avatars.githubusercontent.com/u/135111290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goddari"><b>Carlo Martone</b></a><br><sub>&#64;Goddari · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/v1rx"><img src="https://avatars.githubusercontent.com/u/19215260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v1rx"><b>v1r</b></a><br><sub>&#64;v1rx · 16 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -561,11 +561,11 @@
 | 🥉 | [Rebo](https://github.com/alessandrorebosio) <sub>&#64;alessandrorebosio</sub> | **18** | #3 |
 | 4 | [Elena Sarti](https://github.com/elena-sarti) <sub>&#64;elena-sarti</sub> | **11** | #8 |
 | 5 | [Luca](https://github.com/lucabio) <sub>&#64;lucabio</sub> | **4** | #13 |
-| 6 | [Mirko Leardini](https://github.com/mirkoleardini) <sub>&#64;mirkoleardini</sub> | **4** | #29 |
-| 7 | [GioeEng](https://github.com/GioeEng) <sub>&#64;GioeEng</sub> | **3** | #32 |
-| 8 | [Giuliano Cardinali](https://github.com/gcardi) <sub>&#64;gcardi</sub> | **2** | #4 |
-| 9 | [Salugea](https://github.com/salugea) <sub>&#64;salugea</sub> | **2** | #25 |
-| 10 | [Andrea Cecchini](https://github.com/agavss) <sub>&#64;agavss</sub> | **2** | #40 |
+| 6 | [v1r](https://github.com/v1rx) <sub>&#64;v1rx</sub> | **4** | #18 |
+| 7 | [Mirko Leardini](https://github.com/mirkoleardini) <sub>&#64;mirkoleardini</sub> | **4** | #30 |
+| 8 | [GioeEng](https://github.com/GioeEng) <sub>&#64;GioeEng</sub> | **3** | #33 |
+| 9 | [Giuliano Cardinali](https://github.com/gcardi) <sub>&#64;gcardi</sub> | **2** | #4 |
+| 10 | [Salugea](https://github.com/salugea) <sub>&#64;salugea</sub> | **2** | #26 |
 
 </details>
 
@@ -576,7 +576,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **37** | #11 |
 | 🥈 | [Mattia Mularoni](https://github.com/Matt2309) <sub>&#64;Matt2309</sub> | **2** | #7 |
-| 🥉 | [Chris](https://github.com/CastFX) <sub>&#64;CastFX</sub> | **2** | #22 |
+| 🥉 | [Chris](https://github.com/CastFX) <sub>&#64;CastFX</sub> | **2** | #23 |
 | 4 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **1** | #2 |
 
 </details>
@@ -588,7 +588,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **319** | #2 |
 | 🥈 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **5** | #11 |
-| 🥉 | [Marco Biordi](https://github.com/bio71) <sub>&#64;bio71</sub> | **4** | #31 |
+| 🥉 | [Marco Biordi](https://github.com/bio71) <sub>&#64;bio71</sub> | **4** | #32 |
 | 4 | [Simone Gennari](https://github.com/gennaris) <sub>&#64;gennaris</sub> | **2** | #36 |
 | 5 | [Simone](https://github.com/simonefalcini) <sub>&#64;simonefalcini</sub> | **2** | #42 |
 | 6 | [Max Monterumisi](https://github.com/maxmonterumisi) <sub>&#64;maxmonterumisi</sub> | **2** | #44 |

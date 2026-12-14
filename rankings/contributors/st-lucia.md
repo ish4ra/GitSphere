@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/MrFixITslu"><img src="https://avatars.githubusercontent.com/u/64741013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrFixITslu"><b>Vision79</b></a><br><sub>&#64;MrFixITslu · 2 followers</sub></td>
-<td align="right"><b>3,480</b></td>
-<td align="right">2,850</td>
-<td align="right">562</td>
+<td align="right"><b>3,121</b></td>
+<td align="right">2,519</td>
+<td align="right">537</td>
 <td align="right">9</td>
-<td align="right">47</td>
+<td align="right">45</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/KingNeyme"><img src="https://avatars.githubusercontent.com/u/127268675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingNeyme"><b>Nehemiah Monrose</b></a><br><sub>&#64;KingNeyme · 0 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">32</td>
+<td align="right"><b>42</b></td>
+<td align="right">35</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -628,7 +628,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **562** | #1 |
+| 🥇 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **537** | #1 |
 | 🥈 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **166** | #7 |
 | 🥉 | [fontius](https://github.com/fontius) <sub>&#64;fontius</sub> | **62** | #11 |
 | 4 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **37** | #10 |
@@ -659,7 +659,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **111** | #7 |
-| 🥈 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **47** | #1 |
+| 🥈 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **45** | #1 |
 | 🥉 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **26** | #10 |
 | 4 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **8** | #16 |
 | 5 | [H](https://github.com/n0dal) <sub>&#64;n0dal</sub> | **2** | #8 |

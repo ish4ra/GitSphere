@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/houssenedao"><img src="https://avatars.githubusercontent.com/u/16049399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/houssenedao"><b>Houssene Dao</b></a><br><sub>&#64;houssenedao</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">68</td>
 <td><sub>Côte d&#39;ivoire, Abidjan</sub></td>
 </tr>
@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/AngeTia"><img src="https://avatars.githubusercontent.com/u/35264040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngeTia"><b>M. Gompou Tia Ange</b></a><br><sub>&#64;AngeTia</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">130</td>
-<td><sub>Ivory Coast, Abidjan</sub></td>
-</tr>
-<tr>
-<td align="right">8</td>
 <td><a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papac"><b>Franck DAKIA</b></a><br><sub>&#64;papac</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">103</td>
 <td><sub>Abidjan, CI</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/AngeTia"><img src="https://avatars.githubusercontent.com/u/35264040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngeTia"><b>M. Gompou Tia Ange</b></a><br><sub>&#64;AngeTia</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">130</td>
+<td><sub>Ivory Coast, Abidjan</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>

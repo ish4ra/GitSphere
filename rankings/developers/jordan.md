@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/muayyad-alsadi"><img src="https://avatars.githubusercontent.com/u/1312683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muayyad-alsadi"><b>Muayyad Alsadi</b></a><br><sub>&#64;muayyad-alsadi</sub></td>
-<td align="right"><b>269</b></td>
-<td align="right">98</td>
+<td align="right"><b>268</b></td>
+<td align="right">99</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
@@ -633,30 +633,30 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/azawawi"><img src="https://avatars.githubusercontent.com/u/82854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azawawi"><b>Ahmad M. Zawawi</b></a><br><sub>&#64;azawawi</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">46</td>
-<td><sub>Amman, Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/TRoboto"><img src="https://avatars.githubusercontent.com/u/11293921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TRoboto"><b>Mohammad Al-Fetyani</b></a><br><sub>&#64;TRoboto</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">14</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/MohammadMakhoul"><img src="https://avatars.githubusercontent.com/u/236531689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammadMakhoul"><b>Mohammad Makhoul</b></a><br><sub>&#64;MohammadMakhoul</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">9</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/LinuxDevil"><img src="https://avatars.githubusercontent.com/u/25366285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LinuxDevil"><b>Ali Mohammad</b></a><br><sub>&#64;LinuxDevil</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">52</td>
+<td><sub>Amman, Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/azawawi"><img src="https://avatars.githubusercontent.com/u/82854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azawawi"><b>Ahmad M. Zawawi</b></a><br><sub>&#64;azawawi</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">46</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>

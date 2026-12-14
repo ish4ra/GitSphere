@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../new-caledonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/new-caledonia.md">👥<br><sub>Developers</sub><br><sub>🟡 247</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 83</sub> |
+| <a href="../new-caledonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/new-caledonia.md">👥<br><sub>Developers</sub><br><sub>🟡 320</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 83</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>83</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>83</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
 
 </div>
 
@@ -143,15 +143,6 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/TooFuW"><img src="https://avatars.githubusercontent.com/u/137835885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TooFuW"><b>Eyrian Muet</b></a><br><sub>&#64;TooFuW · 7 followers</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">171</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/CvSi-DeV"><img src="https://avatars.githubusercontent.com/u/128376111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CvSi-DeV"><b>CvSi-DeV</b></a><br><sub>&#64;CvSi-DeV · 1 followers</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">154</td>
@@ -160,10 +151,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/trara538"><img src="https://avatars.githubusercontent.com/u/60901974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trara538"><b>Rara Soro</b></a><br><sub>&#64;trara538 · 1 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">143</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/TooFuW"><img src="https://avatars.githubusercontent.com/u/137835885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TooFuW"><b>Eyrian Muet</b></a><br><sub>&#64;TooFuW · 7 followers</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">144</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -832,10 +832,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 159 of 247 discovered developers (88 awaiting measurement).
+- **Measured:** 159 of 320 discovered developers (161 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 21 of 65 in round 1.
+- **Location discovery:** term 23 of 65 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

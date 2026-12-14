@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/oscardvs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oscardvs/zoteus"><b>oscardvs/zoteus</b></a><br><sub>Zotero MCP server: search, citations, add by DOI, safe writes, semantic search and PDF page images for Claude, ChatGPT…</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
@@ -598,129 +598,129 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/oscardvs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oscardvs/robot-learning-book"><b>oscardvs/robot-learning-book</b></a><br><sub>Unofficial textbook compiled from ETH Zurich 263-5911-00L, Robot Learning: From Fundamentals to Foundation Models (Spri…</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td>MDX</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/AEXs"><b>aeternity/AEXs</b></a><br><sub>Aeternity expansions repository — application layer standards</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">24</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/teamniteo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teamniteo/heroku-buildpack-shell"><b>teamniteo/heroku-buildpack-shell</b></a> <sub>archived</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">12</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/sports-oracle"><b>byteball/sports-oracle</b></a><br><sub>An oracle that posts results of sports events into Byteball database</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/aescan"><b>aeternity/aescan</b></a><br><sub>Block Explorer and Analytics Platform</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/IDNI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDNI/parser"><b>IDNI/parser</b></a><br><sub>IDNI&#39;s parser library</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/teamniteo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teamniteo/spiderblocker"><b>teamniteo/spiderblocker</b></a><br><sub>WordPress plugin Spider Blocker for blocking bots.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/dex-ui"><b>aeternity/dex-ui</b></a><br><sub>Superhero DEX - the official UI for the first automated market maker (AMM) on æternity.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/aesophia_cli"><b>aeternity/aesophia&#95;cli</b></a><br><sub>Aeternity Sophia CLI</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Erlang</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/IDNI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IDNI/tau-testnet"><b>IDNI/tau-testnet</b></a><br><sub>This project is the codebase for the Tau Testnet Alpha Blockchain</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">35</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/teamniteo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teamniteo/export-issues-action"><b>teamniteo/export-issues-action</b></a> <sub>archived</sub><br><sub>Exports all issues as markdown documents.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/anondotli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anondotli/anon.li"><b>anondotli/anon.li</b></a><br><sub>Privacy toolkit: anonymous email forwarding, zero-knowledge E2EE file sharing, and encrypted forms.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/aa-hooks"><b>byteball/aa-hooks</b></a><br><sub>Library for working with autonomous agent events</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/danheron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danheron/Heron.BlazorQRScanner"><b>danheron/Heron.BlazorQRScanner</b></a><br><sub>Simple QR code scanner for Blazor</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/teamniteo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teamniteo/Makefile"><b>teamniteo/Makefile</b></a> <sub>archived</sub><br><sub>We use Makefiles for all our projects to have a memorable way to install and run them, while allowing discovering of ad…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">15</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/btc-exchange"><b>byteball/btc-exchange</b></a><br><sub>Exchange between Bytes and BTC in chatbot interface</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/swarmfund.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swarmfund/swarm-compliant-contract"><b>swarmfund/swarm-compliant-contract</b></a><br><sub>This is the whole Ethereum contract infrastructure used for deploying regulatory compliant tokens though Swarm&#39;s Infras…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/gufertum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gufertum/docker-regexr"><b>gufertum/docker-regexr</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td>Makefile</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/XOXNO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XOXNO/rs-lending"><b>XOXNO/rs-lending</b></a><br><sub>Lending &amp; Borrowing protocol for &#64;MultiversX</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">3</td>
-<td>Rust</td>
 </tr>
 </tbody>
 </table>
@@ -738,7 +738,7 @@
 | Vue | 7 | ██▊ | 159 | #29 <a href="https://github.com/aeternity/aepp-base">aeternity/aepp-base</a> |
 | Shell | 6 | ██▍ | 378 | #6 <a href="https://github.com/TOLDOTECHNIK/buildroot-webkit">TOLDOTECHNIK/buildroot-webkit</a> |
 | Go | 6 | ██▍ | 156 | #27 <a href="https://github.com/ParetoSecurity/agent">ParetoSecurity/agent</a> |
-| TypeScript | 5 | ██ | 497 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
+| TypeScript | 5 | ██ | 498 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
 | C++ | 5 | ██ | 271 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
 | No language detected | 4 | █▋ | 122 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |
 | Swift | 3 | █▎ | 566 | #3 <a href="https://github.com/ParetoSecurity/pareto-mac">ParetoSecurity/pareto-mac</a> |
@@ -753,9 +753,9 @@
 | TeX | 1 | ▍ | 27 | #42 <a href="https://github.com/aeternity/whitepaper">aeternity/whitepaper</a> |
 | Go Template | 1 | ▍ | 12 | #76 <a href="https://github.com/niklasfrick/zeroclaw-helm">niklasfrick/zeroclaw-helm</a> |
 | HTML | 1 | ▍ | 11 | #80 <a href="https://github.com/danheron/Heron.MudTotalCalendar">danheron/Heron.MudTotalCalendar</a> |
-| PHP | 1 | ▍ | 10 | #88 <a href="https://github.com/teamniteo/spiderblocker">teamniteo/spiderblocker</a> |
-| Rust | 1 | ▍ | 8 | #100 <a href="https://github.com/XOXNO/rs-lending">XOXNO/rs-lending</a> |
-| Solidity | 1 | ▍ | 8 | #98 <a href="https://github.com/swarmfund/swarm-compliant-contract">swarmfund/swarm-compliant-contract</a> |
+| MDX | 1 | ▍ | 11 | #83 <a href="https://github.com/oscardvs/robot-learning-book">oscardvs/robot-learning-book</a> |
+| PHP | 1 | ▍ | 10 | #89 <a href="https://github.com/teamniteo/spiderblocker">teamniteo/spiderblocker</a> |
+| Solidity | 1 | ▍ | 8 | #99 <a href="https://github.com/swarmfund/swarm-compliant-contract">swarmfund/swarm-compliant-contract</a> |
 
 </details>
 
@@ -765,7 +765,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 8 stars; 150 attributed candidates are tracked.
-- 138 multi-repository owners are queued for expansion.
+- 137 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

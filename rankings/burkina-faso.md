@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 59</sub> | <a href="./developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 713</sub></a> | <a href="./contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 65</sub> | <a href="./developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 713</sub></a> | <a href="./contributors/burkina-faso.md">🔥<br><sub>Contributors</sub><br><sub>🟡 162</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Lua &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>65</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Lua &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BF.json">JSON</a>
 
 </div>
 
@@ -80,356 +80,398 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/ouedyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouedyan/flutter-mobile-app-template"><b>ouedyan/flutter-mobile-app-template</b></a><br><sub>A production-ready Flutter template with Hooks Riverpod, Go Router, custom React Query-inspired hooks system, and advan…</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">22</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Allen"><b>Yonaba/Allen</b></a><br><sub>An utility library to manipulate strings in Lua</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">11</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/love2d-assets-loader"><b>Yonaba/love2d-assets-loader</b></a><br><sub>Assets Loader for Löve2D Framework</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">7</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/strictness"><b>Yonaba/strictness</b></a><br><sub>Tracks accesses and assignments of undefined variables in Lua</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">6</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/komet"><b>jomvick/komet</b></a><br><sub>Komet — native control plane for coding agents. One Rust binary drives Claude Code, Codex, Cursor, Copilot, Cline, Grok…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Binary-Heaps"><b>Yonaba/Binary-Heaps</b></a><br><sub>Implementation of binary heaps data structure in pure Lua</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">10</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/FloodFill"><b>Yonaba/FloodFill</b></a><br><sub>Various floodfill algorithms implementation</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">3</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Steering-Behaviors"><b>Yonaba/Steering-Behaviors</b></a><br><sub>Steering behaviors algorithms for autonomously moving agents and flocks implemented in Lua</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">8</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/broad-phase-algorithms"><b>Yonaba/broad-phase-algorithms</b></a><br><sub>Lua Implementation of space-partitioning techniques for broad-phase collision detection</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/guard.lua"><b>Yonaba/guard.lua</b></a><br><sub>Minimalistic library providing Elixir-style guards for Lua</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/tuple.lua"><b>Yonaba/tuple.lua</b></a><br><sub>Minimal implementation of ordered n-tuples class in Lua</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Jumper-Benchmark"><b>Yonaba/Jumper-Benchmark</b></a><br><sub>Benchmark tests for the pathfinding library Jumper featuring 2012 GPPC map set</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/dijkstra-map"><b>Yonaba/dijkstra-map</b></a><br><sub>Demo illustrating the use of dijkstra map for turn-based pathfinding for multi agents on weighted grids</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Jumper-Examples"><b>Yonaba/Jumper-Examples</b></a><br><sub>Demos and examples of use for the pathfinding library Jumper with various Lua frameworks and game engines</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Raytracer"><b>Yonaba/Raytracer</b></a><br><sub>A basic raytracer written in Lua</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
+<td><img src="https://github.com/ouedyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouedyan/nextjs-template"><b>ouedyan/nextjs-template</b></a><br><sub>Enterprise-ready Next.js 14 template with App Router, React Server Components, TypeScript, and comprehensive tooling fo…</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/pascal-exercises"><b>Yonaba/pascal-exercises</b></a><br><sub>Collection of maths problems implemented in pascal programming language for learning purposes</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">26</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/character-physics-demo"><b>Yonaba/character-physics-demo</b></a><br><sub>A technical demo (made with Löve2D) implementing physics-based movement and jump with various time integration methods</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">27</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Java-samples"><b>Yonaba/Java-samples</b></a><br><sub>Collection of Java snippets implemented for learning purposes</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/yonaba.github.com"><b>Yonaba/yonaba.github.com</b></a><br><sub>Personal DevBlog Pages</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">29</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/uplink-psp"><b>Yonaba/uplink-psp</b></a><br><sub>A small clone of Uplink Hacker Elite written in Lua for PSP</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">30</td>
 <td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/compa"><b>jomvick/compa</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/luigi-world"><b>Yonaba/luigi-world</b></a><br><sub>An old and minimalist platformer game with Luigi written in Lua for PSP</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Starz-Puzzle"><b>Yonaba/Starz-Puzzle</b></a><br><sub>A small Lua puzzle game written for the sake of LÖVE</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/PiL3"><b>Yonaba/PiL3</b></a><br><sub>Going through the exercices of the book Programming in Lua, Third Ed.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">34</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/30logclasscommons"><b>Yonaba/30logclasscommons</b></a><br><sub>Plugin for compatibility between 30log and Class-commons</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">35</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/smallpt-lua"><b>Yonaba/smallpt-lua</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">36</td>
+<td><img src="https://github.com/ouedyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouedyan/turkish-banks-detection-formatting-utils"><b>ouedyan/turkish-banks-detection-formatting-utils</b></a><br><sub>Project demonstrating credit card related detection and formatting algorithms.</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/SOR"><b>Yonaba/SOR</b></a><br><sub>Library for solving linear equation system using Successive Over Relaxation method</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">38</td>
 <td><img src="https://github.com/prototypeX-sys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prototypeX-sys/Cyberia-Project"><b>prototypeX-sys/Cyberia-Project</b></a><br><sub>prototypeX-sys/Cyberia-Project</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">39</td>
+<td><img src="https://github.com/ouedyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouedyan/go-mod-helper"><b>ouedyan/go-mod-helper</b></a><br><sub>Go Mod Helper Intellij plugin repo</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/65257576.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/65257576/Site-web-Nexus-Maths"><b>65257576/Site-web-Nexus-Maths</b></a><br><sub>Il s&#39;agit ici du code source (html, css et JS du site web officielle de Nexus Maths, ommunauté de jeunes passionés par…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">41</td>
 <td><img src="https://github.com/abouattara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abouattara/suivi-de-candidatures"><b>abouattara/suivi-de-candidatures</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">42</td>
 <td><img src="https://github.com/amadetraore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amadetraore/AT-TECH-"><b>amadetraore/AT-TECH-</b></a><br><sub>Recyclage des plastiques</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">43</td>
 <td><img src="https://github.com/EricDabone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EricDabone/DenBalo-project"><b>EricDabone/DenBalo-project</b></a><br><sub>Tableau de bord interactif dédié au suivi des échantillons biologiques, des femmes enceintes et de leurs nouveau-nés. I…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">44</td>
 <td><img src="https://github.com/iscolafia55-ux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iscolafia55-ux/OUATT_COLLECTION-"><b>iscolafia55-ux/OUATT&#95;COLLECTION-</b></a><br><sub>Ventes de vêtements très stylé</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">45</td>
 <td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/customer-churn-ai"><b>jomvick/customer-churn-ai</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">46</td>
 <td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/customer-segmentation-ai"><b>jomvick/customer-segmentation-ai</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">47</td>
 <td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/jomvick"><b>jomvick/jomvick</b></a><br><sub>GitHub profile README</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">48</td>
 <td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/Nayatext"><b>jomvick/Nayatext</b></a><br><sub>Autocomplétion française avec modèles de langage et démo Streamlit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">49</td>
 <td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/Nerwaya-Pro-releases"><b>jomvick/Nerwaya-Pro-releases</b></a><br><sub>Fichiers d&#39;installation Nerwaya Pro (APK Android + EXE Windows)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">50</td>
 <td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/real-estate-pricing-ai"><b>jomvick/real-estate-pricing-ai</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">51</td>
 <td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/week-04-smart-attendance"><b>jomvick/week-04-smart-attendance</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">52</td>
 <td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/week-05-ai-content-analyzer"><b>jomvick/week-05-ai-content-analyzer</b></a><br><sub>AI Content Analyzer — Week 5 Capstone (Afynix Digital): NLP preprocessing, sentiment analysis, TF-IDF keywords</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">53</td>
 <td><img src="https://github.com/joycetoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joycetoe/AutoPortfolio-Generator"><b>joycetoe/AutoPortfolio-Generator</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">54</td>
 <td><img src="https://github.com/lgndKid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lgndKid/baraka-e-hub"><b>lgndKid/baraka-e-hub</b></a><br><sub>E-Baraka est un projet visant à fédérer les talents tech de l&#39;écosystème autour d&#39;une marque, puis à transformer cette…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">55</td>
 <td><img src="https://github.com/omzakrevo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omzakrevo/parkfaso-plaques"><b>omzakrevo/parkfaso-plaques</b></a><br><sub>PARKFASO - reconnaissance des immatriculations</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">56</td>
 <td><img src="https://github.com/ouattaraamadou406.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouattaraamadou406/choosealicense"><b>ouattaraamadou406/choosealicense</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">57</td>
+<td><img src="https://github.com/ouedyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouedyan/digiterra-data-visualization-task"><b>ouedyan/digiterra-data-visualization-task</b></a><br><sub>Digiterra data visualization task</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/ouedyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouedyan/resume"><b>ouedyan/resume</b></a><br><sub>Multilingual production resume and localized PDF generator for resume.ouedyan.dev</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/oumbarry3000-create.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oumbarry3000-create/permigo-android"><b>oumbarry3000-create/permigo-android</b></a><br><sub>PermiGo - application Android (APK)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">60</td>
 <td><img src="https://github.com/Phantome01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Phantome01/AUBE-NOUVELLE-UNIVERSITY"><b>Phantome01/AUBE-NOUVELLE-UNIVERSITY</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">61</td>
 <td><img src="https://github.com/powerexpertconnect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/powerexpertconnect/powerexpets-sitep"><b>powerexpertconnect/powerexpets-sitep</b></a><br><sub>Site vitrine</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">62</td>
 <td><img src="https://github.com/SergeAlain96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergeAlain96/portfolio-marina-birba"><b>SergeAlain96/portfolio-marina-birba</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Siedou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Siedou/Rapport_CIBiG"><b>Siedou/Rapport&#95;CIBiG</b></a><br><sub>This repository contains rapport</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">64</td>
 <td><img src="https://github.com/syounoussa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syounoussa/github-final-project"><b>syounoussa/github-final-project</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">65</td>
 <td><img src="https://github.com/UrbanStyleBF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UrbanStyleBF/UrbanStyleBF"><b>UrbanStyleBF/UrbanStyleBF</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -441,24 +483,25 @@
 ## 🧩 By language
 
 <details>
-<summary><b>14 languages</b> — led by Lua (25 repositories)</summary>
+<summary><b>15 languages</b> — led by Lua (25 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Lua | 25 | ████████ | 2.3k | #1 <a href="https://github.com/Yonaba/Jumper">Yonaba/Jumper</a> |
 | No language detected | 11 | ███▌ | 439 | #4 <a href="https://github.com/Yonaba/awesome-one-person-games">Yonaba/awesome-one-person-games</a> |
 | Python | 9 | ██▉ | 88 | #7 <a href="https://github.com/jomvick/design-oracle">jomvick/design-oracle</a> |
-| CSS | 3 | █ | 8 | #26 <a href="https://github.com/Yonaba/yonaba.github.com">Yonaba/yonaba.github.com</a> |
+| TypeScript | 4 | █▎ | 9 | #24 <a href="https://github.com/ouedyan/nextjs-template">ouedyan/nextjs-template</a> |
+| Dart | 3 | █ | 52 | #9 <a href="https://github.com/ouedyan/flutter-mobile-app-template">ouedyan/flutter-mobile-app-template</a> |
+| CSS | 3 | █ | 8 | #28 <a href="https://github.com/Yonaba/yonaba.github.com">Yonaba/yonaba.github.com</a> |
 | JavaScript | 2 | ▋ | 120 | #5 <a href="https://github.com/Sopur/Discord-user-bots">Sopur/Discord-user-bots</a> |
-| Rust | 1 | ▍ | 26 | #12 <a href="https://github.com/jomvick/komet">jomvick/komet</a> |
-| Pascal | 1 | ▍ | 9 | #23 <a href="https://github.com/Yonaba/pascal-exercises">Yonaba/pascal-exercises</a> |
-| Java | 1 | ▍ | 7 | #25 <a href="https://github.com/Yonaba/Java-samples">Yonaba/Java-samples</a> |
-| Dart | 1 | ▍ | 0 | #51 <a href="https://github.com/omzakrevo/parkfaso-plaques">omzakrevo/parkfaso-plaques</a> |
-| Jupyter Notebook | 1 | ▍ | 0 | #46 <a href="https://github.com/jomvick/real-estate-pricing-ai">jomvick/real-estate-pricing-ai</a> |
-| R | 1 | ▍ | 0 | #39 <a href="https://github.com/EricDabone/DenBalo-project">EricDabone/DenBalo-project</a> |
-| Ruby | 1 | ▍ | 0 | #52 <a href="https://github.com/ouattaraamadou406/choosealicense">ouattaraamadou406/choosealicense</a> |
-| Shell | 1 | ▍ | 0 | #58 <a href="https://github.com/syounoussa/github-final-project">syounoussa/github-final-project</a> |
-| TypeScript | 1 | ▍ | 0 | #49 <a href="https://github.com/joycetoe/AutoPortfolio-Generator">joycetoe/AutoPortfolio-Generator</a> |
+| Rust | 1 | ▍ | 26 | #13 <a href="https://github.com/jomvick/komet">jomvick/komet</a> |
+| Pascal | 1 | ▍ | 9 | #25 <a href="https://github.com/Yonaba/pascal-exercises">Yonaba/pascal-exercises</a> |
+| Java | 1 | ▍ | 7 | #27 <a href="https://github.com/Yonaba/Java-samples">Yonaba/Java-samples</a> |
+| Kotlin | 1 | ▍ | 2 | #39 <a href="https://github.com/ouedyan/go-mod-helper">ouedyan/go-mod-helper</a> |
+| Jupyter Notebook | 1 | ▍ | 0 | #50 <a href="https://github.com/jomvick/real-estate-pricing-ai">jomvick/real-estate-pricing-ai</a> |
+| R | 1 | ▍ | 0 | #43 <a href="https://github.com/EricDabone/DenBalo-project">EricDabone/DenBalo-project</a> |
+| Ruby | 1 | ▍ | 0 | #56 <a href="https://github.com/ouattaraamadou406/choosealicense">ouattaraamadou406/choosealicense</a> |
+| Shell | 1 | ▍ | 0 | #64 <a href="https://github.com/syounoussa/github-final-project">syounoussa/github-final-project</a> |
 
 </details>
 
@@ -467,8 +510,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 59 attributed candidates are tracked.
-- 148 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 0 stars; 65 attributed candidates are tracked.
+- 147 multi-repository owners are queued for expansion.
 - **Location discovery:** term 22 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

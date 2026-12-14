@@ -243,8 +243,8 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/zhenttang"><img src="https://avatars.githubusercontent.com/u/124014121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhenttang"><b>TangZhen</b></a><br><sub>&#64;zhenttang · 0 followers</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">1</td>
+<td align="right"><b>65</b></td>
+<td align="right">0</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>

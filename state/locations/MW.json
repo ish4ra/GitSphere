@@ -6,9 +6,9 @@
 "terms": {"count":46,"fingerprint":"46:eba3b900"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Malawi","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:16.291Z","stats":{"splits":25,"leaves":24,"pages":29}},
+"active": {"term":"Malawi","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:16.291Z","stats":{"splits":26,"leaves":25,"pages":34}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":54,"pages":29,"accounts":369},
+"stats": {"requests":60,"pages":34,"accounts":605},
 "updatedAt": "2026-11-23T12:51:16.291Z"
 }

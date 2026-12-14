@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/dspinellis"><img src="https://avatars.githubusercontent.com/u/1212716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dspinellis"><b>Diomidis Spinellis</b></a><br><sub>&#64;dspinellis</sub></td>
-<td align="right"><b>1,713</b></td>
+<td align="right"><b>1,712</b></td>
 <td align="right">189</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/trickster0"><img src="https://avatars.githubusercontent.com/u/20028117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trickster0"><b>trickster0</b></a><br><sub>&#64;trickster0</sub></td>
-<td align="right"><b>951</b></td>
+<td align="right"><b>952</b></td>
 <td align="right">92</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -570,30 +570,30 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/raphaelthegreat"><img src="https://avatars.githubusercontent.com/u/47210458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelthegreat"><b>TheTurtle</b></a><br><sub>&#64;raphaelthegreat</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">75</td>
-<td><sub>Greece</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/GeoSot"><img src="https://avatars.githubusercontent.com/u/22406063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeoSot"><b>GeoSot</b></a><br><sub>&#64;GeoSot</sub></td>
 <td align="right"><b>262</b></td>
 <td align="right">37</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
+<td align="right">80</td>
+<td><a href="https://github.com/raphaelthegreat"><img src="https://avatars.githubusercontent.com/u/47210458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelthegreat"><b>TheTurtle</b></a><br><sub>&#64;raphaelthegreat</sub></td>
+<td align="right"><b>261</b></td>
+<td align="right">75</td>
+<td><sub>Greece</sub></td>
+</tr>
+<tr>
 <td align="right">81</td>
 <td><a href="https://github.com/admariner"><img src="https://avatars.githubusercontent.com/u/8210250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admariner"><b>Periklis Papanikolaou</b></a><br><sub>&#64;admariner</sub></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">2,679</td>
 <td><sub>Thessaloniki</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/skmp"><img src="https://avatars.githubusercontent.com/u/393266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skmp"><b>Stefanos Kornilios Mitsis Poiitidis</b></a><br><sub>&#64;skmp</sub></td>
-<td align="right"><b>254</b></td>
-<td align="right">79</td>
+<td align="right"><b>255</b></td>
+<td align="right">81</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
@@ -605,16 +605,16 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/Zapotek"><img src="https://avatars.githubusercontent.com/u/375743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zapotek"><b>Tasos Laskos</b></a><br><sub>&#64;Zapotek</sub></td>
-<td align="right"><b>248</b></td>
-<td align="right">21</td>
+<td><a href="https://github.com/Noudi03"><img src="https://avatars.githubusercontent.com/u/70983729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noudi03"><b>Eleni Katsimicha</b></a><br><sub>&#64;Noudi03</sub></td>
+<td align="right"><b>250</b></td>
+<td align="right">8</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Noudi03"><img src="https://avatars.githubusercontent.com/u/70983729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noudi03"><b>Eleni Katsimicha</b></a><br><sub>&#64;Noudi03</sub></td>
+<td><a href="https://github.com/Zapotek"><img src="https://avatars.githubusercontent.com/u/375743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zapotek"><b>Tasos Laskos</b></a><br><sub>&#64;Zapotek</sub></td>
 <td align="right"><b>248</b></td>
-<td align="right">8</td>
+<td align="right">21</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | 113 | [Katerina Kouneta](https://github.com/KaterinaK06) <sub>&#64;KaterinaK06</sub> | **188** | 4 | <sub>Greece</sub> |
 | 114 | [Chariton Karamitas](https://github.com/huku-) <sub>&#64;huku-</sub> | **187** | 13 | <sub>Thessaloniki, Greece</sub> |
 | 115 | [Ioannis Kakavas](https://github.com/jkakavas) <sub>&#64;jkakavas</sub> | **186** | 50 | <sub>Athens, Greece</sub> |
-| 116 | [ObserverOfTime](https://github.com/ObserverOfTime) <sub>&#64;ObserverOfTime</sub> | **184** | 47 | <sub>Athens, Greece</sub> |
+| 116 | [ObserverOfTime](https://github.com/ObserverOfTime) <sub>&#64;ObserverOfTime</sub> | **183** | 47 | <sub>Athens, Greece</sub> |
 | 117 | [Manos Pitsidianakis](https://github.com/epilys) <sub>&#64;epilys</sub> | **178** | 94 | <sub>Athens, Greece</sub> |
 | 118 | [Giorgos Logiotatidis](https://github.com/glogiotatidis) <sub>&#64;glogiotatidis</sub> | **177** | 337 | <sub>Athens, Greece</sub> |
 | 119 | [John Torakis](https://github.com/operatorequals) <sub>&#64;operatorequals</sub> | **177** | 52 | <sub>Greece</sub> |

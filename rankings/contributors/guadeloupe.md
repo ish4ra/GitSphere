@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>69</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>69</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GP.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>27 Nov 2025</b> to <b>27 Nov 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/teetee971"><img src="https://avatars.githubusercontent.com/u/95961170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teetee971"><b>teetee971</b></a><br><sub>&#64;teetee971 · 1 followers</sub></td>
-<td align="right"><b>9,300</b></td>
-<td align="right">6,690</td>
-<td align="right">1,928</td>
-<td align="right">531</td>
-<td align="right">148</td>
+<td align="right"><b>9,199</b></td>
+<td align="right">6,594</td>
+<td align="right">1,927</td>
+<td align="right">530</td>
+<td align="right">145</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -655,7 +655,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **1,928** | #1 |
+| 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **1,927** | #1 |
 | 🥈 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **493** | #2 |
 | 🥉 | [macojaune](https://github.com/macojaune) <sub>&#64;macojaune</sub> | **241** | #5 |
 | 4 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **237** | #8 |
@@ -673,7 +673,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **531** | #1 |
+| 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **530** | #1 |
 | 🥈 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **29** | #7 |
 | 🥉 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **15** | #2 |
 | 4 | [Thomas Fontaine](https://github.com/totopsy) <sub>&#64;totopsy</sub> | **8** | #38 |
@@ -687,7 +687,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **148** | #1 |
+| 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **145** | #1 |
 | 🥈 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **66** | #7 |
 | 🥉 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **48** | #2 |
 | 4 | [Julie Galendo](https://github.com/juliegalendo-cpu) <sub>&#64;juliegalendo-cpu</sub> | **7** | #39 |

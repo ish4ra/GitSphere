@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 906</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 107</sub> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 107</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -548,15 +548,6 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/abedAbulail"><img src="https://avatars.githubusercontent.com/u/167705829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abedAbulail"><b>ABEDALRAHMAN ABULAIL</b></a><br><sub>&#64;abedAbulail · 0 followers</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">32</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/Alaa9Hijazi"><img src="https://avatars.githubusercontent.com/u/139643472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alaa9Hijazi"><b>Alaa Hijazi</b></a><br><sub>&#64;Alaa9Hijazi · 0 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">36</td>
@@ -565,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/lameesbassam05"><img src="https://avatars.githubusercontent.com/u/228563588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lameesbassam05"><b>Lamees Bassam Saleh</b></a><br><sub>&#64;lameesbassam05 · 70 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">32</td>
@@ -574,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Mohammed-Alhams"><img src="https://avatars.githubusercontent.com/u/92039633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-Alhams"><b>Mohammed Alhams</b></a><br><sub>&#64;Mohammed-Alhams · 122 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">30</td>
@@ -583,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/AbdullahShublaq"><img src="https://avatars.githubusercontent.com/u/41561253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullahShublaq"><b>Abdullah Mohammed Shublaq</b></a><br><sub>&#64;AbdullahShublaq · 59 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">38</td>
@@ -592,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/mohammedsalah7"><img src="https://avatars.githubusercontent.com/u/28189827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammedsalah7"><b>Mohammed M. Salah</b></a><br><sub>&#64;mohammedsalah7 · 73 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">30</td>
@@ -601,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Taher-Abu-Tayyem"><img src="https://avatars.githubusercontent.com/u/100804250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taher-Abu-Tayyem"><b>Taher Abu Tayyem</b></a><br><sub>&#64;Taher-Abu-Tayyem · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">34</td>
@@ -610,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/msafadi"><img src="https://avatars.githubusercontent.com/u/301707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msafadi"><b>Mohammed Safadi</b></a><br><sub>&#64;msafadi · 494 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">34</td>
@@ -619,7 +610,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/HalaMadi"><img src="https://avatars.githubusercontent.com/u/32974204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HalaMadi"><b>Hala Madi</b></a><br><sub>&#64;HalaMadi · 95 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">29</td>
@@ -628,11 +619,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Amid68"><img src="https://avatars.githubusercontent.com/u/101926910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amid68"><b>Amid عميد</b></a><br><sub>&#64;Amid68 · 77 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">28</td>
 <td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/abedAbulail"><img src="https://avatars.githubusercontent.com/u/167705829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abedAbulail"><b>ABEDALRAHMAN ABULAIL</b></a><br><sub>&#64;abedAbulail · 0 followers</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">19</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -973,9 +973,9 @@
 | 🥈 | [Mohammed Almusaddar](https://github.com/mhmdio) <sub>&#64;mhmdio</sub> | **31** | #8 |
 | 🥉 | [Mohammad Abohasan](https://github.com/Mohammad-Abohasan) <sub>&#64;Mohammad-Abohasan</sub> | **17** | #81 |
 | 4 | [Osama Qonaibe](https://github.com/Osama-Qonaibe) <sub>&#64;Osama-Qonaibe</sub> | **9** | #16 |
-| 5 | [Hala Madi](https://github.com/HalaMadi) <sub>&#64;HalaMadi</sub> | **4** | #67 |
+| 5 | [Hala Madi](https://github.com/HalaMadi) <sub>&#64;HalaMadi</sub> | **4** | #66 |
 | 6 | [Nedal-Esrar Ahmad](https://github.com/Nedal-Esrar) <sub>&#64;Nedal-Esrar</sub> | **4** | #80 |
-| 7 | [Mohammed Alhams](https://github.com/Mohammed-Alhams) <sub>&#64;Mohammed-Alhams</sub> | **3** | #62 |
+| 7 | [Mohammed Alhams](https://github.com/Mohammed-Alhams) <sub>&#64;Mohammed-Alhams</sub> | **3** | #61 |
 | 8 | [Mohammad AbuSafat](https://github.com/Mo7ammadAbuSafat) <sub>&#64;Mo7ammadAbuSafat</sub> | **3** | #93 |
 | 9 | [iza](https://github.com/izadoesdev) <sub>&#64;izadoesdev</sub> | **2** | #3 |
 | 10 | [Seraj Omar](https://github.com/Seraj-Omar) <sub>&#64;Seraj-Omar</sub> | **2** | #15 |
@@ -1004,7 +1004,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 158 of 906 discovered developers (748 awaiting measurement).
+- **Measured:** 158 of 1,105 discovered developers (947 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 141 in round 1.

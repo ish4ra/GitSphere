@@ -38,7 +38,7 @@
 <td><a href="https://github.com/eNyanforh"><img src="https://avatars.githubusercontent.com/u/111320115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eNyanforh"><b>Emmanuel N. Nyanforh</b></a><br><sub>&#64;eNyanforh · 6 followers</sub></td>
 <td align="right"><b>1,002</b></td>
 <td align="right">809</td>
-<td align="right">186</td>
+<td align="right">187</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -956,7 +956,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Emmanuel N. Nyanforh](https://github.com/eNyanforh) <sub>&#64;eNyanforh</sub> | **186** | #2 |
+| 🥇 | [Emmanuel N. Nyanforh](https://github.com/eNyanforh) <sub>&#64;eNyanforh</sub> | **187** | #2 |
 | 🥈 | [Emmanuel Y. Zeahn](https://github.com/zeahn-tech) <sub>&#64;zeahn-tech</sub> | **135** | #4 |
 | 🥉 | [John Dalton Gibson](https://github.com/jdaltonll02) <sub>&#64;jdaltonll02</sub> | **107** | #3 |
 | 4 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **99** | #10 |

@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/aborruso"><img src="https://avatars.githubusercontent.com/u/30607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aborruso"><b>Andrea Borruso</b></a><br><sub>&#64;aborruso · 257 followers</sub></td>
+<td><a href="https://github.com/aborruso"><img src="https://avatars.githubusercontent.com/u/30607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aborruso"><b>Andrea Borruso</b></a><br><sub>&#64;aborruso · 258 followers</sub></td>
 <td align="right"><b>15,156</b></td>
 <td align="right">13,721</td>
 <td align="right">690</td>
@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/ruslanmv"><img src="https://avatars.githubusercontent.com/u/51296249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruslanmv"><b>Ruslan Magana Vsevolodovna</b></a><br><sub>&#64;ruslanmv · 264 followers</sub></td>
+<td><a href="https://github.com/ruslanmv"><img src="https://avatars.githubusercontent.com/u/51296249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruslanmv"><b>Ruslan Magana Vsevolodovna</b></a><br><sub>&#64;ruslanmv · 263 followers</sub></td>
 <td align="right"><b>4,126</b></td>
 <td align="right">2,914</td>
 <td align="right">1,162</td>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/bassosimone"><img src="https://avatars.githubusercontent.com/u/337298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bassosimone"><b>Simone Basso</b></a><br><sub>&#64;bassosimone · 264 followers</sub></td>
+<td><a href="https://github.com/bassosimone"><img src="https://avatars.githubusercontent.com/u/337298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bassosimone"><b>Simone Basso</b></a><br><sub>&#64;bassosimone · 263 followers</sub></td>
 <td align="right"><b>2,436</b></td>
 <td align="right">2,034</td>
 <td align="right">219</td>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/evilsocket"><img src="https://avatars.githubusercontent.com/u/86922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evilsocket"><b>Simone Margaritelli</b></a><br><sub>&#64;evilsocket · 9,440 followers</sub></td>
+<td><a href="https://github.com/evilsocket"><img src="https://avatars.githubusercontent.com/u/86922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evilsocket"><b>Simone Margaritelli</b></a><br><sub>&#64;evilsocket · 9,439 followers</sub></td>
 <td align="right"><b>1,346</b></td>
 <td align="right">1,274</td>
 <td align="right">11</td>
@@ -558,11 +558,11 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/Puppo"><img src="https://avatars.githubusercontent.com/u/2527849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Puppo"><b>Luca Del Puppo</b></a><br><sub>&#64;Puppo · 202 followers</sub></td>
-<td align="right"><b>1,274</b></td>
-<td align="right">671</td>
-<td align="right">327</td>
-<td align="right">159</td>
-<td align="right">17</td>
+<td align="right"><b>1,275</b></td>
+<td align="right">654</td>
+<td align="right">320</td>
+<td align="right">186</td>
+<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/Ocramius"><img src="https://avatars.githubusercontent.com/u/154256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ocramius"><b>Marco Pivetta</b></a><br><sub>&#64;Ocramius · 4,387 followers</sub></td>
+<td><a href="https://github.com/Ocramius"><img src="https://avatars.githubusercontent.com/u/154256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ocramius"><b>Marco Pivetta</b></a><br><sub>&#64;Ocramius · 4,386 followers</sub></td>
 <td align="right"><b>887</b></td>
 <td align="right">739</td>
 <td align="right">20</td>
@@ -836,7 +836,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/roberto-butti"><img src="https://avatars.githubusercontent.com/u/678434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roberto-butti"><b>Roberto Butti</b></a><br><sub>&#64;roberto-butti · 278 followers</sub></td>
+<td><a href="https://github.com/roberto-butti"><img src="https://avatars.githubusercontent.com/u/678434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roberto-butti"><b>Roberto Butti</b></a><br><sub>&#64;roberto-butti · 277 followers</sub></td>
 <td align="right"><b>590</b></td>
 <td align="right">545</td>
 <td align="right">26</td>
@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/rpl"><img src="https://avatars.githubusercontent.com/u/11484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rpl"><b>Luca Greco</b></a><br><sub>&#64;rpl · 251 followers</sub></td>
+<td><a href="https://github.com/rpl"><img src="https://avatars.githubusercontent.com/u/11484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rpl"><b>Luca Greco</b></a><br><sub>&#64;rpl · 250 followers</sub></td>
 <td align="right"><b>511</b></td>
 <td align="right">383</td>
 <td align="right">25</td>
@@ -952,8 +952,8 @@
 | 116 | [Edoardo Tenani](https://github.com/endorama) <sub>&#64;endorama</sub> | **207** | 77 | 31 | 66 | 26 |
 | 117 | [Claudio Beatrice](https://github.com/omissis) <sub>&#64;omissis</sub> | **202** | 154 | 11 | 30 | 0 |
 | 118 | [Enrico Speranza](https://github.com/Vytek) <sub>&#64;Vytek</sub> | **192** | 161 | 1 | 1 | 5 |
-| 119 | [Elia Schito](https://github.com/elia) <sub>&#64;elia</sub> | **177** | 130 | 36 | 4 | 2 |
-| 120 | [Johno Crawford](https://github.com/johnou) <sub>&#64;johnou</sub> | **176** | 146 | 11 | 7 | 0 |
+| 119 | [Johno Crawford](https://github.com/johnou) <sub>&#64;johnou</sub> | **176** | 146 | 11 | 7 | 0 |
+| 120 | [Elia Schito](https://github.com/elia) <sub>&#64;elia</sub> | **164** | 119 | 36 | 2 | 2 |
 | 121 | [Enrico Zimuel](https://github.com/ezimuel) <sub>&#64;ezimuel</sub> | **153** | 108 | 15 | 25 | 0 |
 | 122 | [Loreto Parisi](https://github.com/loretoparisi) <sub>&#64;loretoparisi</sub> | **142** | 77 | 40 | 0 | 8 |
 | 123 | [Matteo Crippa](https://github.com/matteocrippa) <sub>&#64;matteocrippa</sub> | **141** | 127 | 0 | 7 | 0 |

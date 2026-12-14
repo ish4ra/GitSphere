@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 428</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 116</sub> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 430</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 116</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/sighook"><img src="https://avatars.githubusercontent.com/u/1980640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sighook"><b>Alex Savca</b></a><br><sub>&#64;sighook · 209 followers</sub></td>
-<td align="right"><b>4,065</b></td>
-<td align="right">3,954</td>
+<td align="right"><b>4,084</b></td>
+<td align="right">3,973</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">106</td>
@@ -377,19 +377,19 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/statnyk"><img src="https://avatars.githubusercontent.com/u/98084592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/statnyk"><b>Aurel Statnik</b></a><br><sub>&#64;statnyk · 0 followers</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">104</td>
-<td align="right">23</td>
+<td><a href="https://github.com/Ernest96"><img src="https://avatars.githubusercontent.com/u/20670222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ernest96"><b>Ernest</b></a><br><sub>&#64;Ernest96 · 108 followers</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">128</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Ernest96"><img src="https://avatars.githubusercontent.com/u/20670222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ernest96"><b>Ernest</b></a><br><sub>&#64;Ernest96 · 108 followers</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">126</td>
-<td align="right">1</td>
+<td><a href="https://github.com/statnyk"><img src="https://avatars.githubusercontent.com/u/98084592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/statnyk"><b>Aurel Statnik</b></a><br><sub>&#64;statnyk · 0 followers</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">104</td>
+<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/vgaidarji"><img src="https://avatars.githubusercontent.com/u/3036347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vgaidarji"><b>Veaceslav Gaidarji</b></a><br><sub>&#64;vgaidarji · 113 followers</sub></td>
+<td><a href="https://github.com/vgaidarji"><img src="https://avatars.githubusercontent.com/u/3036347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vgaidarji"><b>Veaceslav Gaidarji</b></a><br><sub>&#64;vgaidarji · 112 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">5</td>
 <td align="right">4</td>
@@ -1013,7 +1013,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 164 of 428 discovered developers (264 awaiting measurement).
+- **Measured:** 164 of 430 discovered developers (266 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 126 in round 2.

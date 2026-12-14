@@ -109,21 +109,21 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/mwijay12"><img src="https://avatars.githubusercontent.com/u/165444351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwijay12"><b>Mwijay Davie</b></a><br><sub>&#64;mwijay12</sub></td>
-<td align="right"><b>276</b></td>
-<td align="right">50</td>
+<td align="right"><b>275</b></td>
+<td align="right">53</td>
 <td><sub>Dar es Salaam, Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/UtpalCoding"><img src="https://avatars.githubusercontent.com/u/130042688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UtpalCoding"><b>Utpal Coding</b></a><br><sub>&#64;UtpalCoding</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>267</b></td>
 <td align="right">17</td>
 <td><sub>Nasa</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/gilbertmunuotz"><img src="https://avatars.githubusercontent.com/u/128461895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gilbertmunuotz"><b>Gilbert Munuo</b></a><br><sub>&#64;gilbertmunuotz</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">28</td>
 <td><sub>Tanzania</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ms3c"><img src="https://avatars.githubusercontent.com/u/37941160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ms3c"><b>Mohamed Singano</b></a><br><sub>&#64;ms3c</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">77</td>
 <td><sub>Dar es salaam</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/cleven12"><img src="https://avatars.githubusercontent.com/u/168540659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cleven12"><b>cleven</b></a><br><sub>&#64;cleven12</sub></td>
-<td align="right"><b>150</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">73</td>
 <td><sub>Tanzania</sub></td>
 </tr>

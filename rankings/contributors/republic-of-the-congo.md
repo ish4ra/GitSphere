@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>119</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>119</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CG.json">JSON</a>
 
 </div>
 
@@ -36,10 +36,10 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Osiris-Balonga"><img src="https://avatars.githubusercontent.com/u/160490248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Osiris-Balonga"><b>Emmanuel Osiris Balonga</b></a><br><sub>&#64;Osiris-Balonga · 17 followers</sub></td>
-<td align="right"><b>2,084</b></td>
+<td align="right"><b>2,098</b></td>
 <td align="right">1,318</td>
-<td align="right">434</td>
-<td align="right">16</td>
+<td align="right">438</td>
+<td align="right">26</td>
 <td align="right">283</td>
 </tr>
 <tr>
@@ -153,10 +153,10 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/babacleven"><img src="https://avatars.githubusercontent.com/u/162316044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babacleven"><b>BABA Aristote Cleven</b></a><br><sub>&#64;babacleven · 10 followers</sub></td>
-<td align="right"><b>295</b></td>
+<td align="right"><b>300</b></td>
 <td align="right">255</td>
-<td align="right">8</td>
-<td align="right">2</td>
+<td align="right">9</td>
+<td align="right">5</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -964,7 +964,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Fariol Blondeau](https://github.com/bruxx-6243) <sub>&#64;bruxx-6243</sub> | **1,888** | #1 |
-| 🥈 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **434** | #2 |
+| 🥈 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **438** | #2 |
 | 🥉 | [Slaega](https://github.com/SedeoLeos) <sub>&#64;SedeoLeos</sub> | **115** | #6 |
 | 4 | [Benedict Makomo](https://github.com/BenM4k) <sub>&#64;BenM4k</sub> | **70** | #13 |
 | 5 | [Logan CodeMaker](https://github.com/lepresk) <sub>&#64;lepresk</sub> | **54** | #16 |
@@ -984,13 +984,13 @@
 | 🥇 | [Christ-Henoc MOUNGABIO](https://github.com/Christ-Moungabio) <sub>&#64;Christ-Moungabio</sub> | **48** | #19 |
 | 🥈 | [Aleck Yann](https://github.com/aleck2209) <sub>&#64;aleck2209</sub> | **30** | #5 |
 | 🥉 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **30** | #8 |
-| 4 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **16** | #2 |
+| 4 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **26** | #2 |
 | 5 | [Chalbhery MALONGA](https://github.com/Chal-B) <sub>&#64;Chal-B</sub> | **12** | #9 |
 | 6 | [HIRWA Jean Baptiste](https://github.com/JBixx) <sub>&#64;JBixx</sub> | **12** | #22 |
 | 7 | [oba verchy](https://github.com/verchy1) <sub>&#64;verchy1</sub> | **6** | #33 |
-| 8 | [rick ollas](https://github.com/RICKOLLAS12) <sub>&#64;RICKOLLAS12</sub> | **4** | #10 |
-| 9 | [Arsène Gloire AKIANA](https://github.com/arsene-akiana) <sub>&#64;arsene-akiana</sub> | **4** | #23 |
-| 10 | [Soleil Ultra](https://github.com/elengamessisoleil-hash) <sub>&#64;elengamessisoleil-hash</sub> | **4** | #50 |
+| 8 | [BABA Aristote Cleven](https://github.com/babacleven) <sub>&#64;babacleven</sub> | **5** | #15 |
+| 9 | [rick ollas](https://github.com/RICKOLLAS12) <sub>&#64;RICKOLLAS12</sub> | **4** | #10 |
+| 10 | [Arsène Gloire AKIANA](https://github.com/arsene-akiana) <sub>&#64;arsene-akiana</sub> | **4** | #23 |
 
 </details>
 

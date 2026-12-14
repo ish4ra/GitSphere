@@ -126,9 +126,9 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/andrewlee1807"><img src="https://avatars.githubusercontent.com/u/63452676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewlee1807"><b>Andrew</b></a><br><sub>&#64;andrewlee1807 · 5 followers</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">126</td>
-<td align="right">24</td>
+<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -754,7 +754,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **24** | #12 |
+| 🥇 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **23** | #12 |
 | 🥈 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **15** | #36 |
 | 🥉 | [lavrent](https://github.com/lavrentious) <sub>&#64;lavrentious</sub> | **9** | #13 |
 | 4 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **6** | #29 |

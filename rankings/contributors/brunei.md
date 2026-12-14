@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>82</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>82</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BN.json">JSON</a>
 
 </div>
 
@@ -81,9 +81,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/danialothman"><img src="https://avatars.githubusercontent.com/u/10879981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danialothman"><b>Danial Othman</b></a><br><sub>&#64;danialothman · 13 followers</sub></td>
-<td align="right"><b>270</b></td>
-<td align="right">166</td>
-<td align="right">96</td>
+<td align="right"><b>305</b></td>
+<td align="right">196</td>
+<td align="right">100</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -775,7 +775,7 @@
 | 🥇 | [Christopher Stephen Walker](https://github.com/chriswalker-afk) <sub>&#64;chriswalker-afk</sub> | **989** | #1 |
 | 🥈 | [Grey Matter Coffee Werks](https://github.com/greymattercoffeewerks) <sub>&#64;greymattercoffeewerks</sub> | **714** | #3 |
 | 🥉 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **213** | #9 |
-| 4 | [Danial Othman](https://github.com/danialothman) <sub>&#64;danialothman</sub> | **96** | #7 |
+| 4 | [Danial Othman](https://github.com/danialothman) <sub>&#64;danialothman</sub> | **100** | #7 |
 | 5 | [Amirul Menjeni](https://github.com/amirulmenjeni) <sub>&#64;amirulmenjeni</sub> | **58** | #5 |
 | 6 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **58** | #8 |
 | 7 | [Timothy Lim](https://github.com/thewheat) <sub>&#64;thewheat</sub> | **42** | #22 |

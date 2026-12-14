@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/KMKCODER"><img src="https://avatars.githubusercontent.com/u/66021442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KMKCODER"><b>Kapembwa Kangali</b></a><br><sub>&#64;KMKCODER</sub></td>
-<td align="right"><b>250</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">36</td>
 <td><sub>Ndola, Zambia</sub></td>
 </tr>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/Marktawa"><img src="https://avatars.githubusercontent.com/u/10741941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marktawa"><b>Mark Munyaka</b></a><br><sub>&#64;Marktawa</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">244</td>
-<td><sub>Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/thulani196"><img src="https://avatars.githubusercontent.com/u/29437215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thulani196"><b>Thulani Tembo</b></a><br><sub>&#64;thulani196</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">49</td>
 <td><sub>Lusaka, Zambia.</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Kayonga99"><img src="https://avatars.githubusercontent.com/u/88561171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kayonga99"><b>Kayonga Chiteta</b></a><br><sub>&#64;Kayonga99</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">47</td>
 <td><sub>Ndola zambia</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/asimumba"><img src="https://avatars.githubusercontent.com/u/24398851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asimumba"><b>Aaron Simumba</b></a><br><sub>&#64;asimumba</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">25</td>
 <td><sub>Lusaka, Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/Marktawa"><img src="https://avatars.githubusercontent.com/u/10741941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marktawa"><b>Mark Munyaka</b></a><br><sub>&#64;Marktawa</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">244</td>
+<td><sub>Zambia</sub></td>
 </tr>
 </tbody>
 </table>
@@ -1337,7 +1337,7 @@
 | Lusaka Zambia | 61 | █▋ | #53 <a href="https://github.com/Isaac-Zimba-J">&#64;Isaac-Zimba-J</a> |
 | Ndola | 23 | ▋ | #4 <a href="https://github.com/KMKCODER">&#64;KMKCODER</a> |
 | Kitwe | 9 | ▎ | #310 <a href="https://github.com/Kayzm18">&#64;Kayzm18</a> |
-| ndola zambia | 5 | ▏ | #99 <a href="https://github.com/Kayonga99">&#64;Kayonga99</a> |
+| ndola zambia | 5 | ▏ | #98 <a href="https://github.com/Kayonga99">&#64;Kayonga99</a> |
 | Kabwe | 4 | ▏ | #228 <a href="https://github.com/mumbichishimba">&#64;mumbichishimba</a> |
 | Livingstone | 3 | ▏ | #37 <a href="https://github.com/Mutalenic">&#64;Mutalenic</a> |
 | chingola zambia | 3 | ▏ | #162 <a href="https://github.com/mondothecoder">&#64;mondothecoder</a> |

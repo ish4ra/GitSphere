@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/tsayen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsayen/dom-to-image"><b>tsayen/dom-to-image</b></a><br><sub>Generates an image from a DOM node using HTML5 canvas</sub></td>
-<td align="right"><b>10,759</b></td>
+<td align="right"><b>10,758</b></td>
 <td align="right">1,668</td>
 <td>JavaScript</td>
 </tr>
@@ -760,7 +760,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 3,533 stars; 150 attributed candidates are tracked.
-- 103 multi-repository owners are queued for expansion.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

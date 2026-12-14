@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><a href="https://github.com/nkomiljon"><img src="https://avatars.githubusercontent.com/u/69806029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nkomiljon"><b>Komiljon Najmitdinov</b></a><br><sub>&#64;nkomiljon</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>

@@ -93,7 +93,7 @@
   {"rank":84,"id":"MDQ6VXNlcjE3NzQ5MTU=","login":"scott-mackenzie","name":"Scott E. MacKenzie","url":"https://github.com/scott-mackenzie","avatarUrl":"https://avatars.githubusercontent.com/u/1774915?s=80&v=4","followers":4,"publicRepos":41,"location":"Nassau, Bahamas","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
   {"rank":85,"id":"MDQ6VXNlcjIzMTc2MDU1","login":"snsmith92","name":"Sherzel Smith","url":"https://github.com/snsmith92","avatarUrl":"https://avatars.githubusercontent.com/u/23176055?s=80&v=4","followers":4,"publicRepos":20,"location":"Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":86,"id":"MDQ6VXNlcjU5NTIzMDk2","login":"kristenmo20","name":"Kristen Moss","url":"https://github.com/kristenmo20","avatarUrl":"https://avatars.githubusercontent.com/u/59523096?s=80&v=4","followers":4,"publicRepos":18,"location":"Nassau, Bahamas","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-13"},
-  {"rank":87,"id":"U_kgDOB4vZog","login":"GustavoHRX","name":"Gustavo Rodrigues","url":"https://github.com/GustavoHRX","avatarUrl":"https://avatars.githubusercontent.com/u/126605730?s=80&v=4","followers":4,"publicRepos":17,"location":"Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":87,"id":"U_kgDOB4vZog","login":"GustavoHRX","name":"Gustavo Rodrigues","url":"https://github.com/GustavoHRX","avatarUrl":"https://avatars.githubusercontent.com/u/126605730?s=80&v=4","followers":4,"publicRepos":17,"location":"Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":88,"id":"U_kgDOBZBvVg","login":"fluffyseapig","name":"Seapig","url":"https://github.com/fluffyseapig","avatarUrl":"https://avatars.githubusercontent.com/u/93351766?s=80&v=4","followers":4,"publicRepos":16,"location":"Exuma","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
   {"rank":89,"id":"MDQ6VXNlcjY1NjMwNjA1","login":"tyriem","name":"Tyrie Moss","url":"https://github.com/tyriem","avatarUrl":"https://avatars.githubusercontent.com/u/65630605?s=80&v=4","followers":4,"publicRepos":12,"location":"The Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":90,"id":"MDQ6VXNlcjE5ODA2ODAw","login":"nsburrows","name":"Nigel Burrows","url":"https://github.com/nsburrows","avatarUrl":"https://avatars.githubusercontent.com/u/19806800?s=80&v=4","followers":4,"publicRepos":9,"location":"Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
@@ -423,8 +423,8 @@
   {"rank":414,"id":"U_kgDOC2xNuA","login":"zebraTesterAI","name":"Juan M Zatarain","url":"https://github.com/zebraTesterAI","avatarUrl":"https://avatars.githubusercontent.com/u/191647160?s=80&v=4","followers":0,"publicRepos":0,"location":"Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-12"},
   {"rank":415,"id":"U_kgDODrUs6Q","login":"ZYoung-CBL","name":"Zhivon M Young","url":"https://github.com/ZYoung-CBL","avatarUrl":"https://avatars.githubusercontent.com/u/246754537?s=80&v=4","followers":0,"publicRepos":0,"location":"Nassau, The Bahamas","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-07"}
 ],
-"contentHash": "c65a1eac506294f0",
-"updatedAt": "2026-12-14T01:10:59.084Z",
+"contentHash": "3775f5c558655fc1",
+"updatedAt": "2026-12-14T01:54:34.165Z",
 "verifiedOn": "2026-12-07",
-"generatedAt": "2026-12-14T01:10:59.084Z"
+"generatedAt": "2026-12-14T01:54:34.165Z"
 }

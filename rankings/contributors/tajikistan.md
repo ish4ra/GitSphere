@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
 
 </div>
 
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/flutter-dev7"><img src="https://avatars.githubusercontent.com/u/198918748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flutter-dev7"><b>Ismoil</b></a><br><sub>&#64;flutter-dev7 · 10 followers</sub></td>
-<td align="right"><b>455</b></td>
-<td align="right">331</td>
+<td align="right"><b>437</b></td>
+<td align="right">319</td>
 <td align="right">65</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/mirora95"><img src="https://avatars.githubusercontent.com/u/75768325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirora95"><b>Orasta Mirdadoeva</b></a><br><sub>&#64;mirora95 · 16 followers</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">156</td>
+<td align="right"><b>301</b></td>
+<td align="right">164</td>
 <td align="right">63</td>
 <td align="right">0</td>
 <td align="right">33</td>
@@ -296,20 +296,20 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/nkomiljon"><img src="https://avatars.githubusercontent.com/u/69806029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nkomiljon"><b>Komiljon Najmitdinov</b></a><br><sub>&#64;nkomiljon · 15 followers</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">110</td>
+<td align="right">14</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/abdullokhonz"><img src="https://avatars.githubusercontent.com/u/153506949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullokhonz"><b>Abdullokhon Ghaibulloev</b></a><br><sub>&#64;abdullokhonz · 423 followers</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">128</td>
 <td align="right">1</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/nkomiljon"><img src="https://avatars.githubusercontent.com/u/69806029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nkomiljon"><b>Komiljon Najmitdinov</b></a><br><sub>&#64;nkomiljon · 15 followers</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">109</td>
-<td align="right">13</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -989,7 +989,7 @@
 | 7 | [Abubakr](https://github.com/siddikmeo7) <sub>&#64;siddikmeo7</sub> | **1** | #11 |
 | 8 | [Абубакр Акрамов](https://github.com/abushShooh) <sub>&#64;abushShooh</sub> | **1** | #14 |
 | 9 | [Abdughafur Khujzoda](https://github.com/Abdughafur) <sub>&#64;Abdughafur</sub> | **1** | #19 |
-| 10 | [Abdullokhon Ghaibulloev](https://github.com/abdullokhonz) <sub>&#64;abdullokhonz</sub> | **1** | #31 |
+| 10 | [Abdullokhon Ghaibulloev](https://github.com/abdullokhonz) <sub>&#64;abdullokhonz</sub> | **1** | #32 |
 
 </details>
 

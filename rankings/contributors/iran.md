@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>150</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;61k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>150</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;63k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IR.json">JSON</a>
 
 </div>
 
@@ -53,6 +53,15 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/saber13812002"><img src="https://avatars.githubusercontent.com/u/3294604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saber13812002"><b>Saber tabatabaee yazdi</b></a><br><sub>&#64;saber13812002 · 114 followers</sub></td>
+<td align="right"><b>3,536</b></td>
+<td align="right">3,501</td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/VIDAKHOSHPEY22"><img src="https://avatars.githubusercontent.com/u/162012108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VIDAKHOSHPEY22"><b>Vida Khoshpey</b></a><br><sub>&#64;VIDAKHOSHPEY22 · 1,274 followers</sub></td>
 <td align="right"><b>2,864</b></td>
 <td align="right">2,825</td>
@@ -61,8 +70,8 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">5</td>
-<td><a href="https://github.com/BlackIQ"><img src="https://avatars.githubusercontent.com/u/55284339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlackIQ"><b>Amir H Mohammadi</b></a><br><sub>&#64;BlackIQ · 274 followers</sub></td>
+<td align="right">6</td>
+<td><a href="https://github.com/BlackIQ"><img src="https://avatars.githubusercontent.com/u/55284339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlackIQ"><b>Amir H Mohammadi</b></a><br><sub>&#64;BlackIQ · 275 followers</sub></td>
 <td align="right"><b>2,717</b></td>
 <td align="right">2,548</td>
 <td align="right">57</td>
@@ -70,7 +79,7 @@
 <td align="right">77</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/EhsanShahbazii"><img src="https://avatars.githubusercontent.com/u/93768870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EhsanShahbazii"><b>Ehsan Shahbazi</b></a><br><sub>&#64;EhsanShahbazii · 828 followers</sub></td>
 <td align="right"><b>2,520</b></td>
 <td align="right">2,480</td>
@@ -79,22 +88,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/bezzad"><img src="https://avatars.githubusercontent.com/u/10928710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bezzad"><b>Behzad Khosravifar</b></a><br><sub>&#64;bezzad · 273 followers</sub></td>
 <td align="right"><b>2,319</b></td>
 <td align="right">1,722</td>
 <td align="right">583</td>
 <td align="right">2</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/saber13812002"><img src="https://avatars.githubusercontent.com/u/3294604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saber13812002"><b>Saber tabatabaee yazdi</b></a><br><sub>&#64;saber13812002 · 115 followers</sub></td>
-<td align="right"><b>2,251</b></td>
-<td align="right">2,220</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/Zeynab-jalalian"><img src="https://avatars.githubusercontent.com/u/183710070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeynab-jalalian"><b>Zeynab Jalalian</b></a><br><sub>&#64;Zeynab-jalalian · 261 followers</sub></td>
+<td><a href="https://github.com/Zeynab-jalalian"><img src="https://avatars.githubusercontent.com/u/183710070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeynab-jalalian"><b>Zeynab Jalalian</b></a><br><sub>&#64;Zeynab-jalalian · 255 followers</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">222</td>
 <td align="right">0</td>
@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/AsadiAhmad"><img src="https://avatars.githubusercontent.com/u/85585962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsadiAhmad"><b>Ahmad Asadi</b></a><br><sub>&#64;AsadiAhmad · 262 followers</sub></td>
+<td><a href="https://github.com/AsadiAhmad"><img src="https://avatars.githubusercontent.com/u/85585962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsadiAhmad"><b>Ahmad Asadi</b></a><br><sub>&#64;AsadiAhmad · 261 followers</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">149</td>
 <td align="right">3</td>
@@ -710,20 +710,20 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/seyed0123"><img src="https://avatars.githubusercontent.com/u/121795226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seyed0123"><b>Seyed</b></a><br><sub>&#64;seyed0123 · 246 followers</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">107</td>
-<td align="right">13</td>
-<td align="right">0</td>
+<td><a href="https://github.com/xclud"><img src="https://avatars.githubusercontent.com/u/12394889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xclud"><b>Mahdi K. Fard</b></a><br><sub>&#64;xclud · 153 followers</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">126</td>
+<td align="right">1</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/xclud"><img src="https://avatars.githubusercontent.com/u/12394889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xclud"><b>Mahdi K. Fard</b></a><br><sub>&#64;xclud · 153 followers</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">121</td>
-<td align="right">1</td>
-<td align="right">1</td>
+<td><a href="https://github.com/seyed0123"><img src="https://avatars.githubusercontent.com/u/121795226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seyed0123"><b>Seyed</b></a><br><sub>&#64;seyed0123 · 245 followers</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">107</td>
+<td align="right">13</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -995,7 +995,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Amir Motefaker](https://github.com/AmirMotefaker) <sub>&#64;AmirMotefaker</sub> | **764** | #3 |
-| 🥈 | [Behzad Khosravifar](https://github.com/bezzad) <sub>&#64;bezzad</sub> | **583** | #7 |
+| 🥈 | [Behzad Khosravifar](https://github.com/bezzad) <sub>&#64;bezzad</sub> | **583** | #8 |
 | 🥉 | [COMPΞZ](https://github.com/thecompez) <sub>&#64;thecompez</sub> | **238** | #1 |
 | 4 | [Mehdi Baneshi](https://github.com/mbaneshi) <sub>&#64;mbaneshi</sub> | **197** | #14 |
 | 5 | [Amir Kabiri](https://github.com/amirkabiri) <sub>&#64;amirkabiri</sub> | **195** | #24 |
@@ -1003,7 +1003,7 @@
 | 7 | [Erfan Yousefi](https://github.com/erfanyousefi) <sub>&#64;erfanyousefi</sub> | **125** | #66 |
 | 8 | [Amirhossein Mahmoudi](https://github.com/ammahmoudi) <sub>&#64;ammahmoudi</sub> | **97** | #26 |
 | 9 | [Azadeh Sharifi Soltani](https://github.com/frau-azadeh) <sub>&#64;frau-azadeh</sub> | **72** | #15 |
-| 10 | [Amir H Mohammadi](https://github.com/BlackIQ) <sub>&#64;BlackIQ</sub> | **57** | #5 |
+| 10 | [Amir H Mohammadi](https://github.com/BlackIQ) <sub>&#64;BlackIQ</sub> | **57** | #6 |
 
 </details>
 
@@ -1020,7 +1020,7 @@
 | 6 | [Sohrab Behdani](https://github.com/behdanisohrab) <sub>&#64;behdanisohrab</sub> | **3** | #22 |
 | 7 | [BijanProgrammer](https://github.com/BijanProgrammer) <sub>&#64;BijanProgrammer</sub> | **3** | #34 |
 | 8 | [Kourva](https://github.com/Kourva) <sub>&#64;Kourva</sub> | **3** | #52 |
-| 9 | [Behzad Khosravifar](https://github.com/bezzad) <sub>&#64;bezzad</sub> | **2** | #7 |
+| 9 | [Behzad Khosravifar](https://github.com/bezzad) <sub>&#64;bezzad</sub> | **2** | #8 |
 | 10 | [Erfan Kheyrollahi](https://github.com/ekm507) <sub>&#64;ekm507</sub> | **2** | #28 |
 
 </details>
@@ -1033,7 +1033,7 @@
 | 🥇 | [Arash Hatami](https://github.com/hatamiarash7) <sub>&#64;hatamiarash7</sub> | **677** | #11 |
 | 🥈 | [Amir Motefaker](https://github.com/AmirMotefaker) <sub>&#64;AmirMotefaker</sub> | **643** | #3 |
 | 🥉 | [Mehdi Baneshi](https://github.com/mbaneshi) <sub>&#64;mbaneshi</sub> | **260** | #14 |
-| 4 | [Amir H Mohammadi](https://github.com/BlackIQ) <sub>&#64;BlackIQ</sub> | **77** | #5 |
+| 4 | [Amir H Mohammadi](https://github.com/BlackIQ) <sub>&#64;BlackIQ</sub> | **77** | #6 |
 | 5 | [sajjad hayati](https://github.com/sajjaddg) <sub>&#64;sajjaddg</sub> | **69** | #74 |
 | 6 | [hkalbasi](https://github.com/hkalbasi) <sub>&#64;hkalbasi</sub> | **63** | #18 |
 | 7 | [Palestine/humanity is in danger](https://github.com/hamidb80) <sub>&#64;hamidb80</sub> | **58** | #43 |

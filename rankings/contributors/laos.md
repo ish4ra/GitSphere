@@ -558,7 +558,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/mindset-tt"><img src="https://avatars.githubusercontent.com/u/73352964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mindset-tt"><b>khampaserth XAYYAVONG</b></a><br><sub>&#64;mindset-tt · 4 followers</sub></td>
-<td align="right"><b>23</b></td>
+<td align="right"><b>22</b></td>
 <td align="right">15</td>
 <td align="right">2</td>
 <td align="right">0</td>

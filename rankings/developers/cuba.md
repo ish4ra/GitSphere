@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/PushoDev"><img src="https://avatars.githubusercontent.com/u/130678121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PushoDev"><b>Luis A. Guisado</b></a><br><sub>&#64;PushoDev</sub></td>
-<td align="right"><b>142</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">97</td>
 <td><sub>Ciudad de Manzanillo, Cuba</sub></td>
 </tr>

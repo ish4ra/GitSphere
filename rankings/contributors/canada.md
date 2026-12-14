@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>178</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;627k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>178</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;627k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CA.json">JSON</a>
 
 </div>
 
@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/srid"><img src="https://avatars.githubusercontent.com/u/3998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srid"><b>Sridhar Ratnakumar</b></a><br><sub>&#64;srid · 1,024 followers</sub></td>
-<td align="right"><b>13,457</b></td>
-<td align="right">8,353</td>
-<td align="right">3,822</td>
-<td align="right">332</td>
-<td align="right">883</td>
+<td align="right"><b>13,753</b></td>
+<td align="right">8,468</td>
+<td align="right">3,945</td>
+<td align="right">362</td>
+<td align="right">910</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/taras"><img src="https://avatars.githubusercontent.com/u/74687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taras"><b>Taras Mankovski</b></a><br><sub>&#64;taras · 266 followers</sub></td>
+<td><a href="https://github.com/taras"><img src="https://avatars.githubusercontent.com/u/74687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taras"><b>Taras Mankovski</b></a><br><sub>&#64;taras · 265 followers</sub></td>
 <td align="right"><b>4,169</b></td>
 <td align="right">1,947</td>
 <td align="right">1,303</td>
@@ -332,12 +332,12 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/wildcard"><img src="https://avatars.githubusercontent.com/u/2939405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wildcard"><b>Kobi Kadosh</b></a><br><sub>&#64;wildcard · 212 followers</sub></td>
-<td align="right"><b>3,148</b></td>
-<td align="right">1,436</td>
-<td align="right">896</td>
-<td align="right">24</td>
-<td align="right">720</td>
+<td><a href="https://github.com/wildcard"><img src="https://avatars.githubusercontent.com/u/2939405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wildcard"><b>Kobi Kadosh</b></a><br><sub>&#64;wildcard · 209 followers</sub></td>
+<td align="right"><b>3,180</b></td>
+<td align="right">1,451</td>
+<td align="right">905</td>
+<td align="right">23</td>
+<td align="right">730</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/alecjacobson"><img src="https://avatars.githubusercontent.com/u/2241689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alecjacobson"><b>Alec Jacobson</b></a><br><sub>&#64;alecjacobson · 1,358 followers</sub></td>
+<td><a href="https://github.com/alecjacobson"><img src="https://avatars.githubusercontent.com/u/2241689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alecjacobson"><b>Alec Jacobson</b></a><br><sub>&#64;alecjacobson · 1,357 followers</sub></td>
 <td align="right"><b>2,518</b></td>
 <td align="right">1,256</td>
 <td align="right">414</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/Stormyisland"><img src="https://avatars.githubusercontent.com/u/46101717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stormyisland"><b>Jacques Lavoie</b></a><br><sub>&#64;Stormyisland · 247 followers</sub></td>
+<td><a href="https://github.com/Stormyisland"><img src="https://avatars.githubusercontent.com/u/46101717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stormyisland"><b>Jacques Lavoie</b></a><br><sub>&#64;Stormyisland · 246 followers</sub></td>
 <td align="right"><b>914</b></td>
 <td align="right">690</td>
 <td align="right">123</td>
@@ -954,7 +954,7 @@
 | 118 | [Pritesh Patel](https://github.com/pritamworld) <sub>&#64;pritamworld</sub> | **272** | 232 | 14 | 5 | 2 |
 | 119 | [Datt Goswami](https://github.com/dattgoswami) <sub>&#64;dattgoswami</sub> | **245** | 209 | 1 | 0 | 0 |
 | 120 | [Emily Marigold Klassen](https://github.com/forivall) <sub>&#64;forivall</sub> | **245** | 183 | 18 | 4 | 21 |
-| 121 | [Pei JIA](https://github.com/jiapei100) <sub>&#64;jiapei100</sub> | **217** | 213 | 2 | 0 | 1 |
+| 121 | [Pei JIA](https://github.com/jiapei100) <sub>&#64;jiapei100</sub> | **216** | 213 | 1 | 0 | 1 |
 | 122 | [Marcus Edel](https://github.com/zoq) <sub>&#64;zoq</sub> | **206** | 84 | 63 | 56 | 0 |
 | 123 | [Ash Furrow](https://github.com/ashfurrow) <sub>&#64;ashfurrow</sub> | **188** | 124 | 37 | 19 | 4 |
 | 124 | [Magno Logan](https://github.com/magnologan) <sub>&#64;magnologan</sub> | **184** | 88 | 2 | 0 | 0 |
@@ -1023,7 +1023,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Quinntyne Brown](https://github.com/QuinntyneBrown) <sub>&#64;QuinntyneBrown</sub> | **5,157** | #3 |
-| 🥈 | [Sridhar Ratnakumar](https://github.com/srid) <sub>&#64;srid</sub> | **3,822** | #9 |
+| 🥈 | [Sridhar Ratnakumar](https://github.com/srid) <sub>&#64;srid</sub> | **3,945** | #9 |
 | 🥉 | [Dmitri Sotnikov](https://github.com/yogthos) <sub>&#64;yogthos</sub> | **3,286** | #10 |
 | 4 | [Rudi Grinberg](https://github.com/rgrinberg) <sub>&#64;rgrinberg</sub> | **2,851** | #19 |
 | 5 | [Interested Deving](https://github.com/Interested-Deving-1896) <sub>&#64;Interested-Deving-1896</sub> | **2,655** | #1 |
@@ -1061,11 +1061,11 @@
 | 🥇 | [Igor Loskutov](https://github.com/dearlordylord) <sub>&#64;dearlordylord</sub> | **1,910** | #5 |
 | 🥈 | [Quinntyne Brown](https://github.com/QuinntyneBrown) <sub>&#64;QuinntyneBrown</sub> | **1,879** | #3 |
 | 🥉 | [Mike Gifford](https://github.com/mgifford) <sub>&#64;mgifford</sub> | **1,043** | #8 |
-| 4 | [Sridhar Ratnakumar](https://github.com/srid) <sub>&#64;srid</sub> | **883** | #9 |
+| 4 | [Sridhar Ratnakumar](https://github.com/srid) <sub>&#64;srid</sub> | **910** | #9 |
 | 5 | [Rob Loach](https://github.com/RobLoach) <sub>&#64;RobLoach</sub> | **856** | #15 |
 | 6 | [Alec Jacobson](https://github.com/alecjacobson) <sub>&#64;alecjacobson</sub> | **787** | #39 |
 | 7 | [Taras Mankovski](https://github.com/taras) <sub>&#64;taras</sub> | **732** | #28 |
-| 8 | [Kobi Kadosh](https://github.com/wildcard) <sub>&#64;wildcard</sub> | **720** | #35 |
+| 8 | [Kobi Kadosh](https://github.com/wildcard) <sub>&#64;wildcard</sub> | **730** | #35 |
 | 9 | [Ilia Choly](https://github.com/icholy) <sub>&#64;icholy</sub> | **692** | #23 |
 | 10 | [Interested Deving](https://github.com/Interested-Deving-1896) <sub>&#64;Interested-Deving-1896</sub> | **639** | #1 |
 
@@ -1075,7 +1075,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 186 of 1,842 discovered developers (1,656 awaiting measurement).
+- **Measured:** 186 of 1,841 discovered developers (1,655 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 102 in round 2.

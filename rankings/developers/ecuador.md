@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/gpbonillas"><img src="https://avatars.githubusercontent.com/u/1267208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gpbonillas"><b>Patricio Bonilla</b></a><br><sub>&#64;gpbonillas</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">77</td>
-<td><sub>Santo Domingo, Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/jckuri"><img src="https://avatars.githubusercontent.com/u/3488226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jckuri"><b>Juan Carlos Kuri Pinto</b></a><br><sub>&#64;jckuri</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">109</td>
 <td><sub>Guayaquil, Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/gpbonillas"><img src="https://avatars.githubusercontent.com/u/1267208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gpbonillas"><b>Patricio Bonilla</b></a><br><sub>&#64;gpbonillas</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">77</td>
+<td><sub>Santo Domingo, Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -1677,7 +1677,7 @@
 | Loja - Ecuador | 8 | ▍ | #246 <a href="https://github.com/lsantiago">&#64;lsantiago</a> |
 | Cuenca - Ecuador | 7 | ▍ | #83 <a href="https://github.com/vperilla">&#64;vperilla</a> |
 | Manta | 5 | ▎ | #460 <a href="https://github.com/Imanolasolo">&#64;Imanolasolo</a> |
-| Santo Domingo | 4 | ▎ | #53 <a href="https://github.com/gpbonillas">&#64;gpbonillas</a> |
+| Santo Domingo | 4 | ▎ | #54 <a href="https://github.com/gpbonillas">&#64;gpbonillas</a> |
 | Ecuador-Milagro | 3 | ▏ | #98 <a href="https://github.com/denises99">&#64;denises99</a> |
 | Salinas | 3 | ▏ | #123 <a href="https://github.com/ivansanchezvera">&#64;ivansanchezvera</a> |
 | Cuenca Ecuador | 3 | ▏ | #196 <a href="https://github.com/XaviMontero">&#64;XaviMontero</a> |

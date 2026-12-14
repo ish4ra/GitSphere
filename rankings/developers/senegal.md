@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/orbitturner"><img src="https://avatars.githubusercontent.com/u/39173514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orbitturner"><b>Orbit Turner</b></a><br><sub>&#64;orbitturner</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>269</b></td>
 <td align="right">96</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/takanome-dev"><img src="https://avatars.githubusercontent.com/u/79809121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takanome-dev"><b>El Hadji Malick Seck</b></a><br><sub>&#64;takanome-dev</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">140</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/ridwanediallo"><img src="https://avatars.githubusercontent.com/u/89228743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ridwanediallo"><b>Ridwan Diallo</b></a><br><sub>&#64;ridwanediallo</sub></td>
-<td align="right"><b>150</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">123</td>
 <td><sub>Dakar - Senegal</sub></td>
 </tr>
@@ -213,16 +213,16 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Bakarseck"><img src="https://avatars.githubusercontent.com/u/86267786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bakarseck"><b>Bakarseck</b></a><br><sub>&#64;Bakarseck</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">133</td>
+<td><a href="https://github.com/tobianakondra"><img src="https://avatars.githubusercontent.com/u/226085793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobianakondra"><b>Richard D.</b></a><br><sub>&#64;tobianakondra</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">24</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/tobianakondra"><img src="https://avatars.githubusercontent.com/u/226085793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobianakondra"><b>Richard D.</b></a><br><sub>&#64;tobianakondra</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">24</td>
+<td><a href="https://github.com/Bakarseck"><img src="https://avatars.githubusercontent.com/u/86267786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bakarseck"><b>Bakarseck</b></a><br><sub>&#64;Bakarseck</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">133</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>

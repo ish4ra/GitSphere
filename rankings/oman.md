@@ -206,521 +206,521 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/zed-nim"><b>foxoman/zed-nim</b></a><br><sub>Nim support for Zed Editor</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">5</td>
+<td>Tree-sitter Query</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/nanohttp"><b>pylover/nanohttp</b></a><br><sub>A very micro HTTP framework.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/sanjeed5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanjeed5/ai-conversation-simulator"><b>sanjeed5/ai-conversation-simulator</b></a><br><sub>Simulate conversation between your AI bot and AI user</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/byteab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteab/operation-ink"><b>byteab/operation-ink</b></a><br><sub>A browser-based first-person hostage-rescue game with a paper-and-ink look.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/sweelam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sweelam/microservices-architecture-talks"><b>sweelam/microservices-architecture-talks</b></a><br><sub>This repository is for talks related, which will contain FAQ and updates.</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">7</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/pymlconf"><b>pylover/pymlconf</b></a><br><sub>Python high level configuration library</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
+<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/ned"><b>foxoman/ned</b></a><br><sub>A fast, safe code editor and Nim IDE for Termux and Linux</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">6</td>
+<td>Nim</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/HosseinShabani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HosseinShabani/pomodoro-app"><b>HosseinShabani/pomodoro-app</b></a><br><sub>PomodoroApp is a desktop cross-platform app built with Electron and Svelte.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">35</td>
 <td><img src="https://github.com/PhazeRoOman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce"><b>PhazeRoOman/thawani-for-woocommerce</b></a><br><sub>WooCommerce Thawani gateway integraration</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">17</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">36</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/restfulpy"><b>pylover/restfulpy</b></a><br><sub>A tool-chain for creating restful web applications.</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">37</td>
 <td><img src="https://github.com/AhmedBafkir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmedBafkir/Localizable"><b>AhmedBafkir/Localizable</b></a><br><sub>Support Languages For DLEasy Tweak.</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">38</td>
 <td><img src="https://github.com/nRafinia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nRafinia/Emby.Subtitle.Subscene"><b>nRafinia/Emby.Subtitle.Subscene</b></a><br><sub>Subscene subtitle provider for Emby</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">39</td>
+<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/retroui"><b>foxoman/retroui</b></a><br><sub>Windows 3.1 style UI toolkit for Nim</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">2</td>
+<td>Nim</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/sublimematerial"><b>foxoman/sublimematerial</b></a><br><sub>QtCreator syntax color theme based on Sublime Editor Material Theme</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/zarnevis"><b>prp-e/zarnevis</b></a></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">42</td>
 <td><img src="https://github.com/zidhuss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zidhuss/neotest-minitest"><b>zidhuss/neotest-minitest</b></a><br><sub>Neotest adapter for Minitest</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">28</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">43</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/leetflix-cli"><b>prp-e/leetflix-cli</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">44</td>
 <td><img src="https://github.com/habibalmawali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibalmawali/ionic5-movie-app-ui"><b>habibalmawali/ionic5-movie-app-ui</b></a><br><sub>ionic 5 Movies Application UI User Interface Using Ionic with Angular Framework.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">45</td>
 <td><img src="https://github.com/sanjeed5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanjeed5/new-mac-setup"><b>sanjeed5/new-mac-setup</b></a><br><sub>Easily backup and install your setup on your new mac in minutes</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">46</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/modal_flux_lora_toolbox"><b>prp-e/modal&#95;flux&#95;lora&#95;toolbox</b></a></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">47</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/serverless-agents"><b>prp-e/serverless-agents</b></a><br><sub>Build AI agents with serverless architecture</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">48</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/bddrest"><b>pylover/bddrest</b></a><br><sub>Tool-chain to define and verify REST API in BDD manner.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">49</td>
 <td><img src="https://github.com/sanjeed5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanjeed5/cursor-slidev"><b>sanjeed5/cursor-slidev</b></a> <sub>archived</sub><br><sub>Make slides using Cursor. Sample slides below:</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">24</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">50</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/micro-controller-design"><b>prp-e/micro-controller-design</b></a><br><sub>Just a book on desigining a simple micro-controller.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">51</td>
 <td><img src="https://github.com/heydardsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heydardsm/topn"><b>heydardsm/topn</b></a><br><sub>TopN is an open-source PostgreSQL extension that returns top values in database according to some criteria.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td>PLpgSQL</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">52</td>
 <td><img src="https://github.com/mansourjabin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mansourjabin/cdn-ip-database"><b>mansourjabin/cdn-ip-database</b></a><br><sub>Curated, official CDN IP ranges (IPv4/IPv6) and ASNs with direct source URLs.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">53</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/mann-e"><b>prp-e/mann-e</b></a></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">54</td>
 <td><img src="https://github.com/sajadevo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sajadevo/material-ripple-effects"><b>sajadevo/material-ripple-effects</b></a><br><sub>Material Design Ripple Effect</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">55</td>
+<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/qcivic"><b>foxoman/qcivic</b></a><br><sub>Qt Creator syntax theme inspired by Xcode 8&#39;s Civic theme.</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/ocserv-docker"><b>prp-e/ocserv-docker</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">57</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/chehro"><b>prp-e/chehro</b></a><br><sub>A face detection library with mediapipe backend</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">58</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/idea_finder_n8n"><b>prp-e/idea&#95;finder&#95;n8n</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">59</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/easycli"><b>pylover/easycli</b></a><br><sub>Command line interface for python application on top of the argparse including sub-parsers.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">60</td>
+<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/qDarkSky"><b>foxoman/qDarkSky</b></a><br><sub>QtCreator Dark Theme</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/HosseinShabani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HosseinShabani/Peyghum"><b>HosseinShabani/Peyghum</b></a><br><sub>Peyghum messenger with react native</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">62</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/asl_translator"><b>prp-e/asl&#95;translator</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">63</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/rubybook-fa"><b>prp-e/rubybook-fa</b></a><br><sub>Persian Tutorial of Ruby Programming Language</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">2</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">64</td>
 <td><img src="https://github.com/0xmahdirostami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xmahdirostami/audits"><b>0xmahdirostami/audits</b></a><br><sub>Web3 security audits and findings</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">65</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/openjepa"><b>prp-e/openjepa</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">66</td>
 <td><img src="https://github.com/malnafei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malnafei/thawani-pay-woocommerce"><b>malnafei/thawani-pay-woocommerce</b></a><br><sub>Accepts payments with the Thawani Pay v2 Gateway for WooCommerce</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">67</td>
 <td><img src="https://github.com/abom-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abom-me/Lockit"><b>abom-me/Lockit</b></a><br><sub>Locket Clone App</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">68</td>
 <td><img src="https://github.com/sqbqamar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sqbqamar/SAMA-UNet"><b>sqbqamar/SAMA-UNet</b></a><br><sub>Official Implementation of &quot;SAMA-UNet: Enhancing Medical Image Segmentation with Self-Adaptive Mamba-Like Attention and…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Satyamall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Satyamall/Booking.com-clone-in-React.js"><b>Satyamall/Booking.com-clone-in-React.js</b></a><br><sub>Booking.com is a Dutch online travel agency for lodging reservations &amp; other travel products, and a subsidiary of Booki…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">70</td>
 <td><img src="https://github.com/alguerocode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alguerocode/simon-game"><b>alguerocode/simon-game</b></a><br><sub>This is the improved version of Simon game using JavaScript and Html.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">71</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/minillm"><b>prp-e/minillm</b></a></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">72</td>
 <td><img src="https://github.com/habibalmawali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibalmawali/ionic-uxui"><b>habibalmawali/ionic-uxui</b></a><br><sub>Ionic User Interface / User Experiences Project.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">7</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">73</td>
 <td><img src="https://github.com/fmsaibi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fmsaibi/Auto-Save"><b>fmsaibi/Auto-Save</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">74</td>
 <td><img src="https://github.com/omr00t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omr00t/flareon10_solutions"><b>omr00t/flareon10&#95;solutions</b></a><br><sub>Solutions to Flare-On 10 CTF</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">75</td>
 <td><img src="https://github.com/ham7a311.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ham7a311/Vitrine"><b>ham7a311/Vitrine</b></a><br><sub>Vitrine is an open-soruce UI component library, with more than 500 components, we have ready-made portfolio-temapltes a…</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">76</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/timesheet"><b>pylover/timesheet</b></a><br><sub>A simple timesheet system, for developers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">77</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/rtl"><b>pylover/rtl</b></a><br><sub>Right-to-Left text reshaper, useful for reading rtl text on the terminal, or any naive text renderrer</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">78</td>
+<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/fixedsys"><b>foxoman/fixedsys</b></a><br><sub>Font repository for fixedsys family fonts</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/habibalmawali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibalmawali/COVID-19-IONIC5-Angular9-UI"><b>habibalmawali/COVID-19-IONIC5-Angular9-UI</b></a><br><sub>Covid-19 guide Mobile App UI User Interface Design Project with ionic 5, Angular Framework V9, and Angular Materials.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">80</td>
 <td><img src="https://github.com/habibalmawali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibalmawali/habibalmawali-ui-2021"><b>habibalmawali/habibalmawali-ui-2021</b></a><br><sub>2021 UI Designs</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">81</td>
+<td><img src="https://github.com/foxoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxoman/qtmaterial"><b>foxoman/qtmaterial</b></a><br><sub>Qt Creator Syntax color theme inspired by Google Material</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/tom-jerry-war-of-the-whiskers-pc"><b>shihabal3amri/tom-jerry-war-of-the-whiskers-pc</b></a><br><sub>Native Windows port of Tom &amp; Jerry: War of the Whiskers (Xbox, 2003). Not an emulator. Ships no game data - the install…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">83</td>
 <td><img src="https://github.com/rihal-om.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rihal-om/rihal-challenges"><b>rihal-om/rihal-challenges</b></a><br><sub>This repository is used to house Rihal&#39;s challenges for hiring.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">20</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">84</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/NanOS-old"><b>prp-e/NanOS-old</b></a><br><sub>A tiny operating system, written in C and ASM</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">85</td>
 <td><img src="https://github.com/mootoo11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mootoo11/xworm-7.4-RCE-PoC"><b>mootoo11/xworm-7.4-RCE-PoC</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">86</td>
 <td><img src="https://github.com/habibalmawali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibalmawali/prototype-into-real"><b>habibalmawali/prototype-into-real</b></a><br><sub>https://youtu.be/yG1reodGRFY</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">87</td>
 <td><img src="https://github.com/salim3dd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salim3dd/MPSound_Local"><b>salim3dd/MPSound&#95;Local</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">88</td>
 <td><img src="https://github.com/MaskedAlkindi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaskedAlkindi/Cancer-Detection-App"><b>MaskedAlkindi/Cancer-Detection-App</b></a><br><sub>Cancer Detection App! This app is designed to assist in the early detection of skin cancer using cutting-edge AI techno…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">89</td>
 <td><img src="https://github.com/habibalmawali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibalmawali/ionic4-dark"><b>habibalmawali/ionic4-dark</b></a><br><sub>Dev. Lab Dark UI - Using Ionic 4 and Angular 7</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">90</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/not-yet-scrum"><b>pylover/not-yet-scrum</b></a><br><sub>How I develop software.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">91</td>
 <td><img src="https://github.com/alexanderjohnso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderjohnso/ModelFrame"><b>alexanderjohnso/ModelFrame</b></a><br><sub>Edge-Powered ModelFrame empowers scalable, intelligent data pipelines through real-time auto-scaling and streamlined da…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">92</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/crypto-ai-platforms"><b>prp-e/crypto-ai-platforms</b></a><br><sub>AI Platforms and Services accepting cryptocurrencies as a form of payment</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">93</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/maralgpt"><b>prp-e/maralgpt</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">94</td>
 <td><img src="https://github.com/wassemalaaiddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wassemalaaiddin/Credit-Card-Checker"><b>wassemalaaiddin/Credit-Card-Checker</b></a><br><sub>Credit Card Checker Using Python</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">95</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/maryjane"><b>pylover/maryjane</b></a><br><sub>Simple Task runner including watcher</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">96</td>
 <td><img src="https://github.com/iliaxp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iliaxp/iliDownloader"><b>iliaxp/iliDownloader</b></a><br><sub>iliDownloader is a simple yet powerful Android app that allows you to effortlessly download Instagram content without l…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">97</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/jarvis"><b>prp-e/jarvis</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">98</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/pyvalidate"><b>pylover/pyvalidate</b></a><br><sub>Python method parameter validation &#64;decorator.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">99</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/tuner"><b>pylover/tuner</b></a><br><sub>Simple music instrument tuner.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">100</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/BYOOS"><b>prp-e/BYOOS</b></a><br><sub>Build your own operating system.</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>Assembly</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/iranian_news_agencies"><b>prp-e/iranian&#95;news&#95;agencies</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/aminkhaasteh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aminkhaasteh/n8n-rtl-text-handler"><b>aminkhaasteh/n8n-rtl-text-handler</b></a><br><sub>JavaScript code to correctly render Persian/Arabic text in n8n&#39;s Edit Image node, handling shaping, RTL, and line break…</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/Mahanmmi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahanmmi/aut-95-grad-website-front"><b>Mahanmmi/aut-95-grad-website-front</b></a><br><sub>Front-end for AUT-CE-95 graduate website</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>Vue</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/network-interfaces"><b>pylover/network-interfaces</b></a><br><sub>Python library for representing and manipulating the /etc/network/interfaces</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">6</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/sshtuntap"><b>pylover/sshtuntap</b></a><br><sub>Linux TUN/TAP using ssh and python3</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">6</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/bddcli"><b>pylover/bddcli</b></a><br><sub>Test any command line interface in BDD manner.</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">4</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/FaroqueTech0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FaroqueTech0/rootrealm"><b>FaroqueTech0/rootrealm</b></a><br><sub>Advanced Android system tools for root, Shizuku, ADB, backup, debloating, and device management.</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/jails"><b>prp-e/jails</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,32 +728,34 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by Python (31 repositories)</summary>
+<summary><b>24 languages</b> — led by Python (28 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 31 | ████████ | 4.9k | #2 <a href="https://github.com/sanjeed5/awesome-cursor-rules-mdc">sanjeed5/awesome-cursor-rules-mdc</a> |
-| TypeScript | 15 | ███▉ | 1.5k | #8 <a href="https://github.com/Aslemammad/vitext">Aslemammad/vitext</a> |
-| No language detected | 11 | ██▉ | 1.2k | #4 <a href="https://github.com/AhmedBafkir/DLiPA">AhmedBafkir/DLiPA</a> |
-| JavaScript | 9 | ██▍ | 812 | #5 <a href="https://github.com/HosseinShabani/react-native-modern-datepicker">HosseinShabani/react-native-modern-date…</a> |
-| Jupyter Notebook | 7 | █▊ | 182 | #18 <a href="https://github.com/prp-e/persian_ocr_project">prp-e/persian&#95;ocr&#95;project</a> |
-| Kotlin | 5 | █▎ | 15k | #1 <a href="https://github.com/shihabal3amri/DiPlay">shihabal3amri/DiPlay</a> |
-| Vue | 3 | ▊ | 1.3k | #3 <a href="https://github.com/Zerx0r/Kage">Zerx0r/Kage</a> |
-| C++ | 2 | ▌ | 331 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
-| TeX | 2 | ▌ | 60 | #30 <a href="https://github.com/sweelam/microservices-architecture-talks">sweelam/microservices-architecture-talks</a> |
-| PHP | 2 | ▌ | 50 | #33 <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce">PhazeRoOman/thawani-for-woocommerce</a> |
-| HTML | 2 | ▌ | 49 | #32 <a href="https://github.com/HosseinShabani/pomodoro-app">HosseinShabani/pomodoro-app</a> |
+| Python | 28 | ████████ | 4.9k | #2 <a href="https://github.com/sanjeed5/awesome-cursor-rules-mdc">sanjeed5/awesome-cursor-rules-mdc</a> |
+| TypeScript | 15 | ████▎ | 1.5k | #8 <a href="https://github.com/Aslemammad/vitext">Aslemammad/vitext</a> |
+| No language detected | 15 | ████▎ | 1.3k | #4 <a href="https://github.com/AhmedBafkir/DLiPA">AhmedBafkir/DLiPA</a> |
+| JavaScript | 7 | ██ | 799 | #5 <a href="https://github.com/HosseinShabani/react-native-modern-datepicker">HosseinShabani/react-native-modern-date…</a> |
+| Jupyter Notebook | 7 | ██ | 182 | #18 <a href="https://github.com/prp-e/persian_ocr_project">prp-e/persian&#95;ocr&#95;project</a> |
+| Kotlin | 4 | █▏ | 15k | #1 <a href="https://github.com/shihabal3amri/DiPlay">shihabal3amri/DiPlay</a> |
+| Vue | 2 | ▋ | 1.3k | #3 <a href="https://github.com/Zerx0r/Kage">Zerx0r/Kage</a> |
+| C++ | 2 | ▋ | 331 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
+| Nim | 2 | ▋ | 64 | #33 <a href="https://github.com/foxoman/ned">foxoman/ned</a> |
+| TeX | 2 | ▋ | 60 | #31 <a href="https://github.com/sweelam/microservices-architecture-talks">sweelam/microservices-architecture-talks</a> |
+| PHP | 2 | ▋ | 50 | #35 <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce">PhazeRoOman/thawani-for-woocommerce</a> |
+| HTML | 2 | ▋ | 49 | #34 <a href="https://github.com/HosseinShabani/pomodoro-app">HosseinShabani/pomodoro-app</a> |
 | Go | 1 | ▎ | 157 | #12 <a href="https://github.com/Zerx0r/dvenom">Zerx0r/dvenom</a> |
 | Svelte | 1 | ▎ | 76 | #20 <a href="https://github.com/HosseinShabani/svelte-checkbox">HosseinShabani/svelte-checkbox</a> |
 | QML | 1 | ▎ | 59 | #26 <a href="https://github.com/foxoman/pdftoword">foxoman/pdftoword</a> |
-| C# | 1 | ▎ | 30 | #36 <a href="https://github.com/nRafinia/Emby.Subtitle.Subscene">nRafinia/Emby.Subtitle.Subscene</a> |
-| Lua | 1 | ▎ | 27 | #38 <a href="https://github.com/zidhuss/neotest-minitest">zidhuss/neotest-minitest</a> |
-| Shell | 1 | ▎ | 24 | #41 <a href="https://github.com/sanjeed5/new-mac-setup">sanjeed5/new-mac-setup</a> |
-| PLpgSQL | 1 | ▎ | 21 | #47 <a href="https://github.com/heydardsm/topn">heydardsm/topn</a> |
-| Dart | 1 | ▎ | 16 | #61 <a href="https://github.com/abom-me/Lockit">abom-me/Lockit</a> |
-| C | 1 | ▎ | 11 | #76 <a href="https://github.com/prp-e/NanOS-old">prp-e/NanOS-old</a> |
-| Java | 1 | ▎ | 10 | #79 <a href="https://github.com/salim3dd/MPSound_Local">salim3dd/MPSound&#95;Local</a> |
-| Assembly | 1 | ▎ | 7 | #92 <a href="https://github.com/prp-e/BYOOS">prp-e/BYOOS</a> |
+| Tree-sitter Query | 1 | ▎ | 53 | #27 <a href="https://github.com/foxoman/zed-nim">foxoman/zed-nim</a> |
+| C# | 1 | ▎ | 30 | #38 <a href="https://github.com/nRafinia/Emby.Subtitle.Subscene">nRafinia/Emby.Subtitle.Subscene</a> |
+| Lua | 1 | ▎ | 27 | #42 <a href="https://github.com/zidhuss/neotest-minitest">zidhuss/neotest-minitest</a> |
+| Shell | 1 | ▎ | 24 | #45 <a href="https://github.com/sanjeed5/new-mac-setup">sanjeed5/new-mac-setup</a> |
+| PLpgSQL | 1 | ▎ | 21 | #51 <a href="https://github.com/heydardsm/topn">heydardsm/topn</a> |
+| Dart | 1 | ▎ | 16 | #67 <a href="https://github.com/abom-me/Lockit">abom-me/Lockit</a> |
+| C | 1 | ▎ | 11 | #84 <a href="https://github.com/prp-e/NanOS-old">prp-e/NanOS-old</a> |
+| Java | 1 | ▎ | 10 | #87 <a href="https://github.com/salim3dd/MPSound_Local">salim3dd/MPSound&#95;Local</a> |
+| Assembly | 1 | ▎ | 7 | #100 <a href="https://github.com/prp-e/BYOOS">prp-e/BYOOS</a> |
 
 </details>
 
@@ -762,8 +764,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 6 stars; 150 attributed candidates are tracked.
-- 142 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
+- 140 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 46 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

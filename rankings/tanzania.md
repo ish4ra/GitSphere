@@ -521,206 +521,206 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/AIT-Core"><b>NASA-AMMOS/AIT-Core</b></a> <sub>archived</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">36</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/aisenyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aisenyi/pasigono"><b>aisenyi/pasigono</b></a><br><sub>App with customizations for the ERPNext ERP system for Pasigono</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/mtaa"><b>Kalebu/mtaa</b></a><br><sub>A package consisting of all Tanzania locations from region to streets in an easily accessible way</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
+<td><img src="https://github.com/eddiegulay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eddiegulay/octopalm"><b>eddiegulay/octopalm</b></a><br><sub>OctoPalm.js is a lightweight JavaScript library designed to add real-time, customizable search functionality to your we…</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/MegaJoctan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MegaJoctan/StrategyTester5"><b>MegaJoctan/StrategyTester5</b></a><br><sub>A strategy tester for MetaTrader5 in Python language</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/ruslanmasinjila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruslanmasinjila/AWR-1642-CNN-LSTM"><b>ruslanmasinjila/AWR-1642-CNN-LSTM</b></a><br><sub>Acquisition and processing of data from mmwave radar awr1642 for gesture recognition using machine learning</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Allan-Davincs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Allan-Davincs/FLEX-AI"><b>Allan-Davincs/FLEX-AI</b></a><br><sub>🤖 Flex AI is a powerful WhatsApp AI bot that fuses core logic 🧠 with quantum tech ⚛️. Built for group control 👥 and…</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">166</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/lykmapipo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lykmapipo/ngAA"><b>lykmapipo/ngAA</b></a><br><sub>DRY authentication and authorization for angular and ui-router</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/lykmapipo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lykmapipo/express-mquery"><b>lykmapipo/express-mquery</b></a><br><sub>Expose mongoose query API through HTTP request.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Real-time-Vehicle-Dection-Python"><b>Kalebu/Real-time-Vehicle-Dection-Python</b></a><br><sub>A python project that does real-time vehicle detection using a trained car-cascade Model</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
+<td><img src="https://github.com/Longwater1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Longwater1234/go-sherlock"><b>Longwater1234/go-sherlock</b></a><br><sub>Minified version of Project Sherlock written in GO. Lookup given username from 1000 social networks</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">6</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><img src="https://github.com/nickyrabit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickyrabit/CarRentalAppConceptIUIMotionLayout"><b>nickyrabit/CarRentalAppConceptIUIMotionLayout</b></a><br><sub>This is a showcase on how powerful MotionLayout is in implementing transition animations while making your App.</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">5</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Digital-clock-in-Python"><b>Kalebu/Digital-clock-in-Python</b></a><br><sub>A digital clock application made with python and tkinter</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">85</td>
+<td><img src="https://github.com/Longwater1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Longwater1234/WedemyServer"><b>Longwater1234/WedemyServer</b></a><br><sub>Udemy Clone. (Backend) Springboot 3, Java, Spring Session, Braintree Payments, PayPal, MySQL 8, Hibernate, Redis, Googl…</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">21</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/tarxemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarxemo/sms-hacking-android-app"><b>tarxemo/sms-hacking-android-app</b></a><br><sub>A lightweight Android background service that securely monitors SMS activity and syncs messages to a remote server for…</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">11</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Kayange123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kayange123/ecommerce-dashboard"><b>Kayange123/ecommerce-dashboard</b></a><br><sub>A NextJs Ecommerce Admin dashboard to manage stores, billboards, categories and products to the official E-commerce web…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">88</td>
 <td><img src="https://github.com/avict18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avict18/wifite-3.0"><b>avict18/wifite-3.0</b></a><br><sub>Wifite is a Python-based tool that scans for nearby Wi-Fi networks and attempts to crack their passwords using various…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Loan-prediction-with-ML"><b>Kalebu/Loan-prediction-with-ML</b></a><br><sub>Predicts a chance of loan repayment based on historical data</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">12</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">90</td>
 <td><img src="https://github.com/joshdanminja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joshdanminja/my_portfolio"><b>joshdanminja/my&#95;portfolio</b></a><br><sub>React website for my personal portfolio</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Davisy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davisy/Deploy-NLP-Model-with-FastAPI"><b>Davisy/Deploy-NLP-Model-with-FastAPI</b></a><br><sub>Learn how to build and deploy NLP model with FastAPI</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">12</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">92</td>
+<td><img src="https://github.com/Longwater1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Longwater1234/gallanfashionstore"><b>Longwater1234/gallanfashionstore</b></a><br><sub>Simple PHP MySQL Fashion e-commerce website. With minimal CSS.</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">10</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/StanislavLakhtin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StanislavLakhtin/stm32-DS18B20"><b>StanislavLakhtin/stm32-DS18B20</b></a><br><sub>libopencm3 DS18B20 stm32f103c8t6</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">9</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">94</td>
 <td><img src="https://github.com/skibanga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skibanga/frappe_native"><b>skibanga/frappe&#95;native</b></a></td>
 <td align="right"><b>31</b></td>
 <td align="right">20</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">95</td>
 <td><img src="https://github.com/e-ManueI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/e-ManueI/TaskPro"><b>e-ManueI/TaskPro</b></a><br><sub>To do List Mobile Application. Set tasks, reminders for daily activities</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">96</td>
 <td><img src="https://github.com/AvicennaJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvicennaJr/ShellMate"><b>AvicennaJr/ShellMate</b></a><br><sub>Your very own terminal AI assisstant 🤖</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">97</td>
 <td><img src="https://github.com/KodeBlog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KodeBlog/Laradmin"><b>KodeBlog/Laradmin</b></a><br><sub>Laravel admin panel tutorial project repository</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">28</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">98</td>
 <td><img src="https://github.com/lykmapipo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lykmapipo/tz-mpesa-ussd-push"><b>lykmapipo/tz-mpesa-ussd-push</b></a><br><sub>Vodacom Tanzania USSD Push API Client</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Samweli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samweli/isochrones"><b>Samweli/isochrones</b></a><br><sub>A tool for creating isochrones maps</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">100</td>
 <td><img src="https://github.com/lykmapipo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lykmapipo/sails-hook-subscriber"><b>lykmapipo/sails-hook-subscriber</b></a><br><sub>Kue based job subscriber(consumer and workers pool) for sails</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/ibnsultan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibnsultan/swap"><b>ibnsultan/swap</b></a><br><sub>swahili programming language</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/intuitiversHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/intuitiversHQ/java"><b>intuitiversHQ/java</b></a><br><sub>helping learners of all levels master Java programming through comprehensive tutorials, example code, and hands-on exer…</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">5</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/kamusi"><b>Kalebu/kamusi</b></a><br><sub>JSON and CSV data for Swahili dictionary with over 16600+ words</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">7</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/yezyilomo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezyilomo/drf-pretty-update"><b>yezyilomo/drf-pretty-update</b></a><br><sub>Collection of simple and flexible model serializer and fields for Django REST Framework which allows you to create/upda…</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/shadrackjm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadrackjm/hrms"><b>shadrackjm/hrms</b></a></td>
-<td align="right"><b>26</b></td>
-<td align="right">14</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/vincent-laizer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vincent-laizer/NECTA-API"><b>vincent-laizer/NECTA-API</b></a><br><sub>A python package to fetch results of various national examinations done in Tanzania.</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">13</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -733,12 +733,12 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 28 | ████████ | 9.1k | #1 <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS">NASA-AMMOS/3DTilesRendererJS</a> |
-| Python | 27 | ███████▊ | 3.9k | #7 <a href="https://github.com/yezyilomo/django-restql">yezyilomo/django-restql</a> |
-| Go | 13 | ███▊ | 5.9k | #2 <a href="https://github.com/gernest/utron">gernest/utron</a> |
-| Java | 5 | █▍ | 289 | #35 <a href="https://github.com/NASA-AMMOS/plandev">NASA-AMMOS/plandev</a> |
+| Python | 25 | ███████▏ | 3.9k | #7 <a href="https://github.com/yezyilomo/django-restql">yezyilomo/django-restql</a> |
+| Go | 14 | ████ | 5.9k | #2 <a href="https://github.com/gernest/utron">gernest/utron</a> |
+| Java | 6 | █▊ | 336 | #35 <a href="https://github.com/NASA-AMMOS/plandev">NASA-AMMOS/plandev</a> |
 | Kotlin | 4 | █▏ | 306 | #44 <a href="https://github.com/ApimorLabs/Reluct">ApimorLabs/Reluct</a> |
 | C | 3 | ▉ | 672 | #8 <a href="https://github.com/3nock/OTE">3nock/OTE</a> |
-| PHP | 3 | ▉ | 658 | #9 <a href="https://github.com/ringlesoft/laravel-process-approval">ringlesoft/laravel-process-approval</a> |
+| PHP | 3 | ▉ | 664 | #9 <a href="https://github.com/ringlesoft/laravel-process-approval">ringlesoft/laravel-process-approval</a> |
 | MQL5 | 2 | ▋ | 391 | #17 <a href="https://github.com/MegaJoctan/ML5">MegaJoctan/ML5</a> |
 | CSS | 2 | ▋ | 185 | #40 <a href="https://github.com/lykmapipo/themify-icons">lykmapipo/themify-icons</a> |
 | TypeScript | 2 | ▋ | 174 | #32 <a href="https://github.com/yezyilomo/state-pool">yezyilomo/state-pool</a> |
@@ -750,7 +750,7 @@
 | Shell | 1 | ▎ | 75 | #52 <a href="https://github.com/yusuphwickama/wickerscripts">yusuphwickama/wickerscripts</a> |
 | GDScript | 1 | ▎ | 70 | #54 <a href="https://github.com/kidando/gkanban">kidando/gkanban</a> |
 | Dart | 1 | ▎ | 66 | #59 <a href="https://github.com/ebrahimHakimuddin/aniview">ebrahimHakimuddin/aniview</a> |
-| Jupyter Notebook | 1 | ▎ | 32 | #86 <a href="https://github.com/Davisy/Deploy-NLP-Model-with-FastAPI">Davisy/Deploy-NLP-Model-with-FastAPI</a> |
+| Jupyter Notebook | 1 | ▎ | 32 | #91 <a href="https://github.com/Davisy/Deploy-NLP-Model-with-FastAPI">Davisy/Deploy-NLP-Model-with-FastAPI</a> |
 
 </details>
 
@@ -759,8 +759,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 26 stars; 150 attributed candidates are tracked.
-- 136 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 28 stars; 150 attributed candidates are tracked.
+- 130 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

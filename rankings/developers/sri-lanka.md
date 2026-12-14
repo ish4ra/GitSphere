@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerasw"><b>sameerasw.com</b></a><br><sub>&#64;sameerasw</sub></td>
-<td align="right"><b>1,116</b></td>
+<td align="right"><b>1,117</b></td>
 <td align="right">135</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -459,14 +459,14 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/avincodes"><img src="https://avatars.githubusercontent.com/u/66766682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avincodes"><b>Avin Indrasoma</b></a><br><sub>&#64;avincodes</sub></td>
-<td align="right"><b>281</b></td>
+<td align="right"><b>280</b></td>
 <td align="right">91</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/BlackAmda"><img src="https://avatars.githubusercontent.com/u/83172207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlackAmda"><b>Achintha Bandara ✅</b></a><br><sub>&#64;BlackAmda</sub></td>
-<td align="right"><b>277</b></td>
+<td align="right"><b>276</b></td>
 <td align="right">17</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -480,28 +480,28 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/Malith-Rukshan"><img src="https://avatars.githubusercontent.com/u/85282650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Malith-Rukshan"><b>Malith Rukshan</b></a><br><sub>&#64;Malith-Rukshan</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>269</b></td>
 <td align="right">22</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/Nadeera3784"><img src="https://avatars.githubusercontent.com/u/22231476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nadeera3784"><b>Nadeera Sampath</b></a><br><sub>&#64;Nadeera3784</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>264</b></td>
 <td align="right">689</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/kdjayakody"><img src="https://avatars.githubusercontent.com/u/39383855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kdjayakody"><b>KD Jayakody</b></a><br><sub>&#64;kdjayakody</sub></td>
-<td align="right"><b>263</b></td>
-<td align="right">77</td>
+<td align="right"><b>264</b></td>
+<td align="right">78</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/Mindula-Dilthushan"><img src="https://avatars.githubusercontent.com/u/66836116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mindula-Dilthushan"><b>Mindula Dilthushan Manamperi</b></a><br><sub>&#64;Mindula-Dilthushan</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">380</td>
 <td><sub>Matara, Sri Lanka</sub></td>
 </tr>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/Gimsara2004"><img src="https://avatars.githubusercontent.com/u/221732120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gimsara2004"><b>Gimsara Pieris</b></a><br><sub>&#64;Gimsara2004</sub></td>
-<td align="right"><b>250</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">22</td>
 <td><sub>Gampaha</sub></td>
 </tr>

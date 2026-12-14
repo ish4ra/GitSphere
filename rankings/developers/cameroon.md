@@ -122,22 +122,22 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AssahBismarkabah"><b>Assah Bismark</b></a><br><sub>&#64;AssahBismarkabah</sub></td>
-<td align="right"><b>269</b></td>
-<td align="right">82</td>
-<td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/revbukola"><img src="https://avatars.githubusercontent.com/u/36508202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/revbukola"><b>Bukola Adetayo</b></a><br><sub>&#64;revbukola</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">2</td>
 <td><sub>West</sub></td>
 </tr>
 <tr>
+<td align="right">16</td>
+<td><a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AssahBismarkabah"><b>Assah Bismark</b></a><br><sub>&#64;AssahBismarkabah</sub></td>
+<td align="right"><b>267</b></td>
+<td align="right">82</td>
+<td><sub>Cameroon</sub></td>
+</tr>
+<tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Level237"><img src="https://avatars.githubusercontent.com/u/84333489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Level237"><b>Balep Martin</b></a><br><sub>&#64;Level237</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">123</td>
 <td><sub>Douala-Cameroun</sub></td>
 </tr>
@@ -276,38 +276,38 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/solonkonora"><img src="https://avatars.githubusercontent.com/u/79814497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solonkonora"><b>Nkwada Nora Solonko</b></a><br><sub>&#64;solonkonora</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">91</td>
-<td><sub>Yaounde, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/king-martinien"><img src="https://avatars.githubusercontent.com/u/78806042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/king-martinien"><b>FOKOUE NKALLA MARTINIEN</b></a><br><sub>&#64;king-martinien</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">41</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
-<td><a href="https://github.com/ngalamac"><img src="https://avatars.githubusercontent.com/u/101755007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngalamac"><b>Ngala Mac</b></a><br><sub>&#64;ngalamac</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">95</td>
-<td><sub>Yaounde, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
+<td align="right">38</td>
 <td><a href="https://github.com/nHallecn"><img src="https://avatars.githubusercontent.com/u/194891014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nHallecn"><b>NJI HALLE CHO-NKWENTI</b></a><br><sub>&#64;nHallecn</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">83</td>
 <td><sub>Yaounde, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">39</td>
+<td><a href="https://github.com/ngalamac"><img src="https://avatars.githubusercontent.com/u/101755007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngalamac"><b>Ngala Mac</b></a><br><sub>&#64;ngalamac</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">95</td>
+<td><sub>Yaounde, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/RMPR"><img src="https://avatars.githubusercontent.com/u/23162145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RMPR"><b>Paul Mairo</b></a><br><sub>&#64;RMPR</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">171</td>
 <td><sub>Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/solonkonora"><img src="https://avatars.githubusercontent.com/u/79814497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solonkonora"><b>Nkwada Nora Solonko</b></a><br><sub>&#64;solonkonora</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">91</td>
+<td><sub>Yaounde, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -1638,7 +1638,7 @@
 | Douala-Cameroon | 8 | ▋ | #78 <a href="https://github.com/DipandaAser">&#64;DipandaAser</a> |
 | Yaoundé - Cameroon | 7 | ▌ | #79 <a href="https://github.com/na2axl">&#64;na2axl</a> |
 | Yaounde-Cameroon | 7 | ▌ | #207 <a href="https://github.com/bendevtech16">&#64;bendevtech16</a> |
-| West | 4 | ▎ | #16 <a href="https://github.com/revbukola">&#64;revbukola</a> |
+| West | 4 | ▎ | #15 <a href="https://github.com/revbukola">&#64;revbukola</a> |
 | Buea-Cameroon | 4 | ▎ | #163 <a href="https://github.com/yaya-mamoudou">&#64;yaya-mamoudou</a> |
 | Africa | 4 | ▎ | #449 <a href="https://github.com/CIPHER0930">&#64;CIPHER0930</a> |
 

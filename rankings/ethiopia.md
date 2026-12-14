@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/php-to-do-list"><b>codingWithElias/php-to-do-list</b></a><br><sub>PHP (PDO), MYSQL and JQuery AJAX Full Project from Scratch.</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">57</td>
-<td>PHP</td>
+<td><img src="https://github.com/BrockMekonnen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrockMekonnen/go-clean-starter"><b>BrockMekonnen/go-clean-starter</b></a><br><sub>This is a clean architecture starter template for Golang applications, designed with modularity and scalability in mind.</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">5</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/online-book-store"><b>codingWithElias/online-book-store</b></a><br><sub>Online Book Store - Full PHP &amp; MYSQL Project</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">38</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/hawire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hawire/Xubuntu-OS-24.04"><b>hawire/Xubuntu-OS-24.04</b></a></td>
-<td align="right"><b>54</b></td>
+<td><img src="https://github.com/nibmangit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nibmangit/Manjaro-Linux-OS-installation-"><b>nibmangit/Manjaro-Linux-OS-installation-</b></a></td>
+<td align="right"><b>56</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
+<td align="right">99</td>
+<td><img src="https://github.com/yonassera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yonassera/Zorin-OS"><b>yonassera/Zorin-OS</b></a><br><sub>This repository provides the installation step, system call implementation and other info about Zorin OS.</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/0xfke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xfke/Malware-Detection-and-Analysis-using-Machine-Learning"><b>0xfke/Malware-Detection-and-Analysis-using-Machine-Learning</b></a><br><sub>Malware🦠 Detection and Analysis using Machine Learning (MDAML) is designed to provide users with an intuitive interfac…</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">21</td>
-<td>Jupyter Notebook</td>
+<td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/php-to-do-list"><b>codingWithElias/php-to-do-list</b></a><br><sub>PHP (PDO), MYSQL and JQuery AJAX Full Project from Scratch.</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">57</td>
+<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -728,30 +728,29 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by C (16 repositories)</summary>
+<summary><b>19 languages</b> — led by C (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | C | 16 | ████████ | 1.2k | #34 <a href="https://github.com/degnethab/Ubuntu-25.04-Server-OS">degnethab/Ubuntu-25.04-Server-OS</a> |
 | Dart | 15 | ███████▌ | 2.9k | #2 <a href="https://github.com/devefy/Flutter-Story-App-UI">devefy/Flutter-Story-App-UI</a> |
-| PHP | 13 | ██████▌ | 1.1k | #16 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
+| PHP | 12 | ██████ | 1.0k | #16 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | Python | 11 | █████▌ | 2.6k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
 | TypeScript | 10 | █████ | 1.1k | #11 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
 | No language detected | 8 | ████ | 746 | #14 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
+| C++ | 6 | ███ | 370 | #72 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | Rust | 5 | ██▌ | 5.1k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
-| C++ | 5 | ██▌ | 314 | #72 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | JavaScript | 4 | ██ | 360 | #19 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █ | 941 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █ | 192 | #32 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
+| Go | 2 | █ | 148 | #39 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |
 | Nix | 1 | ▌ | 836 | #4 <a href="https://github.com/frectonz/pglite-fusion">frectonz/pglite-fusion</a> |
 | Java | 1 | ▌ | 240 | #13 <a href="https://github.com/37214728aaa/android_key_logger">37214728aaa/android&#95;key&#95;logger</a> |
 | Emacs Lisp | 1 | ▌ | 156 | #22 <a href="https://github.com/yilkalargaw/org-auto-tangle">yilkalargaw/org-auto-tangle</a> |
-| Go | 1 | ▌ | 92 | #39 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |
 | Elm | 1 | ▌ | 89 | #41 <a href="https://github.com/frectonz/octopod">frectonz/octopod</a> |
 | HTML | 1 | ▌ | 77 | #50 <a href="https://github.com/Ab-Abu-21/OSSP_Project">Ab-Abu-21/OSSP&#95;Project</a> |
 | Shell | 1 | ▌ | 59 | #90 <a href="https://github.com/hmhard/ethiopian-books">hmhard/ethiopian-books</a> |
 | SCSS | 1 | ▌ | 58 | #92 <a href="https://github.com/Chapa-Et/ethiopianlogos">Chapa-Et/ethiopianlogos</a> |
-| Jupyter Notebook | 1 | ▌ | 52 | #100 <a href="https://github.com/0xfke/Malware-Detection-and-Analysis-using-Machine-Learning">0xfke/Malware-Detection-and-Analysis-us…</a> |
 
 </details>
 
@@ -760,8 +759,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 52 stars; 150 attributed candidates are tracked.
-- 126 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 54 stars; 150 attributed candidates are tracked.
+- 118 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

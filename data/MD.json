@@ -5,7 +5,7 @@
 "country": {"code":"MD","name":"Moldova","slug":"moldova"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":59,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":130,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":126,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":59,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":129,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":126,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNjM5MTAwNjM=","name":"bun","nameWithOwner":"uptrace/bun","url":"https://github.com/uptrace/bun","description":"SQL-first Golang ORM","stars":5014,"forks":323,"primaryLanguage":"Go","license":{"spdxId":"BSD-2-Clause"},"createdAt":"2021-05-03T11:40:52Z","pushedAt":"2026-11-27T15:10:28Z","archived":false,"owner":{"login":"uptrace","name":"Uptrace","type":"Organization","url":"https://github.com/uptrace","location":"Moldova","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"R_kgDOGka1Tg","name":"uptrace","nameWithOwner":"uptrace/uptrace","url":"https://github.com/uptrace/uptrace","description":"Open source APM: OpenTelemetry traces, metrics, and logs","stars":4323,"forks":221,"primaryLanguage":"Go","license":{"spdxId":"AGPL-3.0"},"createdAt":"2021-12-22T11:53:18Z","pushedAt":"2026-12-07T14:36:33Z","archived":false,"owner":{"login":"uptrace","name":"Uptrace","type":"Organization","url":"https://github.com/uptrace","location":"Moldova","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOH4Ap5w","name":"remix-docs-gen","nameWithOwner":"sandulat/remix-docs-gen","url":"https://github.com/sandulat/remix-docs-gen","description":"Automatically document all of your Remix loaders and actions typings per each route. 📚","stars":60,"forks":1,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-08-24T15:53:54Z","pushedAt":"2022-10-10T22:04:02Z","archived":false,"owner":{"login":"sandulat","name":"Stratulat Alexandru","type":"User","url":"https://github.com/sandulat","location":"Moldova, Republic Of","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyMzA4MTE0ODI=","name":"reminders-cli","nameWithOwner":"gophertuts/reminders-cli","url":"https://github.com/gophertuts/reminders-cli","description":"Reminders CLI app in Go","stars":59,"forks":24,"primaryLanguage":"Go","license":null,"createdAt":"2019-12-29T22:39:32Z","pushedAt":"2022-12-11T18:45:47Z","archived":false,"owner":{"login":"gophertuts","name":"GopherTuts","type":"Organization","url":"https://github.com/gophertuts","location":"Republic of Moldova","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "65d2485afcae7234",
-"updatedAt": "2026-12-14T01:10:59.084Z",
+"contentHash": "3182c48842945a94",
+"updatedAt": "2026-12-14T01:54:34.165Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-14T01:10:59.084Z"
+"generatedAt": "2026-12-14T01:54:34.165Z"
 }

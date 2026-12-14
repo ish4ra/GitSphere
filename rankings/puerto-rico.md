@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 762</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 933</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/ajy0127.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajy0127/grc_portfolio"><b>ajy0127/grc&#95;portfolio</b></a><br><sub>This GRC Portfolio Hub is my initiative to empower GRC professionals in showcasing their practical AWS GRC engineering…</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">39</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/blimpllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blimpllc/django-websocket-request-example"><b>blimpllc/django-websocket-request-example</b></a> <sub>archived</sub><br><sub>Demo application for django-websocket-request</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">17</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/ajy0127.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajy0127/grc_portfolio"><b>ajy0127/grc&#95;portfolio</b></a><br><sub>This GRC Portfolio Hub is my initiative to empower GRC professionals in showcasing their practical AWS GRC engineering…</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">39</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/rebelinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebelinux/Veeam.Diagrammer"><b>rebelinux/Veeam.Diagrammer</b></a> <sub>archived</sub><br><sub>Veeam Diagrammer: A #powershell module to automatically generate Veeam Backup &amp; Replication resource topology diagrams…</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">7</td>
-<td>PowerShell</td>
+<td><img src="https://github.com/ajy0127.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajy0127/thegrcengineeringbook"><b>ajy0127/thegrcengineeringbook</b></a><br><sub>The GitHub repo for the GRC Engineering For AWS Book. Everything You Need to Become a GRC Engineer in the Cloud GRC eng…</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">27</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,24 +728,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>25 languages</b> — led by Python (15 repositories)</summary>
+<summary><b>25 languages</b> — led by Python (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 15 | ████████ | 6.4k | #5 <a href="https://github.com/darkoperator/dnsrecon">darkoperator/dnsrecon</a> |
-| JavaScript | 14 | ███████▌ | 2.0k | #21 <a href="https://github.com/EsotericSoftware/spine-scripts">EsotericSoftware/spine-scripts</a> |
-| Java | 12 | ██████▍ | 5.6k | #7 <a href="https://github.com/EsotericSoftware/kryonet">EsotericSoftware/kryonet</a> |
-| No language detected | 11 | █████▉ | 4.1k | #6 <a href="https://github.com/WalterInSH/risk-management-note">WalterInSH/risk-management-note</a> |
-| Shell | 8 | ████▎ | 3.0k | #10 <a href="https://github.com/jgmdev/ddos-deflate">jgmdev/ddos-deflate</a> |
-| PowerShell | 8 | ████▎ | 2.4k | #9 <a href="https://github.com/darkoperator/Posh-SSH">darkoperator/Posh-SSH</a> |
-| Rust | 4 | ██▏ | 478 | #33 <a href="https://github.com/shawntabrizi/substrate-collectables-workshop">shawntabrizi/substrate-collectables-wor…</a> |
-| HTML | 3 | █▋ | 6.9k | #1 <a href="https://github.com/EsotericSoftware/kryo">EsotericSoftware/kryo</a> |
-| Ruby | 3 | █▋ | 753 | #20 <a href="https://github.com/darkoperator/Metasploit-Plugins">darkoperator/Metasploit-Plugins</a> |
-| PHP | 3 | █▋ | 309 | #41 <a href="https://github.com/gerardojbaez/laraplans">gerardojbaez/laraplans</a> |
-| TypeScript | 2 | █▏ | 4.9k | #3 <a href="https://github.com/sodiray/radash">sodiray/radash</a> |
-| Lua | 2 | █▏ | 4.2k | #4 <a href="https://github.com/josean-dev/dev-environment-files">josean-dev/dev-environment-files</a> |
-| CoffeeScript | 2 | █▏ | 782 | #12 <a href="https://github.com/elving/swag">elving/swag</a> |
-| Clojure | 2 | █▏ | 145 | #68 <a href="https://github.com/pkpkpk/cljs-node-io">pkpkpk/cljs-node-io</a> |
+| Python | 16 | ████████ | 6.4k | #5 <a href="https://github.com/darkoperator/dnsrecon">darkoperator/dnsrecon</a> |
+| JavaScript | 14 | ███████ | 2.0k | #21 <a href="https://github.com/EsotericSoftware/spine-scripts">EsotericSoftware/spine-scripts</a> |
+| Java | 12 | ██████ | 5.6k | #7 <a href="https://github.com/EsotericSoftware/kryonet">EsotericSoftware/kryonet</a> |
+| No language detected | 11 | █████▌ | 4.1k | #6 <a href="https://github.com/WalterInSH/risk-management-note">WalterInSH/risk-management-note</a> |
+| Shell | 8 | ████ | 3.0k | #10 <a href="https://github.com/jgmdev/ddos-deflate">jgmdev/ddos-deflate</a> |
+| PowerShell | 7 | ███▌ | 2.3k | #9 <a href="https://github.com/darkoperator/Posh-SSH">darkoperator/Posh-SSH</a> |
+| Rust | 4 | ██ | 478 | #33 <a href="https://github.com/shawntabrizi/substrate-collectables-workshop">shawntabrizi/substrate-collectables-wor…</a> |
+| HTML | 3 | █▌ | 6.9k | #1 <a href="https://github.com/EsotericSoftware/kryo">EsotericSoftware/kryo</a> |
+| Ruby | 3 | █▌ | 753 | #20 <a href="https://github.com/darkoperator/Metasploit-Plugins">darkoperator/Metasploit-Plugins</a> |
+| PHP | 3 | █▌ | 309 | #41 <a href="https://github.com/gerardojbaez/laraplans">gerardojbaez/laraplans</a> |
+| TypeScript | 2 | █ | 4.9k | #3 <a href="https://github.com/sodiray/radash">sodiray/radash</a> |
+| Lua | 2 | █ | 4.2k | #4 <a href="https://github.com/josean-dev/dev-environment-files">josean-dev/dev-environment-files</a> |
+| CoffeeScript | 2 | █ | 782 | #12 <a href="https://github.com/elving/swag">elving/swag</a> |
+| Clojure | 2 | █ | 145 | #68 <a href="https://github.com/pkpkpk/cljs-node-io">pkpkpk/cljs-node-io</a> |
 | C++ | 1 | ▌ | 5.4k | #2 <a href="https://github.com/EsotericSoftware/spine-runtimes">EsotericSoftware/spine-runtimes</a> |
 | QML | 1 | ▌ | 628 | #13 <a href="https://github.com/Cuperino/QPrompt-Teleprompter">Cuperino/QPrompt-Teleprompter</a> |
 | Objective-C | 1 | ▌ | 533 | #19 <a href="https://github.com/gcollazo/mongodbapp">gcollazo/mongodbapp</a> |
@@ -765,8 +765,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 44 stars; 150 attributed candidates are tracked.
-- 127 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 46 stars; 150 attributed candidates are tracked.
+- 123 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

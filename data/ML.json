@@ -5,7 +5,7 @@
 "country": {"code":"ML","name":"Mali","slug":"mali"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":80,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":150,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":18,"terms":80,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1MzkxMTM0NA==","name":"tikzedt","nameWithOwner":"mkantem/tikzedt","url":"https://github.com/mkantem/tikzedt","description":"TikzEdt is a combined WYSIWYG/text editor designed for editing Tikz code.","stars":26,"forks":4,"primaryLanguage":"C#","license":null,"createdAt":"2016-03-15T03:24:03Z","pushedAt":"2020-07-09T13:45:02Z","archived":false,"owner":{"login":"mkantem","name":"Kante Mahamadou","type":"User","url":"https://github.com/mkantem","location":"Mali","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDOMzmNdg","name":"journey_world","nameWithOwner":"minato223/journey_world","url":"https://github.com/minato223/journey_world","description":null,"stars":24,"forks":4,"primaryLanguage":"Dart","license":null,"createdAt":"2024-09-18T16:00:14Z","pushedAt":"2024-09-19T16:44:48Z","archived":false,"owner":{"login":"minato223","name":"Lamine Diarra","type":"User","url":"https://github.com/minato223","location":"Bamako | Mali","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-13"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNzEyODc5MzA=","name":"shopping-cart","nameWithOwner":"dmbaye/shopping-cart","url":"https://github.com/dmbaye/shopping-cart","description":null,"stars":1,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2019-02-18T13:19:52Z","pushedAt":"2023-01-05T03:39:22Z","archived":false,"owner":{"login":"dmbaye","name":"Djibril M'Baye","type":"User","url":"https://github.com/dmbaye","location":"Mali","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOI-gccA","name":"IkaAutoEcoleWordPress","nameWithOwner":"Dmchez33/IkaAutoEcoleWordPress","url":"https://github.com/Dmchez33/IkaAutoEcoleWordPress","description":null,"stars":1,"forks":0,"primaryLanguage":"PHP","license":{"spdxId":"NOASSERTION"},"createdAt":"2023-02-16T06:42:22Z","pushedAt":"2023-02-16T06:46:24Z","archived":false,"owner":{"login":"Dmchez33","name":"Idrissa DEMBELE","type":"User","url":"https://github.com/Dmchez33","location":"Bamako","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "dbd1bab291c32347",
-"updatedAt": "2026-12-13T08:06:23.782Z",
+"contentHash": "6f97aa68739d93c3",
+"updatedAt": "2026-12-14T01:54:34.165Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-13T08:06:23.782Z"
+"generatedAt": "2026-12-14T01:54:34.165Z"
 }

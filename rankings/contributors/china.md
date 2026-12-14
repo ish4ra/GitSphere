@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;399k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>156</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;399k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CN.json">JSON</a>
 
 </div>
 
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,173 followers</sub></td>
+<td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist · 14,174 followers</sub></td>
 <td align="right"><b>7,264</b></td>
 <td align="right">5,462</td>
 <td align="right">1,301</td>
@@ -377,7 +377,16 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/martinadamsdev"><img src="https://avatars.githubusercontent.com/u/51536312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinadamsdev"><b>martinadamsdev</b></a><br><sub>&#64;martinadamsdev · 258 followers</sub></td>
+<td><a href="https://github.com/lemonhall"><img src="https://avatars.githubusercontent.com/u/637919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemonhall"><b>lemonhall</b></a><br><sub>&#64;lemonhall · 154 followers</sub></td>
+<td align="right"><b>1,152</b></td>
+<td align="right">1,048</td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/martinadamsdev"><img src="https://avatars.githubusercontent.com/u/51536312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinadamsdev"><b>martinadamsdev</b></a><br><sub>&#64;martinadamsdev · 257 followers</sub></td>
 <td align="right"><b>1,141</b></td>
 <td align="right">1,112</td>
 <td align="right">1</td>
@@ -385,22 +394,13 @@
 <td align="right">23</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/leoembeddeder"><img src="https://avatars.githubusercontent.com/u/150878188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leoembeddeder"><b>sensory</b></a><br><sub>&#64;leoembeddeder · 152 followers</sub></td>
 <td align="right"><b>1,134</b></td>
 <td align="right">16</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1,015</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/lemonhall"><img src="https://avatars.githubusercontent.com/u/637919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemonhall"><b>lemonhall</b></a><br><sub>&#64;lemonhall · 155 followers</sub></td>
-<td align="right"><b>1,053</b></td>
-<td align="right">948</td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -1037,7 +1037,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [yetone](https://github.com/yetone) <sub>&#64;yetone</sub> | **2,316** | #3 |
-| 🥈 | [sensory](https://github.com/leoembeddeder) <sub>&#64;leoembeddeder</sub> | **1,015** | #41 |
+| 🥈 | [sensory](https://github.com/leoembeddeder) <sub>&#64;leoembeddeder</sub> | **1,015** | #42 |
 | 🥉 | [PerryLink](https://github.com/PerryLink) <sub>&#64;PerryLink</sub> | **969** | #2 |
 | 4 | [2233admin](https://github.com/2233admin) <sub>&#64;2233admin</sub> | **900** | #9 |
 | 5 | [luo jiyin](https://github.com/luojiyin1987) <sub>&#64;luojiyin1987</sub> | **798** | #8 |

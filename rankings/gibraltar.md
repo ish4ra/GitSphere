@@ -591,136 +591,136 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/VladimirHumeniuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VladimirHumeniuk/formy"><b>VladimirHumeniuk/formy</b></a><br><sub>responsive and friendly contact form</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">6</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/llmora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/llmora/eepeep"><b>llmora/eepeep</b></a><br><sub>Easily dump EEPROMs using an Arduino</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/desktop-app-ui"><b>ivpn/desktop-app-ui</b></a> <sub>archived</sub><br><sub>Official IVPN Desktop app (legacy version)</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">13</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/desktop-app-ui2"><b>ivpn/desktop-app-ui2</b></a> <sub>archived</sub><br><sub>IVPN Desktop app</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">11</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/dummy-ui"><b>Holo-Host/dummy-ui</b></a><br><sub>Example holo-rsm ui for dummy happ using the web-sdk</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/loader"><b>Holo-Host/loader</b></a><br><sub>A JavaScript framework to bootstrap loading of a P2P Holochain app in a web browser via Holo hosting services.</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/wasm-key-manager"><b>Holo-Host/wasm-key-manager</b></a><br><sub>Holochain-compatible key management for Holo web users</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/holo-hosting-app-proto"><b>Holo-Host/holo-hosting-app-proto</b></a> <sub>archived</sub><br><sub>Holo hosting app prototype (superseded by Holo Hosting App)</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
+<td><img src="https://github.com/VladimirHumeniuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VladimirHumeniuk/gulp-boilerplate"><b>VladimirHumeniuk/gulp-boilerplate</b></a><br><sub>Gulp boilerplate</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">6</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/holojs-sample-app"><b>Holo-Host/holojs-sample-app</b></a> <sub>archived</sub><br><sub>Simple reference hApp for testing Holo Hosting and holo.js communication</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Industrial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Industrial/reflex"><b>Industrial/reflex</b></a> <sub>archived</sub><br><sub>React Framework for Deno and Oak</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/DRGNSRC"><b>miohtama/DRGNSRC</b></a><br><sub>DOS version of Double Dragon II: The Revenge DRGNSRC dump</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">11</td>
 <td>Assembly</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/hclient"><b>Holo-Host/hclient</b></a><br><sub>Client side javascript module for converting a Holochain web UI to be Holo enabled</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/ico"><b>Holo-Host/ico</b></a><br><sub>Ethereum smart contracts for the Holo ICO / crowd sale. Includes the ERC-20 token contract that models surrogate fuel t…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/holo-hosting-app-gui"><b>Holo-Host/holo-hosting-app-gui</b></a><br><sub>A simple and clean UI pairing with the Holo Hosting App to provide a space for Hosts and App Providers to interact when…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/talking-stickies"><b>Holo-Host/talking-stickies</b></a></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/holo-host-tools"><b>Holo-Host/holo-host-tools</b></a><br><sub>Command-line tools for working with the Holo Host whitelist, ZeroTier network, etc.</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/miohtama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miohtama/opsec"><b>miohtama/opsec</b></a><br><sub>OPSEC - Operations Security</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">5</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/desktop-app-cli"><b>ivpn/desktop-app-cli</b></a> <sub>archived</sub><br><sub>Official IVPN command-line interface (CLI)</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/hcadmin-proto-gui"><b>Holo-Host/hcadmin-proto-gui</b></a> <sub>archived</sub><br><sub>App manager for Holochain prototype (superseded by Holoscape)</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">2</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/accountant-app"><b>Holo-Host/accountant-app</b></a> <sub>archived</sub><br><sub>The DNA used by Holo Hosts to record service logs</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">1</td>
-<td>Rust</td>
 </tr>
 </tbody>
 </table>
@@ -728,33 +728,33 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by JavaScript (25 repositories)</summary>
+<summary><b>23 languages</b> — led by JavaScript (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 25 | ████████ | 3.0k | #2 <a href="https://github.com/gnosis/MultiSigWallet">gnosis/MultiSigWallet</a> |
-| TypeScript | 12 | ███▉ | 1.0k | #12 <a href="https://github.com/Holo-Host/web-sdk">Holo-Host/web-sdk</a> |
-| Rust | 12 | ███▉ | 433 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
-| Python | 9 | ██▉ | 1.7k | #1 <a href="https://github.com/TokenMarketNet/smart-contracts">TokenMarketNet/smart-contracts</a> |
+| JavaScript | 26 | ████████ | 3.0k | #2 <a href="https://github.com/gnosis/MultiSigWallet">gnosis/MultiSigWallet</a> |
+| TypeScript | 12 | ███▊ | 1.0k | #12 <a href="https://github.com/Holo-Host/web-sdk">Holo-Host/web-sdk</a> |
+| Rust | 11 | ███▍ | 415 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
+| Python | 9 | ██▊ | 1.7k | #1 <a href="https://github.com/TokenMarketNet/smart-contracts">TokenMarketNet/smart-contracts</a> |
 | Vue | 6 | █▉ | 315 | #16 <a href="https://github.com/ivpn/ivpn.net">ivpn/ivpn.net</a> |
-| Go | 5 | █▋ | 758 | #5 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |
+| Go | 5 | █▌ | 758 | #5 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |
 | Solidity | 4 | █▎ | 600 | #8 <a href="https://github.com/gnosis/conditional-tokens-contracts">gnosis/conditional-tokens-contracts</a> |
 | CSS | 4 | █▎ | 176 | #35 <a href="https://github.com/TokenMarketNet/ethereum-smart-contract-transaction-demo">TokenMarketNet/ethereum-smart-contract-…</a> |
-| C | 3 | █ | 950 | #6 <a href="https://github.com/ivpn/android-app">ivpn/android-app</a> |
-| Swift | 3 | █ | 678 | #3 <a href="https://github.com/ivpn/ios-app">ivpn/ios-app</a> |
-| Shell | 3 | █ | 417 | #9 <a href="https://github.com/miohtama/ztanesh">miohtama/ztanesh</a> |
+| C | 3 | ▉ | 950 | #6 <a href="https://github.com/ivpn/android-app">ivpn/android-app</a> |
+| Swift | 3 | ▉ | 678 | #3 <a href="https://github.com/ivpn/ios-app">ivpn/ios-app</a> |
+| Shell | 3 | ▉ | 417 | #9 <a href="https://github.com/miohtama/ztanesh">miohtama/ztanesh</a> |
 | C# | 2 | ▋ | 592 | #4 <a href="https://github.com/PeterKottas/DotNetCore.WindowsService">PeterKottas/DotNetCore.WindowsService</a> |
 | No language detected | 2 | ▋ | 162 | #19 <a href="https://github.com/gnosis/GECO">gnosis/GECO</a> |
-| Jupyter Notebook | 1 | ▍ | 91 | #31 <a href="https://github.com/gnosis/prediction-market-agent">gnosis/prediction-market-agent</a> |
-| TeX | 1 | ▍ | 91 | #32 <a href="https://github.com/gnosis/dex-research">gnosis/dex-research</a> |
-| Dart | 1 | ▍ | 77 | #34 <a href="https://github.com/cdharris/flutter_duration_picker">cdharris/flutter&#95;duration&#95;picker</a> |
-| C++ | 1 | ▍ | 46 | #52 <a href="https://github.com/gnosis/dex-zksnarks">gnosis/dex-zksnarks</a> |
-| Nix | 1 | ▍ | 34 | #69 <a href="https://github.com/Holo-Host/hds-releases">Holo-Host/hds-releases</a> |
-| Java | 1 | ▍ | 28 | #81 <a href="https://github.com/quedexnet/java-market-maker">quedexnet/java-market-maker</a> |
-| HTML | 1 | ▍ | 23 | #89 <a href="https://github.com/Holo-Host/holojs-sample-app">Holo-Host/holojs-sample-app</a> |
-| Assembly | 1 | ▍ | 22 | #91 <a href="https://github.com/miohtama/DRGNSRC">miohtama/DRGNSRC</a> |
-| Svelte | 1 | ▍ | 21 | #95 <a href="https://github.com/Holo-Host/talking-stickies">Holo-Host/talking-stickies</a> |
-| Ruby | 1 | ▍ | 20 | #96 <a href="https://github.com/Holo-Host/holo-host-tools">Holo-Host/holo-host-tools</a> |
+| Jupyter Notebook | 1 | ▎ | 91 | #31 <a href="https://github.com/gnosis/prediction-market-agent">gnosis/prediction-market-agent</a> |
+| TeX | 1 | ▎ | 91 | #32 <a href="https://github.com/gnosis/dex-research">gnosis/dex-research</a> |
+| Dart | 1 | ▎ | 77 | #34 <a href="https://github.com/cdharris/flutter_duration_picker">cdharris/flutter&#95;duration&#95;picker</a> |
+| C++ | 1 | ▎ | 46 | #52 <a href="https://github.com/gnosis/dex-zksnarks">gnosis/dex-zksnarks</a> |
+| Nix | 1 | ▎ | 34 | #69 <a href="https://github.com/Holo-Host/hds-releases">Holo-Host/hds-releases</a> |
+| Java | 1 | ▎ | 28 | #81 <a href="https://github.com/quedexnet/java-market-maker">quedexnet/java-market-maker</a> |
+| HTML | 1 | ▎ | 23 | #91 <a href="https://github.com/Holo-Host/holojs-sample-app">Holo-Host/holojs-sample-app</a> |
+| Assembly | 1 | ▎ | 22 | #93 <a href="https://github.com/miohtama/DRGNSRC">miohtama/DRGNSRC</a> |
+| Svelte | 1 | ▎ | 21 | #97 <a href="https://github.com/Holo-Host/talking-stickies">Holo-Host/talking-stickies</a> |
+| Ruby | 1 | ▎ | 20 | #98 <a href="https://github.com/Holo-Host/holo-host-tools">Holo-Host/holo-host-tools</a> |
 
 </details>
 
@@ -764,7 +764,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 18 stars; 150 attributed candidates are tracked.
-- 143 multi-repository owners are queued for expansion.
+- 141 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 09 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;75k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>167</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;76k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Nov&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EG.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Vette1123"><img src="https://avatars.githubusercontent.com/u/26345237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vette1123"><b>Mohamed Gado</b></a><br><sub>&#64;Vette1123 · 144 followers</sub></td>
-<td align="right"><b>5,905</b></td>
-<td align="right">5,600</td>
-<td align="right">270</td>
+<td align="right"><b>7,033</b></td>
+<td align="right">6,640</td>
+<td align="right">343</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/redasalem"><img src="https://avatars.githubusercontent.com/u/192090175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redasalem"><b>Reda Salem</b></a><br><sub>&#64;redasalem · 271 followers</sub></td>
+<td><a href="https://github.com/redasalem"><img src="https://avatars.githubusercontent.com/u/192090175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redasalem"><b>Reda Salem</b></a><br><sub>&#64;redasalem · 277 followers</sub></td>
 <td align="right"><b>1,900</b></td>
 <td align="right">1,831</td>
 <td align="right">22</td>
@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/hulxv"><img src="https://avatars.githubusercontent.com/u/73320969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hulxv"><b>hulxv</b></a><br><sub>&#64;hulxv · 246 followers</sub></td>
+<td><a href="https://github.com/hulxv"><img src="https://avatars.githubusercontent.com/u/73320969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hulxv"><b>hulxv</b></a><br><sub>&#64;hulxv · 245 followers</sub></td>
 <td align="right"><b>859</b></td>
 <td align="right">533</td>
 <td align="right">154</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/maherelgamil"><img src="https://avatars.githubusercontent.com/u/6294478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maherelgamil"><b>Maher El Gamil</b></a><br><sub>&#64;maherelgamil · 131 followers</sub></td>
+<td><a href="https://github.com/maherelgamil"><img src="https://avatars.githubusercontent.com/u/6294478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maherelgamil"><b>Maher El Gamil</b></a><br><sub>&#64;maherelgamil · 130 followers</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">289</td>
 <td align="right">28</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/omarmfathy219"><img src="https://avatars.githubusercontent.com/u/29423900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarmfathy219"><b>Omar Fathy</b></a><br><sub>&#64;omarmfathy219 · 256 followers</sub></td>
+<td><a href="https://github.com/omarmfathy219"><img src="https://avatars.githubusercontent.com/u/29423900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarmfathy219"><b>Omar Fathy</b></a><br><sub>&#64;omarmfathy219 · 257 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">46</td>
 <td align="right">7</td>
@@ -1015,7 +1015,7 @@
 | 🥈 | [Ahmed Saed ElBaz](https://github.com/ahmedsaed) <sub>&#64;ahmedsaed</sub> | **529** | #5 |
 | 🥉 | [Mahmoud Mabrok Fouad](https://github.com/MahmoudMabrok) <sub>&#64;MahmoudMabrok</sub> | **465** | #11 |
 | 4 | [Ibrahim Ghonem](https://github.com/Ramyromel) <sub>&#64;Ramyromel</sub> | **445** | #24 |
-| 5 | [Mohamed Gado](https://github.com/Vette1123) <sub>&#64;Vette1123</sub> | **270** | #2 |
+| 5 | [Mohamed Gado](https://github.com/Vette1123) <sub>&#64;Vette1123</sub> | **343** | #2 |
 | 6 | [fadyehabamer](https://github.com/fadyehabamer) <sub>&#64;fadyehabamer</sub> | **229** | #7 |
 | 7 | [TalaatMagdy](https://github.com/talaatmagdyx) <sub>&#64;talaatmagdyx</sub> | **225** | #13 |
 | 8 | [Abdelrahman Saed](https://github.com/binSaed) <sub>&#64;binSaed</sub> | **178** | #27 |

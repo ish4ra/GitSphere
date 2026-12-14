@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 935</sub></a> | <a href="./contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 117</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/mugabodannyshafi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mugabodannyshafi/nestify"><b>mugabodannyshafi/nestify</b></a><br><sub>An advanced developer CLI for NestJS that helps you generate, structure, and manage production-ready backend apps faste…</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
@@ -423,304 +423,304 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/MUBIRUKEYE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUBIRUKEYE/SalesPro-_SRMS"><b>MUBIRUKEYE/SalesPro-&#95;SRMS</b></a></td>
+<td align="right"><b>20</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/princechrix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/princechrix/permitx"><b>princechrix/permitx</b></a><br><sub>A lightweight React &amp; Next.js library for flexible role and permission management with support for both client and serv…</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/Alicade123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alicade123/Linux---Shell---Scripting"><b>Alicade123/Linux---Shell---Scripting</b></a><br><sub>A collection of Linux exercises and Bash scripting practice, covering file management, permissions, automation, and sys…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Ange884.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ange884/forge"><b>Ange884/forge</b></a><br><sub>Showcasing my work, skills, and creative projects.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Divine-ui-009.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Divine-ui-009/Agaciro_web"><b>Divine-ui-009/Agaciro&#95;web</b></a><br><sub>Agaciro Ventures Shob web</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/edmondgaks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edmondgaks/Ride-share-maps"><b>edmondgaks/Ride-share-maps</b></a><br><sub>Ride-Share application challenge with google maps and react(nextjs)</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/EuniceAtete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EuniceAtete/Fashion-Page"><b>EuniceAtete/Fashion-Page</b></a><br><sub>A simple HTML + CSS website about fashion trends and some outfits...</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Gold-art-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gold-art-ai/syn"><b>Gold-art-ai/syn</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/I-Josh-pro-grammin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/I-Josh-pro-grammin/Spring-Boot-Backend-Application"><b>I-Josh-pro-grammin/Spring-Boot-Backend-Application</b></a><br><sub>An e-commerce application with backend built with java</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Kaliza-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaliza-e/Muzik"><b>Kaliza-e/Muzik</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/MUGISHA-Pascal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MUGISHA-Pascal/SpringBoot-Advanced-Backend"><b>MUGISHA-Pascal/SpringBoot-Advanced-Backend</b></a><br><sub>A documented Spring Boot starter with secure authentication, product management, and other essential features for new b…</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
+<td><img src="https://github.com/sengabojr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sengabojr/skybook-airline-reservation"><b>sengabojr/skybook-airline-reservation</b></a></td>
+<td align="right"><b>19</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/wubeshetA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wubeshetA/SmartNote"><b>wubeshetA/SmartNote</b></a><br><sub>Generative AI powered Note taking mobile app converts your voice recording or other audio file into short notes and cus…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">4</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/RUTAGENGWA-ASANTE-BRUCE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RUTAGENGWA-ASANTE-BRUCE/npx_card"><b>RUTAGENGWA-ASANTE-BRUCE/npx&#95;card</b></a><br><sub>This my NPX card unique style to connect with me directly via console or terminal</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/UNYUZIMFURA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UNYUZIMFURA/Banjogram"><b>UNYUZIMFURA/Banjogram</b></a><br><sub>Instagram&#39;s UI is too easy for me!</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/RUKUNDO7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RUKUNDO7/Smart-School-Hub"><b>RUKUNDO7/Smart-School-Hub</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/API-Imperfect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/API-Imperfect/mern_library_nginx"><b>API-Imperfect/mern&#95;library&#95;nginx</b></a><br><sub>A Simple MERN Application built with Docker and Nginx</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/alain-kubwayo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alain-kubwayo/epms-v0"><b>alain-kubwayo/epms-v0</b></a><br><sub>Poultry farm management system covering feeding, stock, sales, and payroll management.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">19</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/kenessajr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kenessajr/react-with-actions"><b>kenessajr/react-with-actions</b></a><br><sub>A simple example of how to deploy a React app to DigitalOcean using Github Actions and Docker.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">16</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/roam"><b>david-legend/roam</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Elyse-Joyeux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elyse-Joyeux/React-Showcase"><b>Elyse-Joyeux/React-Showcase</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Mucyo-chris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mucyo-chris/dart-mobile-app"><b>Mucyo-chris/dart-mobile-app</b></a><br><sub>frontend and backend design</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
+<td><img src="https://github.com/pabon25.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pabon25/Student-Management-System"><b>pabon25/Student-Management-System</b></a></td>
+<td align="right"><b>17</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/Pularissa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pularissa/BeFree-React"><b>Pularissa/BeFree-React</b></a></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/ProgrammerDATCH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ProgrammerDATCH/ProgrammerDATCH"><b>ProgrammerDATCH/ProgrammerDATCH</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Timtech4u.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Timtech4u/vuejs-firebase-cruder"><b>Timtech4u/vuejs-firebase-cruder</b></a><br><sub>A Vuejs 3 Project Starter with Firestore CRUD &amp; Firebase Auth Components for Emp Manager</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">7</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Nde-Dilan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nde-Dilan/hospital-managment-app"><b>Nde-Dilan/hospital-managment-app</b></a><br><sub>🏥 A modern, mobile-first Electronic Medical Records (EMR) system designed to streamline healthcare management. Built w…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/habibundayishimiye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibundayishimiye/Digital_Electronic"><b>habibundayishimiye/Digital&#95;Electronic</b></a><br><sub>There are Multisim</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
+<td><img src="https://github.com/kawacukennedy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kawacukennedy/afrpoweros"><b>kawacukennedy/afrpoweros</b></a><br><sub>Open, cited intelligence on African nuclear &amp; energy infrastructure programs</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/Belarts250.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Belarts250/bytebox-frontend"><b>Belarts250/bytebox-frontend</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">88</td>
 <td><img src="https://github.com/BenDev202.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BenDev202/ChatGPT-Bot"><b>BenDev202/ChatGPT-Bot</b></a><br><sub>making chatGPT-Bot using HTML, CSS, JAVASCRIPT</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">89</td>
 <td><img src="https://github.com/codeWithEdison.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeWithEdison/150-PHP-project-for-college"><b>codeWithEdison/150-PHP-project-for-college</b></a><br><sub>this is list of more than 150 PHP project you can work in collage as final year project</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/F-Wihogora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/F-Wihogora/Nazaren-church"><b>F-Wihogora/Nazaren-church</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
+<td><img src="https://github.com/gadniyibigira5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gadniyibigira5/Pure-Pursuit"><b>gadniyibigira5/Pure-Pursuit</b></a><br><sub>A comprehensive desktop-based Student Management System built using Java Swing and MySQL. Designed for educational inst…</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/Honore-models.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Honore-models/Synapse-ChatApp"><b>Honore-models/Synapse-ChatApp</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ishemagurnaud0-maker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ishemagurnaud0-maker/vix"><b>ishemagurnaud0-maker/vix</b></a><br><sub>VIX YOUR DAILY FRIEND!!</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Hack</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Manzi-Elvis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manzi-Elvis/Data-Structures-and-Algorithms-in-JAVA"><b>Manzi-Elvis/Data-Structures-and-Algorithms-in-JAVA</b></a><br><sub>Clean and well‑structured implementations of the most important Data Structures and Algorithms (DSA) in Java.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">95</td>
 <td><img src="https://github.com/mbonikev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbonikev/otto"><b>mbonikev/otto</b></a><br><sub>Otto is a fast, reliable AI assistant ready to help with anything—answers, ideas, writing, coding, or just a chat—all f…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Peace-Ishimwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Peace-Ishimwe/Socialite"><b>Peace-Ishimwe/Socialite</b></a><br><sub>Socialite is a social media platform that connects people from around the world. It allows users to create profiles, sh…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">97</td>
+<td><img src="https://github.com/shemaikuzwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shemaikuzwe/15-React-ptojects"><b>shemaikuzwe/15-React-ptojects</b></a><br><sub>15+ react project for begginer and advanced programmers in react</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/asimzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asimzz/Electo-Store"><b>asimzz/Electo-Store</b></a><br><sub>Electronics Store App built with Flutter for Frontend and Node.js &amp; Express.js for Backend.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">99</td>
 <td><img src="https://github.com/pacifiquem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pacifiquem/Libra"><b>pacifiquem/Libra</b></a><br><sub>♎Library Management Information System ♎.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Yvad60.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yvad60/blog-code-references"><b>Yvad60/blog-code-references</b></a><br><sub>This repo contains reference code for tutorial articles on my blog</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">14</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/API-Imperfect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/API-Imperfect/geodjango-hospitals-api"><b>API-Imperfect/geodjango-hospitals-api</b></a><br><sub>A GIS based REST API built with Django, Docker, Nginx, Django Rest Framework and more.... 🐍 🔥</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">13</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Nsoro-Allan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nsoro-Allan/Amazing-Login-and-Registration-Forms"><b>Nsoro-Allan/Amazing-Login-and-Registration-Forms</b></a><br><sub>Amazing-Login-and-Registration-Forms</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">2</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/EddyShimwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EddyShimwa/portfolio"><b>EddyShimwa/portfolio</b></a><br><sub>This is my personal brand where I add the pending tasks and completed tasks. It contains the my overall information and…</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">0</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/kanezaamandine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kanezaamandine/RWANDA-RIDES"><b>kanezaamandine/RWANDA-RIDES</b></a><br><sub>This a ride tracking and depositing app which works in Rwanda.</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/NailTechLtd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NailTechLtd/inuma-project"><b>NailTechLtd/inuma-project</b></a></td>
-<td align="right"><b>14</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Norah-bj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Norah-bj/Ecosystem_AI_USSD"><b>Norah-bj/Ecosystem&#95;AI&#95;USSD</b></a></td>
-<td align="right"><b>14</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,28 +728,27 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by TypeScript (25 repositories)</summary>
+<summary><b>17 languages</b> — led by TypeScript (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 25 | ████████ | 2.2k | #1 <a href="https://github.com/DivinPrince/quickinbox">DivinPrince/quickinbox</a> |
-| JavaScript | 17 | █████▌ | 315 | #39 <a href="https://github.com/Edouard144/StayAwake">Edouard144/StayAwake</a> |
-| Dart | 14 | ████▌ | 1.8k | #2 <a href="https://github.com/david-legend/foodybite">david-legend/foodybite</a> |
-| Python | 12 | ███▉ | 476 | #13 <a href="https://github.com/API-Imperfect/django-real-estate">API-Imperfect/django-real-estate</a> |
-| Java | 6 | █▉ | 108 | #52 <a href="https://github.com/jazzybruno/Spring-Boot-Template">jazzybruno/Spring-Boot-Template</a> |
-| No language detected | 5 | █▋ | 259 | #9 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
+| TypeScript | 26 | ████████ | 2.2k | #1 <a href="https://github.com/DivinPrince/quickinbox">DivinPrince/quickinbox</a> |
+| JavaScript | 17 | █████▎ | 326 | #39 <a href="https://github.com/Edouard144/StayAwake">Edouard144/StayAwake</a> |
+| Dart | 14 | ████▎ | 1.8k | #2 <a href="https://github.com/david-legend/foodybite">david-legend/foodybite</a> |
+| Python | 12 | ███▊ | 478 | #13 <a href="https://github.com/API-Imperfect/django-real-estate">API-Imperfect/django-real-estate</a> |
+| Java | 7 | ██▏ | 124 | #52 <a href="https://github.com/jazzybruno/Spring-Boot-Template">jazzybruno/Spring-Boot-Template</a> |
+| No language detected | 6 | █▉ | 276 | #9 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
 | PHP | 4 | █▎ | 79 | #42 <a href="https://github.com/thepiratehub/online-bus-ticket">thepiratehub/online-bus-ticket</a> |
-| Kotlin | 3 | █ | 179 | #15 <a href="https://github.com/isakaro/kwik-ui-android">isakaro/kwik-ui-android</a> |
+| Kotlin | 3 | ▉ | 179 | #15 <a href="https://github.com/isakaro/kwik-ui-android">isakaro/kwik-ui-android</a> |
 | Go | 2 | ▋ | 99 | #19 <a href="https://github.com/pacifiquem/awesome-go">pacifiquem/awesome-go</a> |
 | C++ | 2 | ▋ | 85 | #22 <a href="https://github.com/pacifiquem/awesome-algorithms">pacifiquem/awesome-algorithms</a> |
-| CSS | 2 | ▋ | 33 | #63 <a href="https://github.com/EuniceAtete/Fashion-Page">EuniceAtete/Fashion-Page</a> |
-| HTML | 2 | ▋ | 28 | #96 <a href="https://github.com/Nsoro-Allan/Amazing-Login-and-Registration-Forms">Nsoro-Allan/Amazing-Login-and-Registrat…</a> |
-| Jupyter Notebook | 1 | ▍ | 23 | #46 <a href="https://github.com/heyaudace/ml-bias-fairness">heyaudace/ml-bias-fairness</a> |
-| C | 1 | ▍ | 22 | #49 <a href="https://github.com/pacifiquem/lin">pacifiquem/lin</a> |
-| Swift | 1 | ▍ | 20 | #57 <a href="https://github.com/heloise-dot/waterapi">heloise-dot/waterapi</a> |
-| Shell | 1 | ▍ | 19 | #59 <a href="https://github.com/Alicade123/Linux---Shell---Scripting">Alicade123/Linux---Shell---Scripting</a> |
-| Hack | 1 | ▍ | 16 | #88 <a href="https://github.com/ishemagurnaud0-maker/vix">ishemagurnaud0-maker/vix</a> |
-| Vue | 1 | ▍ | 16 | #80 <a href="https://github.com/Timtech4u/vuejs-firebase-cruder">Timtech4u/vuejs-firebase-cruder</a> |
+| Jupyter Notebook | 1 | ▎ | 23 | #46 <a href="https://github.com/heyaudace/ml-bias-fairness">heyaudace/ml-bias-fairness</a> |
+| C | 1 | ▎ | 22 | #49 <a href="https://github.com/pacifiquem/lin">pacifiquem/lin</a> |
+| Swift | 1 | ▎ | 20 | #57 <a href="https://github.com/heloise-dot/waterapi">heloise-dot/waterapi</a> |
+| CSS | 1 | ▎ | 19 | #64 <a href="https://github.com/EuniceAtete/Fashion-Page">EuniceAtete/Fashion-Page</a> |
+| Shell | 1 | ▎ | 19 | #60 <a href="https://github.com/Alicade123/Linux---Shell---Scripting">Alicade123/Linux---Shell---Scripting</a> |
+| Hack | 1 | ▎ | 16 | #93 <a href="https://github.com/ishemagurnaud0-maker/vix">ishemagurnaud0-maker/vix</a> |
+| Vue | 1 | ▎ | 16 | #83 <a href="https://github.com/Timtech4u/vuejs-firebase-cruder">Timtech4u/vuejs-firebase-cruder</a> |
 
 </details>
 
@@ -759,7 +758,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 14 stars; 150 attributed candidates are tracked.
-- 140 multi-repository owners are queued for expansion.
+- 136 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

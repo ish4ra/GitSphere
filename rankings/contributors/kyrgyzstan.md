@@ -98,6 +98,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/bashu"><img src="https://avatars.githubusercontent.com/u/144783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashu"><b>Basil Sh.</b></a><br><sub>&#64;bashu · 104 followers</sub></td>
+<td align="right"><b>880</b></td>
+<td align="right">810</td>
+<td align="right">36</td>
+<td align="right">1</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/SergeyBiryukov"><img src="https://avatars.githubusercontent.com/u/144512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergeyBiryukov"><b>Sergey Biryukov</b></a><br><sub>&#64;SergeyBiryukov · 689 followers</sub></td>
 <td align="right"><b>836</b></td>
 <td align="right">779</td>
@@ -106,22 +115,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/aliaaquib"><img src="https://avatars.githubusercontent.com/u/132553383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliaaquib"><b>Aaquib Ali</b></a><br><sub>&#64;aliaaquib · 2 followers</sub></td>
 <td align="right"><b>824</b></td>
 <td align="right">807</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/bashu"><img src="https://avatars.githubusercontent.com/u/144783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashu"><b>Basil Sh.</b></a><br><sub>&#64;bashu · 104 followers</sub></td>
-<td align="right"><b>764</b></td>
-<td align="right">709</td>
-<td align="right">34</td>
-<td align="right">1</td>
-<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -962,7 +962,7 @@
 | 5 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **145** | #6 |
 | 6 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **75** | #15 |
 | 7 | [Dmitry Shihovtsev](https://github.com/soffokl) <sub>&#64;soffokl</sub> | **40** | #28 |
-| 8 | [Basil Sh.](https://github.com/bashu) <sub>&#64;bashu</sub> | **34** | #11 |
+| 8 | [Basil Sh.](https://github.com/bashu) <sub>&#64;bashu</sub> | **36** | #9 |
 | 9 | [Rinat](https://github.com/rinatwebric) <sub>&#64;rinatwebric</sub> | **33** | #13 |
 | 10 | [Nurai](https://github.com/kalybekovanurai) <sub>&#64;kalybekovanurai</sub> | **30** | #30 |
 
@@ -974,14 +974,14 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **108** | #15 |
-| 🥈 | [Sergey Biryukov](https://github.com/SergeyBiryukov) <sub>&#64;SergeyBiryukov</sub> | **50** | #9 |
+| 🥈 | [Sergey Biryukov](https://github.com/SergeyBiryukov) <sub>&#64;SergeyBiryukov</sub> | **50** | #10 |
 | 🥉 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **30** | #2 |
 | 4 | [Dmitry Shihovtsev](https://github.com/soffokl) <sub>&#64;soffokl</sub> | **25** | #28 |
 | 5 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **24** | #6 |
 | 6 | [it.Architect](https://github.com/rubygitflow) <sub>&#64;rubygitflow</sub> | **3** | #61 |
 | 7 | [Andrew Zhuravlev](https://github.com/gen1us2k) <sub>&#64;gen1us2k</sub> | **2** | #37 |
-| 8 | [Aaquib Ali](https://github.com/aliaaquib) <sub>&#64;aliaaquib</sub> | **1** | #10 |
-| 9 | [Basil Sh.](https://github.com/bashu) <sub>&#64;bashu</sub> | **1** | #11 |
+| 8 | [Basil Sh.](https://github.com/bashu) <sub>&#64;bashu</sub> | **1** | #9 |
+| 9 | [Aaquib Ali](https://github.com/aliaaquib) <sub>&#64;aliaaquib</sub> | **1** | #11 |
 
 </details>
 
@@ -995,7 +995,7 @@
 | 🥉 | [Evgeny Dontsov](https://github.com/dontsovcmc) <sub>&#64;dontsovcmc</sub> | **32** | #3 |
 | 4 | [Teimur Gasanov](https://github.com/teimurjan) <sub>&#64;teimurjan</sub> | **20** | #6 |
 | 5 | [Dan](https://github.com/Dasakami) <sub>&#64;Dasakami</sub> | **16** | #29 |
-| 6 | [Basil Sh.](https://github.com/bashu) <sub>&#64;bashu</sub> | **12** | #11 |
+| 6 | [Basil Sh.](https://github.com/bashu) <sub>&#64;bashu</sub> | **14** | #9 |
 | 7 | [murat](https://github.com/jumasheff) <sub>&#64;jumasheff</sub> | **11** | #33 |
 | 8 | [Esenbek Kydyr uulu](https://github.com/esen) <sub>&#64;esen</sub> | **6** | #15 |
 | 9 | [Murat Raimbekov](https://github.com/raimbekovm) <sub>&#64;raimbekovm</sub> | **5** | #2 |

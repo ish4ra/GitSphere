@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/osama-98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osama-98/laravel-enum-translatable"><b>osama-98/laravel-enum-translatable</b></a></td>
+<td><img src="https://github.com/waleedyaseen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waleedyaseen/RuneScript"><b>waleedyaseen/RuneScript</b></a><br><sub>The RuneScript scripting language</sub></td>
 <td align="right"><b>55</b></td>
-<td align="right">2</td>
-<td>PHP</td>
+<td align="right">11</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/husam212.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/husam212/MITMer"><b>husam212/MITMer</b></a><br><sub>Automated man-in-the-middle attack tool.</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">14</td>
+<td><img src="https://github.com/Omaralsaabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Omaralsaabi/M3DOCRAG"><b>Omaralsaabi/M3DOCRAG</b></a><br><sub>An implementation of &quot;M3DOCRAG: Multi-modal Retrieval is What You Need for Multi-page Multi-document Understanding&quot; by…</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/tamerthamoqa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tamerthamoqa/cic-ids-2018-intrusion-detection-classification"><b>tamerthamoqa/cic-ids-2018-intrusion-detection-classification</b></a><br><sub>Baseline experiments on training a Decision Tree Classifier and a Random Forest Classifier using Grid Search with Cross…</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">7</td>
-<td>Jupyter Notebook</td>
+<td><img src="https://github.com/osama-98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osama-98/laravel-enum-translatable"><b>osama-98/laravel-enum-translatable</b></a></td>
+<td align="right"><b>55</b></td>
+<td align="right">2</td>
+<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -737,9 +737,9 @@
 | TypeScript | 11 | █████▏ | 3.3k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
 | JavaScript | 11 | █████▏ | 1.8k | #8 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
 | C# | 9 | ████▎ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
-| Java | 6 | ██▉ | 1.5k | #13 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
+| Java | 7 | ███▎ | 1.5k | #13 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
 | No language detected | 6 | ██▉ | 916 | #15 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
-| Jupyter Notebook | 5 | ██▍ | 349 | #59 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
+| Jupyter Notebook | 4 | █▉ | 295 | #59 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
 | Go | 3 | █▍ | 453 | #30 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
 | PHP | 2 | █ | 309 | #21 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
 | C++ | 2 | █ | 273 | #45 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
@@ -760,8 +760,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 54 stars; 150 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 55 stars; 150 attributed candidates are tracked.
+- 94 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
