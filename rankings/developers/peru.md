@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -756,15 +756,15 @@
 | 122 | [Gerald Moreno Morales](https://github.com/geraldmoreno993) <sub>&#64;geraldmoreno993</sub> | **115** | 41 | <sub>Lima, Peru</sub> |
 | 123 | [Erick Orlando ©](https://github.com/erickorlando) <sub>&#64;erickorlando</sub> | **114** | 78 | <sub>Peru</sub> |
 | 124 | [Codigo Cristo](https://github.com/CodigoCristo) <sub>&#64;CodigoCristo</sub> | **114** | 55 | <sub>Peru</sub> |
-| 125 | [⏣ CIP N.° 310710](https://github.com/Omar-Tello) <sub>&#64;Omar-Tello</sub> | **111** | 72 | <sub>Perú</sub> |
-| 126 | [Danilo Britto](https://github.com/dbritto-dev) <sub>&#64;dbritto-dev</sub> | **110** | 177 | <sub>Lima, Perú</sub> |
+| 125 | [Danilo Britto](https://github.com/dbritto-dev) <sub>&#64;dbritto-dev</sub> | **111** | 177 | <sub>Lima, Perú</sub> |
+| 126 | [⏣ CIP N.° 310710](https://github.com/Omar-Tello) <sub>&#64;Omar-Tello</sub> | **111** | 72 | <sub>Perú</sub> |
 | 127 | [Romel Gomez](https://github.com/romelgomez) <sub>&#64;romelgomez</sub> | **109** | 177 | <sub>Peru</sub> |
-| 128 | [Claudia Valdivieso](https://github.com/lavaldi) <sub>&#64;lavaldi</sub> | **109** | 80 | <sub>Lima, Peru</sub> |
-| 129 | [Francis Gonzales](https://github.com/FraGoTe) <sub>&#64;FraGoTe</sub> | **108** | 244 | <sub>Lima, Perú</sub> |
-| 130 | [Gorky](https://github.com/GorkyFlorez) <sub>&#64;GorkyFlorez</sub> | **108** | 237 | <sub>Puerto Maldonado - Peru</sub> |
+| 128 | [Francis Gonzales](https://github.com/FraGoTe) <sub>&#64;FraGoTe</sub> | **108** | 244 | <sub>Lima, Perú</sub> |
+| 129 | [Gorky](https://github.com/GorkyFlorez) <sub>&#64;GorkyFlorez</sub> | **108** | 237 | <sub>Puerto Maldonado - Peru</sub> |
+| 130 | [Claudia Valdivieso](https://github.com/lavaldi) <sub>&#64;lavaldi</sub> | **108** | 80 | <sub>Lima, Peru</sub> |
 | 131 | [Roger Colquehuanca](https://github.com/rogergcc) <sub>&#64;rogergcc</sub> | **107** | 150 | <sub>Peru</sub> |
 | 132 | [Daniel Alejandro Subauste Oliden](https://github.com/Daso) <sub>&#64;Daso</sub> | **107** | 95 | <sub>Lima Peru</sub> |
-| 133 | [Giancarlo Corzo](https://github.com/giancorzo) <sub>&#64;giancorzo</sub> | **107** | 41 | <sub>Lima, Peru</sub> |
+| 133 | [Giancarlo Corzo](https://github.com/giancorzo) <sub>&#64;giancorzo</sub> | **106** | 41 | <sub>Lima, Peru</sub> |
 | 134 | [Paulo Tijero](https://github.com/paulotijero) <sub>&#64;paulotijero</sub> | **105** | 30 | <sub>Tingo María, Perú</sub> |
 | 135 | [Miss Yera](https://github.com/soymissyera) <sub>&#64;soymissyera</sub> | **105** | 18 | <sub>Lima, Peru</sub> |
 | 136 | [Alfredo Diego Amez Mendes](https://github.com/AlfredoAmez-Data) <sub>&#64;AlfredoAmez-Data</sub> | **105** | 1 | <sub>Lima, Perú</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,398 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 1,399 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

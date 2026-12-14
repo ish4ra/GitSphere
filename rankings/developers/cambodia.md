@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 442</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 151</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><a href="https://github.com/khavoudom"><img src="https://avatars.githubusercontent.com/u/127710222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khavoudom"><b>Dom</b></a><br><sub>&#64;khavoudom</sub></td>
 <td align="right"><b>55</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>

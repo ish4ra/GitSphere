@@ -179,19 +179,19 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/86fyko"><img src="https://avatars.githubusercontent.com/u/66004335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/86fyko"><b>Merle</b></a><br><sub>&#64;86fyko · 1 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">8</td>
-<td align="right">0</td>
+<td><a href="https://github.com/einarjenssen"><img src="https://avatars.githubusercontent.com/u/307541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/einarjenssen"><b>Einar Jenssen</b></a><br><sub>&#64;einarjenssen · 5 followers</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">7</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/einarjenssen"><img src="https://avatars.githubusercontent.com/u/307541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/einarjenssen"><b>Einar Jenssen</b></a><br><sub>&#64;einarjenssen · 5 followers</sub></td>
+<td><a href="https://github.com/86fyko"><img src="https://avatars.githubusercontent.com/u/66004335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/86fyko"><b>Merle</b></a><br><sub>&#64;86fyko · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
-<td align="right">1</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -284,7 +284,7 @@
 | 5 | [encrize](https://github.com/encrize) <sub>&#64;encrize</sub> | **10** | #4 |
 | 6 | [SimplyHero-dev](https://github.com/SimplyHero-dev) <sub>&#64;SimplyHero-dev</sub> | **2** | #6 |
 | 7 | [Rowan Dayton-Oxland](https://github.com/r-daytonoxland) <sub>&#64;r-daytonoxland</sub> | **2** | #20 |
-| 8 | [Einar Jenssen](https://github.com/einarjenssen) <sub>&#64;einarjenssen</sub> | **1** | #19 |
+| 8 | [Einar Jenssen](https://github.com/einarjenssen) <sub>&#64;einarjenssen</sub> | **1** | #18 |
 | 9 | [Pavel](https://github.com/slipeer) <sub>&#64;slipeer</sub> | **1** | #21 |
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 138</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/erkamyaman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erkamyaman/rust-anything"><b>erkamyaman/rust-anything</b></a><br><sub>Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript…</sub></td>
-<td align="right"><b>16,672</b></td>
-<td align="right">1,417</td>
+<td align="right"><b>16,720</b></td>
+<td align="right">1,420</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -256,8 +256,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/erkamyaman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erkamyaman/unslop-anything"><b>erkamyaman/unslop-anything</b></a><br><sub>Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobi…</sub></td>
-<td align="right"><b>3,881</b></td>
-<td align="right">370</td>
+<td align="right"><b>3,888</b></td>
+<td align="right">372</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,637 stars; 150 attributed candidates are tracked.
-- 146 multi-repository owners are queued for expansion.
+- 145 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

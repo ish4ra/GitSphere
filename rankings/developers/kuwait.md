@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 109</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 112</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/hashemi"><img src="https://avatars.githubusercontent.com/u/5494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hashemi"><b>Ahmad Alhashemi</b></a><br><sub>&#64;hashemi</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>110</b></td>
 <td align="right">57</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -823,7 +823,7 @@
 | 189 | [cpe89](https://github.com/cpe89) <sub>&#64;cpe89</sub> | **8** | 1 | <sub>Kuwait</sub> |
 | 190 | [William](https://github.com/Garrit01) <sub>&#64;Garrit01</sub> | **8** | 1 | <sub>Kuwait</sub> |
 | 191 | [Abdulaziz Alsalihi](https://github.com/AlsalihiAziz) <sub>&#64;AlsalihiAziz</sub> | **8** | 0 | <sub>Kuwait</sub> |
-| 192 | [Far&#95;Azmaara](https://github.com/Azmaara) <sub>&#64;Azmaara</sub> | **7** | 161 | <sub>Kuwait</sub> |
+| 192 | [Far&#95;Azmaara](https://github.com/Azmaara) <sub>&#64;Azmaara</sub> | **7** | 160 | <sub>Kuwait</sub> |
 | 193 | [Tariq Abubaker](https://github.com/taqabubaker) <sub>&#64;taqabubaker</sub> | **7** | 37 | <sub>Kuwait</sub> |
 | 194 | [Mahmoud Ibrahim](https://github.com/MahmoudIbrahim3) <sub>&#64;MahmoudIbrahim3</sub> | **7** | 33 | <sub>Kuwait</sub> |
 | 195 | [BlackTigerQ8](https://github.com/BlackTigerQ8) <sub>&#64;BlackTigerQ8</sub> | **7** | 30 | <sub>Kuwait</sub> |

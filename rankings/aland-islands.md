@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/digi-regeringen-ax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digi-regeringen-ax/directus-extension-simple-autosync"><b>digi-regeringen-ax/directus-extension-simple-autosync</b></a><br><sub>An extension for pulling and pushing snapshot configurations between Directus environments.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/Muamaidbengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muamaidbengt/BlingRus"><b>Muamaidbengt/BlingRus</b></a><br><sub>A testing excersise consisting of a simple webshop with plenty of bugs in different forms</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Muamaidbengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muamaidbengt/SeqrUs"><b>Muamaidbengt/SeqrUs</b></a><br><sub>Site to demo some OWASP vulnerabilities and countermeasures in ASP.NET Core</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Bierbunker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bierbunker/Ex2_Fragen"><b>Bierbunker/Ex2&#95;Fragen</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/janlindblom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janlindblom/ToyArchLib"><b>janlindblom/ToyArchLib</b></a><br><sub>Emulation Library for the Toy CPU Architecture</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/janlindblom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janlindblom/Tubes"><b>janlindblom/Tubes</b></a><br><sub>Tubes is a messaging system for Java</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/jesjos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesjos/ParLab1"><b>jesjos/ParLab1</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/niklasekman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niklasekman/spacemouse"><b>niklasekman/spacemouse</b></a><br><sub>Map axes and buttons of ndof devices (3d mice) from 3dconnexion to xdotool commands</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>C</td>
 </tr>
 </tbody>
 </table>
@@ -737,8 +737,8 @@
 | Java | 10 | ████▌ | 719 | #1 <a href="https://github.com/mayabot/mynlp">mayabot/mynlp</a> |
 | HCL | 9 | ████ | 354 | #4 <a href="https://github.com/rahulwagh/Terraform-Topics">rahulwagh/Terraform-Topics</a> |
 | HTML | 6 | ██▋ | 30 | #24 <a href="https://github.com/rahulwagh/ansible-zero-to-expert-masterclass">rahulwagh/ansible-zero-to-expert-master…</a> |
+| JavaScript | 6 | ██▋ | 26 | #18 <a href="https://github.com/October45/piscine-js">October45/piscine-js</a> |
 | TypeScript | 5 | ██▎ | 73 | #15 <a href="https://github.com/AiForecast/aiforecast">AiForecast/aiforecast</a> |
-| JavaScript | 5 | ██▎ | 25 | #18 <a href="https://github.com/October45/piscine-js">October45/piscine-js</a> |
 | Ruby | 4 | █▊ | 219 | #3 <a href="https://github.com/jesjos/active_record_upsert">jesjos/active&#95;record&#95;upsert</a> |
 | Go | 4 | █▊ | 50 | #14 <a href="https://github.com/sagarishere/cloneAllGitea">sagarishere/cloneAllGitea</a> |
 | PHP | 3 | █▍ | 114 | #9 <a href="https://github.com/hkarlstrom/openapi-validation-middleware">hkarlstrom/openapi-validation-middleware</a> |
@@ -746,20 +746,20 @@
 | SCSS | 2 | ▉ | 10 | #35 <a href="https://github.com/Serendipity-Theme/color-palette">Serendipity-Theme/color-palette</a> |
 | Lua | 2 | ▉ | 5 | #61 <a href="https://github.com/Sequoia-Theme/neovim">Sequoia-Theme/neovim</a> |
 | CSS | 2 | ▉ | 4 | #87 <a href="https://github.com/Sequoia-Theme/spicetify">Sequoia-Theme/spicetify</a> |
-| C | 2 | ▉ | 3 | #66 <a href="https://github.com/eMakerStudio/C_for_Raspberry_Pi">eMakerStudio/C&#95;for&#95;Raspberry&#95;Pi</a> |
-| C# | 2 | ▉ | 2 | #94 <a href="https://github.com/Muamaidbengt/BlingRus">Muamaidbengt/BlingRus</a> |
+| C# | 2 | ▉ | 2 | #95 <a href="https://github.com/Muamaidbengt/BlingRus">Muamaidbengt/BlingRus</a> |
 | Jinja | 1 | ▌ | 118 | #7 <a href="https://github.com/rahulwagh/ansible-examples">rahulwagh/ansible-examples</a> |
 | Haskell | 1 | ▌ | 87 | #10 <a href="https://github.com/weeezes/plot">weeezes/plot</a> |
 | GDScript | 1 | ▌ | 8 | #30 <a href="https://github.com/JerryMalmstrom/no-bullshit-drifting">JerryMalmstrom/no-bullshit-drifting</a> |
 | C++ | 1 | ▌ | 3 | #55 <a href="https://github.com/eMakerStudio/C_PlusPlus_Qt5_RaspberryPi">eMakerStudio/C&#95;PlusPlus&#95;Qt5&#95;RaspberryPi</a> |
 | Perl | 1 | ▌ | 3 | #57 <a href="https://github.com/janlindblom/ToyArch">janlindblom/ToyArch</a> |
 | Assembly | 1 | ▌ | 2 | #82 <a href="https://github.com/namnlos-io/embedded_programming_notes">namnlos-io/embedded&#95;programming&#95;notes</a> |
+| C | 1 | ▌ | 2 | #66 <a href="https://github.com/eMakerStudio/C_for_Raspberry_Pi">eMakerStudio/C&#95;for&#95;Raspberry&#95;Pi</a> |
 | Dart | 1 | ▌ | 2 | #81 <a href="https://github.com/mareerray/secure-messenger">mareerray/secure-messenger</a> |
 | G-code | 1 | ▌ | 2 | #83 <a href="https://github.com/namnlos-io/unicorne">namnlos-io/unicorne</a> |
 | MATLAB | 1 | ▌ | 2 | #70 <a href="https://github.com/jesjos/signals-systems-transforms">jesjos/signals-systems-transforms</a> |
 | Objective-C | 1 | ▌ | 2 | #79 <a href="https://github.com/janlindblom/Timing">janlindblom/Timing</a> |
 | Pure Data | 1 | ▌ | 2 | #84 <a href="https://github.com/niklasekman/Petterniklas-patches">niklasekman/Petterniklas-patches</a> |
-| TeX | 1 | ▌ | 1 | #96 <a href="https://github.com/Bierbunker/Ex2_Fragen">Bierbunker/Ex2&#95;Fragen</a> |
+| TeX | 1 | ▌ | 1 | #97 <a href="https://github.com/Bierbunker/Ex2_Fragen">Bierbunker/Ex2&#95;Fragen</a> |
 
 </details>
 
@@ -769,7 +769,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 76 multi-repository owners are queued for expansion.
+- 63 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

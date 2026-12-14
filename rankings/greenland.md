@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/greenland.md">👥<br><sub>Developers</sub><br><sub>🟡 173</sub></a> | <a href="./contributors/greenland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 48</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/greenland.md">👥<br><sub>Developers</sub><br><sub>🟡 173</sub></a> | <a href="./contributors/greenland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 50</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

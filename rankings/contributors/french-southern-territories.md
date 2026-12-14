@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../french-southern-territories.md">⭐<br><sub>Repositories</sub><br><sub>🟡 42</sub></a> | <a href="../developers/french-southern-territories.md">👥<br><sub>Developers</sub><br><sub>🟢 17</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 2</sub> |
+| <a href="../french-southern-territories.md">⭐<br><sub>Repositories</sub><br><sub>🟡 42</sub></a> | <a href="../developers/french-southern-territories.md">👥<br><sub>Developers</sub><br><sub>🟢 17</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 4</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>2</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;228 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>4</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;276 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TF.json">JSON</a>
 
 </div>
 
@@ -35,6 +35,24 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><a href="https://github.com/ralvjelen-ulvearlig"><img src="https://avatars.githubusercontent.com/u/347039640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ralvjelen-ulvearlig"><b>Ralvjelen Ulvearlig</b></a><br><sub>&#64;ralvjelen-ulvearlig · 0 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">25</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
+<td><a href="https://github.com/xlfrog"><img src="https://avatars.githubusercontent.com/u/148295792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xlfrog"><b>Fang Xuli</b></a><br><sub>&#64;xlfrog · 1 followers</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/Berlinlight"><img src="https://avatars.githubusercontent.com/u/278204929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Berlinlight"><b>Dmitry</b></a><br><sub>&#64;Berlinlight · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -52,15 +70,16 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [SeeSchloß](https://github.com/seeschloss) <sub>&#64;seeschloss</sub> | **1** | #1 |
+| 🥇 | [Ralvjelen Ulvearlig](https://github.com/ralvjelen-ulvearlig) <sub>&#64;ralvjelen-ulvearlig</sub> | **3** | #2 |
+| 🥈 | [SeeSchloß](https://github.com/seeschloss) <sub>&#64;seeschloss</sub> | **1** | #1 |
 
 </details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 12 of 17 discovered developers (5 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 17 of 17 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

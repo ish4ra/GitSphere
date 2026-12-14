@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../brunei.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟡 350</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 81</sub> |
+| <a href="../brunei.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟡 350</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 82</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>81</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>82</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BN.json">JSON</a>
 
 </div>
 
@@ -683,7 +683,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/Terrabxion"><img src="https://avatars.githubusercontent.com/u/16039661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Terrabxion"><b>Terrabxion</b></a><br><sub>&#64;Terrabxion · 1 followers</sub></td>
+<td><a href="https://github.com/adimassalleh"><img src="https://avatars.githubusercontent.com/u/102458117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adimassalleh"><b>Adimas Salleh</b></a><br><sub>&#64;adimassalleh · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/veradinochan"><img src="https://avatars.githubusercontent.com/u/134112687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veradinochan"><b>Veradino Chan</b></a><br><sub>&#64;veradinochan · 1 followers</sub></td>
+<td><a href="https://github.com/Terrabxion"><img src="https://avatars.githubusercontent.com/u/16039661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Terrabxion"><b>Terrabxion</b></a><br><sub>&#64;Terrabxion · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -701,6 +701,15 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/veradinochan"><img src="https://avatars.githubusercontent.com/u/134112687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veradinochan"><b>Veradino Chan</b></a><br><sub>&#64;veradinochan · 1 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/Muizzuddin75"><img src="https://avatars.githubusercontent.com/u/221637445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muizzuddin75"><b>Muizzuddin&#95;RR</b></a><br><sub>&#64;Muizzuddin75 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/bk7312"><img src="https://avatars.githubusercontent.com/u/14029543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bk7312"><b>Boon Kai</b></a><br><sub>&#64;bk7312 · 10 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -718,7 +727,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Syakiran407"><img src="https://avatars.githubusercontent.com/u/30727727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syakiran407"><b>Mahmud Syakiran</b></a><br><sub>&#64;Syakiran407 · 9 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -727,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/buzzputt"><img src="https://avatars.githubusercontent.com/u/13554906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buzzputt"><b>Wetcher</b></a><br><sub>&#64;buzzputt · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -736,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/najib-r"><img src="https://avatars.githubusercontent.com/u/88882757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/najib-r"><b>najib-r</b></a><br><sub>&#64;najib-r · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -745,7 +754,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/hamizahz"><img src="https://avatars.githubusercontent.com/u/221887839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamizahz"><b>NoorhamizahZulkeflee</b></a><br><sub>&#64;hamizahz · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -812,7 +821,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 186 of 350 discovered developers (164 awaiting measurement).
+- **Measured:** 192 of 350 discovered developers (158 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 32 of 47 in round 1.

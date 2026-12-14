@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 168</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 172</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/streaming-vlm"><b>mit-han-lab/streaming-vlm</b></a><br><sub>StreamingVLM: Real-Time Understanding for Infinite Video Streams</sub></td>
-<td align="right"><b>1,124</b></td>
+<td align="right"><b>1,126</b></td>
 <td align="right">71</td>
 <td>Python</td>
 </tr>
@@ -368,14 +368,14 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/abdullahtarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullahtarek/football_analysis"><b>abdullahtarek/football&#95;analysis</b></a><br><sub>This repository contains a comprehensive computer vision/machine learning football project that uses YOLO for object de…</sub></td>
-<td align="right"><b>1,037</b></td>
+<td align="right"><b>1,038</b></td>
 <td align="right">347</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/photoguard"><b>MadryLab/photoguard</b></a><br><sub>Raising the Cost of Malicious AI-Powered Image Editing</sub></td>
-<td align="right"><b>1,037</b></td>
+<td align="right"><b>1,038</b></td>
 <td align="right">95</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -396,8 +396,8 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/tinyengine"><b>mit-han-lab/tinyengine</b></a><br><sub>&#91;NeurIPS 2020&#93; MCUNet: Tiny Deep Learning on IoT Devices; &#91;NeurIPS 2021&#93; MCUNetV2: Memory-Efficient Patch-based Inferen…</sub></td>
-<td align="right"><b>971</b></td>
-<td align="right">165</td>
+<td align="right"><b>972</b></td>
+<td align="right">166</td>
 <td>C</td>
 </tr>
 <tr>
@@ -438,8 +438,8 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/abdullahtarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullahtarek/tennis_analysis"><b>abdullahtarek/tennis&#95;analysis</b></a><br><sub>This project analyzes Tennis players in a video to measure their speed, ball shot speed and number of shots. This proje…</sub></td>
-<td align="right"><b>917</b></td>
-<td align="right">282</td>
+<td align="right"><b>918</b></td>
+<td align="right">281</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | Go | 3 | ▋ | 4.1k | #23 <a href="https://github.com/alash3al/sqler">alash3al/sqler</a> |
 | Kotlin | 1 | ▎ | 2.3k | #19 <a href="https://github.com/mhss1/MyBrain">mhss1/MyBrain</a> |
 | Cuda | 1 | ▎ | 1.5k | #35 <a href="https://github.com/mit-han-lab/torchsparse">mit-han-lab/torchsparse</a> |
-| C | 1 | ▎ | 971 | #54 <a href="https://github.com/mit-han-lab/tinyengine">mit-han-lab/tinyengine</a> |
+| C | 1 | ▎ | 972 | #54 <a href="https://github.com/mit-han-lab/tinyengine">mit-han-lab/tinyengine</a> |
 | PHP | 1 | ▎ | 944 | #58 <a href="https://github.com/laramint/laravel-brain">laramint/laravel-brain</a> |
 | Dart | 1 | ▎ | 735 | #73 <a href="https://github.com/AhmedLSayed9/deliverzler">AhmedLSayed9/deliverzler</a> |
 | Rust | 1 | ▎ | 685 | #85 <a href="https://github.com/MindPatch/scant3r">MindPatch/scant3r</a> |

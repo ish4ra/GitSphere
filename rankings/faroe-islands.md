@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/faroe-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 133</sub></a> | <a href="./contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 56</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/faroe-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 133</sub></a> | <a href="./contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 60</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/Femfus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Femfus/vile-remake"><b>Femfus/vile-remake</b></a><br><sub>The vile.sh remake :P</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/flowcore-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flowcore-io/data-pump"><b>flowcore-io/data-pump</b></a><br><sub>Data Pump Client</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/hagstovan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hagstovan/sdg-data"><b>hagstovan/sdg-data</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/hagstovan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hagstovan/sdg-site"><b>hagstovan/sdg-site</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/HaraldKal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HaraldKal/hx_stomp_midi_footswitch"><b>HaraldKal/hx&#95;stomp&#95;midi&#95;footswitch</b></a><br><sub>A DIY Midi footswitch pedal for the Line 6 HX Stomp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/jbiskur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbiskur/fv-react-engine"><b>jbiskur/fv-react-engine</b></a><br><sub>Software Engineering Degree React Game Engine Boilerplate</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Marimuda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marimuda/maritime-trajectory-prediction"><b>Marimuda/maritime-trajectory-prediction</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/MaterBater.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaterBater/Azyre-Lite"><b>MaterBater/Azyre-Lite</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Smilex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smilex/hyd_engine"><b>Smilex/hyd&#95;engine</b></a><br><sub>The hyd engine</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/suuunly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suuunly/react-sheep-engine-2"><b>suuunly/react-sheep-engine-2</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/techcare-fo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techcare-fo/google-drive-copy-files"><b>techcare-fo/google-drive-copy-files</b></a><br><sub>Script to copy large amounts of files in google drive, can be used to backup/copy from one account to another</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,20 +728,20 @@
 ## 🧩 By language
 
 <details>
-<summary><b>25 languages</b> — led by JavaScript (17 repositories)</summary>
+<summary><b>25 languages</b> — led by JavaScript (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 17 | ████████ | 213 | #2 <a href="https://github.com/QODIO/selectator">QODIO/selectator</a> |
-| Python | 14 | ██████▋ | 32 | #23 <a href="https://github.com/TimonPeng/MSRxxx_track_reader-writer">TimonPeng/MSRxxx&#95;track&#95;reader-writer</a> |
-| TypeScript | 12 | █████▋ | 45 | #10 <a href="https://github.com/flowcore-io/luttaka-open">flowcore-io/luttaka-open</a> |
-| No language detected | 8 | ███▊ | 24 | #20 <a href="https://github.com/Brian-ED/awesome-bqn">Brian-ED/awesome-bqn</a> |
-| Rust | 6 | ██▉ | 401 | #1 <a href="https://github.com/kruseio/hygg">kruseio/hygg</a> |
-| BQN | 6 | ██▉ | 79 | #3 <a href="https://github.com/Brian-ED/rayed-bqn">Brian-ED/rayed-bqn</a> |
-| C# | 5 | ██▍ | 15 | #22 <a href="https://github.com/kruseio/CsTsTypeGen">kruseio/CsTsTypeGen</a> |
-| HTML | 4 | █▉ | 60 | #4 <a href="https://github.com/QODIO/revealator">QODIO/revealator</a> |
-| C | 4 | █▉ | 27 | #11 <a href="https://github.com/Brian-ED/c-header-to-bqn-ffi">Brian-ED/c-header-to-bqn-ffi</a> |
-| Jupyter Notebook | 3 | █▍ | 4 | #47 <a href="https://github.com/barbaroo/Machine-Learning">barbaroo/Machine-Learning</a> |
+| JavaScript | 16 | ████████ | 212 | #2 <a href="https://github.com/QODIO/selectator">QODIO/selectator</a> |
+| Python | 14 | ███████ | 32 | #23 <a href="https://github.com/TimonPeng/MSRxxx_track_reader-writer">TimonPeng/MSRxxx&#95;track&#95;reader-writer</a> |
+| TypeScript | 12 | ██████ | 45 | #10 <a href="https://github.com/flowcore-io/luttaka-open">flowcore-io/luttaka-open</a> |
+| No language detected | 8 | ████ | 24 | #20 <a href="https://github.com/Brian-ED/awesome-bqn">Brian-ED/awesome-bqn</a> |
+| Rust | 6 | ███ | 401 | #1 <a href="https://github.com/kruseio/hygg">kruseio/hygg</a> |
+| BQN | 6 | ███ | 79 | #3 <a href="https://github.com/Brian-ED/rayed-bqn">Brian-ED/rayed-bqn</a> |
+| HTML | 5 | ██▌ | 61 | #4 <a href="https://github.com/QODIO/revealator">QODIO/revealator</a> |
+| C# | 5 | ██▌ | 15 | #22 <a href="https://github.com/kruseio/CsTsTypeGen">kruseio/CsTsTypeGen</a> |
+| C | 4 | ██ | 27 | #11 <a href="https://github.com/Brian-ED/c-header-to-bqn-ffi">Brian-ED/c-header-to-bqn-ffi</a> |
+| Jupyter Notebook | 3 | █▌ | 4 | #47 <a href="https://github.com/barbaroo/Machine-Learning">barbaroo/Machine-Learning</a> |
 | Scala | 2 | █ | 19 | #13 <a href="https://github.com/ahjohannessen/sec">ahjohannessen/sec</a> |
 | Java | 2 | █ | 12 | #18 <a href="https://github.com/Brett2x/Minecraft-Hacked-Client-Tutorials">Brett2x/Minecraft-Hacked-Client-Tutoria…</a> |
 | Odin | 2 | █ | 9 | #30 <a href="https://github.com/Smilex/umka-lang-odin">Smilex/umka-lang-odin</a> |
@@ -755,7 +755,7 @@
 | Kotlin | 1 | ▌ | 2 | #72 <a href="https://github.com/leveldowngames/app">leveldowngames/app</a> |
 | PHP | 1 | ▌ | 2 | #53 <a href="https://github.com/hagstovan/drupal-px-web-graph-highcharts">hagstovan/drupal-px-web-graph-highcharts</a> |
 | Swift | 1 | ▌ | 2 | #55 <a href="https://github.com/Smilex/swift_odin">Smilex/swift&#95;odin</a> |
-| C++ | 1 | ▌ | 1 | #94 <a href="https://github.com/HaraldKal/hx_stomp_midi_footswitch">HaraldKal/hx&#95;stomp&#95;midi&#95;footswitch</a> |
+| C++ | 1 | ▌ | 1 | #95 <a href="https://github.com/HaraldKal/hx_stomp_midi_footswitch">HaraldKal/hx&#95;stomp&#95;midi&#95;footswitch</a> |
 | Makefile | 1 | ▌ | 1 | #84 <a href="https://github.com/hermanwjacobsen/hfortix">hermanwjacobsen/hfortix</a> |
 
 </details>
@@ -766,7 +766,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 69 multi-repository owners are queued for expansion.
+- 66 multi-repository owners are queued for expansion.
 - **Location discovery:** term 35 of 50 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

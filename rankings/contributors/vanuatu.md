@@ -62,18 +62,18 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/ctakau"><img src="https://avatars.githubusercontent.com/u/208423344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ctakau"><b>Chester Takau</b></a><br><sub>&#64;ctakau · 0 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">31</td>
+<td><a href="https://github.com/52158278"><img src="https://avatars.githubusercontent.com/u/37860012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/52158278"><b>Barrett Mayert</b></a><br><sub>&#64;52158278 · 0 followers</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">28</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/52158278"><img src="https://avatars.githubusercontent.com/u/37860012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/52158278"><b>Barrett Mayert</b></a><br><sub>&#64;52158278 · 0 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">16</td>
+<td><a href="https://github.com/ctakau"><img src="https://avatars.githubusercontent.com/u/208423344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ctakau"><b>Chester Takau</b></a><br><sub>&#64;ctakau · 0 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">31</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -89,19 +89,19 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/Kalztar"><img src="https://avatars.githubusercontent.com/u/19895266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kalztar"><b>Griffith Kalpokas</b></a><br><sub>&#64;Kalztar · 0 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">1</td>
-<td align="right">5</td>
+<td><a href="https://github.com/JackKnoxKalsakau-only1"><img src="https://avatars.githubusercontent.com/u/298000261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JackKnoxKalsakau-only1"><b>Jack&#95;Knox&#95;Kalsakau</b></a><br><sub>&#64;JackKnoxKalsakau-only1 · 0 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">6</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/JackKnoxKalsakau-only1"><img src="https://avatars.githubusercontent.com/u/298000261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JackKnoxKalsakau-only1"><b>Jack&#95;Knox&#95;Kalsakau</b></a><br><sub>&#64;JackKnoxKalsakau-only1 · 0 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">6</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Kalztar"><img src="https://avatars.githubusercontent.com/u/19895266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kalztar"><b>Griffith Kalpokas</b></a><br><sub>&#64;Kalztar · 0 followers</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -217,7 +217,7 @@
 | 🥇 | [Jackson](https://github.com/jah-ky) <sub>&#64;jah-ky</sub> | **115** | #1 |
 | 🥈 | [AlffieGeorge](https://github.com/alfnitacoder) <sub>&#64;alfnitacoder</sub> | **37** | #2 |
 | 🥉 | [Brown-tamata](https://github.com/Brown-tamata) <sub>&#64;Brown-tamata</sub> | **19** | #4 |
-| 4 | [Griffith Kalpokas](https://github.com/Kalztar) <sub>&#64;Kalztar</sub> | **5** | #8 |
+| 4 | [Griffith Kalpokas](https://github.com/Kalztar) <sub>&#64;Kalztar</sub> | **3** | #9 |
 
 </details>
 
@@ -238,7 +238,7 @@
 - **Measured:** 80 of 80 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 14 of 22 in round 2.
+- **Location discovery:** term 17 of 22 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

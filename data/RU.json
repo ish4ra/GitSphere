@@ -5,7 +5,7 @@
 "country": {"code":"RU","name":"Russia","slug":"russia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":1823,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":200,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":1823,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":200,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5MTQ5MzA4OA==","name":"GoodbyeDPI","nameWithOwner":"ValdikSS/GoodbyeDPI","url":"https://github.com/ValdikSS/GoodbyeDPI","description":"GoodbyeDPI — Deep Packet Inspection circumvention utility (for Windows)","stars":28920,"forks":2277,"primaryLanguage":"C","license":{"spdxId":"Apache-2.0"},"createdAt":"2017-05-16T18:48:52Z","pushedAt":"2026-01-19T12:59:23Z","archived":false,"owner":{"login":"ValdikSS","name":"ValdikSS","type":"User","url":"https://github.com/ValdikSS","location":"Russia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-12"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNTYwOTA4Ng==","name":"rdpwrap","nameWithOwner":"stascorp/rdpwrap","url":"https://github.com/stascorp/rdpwrap","description":"RDP Wrapper Library","stars":17069,"forks":4074,"primaryLanguage":"Pascal","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-10-22T23:18:28Z","pushedAt":"2024-06-18T15:08:33Z","archived":false,"owner":{"login":"stascorp","name":"Stas'M Corp.","type":"Organization","url":"https://github.com/stascorp","location":"Russia, Moscow","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-12"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxNDQ5MDI5NDM=","name":"Kernel-Bridge","nameWithOwner":"HoShiMin/Kernel-Bridge","url":"https://github.com/HoShiMin/Kernel-Bridge","description":"Windows kernel hacking framework, driver template, hypervisor and API written on C++","stars":1826,"forks":401,"primaryLanguage":"C++","license":{"spdxId":"GPL-3.0"},"createdAt":"2018-08-15T21:00:42Z","pushedAt":"2023-11-12T10:48:04Z","archived":false,"owner":{"login":"HoShiMin","name":"Александр","type":"User","url":"https://github.com/HoShiMin","location":"Нижний Новгород, Россия","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOPsLwHQ","name":"Education-Rating-System","nameWithOwner":"KEV0143/Education-Rating-System","url":"https://github.com/KEV0143/Education-Rating-System","description":"Информационная система для поддержки образовательного процесса, обеспечивающая создание и администрирование учебных курсов, формализованное выставление оценок…","stars":1823,"forks":1,"primaryLanguage":"HTML","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-09-08T19:44:53Z","pushedAt":"2026-06-02T15:15:29Z","archived":false,"owner":{"login":"KEV0143","name":"KevY5","type":"User","url":"https://github.com/KEV0143","location":"Moscow, Russia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "1d554a27b683a309",
-"updatedAt": "2026-12-14T17:35:01.251Z",
+"contentHash": "60e8701abe20c1e8",
+"updatedAt": "2026-12-14T18:59:16.996Z",
 "verifiedOn": "2026-12-12",
-"generatedAt": "2026-12-14T17:35:01.251Z"
+"generatedAt": "2026-12-14T18:59:16.996Z"
 }

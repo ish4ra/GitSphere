@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 116</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 119</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,108 +619,108 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/maher-alndiwee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maher-alndiwee/WSN-NSGA-III"><b>maher-alndiwee/WSN-NSGA-III</b></a><br><sub>Wireless sensors network deployment using Non-Dominated Sorting Genetic Algorithm.</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">5</td>
+<td>MATLAB</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/omar-mahfouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven"><b>omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven</b></a><br><sub>A 3d Unity simulation for self car driven by Evolution Deep Neural Network Using Genetic Algorithm to train the neural…</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">11</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/youzarsiph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youzarsiph/drf-restwind"><b>youzarsiph/drf-restwind</b></a><br><sub>drf-restwind, a modern re-imagining of the Django REST Framework utilizes TailwindCSS and DaisyUI to provide flexible a…</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/abdnh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdnh/anki-wiktionary"><b>abdnh/anki-wiktionary</b></a><br><sub>Anki add-on to look up vocabulary using Wiktionary</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/RakoSY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RakoSY/RakoAI"><b>RakoSY/RakoAI</b></a><br><sub>مشروع قيادة سيارات بالذكاء الاصطناعي بايثون</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/ObaidaNa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ObaidaNa/syria-marks"><b>ObaidaNa/syria-marks</b></a><br><sub>This is a Telegram bot written in Python that gets student&#39;s marks based on their ID number</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Abdalqader27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdalqader27/Driveta"><b>Abdalqader27/Driveta</b></a></td>
 <td align="right"><b>27</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Blacktoviche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo"><b>Blacktoviche/springboot-graphql-sqqr-jwt-demo</b></a><br><sub>GraphQL java backend representing the right way to authenticate/authorize using Spring boot, graphql-spqr &amp; jsonwebtoken</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Syrian-Open-Source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Syrian-Open-Source/laravel-relational-metrics"><b>Syrian-Open-Source/laravel-relational-metrics</b></a><br><sub>This package will help you to make your metrics easier, You could get metrics about your Models, Models depending on th…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/nebrassy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP"><b>nebrassy/device&#95;xiaomi&#95;vayu-TWRP</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">36</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Yassin522.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yassin522/SchoolMate-Dashboard"><b>Yassin522/SchoolMate-Dashboard</b></a><br><sub>School Management System, The project is an Flutter application for the student, teacher and parents and also admin pan…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Syrian-Open-Source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Syrian-Open-Source/Hotel-Management-System"><b>Syrian-Open-Source/Hotel-Management-System</b></a><br><sub>Our online Hotel Management System is a web application. This system was developed to automate day to day activity of a…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ibrahimkarimeddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahimkarimeddin/postgres-extensions-pg_ttl"><b>ibrahimkarimeddin/postgres-extensions-pg&#95;ttl</b></a><br><sub>ttl index</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">3</td>
 <td>PLpgSQL</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/AmmarCodes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmmarCodes/obsidian-quran-vault"><b>AmmarCodes/obsidian-quran-vault</b></a> <sub>archived</sub><br><sub>Obsidian Quran vault</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/kaledhoshme123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaledhoshme123/Early-Detection-of-Collective-or-Individual-Theft-Attempts-Us-ing-Long-term-Recurrent-Convolutional-"><b>kaledhoshme123/Early-Detection-of-Collective-or-Individual-Theft-Attempts-Us-ing-Long-term-Recurrent-Convolutional-</b></a><br><sub>I designed an intelligent system capable of analyzing movement within the videos and detecting suspicious movement that…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">3</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/nebrassy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nebrassy/device_xiaomi_alioth-TWRP"><b>nebrassy/device&#95;xiaomi&#95;alioth-TWRP</b></a></td>
-<td align="right"><b>21</b></td>
-<td align="right">32</td>
-<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -728,7 +728,7 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by Python (19 repositories)</summary>
+<summary><b>21 languages</b> — led by Python (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
@@ -743,15 +743,16 @@
 | PHP | 5 | ██▏ | 154 | #49 <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-ERP-private">Eng-Hasan-Hajjar/gg-repository-ERP-priv…</a> |
 | Shell | 4 | █▋ | 356 | #10 <a href="https://github.com/firasuke/mussel">firasuke/mussel</a> |
 | NetLogo | 2 | ▉ | 66 | #71 <a href="https://github.com/Eng-Hasan-Hajjar/Simulating-Concurrent-and-Balanced-Forces-in-Dynamic-Systems-Using-NetLogo">Eng-Hasan-Hajjar/Simulating-Concurrent-…</a> |
-| Java | 2 | ▉ | 47 | #92 <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo">Blacktoviche/springboot-graphql-sqqr-jw…</a> |
 | Jupyter Notebook | 1 | ▍ | 4.3k | #1 <a href="https://github.com/evoiz/Agentic-Design-Patterns">evoiz/Agentic-Design-Patterns</a> |
 | Swift | 1 | ▍ | 173 | #7 <a href="https://github.com/musamatini/WarpKey">musamatini/WarpKey</a> |
 | Kotlin | 1 | ▍ | 106 | #14 <a href="https://github.com/osamaalek/Kiosk-Launcher">osamaalek/Kiosk-Launcher</a> |
 | Go | 1 | ▍ | 32 | #83 <a href="https://github.com/Red1C3/go-pong">Red1C3/go-pong</a> |
 | Tcl | 1 | ▍ | 32 | #77 <a href="https://github.com/Eng-Hasan-Hajjar/auto_py_to_exe">Eng-Hasan-Hajjar/auto&#95;py&#95;to&#95;exe</a> |
-| C# | 1 | ▍ | 29 | #86 <a href="https://github.com/omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven">omar-mahfouz/Evolution-of-Deep-Neural-N…</a> |
-| Makefile | 1 | ▍ | 25 | #94 <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP">nebrassy/device&#95;xiaomi&#95;vayu-TWRP</a> |
-| PLpgSQL | 1 | ▍ | 24 | #97 <a href="https://github.com/ibrahimkarimeddin/postgres-extensions-pg_ttl">ibrahimkarimeddin/postgres-extensions-p…</a> |
+| MATLAB | 1 | ▍ | 30 | #86 <a href="https://github.com/maher-alndiwee/WSN-NSGA-III">maher-alndiwee/WSN-NSGA-III</a> |
+| C# | 1 | ▍ | 29 | #87 <a href="https://github.com/omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven">omar-mahfouz/Evolution-of-Deep-Neural-N…</a> |
+| Java | 1 | ▍ | 26 | #93 <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo">Blacktoviche/springboot-graphql-sqqr-jw…</a> |
+| Makefile | 1 | ▍ | 25 | #95 <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP">nebrassy/device&#95;xiaomi&#95;vayu-TWRP</a> |
+| PLpgSQL | 1 | ▍ | 24 | #98 <a href="https://github.com/ibrahimkarimeddin/postgres-extensions-pg_ttl">ibrahimkarimeddin/postgres-extensions-p…</a> |
 
 </details>
 
@@ -760,8 +761,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
-- 106 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
+- 105 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

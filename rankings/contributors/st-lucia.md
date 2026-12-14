@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-lucia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/st-lucia.md">👥<br><sub>Developers</sub><br><sub>🟢 206</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 66</sub> |
+| <a href="../st-lucia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/st-lucia.md">👥<br><sub>Developers</sub><br><sub>🟢 206</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 68</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>68</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
 
 </div>
 
@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/sakib1646"><img src="https://avatars.githubusercontent.com/u/87639417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sakib1646"><b>tanvir</b></a><br><sub>&#64;sakib1646 · 0 followers</sub></td>
+<td><a href="https://github.com/forextradingwinprofx"><img src="https://avatars.githubusercontent.com/u/293803073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/forextradingwinprofx"><b>Winprofx</b></a><br><sub>&#64;forextradingwinprofx · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -611,6 +611,24 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/ismaelreyreyes"><img src="https://avatars.githubusercontent.com/u/259576126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismaelreyreyes"><b>Ismael Rey Reyes</b></a><br><sub>&#64;ismaelreyreyes · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/sakib1646"><img src="https://avatars.githubusercontent.com/u/87639417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sakib1646"><b>tanvir</b></a><br><sub>&#64;sakib1646 · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/uqjohart"><img src="https://avatars.githubusercontent.com/u/85085437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uqjohart"><b>Joshua Hartmann</b></a><br><sub>&#64;uqjohart · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -665,7 +683,7 @@
 | 5 | [H](https://github.com/n0dal) <sub>&#64;n0dal</sub> | **2** | #8 |
 | 6 | [Lidia St](https://github.com/granges0storage) <sub>&#64;granges0storage</sub> | **2** | #34 |
 | 7 | [jarnickae](https://github.com/jarnickae) <sub>&#64;jarnickae</sub> | **1** | #46 |
-| 8 | [Joshua Hartmann](https://github.com/uqjohart) <sub>&#64;uqjohart</sub> | **1** | #66 |
+| 8 | [Joshua Hartmann](https://github.com/uqjohart) <sub>&#64;uqjohart</sub> | **1** | #68 |
 
 </details>
 
@@ -673,7 +691,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 155 of 206 discovered developers (51 awaiting measurement).
+- **Measured:** 160 of 206 discovered developers (46 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

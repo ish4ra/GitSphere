@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../u-s-outlying-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 69</sub></a> | <a href="../developers/u-s-outlying-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 16</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 3</sub> |
+| <a href="../u-s-outlying-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 72</sub></a> | <a href="../developers/u-s-outlying-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 16</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 3</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;209 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;215 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UM.json">JSON</a>
 
 </div>
 
@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/OgJAkFy8"><img src="https://avatars.githubusercontent.com/u/7261888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OgJAkFy8"><b>Erik JA</b></a><br><sub>&#64;OgJAkFy8 · 4 followers</sub></td>
-<td align="right"><b>7</b></td>
+<td align="right"><b>13</b></td>
+<td align="right">7</td>
 <td align="right">4</td>
-<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -62,7 +62,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [LibertéZ Baker](https://github.com/BakingLiberteZ) <sub>&#64;BakingLiberteZ</sub> | **6** | #2 |
-| 🥈 | [Erik JA](https://github.com/OgJAkFy8) <sub>&#64;OgJAkFy8</sub> | **3** | #3 |
+| 🥈 | [Erik JA](https://github.com/OgJAkFy8) <sub>&#64;OgJAkFy8</sub> | **4** | #3 |
 
 </details>
 

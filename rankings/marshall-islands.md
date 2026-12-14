@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/deltav-deltaverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deltav-deltaverse/bulk-airdrop-polygon"><b>deltav-deltaverse/bulk-airdrop-polygon</b></a><br><sub>Polygon Airdrop for NFT distribution</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/trinity-tech-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinity-tech-io/feeds-pasar-contracts"><b>trinity-tech-io/feeds-pasar-contracts</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/jkeliman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkeliman/kingdom-study-tools-for-obsidian"><b>jkeliman/kingdom-study-tools-for-obsidian</b></a><br><sub>Markdown based Holy Bible, Strong&#39;s Hebrew/Greek Lexicons, and 1828 Noah Webster&#39;s American DIctionary, created for the…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/feedsnetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feedsnetwork/FeedsDWebApp"><b>feedsnetwork/FeedsDWebApp</b></a><br><sub>Feeds is a new, decentralized social platform where users remain in full control of generated data.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/OnePlus_replace_quicksearchbox_searchEVO"><b>Charles-Hello/OnePlus&#95;replace&#95;quicksearchbox&#95;searchEVO</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/deltav-deltaverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deltav-deltaverse/DeltaVerse"><b>deltav-deltaverse/DeltaVerse</b></a><br><sub>True DELTA VERSE — Self-Verifying NFTs with Three Layers of Truth</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/FxDAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxDAO/FxDAO-SDK-JS"><b>FxDAO/FxDAO-SDK-JS</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/ai-sdk-registry-broker"><b>hashgraph-online/ai-sdk-registry-broker</b></a><br><sub>Vercel AI SDK tools for Universal AI Agent Discovery - 59,000+ agents across NANDA, MCP, A2A, Virtuals &#124; https://hol.org</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">95</td>
-<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/registry-broker-codex-plugin"><b>hashgraph-online/registry-broker-codex-plugin</b></a><br><sub>Codex plugin and MCP server for summoning Registry Broker specialists from inside OpenAI Codex.</sub></td>
+<td><img src="https://github.com/GhostXByMcafee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GhostXByMcafee/ghostx-tech"><b>GhostXByMcafee/ghostx-tech</b></a><br><sub>ghostX provides privacy-focused tools inspired by John McAfee&#39;s vision for digital freedom. This project continues his…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/ai-sdk-registry-broker"><b>hashgraph-online/ai-sdk-registry-broker</b></a><br><sub>Vercel AI SDK tools for Universal AI Agent Discovery - 59,000+ agents across NANDA, MCP, A2A, Virtuals &#124; https://hol.org</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/registry-broker-codex-plugin"><b>hashgraph-online/registry-broker-codex-plugin</b></a><br><sub>Codex plugin and MCP server for summoning Registry Broker specialists from inside OpenAI Codex.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/jaSunny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaSunny/MA-Anonymization-ETL"><b>jaSunny/MA-Anonymization-ETL</b></a><br><sub>using in-memory applications based on SAP HANA for exact anonymization through suppression, generalization, perturbatio…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/bonq-ch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bonq-ch/ui-sample"><b>bonq-ch/ui-sample</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/devtools-detecter-pages"><b>Charles-Hello/devtools-detecter-pages</b></a><br><sub>DevTools performance timing detection demo based on MHuiG devtools-detecter 1.3.2</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Chemix-Eco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chemix-Eco/ChemixLaunch"><b>Chemix-Eco/ChemixLaunch</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Solidity</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/djan-goon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djan-goon/Fitness-thing"><b>djan-goon/Fitness-thing</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -733,20 +733,20 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 40 | ████████ | 3.5k | #1 <a href="https://github.com/hashgraph-online/awesome-codex-plugins">hashgraph-online/awesome-codex-plugins</a> |
-| TypeScript | 15 | ███ | 1.8k | #2 <a href="https://github.com/hashgraph-online/standards-sdk">hashgraph-online/standards-sdk</a> |
-| No language detected | 11 | ██▎ | 664 | #6 <a href="https://github.com/P20-ORG/P-20-Blockchain">P20-ORG/P-20-Blockchain</a> |
+| TypeScript | 16 | ███▎ | 1.8k | #2 <a href="https://github.com/hashgraph-online/standards-sdk">hashgraph-online/standards-sdk</a> |
+| No language detected | 12 | ██▍ | 665 | #6 <a href="https://github.com/P20-ORG/P-20-Blockchain">P20-ORG/P-20-Blockchain</a> |
 | JavaScript | 9 | █▊ | 211 | #11 <a href="https://github.com/hashgraph-online/skill-publish">hashgraph-online/skill-publish</a> |
 | C++ | 6 | █▎ | 306 | #10 <a href="https://github.com/portable-lce/portable-lce">portable-lce/portable-lce</a> |
 | Objective-C | 4 | ▊ | 83 | #14 <a href="https://github.com/Naville/WallpaperKit">Naville/WallpaperKit</a> |
 | Rust | 3 | ▋ | 1.2k | #4 <a href="https://github.com/hashgraph-online/hol-guard">hashgraph-online/hol-guard</a> |
 | C | 3 | ▋ | 84 | #13 <a href="https://github.com/Naville/MobileGestaltHooking">Naville/MobileGestaltHooking</a> |
-| HTML | 2 | ▍ | 10 | #39 <a href="https://github.com/2scraper/googleplay-scraper">2scraper/googleplay-scraper</a> |
-| Solidity | 2 | ▍ | 2 | #92 <a href="https://github.com/deltav-deltaverse/DeltaVerse">deltav-deltaverse/DeltaVerse</a> |
 | Go | 1 | ▎ | 325 | #7 <a href="https://github.com/hashgraph-online/standards-sdk-go">hashgraph-online/standards-sdk-go</a> |
+| HTML | 1 | ▎ | 9 | #39 <a href="https://github.com/2scraper/googleplay-scraper">2scraper/googleplay-scraper</a> |
 | Logos | 1 | ▎ | 4 | #69 <a href="https://github.com/Naville/XAPFree">Naville/XAPFree</a> |
 | PHP | 1 | ▎ | 3 | #74 <a href="https://github.com/jfhs/openplayer">jfhs/openplayer</a> |
 | R | 1 | ▎ | 2 | #86 <a href="https://github.com/jaSunny/digital-health-prediction">jaSunny/digital-health-prediction</a> |
-| Java | 1 | ▎ | 1 | #91 <a href="https://github.com/Charles-Hello/OnePlus_replace_quicksearchbox_searchEVO">Charles-Hello/OnePlus&#95;replace&#95;quicksear…</a> |
+| Java | 1 | ▎ | 1 | #92 <a href="https://github.com/Charles-Hello/OnePlus_replace_quicksearchbox_searchEVO">Charles-Hello/OnePlus&#95;replace&#95;quicksear…</a> |
+| Solidity | 1 | ▎ | 1 | #93 <a href="https://github.com/deltav-deltaverse/DeltaVerse">deltav-deltaverse/DeltaVerse</a> |
 
 </details>
 
@@ -756,7 +756,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 38 multi-repository owners are queued for expansion.
+- 31 multi-repository owners are queued for expansion.
 - **Location discovery:** term 36 of 62 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

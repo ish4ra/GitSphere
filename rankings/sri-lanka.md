@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 144</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Dakkshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dakkshin/after-effects-mcp"><b>Dakkshin/after-effects-mcp</b></a><br><sub>MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Mod…</sub></td>
-<td align="right"><b>1,015</b></td>
+<td align="right"><b>1,020</b></td>
 <td align="right">175</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/mhdzumair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhdzumair/MediaFusion"><b>mhdzumair/MediaFusion</b></a><br><sub>The ultimate open-source streaming platform</sub></td>
-<td align="right"><b>991</b></td>
+<td align="right"><b>990</b></td>
 <td align="right">146</td>
 <td>Rust</td>
 </tr>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/thusvill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thusvill/LiveWallpaperMacOS"><b>thusvill/LiveWallpaperMacOS</b></a><br><sub>This is a Opensource Live wallpaper solution for MacOS</sub></td>
 <td align="right"><b>978</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td>Objective-C++</td>
 </tr>
 <tr>
@@ -158,21 +158,21 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-mac"><b>sameerasw/airsync-mac</b></a><br><sub>AirSync macOS - Bring the forbidden macOS continuity to Android</sub></td>
-<td align="right"><b>921</b></td>
+<td align="right"><b>922</b></td>
 <td align="right">107</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Oshan96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oshan96/monkey-dl"><b>Oshan96/monkey-dl</b></a><br><sub>Bulk download your favourite anime episodes from your favourite anime websites</sub></td>
-<td align="right"><b>917</b></td>
+<td align="right"><b>918</b></td>
 <td align="right">82</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/folder-icons"><b>sameerasw/folder-icons</b></a><br><sub>Folder icons I made in Windows 11 style.</sub></td>
-<td align="right"><b>912</b></td>
+<td align="right"><b>914</b></td>
 <td align="right">48</td>
 <td>Python</td>
 </tr>
@@ -749,7 +749,7 @@
 | Lua | 2 | ▋ | 770 | #47 <a href="https://github.com/s1n7ax/nvim-window-picker">s1n7ax/nvim-window-picker</a> |
 | Jupyter Notebook | 2 | ▋ | 551 | #79 <a href="https://github.com/menukaonline/Mega-to-Google-Drive">menukaonline/Mega-to-Google-Drive</a> |
 | C++ | 1 | ▎ | 2.6k | #9 <a href="https://github.com/CutWire-Studios/Drift">CutWire-Studios/Drift</a> |
-| Rust | 1 | ▎ | 991 | #17 <a href="https://github.com/mhdzumair/MediaFusion">mhdzumair/MediaFusion</a> |
+| Rust | 1 | ▎ | 990 | #17 <a href="https://github.com/mhdzumair/MediaFusion">mhdzumair/MediaFusion</a> |
 | Objective-C++ | 1 | ▎ | 978 | #18 <a href="https://github.com/thusvill/LiveWallpaperMacOS">thusvill/LiveWallpaperMacOS</a> |
 | Verilog | 1 | ▎ | 378 | #62 <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions">viduraakalanka/HDL-Bits-Solutions</a> |
 | Astro | 1 | ▎ | 345 | #69 <a href="https://github.com/manulthanura/Positivus">manulthanura/Positivus</a> |

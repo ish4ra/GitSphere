@@ -598,129 +598,129 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/Hitth3targ3tl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hitth3targ3tl/UtocBypass"><b>Hitth3targ3tl/UtocBypass</b></a><br><sub>Utoc bypass for the marvel rivals performance dlc</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/Hitthetarg3t.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hitthetarg3t/ValQDodger"><b>Hitthetarg3t/ValQDodger</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/JamesK2754.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JamesK2754/REDACTEDLauncher"><b>JamesK2754/REDACTEDLauncher</b></a><br><sub>A Python based GUI system for hiding apps and files</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/jasemagee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasemagee/DirectionalSoundTest"><b>jasemagee/DirectionalSoundTest</b></a><br><sub>Small directional audio demo in Unity, perhaps for a sound based game.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/jasemagee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasemagee/FlyingSheepHuntDragonRuby"><b>jasemagee/FlyingSheepHuntDragonRuby</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/jasemagee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jasemagee/FontWhiz"><b>jasemagee/FontWhiz</b></a><br><sub>Cross Platform (Linux, Windows, Mac) Fixed Width Bitmap Font Spritesheet Generator</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/kerryguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kerryguard/kerryguard"><b>kerryguard/kerryguard</b></a><br><sub>kerryguard.com</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/kylecowens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kylecowens/erpnext-repair-workflows"><b>kylecowens/erpnext-repair-workflows</b></a><br><sub>Sanitised ERPNext workflows for electronics repair businesses, covering purchasing, stock, repairs, invoicing and opera…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/laked0601.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laked0601/365GPT"><b>laked0601/365GPT</b></a><br><sub>Integration of ChatGPT within Excel and planned for other Office 365 apps. This product is an independent development a…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>VBA</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Matthew-Collins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matthew-Collins/gb.device"><b>Matthew-Collins/gb.device</b></a><br><sub>Gambas Device Components Library using GPIO, i2c, etc</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Matthew-Collins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Matthew-Collins/Robotics"><b>Matthew-Collins/Robotics</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
+<td><img src="https://github.com/MattJamesChampion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MattJamesChampion/CrossProjectSignalR"><b>MattJamesChampion/CrossProjectSignalR</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/MattJamesChampion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MattJamesChampion/mince-pie-rate-v2"><b>MattJamesChampion/mince-pie-rate-v2</b></a><br><sub>Mince Pie-Rate, but bigger, better and (mostly) not broken!</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/MattJamesChampion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MattJamesChampion/SignalRExample"><b>MattJamesChampion/SignalRExample</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
+<td><img src="https://github.com/MattJamesChampion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MattJamesChampion/soundfloored"><b>MattJamesChampion/soundfloored</b></a><br><sub>An open source soundboard pedal, powered by a Raspberry Pi!</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/NoobleMcScrunchkin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoobleMcScrunchkin/mc-launcher"><b>NoobleMcScrunchkin/mc-launcher</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ormermodular.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ormermodular/fluke"><b>ormermodular/fluke</b></a><br><sub>Eight-track random sequencer with catchable loops for the Expert Sleepers disting NT.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/reformsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reformsoft/minblog"><b>reformsoft/minblog</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/reformsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reformsoft/recycle"><b>reformsoft/recycle</b></a><br><sub>A rails-based, jQuery-infused, Google-maps-powered application for locating recycling points</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Ruby</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/reformsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reformsoft/snippets"><b>reformsoft/snippets</b></a><br><sub>Random code</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/RicLeP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RicLeP/flarum-lettermint-mail"><b>RicLeP/flarum-lettermint-mail</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/RicLeP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RicLeP/laravel-storyblok-previews"><b>RicLeP/laravel-storyblok-previews</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by C# (21 repositories)</summary>
+<summary><b>23 languages</b> — led by C# (22 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| C# | 21 | ████████ | 426 | #2 <a href="https://github.com/damieng/DamienGKit">damieng/DamienGKit</a> |
-| PHP | 12 | ████▋ | 118 | #9 <a href="https://github.com/RicLeP/laravel-storyblok">RicLeP/laravel-storyblok</a> |
-| TypeScript | 10 | ███▊ | 52 | #18 <a href="https://github.com/damieng/electron-typescript-vscode">damieng/electron-typescript-vscode</a> |
-| No language detected | 9 | ███▍ | 318 | #4 <a href="https://github.com/patsytau/anki_german_a1_vocab">patsytau/anki&#95;german&#95;a1&#95;vocab</a> |
-| Python | 7 | ██▋ | 15 | #28 <a href="https://github.com/damieng/font-creation-tools">damieng/font-creation-tools</a> |
-| HTML | 6 | ██▎ | 29 | #13 <a href="https://github.com/damieng/jekyll-blog-comments">damieng/jekyll-blog-comments</a> |
+| C# | 22 | ████████ | 427 | #2 <a href="https://github.com/damieng/DamienGKit">damieng/DamienGKit</a> |
+| PHP | 10 | ███▋ | 116 | #9 <a href="https://github.com/RicLeP/laravel-storyblok">RicLeP/laravel-storyblok</a> |
+| TypeScript | 10 | ███▋ | 52 | #18 <a href="https://github.com/damieng/electron-typescript-vscode">damieng/electron-typescript-vscode</a> |
+| No language detected | 8 | ██▉ | 317 | #4 <a href="https://github.com/patsytau/anki_german_a1_vocab">patsytau/anki&#95;german&#95;a1&#95;vocab</a> |
+| Python | 8 | ██▉ | 16 | #28 <a href="https://github.com/damieng/font-creation-tools">damieng/font-creation-tools</a> |
+| HTML | 7 | ██▌ | 30 | #13 <a href="https://github.com/damieng/jekyll-blog-comments">damieng/jekyll-blog-comments</a> |
 | JavaScript | 5 | █▉ | 49 | #11 <a href="https://github.com/damieng/silk-companion">damieng/silk-companion</a> |
 | Lua | 4 | █▌ | 1.9k | #1 <a href="https://github.com/tris203/precognition.nvim">tris203/precognition.nvim</a> |
-| Ruby | 4 | █▌ | 4 | #63 <a href="https://github.com/jasemagee/chart-global-temp">jasemagee/chart-global-temp</a> |
 | C | 3 | █▏ | 193 | #6 <a href="https://github.com/damieng/setledsmac">damieng/setledsmac</a> |
 | C++ | 3 | █▏ | 7 | #30 <a href="https://github.com/ormermodular/shoal">ormermodular/shoal</a> |
+| Ruby | 3 | █▏ | 3 | #63 <a href="https://github.com/jasemagee/chart-global-temp">jasemagee/chart-global-temp</a> |
 | Pascal | 2 | ▊ | 95 | #7 <a href="https://github.com/damieng-zx/DiskImageManager">damieng-zx/DiskImageManager</a> |
 | Shell | 2 | ▊ | 9 | #23 <a href="https://github.com/damieng/BBCMicroTools">damieng/BBCMicroTools</a> |
 | Dart | 2 | ▊ | 6 | #36 <a href="https://github.com/damieng/DartHash">damieng/DartHash</a> |
@@ -752,7 +752,8 @@
 | Inform 7 | 1 | ▍ | 1 | #75 <a href="https://github.com/damieng/inform7-playground">damieng/inform7-playground</a> |
 | Objective-C | 1 | ▍ | 1 | #68 <a href="https://github.com/adrianritchie/GGJ2018">adrianritchie/GGJ2018</a> |
 | PowerShell | 1 | ▍ | 1 | #77 <a href="https://github.com/damieng/SampleDomainData">damieng/SampleDomainData</a> |
-| VBA | 1 | ▍ | 1 | #90 <a href="https://github.com/laked0601/365GPT">laked0601/365GPT</a> |
+| Rust | 1 | ▍ | 1 | #83 <a href="https://github.com/Hitth3targ3tl/UtocBypass">Hitth3targ3tl/UtocBypass</a> |
+| VBA | 1 | ▍ | 1 | #91 <a href="https://github.com/laked0601/365GPT">laked0601/365GPT</a> |
 | Visual Basic | 1 | ▍ | 1 | #58 <a href="https://github.com/CoffeeSlave/FixAPix">CoffeeSlave/FixAPix</a> |
 
 </details>
@@ -763,7 +764,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 64 multi-repository owners are queued for expansion.
+- 60 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

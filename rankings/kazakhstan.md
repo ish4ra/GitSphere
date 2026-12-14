@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 579</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 97</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 579</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 102</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/chrlauncher"><b>henrypp/chrlauncher</b></a><br><sub>Small and very fast portable launcher and updater for Chromium.</sub></td>
-<td align="right"><b>1,067</b></td>
+<td align="right"><b>1,068</b></td>
 <td align="right">88</td>
 <td>C</td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/QymIs-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QymIs-Tech/QymCAD"><b>QymIs-Tech/QymCAD</b></a><br><sub>Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)</sub></td>
-<td align="right"><b>981</b></td>
+<td align="right"><b>982</b></td>
 <td align="right">76</td>
 <td>Rust</td>
 </tr>

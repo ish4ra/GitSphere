@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 770</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 102</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 770</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/ADB-OTG"><b>KhunHtetzNaing/ADB-OTG</b></a><br><sub>Android Debug Bridge On The Go.</sub></td>
-<td align="right"><b>1,010</b></td>
+<td align="right"><b>1,012</b></td>
 <td align="right">429</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/netgoat-xyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/netgoat-xyz/netgoat"><b>netgoat-xyz/netgoat</b></a><br><sub>A Cloudflare alternative for local and cloud use, can be used ontop of cloudflare for cloudflares paid features, but fo…</sub></td>
-<td align="right"><b>903</b></td>
+<td align="right"><b>902</b></td>
 <td align="right">51</td>
 <td>Go</td>
 </tr>
@@ -746,7 +746,7 @@
 | Shell | 3 | █▋ | 185 | #37 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
 | Dart | 3 | █▋ | 184 | #28 <a href="https://github.com/ko-htut/yoyo-player">ko-htut/yoyo-player</a> |
 | PowerShell | 2 | █▏ | 306 | #18 <a href="https://github.com/sailay1996/cve-2020-1337-poc">sailay1996/cve-2020-1337-poc</a> |
-| Go | 1 | ▌ | 903 | #2 <a href="https://github.com/netgoat-xyz/netgoat">netgoat-xyz/netgoat</a> |
+| Go | 1 | ▌ | 902 | #2 <a href="https://github.com/netgoat-xyz/netgoat">netgoat-xyz/netgoat</a> |
 | VBScript | 1 | ▌ | 604 | #5 <a href="https://github.com/sailay1996/awesome_windows_logical_bugs">sailay1996/awesome&#95;windows&#95;logical&#95;bugs</a> |
 | Clojure | 1 | ▌ | 65 | #46 <a href="https://github.com/trhura/clojure-term-colors">trhura/clojure-term-colors</a> |
 | Swift | 1 | ▌ | 62 | #51 <a href="https://github.com/sethuaung/ITIL_V4_Materials">sethuaung/ITIL&#95;V4&#95;Materials</a> |

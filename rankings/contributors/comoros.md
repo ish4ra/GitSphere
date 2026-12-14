@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../comoros.md">⭐<br><sub>Repositories</sub><br><sub>🟡 91</sub></a> | <a href="../developers/comoros.md">👥<br><sub>Developers</sub><br><sub>🟡 53</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 24</sub> |
+| <a href="../comoros.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/comoros.md">👥<br><sub>Developers</sub><br><sub>🟡 53</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 24</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>24</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>24</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KM.json">JSON</a>
 
 </div>
 

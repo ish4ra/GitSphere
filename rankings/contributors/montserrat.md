@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;87 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;86 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MS.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/MagicStarTrace"><img src="https://avatars.githubusercontent.com/u/15685376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MagicStarTrace"><b>Magic</b></a><br><sub>&#64;MagicStarTrace · 6 followers</sub></td>
-<td align="right"><b>23</b></td>
+<td align="right"><b>22</b></td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">12</td>
+<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -79,7 +79,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Magic](https://github.com/MagicStarTrace) <sub>&#64;MagicStarTrace</sub> | **12** | #2 |
+| 🥇 | [Magic](https://github.com/MagicStarTrace) <sub>&#64;MagicStarTrace</sub> | **11** | #2 |
 | 🥈 | [xiralinux](https://github.com/xiralinux-lab) <sub>&#64;xiralinux-lab</sub> | **1** | #3 |
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../eritrea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 81</sub></a> | <a href="../developers/eritrea.md">👥<br><sub>Developers</sub><br><sub>🟢 27</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 6</sub> |
+| <a href="../eritrea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/eritrea.md">👥<br><sub>Developers</sub><br><sub>🟢 27</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 6</sub> |
 | :---: | :---: | :---: |
 
 </div>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 109</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 113</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/abdelgmartinezl"><img src="https://avatars.githubusercontent.com/u/415446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelgmartinezl"><b>Abdel G. Martínez L.</b></a><br><sub>&#64;abdelgmartinezl</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">71</td>
 <td><sub>Panama, Panama</sub></td>
 </tr>

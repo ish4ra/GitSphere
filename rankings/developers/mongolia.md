@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 117</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 121</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/orshih6"><img src="https://avatars.githubusercontent.com/u/34618353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orshih6"><b>Бат-Орших</b></a><br><sub>&#64;orshih6</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">115</td>
+<td align="right"><b>38</b></td>
+<td align="right">116</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
@@ -528,31 +528,31 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/nursoltan-s"><img src="https://avatars.githubusercontent.com/u/7783676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nursoltan-s"><b>Nursoltan Saipolda</b></a><br><sub>&#64;nursoltan-s</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">118</td>
-<td><sub>Ulaanbaatar, Mongolia</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/BeBecpp"><img src="https://avatars.githubusercontent.com/u/190845853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeBecpp"><b>Nero</b></a><br><sub>&#64;BeBecpp</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">68</td>
 <td><sub>Mongolia, Darkhan</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Daimkaa"><img src="https://avatars.githubusercontent.com/u/68288938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daimkaa"><b>Damdinragchaa Gonchigsuren</b></a><br><sub>&#64;Daimkaa</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">25</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Orgil"><img src="https://avatars.githubusercontent.com/u/493084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Orgil"><b>Orgil</b></a><br><sub>&#64;Orgil</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">23</td>
 <td><sub>Ulaanbaatar Mongolia</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/nursoltan-s"><img src="https://avatars.githubusercontent.com/u/7783676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nursoltan-s"><b>Nursoltan Saipolda</b></a><br><sub>&#64;nursoltan-s</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">118</td>
+<td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>

@@ -6,9 +6,9 @@
 "terms": {"count":169,"fingerprint":"169:a9a09a29"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Uganda","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:14:57.937Z","stats":{"splits":24,"leaves":23,"pages":42}},
+"active": {"term":"Uganda","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:14:57.937Z","stats":{"splits":25,"leaves":24,"pages":47}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":66,"pages":42,"accounts":1128},
+"stats": {"requests":72,"pages":47,"accounts":1339},
 "updatedAt": "2026-11-24T11:14:57.937Z"
 }

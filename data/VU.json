@@ -5,7 +5,7 @@
 "country": {"code":"VU","name":"Vanuatu","slug":"vanuatu"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":46,"candidates":106,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":14,"terms":22,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":46,"candidates":106,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":17,"terms":22,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMzY5MzEwNzY=","name":"FB-AutoPasswordGen-Brutforce","nameWithOwner":"alfnitacoder/FB-AutoPasswordGen-Brutforce","url":"https://github.com/alfnitacoder/FB-AutoPasswordGen-Brutforce","description":"FB password generate and bruteforce","stars":31,"forks":13,"primaryLanguage":"Python","license":null,"createdAt":"2020-01-29T07:57:53Z","pushedAt":"2025-10-07T01:06:20Z","archived":false,"owner":{"login":"alfnitacoder","name":"AlffieGeorge","type":"User","url":"https://github.com/alfnitacoder","location":"Port Vila","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNjk4NzA0ODA=","name":"huawei_bootloader_phone_reversal_bruter","nameWithOwner":"fayrlight/huawei_bootloader_phone_reversal_bruter","url":"https://github.com/fayrlight/huawei_bootloader_phone_reversal_bruter","description":"!","stars":4,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2021-05-22T17:39:36Z","pushedAt":"2021-05-22T17:42:48Z","archived":false,"owner":{"login":"fayrlight","name":"fairlight of wyvern","type":"User","url":"https://github.com/fayrlight","location":"Vanuatu","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOIUnFUQ","name":"vsp","nameWithOwner":"VaultConsortium/vsp","url":"https://github.com/VaultConsortium/vsp","description":"Vault Standards Proposals","stars":0,"forks":0,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2022-10-27T16:27:32Z","pushedAt":"2022-10-28T11:09:47Z","archived":false,"owner":{"login":"VaultConsortium","name":"Vault","type":"Organization","url":"https://github.com/VaultConsortium","location":"Vanuatu","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"},
   {"rank":100,"id":"R_kgDOS6QR-w","name":"daily-stonks-terminal","nameWithOwner":"whisprer-s-webspinners/daily-stonks-terminal","url":"https://github.com/whisprer-s-webspinners/daily-stonks-terminal","description":"a live access realtime terminal version of the dailystonks system","stars":0,"forks":0,"primaryLanguage":"HTML","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-06-14T08:35:34Z","pushedAt":"2026-06-19T15:34:26Z","archived":false,"owner":{"login":"whisprer-s-webspinners","name":"whisprer-earners","type":"Organization","url":"https://github.com/whisprer-s-webspinners","location":"Vanuatu","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "3571959651365492",
-"updatedAt": "2026-12-14T18:18:13.387Z",
+"contentHash": "1801e28bbc292e95",
+"updatedAt": "2026-12-14T18:59:16.996Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-14T18:18:13.387Z"
+"generatedAt": "2026-12-14T18:59:16.996Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 770</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 102</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 770</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -367,24 +367,24 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/wintun-devop"><img src="https://avatars.githubusercontent.com/u/71956577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wintun-devop"><b>Win Tun Hlaing</b></a><br><sub>&#64;wintun-devop</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">81</td>
+<td><sub>Myanmar(Burma)</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/jin-kaung-1919"><img src="https://avatars.githubusercontent.com/u/63915059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jin-kaung-1919"><b>GK</b></a><br><sub>&#64;jin-kaung-1919</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">24</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/kirankarki"><img src="https://avatars.githubusercontent.com/u/5351916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirankarki"><b>Aung Kyaw Phyo</b></a><br><sub>&#64;kirankarki</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">172</td>
 <td><sub>Yangon, Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/wintun-devop"><img src="https://avatars.githubusercontent.com/u/71956577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wintun-devop"><b>Win Tun Hlaing</b></a><br><sub>&#64;wintun-devop</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">81</td>
-<td><sub>Myanmar(Burma)</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/naywint3"><img src="https://avatars.githubusercontent.com/u/221839829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naywint3"><b>Nay Wint</b></a><br><sub>&#64;naywint3</sub></td>
-<td align="right"><b>96</b></td>
+<td align="right"><b>95</b></td>
 <td align="right">303</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
@@ -1439,7 +1439,7 @@
 | Yangon | 307 | ████████ | #1 <a href="https://github.com/eimg">&#64;eimg</a> |
 | Myanmar | 198 | █████▏ | #5 <a href="https://github.com/sailay1996">&#64;sailay1996</a> |
 | Mandalay | 34 | ▉ | #11 <a href="https://github.com/datalandtechnology">&#64;datalandtechnology</a> |
-| Myanmar(Burma) | 12 | ▍ | #52 <a href="https://github.com/wintun-devop">&#64;wintun-devop</a> |
+| Myanmar(Burma) | 12 | ▍ | #50 <a href="https://github.com/wintun-devop">&#64;wintun-devop</a> |
 | Magway | 8 | ▎ | #504 <a href="https://github.com/oakkeraung03-pixel">&#64;oakkeraung03-pixel</a> |
 | Mawlamyine | 6 | ▏ | #85 <a href="https://github.com/pndaza">&#64;pndaza</a> |
 | Taunggyi | 6 | ▏ | #95 <a href="https://github.com/ronaldaug">&#64;ronaldaug</a> |

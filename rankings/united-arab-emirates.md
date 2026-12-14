@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 136</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 141</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/ATLAS"><b>VILA-Lab/ATLAS</b></a><br><sub>A principled instruction benchmark on formulating effective queries and prompts for large language models (LLMs). Our p…</sub></td>
 <td align="right"><b>989</b></td>
-<td align="right">105</td>
+<td align="right">104</td>
 <td>Python</td>
 </tr>
 <tr>

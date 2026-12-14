@@ -5,19 +5,19 @@
 "cycle": 2,
 "cycleStartedAt": "2026-12-14T14:49:50.992Z",
 "queue": [
-  {"metric":[1111,1128],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":2,"retrieved":100,"attempts":0},
-  {"metric":[1041,1110],"created":null,"cursor":null,"page":1},
-  {"metric":[760,1040],"created":null,"cursor":null,"page":1},
+  {"metric":[866,900],"created":null,"cursor":null,"page":1},
+  {"metric":[831,865],"created":null,"cursor":null,"page":1},
+  {"metric":[760,830],"created":null,"cursor":null,"page":1},
   {"metric":[307,759],"created":null,"cursor":null,"page":1},
   {"metric":[50,306],"created":null,"cursor":null,"page":1}
 ],
 "unresolved": [],
-"stats": {"pages":9887,"splits":1386,"leaves":1383,"nodes":920144,"cyclePages":740,"cycleNodes":60674},
+"stats": {"pages":10031,"splits":1405,"leaves":1402,"nodes":933661,"cyclePages":903,"cycleNodes":74191},
 "completedCycles": [
   {"cycle":1,"floor":50,"verifiedFloor":50,"startedAt":"2026-11-22T10:32:48.200Z","completedAt":"2026-12-14T14:49:50.992Z","pages":10533,"nodes":859470,"unresolved":0,"unresolvedPartitions":[]}
 ],
 "createdAt": "2026-11-22T10:32:48.200Z",
-"updatedAt": "2026-12-14T17:49:04.492Z",
+"updatedAt": "2026-12-14T18:32:18.060Z",
 "frontierLog": [
   {"at":"2026-12-13T03:59:43.674Z","requests":175,"cycle":1,"verifiedFloor":75,"advanced":true},
   {"at":"2026-12-13T04:42:55.266Z","requests":176,"cycle":1,"verifiedFloor":73,"advanced":true},
@@ -40,7 +40,8 @@
   {"at":"2026-12-14T15:38:33.083Z","requests":176,"cycle":2,"verifiedFloor":3531,"advanced":true},
   {"at":"2026-12-14T16:21:55.845Z","requests":165,"cycle":2,"verifiedFloor":2099,"advanced":true},
   {"at":"2026-12-14T17:05:21.970Z","requests":168,"cycle":2,"verifiedFloor":1479,"advanced":true},
-  {"at":"2026-12-14T17:49:04.492Z","requests":162,"cycle":2,"verifiedFloor":1129,"advanced":true}
+  {"at":"2026-12-14T17:49:04.492Z","requests":162,"cycle":2,"verifiedFloor":1129,"advanced":true},
+  {"at":"2026-12-14T18:32:18.060Z","requests":164,"cycle":2,"verifiedFloor":901,"advanced":true}
 ],
 "nextFloor": 50
 }

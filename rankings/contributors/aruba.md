@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>49</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>49</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AW.json">JSON</a>
 
 </div>
 
@@ -278,6 +278,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/giacomo-petrocthi"><img src="https://avatars.githubusercontent.com/u/84254014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giacomo-petrocthi"><b>Giacomo</b></a><br><sub>&#64;giacomo-petrocthi · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/Ike-AUA"><img src="https://avatars.githubusercontent.com/u/190985941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ike-AUA"><b>Ike Haakmeester</b></a><br><sub>&#64;Ike-AUA · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/StephanZaat"><img src="https://avatars.githubusercontent.com/u/15195218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StephanZaat"><b>Stephan Zaat</b></a><br><sub>&#64;StephanZaat · 3 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -295,7 +304,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Antoine0823"><img src="https://avatars.githubusercontent.com/u/52585160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antoine0823"><b>N21</b></a><br><sub>&#64;Antoine0823 · 1 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -304,7 +313,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/gams007"><img src="https://avatars.githubusercontent.com/u/30786135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gams007"><b>Gabriel Arturo Machado Sanchez</b></a><br><sub>&#64;gams007 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
@@ -313,19 +322,10 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/ITSMKalpa"><img src="https://avatars.githubusercontent.com/u/84850734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ITSMKalpa"><b>BigDH75</b></a><br><sub>&#64;ITSMKalpa · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/giacomo-petrocthi"><img src="https://avatars.githubusercontent.com/u/84254014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giacomo-petrocthi"><b>Giacomo</b></a><br><sub>&#64;giacomo-petrocthi · 0 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -508,9 +508,9 @@
 | 🥈 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **6** | #4 |
 | 🥉 | [Cristian Soto Garcia](https://github.com/cristiansotogarciaxatech) <sub>&#64;cristiansotogarciaxatech</sub> | **6** | #15 |
 | 4 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **5** | #7 |
-| 5 | [Stephan Zaat](https://github.com/StephanZaat) <sub>&#64;StephanZaat</sub> | **3** | #30 |
-| 6 | [N21](https://github.com/Antoine0823) <sub>&#64;Antoine0823</sub> | **3** | #31 |
-| 7 | [Gabriel Arturo Machado Sanchez](https://github.com/gams007) <sub>&#64;gams007</sub> | **3** | #32 |
+| 5 | [Stephan Zaat](https://github.com/StephanZaat) <sub>&#64;StephanZaat</sub> | **3** | #31 |
+| 6 | [N21](https://github.com/Antoine0823) <sub>&#64;Antoine0823</sub> | **3** | #32 |
+| 7 | [Gabriel Arturo Machado Sanchez](https://github.com/gams007) <sub>&#64;gams007</sub> | **3** | #33 |
 | 8 | [Francis Laclé](https://github.com/flacle) <sub>&#64;flacle</sub> | **2** | #12 |
 | 9 | [f3sa](https://github.com/f3sa) <sub>&#64;f3sa</sub> | **2** | #36 |
 | 10 | [Rendell de Kort](https://github.com/rendell) <sub>&#64;rendell</sub> | **1** | #2 |

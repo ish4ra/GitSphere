@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VA.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mateitheking"><img src="https://avatars.githubusercontent.com/u/97748235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mateitheking"><b>Ami</b></a><br><sub>&#64;mateitheking · 0 followers</sub></td>
-<td align="right"><b>646</b></td>
-<td align="right">632</td>
+<td align="right"><b>628</b></td>
+<td align="right">614</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/halavah"><img src="https://avatars.githubusercontent.com/u/55541070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halavah"><b>halavah</b></a><br><sub>&#64;halavah · 34 followers</sub></td>
-<td align="right"><b>624</b></td>
-<td align="right">570</td>
+<td align="right"><b>569</b></td>
+<td align="right">507</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -63,11 +63,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Czuowuek-SOS"><img src="https://avatars.githubusercontent.com/u/91487506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Czuowuek-SOS"><b>amogus</b></a><br><sub>&#64;Czuowuek-SOS · 3 followers</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">198</td>
-<td align="right">1</td>
+<td align="right">4</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -414,7 +414,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [pdasilva11](https://github.com/pdasilva11) <sub>&#64;pdasilva11</sub> | **24** | #4 |
 | 🥈 | [Ami](https://github.com/mateitheking) <sub>&#64;mateitheking</sub> | **7** | #1 |
-| 🥉 | [amogus](https://github.com/Czuowuek-SOS) <sub>&#64;Czuowuek-SOS</sub> | **1** | #5 |
+| 🥉 | [amogus](https://github.com/Czuowuek-SOS) <sub>&#64;Czuowuek-SOS</sub> | **4** | #5 |
 | 4 | [Lorenzo Breda](https://github.com/LBreda) <sub>&#64;LBreda</sub> | **1** | #10 |
 | 5 | [Ayan The Alpha 2655](https://github.com/game-web-maker) <sub>&#64;game-web-maker</sub> | **1** | #20 |
 
@@ -425,8 +425,8 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ami](https://github.com/mateitheking) <sub>&#64;mateitheking</sub> | **1** | #1 |
-| 🥈 | [amogus](https://github.com/Czuowuek-SOS) <sub>&#64;Czuowuek-SOS</sub> | **1** | #5 |
+| 🥇 | [amogus](https://github.com/Czuowuek-SOS) <sub>&#64;Czuowuek-SOS</sub> | **2** | #5 |
+| 🥈 | [Ami](https://github.com/mateitheking) <sub>&#64;mateitheking</sub> | **1** | #1 |
 | 🥉 | [NOPR9D ☄️](https://github.com/NOPR9D) <sub>&#64;NOPR9D</sub> | **1** | #14 |
 | 4 | [dru91ce](https://github.com/dru91ce) <sub>&#64;dru91ce</sub> | **1** | #23 |
 | 5 | [TAST](https://github.com/TAST114) <sub>&#64;TAST114</sub> | **1** | #30 |

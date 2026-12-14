@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 149</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 153</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -326,8 +326,8 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/iconify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconify/icon-sets"><b>iconify/icon-sets</b></a><br><sub>200+ open source icon sets. Icons are validated, cleaned up, optimised, ready to render as SVG. Updated automatically s…</sub></td>
-<td align="right"><b>1,104</b></td>
-<td align="right">101</td>
+<td align="right"><b>1,105</b></td>
+<td align="right">100</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -340,15 +340,15 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
-<td align="right"><b>1,035</b></td>
+<td align="right"><b>1,047</b></td>
 <td align="right">91</td>
 <td>Markdown</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/martinpaljak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinpaljak/GlobalPlatformPro"><b>martinpaljak/GlobalPlatformPro</b></a><br><sub>Manage applets and keys on JavaCard-s like a pro 🌐 🔐</sub></td>
-<td align="right"><b>961</b></td>
-<td align="right">255</td>
+<td align="right"><b>962</b></td>
+<td align="right">254</td>
 <td>Java</td>
 </tr>
 <tr>

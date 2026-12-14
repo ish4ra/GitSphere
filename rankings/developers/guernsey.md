@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/MattJamesChampion"><img src="https://avatars.githubusercontent.com/u/6174068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MattJamesChampion"><b>Matt &quot;Danny&quot; Champion</b></a><br><sub>&#64;MattJamesChampion</sub></td>
-<td align="right"><b>11</b></td>
+<td align="right"><b>10</b></td>
 <td align="right">22</td>
 <td><sub>Guernsey</sub></td>
 </tr>

@@ -206,18 +206,18 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/ProCreationCuracao"><img src="https://avatars.githubusercontent.com/u/179131445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProCreationCuracao"><b>ProCreation</b></a><br><sub>&#64;ProCreationCuracao · 0 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
+<td><a href="https://github.com/rekorbetbaglanti"><img src="https://avatars.githubusercontent.com/u/265398236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rekorbetbaglanti"><b>Rekorbet - Doğrulanmış Bağlantı 2026</b></a><br><sub>&#64;rekorbetbaglanti · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/rekorbetbaglanti"><img src="https://avatars.githubusercontent.com/u/265398236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rekorbetbaglanti"><b>Rekorbet - Doğrulanmış Bağlantı 2026</b></a><br><sub>&#64;rekorbetbaglanti · 0 followers</sub></td>
+<td><a href="https://github.com/ProCreationCuracao"><img src="https://avatars.githubusercontent.com/u/179131445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProCreationCuracao"><b>ProCreation</b></a><br><sub>&#64;ProCreationCuracao · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">2</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

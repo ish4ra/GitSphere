@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,17 +556,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/caleman9791"><img src="https://avatars.githubusercontent.com/u/87576753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caleman9791"><b>Carlos Alemán</b></a><br><sub>&#64;caleman9791</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">158</td>
-<td><sub>Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/Joshuacruzc"><img src="https://avatars.githubusercontent.com/u/22847741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joshuacruzc"><b>Joshua Cruz</b></a><br><sub>&#64;Joshuacruzc</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">17</td>
 <td><sub>Mayagüez, Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/caleman9791"><img src="https://avatars.githubusercontent.com/u/87576753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caleman9791"><b>Carlos Alemán</b></a><br><sub>&#64;caleman9791</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">158</td>
+<td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>

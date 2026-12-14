@@ -5,7 +5,7 @@
 "country": {"code":"SL","name":"Sierra Leone","slug":"sierra-leone"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":4,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":131,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":24,"terms":69,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":4,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":131,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":27,"terms":69,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTM4ODUxNg==","name":"homepage","nameWithOwner":"gokoururi/homepage","url":"https://github.com/gokoururi/homepage","description":"Cute girls doing cute things (on my homepage)","stars":132,"forks":45,"primaryLanguage":"CSS","license":{"spdxId":"NOASSERTION"},"createdAt":"2014-05-02T21:02:28Z","pushedAt":"2015-01-10T16:17:19Z","archived":false,"owner":{"login":"gokoururi","name":"Gokou Ruri","type":"User","url":"https://github.com/gokoururi","location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-11"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxOTc1OTM5","name":"LTSpice-IV-Models","nameWithOwner":"aempirei/LTSpice-IV-Models","url":"https://github.com/aempirei/LTSpice-IV-Models","description":"Extra LTSpiceIV Models","stars":28,"forks":22,"primaryLanguage":null,"license":null,"createdAt":"2011-06-30T02:06:20Z","pushedAt":"2013-08-14T06:03:08Z","archived":false,"owner":{"login":"aempirei","name":"Christopher Abad","type":"User","url":"https://github.com/aempirei","location":"Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-14"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOO8PmLg","name":"Amazon-clone","nameWithOwner":"micheal-tucker/Amazon-clone","url":"https://github.com/micheal-tucker/Amazon-clone","description":null,"stars":4,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-06-16T01:54:36Z","pushedAt":"2025-06-16T02:43:41Z","archived":false,"owner":{"login":"micheal-tucker","name":"Micheal","type":"User","url":"https://github.com/micheal-tucker","location":"📍 Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":100,"id":"R_kgDOQNZcqw","name":"chatbot","nameWithOwner":"micheal-tucker/chatbot","url":"https://github.com/micheal-tucker/chatbot","description":null,"stars":4,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2025-11-01T16:45:45Z","pushedAt":"2025-11-01T16:45:46Z","archived":false,"owner":{"login":"micheal-tucker","name":"Micheal","type":"User","url":"https://github.com/micheal-tucker","location":"📍 Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"}
 ],
-"contentHash": "9fd9b215e65f76c0",
-"updatedAt": "2026-12-14T16:07:42.812Z",
+"contentHash": "115cb8c6fe610730",
+"updatedAt": "2026-12-14T18:59:16.996Z",
 "verifiedOn": "2026-12-11",
-"generatedAt": "2026-12-14T16:07:42.812Z"
+"generatedAt": "2026-12-14T18:59:16.996Z"
 }

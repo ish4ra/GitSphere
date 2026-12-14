@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,9 +74,9 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/visual-skills"><b>smixs/visual-skills</b></a><br><sub>AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance…</sub></td>
-<td align="right"><b>901</b></td>
-<td align="right">112</td>
-<td>—</td>
+<td align="right"><b>916</b></td>
+<td align="right">114</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -728,29 +728,29 @@
 ## 🧩 By language
 
 <details>
-<summary><b>26 languages</b> — led by Python (28 repositories)</summary>
+<summary><b>26 languages</b> — led by Python (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 28 | ████████ | 12k | #1 <a href="https://github.com/keylase/nvidia-patch">keylase/nvidia-patch</a> |
-| HTML | 9 | ██▋ | 697 | #58 <a href="https://github.com/aislam23/links">aislam23/links</a> |
-| No language detected | 7 | ██ | 2.3k | #8 <a href="https://github.com/smixs/visual-skills">smixs/visual-skills</a> |
-| Kotlin | 6 | █▊ | 989 | #26 <a href="https://github.com/getspherelabs/anypass-kmp">getspherelabs/anypass-kmp</a> |
+| Python | 29 | ████████ | 13k | #1 <a href="https://github.com/keylase/nvidia-patch">keylase/nvidia-patch</a> |
+| HTML | 9 | ██▌ | 697 | #58 <a href="https://github.com/aislam23/links">aislam23/links</a> |
+| No language detected | 6 | █▋ | 1.4k | #11 <a href="https://github.com/ramziddin/solid-skills">ramziddin/solid-skills</a> |
+| Kotlin | 6 | █▋ | 989 | #26 <a href="https://github.com/getspherelabs/anypass-kmp">getspherelabs/anypass-kmp</a> |
 | JavaScript | 5 | █▍ | 4.2k | #2 <a href="https://github.com/AHEKOT/ComfyUI_VNCCS">AHEKOT/ComfyUI&#95;VNCCS</a> |
 | TypeScript | 5 | █▍ | 2.5k | #5 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
 | Java | 5 | █▍ | 2.5k | #4 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
 | CSS | 4 | █▏ | 442 | #52 <a href="https://github.com/Andrey0189/arch-dotfiles">Andrey0189/arch-dotfiles</a> |
 | Nix | 3 | ▉ | 798 | #19 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
 | PHP | 3 | ▉ | 402 | #30 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
-| Shell | 2 | ▋ | 1.7k | #6 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
-| C++ | 2 | ▋ | 961 | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
-| Go | 2 | ▋ | 580 | #15 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
-| Vue | 2 | ▋ | 529 | #16 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
-| FreeBASIC | 2 | ▋ | 317 | #29 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
-| Jupyter Notebook | 2 | ▋ | 244 | #43 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
-| Rust | 2 | ▋ | 235 | #49 <a href="https://github.com/kozalosev/DickGrowerBot">kozalosev/DickGrowerBot</a> |
-| Dart | 2 | ▋ | 212 | #55 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
-| C# | 2 | ▋ | 155 | #87 <a href="https://github.com/AntonovAnton/math.evaluation">AntonovAnton/math.evaluation</a> |
+| Shell | 2 | ▌ | 1.7k | #6 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
+| C++ | 2 | ▌ | 961 | #14 <a href="https://github.com/shrubb/box-convolutions">shrubb/box-convolutions</a> |
+| Go | 2 | ▌ | 580 | #15 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
+| Vue | 2 | ▌ | 529 | #16 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
+| FreeBASIC | 2 | ▌ | 317 | #29 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
+| Jupyter Notebook | 2 | ▌ | 244 | #43 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
+| Rust | 2 | ▌ | 235 | #49 <a href="https://github.com/kozalosev/DickGrowerBot">kozalosev/DickGrowerBot</a> |
+| Dart | 2 | ▌ | 212 | #55 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
+| C# | 2 | ▌ | 155 | #87 <a href="https://github.com/AntonovAnton/math.evaluation">AntonovAnton/math.evaluation</a> |
 | Ruby | 1 | ▎ | 287 | #24 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |
 | PLpgSQL | 1 | ▎ | 185 | #37 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
 | MDX | 1 | ▎ | 144 | #50 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |

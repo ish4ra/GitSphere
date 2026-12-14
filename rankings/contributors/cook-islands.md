@@ -6,20 +6,20 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../cook-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 79</sub></a> | <a href="../developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 34</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 10</sub> |
+| <a href="../cook-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 99</sub></a> | <a href="../developers/cook-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 34</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 11</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>10</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;112 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>11</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;114 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CK.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>06 Dec 2025</b> to <b>06 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/cacamelio"><img src="https://avatars.githubusercontent.com/u/175979272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cacamelio"><b>cacamelio</b></a><br><sub>&#64;cacamelio · 17 followers</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">59</td>
+<td align="right"><b>92</b></td>
+<td align="right">60</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">3</td>
@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/git2010-code"><img src="https://avatars.githubusercontent.com/u/265501307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/git2010-code"><b>Rebeka Buchanan</b></a><br><sub>&#64;git2010-code · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/VibeWorX"><img src="https://avatars.githubusercontent.com/u/258183663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VibeWorX"><b>VibeWorX</b></a><br><sub>&#64;VibeWorX · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -140,8 +149,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 33 of 34 discovered developers (1 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 34 of 34 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 13 Dec 2026.

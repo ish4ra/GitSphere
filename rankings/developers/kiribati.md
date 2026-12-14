@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟡 37</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 40</sub> | <a href="../contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟢 17</sub></a> |
+| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟡 76</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 40</sub> | <a href="../contributors/kiribati.md">🔥<br><sub>Contributors</sub><br><sub>🟢 17</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 146</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 151</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -926,17 +926,17 @@
 | 284 | [Chris](https://github.com/sysr-q) <sub>&#64;sysr-q</sub> | **111** | 41 | <sub>Auckland, New Zealand</sub> |
 | 285 | [Guo Qiao](https://github.com/guoqiao) <sub>&#64;guoqiao</sub> | **110** | 179 | <sub>Auckland, New Zealand</sub> |
 | 286 | [Shaun Lawrie](https://github.com/ShaunLawrie) <sub>&#64;ShaunLawrie</sub> | **110** | 48 | <sub>New Zealand</sub> |
-| 287 | [bmgjet](https://github.com/bmgjet) <sub>&#64;bmgjet</sub> | **109** | 130 | <sub>New Zealand</sub> |
-| 288 | [Walter Lim](https://github.com/waltzaround) <sub>&#64;waltzaround</sub> | **109** | 90 | <sub>Auckland, New Zealand</sub> |
-| 289 | [Tom Clark](https://github.com/tclark) <sub>&#64;tclark</sub> | **109** | 23 | <sub>Dunedin, New Zealand</sub> |
-| 290 | [Eugene Oskin](https://github.com/EvgeneOskin) <sub>&#64;EvgeneOskin</sub> | **108** | 144 | <sub>Auckland, New Zealand</sub> |
+| 287 | [Tom Clark](https://github.com/tclark) <sub>&#64;tclark</sub> | **109** | 23 | <sub>Dunedin, New Zealand</sub> |
+| 288 | [Eugene Oskin](https://github.com/EvgeneOskin) <sub>&#64;EvgeneOskin</sub> | **108** | 144 | <sub>Auckland, New Zealand</sub> |
+| 289 | [bmgjet](https://github.com/bmgjet) <sub>&#64;bmgjet</sub> | **108** | 131 | <sub>New Zealand</sub> |
+| 290 | [Walter Lim](https://github.com/waltzaround) <sub>&#64;waltzaround</sub> | **108** | 90 | <sub>Auckland, New Zealand</sub> |
 | 291 | [Jan Larres](https://github.com/janlarres) <sub>&#64;janlarres</sub> | **108** | 35 | <sub>New Zealand</sub> |
 | 292 | [Amir Laher](https://github.com/laher) <sub>&#64;laher</sub> | **107** | 129 | <sub>Auckland</sub> |
-| 293 | [Gareth Jones](https://github.com/G-Rath) <sub>&#64;G-Rath</sub> | **107** | 83 | <sub>New Zealand</sub> |
-| 294 | [Kyle Martin](https://github.com/js-kyle) <sub>&#64;js-kyle</sub> | **107** | 29 | <sub>Wellington, New Zealand</sub> |
-| 295 | [Musa Adamu Wakili](https://github.com/musawakiliML) <sub>&#64;musawakiliML</sub> | **107** | 24 | <sub>Christchurch, New Zealand</sub> |
-| 296 | [Tonny](https://github.com/tonnylitao) <sub>&#64;tonnylitao</sub> | **107** | 17 | <sub>Auckland NZ</sub> |
-| 297 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **106** | 175 | <sub>Wellington, New Zealand</sub> |
+| 293 | [Kyle Martin](https://github.com/js-kyle) <sub>&#64;js-kyle</sub> | **107** | 29 | <sub>Wellington, New Zealand</sub> |
+| 294 | [Musa Adamu Wakili](https://github.com/musawakiliML) <sub>&#64;musawakiliML</sub> | **107** | 24 | <sub>Christchurch, New Zealand</sub> |
+| 295 | [Tonny](https://github.com/tonnylitao) <sub>&#64;tonnylitao</sub> | **107** | 17 | <sub>Auckland NZ</sub> |
+| 296 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **106** | 175 | <sub>Wellington, New Zealand</sub> |
+| 297 | [Gareth Jones](https://github.com/G-Rath) <sub>&#64;G-Rath</sub> | **106** | 83 | <sub>New Zealand</sub> |
 | 298 | [Phillip Haydon](https://github.com/phillip-haydon) <sub>&#64;phillip-haydon</sub> | **106** | 73 | <sub>New Zealand</sub> |
 | 299 | [Matthew Holloway](https://github.com/holloway) <sub>&#64;holloway</sub> | **106** | 41 | <sub>Wellington, New Zealand</sub> |
 | 300 | [Andrew McRae](https://github.com/fesh0r) <sub>&#64;fesh0r</sub> | **106** | 30 | <sub>New Zealand</sub> |

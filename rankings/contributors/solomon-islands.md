@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 95</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 25</sub> |
+| <a href="../solomon-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/solomon-islands.md">👥<br><sub>Developers</sub><br><sub>🟡 96</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 26</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>25</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>26</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SB.json">JSON</a>
 
 </div>
 
@@ -215,7 +215,7 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/brilliantbulletsfc"><img src="https://avatars.githubusercontent.com/u/286102947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brilliantbulletsfc"><b>Brilliant Bullets Futsal Club</b></a><br><sub>&#64;brilliantbulletsfc · 0 followers</sub></td>
+<td><a href="https://github.com/alliemade17-web"><img src="https://avatars.githubusercontent.com/u/251252796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alliemade17-web"><b>Allie</b></a><br><sub>&#64;alliemade17-web · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/cbsihub"><img src="https://avatars.githubusercontent.com/u/276781841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbsihub"><b>Knoxly Oto</b></a><br><sub>&#64;cbsihub · 0 followers</sub></td>
+<td><a href="https://github.com/brilliantbulletsfc"><img src="https://avatars.githubusercontent.com/u/286102947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brilliantbulletsfc"><b>Brilliant Bullets Futsal Club</b></a><br><sub>&#64;brilliantbulletsfc · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/hollisz8k0pw"><img src="https://avatars.githubusercontent.com/u/331272909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hollisz8k0pw"><b>Riksai Tahir</b></a><br><sub>&#64;hollisz8k0pw · 0 followers</sub></td>
+<td><a href="https://github.com/cbsihub"><img src="https://avatars.githubusercontent.com/u/276781841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cbsihub"><b>Knoxly Oto</b></a><br><sub>&#64;cbsihub · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -242,6 +242,15 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/hollisz8k0pw"><img src="https://avatars.githubusercontent.com/u/331272909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hollisz8k0pw"><b>Riksai Tahir</b></a><br><sub>&#64;hollisz8k0pw · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/pac-myk"><img src="https://avatars.githubusercontent.com/u/281548309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pac-myk"><b>pac-man</b></a><br><sub>&#64;pac-myk · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -287,10 +296,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 79 of 95 discovered developers (16 awaiting measurement).
+- **Measured:** 84 of 96 discovered developers (12 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 32 of 37 in round 1.
+- **Location discovery:** term 35 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

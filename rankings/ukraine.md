@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 133</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 136</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/serhii-londar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serhii-londar/open-source-mac-os-apps"><b>serhii-londar/open-source-mac-os-apps</b></a><br><sub>🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://…</sub></td>
-<td align="right"><b>52,325</b></td>
-<td align="right">3,744</td>
+<td align="right"><b>52,329</b></td>
+<td align="right">3,747</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/dimsemenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimsemenov/PhotoSwipe"><b>dimsemenov/PhotoSwipe</b></a><br><sub>JavaScript image gallery for mobile and desktop, modular, framework independent</sub></td>
-<td align="right"><b>25,322</b></td>
+<td align="right"><b>25,323</b></td>
 <td align="right">3,260</td>
 <td>JavaScript</td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/YoutubeDownloader"><b>Tyrrrz/YoutubeDownloader</b></a><br><sub>Downloads videos and playlists from YouTube</sub></td>
-<td align="right"><b>16,916</b></td>
+<td align="right"><b>16,917</b></td>
 <td align="right">2,126</td>
 <td>C#</td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/vitalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitalik/django-ninja"><b>vitalik/django-ninja</b></a><br><sub>💨 Fast, Async-ready, Openapi, type hints based framework for building APIs</sub></td>
-<td align="right"><b>9,260</b></td>
+<td align="right"><b>9,261</b></td>
 <td align="right">630</td>
 <td>Python</td>
 </tr>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/AChep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AChep/keyguard-app"><b>AChep/keyguard-app</b></a><br><sub>A password manager that supports Bitwarden platform and KeePass (KDBX) files. It autofills your logins, supports passke…</sub></td>
 <td align="right"><b>3,771</b></td>
-<td align="right">134</td>
+<td align="right">135</td>
 <td>Kotlin</td>
 </tr>
 <tr>

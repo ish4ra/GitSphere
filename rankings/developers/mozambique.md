@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/Ofice0313"><img src="https://avatars.githubusercontent.com/u/136549988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ofice0313"><b>Marcelo Caleb Júlio Ofice</b></a><br><sub>&#64;Ofice0313</sub></td>
-<td align="right"><b>44</b></td>
+<td align="right"><b>43</b></td>
 <td align="right">95</td>
 <td><sub>Mozambique, Maputo</sub></td>
 </tr>

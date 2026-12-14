@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-vincent-grenadines.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 44</sub> | <a href="../contributors/st-vincent-grenadines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 15</sub></a> |
+| <a href="../st-vincent-grenadines.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 44</sub> | <a href="../contributors/st-vincent-grenadines.md">🔥<br><sub>Contributors</sub><br><sub>🟢 15</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>44</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;193 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>44</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;193 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VC.json">JSON</a>
 
 </div>
 
@@ -206,73 +206,73 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/knathwani-hue"><img src="https://avatars.githubusercontent.com/u/298909069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knathwani-hue"><b>Krisha Nathwani</b></a><br><sub>&#64;knathwani-hue</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>saint vincent and the grenadines</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/managerdigimarketing-byte"><img src="https://avatars.githubusercontent.com/u/276346640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/managerdigimarketing-byte"><b>Nyorkia Cupid</b></a><br><sub>&#64;managerdigimarketing-byte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/roman-struchev-libertexgroup"><img src="https://avatars.githubusercontent.com/u/81408782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roman-struchev-libertexgroup"><b>Roman Struchev (Libertex)</b></a><br><sub>&#64;roman-struchev-libertexgroup</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/stalkrdancingman"><img src="https://avatars.githubusercontent.com/u/183162187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stalkrdancingman"><b>stalkrdancingman</b></a><br><sub>&#64;stalkrdancingman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>St. Vincent &amp; Grenadines (VC)</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/ALASKACorporation"><img src="https://avatars.githubusercontent.com/u/177580567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALASKACorporation"><b>ALASKA Corporation</b></a><br><sub>&#64;ALASKACorporation</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/corenodesvc-cyber"><img src="https://avatars.githubusercontent.com/u/268216784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corenodesvc-cyber"><b>CoreNodes.vc</b></a><br><sub>&#64;corenodesvc-cyber</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent &amp; the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Dominic577"><img src="https://avatars.githubusercontent.com/u/186504254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dominic577"><b>KoolCreeper64</b></a><br><sub>&#64;Dominic577</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/donrickgarnes"><img src="https://avatars.githubusercontent.com/u/55724805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donrickgarnes"><b>donrickgarnes</b></a><br><sub>&#64;donrickgarnes</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent and The Grenadines</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/FCILLC"><img src="https://avatars.githubusercontent.com/u/247166325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FCILLC"><b>Libertex</b></a><br><sub>&#64;FCILLC</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Stoney Ground, Kingstown, VC0100, Saint Vincent…</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Jableio"><img src="https://avatars.githubusercontent.com/u/106208935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jableio"><b>Jable</b></a><br><sub>&#64;Jableio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/knathwani-hue"><img src="https://avatars.githubusercontent.com/u/298909069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knathwani-hue"><b>Krisha Nathwani</b></a><br><sub>&#64;knathwani-hue</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>saint vincent and the grenadines</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -351,10 +351,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
 - Organizations are excluded. 44 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 32 of 34 in round 1.
+- **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

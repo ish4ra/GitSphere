@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 436</sub> | <a href="../contributors/reunion.md">🔥<br><sub>Contributors</sub><br><sub>🟡 103</sub></a> |
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 436</sub> | <a href="../contributors/reunion.md">🔥<br><sub>Contributors</sub><br><sub>🟡 104</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -859,9 +859,9 @@
 | 225 | [Christian Marais](https://github.com/christian-marais) <sub>&#64;christian-marais</sub> | **0** | 7 | <sub>La réunion</sub> |
 | 226 | [David BILLAUD](https://github.com/DavidB-gift) <sub>&#64;DavidB-gift</sub> | **0** | 7 | <sub>Réunion</sub> |
 | 227 | [Evan RALLU](https://github.com/evanrallu) <sub>&#64;evanrallu</sub> | **0** | 7 | <sub>Ile de la Réunion</sub> |
-| 228 | [NEOTECHNO.ING](https://github.com/Neo-974) <sub>&#64;Neo-974</sub> | **0** | 7 | <sub>La Réunion</sub> |
-| 229 | [Issouffa Ambdouloihi](https://github.com/Ambdouloihi) <sub>&#64;Ambdouloihi</sub> | **0** | 6 | <sub>Saint-Denis, La Réunion</sub> |
-| 230 | [Florian](https://github.com/Flo-Programmation) <sub>&#64;Flo-Programmation</sub> | **0** | 6 | <sub>La Réunion</sub> |
+| 228 | [Florian](https://github.com/Flo-Programmation) <sub>&#64;Flo-Programmation</sub> | **0** | 7 | <sub>La Réunion</sub> |
+| 229 | [NEOTECHNO.ING](https://github.com/Neo-974) <sub>&#64;Neo-974</sub> | **0** | 7 | <sub>La Réunion</sub> |
+| 230 | [Issouffa Ambdouloihi](https://github.com/Ambdouloihi) <sub>&#64;Ambdouloihi</sub> | **0** | 6 | <sub>Saint-Denis, La Réunion</sub> |
 | 231 | [Rabat Loïc](https://github.com/Loic-974) <sub>&#64;Loic-974</sub> | **0** | 6 | <sub>Saint-Paul Réunion</sub> |
 | 232 | [molo](https://github.com/molo77) <sub>&#64;molo77</sub> | **0** | 6 | <sub>réunion</sub> |
 | 233 | [Roxane RIVIERE](https://github.com/Roxane-R) <sub>&#64;Roxane-R</sub> | **0** | 6 | <sub>Saint-Denis, La Réunion</sub> |

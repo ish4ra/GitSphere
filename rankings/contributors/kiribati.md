@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟡 37</sub></a> | <a href="../developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟢 40</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 17</sub> |
+| <a href="../kiribati.md">⭐<br><sub>Repositories</sub><br><sub>🟡 76</sub></a> | <a href="../developers/kiribati.md">👥<br><sub>Developers</sub><br><sub>🟢 40</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 17</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>17</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>17</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KI.json">JSON</a>
 
 </div>
 
@@ -71,15 +71,6 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/hellopir2"><img src="https://avatars.githubusercontent.com/u/104927802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellopir2"><b>hellopir2</b></a><br><sub>&#64;hellopir2 · 8 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/MoteNakau"><img src="https://avatars.githubusercontent.com/u/216803943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoteNakau"><b>Mote Nakau</b></a><br><sub>&#64;MoteNakau · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
@@ -88,7 +79,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/James1348"><img src="https://avatars.githubusercontent.com/u/121978938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/James1348"><b>WhyTho?</b></a><br><sub>&#64;James1348 · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">8</td>
@@ -97,7 +88,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><a href="https://github.com/truneosprinter"><img src="https://avatars.githubusercontent.com/u/118486931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truneosprinter"><b>truneosprinter</b></a><br><sub>&#64;truneosprinter · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
@@ -106,13 +97,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/xcctsu"><img src="https://avatars.githubusercontent.com/u/98788201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcctsu"><b>Artem</b></a><br><sub>&#64;xcctsu · 2 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/hellopir2"><img src="https://avatars.githubusercontent.com/u/104927802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellopir2"><b>hellopir2</b></a><br><sub>&#64;hellopir2 · 8 followers</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -189,8 +189,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Daniil](https://github.com/Lambdius) <sub>&#64;Lambdius</sub> | **197** | #1 |
 | 🥈 | [Ari-John Katia](https://github.com/Aj-Kazza) <sub>&#64;Aj-Kazza</sub> | **8** | #3 |
-| 🥉 | [Mote Nakau](https://github.com/MoteNakau) <sub>&#64;MoteNakau</sub> | **2** | #7 |
-| 4 | [WhyTho?](https://github.com/James1348) <sub>&#64;James1348</sub> | **1** | #8 |
+| 🥉 | [Mote Nakau](https://github.com/MoteNakau) <sub>&#64;MoteNakau</sub> | **2** | #6 |
+| 4 | [WhyTho?](https://github.com/James1348) <sub>&#64;James1348</sub> | **1** | #7 |
 
 </details>
 
@@ -202,8 +202,8 @@
 | 🥇 | [Riteta Rimon](https://github.com/riteta-rimon) <sub>&#64;riteta-rimon</sub> | **5** | #11 |
 | 🥈 | [jorm](https://github.com/jormguy) <sub>&#64;jormguy</sub> | **2** | #14 |
 | 🥉 | [Daniil](https://github.com/Lambdius) <sub>&#64;Lambdius</sub> | **1** | #1 |
-| 4 | [hellopir2](https://github.com/hellopir2) <sub>&#64;hellopir2</sub> | **1** | #6 |
-| 5 | [truneosprinter](https://github.com/truneosprinter) <sub>&#64;truneosprinter</sub> | **1** | #9 |
+| 4 | [truneosprinter](https://github.com/truneosprinter) <sub>&#64;truneosprinter</sub> | **1** | #8 |
+| 5 | [hellopir2](https://github.com/hellopir2) <sub>&#64;hellopir2</sub> | **1** | #10 |
 | 6 | [Aleksandr](https://github.com/marukiyoko) <sub>&#64;marukiyoko</sub> | **1** | #17 |
 
 </details>

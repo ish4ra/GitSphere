@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 160</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 165</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/man-c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/man-c/pycoingecko"><b>man-c/pycoingecko</b></a><br><sub>Python wrapper for the CoinGecko API</sub></td>
 <td align="right"><b>1,093</b></td>
-<td align="right">273</td>
+<td align="right">272</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2</b></a><br><sub>Raylib C++ Starter Template for VSCODE V2</sub></td>
-<td align="right"><b>1,080</b></td>
+<td align="right"><b>1,079</b></td>
 <td align="right">87</td>
 <td>C++</td>
 </tr>
@@ -459,8 +459,8 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/maldevel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maldevel/IPGeoLocation"><b>maldevel/IPGeoLocation</b></a><br><sub>Retrieve IP Geolocation information</sub></td>
-<td align="right"><b>997</b></td>
-<td align="right">349</td>
+<td align="right"><b>996</b></td>
+<td align="right">347</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/ConduitPlatform.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ConduitPlatform/Conduit"><b>ConduitPlatform/Conduit</b></a><br><sub>Batteries-included backend that works with any stack.</sub></td>
-<td align="right"><b>929</b></td>
+<td align="right"><b>928</b></td>
 <td align="right">70</td>
 <td>TypeScript</td>
 </tr>

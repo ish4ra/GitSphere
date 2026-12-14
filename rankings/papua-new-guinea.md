@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 672</sub></a> | <a href="./contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 93</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟡 672</sub></a> | <a href="./contributors/papua-new-guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 96</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/EzraMulaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EzraMulaga/SnakeGame"><b>EzraMulaga/SnakeGame</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/ggi20244966-web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggi20244966-web/placepoint"><b>ggi20244966-web/placepoint</b></a><br><sub>PlacePoint: a full-stack campus placement and internship portal with an eligibility engine, application tracker and TPO…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/glenhayoge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glenhayoge/kamano-kafe-mcp"><b>glenhayoge/kamano-kafe-mcp</b></a><br><sub>A microservice-powered dictionary and translation interface for the Kamano-Kafe language of Papua New Guinea.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/glenhayoge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glenhayoge/pacific-data-viz-challenge-2024"><b>glenhayoge/pacific-data-viz-challenge-2024</b></a><br><sub>Pacific Dataviz Challenge: A data visualisation dashboard focusing on Gender Wage Gap dataset</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/glenhayoge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glenhayoge/pepawok"><b>glenhayoge/pepawok</b></a><br><sub>A custom web application to digitize the Project Formulation Document (PFD) process by The PNG Department of National P…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/gpilau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gpilau/gpilau"><b>gpilau/gpilau</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/hoiregeno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoiregeno/weather-app"><b>hoiregeno/weather-app</b></a><br><sub>A simple React + Vite weather app that fetches real-time data from the OpenWeatherApp API</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -734,17 +734,17 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 18 | ████████ | 90 | #3 <a href="https://github.com/wilfred-wulbou/Intrusion-Detection-System">wilfred-wulbou/Intrusion-Detection-Syst…</a> |
 | No language detected | 17 | ███████▌ | 29 | #10 <a href="https://github.com/BruinGrowly/BruinGrowly">BruinGrowly/BruinGrowly</a> |
-| JavaScript | 12 | █████▍ | 24 | #13 <a href="https://github.com/chrisaugu/pngx-api">chrisaugu/pngx-api</a> |
 | HTML | 12 | █████▍ | 12 | #49 <a href="https://github.com/Amesi/dohw-intranet">Amesi/dohw-intranet</a> |
+| JavaScript | 11 | ████▉ | 23 | #13 <a href="https://github.com/chrisaugu/pngx-api">chrisaugu/pngx-api</a> |
 | TypeScript | 7 | ███▏ | 10 | #22 <a href="https://github.com/MFave-xtc/sdos">MFave-xtc/sdos</a> |
 | C++ | 6 | ██▋ | 8 | #27 <a href="https://github.com/JohnMcLaren/QTarantool">JohnMcLaren/QTarantool</a> |
 | MQL5 | 4 | █▊ | 72 | #1 <a href="https://github.com/n30dyn4m1c/gold-pro-scalper">n30dyn4m1c/gold-pro-scalper</a> |
 | CSS | 4 | █▊ | 6 | #17 <a href="https://github.com/undp-png/lukim-gather-mobile">undp-png/lukim-gather-mobile</a> |
 | PHP | 4 | █▊ | 6 | #24 <a href="https://github.com/darrenpp/CPA_Admin">darrenpp/CPA&#95;Admin</a> |
 | Rust | 3 | █▍ | 8 | #9 <a href="https://github.com/karma-coin/karmachain">karma-coin/karmachain</a> |
+| Java | 3 | █▍ | 3 | #67 <a href="https://github.com/casndrih/MyGuide">casndrih/MyGuide</a> |
 | Kotlin | 2 | ▉ | 11 | #5 <a href="https://github.com/n30dyn4m1c/360-photo-app">n30dyn4m1c/360-photo-app</a> |
 | R | 2 | ▉ | 5 | #20 <a href="https://github.com/jm0535/Workshop-Training-Manual">jm0535/Workshop-Training-Manual</a> |
-| Java | 2 | ▉ | 2 | #67 <a href="https://github.com/casndrih/MyGuide">casndrih/MyGuide</a> |
 | C | 1 | ▌ | 9 | #7 <a href="https://github.com/JohnMcLaren/USBFeedDriver">JohnMcLaren/USBFeedDriver</a> |
 | Jupyter Notebook | 1 | ▌ | 3 | #15 <a href="https://github.com/Kialakun/RUL-estimation-using-CVAE-and-UKF">Kialakun/RUL-estimation-using-CVAE-and-…</a> |
 | MDX | 1 | ▌ | 2 | #35 <a href="https://github.com/glenhayoge/glenh-me">glenhayoge/glenh-me</a> |
@@ -761,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- 83 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 68 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

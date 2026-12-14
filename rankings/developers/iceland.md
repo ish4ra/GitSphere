@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 132</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 137</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -833,11 +833,11 @@
 | 199 | [Hjalti Magnússon](https://github.com/hjalti) <sub>&#64;hjalti</sub> | **33** | 24 | <sub>Iceland</sub> |
 | 200 | [B](https://github.com/b13302) <sub>&#64;b13302</sub> | **33** | 0 | <sub>Null Island</sub> |
 | 201 | [Nia Catlin](https://github.com/ncatlin) <sub>&#64;ncatlin</sub> | **33** | 0 | <sub>Cake-filled grey old island</sub> |
-| 202 | [Magnús Smári Smárason](https://github.com/Magnussmari) <sub>&#64;Magnussmari</sub> | **32** | 79 | <sub>Akureyri, Iceland</sub> |
-| 203 | [Egill Anton Hlöðversson](https://github.com/egillanton) <sub>&#64;egillanton</sub> | **32** | 51 | <sub>Reykjavik, Iceland</sub> |
-| 204 | [Juan Reyero](https://github.com/juanre) <sub>&#64;juanre</sub> | **32** | 0 | <sub>Akureyri</sub> |
-| 205 | [Vision](https://github.com/yybawang) <sub>&#64;yybawang</sub> | **32** | 0 | <sub>冰岛</sub> |
-| 206 | [vvzvlad](https://github.com/vvzvlad) <sub>&#64;vvzvlad</sub> | **31** | 133 | <sub>Iceland</sub> |
+| 202 | [vvzvlad](https://github.com/vvzvlad) <sub>&#64;vvzvlad</sub> | **32** | 133 | <sub>Iceland</sub> |
+| 203 | [Magnús Smári Smárason](https://github.com/Magnussmari) <sub>&#64;Magnussmari</sub> | **32** | 79 | <sub>Akureyri, Iceland</sub> |
+| 204 | [Egill Anton Hlöðversson](https://github.com/egillanton) <sub>&#64;egillanton</sub> | **32** | 51 | <sub>Reykjavik, Iceland</sub> |
+| 205 | [Juan Reyero](https://github.com/juanre) <sub>&#64;juanre</sub> | **32** | 0 | <sub>Akureyri</sub> |
+| 206 | [Vision](https://github.com/yybawang) <sub>&#64;yybawang</sub> | **32** | 0 | <sub>冰岛</sub> |
 | 207 | [Jón Levy](https://github.com/busla) <sub>&#64;busla</sub> | **31** | 119 | <sub>Iceland</sub> |
 | 208 | [Denys Kolisnychenko](https://github.com/denisolid) <sub>&#64;denisolid</sub> | **31** | 65 | <sub>Iceland</sub> |
 | 209 | [Þórarinn Bjartur Breiðfjörð](https://github.com/hanndoddi) <sub>&#64;hanndoddi</sub> | **31** | 35 | <sub>Iceland</sub> |
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Reykjavík | 196 | ████████ | #10 <a href="https://github.com/sveinbjornt">&#64;sveinbjornt</a> |
 | Reykjavik | 118 | ████▉ | #25 <a href="https://github.com/thormagnusson">&#64;thormagnusson</a> |
-| Akureyri | 13 | ▌ | #202 <a href="https://github.com/Magnussmari">&#64;Magnussmari</a> |
+| Akureyri | 13 | ▌ | #203 <a href="https://github.com/Magnussmari">&#64;Magnussmari</a> |
 | Null Island | 10 | ▍ | #2 <a href="https://github.com/jh3y">&#64;jh3y</a> |
 | Kópavogur | 8 | ▍ | #301 <a href="https://github.com/kariskarason">&#64;kariskarason</a> |
 | Vancouver Island | 6 | ▎ | #34 <a href="https://github.com/AdamWhitcroft">&#64;AdamWhitcroft</a> |

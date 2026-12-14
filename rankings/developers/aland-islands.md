@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Ramona-Ekanayake"><img src="https://avatars.githubusercontent.com/u/120604405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ramona-Ekanayake"><b>Ramona Ekanayake</b></a><br><sub>&#64;Ramona-Ekanayake</sub></td>
-<td align="right"><b>54</b></td>
+<td align="right"><b>55</b></td>
 <td align="right">54</td>
 <td><sub>Åland Islands</sub></td>
 </tr>

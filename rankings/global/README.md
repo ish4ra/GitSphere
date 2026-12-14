@@ -40,9 +40,9 @@ GitHub Markdown cannot sort tables, so each useful ordering is its own page. Pic
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>334,847</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
-| 🥈 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>118,714</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
-| 🥉 | <img src="https://avatars.githubusercontent.com/u/499550?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yyx990803"><b>Evan You</b></a> <sub>&#64;yyx990803</sub> | <b>111,777</b> | 🇸🇬 <a href="../developers/singapore.md">Singapore</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>334,856</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
+| 🥈 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>118,723</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
+| 🥉 | <img src="https://avatars.githubusercontent.com/u/499550?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yyx990803"><b>Evan You</b></a> <sub>&#64;yyx990803</sub> | <b>111,778</b> | 🇸🇬 <a href="../developers/singapore.md">Singapore</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/905434?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a> <sub>&#64;ruanyf</sub> | <b>88,214</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/12994887?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peng-zhihui"><b>稚晖</b></a> <sub>&#64;peng-zhihui</sub> | <b>87,825</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
 
@@ -51,10 +51,10 @@ GitHub Markdown cannot sort tables, so each useful ordering is its own page. Pic
 | # | Developer | Contributions | Country |
 | --: | :-- | --: | :-- |
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/42554663?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Awan"><b>Muhammad Abdullah Khabir</b></a> <sub>&#64;Awan</sub> | <b>1,031,520</b> | 🇵🇰 <a href="../contributors/pakistan.md">Pakistan</a> |
-| 🥈 | <img src="https://avatars.githubusercontent.com/u/1006477?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/felixonmars"><b>Felix Yan</b></a> <sub>&#64;felixonmars</sub> | <b>231,618</b> | 🇨🇳 <a href="../contributors/china.md">China</a> |
-| 🥉 | <img src="https://avatars.githubusercontent.com/u/276020288?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Dippp10-ally"><b>DIPIKA VAMAN KANTAPPA POOJARI</b></a> <sub>&#64;Dippp10-ally</sub> | <b>228,742</b> | 🇴🇲 <a href="../contributors/oman.md">Oman</a> |
-| 4 | <img src="https://avatars.githubusercontent.com/u/86390213?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/0x15BA88FF"><b>Cyan.dev</b></a> <sub>&#64;0x15BA88FF</sub> | <b>174,598</b> | 🇬🇭 <a href="../contributors/ghana.md">Ghana</a> |
-| 5 | <img src="https://avatars.githubusercontent.com/u/56532938?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Abdlrrahman"><b>Abdlrrahman Shibani</b></a> <sub>&#64;Abdlrrahman</sub> | <b>162,849</b> | 🇱🇾 <a href="../contributors/libya.md">Libya</a> |
+| 🥈 | <img src="https://avatars.githubusercontent.com/u/8161064?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/saberzero1"><b>Emile Bangma</b></a> <sub>&#64;saberzero1</sub> | <b>287,649</b> | 🇳🇱 <a href="../contributors/netherlands.md">Netherlands</a> |
+| 🥉 | <img src="https://avatars.githubusercontent.com/u/1006477?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/felixonmars"><b>Felix Yan</b></a> <sub>&#64;felixonmars</sub> | <b>231,618</b> | 🇨🇳 <a href="../contributors/china.md">China</a> |
+| 4 | <img src="https://avatars.githubusercontent.com/u/276020288?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Dippp10-ally"><b>DIPIKA VAMAN KANTAPPA POOJARI</b></a> <sub>&#64;Dippp10-ally</sub> | <b>228,742</b> | 🇴🇲 <a href="../contributors/oman.md">Oman</a> |
+| 5 | <img src="https://avatars.githubusercontent.com/u/86390213?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/0x15BA88FF"><b>Cyan.dev</b></a> <sub>&#64;0x15BA88FF</sub> | <b>174,598</b> | 🇬🇭 <a href="../contributors/ghana.md">Ghana</a> |
 
 
 ---

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 105</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 110</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/bring-shrubbery.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bring-shrubbery/SVG-to-SwiftUI"><b>bring-shrubbery/SVG-to-SwiftUI</b></a><br><sub>SVG to SwiftUI Compiler</sub></td>
 <td align="right"><b>1,124</b></td>
-<td align="right">54</td>
+<td align="right">53</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/razzmatazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razzmatazz/csharp-language-server"><b>razzmatazz/csharp-language-server</b></a><br><sub>Roslyn-based LSP server for C#</sub></td>
-<td align="right"><b>1,022</b></td>
-<td align="right">75</td>
+<td align="right"><b>1,024</b></td>
+<td align="right">76</td>
 <td>F#</td>
 </tr>
 <tr>

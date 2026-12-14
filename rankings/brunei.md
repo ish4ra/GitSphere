@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟡 350</sub></a> | <a href="./contributors/brunei.md">🔥<br><sub>Contributors</sub><br><sub>🟡 81</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟡 350</sub></a> | <a href="./contributors/brunei.md">🔥<br><sub>Contributors</sub><br><sub>🟡 82</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;893 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;893 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BN.json">JSON</a>
 
 </div>
 
@@ -619,108 +619,108 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/bk7312.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bk7312/appwrite-hackathon-2023"><b>bk7312/appwrite-hackathon-2023</b></a><br><sub>TownSquare, an Appwrite Hackathon Project</sub></td>
+<td><img src="https://github.com/acyein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acyein/the-web-developer-bootcamp"><b>acyein/the-web-developer-bootcamp</b></a><br><sub>Exercises and projects completed in The Web Developer Bootcamp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/bk7312.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bk7312/appwrite-hackathon-2023"><b>bk7312/appwrite-hackathon-2023</b></a><br><sub>TownSquare, an Appwrite Hackathon Project</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/khxisa-3gm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khxisa-3gm/pocket-pay-wc-plugin"><b>khxisa-3gm/pocket-pay-wc-plugin</b></a><br><sub>Pocket Pay WC Plugin is a payment gateway plugin for WooCommerce through Pocket, powered by ThreeG Media Sdn. Bhd.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/kuroza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kuroza/UBD-TABS"><b>kuroza/UBD-TABS</b></a><br><sub>Timetabling and Room Booking System project built using Angular 8 and ASP.NET Core Web API</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/lordsayur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordsayur/tic-tac-toe-v2"><b>lordsayur/tic-tac-toe-v2</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/MirzaMuqri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MirzaMuqri/Minecraft-Duels-Plugins"><b>MirzaMuqri/Minecraft-Duels-Plugins</b></a><br><sub>Minecraft duels plugins</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/thewheat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thewheat/brunei_bus_routes"><b>thewheat/brunei&#95;bus&#95;routes</b></a><br><sub>Mapping the Brunei bus system</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/abizarleman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abizarleman/abizar-leman"><b>abizarleman/abizar-leman</b></a><br><sub>My personal website.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
+<td><img src="https://github.com/acyein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acyein/nodejs-the-complete-guide"><b>acyein/nodejs-the-complete-guide</b></a><br><sub>Exercises and projects made throughout the &#39;NodeJS - The Complete Guide&#39; course</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><img src="https://github.com/acyein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acyein/react-the-complete-guide"><b>acyein/react-the-complete-guide</b></a><br><sub>Exercises, assignments and projects made throughout the &#39;React - The Complete Guide&#39; course</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/acyein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acyein/todo-app"><b>acyein/todo-app</b></a><br><sub>A to-do web app</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/acyein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acyein/vue-expense-tracker"><b>acyein/vue-expense-tracker</b></a><br><sub>Expense tracker built with Vue.js</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/affenrahim66.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/affenrahim66/affenrahim"><b>affenrahim66/affenrahim</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/affenrahim88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/affenrahim88/affenrahim88"><b>affenrahim88/affenrahim88</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/affenrahim88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/affenrahim88/super-meme"><b>affenrahim88/super-meme</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/affenrahim88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/affenrahim88/super-train"><b>affenrahim88/super-train</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/affenrahim99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/affenrahim99/fahim"><b>affenrahim99/fahim</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/affenrahim99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/affenrahim99/fluffy-octo-tribble"><b>affenrahim99/fluffy-octo-tribble</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/akasmirhan4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akasmirhan4/game-of-life"><b>akasmirhan4/game-of-life</b></a><br><sub>Made Conway&#39;s Game of life (celullar automata simulation) for Codingbn month 3</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,8 +733,8 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 489 | #1 <a href="https://github.com/Qoyyuum/mcp-metatrader5-server">Qoyyuum/mcp-metatrader5-server</a> |
-| No language detected | 19 | ████████ | 34 | #32 <a href="https://github.com/mfirdaus/html5-match3">mfirdaus/html5-match3</a> |
-| JavaScript | 16 | ██████▊ | 52 | #10 <a href="https://github.com/thewheat/intercom-postman-collection">thewheat/intercom-postman-collection</a> |
+| JavaScript | 19 | ████████ | 55 | #10 <a href="https://github.com/thewheat/intercom-postman-collection">thewheat/intercom-postman-collection</a> |
+| No language detected | 16 | ██████▊ | 31 | #32 <a href="https://github.com/mfirdaus/html5-match3">mfirdaus/html5-match3</a> |
 | PHP | 9 | ███▊ | 92 | #3 <a href="https://github.com/Zylioth/Nuqtah-Inventory_Management_System">Zylioth/Nuqtah-Inventory&#95;Management&#95;Sys…</a> |
 | TypeScript | 6 | ██▌ | 48 | #8 <a href="https://github.com/Zylioth/ScanLu">Zylioth/ScanLu</a> |
 | C# | 6 | ██▌ | 20 | #16 <a href="https://github.com/NPCMS/ElementalExplorers">NPCMS/ElementalExplorers</a> |
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- 85 multi-repository owners are queued for expansion.
 - **Location discovery:** term 32 of 47 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

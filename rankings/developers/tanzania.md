@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 106</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 109</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -821,12 +821,12 @@
 | 187 | [mrisho](https://github.com/babually) <sub>&#64;babually</sub> | **39** | 43 | <sub>Dar es salaam, Tanzania</sub> |
 | 188 | [Patrick Paul](https://github.com/patrick-paul) <sub>&#64;patrick-paul</sub> | **39** | 31 | <sub>Kilimanjaro Tanzania</sub> |
 | 189 | [Isaka Mabagala](https://github.com/isaka-mabagala) <sub>&#64;isaka-mabagala</sub> | **39** | 23 | <sub>Dar es Salaam, Tanzania</sub> |
-| 190 | [Mussa Charles](https://github.com/mussacharles60) <sub>&#64;mussacharles60</sub> | **38** | 348 | <sub>Tanzania</sub> |
-| 191 | [Daud Abas](https://github.com/daudmabena) <sub>&#64;daudmabena</sub> | **38** | 346 | <sub>Dar es salaam, Tanzania</sub> |
-| 192 | [Ramadhan Mohammed Mkoma](https://github.com/Ramadhanmkoma) <sub>&#64;Ramadhanmkoma</sub> | **38** | 34 | <sub>Tanzania</sub> |
-| 193 | [Jackson Kitundu](https://github.com/JacksonKitundu) <sub>&#64;JacksonKitundu</sub> | **38** | 11 | <sub>Dar es Salaam, Tanzania</sub> |
-| 194 | [Japhet Paul](https://github.com/Butawantemi) <sub>&#64;Butawantemi</sub> | **38** | 8 | <sub>Arusha-Tanzania</sub> |
-| 195 | [rackadev](https://github.com/racka98) <sub>&#64;racka98</sub> | **38** | 0 | <sub>Dar Es Salaam</sub> |
+| 190 | [Daud Abas](https://github.com/daudmabena) <sub>&#64;daudmabena</sub> | **38** | 346 | <sub>Dar es salaam, Tanzania</sub> |
+| 191 | [Ramadhan Mohammed Mkoma](https://github.com/Ramadhanmkoma) <sub>&#64;Ramadhanmkoma</sub> | **38** | 34 | <sub>Tanzania</sub> |
+| 192 | [Jackson Kitundu](https://github.com/JacksonKitundu) <sub>&#64;JacksonKitundu</sub> | **38** | 11 | <sub>Dar es Salaam, Tanzania</sub> |
+| 193 | [Japhet Paul](https://github.com/Butawantemi) <sub>&#64;Butawantemi</sub> | **38** | 8 | <sub>Arusha-Tanzania</sub> |
+| 194 | [rackadev](https://github.com/racka98) <sub>&#64;racka98</sub> | **38** | 0 | <sub>Dar Es Salaam</sub> |
+| 195 | [Mussa Charles](https://github.com/mussacharles60) <sub>&#64;mussacharles60</sub> | **37** | 348 | <sub>Tanzania</sub> |
 | 196 | [Abdallah Antony](https://github.com/abdallahmalima) <sub>&#64;abdallahmalima</sub> | **37** | 123 | <sub>Tanzania</sub> |
 | 197 | [Warren A. Kalolo](https://github.com/SentinelWarren) <sub>&#64;SentinelWarren</sub> | **37** | 103 | <sub>Dar Es Salaam,Tanzania</sub> |
 | 198 | [Amos M.](https://github.com/AmosStack) <sub>&#64;AmosStack</sub> | **37** | 31 | <sub>Dar es salaam-Tanzania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 1,386 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

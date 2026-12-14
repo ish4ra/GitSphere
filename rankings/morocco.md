@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 140</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 144</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Akramz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow"><b>Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow</b></a><br><sub>Notes &amp; exercise solutions of Part I from the book: &quot;Hands-On ML with Scikit-Learn, Keras &amp; TensorFlow: Concepts, Tools…</sub></td>
-<td align="right"><b>1,084</b></td>
+<td align="right"><b>1,085</b></td>
 <td align="right">423</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/FilelessPELoader"><b>SaadAhla/FilelessPELoader</b></a><br><sub>Loading Remote AES Encrypted PE in memory , Decrypted it and run it</sub></td>
 <td align="right"><b>1,046</b></td>
-<td align="right">195</td>
+<td align="right">196</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/amranidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amranidev/scaffold-interface"><b>amranidev/scaffold-interface</b></a><br><sub>:rocket: A Smart CRUD Generator For Laravel</sub></td>
 <td align="right"><b>909</b></td>
-<td align="right">130</td>
+<td align="right">129</td>
 <td>PHP</td>
 </tr>
 <tr>

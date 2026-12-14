@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;150 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;151 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DJ.json">JSON</a>
 
 </div>
 
@@ -311,416 +311,416 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/djiboutix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djiboutix/hakuna-matata"><b>djiboutix/hakuna-matata</b></a><br><sub>Hakuna Matata Garage</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/djiboutix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djiboutix/id-day"><b>djiboutix/id-day</b></a><br><sub>The Identity Day (ID Day) Campaign in Djibouti</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/DrPower01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DrPower01/Ravenbooks-code"><b>DrPower01/Ravenbooks-code</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/hamoudabass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hamoudabass/Drapeau-de-DJibouti"><b>hamoudabass/Drapeau-de-DJibouti</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/hmzeahmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmzeahmd/hmzeahmd"><b>hmzeahmd/hmzeahmd</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/hmzeahmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmzeahmd/hmzeahmdpro.com"><b>hmzeahmd/hmzeahmdpro.com</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/inamkhosa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/inamkhosa/imscdf"><b>inamkhosa/imscdf</b></a><br><sub>Diameter Offline Charging Server is used for charging the services in non-real time fashion. Diameter Offline charging…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Ing-Sahlaneh-Geosom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ing-Sahlaneh-Geosom/Ecomanage"><b>Ing-Sahlaneh-Geosom/Ecomanage</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/Ismael9-web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ismael9-web/GEO-Tresor-UNIFIER"><b>Ismael9-web/GEO-Tresor-UNIFIER</b></a><br><sub>Version unifiee de l&#39;application GEO-Tresor</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/libane97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libane97/-gestionbiblio"><b>libane97/-gestionbiblio</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/libane97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libane97/AngularApp"><b>libane97/AngularApp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/libane97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libane97/CrudMvcphpSimple"><b>libane97/CrudMvcphpSimple</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/libane97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libane97/CRUDphpsimple"><b>libane97/CRUDphpsimple</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/libane97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libane97/E-Ensup"><b>libane97/E-Ensup</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/libane97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libane97/E-SENPU"><b>libane97/E-SENPU</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/libane97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libane97/GestionHopitalFront-end"><b>libane97/GestionHopitalFront-end</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/libane97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libane97/Laravel7Crud"><b>libane97/Laravel7Crud</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/libane97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libane97/Mettre-en-place-une-systeme-de-communication-de-voip-securise-"><b>libane97/Mettre-en-place-une-systeme-de-communication-de-voip-securise-</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/libane97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/libane97/symfonyMoniE"><b>libane97/symfonyMoniE</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/LuxusIX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuxusIX/Resolve_gl.draw_error_in_MakeHuman_in_linux_distro"><b>LuxusIX/Resolve&#95;gl.draw&#95;error&#95;in&#95;MakeHuman&#95;in&#95;linux&#95;distro</b></a><br><sub>I explain in the README.md file how I solved this problem for my part with the gl.draw error</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/mchehem073.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mchehem073/skills-introduction-to-github"><b>mchehem073/skills-introduction-to-github</b></a><br><sub>My clone repository</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/momoboullo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/momoboullo/facial-recognition-app"><b>momoboullo/facial-recognition-app</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/momoboullo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/momoboullo/hamze-khaled--cv"><b>momoboullo/hamze-khaled--cv</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Naeemalis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naeemalis/pharmasoft_pro1"><b>Naeemalis/pharmasoft&#95;pro1</b></a><br><sub>Integrated pharmacy management system for pharmacies with inventory, sales, and expense tracking.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Naeemalis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naeemalis/Restaurant"><b>Naeemalis/Restaurant</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/noriramo42-ctrl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noriramo42-ctrl/Cash-mobile-"><b>noriramo42-ctrl/Cash-mobile-</b></a><br><sub>Gagner de l&#39;argent a Djibouti</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Rantouka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rantouka/mouna-mahamoud"><b>Rantouka/mouna-mahamoud</b></a><br><sub>Created with CodeSandbox</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/SALMAN22603.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SALMAN22603/SALMAN"><b>SALMAN22603/SALMAN</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/thecdoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecdoc/thecdoc.github.io"><b>thecdoc/thecdoc.github.io</b></a><br><sub>CDOC website 3.0</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/yahyahoch95-IT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yahyahoch95-IT/Projet_Gestion_de_voyage"><b>yahyahoch95-IT/Projet&#95;Gestion&#95;de&#95;voyage</b></a><br><sub>Projet Académique 2025-2026</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/waafipay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waafipay/waafipay_opencart"><b>waafipay/waafipay&#95;opencart</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/waafipay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waafipay/waafipay_woocommerce"><b>waafipay/waafipay&#95;woocommerce</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
+<td><img src="https://github.com/Rantouka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rantouka/Music-Nav"><b>Rantouka/Music-Nav</b></a><br><sub>Created with VScode</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/waafipay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waafipay/sdk-php-sample"><b>waafipay/sdk-php-sample</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/1964126EnergeticStepan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1964126EnergeticStepan/easypermissions"><b>1964126EnergeticStepan/easypermissions</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/1991Abdoulfatah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1991Abdoulfatah/skills-introduction-to-github"><b>1991Abdoulfatah/skills-introduction-to-github</b></a><br><sub>My clone repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/8dzs4r7cdw-beep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/8dzs4r7cdw-beep/delta-exchange"><b>8dzs4r7cdw-beep/delta-exchange</b></a><br><sub>Delta Exchange Platform</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Ab1912-H.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ab1912-H/Abshopifycode"><b>Ab1912-H/Abshopifycode</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/ABASS10y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ABASS10y/ABASS10-"><b>ABASS10y/ABASS10-</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/AbassO71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbassO71/Djibouti-Gis-Hotlink"><b>AbassO71/Djibouti-Gis-Hotlink</b></a><br><sub>Djibouti Gis Hotlink is aiming at the numerisation of GIS shapefiles. It is utilised in a various ways. Students, busin…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/Abdifatah-Abdilahi"><b>abdibogor/Abdifatah-Abdilahi</b></a><br><sub>All source from tutorial</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/Accio-Code"><b>abdibogor/Accio-Code</b></a><br><sub>HTML5 and PHP and AngularJs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/advanced-node1"><b>abdibogor/advanced-node1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/advanced-node2"><b>abdibogor/advanced-node2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/Alison"><b>abdibogor/Alison</b></a><br><sub>webdesign using html5 and css3 and Introduction to new features of Html5 and Web page Development and other</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/codedamn"><b>abdibogor/codedamn</b></a><br><sub>All source from tutorial</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/CodeTime"><b>abdibogor/CodeTime</b></a><br><sub>All Source from Tutorial</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/CosmoLearning"><b>abdibogor/CosmoLearning</b></a><br><sub>all source from tutorial HTML, CSS, JavaScript, JQuery, php etc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/Exercise-Tracker"><b>abdibogor/Exercise-Tracker</b></a><br><sub>Apis and Microservices Projects</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/File-Metadata-Microservice"><b>abdibogor/File-Metadata-Microservice</b></a><br><sub>Apis and Microservices Projects</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/HTML-CSS"><b>abdibogor/HTML-CSS</b></a><br><sub>HyperText Markup Language</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/Issue-Tracker"><b>abdibogor/Issue-Tracker</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/Jake-Day-Williams"><b>abdibogor/Jake-Day-Williams</b></a><br><sub>all source from tutorial ruby and php</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/JavaScript"><b>abdibogor/JavaScript</b></a><br><sub>Learning the fundamentals of a language will enable you to create the program you desire, whether client-side or server…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/jQuery"><b>abdibogor/jQuery</b></a><br><sub>jQuery and jQueryui</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/Metric-Imperial-Converter"><b>abdibogor/Metric-Imperial-Converter</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/Personal-Library"><b>abdibogor/Personal-Library</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/Request-Header-Parser-Microservice"><b>abdibogor/Request-Header-Parser-Microservice</b></a><br><sub>Apis and Microservices Projects</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/resume-cv-"><b>abdibogor/resume-cv-</b></a><br><sub>Front-End Developer(html, css, javascript etc)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/Stock-Price-Checker"><b>abdibogor/Stock-Price-Checker</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/abdibogor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdibogor/The-Complete-2020-Web-Development-Bootcamp"><b>abdibogor/The-Complete-2020-Web-Development-Bootcamp</b></a><br><sub>How to become full stack web developer it&#39;s excellent course</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -733,19 +733,19 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 23 | ████████ | 27 | #2 <a href="https://github.com/moustapha-aden/moustapha-aden">moustapha-aden/moustapha-aden</a> |
-| HTML | 18 | ██████▎ | 15 | #6 <a href="https://github.com/nabolitains/plasma">nabolitains/plasma</a> |
-| JavaScript | 15 | █████▎ | 29 | #3 <a href="https://github.com/moustapha-aden/moustapha_aden_Portefolio">moustapha-aden/moustapha&#95;aden&#95;Portefolio</a> |
+| HTML | 18 | ██████▎ | 16 | #6 <a href="https://github.com/nabolitains/plasma">nabolitains/plasma</a> |
 | PHP | 15 | █████▎ | 23 | #4 <a href="https://github.com/moustapha-aden/Assiatant-virtuel">moustapha-aden/Assiatant-virtuel</a> |
+| JavaScript | 14 | ████▉ | 29 | #3 <a href="https://github.com/moustapha-aden/moustapha_aden_Portefolio">moustapha-aden/moustapha&#95;aden&#95;Portefolio</a> |
 | TypeScript | 7 | ██▍ | 22 | #1 <a href="https://github.com/moustapha-aden/sakinah">moustapha-aden/sakinah</a> |
 | Blade | 4 | █▍ | 8 | #15 <a href="https://github.com/moustapha-aden/todobackend">moustapha-aden/todobackend</a> |
 | C | 4 | █▍ | 8 | #16 <a href="https://github.com/inamkhosa/imsdiameterstack">inamkhosa/imsdiameterstack</a> |
 | Python | 4 | █▍ | 6 | #22 <a href="https://github.com/waafipay/sdk-python">waafipay/sdk-python</a> |
+| CSS | 4 | █▍ | 2 | #35 <a href="https://github.com/abdibogor/30-days-html-and-css">abdibogor/30-days-html-and-css</a> |
 | Dart | 3 | █ | 3 | #31 <a href="https://github.com/kassimoussa/dtappmobile">kassimoussa/dtappmobile</a> |
-| CSS | 3 | █ | 2 | #35 <a href="https://github.com/abdibogor/30-days-html-and-css">abdibogor/30-days-html-and-css</a> |
 | C# | 1 | ▍ | 5 | #5 <a href="https://github.com/inamkhosa/csharpdiameterstack">inamkhosa/csharpdiameterstack</a> |
-| Astro | 1 | ▍ | 1 | #42 <a href="https://github.com/djiboutix/id-day">djiboutix/id-day</a> |
+| Astro | 1 | ▍ | 1 | #43 <a href="https://github.com/djiboutix/id-day">djiboutix/id-day</a> |
 | Java | 1 | ▍ | 1 | #30 <a href="https://github.com/inamkhosa/msrpstack">inamkhosa/msrpstack</a> |
-| Shell | 1 | ▍ | 0 | #82 <a href="https://github.com/abdibogor/advanced-node1">abdibogor/advanced-node1</a> |
+| Shell | 1 | ▍ | 0 | #84 <a href="https://github.com/abdibogor/advanced-node1">abdibogor/advanced-node1</a> |
 
 </details>
 
@@ -755,7 +755,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 133 multi-repository owners are queued for expansion.
+- 127 multi-repository owners are queued for expansion.
 - **Location discovery:** term 34 of 37 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

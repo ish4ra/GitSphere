@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../bouvet-island.md">⭐<br><sub>Repositories</sub><br><sub>🟡 67</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 18</sub> | <a href="../contributors/bouvet-island.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
+| <a href="../bouvet-island.md">⭐<br><sub>Repositories</sub><br><sub>🟡 71</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 18</sub> | <a href="../contributors/bouvet-island.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;57 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;55 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BV.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/bijaybartaula"><img src="https://avatars.githubusercontent.com/u/189458813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bijaybartaula"><b>Bijay Bartaula</b></a><br><sub>&#64;bijaybartaula</sub></td>
-<td align="right"><b>5</b></td>
+<td align="right"><b>3</b></td>
 <td align="right">5</td>
 <td><sub>Bouvet Island</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 134</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -493,31 +493,31 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/aksinuh"><img src="https://avatars.githubusercontent.com/u/166806277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aksinuh"><b>Aksin Nezirov</b></a><br><sub>&#64;aksinuh</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">10</td>
-<td><sub>Xacmaz, Azerbaycan</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/ibyatovadinara"><img src="https://avatars.githubusercontent.com/u/110693844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibyatovadinara"><b>di&#95;ibyatova</b></a><br><sub>&#64;ibyatovadinara</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">2</td>
-<td><sub>Baku, Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/Suleyman1406"><img src="https://avatars.githubusercontent.com/u/79119900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Suleyman1406"><b>Suleyman Dadashov</b></a><br><sub>&#64;Suleyman1406</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">49</td>
 <td><sub>Baku/Azerbaijan</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">69</td>
 <td><a href="https://github.com/abdullaabdullazade"><img src="https://avatars.githubusercontent.com/u/89068450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullaabdullazade"><b>Abdulla Abdullazade</b></a><br><sub>&#64;abdullaabdullazade</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">72</td>
 <td><sub>Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/aksinuh"><img src="https://avatars.githubusercontent.com/u/166806277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aksinuh"><b>Aksin Nezirov</b></a><br><sub>&#64;aksinuh</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">10</td>
+<td><sub>Xacmaz, Azerbaycan</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/ibyatovadinara"><img src="https://avatars.githubusercontent.com/u/110693844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibyatovadinara"><b>di&#95;ibyatova</b></a><br><sub>&#64;ibyatovadinara</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">2</td>
+<td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -743,10 +743,10 @@
 | 109 | [Rauf Asadov](https://github.com/rasadov) <sub>&#64;rasadov</sub> | **73** | 36 | <sub>Azerbaijan, Baku</sub> |
 | 110 | [Kamran Asgarov](https://github.com/tivole) <sub>&#64;tivole</sub> | **73** | 30 | <sub>Azerbaijan, Baku</sub> |
 | 111 | [Jeyhun Rzayev](https://github.com/Ceyhun1999) <sub>&#64;Ceyhun1999</sub> | **73** | 24 | <sub>Baku, Azerbaijan</sub> |
-| 112 | [Theyka](https://github.com/Theyka) <sub>&#64;Theyka</sub> | **73** | 7 | <sub>Azerbaijan</sub> |
-| 113 | [Danis](https://github.com/Voctl) <sub>&#64;Voctl</sub> | **72** | 60 | <sub>Azerbaijan</sub> |
-| 114 | [Orkhan](https://github.com/orkhanfarmanli) <sub>&#64;orkhanfarmanli</sub> | **72** | 48 | <sub>Azerbaijan</sub> |
-| 115 | [Hamid Sultanzadeh](https://github.com/hamidsultanzadeh) <sub>&#64;hamidsultanzadeh</sub> | **72** | 18 | <sub>Baku, Azerbaijan</sub> |
+| 112 | [Danis](https://github.com/Voctl) <sub>&#64;Voctl</sub> | **72** | 60 | <sub>Azerbaijan</sub> |
+| 113 | [Orkhan](https://github.com/orkhanfarmanli) <sub>&#64;orkhanfarmanli</sub> | **72** | 48 | <sub>Azerbaijan</sub> |
+| 114 | [Hamid Sultanzadeh](https://github.com/hamidsultanzadeh) <sub>&#64;hamidsultanzadeh</sub> | **72** | 18 | <sub>Baku, Azerbaijan</sub> |
+| 115 | [Theyka](https://github.com/Theyka) <sub>&#64;Theyka</sub> | **72** | 7 | <sub>Azerbaijan</sub> |
 | 116 | [Qabil Məmmədov](https://github.com/qabilm) <sub>&#64;qabilm</sub> | **72** | 0 | <sub>Azerbaijan</sub> |
 | 117 | [Amin Hasanov](https://github.com/aminhesenov) <sub>&#64;aminhesenov</sub> | **71** | 55 | <sub>Baku, Azerbaijan</sub> |
 | 118 | [Axmed Axmedov](https://github.com/axmed97) <sub>&#64;axmed97</sub> | **70** | 82 | <sub>Azerbaijan</sub> |

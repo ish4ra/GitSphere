@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TO.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>07 Dec 2025</b> to <b>07 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gigadigito"><img src="https://avatars.githubusercontent.com/u/3842084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gigadigito"><b>Gigadigito</b></a><br><sub>&#64;gigadigito · 1 followers</sub></td>
-<td align="right"><b>997</b></td>
-<td align="right">993</td>
+<td align="right"><b>1,013</b></td>
+<td align="right">1,009</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/heberholanda"><img src="https://avatars.githubusercontent.com/u/715547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heberholanda"><b>Heber Holanda</b></a><br><sub>&#64;heberholanda · 20 followers</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">170</td>
-<td align="right">6</td>
+<td align="right"><b>321</b></td>
+<td align="right">297</td>
+<td align="right">8</td>
 <td align="right">2</td>
 <td align="right">1</td>
 </tr>
@@ -377,8 +377,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Sione Folaumoetu&#39;i Likiliki](https://github.com/JonLiki) <sub>&#64;JonLiki</sub> | **13** | #6 |
-| 🥈 | [Sione Taumoepeau](https://github.com/staumoepeau) <sub>&#64;staumoepeau</sub> | **8** | #7 |
-| 🥉 | [Heber Holanda](https://github.com/heberholanda) <sub>&#64;heberholanda</sub> | **6** | #2 |
+| 🥈 | [Heber Holanda](https://github.com/heberholanda) <sub>&#64;heberholanda</sub> | **8** | #2 |
+| 🥉 | [Sione Taumoepeau](https://github.com/staumoepeau) <sub>&#64;staumoepeau</sub> | **8** | #7 |
 | 4 | [Rafael](https://github.com/rafacamppos) <sub>&#64;rafacamppos</sub> | **4** | #10 |
 | 5 | [JP](https://github.com/quorvaep-oss) <sub>&#64;quorvaep-oss</sub> | **3** | #4 |
 | 6 | [Ronova](https://github.com/ronova-nexus) <sub>&#64;ronova-nexus</sub> | **2** | #17 |

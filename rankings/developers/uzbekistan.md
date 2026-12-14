@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 123</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -753,9 +753,9 @@
 | 119 | [Nuruddin Iminokhunov](https://github.com/Nuruddinjr) <sub>&#64;Nuruddinjr</sub> | **111** | 53 | <sub>Tashkent, Uzbekistan</sub> |
 | 120 | [Jonibek Uralov](https://github.com/jonibekuralov) <sub>&#64;jonibekuralov</sub> | **110** | 65 | <sub>Khorezm Urgench</sub> |
 | 121 | [Sabokhat Kalandarova](https://github.com/sabohat) <sub>&#64;sabohat</sub> | **110** | 55 | <sub>Tashkent, Uzbekistan</sub> |
-| 122 | [Muzaffarbek Mustafayev](https://github.com/muzaffarbekmustafayev) <sub>&#64;muzaffarbekmustafayev</sub> | **107** | 65 | <sub>Uzbekistan, Samarkand</sub> |
-| 123 | [Sherzod Axadov](https://github.com/SherzodAxadov2) <sub>&#64;SherzodAxadov2</sub> | **107** | 47 | <sub>Tashkent, Uzbekistan</sub> |
-| 124 | [Sirojbek Muxtorov](https://github.com/SirojbekMuxtorov2006) <sub>&#64;SirojbekMuxtorov2006</sub> | **106** | 112 | <sub>Toshkent</sub> |
+| 122 | [Sirojbek Muxtorov](https://github.com/SirojbekMuxtorov2006) <sub>&#64;SirojbekMuxtorov2006</sub> | **107** | 113 | <sub>Toshkent</sub> |
+| 123 | [Muzaffarbek Mustafayev](https://github.com/muzaffarbekmustafayev) <sub>&#64;muzaffarbekmustafayev</sub> | **107** | 65 | <sub>Uzbekistan, Samarkand</sub> |
+| 124 | [Sherzod Axadov](https://github.com/SherzodAxadov2) <sub>&#64;SherzodAxadov2</sub> | **107** | 47 | <sub>Tashkent, Uzbekistan</sub> |
 | 125 | [MRX](https://github.com/themusharraf) <sub>&#64;themusharraf</sub> | **105** | 189 | <sub>Uzbekistan Toshkent</sub> |
 | 126 | [Akbarjon](https://github.com/akbarjondev) <sub>&#64;akbarjondev</sub> | **104** | 180 | <sub>Tashkent, Uzbekistan</sub> |
 | 127 | [Rustam Tolipov](https://github.com/rustam-tolipov) <sub>&#64;rustam-tolipov</sub> | **104** | 22 | <sub>Tashkent, Tashkent, Uzbekistan</sub> |
@@ -925,13 +925,13 @@
 | 283 | [Kamronbek](https://github.com/knoxydev) <sub>&#64;knoxydev</sub> | **48** | 24 | <sub>Uzbekistan, Tashkent</sub> |
 | 284 | [Abdujabbor Tursunov](https://github.com/Abdujabboraka) <sub>&#64;Abdujabboraka</sub> | **48** | 11 | <sub>Tashkent/Uzbekistan</sub> |
 | 285 | [Akbar](https://github.com/akbarpulatov) <sub>&#64;akbarpulatov</sub> | **48** | 10 | <sub>Uzbekistan</sub> |
-| 286 | [Mosa](https://github.com/gamerhackuz) <sub>&#64;gamerhackuz</sub> | **47** | 8,093 | <sub>Xonqa, Xorazm, Uzbekistan</sub> |
-| 287 | [Ziyodullo Aliyev](https://github.com/Ziyodullodev) <sub>&#64;Ziyodullodev</sub> | **47** | 99 | <sub>Uzbekistan</sub> |
-| 288 | [Javokhirbek Khaydarov](https://github.com/javokhirbekkhaydarov) <sub>&#64;javokhirbekkhaydarov</sub> | **47** | 95 | <sub>Uzbekistan</sub> |
-| 289 | [Azizbek Gopher](https://github.com/golanguzb70) <sub>&#64;golanguzb70</sub> | **47** | 62 | <sub>Tashkent, Uzbekistan</sub> |
-| 290 | [Mirsaid](https://github.com/DezerdGun) <sub>&#64;DezerdGun</sub> | **47** | 58 | <sub>Uzbekistan Tashkent</sub> |
-| 291 | [Azimjon Nazarov](https://github.com/nazarovctrl) <sub>&#64;nazarovctrl</sub> | **47** | 33 | <sub>Uzbekistan</sub> |
-| 292 | [zohiddev](https://github.com/zohiddev) <sub>&#64;zohiddev</sub> | **47** | 5 | <sub>Uzbekistan</sub> |
+| 286 | [Ziyodullo Aliyev](https://github.com/Ziyodullodev) <sub>&#64;Ziyodullodev</sub> | **47** | 99 | <sub>Uzbekistan</sub> |
+| 287 | [Javokhirbek Khaydarov](https://github.com/javokhirbekkhaydarov) <sub>&#64;javokhirbekkhaydarov</sub> | **47** | 95 | <sub>Uzbekistan</sub> |
+| 288 | [Azizbek Gopher](https://github.com/golanguzb70) <sub>&#64;golanguzb70</sub> | **47** | 62 | <sub>Tashkent, Uzbekistan</sub> |
+| 289 | [Mirsaid](https://github.com/DezerdGun) <sub>&#64;DezerdGun</sub> | **47** | 58 | <sub>Uzbekistan Tashkent</sub> |
+| 290 | [Azimjon Nazarov](https://github.com/nazarovctrl) <sub>&#64;nazarovctrl</sub> | **47** | 33 | <sub>Uzbekistan</sub> |
+| 291 | [zohiddev](https://github.com/zohiddev) <sub>&#64;zohiddev</sub> | **47** | 5 | <sub>Uzbekistan</sub> |
+| 292 | [Mosa](https://github.com/gamerhackuz) <sub>&#64;gamerhackuz</sub> | **46** | 8,093 | <sub>Xonqa, Xorazm, Uzbekistan</sub> |
 | 293 | [Doston](https://github.com/Dostonlv) <sub>&#64;Dostonlv</sub> | **46** | 181 | <sub>Uzbekistan</sub> |
 | 294 | [Madiyor](https://github.com/abdukhashimov) <sub>&#64;abdukhashimov</sub> | **46** | 167 | <sub>Uzbekistan, Tashkent</sub> |
 | 295 | [Jahongir Odilov](https://github.com/odilov001) <sub>&#64;odilov001</sub> | **46** | 63 | <sub>Uzbekistan</sub> |
@@ -1677,7 +1677,7 @@
 | Navoi | 5 | ▏ | #23 <a href="https://github.com/shahnozahaydarova">&#64;shahnozahaydarova</a> |
 | Namangan | 5 | ▏ | #102 <a href="https://github.com/Jumabek">&#64;Jumabek</a> |
 | Uzbekistan Namangan | 5 | ▏ | #190 <a href="https://github.com/Kasimov-Muhammad7">&#64;Kasimov-Muhammad7</a> |
-| Toshkent | 4 | ▏ | #124 <a href="https://github.com/SirojbekMuxtorov2006">&#64;SirojbekMuxtorov2006</a> |
+| Toshkent | 4 | ▏ | #122 <a href="https://github.com/SirojbekMuxtorov2006">&#64;SirojbekMuxtorov2006</a> |
 | Urgench | 4 | ▏ | #347 <a href="https://github.com/diyorbek0309">&#64;diyorbek0309</a> |
 | Uzbekistan Toshkent | 3 | ▏ | #125 <a href="https://github.com/themusharraf">&#64;themusharraf</a> |
 | Jizzakh | 3 | ▏ | #133 <a href="https://github.com/Alisher778">&#64;Alisher778</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,300 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 1,414 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

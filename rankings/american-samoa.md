@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-snippets"><b>neoclide/coc-snippets</b></a><br><sub>Snippets solution for coc.nvim</sub></td>
 <td align="right"><b>975</b></td>
-<td align="right">42</td>
+<td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/origincoder-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/origincoder-org/ratiowatch"><b>origincoder-org/ratiowatch</b></a><br><sub>倍率监控服务 RatioWatch — Open-source, API-key-free AI relay ratio monitor for Sub2API &amp; New API: daily diff, 30-day trend, t…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/rooquiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rooquiz/rooquiz-skills"><b>rooquiz/rooquiz-skills</b></a><br><sub>rooquiz-skills</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/wang-fu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wang-fu/blog"><b>wang-fu/blog</b></a><br><sub>imwangfu</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/WeDAOLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeDAOLabs/osairo-contracts-protocol"><b>WeDAOLabs/osairo-contracts-protocol</b></a><br><sub>Osairo, a Decentralized Autonomous Worlds !</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Paramount-Intelligence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paramount-Intelligence/enterprise-ai-onboarding-automation"><b>Paramount-Intelligence/enterprise-ai-onboarding-automation</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">25</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
+<td><img src="https://github.com/MSPbotsAIFramework.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MSPbotsAIFramework/connectwise-asio-mcp"><b>MSPbotsAIFramework/connectwise-asio-mcp</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/signalforge"><b>devlive-community/signalforge</b></a><br><sub>A 股市场公告 + AI 解析 + 风险评分 + 量化交易建议平台。</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
+<td><img src="https://github.com/MSPbotsAIFramework.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MSPbotsAIFramework/ms-graph-mcp"><b>MSPbotsAIFramework/ms-graph-mcp</b></a><br><sub>ms-graph-mcp</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/MSPbotsAIFramework.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MSPbotsAIFramework/mspbots-forms-mcp"><b>MSPbotsAIFramework/mspbots-forms-mcp</b></a><br><sub>MCP server for the internal MSPbots Forms/Survey API (survey builder, share links, response analysis)</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/origincoder-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/origincoder-org/.github"><b>origincoder-org/.github</b></a><br><sub>OriginCoder is an OpenAI-compatible unified AI gateway: the cheapest and most stable AI gateway for Claude, GPT, Gemini…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/zsc-ZTChain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zsc-ZTChain/Document"><b>zsc-ZTChain/Document</b></a><br><sub>zsc chain document</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/fiveguysSrc"><b>Canonball90/fiveguysSrc</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/moloch.su"><b>Canonball90/moloch.su</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Canonball90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Canonball90/SudoClientLeak"><b>Canonball90/SudoClientLeak</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Clean-PHP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clean-PHP/useragent"><b>Clean-PHP/useragent</b></a><br><sub>UA识别模块，返回设备图标、设备名称、系统图标、系统名称</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/claude"><b>devlive-community/claude</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,19 +728,19 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by TypeScript (36 repositories)</summary>
+<summary><b>17 languages</b> — led by TypeScript (35 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 36 | ████████ | 36k | #1 <a href="https://github.com/neoclide/coc.nvim">neoclide/coc.nvim</a> |
-| Java | 17 | ███▊ | 1.4k | #4 <a href="https://github.com/devlive-community/metaforge">devlive-community/metaforge</a> |
-| JavaScript | 8 | █▊ | 644 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
-| Python | 7 | █▌ | 151 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
-| No language detected | 7 | █▌ | 47 | #53 <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode-support">EchoAPI-Team/echoapi-for-vscode-support</a> |
+| TypeScript | 35 | ████████ | 36k | #1 <a href="https://github.com/neoclide/coc.nvim">neoclide/coc.nvim</a> |
+| Java | 14 | ███▎ | 1.4k | #4 <a href="https://github.com/devlive-community/metaforge">devlive-community/metaforge</a> |
+| Python | 10 | ██▎ | 154 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
+| JavaScript | 8 | █▉ | 644 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
+| No language detected | 8 | █▉ | 48 | #53 <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode-support">EchoAPI-Team/echoapi-for-vscode-support</a> |
+| Go | 4 | ▉ | 878 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |
 | Rust | 4 | ▉ | 76 | #47 <a href="https://github.com/devlive-community/bucketforge">devlive-community/bucketforge</a> |
-| PHP | 4 | ▉ | 12 | #66 <a href="https://github.com/Clean-PHP/CleanPHP">Clean-PHP/CleanPHP</a> |
-| Go | 3 | ▋ | 876 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |
 | C | 3 | ▋ | 16 | #61 <a href="https://github.com/zhuhai-and/LV9AndroidWatch">zhuhai-and/LV9AndroidWatch</a> |
+| PHP | 3 | ▋ | 11 | #66 <a href="https://github.com/Clean-PHP/CleanPHP">Clean-PHP/CleanPHP</a> |
 | C++ | 2 | ▌ | 467 | #10 <a href="https://github.com/NLPOptimize/flash-tokenizer">NLPOptimize/flash-tokenizer</a> |
 | Vim Script | 2 | ▌ | 344 | #17 <a href="https://github.com/neoclide/vim-jsx-improve">neoclide/vim-jsx-improve</a> |
 | Vue | 2 | ▌ | 303 | #30 <a href="https://github.com/devlive-community/view-shadcn-ui">devlive-community/view-shadcn-ui</a> |
@@ -748,7 +748,7 @@
 | Shell | 1 | ▎ | 10 | #57 <a href="https://github.com/mannheim-network/spacex-script">mannheim-network/spacex-script</a> |
 | HTML | 1 | ▎ | 5 | #67 <a href="https://github.com/devlive-community/DockMaster-Pro">devlive-community/DockMaster-Pro</a> |
 | Dockerfile | 1 | ▎ | 3 | #81 <a href="https://github.com/xfiretrace/stap-container">xfiretrace/stap-container</a> |
-| Solidity | 1 | ▎ | 2 | #92 <a href="https://github.com/WeDAOLabs/osairo-contracts-protocol">WeDAOLabs/osairo-contracts-protocol</a> |
+| Solidity | 1 | ▎ | 2 | #93 <a href="https://github.com/WeDAOLabs/osairo-contracts-protocol">WeDAOLabs/osairo-contracts-protocol</a> |
 
 </details>
 
@@ -758,7 +758,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 38 multi-repository owners are queued for expansion.
+- 32 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

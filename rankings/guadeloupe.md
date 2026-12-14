@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guadeloupe.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | <a href="./contributors/guadeloupe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 69</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guadeloupe.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | <a href="./contributors/guadeloupe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 70</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -451,276 +451,276 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/EdgarMireles13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdgarMireles13/mireles-docs"><b>EdgarMireles13/mireles-docs</b></a><br><sub>Generador de Documentos Juridicos para Amparo, Queja, Demanda Laboral y Escritos Libres. App web React + Vite con persi…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/Floraline.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Floraline/Saint-Valentin"><b>Floraline/Saint-Valentin</b></a><br><sub>Site Saint-Valentin avec page d&#39;accès sécurisée par mot de passe ( HTML, CSS, JavaScript)</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/FWICSS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FWICSS/caribscope"><b>FWICSS/caribscope</b></a><br><sub>Open-source Caribbean observatory · 170 years of NOAA hurricane data · USGS earthquakes · Climate trends &amp; AI prediction</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/FWICSS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FWICSS/FWICSS"><b>FWICSS/FWICSS</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Gaelle-charles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gaelle-charles/bazaart-plateforme"><b>Gaelle-charles/bazaart-plateforme</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/gillesmathurin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gillesmathurin/assogwada"><b>gillesmathurin/assogwada</b></a><br><sub>Association directory</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/gillesmathurin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gillesmathurin/assotemplate2"><b>gillesmathurin/assotemplate2</b></a><br><sub>template for association website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/gillesmathurin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gillesmathurin/citernplus"><b>gillesmathurin/citernplus</b></a><br><sub>simple website for a little entreprise</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/gillesmathurin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gillesmathurin/crajep971"><b>gillesmathurin/crajep971</b></a><br><sub>website of the Guadeloupean CRAJEP</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/gillesmathurin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gillesmathurin/EasyEDM"><b>gillesmathurin/EasyEDM</b></a><br><sub>an open-source RubyOnRails Alternative to Maarch</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/gillesmathurin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gillesmathurin/gmwebagency"><b>gillesmathurin/gmwebagency</b></a><br><sub>official professional website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/gillesmathurin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gillesmathurin/gwadaoccasions"><b>gillesmathurin/gwadaoccasions</b></a><br><sub>Generic Secondhand vehicles (Cars, Bikes, Jetski, Boats)</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/gillesmathurin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gillesmathurin/ocg"><b>gillesmathurin/ocg</b></a><br><sub>Website of the Guadeloupean Carnaval Office</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/gillesmathurin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gillesmathurin/proto-subscription"><b>gillesmathurin/proto-subscription</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/gillesmathurin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gillesmathurin/srias"><b>gillesmathurin/srias</b></a><br><sub>Rails version of the Guadeloupe Srias Website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/gillesmathurin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gillesmathurin/wordstreamify"><b>gillesmathurin/wordstreamify</b></a><br><sub>Rails wrapper plugin around the Wordstream API</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/GwadaLUG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GwadaLUG/download-manga-scan"><b>GwadaLUG/download-manga-scan</b></a><br><sub>Téléchargement de scan de manga</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/iamcryptoki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamcryptoki/lavaboom-pgp-manifest-go"><b>iamcryptoki/lavaboom-pgp-manifest-go</b></a><br><sub>Lavaboom - PGP Manifest written in Go</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/iamcryptoki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamcryptoki/lavaboom-postfix"><b>iamcryptoki/lavaboom-postfix</b></a><br><sub>Postfix configuration used by Lavaboom</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/iamcryptoki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamcryptoki/vagrant-go"><b>iamcryptoki/vagrant-go</b></a><br><sub>:package: Ready-to-use Vagrant environment for Go development.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/imsxndro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imsxndro/spotiartist"><b>imsxndro/spotiartist</b></a><br><sub>SpotiArtist — artist&#39;s all songs in one Spotify playlist (made with ChatGPT)</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/ipeos-and-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ipeos-and-co/docker-php7-dev"><b>ipeos-and-co/docker-php7-dev</b></a><br><sub>Dockerfile to provide a ready to use PHP7 environment using a local shared volume for the web server root directory.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Smarty</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/kvaillant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kvaillant/jquery-stepvalidation"><b>kvaillant/jquery-stepvalidation</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/leho971.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leho971/Portfolio"><b>leho971/Portfolio</b></a><br><sub>Étudiant en Master 2 Intelligence Artificielle et Optimisation, je me spécialise en imagerie et analyse de données. Pas…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/lsl3468a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lsl3468a/management-internship"><b>lsl3468a/management-internship</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/macojaune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macojaune/auto-songlink-extension"><b>macojaune/auto-songlink-extension</b></a><br><sub>Extension chrome pour remplacer rapidement les liens de partage Spotify ou Apple Music par un lien SongLink.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/macojaune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macojaune/kalot-municipales"><b>macojaune/kalot-municipales</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/macojaune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macojaune/marvinL"><b>macojaune/marvinL</b></a> <sub>archived</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/macojaune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macojaune/quilivreou"><b>macojaune/quilivreou</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/macojaune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macojaune/scolo-web"><b>macojaune/scolo-web</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/macojaune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macojaune/shoot-areas"><b>macojaune/shoot-areas</b></a><br><sub>Trouve le prochain lieu pour ton shooting photo / tournage vidéo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/macojaune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macojaune/stay-connect"><b>macojaune/stay-connect</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/macojaune.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macojaune/yellowganize"><b>macojaune/yellowganize</b></a> <sub>archived</sub><br><sub>schedule your instaPosts</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/MelissaAutodidact.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MelissaAutodidact/clone-vinted.fr"><b>MelissaAutodidact/clone-vinted.fr</b></a><br><sub>Exercice avancé HTML/CSS &#124; Parfaitement Web</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mperouma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mperouma/GoogleDrivePHPBackup"><b>mperouma/GoogleDrivePHPBackup</b></a><br><sub>A quite nasty first shot which does the trick. Feel free to improve it !</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/nadjeguehi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadjeguehi/-valuateur-digital"><b>nadjeguehi/-valuateur-digital</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/owatte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owatte/configs"><b>owatte/configs</b></a><br><sub>Josh Bohde&#39;s config files</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/owatte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owatte/dotirssi"><b>owatte/dotirssi</b></a><br><sub>irssi config</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/owatte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owatte/dotvim"><b>owatte/dotvim</b></a><br><sub>vim configuration</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Vim Script</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/owatte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owatte/onebutton_picam"><b>owatte/onebutton&#95;picam</b></a><br><sub>Python class to interact with a raspberry Pi with a picam and a pull button</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,37 +728,37 @@
 ## 🧩 By language
 
 <details>
-<summary><b>27 languages</b> — led by Python (16 repositories)</summary>
+<summary><b>27 languages</b> — led by Python (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 16 | ████████ | 80 | #6 <a href="https://github.com/GwadaLUG/pico-read-speaker">GwadaLUG/pico-read-speaker</a> |
-| JavaScript | 11 | █████▌ | 19 | #19 <a href="https://github.com/D0wzy/ViteMonPrenom">D0wzy/ViteMonPrenom</a> |
-| TypeScript | 11 | █████▌ | 16 | #36 <a href="https://github.com/macojaune/marvinldotcom">macojaune/marvinldotcom</a> |
-| Ruby | 11 | █████▌ | 12 | #27 <a href="https://github.com/gillesmathurin/location">gillesmathurin/location</a> |
-| PHP | 7 | ███▌ | 33 | #5 <a href="https://github.com/teddy-dubal/weez-zpl">teddy-dubal/weez-zpl</a> |
-| Shell | 6 | ███ | 20 | #10 <a href="https://github.com/ipeos-and-co/docker-spip">ipeos-and-co/docker-spip</a> |
-| No language detected | 5 | ██▌ | 1.5k | #1 <a href="https://github.com/iamcryptoki/snowden-archive">iamcryptoki/snowden-archive</a> |
-| OpenSCAD | 5 | ██▌ | 40 | #4 <a href="https://github.com/sarinkhan/openWheel">sarinkhan/openWheel</a> |
-| C# | 4 | ██ | 13 | #12 <a href="https://github.com/D0wzy/AudioDGPatch">D0wzy/AudioDGPatch</a> |
-| HTML | 4 | ██ | 6 | #23 <a href="https://github.com/ipeos-and-co/spip_comarquagev3">ipeos-and-co/spip&#95;comarquagev3</a> |
-| C++ | 2 | █ | 537 | #2 <a href="https://github.com/sboli/twmn">sboli/twmn</a> |
-| Dart | 2 | █ | 23 | #7 <a href="https://github.com/gbaccetta/flutter_navigation_tutorial">gbaccetta/flutter&#95;navigation&#95;tutorial</a> |
-| HCL | 2 | █ | 4 | #44 <a href="https://github.com/xgueret/openqa-setup">xgueret/openqa-setup</a> |
+| Python | 15 | ████████ | 79 | #6 <a href="https://github.com/GwadaLUG/pico-read-speaker">GwadaLUG/pico-read-speaker</a> |
+| JavaScript | 12 | ██████▍ | 20 | #19 <a href="https://github.com/D0wzy/ViteMonPrenom">D0wzy/ViteMonPrenom</a> |
+| TypeScript | 11 | █████▉ | 16 | #36 <a href="https://github.com/macojaune/marvinldotcom">macojaune/marvinldotcom</a> |
+| Ruby | 11 | █████▉ | 12 | #27 <a href="https://github.com/gillesmathurin/location">gillesmathurin/location</a> |
+| PHP | 7 | ███▊ | 33 | #5 <a href="https://github.com/teddy-dubal/weez-zpl">teddy-dubal/weez-zpl</a> |
+| Shell | 6 | ███▎ | 20 | #10 <a href="https://github.com/ipeos-and-co/docker-spip">ipeos-and-co/docker-spip</a> |
+| No language detected | 5 | ██▋ | 1.5k | #1 <a href="https://github.com/iamcryptoki/snowden-archive">iamcryptoki/snowden-archive</a> |
+| OpenSCAD | 5 | ██▋ | 40 | #4 <a href="https://github.com/sarinkhan/openWheel">sarinkhan/openWheel</a> |
+| C# | 4 | ██▏ | 13 | #12 <a href="https://github.com/D0wzy/AudioDGPatch">D0wzy/AudioDGPatch</a> |
+| HTML | 4 | ██▏ | 6 | #23 <a href="https://github.com/ipeos-and-co/spip_comarquagev3">ipeos-and-co/spip&#95;comarquagev3</a> |
+| C++ | 2 | █▏ | 537 | #2 <a href="https://github.com/sboli/twmn">sboli/twmn</a> |
+| Dart | 2 | █▏ | 23 | #7 <a href="https://github.com/gbaccetta/flutter_navigation_tutorial">gbaccetta/flutter&#95;navigation&#95;tutorial</a> |
+| HCL | 2 | █▏ | 4 | #44 <a href="https://github.com/xgueret/openqa-setup">xgueret/openqa-setup</a> |
 | Solidity | 1 | ▌ | 69 | #3 <a href="https://github.com/DanielAbalde/NFT-On-Chain-Metadata">DanielAbalde/NFT-On-Chain-Metadata</a> |
 | Arduino | 1 | ▌ | 4 | #16 <a href="https://github.com/sarinkhan/Milapli">sarinkhan/Milapli</a> |
 | AppleScript | 1 | ▌ | 2 | #39 <a href="https://github.com/nicolas-vedrine/Script-Libraries">nicolas-vedrine/Script-Libraries</a> |
 | Dockerfile | 1 | ▌ | 2 | #33 <a href="https://github.com/iamcryptoki/docker-git">iamcryptoki/docker-git</a> |
 | Objective-C | 1 | ▌ | 2 | #32 <a href="https://github.com/gillesmathurin/railsgitx">gillesmathurin/railsgitx</a> |
-| C | 1 | ▌ | 1 | #84 <a href="https://github.com/leho971/Portfolio">leho971/Portfolio</a> |
-| CSS | 1 | ▌ | 1 | #62 <a href="https://github.com/Floraline/Saint-Valentin">Floraline/Saint-Valentin</a> |
-| Emacs Lisp | 1 | ▌ | 1 | #97 <a href="https://github.com/owatte/configs">owatte/configs</a> |
-| Go | 1 | ▌ | 1 | #78 <a href="https://github.com/iamcryptoki/lavaboom-pgp-manifest-go">iamcryptoki/lavaboom-pgp-manifest-go</a> |
-| Java | 1 | ▌ | 1 | #93 <a href="https://github.com/macojaune/yellowganize">macojaune/yellowganize</a> |
+| C | 1 | ▌ | 1 | #85 <a href="https://github.com/leho971/Portfolio">leho971/Portfolio</a> |
+| CSS | 1 | ▌ | 1 | #63 <a href="https://github.com/Floraline/Saint-Valentin">Floraline/Saint-Valentin</a> |
+| Emacs Lisp | 1 | ▌ | 1 | #98 <a href="https://github.com/owatte/configs">owatte/configs</a> |
+| Go | 1 | ▌ | 1 | #79 <a href="https://github.com/iamcryptoki/lavaboom-pgp-manifest-go">iamcryptoki/lavaboom-pgp-manifest-go</a> |
+| Java | 1 | ▌ | 1 | #94 <a href="https://github.com/macojaune/yellowganize">macojaune/yellowganize</a> |
 | Nginx | 1 | ▌ | 1 | #61 <a href="https://github.com/djgxp/docker-nginx-imageresizer-small-light">djgxp/docker-nginx-imageresizer-small-l…</a> |
-| Smarty | 1 | ▌ | 1 | #82 <a href="https://github.com/ipeos-and-co/docker-php7-dev">ipeos-and-co/docker-php7-dev</a> |
+| Smarty | 1 | ▌ | 1 | #83 <a href="https://github.com/ipeos-and-co/docker-php7-dev">ipeos-and-co/docker-php7-dev</a> |
 | TeX | 1 | ▌ | 1 | #60 <a href="https://github.com/bpoujol/poly_de_cours_MP">bpoujol/poly&#95;de&#95;cours&#95;MP</a> |
-| Vim Script | 1 | ▌ | 1 | #99 <a href="https://github.com/owatte/dotvim">owatte/dotvim</a> |
+| Vim Script | 1 | ▌ | 1 | #100 <a href="https://github.com/owatte/dotvim">owatte/dotvim</a> |
 
 </details>
 
@@ -768,7 +768,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 112 multi-repository owners are queued for expansion.
+- 104 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

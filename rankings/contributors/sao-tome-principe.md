@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../sao-tome-principe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 70</sub></a> | <a href="../developers/sao-tome-principe.md">👥<br><sub>Developers</sub><br><sub>🟡 21</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 7</sub> |
+| <a href="../sao-tome-principe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 97</sub></a> | <a href="../developers/sao-tome-principe.md">👥<br><sub>Developers</sub><br><sub>🟢 21</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 7</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>7</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;81 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ST.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>7</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;81 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ST.json">JSON</a>
 
 </div>
 
@@ -93,11 +93,11 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Measured:** 21 of 21 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 33 of 33 in round 1.
+- **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

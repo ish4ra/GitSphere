@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 516</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 112</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -795,8 +795,8 @@
 | 161 | [Giorgi Megrelishvili](https://github.com/GiorgioMegrelli) <sub>&#64;GiorgioMegrelli</sub> | **22** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 162 | [Danila Nikolaev](https://github.com/dartungar) <sub>&#64;dartungar</sub> | **21** | 0 | <sub>Tbilisi</sub> |
 | 163 | [Giorgi Tskhondia](https://github.com/gigatskhondia) <sub>&#64;gigatskhondia</sub> | **21** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 164 | [Evgeniy Rasyuk](https://github.com/er77) <sub>&#64;er77</sub> | **20** | 36 | <sub>Tbilisi Georgia</sub> |
-| 165 | [Fonov Sergei](https://github.com/fonov) <sub>&#64;fonov</sub> | **20** | 0 | <sub>Tbilisi</sub> |
+| 164 | [Fonov Sergei](https://github.com/fonov) <sub>&#64;fonov</sub> | **20** | 0 | <sub>Tbilisi</sub> |
+| 165 | [Evgeniy Rasyuk](https://github.com/er77) <sub>&#64;er77</sub> | **19** | 36 | <sub>Tbilisi Georgia</sub> |
 | 166 | [Dmitry Teslya](https://github.com/dteslya) <sub>&#64;dteslya</sub> | **19** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 167 | [Nicolas](https://github.com/nccapo) <sub>&#64;nccapo</sub> | **19** | 0 | <sub>Tbilisi, Georgia</sub> |
 | 168 | [Rezo](https://github.com/RtlZeroMemory) <sub>&#64;RtlZeroMemory</sub> | **19** | 0 | <sub>Tbilisi, Georgia</sub> |
@@ -1179,7 +1179,7 @@
 | Грузия | 19 | ▋ | #176 <a href="https://github.com/ImedaSheriphadze">&#64;ImedaSheriphadze</a> |
 | Abkhazia | 12 | ▍ | #129 <a href="https://github.com/rakivo">&#64;rakivo</a> |
 | საქართველო | 11 | ▍ | #211 <a href="https://github.com/gzirakashvili">&#64;gzirakashvili</a> |
-| Tbilisi Georgia | 6 | ▏ | #164 <a href="https://github.com/er77">&#64;er77</a> |
+| Tbilisi Georgia | 6 | ▏ | #165 <a href="https://github.com/er77">&#64;er77</a> |
 | Georgia Tbilisi | 6 | ▏ | #231 <a href="https://github.com/liovani">&#64;liovani</a> |
 | Rustavi | 3 | ▏ | #44 <a href="https://github.com/nikanoza">&#64;nikanoza</a> |
 | თბილისი | 3 | ▏ | #65 <a href="https://github.com/ddatunashvili">&#64;ddatunashvili</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 97</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 101</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,15 +277,15 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/ezzabuzaid"><img src="https://avatars.githubusercontent.com/u/29958503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezzabuzaid"><b>ezzabuzaid</b></a><br><sub>&#64;ezzabuzaid</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">82</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/khaledAlzeer"><img src="https://avatars.githubusercontent.com/u/174632543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledAlzeer"><b>Khaled Alzeer</b></a><br><sub>&#64;khaledAlzeer</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">79</td>
+<td align="right"><b>107</b></td>
+<td align="right">80</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
@@ -982,7 +982,7 @@
 | 340 | [Mohammad Omari](https://github.com/KasperOmari) <sub>&#64;KasperOmari</sub> | **25** | 11 | <sub>Jordan</sub> |
 | 341 | [Rabee Alhattawi](https://github.com/rabee2050) <sub>&#64;rabee2050</sub> | **25** | 11 | <sub>Jordan</sub> |
 | 342 | [Aseel Yassin](https://github.com/Aseel27Yassin) <sub>&#64;Aseel27Yassin</sub> | **25** | 2 | <sub>Amman,Jordan</sub> |
-| 343 | [Ma&#39;moun othman](https://github.com/mamounothman) <sub>&#64;mamounothman</sub> | **24** | 223 | <sub>Amman, Jordan</sub> |
+| 343 | [Ma&#39;moun othman](https://github.com/mamounothman) <sub>&#64;mamounothman</sub> | **24** | 224 | <sub>Amman, Jordan</sub> |
 | 344 | [Ashrf Obeidat](https://github.com/ashrf288) <sub>&#64;ashrf288</sub> | **24** | 75 | <sub>jordan</sub> |
 | 345 | [Ammar Al-Haroun](https://github.com/loplop05) <sub>&#64;loplop05</sub> | **24** | 61 | <sub>Jordan</sub> |
 | 346 | [Niveen AL Smadi](https://github.com/NiveenAlSmadi) <sub>&#64;NiveenAlSmadi</sub> | **24** | 61 | <sub>Jordan</sub> |

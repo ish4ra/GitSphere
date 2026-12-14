@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Naville"><img src="https://avatars.githubusercontent.com/u/5205699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naville"><b>Zhang</b></a><br><sub>&#64;Naville</sub></td>
-<td align="right"><b>1,317</b></td>
+<td align="right"><b>1,316</b></td>
 <td align="right">23</td>
 <td><sub>lib/Analysis</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/P20-ORG"><img src="https://avatars.githubusercontent.com/u/136674277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/P20-ORG"><b>P20</b></a><br><sub>&#64;P20-ORG</sub></td>
-<td align="right"><b>713</b></td>
+<td align="right"><b>712</b></td>
 <td align="right">1</td>
 <td><sub>Marshall Islands</sub></td>
 </tr>

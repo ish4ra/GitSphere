@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟡 361</sub></a> | <a href="./contributors/gabon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟡 361</sub></a> | <a href="./contributors/gabon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 109</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,185 +542,185 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/Mficius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mficius/django-real-estate"><b>Mficius/django-real-estate</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/abdoulayedong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoulayedong/Xam_IMC_Calculator"><b>abdoulayedong/Xam&#95;IMC&#95;Calculator</b></a><br><sub>Simple IMC calculator build with Xamarin Forms</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/abdoulayedong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoulayedong/XamMagicNumber"><b>abdoulayedong/XamMagicNumber</b></a><br><sub>Magic number game build with XAMARIN FORMS</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/AFRIJET.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AFRIJET/ENQUETE-AFRIJET"><b>AFRIJET/ENQUETE-AFRIJET</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/bonachylauriel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bonachylauriel/social-toolkit-v10"><b>bonachylauriel/social-toolkit-v10</b></a><br><sub>social toolkit for Ethical hacking v10</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/dnkuna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dnkuna/NKUNA-PC-SCRIPT"><b>dnkuna/NKUNA-PC-SCRIPT</b></a><br><sub>Script python utilisant la librairie Turtle, qui dessine un polygone en fonction du type de polygone, de la longueur</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
+<td><img src="https://github.com/EvansNzati007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EvansNzati007/GestionPharmacie"><b>EvansNzati007/GestionPharmacie</b></a><br><sub>une projet java poo sur la gestion d&#39;une pharmacie(Achats, et Approvisionnement)</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/Ibabo1414.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ibabo1414/Portfolio-finale"><b>Ibabo1414/Portfolio-finale</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Lichtensteiner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lichtensteiner/Edu-Nify"><b>Lichtensteiner/Edu-Nify</b></a><br><sub>Gestion presence</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/mendoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mendoc/pwa-projet-modele"><b>mendoc/pwa-projet-modele</b></a><br><sub>Un projet modèle pour créer une PWA.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
+<td><img src="https://github.com/nguie2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nguie2/real-time-vision-api"><b>nguie2/real-time-vision-api</b></a><br><sub>Production-ready object detection/segmentation system, FastAPI backend with model versioning (MLflow), Includes drift d…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/OkeBenoitHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OkeBenoitHub/Coroutine-Scope-Jetpack-Compose"><b>OkeBenoitHub/Coroutine-Scope-Jetpack-Compose</b></a><br><sub>Coroutine-Scope-Jetpack-Compose</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Steeven1995.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Steeven1995/cv-tech-ecole241"><b>Steeven1995/cv-tech-ecole241</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/wax-gabon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wax-gabon/waxModem"><b>wax-gabon/waxModem</b></a><br><sub>sms2web2mail en client/serveur sous Node.js, MongoDB, Socket.io ... smtp, pop3, telnet et modem !!</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/abdoulayedong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoulayedong/MAUI_ECommerce"><b>abdoulayedong/MAUI&#95;ECommerce</b></a><br><sub>Projet d&#39;application ECommerce avec .NET MAUI</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/abdoulayedong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoulayedong/MAUI.MoovMoney"><b>abdoulayedong/MAUI.MoovMoney</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/abdoulayedong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoulayedong/NinaShopApp"><b>abdoulayedong/NinaShopApp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/alasco-27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alasco-27/Gestion-stock"><b>alasco-27/Gestion-stock</b></a><br><sub>Workflow n8n intégrant LangChain, OpenAI (Whisper/TTS), DeepSeek, Google Sheets et Telegram pour gérer produits, alerte…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/alfran-wei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alfran-wei/african-weather-forecast"><b>alfran-wei/african-weather-forecast</b></a><br><sub>African city weather forecast app using the 7Timer! API, CSV location loading, timezone management, and geolocation sup…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Alkah01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alkah01/alkah-amazon-data-scraper"><b>Alkah01/alkah-amazon-data-scraper</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ANDJsmithyboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ANDJsmithyboy/react_tsx_gabomagpt"><b>ANDJsmithyboy/react&#95;tsx&#95;gabomagpt</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/angewavyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angewavyy/ad-user-provisioning"><b>angewavyy/ad-user-provisioning</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
+<td><img src="https://github.com/angewavyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angewavyy/jennkinsM2cergy"><b>angewavyy/jennkinsM2cergy</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/Arthur241g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arthur241g/dropbox_aws_react"><b>Arthur241g/dropbox&#95;aws&#95;react</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/audreymengue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreymengue/audreymengue"><b>audreymengue/audreymengue</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/audreymengue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreymengue/jsminiprojects"><b>audreymengue/jsminiprojects</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/audreymengue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreymengue/tipCalculator"><b>audreymengue/tipCalculator</b></a></td>
+<td align="right">99</td>
+<td><img src="https://github.com/Arthur241g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arthur241g/my_basecamp"><b>Arthur241g/my&#95;basecamp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/bangaromaric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangaromaric/buildwithai"><b>bangaromaric/buildwithai</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/bangaromaric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangaromaric/config-spring"><b>bangaromaric/config-spring</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/bangaromaric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangaromaric/opencv-talk"><b>bangaromaric/opencv-talk</b></a><br><sub>AI Vision est une application web innovante de détection et classification d&#39;objets, développée au Gabon.</sub></td>
+<td><img src="https://github.com/Arthur241g.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arthur241g/my_users_APP"><b>Arthur241g/my&#95;users&#95;APP</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>Java</td>
+<td>Ruby</td>
 </tr>
 </tbody>
 </table>
@@ -728,26 +728,27 @@
 ## 🧩 By language
 
 <details>
-<summary><b>16 languages</b> — led by JavaScript (20 repositories)</summary>
+<summary><b>17 languages</b> — led by JavaScript (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 20 | ████████ | 53 | #2 <a href="https://github.com/Steeven1995/my_quick_stater_nodejs">Steeven1995/my&#95;quick&#95;stater&#95;nodejs</a> |
-| HTML | 19 | ███████▋ | 34 | #23 <a href="https://github.com/bibangjoseph/formulaire-reactif">bibangjoseph/formulaire-reactif</a> |
-| Python | 10 | ████ | 23 | #9 <a href="https://github.com/Ggboykxz/APEX">Ggboykxz/APEX</a> |
+| HTML | 17 | ██████▊ | 32 | #23 <a href="https://github.com/bibangjoseph/formulaire-reactif">bibangjoseph/formulaire-reactif</a> |
+| Python | 11 | ████▍ | 24 | #9 <a href="https://github.com/Ggboykxz/APEX">Ggboykxz/APEX</a> |
+| TypeScript | 9 | ███▋ | 25 | #8 <a href="https://github.com/bibangjoseph/ng-input-validation">bibangjoseph/ng-input-validation</a> |
 | C# | 9 | ███▋ | 16 | #18 <a href="https://github.com/abdoulayedong/WeatherXam">abdoulayedong/WeatherXam</a> |
 | No language detected | 8 | ███▎ | 73 | #1 <a href="https://github.com/Mantas-2155X/illusion-wine-guide">Mantas-2155X/illusion-wine-guide</a> |
-| TypeScript | 8 | ███▎ | 24 | #8 <a href="https://github.com/bibangjoseph/ng-input-validation">bibangjoseph/ng-input-validation</a> |
 | PHP | 7 | ██▊ | 22 | #5 <a href="https://github.com/maestrodimateo/simple-rabbitmq">maestrodimateo/simple-rabbitmq</a> |
 | Kotlin | 5 | ██ | 13 | #12 <a href="https://github.com/Wazestudio/void-linux">Wazestudio/void-linux</a> |
-| Java | 4 | █▋ | 12 | #7 <a href="https://github.com/bangaromaric/spring-ai">bangaromaric/spring-ai</a> |
+| Java | 3 | █▎ | 11 | #7 <a href="https://github.com/bangaromaric/spring-ai">bangaromaric/spring-ai</a> |
 | Dart | 3 | █▎ | 10 | #14 <a href="https://github.com/bibangjoseph/flutter-social-design">bibangjoseph/flutter-social-design</a> |
 | CSS | 2 | ▊ | 4 | #50 <a href="https://github.com/MbiamouRichy/richy00.github.io">MbiamouRichy/richy00.github.io</a> |
 | Blade | 1 | ▍ | 2 | #49 <a href="https://github.com/maestrodimateo/scramble-search">maestrodimateo/scramble-search</a> |
 | Jupyter Notebook | 1 | ▍ | 2 | #33 <a href="https://github.com/KevineNM/Syst-me_Scoring_Credit">KevineNM/Syst-me&#95;Scoring&#95;Credit</a> |
 | Shell | 1 | ▍ | 2 | #32 <a href="https://github.com/Djomab/alx-system_engineering-devops">Djomab/alx-system&#95;engineering-devops</a> |
-| PowerShell | 1 | ▍ | 1 | #93 <a href="https://github.com/angewavyy/ad-user-provisioning">angewavyy/ad-user-provisioning</a> |
-| SCSS | 1 | ▍ | 1 | #84 <a href="https://github.com/Steeven1995/cv-tech-ecole241">Steeven1995/cv-tech-ecole241</a> |
+| PowerShell | 1 | ▍ | 1 | #96 <a href="https://github.com/angewavyy/ad-user-provisioning">angewavyy/ad-user-provisioning</a> |
+| Ruby | 1 | ▍ | 1 | #100 <a href="https://github.com/Arthur241g/my_users_APP">Arthur241g/my&#95;users&#95;APP</a> |
+| SCSS | 1 | ▍ | 1 | #87 <a href="https://github.com/Steeven1995/cv-tech-ecole241">Steeven1995/cv-tech-ecole241</a> |
 
 </details>
 
@@ -757,7 +758,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 105 multi-repository owners are queued for expansion.
+- 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 32 of 45 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

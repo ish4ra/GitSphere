@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 148</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 154</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,38 +605,38 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/PierreAlainKouakou"><img src="https://avatars.githubusercontent.com/u/20597325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PierreAlainKouakou"><b>Pierre Alain Kouakou</b></a><br><sub>&#64;PierreAlainKouakou</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">75</td>
-<td><sub>Abidjan/Côte d&#39;Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/Nanoky"><img src="https://avatars.githubusercontent.com/u/20355604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nanoky"><b>Nanok</b></a><br><sub>&#64;Nanoky</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">40</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/owagoke"><img src="https://avatars.githubusercontent.com/u/89300034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/owagoke"><b>owagoke</b></a><br><sub>&#64;owagoke</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">9</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/toure5013"><img src="https://avatars.githubusercontent.com/u/44227093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toure5013"><b>TOURE SOULEYMANE</b></a><br><sub>&#64;toure5013</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">522</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/chegmarco1989"><img src="https://avatars.githubusercontent.com/u/51763985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chegmarco1989"><b>MARC-AURELE CHEGNIMONHAN</b></a><br><sub>&#64;chegmarco1989</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">381</td>
 <td><sub>Abidjan - Côte d&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/PierreAlainKouakou"><img src="https://avatars.githubusercontent.com/u/20597325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PierreAlainKouakou"><b>Pierre Alain Kouakou</b></a><br><sub>&#64;PierreAlainKouakou</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">75</td>
+<td><sub>Abidjan/Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>

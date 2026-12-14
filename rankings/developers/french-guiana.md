@@ -52,17 +52,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/S3F1RO"><img src="https://avatars.githubusercontent.com/u/120464982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/S3F1RO"><b>su1y&#95;</b></a><br><sub>&#64;S3F1RO</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">10</td>
-<td><sub>French Guiana</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/Dahwar"><img src="https://avatars.githubusercontent.com/u/2819944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dahwar"><b>Florent L</b></a><br><sub>&#64;Dahwar</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">20</td>
 <td><sub>Kourou, Guyane Française</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><a href="https://github.com/S3F1RO"><img src="https://avatars.githubusercontent.com/u/120464982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/S3F1RO"><b>su1y&#95;</b></a><br><sub>&#64;S3F1RO</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">10</td>
+<td><sub>French Guiana</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>

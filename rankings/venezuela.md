@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 79</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 84</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -395,332 +395,332 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/uamo11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uamo11/OpenManager"><b>uamo11/OpenManager</b></a><br><sub>Dual-panel Android file manager &amp; reverse engineering suite (MT Manager alternative). DEX/Smali &amp; HEX editor, Apktool,…</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">12</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/gforcada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gforcada/haproxy_log_analysis"><b>gforcada/haproxy&#95;log&#95;analysis</b></a><br><sub>HAProxy log analyzer</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">35</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/newmanls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newmanls/lightnovel.sh"><b>newmanls/lightnovel.sh</b></a><br><sub>A terminal-based lightnovel reader written in Bash.</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">6</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/andresjosehr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresjosehr/andresjosehr-portfolio"><b>andresjosehr/andresjosehr-portfolio</b></a><br><sub>I have developed this theme as a personal proyect. I have taked the inspiration (and basically all the design) from the…</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">63</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/alexcocopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexcocopro/solana-sniper-bot"><b>alexcocopro/solana-sniper-bot</b></a><br><sub>solana sniper bot for meme coins</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/GeorgeNava.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GeorgeNava/phpwebsocket"><b>GeorgeNava/phpwebsocket</b></a><br><sub>PHP and WebSockets</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">43</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/headshot2017.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/headshot2017/3dpinball-nds"><b>headshot2017/3dpinball-nds</b></a><br><sub>Port of Space Cadet Pinball decompilation to Nintendo DS</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/druxorey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/druxorey/startpage"><b>druxorey/startpage</b></a><br><sub>A minimalist startpage designed for quick access to your favorite websites.</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">23</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/luisCartoGeo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisCartoGeo/GeoAI_Plugin"><b>luisCartoGeo/GeoAI&#95;Plugin</b></a><br><sub>Plugin para ejecutar el modelo de META Segment Anything en QGIS</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/danestves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danestves/laravel-polar"><b>danestves/laravel-polar</b></a><br><sub>A package to easily integrate your Laravel application with Polar.sh.</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">12</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/gantoreno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gantoreno/macfetch"><b>gantoreno/macfetch</b></a><br><sub>🍎 A macOS Neofetch alternative written in Rust</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">5</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/gabrielelpidio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabrielelpidio/next-infinite-scroll-server-actions"><b>gabrielelpidio/next-infinite-scroll-server-actions</b></a><br><sub>An infinite scroll example with Next.js, server actions and RSC (React Server Components)</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/nvim-light"><b>VonHeikemen/nvim-light</b></a><br><sub>Lightweight configuration for Neovim focused on providing &quot;basic features&quot; in about 200 lines of code.</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">6</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/martinberlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinberlin/Remora"><b>martinberlin/Remora</b></a><br><sub>Remora udpx listens to UDP short commands to trigger LED Animations. Receives ; commands from ORCΛ</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/theizerg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theizerg/laradmin"><b>theizerg/laradmin</b></a></td>
 <td align="right"><b>74</b></td>
 <td align="right">33</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/zhanglichao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhanglichao/end2end_rgbt_tracking"><b>zhanglichao/end2end&#95;rgbt&#95;tracking</b></a><br><sub>Multi-modal fusion for end-to-end RGB-T tracking (Winner of VOT-RGBT2019)</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/mois3x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mois3x/sweet-alert-rails-confirm"><b>mois3x/sweet-alert-rails-confirm</b></a><br><sub>A Rails confirm replacement with SweetAlert</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">48</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/jaimeirazabal1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaimeirazabal1/microservicios-base-nestjs"><b>jaimeirazabal1/microservicios-base-nestjs</b></a><br><sub>microservicios base nestjs</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">53</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/AlexR1712.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexR1712/messenger-to-telegram"><b>AlexR1712/messenger-to-telegram</b></a> <sub>archived</sub><br><sub>Connect your Facebook Messenger Account to your Telegram Messenger and Erase the Messenger App</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/faugustdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faugustdev/git-context-controller"><b>faugustdev/git-context-controller</b></a><br><sub>Structured context management framework for LLM agents. Implements Git-like operations (COMMIT, BRANCH, MERGE) to manag…</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/jaimeirazabal1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaimeirazabal1/event-sourcing-app"><b>jaimeirazabal1/event-sourcing-app</b></a><br><sub>🚀 CQRS + Event Sourcing: La Arquitectura que Usan Netflix, Uber y Airbnb (y Ahora Tú)</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">75</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/YV3399.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YV3399/737-800YV"><b>YV3399/737-800YV</b></a><br><sub>Boeing 737-800YV for Flightgear</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">27</td>
 <td>Nasal</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/danestves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danestves/strapi-plugin-preview-content"><b>danestves/strapi-plugin-preview-content</b></a> <sub>archived</sub><br><sub>A plugin for Strapi Headless CMS that provides content preview to integrate with any frontend</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">26</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/JesusJimenezG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JesusJimenezG/platzidl"><b>JesusJimenezG/platzidl</b></a><br><sub>Descarga automatizada de Platzi</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">34</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/ponceelrelajado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ponceelrelajado/paises_estados_del_mundo"><b>ponceelrelajado/paises&#95;estados&#95;del&#95;mundo</b></a><br><sub>Base de datos de los países y estados del mundo relacionados y en español</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">61</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/ebirbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebirbe/tlwn722n-linux-install"><b>ebirbe/tlwn722n-linux-install</b></a><br><sub>An automatic installer for Wireless USB device &quot;TP-LINK TL-WN722N&quot; or any other that uses the Atheros &quot;htc&#95;9271&quot; firmwa…</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">29</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/zhanglichao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhanglichao/generatedTIR_tracking"><b>zhanglichao/generatedTIR&#95;tracking</b></a><br><sub>Synthetic data generation for end-to-end TIR tracking (TIP2018)</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">12</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/newmanls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newmanls/dotfiles"><b>newmanls/dotfiles</b></a><br><sub>My personal dotfiles for linux</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/slurpcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slurpcode/slurp"><b>slurpcode/slurp</b></a><br><sub>🤓 😎</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">74</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/jaimeirazabal1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaimeirazabal1/rag-architectures"><b>jaimeirazabal1/rag-architectures</b></a><br><sub>Sistema RAG con 6 arquitecturas implementadas como microservicios independientes en FastAPI + Docker: Naïve RAG, Advanc…</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/datasalt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/datasalt/pangool"><b>datasalt/pangool</b></a><br><sub>Tuple MapReduce for Hadoop: Hadoop API made easy</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">11</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/accessmodifier364.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/accessmodifier364/Dumper"><b>accessmodifier364/Dumper</b></a><br><sub>Dump loaded JVM classes</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/EDGE-tronics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EDGE-tronics/Chess-Robot"><b>EDGE-tronics/Chess-Robot</b></a><br><sub>Chess playing robot based on LSS 4DoF Robotic Arm &amp; Raspberry Pi</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">17</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/mendez-luisjose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mendez-luisjose/License-Plate-Detection-with-YoloV8-and-EasyOCR"><b>mendez-luisjose/License-Plate-Detection-with-YoloV8-and-EasyOCR</b></a><br><sub>License Plate Detection and Text Extraction with YoloV8 and EasyOCR</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/devAwesome"><b>lusaxweb/devAwesome</b></a><br><sub>🐣 Upload your own sites as portfolio or projects of your github</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">23</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/night-owl-sublime-scheme"><b>VonHeikemen/night-owl-sublime-scheme</b></a><br><sub>A Sublime Text color scheme based on Sarah Drasner&#39;s Night Owl VSCode theme</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Shrpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shrpp/ovlt"><b>Shrpp/ovlt</b></a><br><sub>Lightweight OIDC Authorization Server in Rust. Authorization Code + PKCE, RS256, multi-tenant RLS, AES-256-GCM zero-kno…</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">3</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/datasalt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/datasalt/splout-db"><b>datasalt/splout-db</b></a><br><sub>A web-latency SQL spout for Hadoop.</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">13</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Ngz91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ngz91/Eunomia"><b>Ngz91/Eunomia</b></a><br><sub>Analyze your code locally using a GPT LLM.</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/danestves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danestves/danestves.com-cloudflare-pages"><b>danestves/danestves.com-cloudflare-pages</b></a> <sub>archived</sub><br><sub>Personal website 😊</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/TheArcadeStriker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheArcadeStriker/flycast-wiki"><b>TheArcadeStriker/flycast-wiki</b></a><br><sub>Blank repo made to create an comprehensive guide/wiki for using Flycast</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/YV3399.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YV3399/E-jet-family-YV"><b>YV3399/E-jet-family-YV</b></a><br><sub>New Embraer Family For Flightgear Flight Simulator</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">15</td>
 <td>Nasal</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/jsantanders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsantanders/modular-monolith-nestjs"><b>jsantanders/modular-monolith-nestjs</b></a><br><sub>A Modular Monolith application with Domain-Driven Design approach. Using NestJS as a backend framework.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">6</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/NTBBloodbath.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NTBBloodbath/color-converter.nvim"><b>NTBBloodbath/color-converter.nvim</b></a><br><sub>Easily convert your CSS colors without leaving your favorite editor.</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">5</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/luisCartoGeo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisCartoGeo/QGIS_Dashboard"><b>luisCartoGeo/QGIS&#95;Dashboard</b></a><br><sub>Repositorio del código del plugin para la construcción de Dashboards en QGIS</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/argenisosorio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/argenisosorio/GuiasLenguajes"><b>argenisosorio/GuiasLenguajes</b></a><br><sub>Guías y Códigos de C, C++, HTML, PHP, Python, Ruby, Django, JavaScript, Jquery, MySQL, PostgreSQL, Nginx, Apache, Larav…</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">15</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/newmanls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newmanls/mintab"><b>newmanls/mintab</b></a><br><sub>A minimal, elegant, easy to configure startpage</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">41</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/JellyBitz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JellyBitz/vSRO-ServerAddon"><b>JellyBitz/vSRO-ServerAddon</b></a> <sub>archived</sub><br><sub>Customize Silkroad Online server files (v1.188) through DLL injection.</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">36</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -737,23 +737,23 @@
 | Lua | 9 | █████▏ | 5.5k | #2 <a href="https://github.com/VonHeikemen/lsp-zero.nvim">VonHeikemen/lsp-zero.nvim</a> |
 | TypeScript | 9 | █████▏ | 1.6k | #6 <a href="https://github.com/marsidev/react-turnstile">marsidev/react-turnstile</a> |
 | JavaScript | 8 | ████▋ | 1.0k | #19 <a href="https://github.com/hgouveia/node-downloader-helper">hgouveia/node-downloader-helper</a> |
-| C++ | 8 | ████▋ | 866 | #25 <a href="https://github.com/NodeppOfficial/nodepp">NodeppOfficial/nodepp</a> |
 | PHP | 7 | ████ | 1.5k | #9 <a href="https://github.com/Th3-822/rapidleech">Th3-822/rapidleech</a> |
+| C++ | 7 | ████ | 821 | #25 <a href="https://github.com/NodeppOfficial/nodepp">NodeppOfficial/nodepp</a> |
 | C | 5 | ██▉ | 1.5k | #7 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
 | Java | 5 | ██▉ | 480 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
 | Vue | 4 | ██▎ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
 | CSS | 4 | ██▎ | 874 | #12 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
 | Shell | 4 | ██▎ | 499 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
-| Rust | 2 | █▏ | 133 | #63 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
-| Nasal | 2 | █▏ | 111 | #74 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
-| Kotlin | 1 | ▋ | 656 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
+| Kotlin | 2 | █▏ | 748 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
+| Rust | 2 | █▏ | 133 | #64 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
+| Nasal | 2 | █▏ | 111 | #75 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
 | Swift | 1 | ▋ | 305 | #15 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
 | Nix | 1 | ▋ | 140 | #36 <a href="https://github.com/andersonjoseph/jailed-agents">andersonjoseph/jailed-agents</a> |
 | Pascal | 1 | ▋ | 119 | #44 <a href="https://github.com/Nenirey/AWGG">Nenirey/AWGG</a> |
 | Go | 1 | ▋ | 115 | #46 <a href="https://github.com/phanorcoll/muxie">phanorcoll/muxie</a> |
-| Ruby | 1 | ▋ | 73 | #69 <a href="https://github.com/mois3x/sweet-alert-rails-confirm">mois3x/sweet-alert-rails-confirm</a> |
-| MATLAB | 1 | ▋ | 58 | #79 <a href="https://github.com/zhanglichao/generatedTIR_tracking">zhanglichao/generatedTIR&#95;tracking</a> |
-| HTML | 1 | ▋ | 48 | #95 <a href="https://github.com/jsantanders/modular-monolith-nestjs">jsantanders/modular-monolith-nestjs</a> |
+| Ruby | 1 | ▋ | 73 | #70 <a href="https://github.com/mois3x/sweet-alert-rails-confirm">mois3x/sweet-alert-rails-confirm</a> |
+| MATLAB | 1 | ▋ | 58 | #80 <a href="https://github.com/zhanglichao/generatedTIR_tracking">zhanglichao/generatedTIR&#95;tracking</a> |
+| HTML | 1 | ▋ | 48 | #96 <a href="https://github.com/jsantanders/modular-monolith-nestjs">jsantanders/modular-monolith-nestjs</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 45 stars; 150 attributed candidates are tracked.
-- 104 multi-repository owners are queued for expansion.
+- 101 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

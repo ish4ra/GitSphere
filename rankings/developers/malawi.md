@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 145</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 150</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/lapfoxtrax"><img src="https://avatars.githubusercontent.com/u/203366154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lapfoxtrax"><b>⦻ 𝐉𝐔𝐃𝐀𝐒 𝐕𝐀𝐋 ⦻</b></a><br><sub>&#64;lapfoxtrax</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">2</td>
 <td><sub>Sinyala • #1 Evan lover&lt;33</sub></td>
 </tr>
@@ -521,24 +521,24 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/Sam-Banankhu"><img src="https://avatars.githubusercontent.com/u/88266772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sam-Banankhu"><b>Sam Banankhu</b></a><br><sub>&#64;Sam-Banankhu</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">68</td>
+<td><sub>Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/preciousNliwasa"><img src="https://avatars.githubusercontent.com/u/56281167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/preciousNliwasa"><b>Precious Nliwasa</b></a><br><sub>&#64;preciousNliwasa</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">40</td>
 <td><sub>Zomba, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/kachaje"><img src="https://avatars.githubusercontent.com/u/215639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kachaje"><b>Chimwemwe Kachaje</b></a><br><sub>&#64;kachaje</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">35</td>
 <td><sub>Lilongwe, Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/Sam-Banankhu"><img src="https://avatars.githubusercontent.com/u/88266772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sam-Banankhu"><b>Sam Banankhu</b></a><br><sub>&#64;Sam-Banankhu</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">68</td>
-<td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>

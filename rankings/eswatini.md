@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/eswatini.md">👥<br><sub>Developers</sub><br><sub>🟡 367</sub></a> | <a href="./contributors/eswatini.md">🔥<br><sub>Contributors</sub><br><sub>🟡 99</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/eswatini.md">👥<br><sub>Developers</sub><br><sub>🟡 368</sub></a> | <a href="./contributors/eswatini.md">🔥<br><sub>Contributors</sub><br><sub>🟡 102</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -591,133 +591,133 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/AI-Eswatini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AI-Eswatini/ora"><b>AI-Eswatini/ora</b></a><br><sub>A SME credit underwriter agent</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/allGhostAnon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allGhostAnon/sdhosted"><b>allGhostAnon/sdhosted</b></a><br><sub>File sharing website using bootstrap,php, mysql and javascript</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/allGhostAnon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allGhostAnon/spyder"><b>allGhostAnon/spyder</b></a><br><sub>Android hacking app</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Bheki-Freeman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bheki-Freeman/ATM-System"><b>Bheki-Freeman/ATM-System</b></a><br><sub>A Simple Python Console Atm Program for newbies and scholars</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/crypto-jobs-fyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crypto-jobs-fyi/web"><b>crypto-jobs-fyi/web</b></a><br><sub>The idea is to collect existing jobs directly from Web3 companies and aggregate them for better visibility</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Dwaynemaster007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dwaynemaster007/BioSync-PWA"><b>Dwaynemaster007/BioSync-PWA</b></a><br><sub>BioSync: A complete, full-stack Progressive Web Application (PWA) ✨. Designed for advanced fitness tracking 🏋️ and bio…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
+<td><img src="https://github.com/leon-sihlongonyane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leon-sihlongonyane/Downloading-Amazon-stock-data-from-yahoo-from-2000-to-present-and-test-normality-and-volatility"><b>leon-sihlongonyane/Downloading-Amazon-stock-data-from-yahoo-from-2000-to-present-and-test-normality-and-volatility</b></a><br><sub>We plot stock prices and log returns, histogram of returns and the normal distribution with the same mean and variance…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/Lunga22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lunga22/Free-Code-Camp-telephone-number-validator"><b>Lunga22/Free-Code-Camp-telephone-number-validator</b></a><br><sub>The Telephone Number Validator is a key project required to earn the freeCodeCamp JavaScript Algorithms and Data Struct…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/rapthar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rapthar/aceplace"><b>rapthar/aceplace</b></a><br><sub>Created with StackBlitz ⚡️</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/rapthar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rapthar/gaswiser.ai"><b>rapthar/gaswiser.ai</b></a><br><sub>The first AI-powered fuel intelligence platform for USA &amp; Canada that doesn’t just find cheap gas — it thinks ahead, le…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/rapthar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rapthar/LW-Agency"><b>rapthar/LW-Agency</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/2025635.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2025635/ShoppingBillingSystem-Cpp"><b>2025635/ShoppingBillingSystem-Cpp</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
+<td><img src="https://github.com/AI-Eswatini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AI-Eswatini/indaba-x-machine-learning-practicals"><b>AI-Eswatini/indaba-x-machine-learning-practicals</b></a><br><sub>Indaba X Machine Learning Practicals</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/AI-Eswatini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AI-Eswatini/indaba-x-presentations"><b>AI-Eswatini/indaba-x-presentations</b></a><br><sub>A collection of Indaba X presentations in eSwatini</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
+<td><img src="https://github.com/AI-Eswatini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AI-Eswatini/Python-Basics-2"><b>AI-Eswatini/Python-Basics-2</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/Annis-Monadjem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Annis-Monadjem/Laravel-Demo"><b>Annis-Monadjem/Laravel-Demo</b></a><br><sub>Create a simple app with minimal CSS and mostly to demonstrate your ability to setup Laravel on your machine and to cod…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ardiamamba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardiamamba/CarComputerBox-"><b>ardiamamba/CarComputerBox-</b></a><br><sub>This project gives understanding on. How car computer box control the function of the car</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/bayankhosi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bayankhosi/FarmProgram"><b>bayankhosi/FarmProgram</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/benele-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benele-m/lan-student-rollcall-system"><b>benele-m/lan-student-rollcall-system</b></a><br><sub>LAN-based offline student attendance system built with Node.js, PostgreSQL, and vanilla JavaScript.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/blueberryorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blueberryorg/public"><b>blueberryorg/public</b></a><br><sub>公共信息</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/bongiswashabangu12-collab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bongiswashabangu12-collab/BuildMate-"><b>bongiswashabangu12-collab/BuildMate-</b></a><br><sub>Construction Estimates</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">99</td>
-<td><img src="https://github.com/brian25online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brian25online/robotLocalization"><b>brian25online/robotLocalization</b></a></td>
+<td><img src="https://github.com/ardiamamba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardiamamba/Guide-plate-drawing-using-python-"><b>ardiamamba/Guide-plate-drawing-using-python-</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>C++</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/BrianMsane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrianMsane/fire-prediction"><b>BrianMsane/fire-prediction</b></a></td>
+<td><img src="https://github.com/bayankhosi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bayankhosi/FarmProgram"><b>bayankhosi/FarmProgram</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
@@ -728,27 +728,26 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by No language detected (22 repositories)</summary>
+<summary><b>16 languages</b> — led by No language detected (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 22 | ████████ | 39 | #15 <a href="https://github.com/SiveMdluli/Bootstrap-Portfolio">SiveMdluli/Bootstrap-Portfolio</a> |
-| JavaScript | 13 | ████▊ | 24 | #19 <a href="https://github.com/TheFaro/TheFaro.github.io">TheFaro/TheFaro.github.io</a> |
-| HTML | 11 | ████ | 22 | #18 <a href="https://github.com/SiveMdluli/Survey">SiveMdluli/Survey</a> |
-| Python | 7 | ██▌ | 22 | #4 <a href="https://github.com/crypto-jobs-fyi/crawler">crypto-jobs-fyi/crawler</a> |
-| TypeScript | 7 | ██▌ | 9 | #23 <a href="https://github.com/rapthar/sync">rapthar/sync</a> |
-| C# | 6 | ██▏ | 78 | #1 <a href="https://github.com/Njabulo240/InventorySystem">Njabulo240/InventorySystem</a> |
-| CSS | 6 | ██▏ | 18 | #6 <a href="https://github.com/SiveMdluli/My-Portfolio">SiveMdluli/My-Portfolio</a> |
-| Java | 5 | █▉ | 12 | #13 <a href="https://github.com/Njabulo240/AffableBean">Njabulo240/AffableBean</a> |
-| Jupyter Notebook | 5 | █▉ | 10 | #9 <a href="https://github.com/Mtsetfosisekelo/Variance-Gamma-Model-Calibration">Mtsetfosisekelo/Variance-Gamma-Model-Ca…</a> |
-| Shell | 3 | █▏ | 11 | #5 <a href="https://github.com/allGhostAnon/wifi-hacker-advanced">allGhostAnon/wifi-hacker-advanced</a> |
-| PHP | 3 | █▏ | 7 | #10 <a href="https://github.com/nigeljohnson73/gStation">nigeljohnson73/gStation</a> |
-| C | 3 | █▏ | 6 | #37 <a href="https://github.com/MikeMalindzisa/alx-low_level_programming">MikeMalindzisa/alx-low&#95;level&#95;programming</a> |
-| C++ | 3 | █▏ | 4 | #73 <a href="https://github.com/umuntfunje/Quiet">umuntfunje/Quiet</a> |
+| No language detected | 20 | ████████ | 37 | #15 <a href="https://github.com/SiveMdluli/Bootstrap-Portfolio">SiveMdluli/Bootstrap-Portfolio</a> |
+| JavaScript | 13 | █████▎ | 24 | #19 <a href="https://github.com/TheFaro/TheFaro.github.io">TheFaro/TheFaro.github.io</a> |
+| HTML | 11 | ████▍ | 22 | #18 <a href="https://github.com/SiveMdluli/Survey">SiveMdluli/Survey</a> |
+| Python | 8 | ███▎ | 23 | #4 <a href="https://github.com/crypto-jobs-fyi/crawler">crypto-jobs-fyi/crawler</a> |
+| TypeScript | 8 | ███▎ | 10 | #23 <a href="https://github.com/rapthar/sync">rapthar/sync</a> |
+| Jupyter Notebook | 7 | ██▊ | 12 | #9 <a href="https://github.com/Mtsetfosisekelo/Variance-Gamma-Model-Calibration">Mtsetfosisekelo/Variance-Gamma-Model-Ca…</a> |
+| C# | 6 | ██▍ | 78 | #1 <a href="https://github.com/Njabulo240/InventorySystem">Njabulo240/InventorySystem</a> |
+| CSS | 6 | ██▍ | 18 | #6 <a href="https://github.com/SiveMdluli/My-Portfolio">SiveMdluli/My-Portfolio</a> |
+| Java | 5 | ██ | 12 | #13 <a href="https://github.com/Njabulo240/AffableBean">Njabulo240/AffableBean</a> |
+| Shell | 3 | █▎ | 11 | #5 <a href="https://github.com/allGhostAnon/wifi-hacker-advanced">allGhostAnon/wifi-hacker-advanced</a> |
+| PHP | 3 | █▎ | 7 | #10 <a href="https://github.com/nigeljohnson73/gStation">nigeljohnson73/gStation</a> |
+| C | 3 | █▎ | 6 | #37 <a href="https://github.com/MikeMalindzisa/alx-low_level_programming">MikeMalindzisa/alx-low&#95;level&#95;programming</a> |
 | Vue | 2 | ▊ | 5 | #8 <a href="https://github.com/patiesoft/Law-Of-Contract">patiesoft/Law-Of-Contract</a> |
+| C++ | 2 | ▊ | 3 | #73 <a href="https://github.com/umuntfunje/Quiet">umuntfunje/Quiet</a> |
 | Ruby | 2 | ▊ | 3 | #21 <a href="https://github.com/KDlamini/Recipe-app">KDlamini/Recipe-app</a> |
 | MDX | 1 | ▍ | 6 | #7 <a href="https://github.com/Addis-AI-Org/addis-ai-docs">Addis-AI-Org/addis-ai-docs</a> |
-| Go | 1 | ▍ | 1 | #97 <a href="https://github.com/blueberryorg/public">blueberryorg/public</a> |
 
 </details>
 
@@ -758,8 +757,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
-- **Location discovery:** term 28 of 36 in round 1.
+- 80 multi-repository owners are queued for expansion.
+- **Location discovery:** term 31 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

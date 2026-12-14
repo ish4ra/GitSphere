@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/st-lucia.md">👥<br><sub>Developers</sub><br><sub>🟢 206</sub></a> | <a href="./contributors/st-lucia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 66</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/st-lucia.md">👥<br><sub>Developers</sub><br><sub>🟢 206</sub></a> | <a href="./contributors/st-lucia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 68</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;384 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;388 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LC.json">JSON</a>
 
 </div>
 
@@ -388,339 +388,339 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/NMonKLabs77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NMonKLabs77/Group1_Deployment9"><b>NMonKLabs77/Group1&#95;Deployment9</b></a><br><sub>D9andthem: This repository is for the storage of source files for group1&#39;s deployment 9</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/ethereum-flask"><b>peakshift/ethereum-flask</b></a><br><sub>🛌 REST interface to query and interact with Ethereum using Flask.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Calixte-Williams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calixte-Williams/SALCC_Events"><b>Calixte-Williams/SALCC&#95;Events</b></a><br><sub>Events application for android to be used by Sir Arthur Lewis Community College.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
+<td><img src="https://github.com/Euchie23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Euchie23/Eco-stats-in-R"><b>Euchie23/Eco-stats-in-R</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/OB-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OB-lab/James_et_al._2021-Evolution"><b>OB-lab/James&#95;et&#95;al.&#95;2021-Evolution</b></a><br><sub>Code and data for: James ME et al. (2021) Phenotypic and genotypic parallel evolution of parapatric ecotypes in Senecio…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">58</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/nostream"><b>peakshift/nostream</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">59</td>
 <td><img src="https://github.com/Pierre-D-G.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pierre-D-G/Reduxstagram-Backend-API"><b>Pierre-D-G/Reduxstagram-Backend-API</b></a><br><sub>Backend API for Wesbos Learn Redux Course</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">60</td>
 <td><img src="https://github.com/UVLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UVLabs/set-gateway-currency-for-woocommerce"><b>UVLabs/set-gateway-currency-for-woocommerce</b></a><br><sub>Send a converted total order amount in the currency you wish to payment gateways on your store while changing the curre…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">61</td>
 <td><img src="https://github.com/aldanstomer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aldanstomer/CaveHillZoo2.0"><b>aldanstomer/CaveHillZoo2.0</b></a><br><sub>Object Oriented Programing Concepts Final Assignment in Java Language</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">62</td>
 <td><img src="https://github.com/amello69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amello69/TensorFlow-Deep-Learning-on-UNSW-NB15"><b>amello69/TensorFlow-Deep-Learning-on-UNSW-NB15</b></a><br><sub>This analysis explores a large cyber security dataset. The analysis is done using descriptive and inferential statistic…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">63</td>
 <td><img src="https://github.com/autoabacus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autoabacus/CrowdFunding"><b>autoabacus/CrowdFunding</b></a><br><sub>A CrowdFunding Dapp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">64</td>
+<td><img src="https://github.com/Azendae-Popo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azendae-Popo/Azendae-Popo"><b>Azendae-Popo/Azendae-Popo</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/Calixte-Williams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calixte-Williams/set08803_gw"><b>Calixte-Williams/set08803&#95;gw</b></a><br><sub>Software Engineering Methods Group Coursework Repository</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">66</td>
 <td><img src="https://github.com/cmbengue-ec-intl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cmbengue-ec-intl/cmbengue-ec-intl"><b>cmbengue-ec-intl/cmbengue-ec-intl</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">67</td>
 <td><img src="https://github.com/DavidPacio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidPacio/SSIM-Prototype"><b>DavidPacio/SSIM-Prototype</b></a><br><sub>SSIM Prototype</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">68</td>
 <td><img src="https://github.com/dortizbarrientos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dortizbarrientos/paraboloidR"><b>dortizbarrientos/paraboloidR</b></a><br><sub>The G-matrix defines a paraboloid surface in trait space. This package let&#39;s you explore this idea.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">69</td>
 <td><img src="https://github.com/dortizbarrientos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dortizbarrientos/pareto"><b>dortizbarrientos/pareto</b></a><br><sub>Pareto front for 3-way MOP</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">70</td>
 <td><img src="https://github.com/dortizbarrientos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dortizbarrientos/tutorials-Quant-Gen"><b>dortizbarrientos/tutorials-Quant-Gen</b></a><br><sub>Quantitative Genetics 101</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">71</td>
 <td><img src="https://github.com/dylanablack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dylanablack/corticount"><b>dylanablack/corticount</b></a><br><sub>A small package for generating cortical columns for histological analysis in 2D.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">72</td>
 <td><img src="https://github.com/ec-intl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ec-intl/.github"><b>ec-intl/.github</b></a><br><sub>Elizabeth Consulting International Inc&#39;s template and profile repository.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">73</td>
 <td><img src="https://github.com/ec-intl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ec-intl/chartly"><b>ec-intl/chartly</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">74</td>
 <td><img src="https://github.com/jamalss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamalss/jamaLinks"><b>jamalss/jamaLinks</b></a><br><sub>affiliate website</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">75</td>
 <td><img src="https://github.com/jeffgorrell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeffgorrell/PADT-Template"><b>jeffgorrell/PADT-Template</b></a><br><sub>PADT Template</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">76</td>
 <td><img src="https://github.com/jigzstar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jigzstar/Blackcake"><b>jigzstar/Blackcake</b></a><br><sub>Basic survery application for entry points such as airports etc.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">77</td>
 <td><img src="https://github.com/johnsBeharry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnsBeharry/mimimia"><b>johnsBeharry/mimimia</b></a><br><sub>A POC dApp to mimic a private sale of a uniquie digital item simmilarly to the 2014 WuTangClan abum sale to Martin Shkr…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">78</td>
 <td><img src="https://github.com/johnsBeharry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnsBeharry/pagedrop.io"><b>johnsBeharry/pagedrop.io</b></a><br><sub>📜 static site generator using dropbox as a content repo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/johnsBeharry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnsBeharry/radical-poll"><b>johnsBeharry/radical-poll</b></a><br><sub>🗣 Implementation of Quadratic Voting from the Radical Markets book</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/johnsBeharry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnsBeharry/unblocked-world"><b>johnsBeharry/unblocked-world</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><img src="https://github.com/marcathian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcathian/Marcathian_Geonode_Training1"><b>marcathian/Marcathian&#95;Geonode&#95;Training1</b></a><br><sub>Marcathian&#39;s first git project as part of his Geonode Training</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/Paganets.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paganets/ai-symbiote-manifesto"><b>Paganets/ai-symbiote-manifesto</b></a><br><sub>A manifesto and architecture for a human-centric AI partner. The AI-Symbiote is designed as a &#39;cognitive mirror&#39; with a…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/Pendu1699.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pendu1699/itch-orderbook"><b>Pendu1699/itch-orderbook</b></a><br><sub>Parse ITCH 5.0 framing and count messages by type</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">81</td>
-<td><img src="https://github.com/Pendu1699.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pendu1699/ml-trading-bot"><b>Pendu1699/ml-trading-bot</b></a><br><sub>making bands</sub></td>
+<td><img src="https://github.com/LDECODES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LDECODES/it-sba"><b>LDECODES/it-sba</b></a><br><sub>it sba</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/Pendu1699.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pendu1699/PID-Robot-Waiter"><b>Pendu1699/PID-Robot-Waiter</b></a><br><sub>Raspberry Pi controlled and powered PID robot waiter with arm.</sub></td>
+<td><img src="https://github.com/marcathian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcathian/Marcathian_Geonode_Training1"><b>marcathian/Marcathian&#95;Geonode&#95;Training1</b></a><br><sub>Marcathian&#39;s first git project as part of his Geonode Training</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>C++</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/rassjuice1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rassjuice1/-Path_Finder-.Ltd"><b>rassjuice1/-Path&#95;Finder-.Ltd</b></a><br><sub>Path Finder is a faceless storytelling channel focused on the journey of transformation. From struggle to strength, fro…</sub></td>
+<td><img src="https://github.com/Paganets.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Paganets/ai-symbiote-manifesto"><b>Paganets/ai-symbiote-manifesto</b></a><br><sub>A manifesto and architecture for a human-centric AI partner. The AI-Symbiote is designed as a &#39;cognitive mirror&#39; with a…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/Pendu1699.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pendu1699/itch-orderbook"><b>Pendu1699/itch-orderbook</b></a><br><sub>Parse ITCH 5.0 framing and count messages by type</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/Pendu1699.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pendu1699/ml-trading-bot"><b>Pendu1699/ml-trading-bot</b></a><br><sub>making bands</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><img src="https://github.com/Pendu1699.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pendu1699/PID-Robot-Waiter"><b>Pendu1699/PID-Robot-Waiter</b></a><br><sub>Raspberry Pi controlled and powered PID robot waiter with arm.</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/rassjuice1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rassjuice1/-Path_Finder-.Ltd"><b>rassjuice1/-Path&#95;Finder-.Ltd</b></a><br><sub>Path Finder is a faceless storytelling channel focused on the journey of transformation. From struggle to strength, fro…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/SiyuLiu0329.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SiyuLiu0329/Neural_Style_Transfer_TensorFlow"><b>SiyuLiu0329/Neural&#95;Style&#95;Transfer&#95;TensorFlow</b></a><br><sub>Basic implementation of NST in Tensorflow</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Thousandths.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Thousandths/Blx-Tooling"><b>Thousandths/Blx-Tooling</b></a><br><sub>discord bot written in lua using luvit</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/UVLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UVLabs/wcdpue-wpallimport-addon"><b>UVLabs/wcdpue-wpallimport-addon</b></a><br><sub>wpallimport addon for WCDPUE</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/wilsonwolf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wilsonwolf/ask_mary"><b>wilsonwolf/ask&#95;mary</b></a><br><sub>AI Voice Agent for Clinical Trial Scheduling</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/wilsonwolf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wilsonwolf/traumaroulette"><b>wilsonwolf/traumaroulette</b></a><br><sub>Fun version of chat roulette with a childhood trauma twist</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><img src="https://github.com/YapengLang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YapengLang/tag_posts_parser"><b>YapengLang/tag&#95;posts&#95;parser</b></a><br><sub>Script to parse posts on tag piazza forum</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><img src="https://github.com/johnsBeharry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnsBeharry/github-events-calendar"><b>johnsBeharry/github-events-calendar</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">95</td>
 <td><img src="https://github.com/UVLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UVLabs/tld-awesome-click-to-tweet"><b>UVLabs/tld-awesome-click-to-tweet</b></a> <sub>archived</sub><br><sub>A plugin to embed tweet intents directly into your posts after any paragraph you wish.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/bolt.fun-queue"><b>peakshift/bolt.fun-queue</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/webln-chatbot"><b>peakshift/webln-chatbot</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/amello69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amello69/Bhutan_ClimateSense"><b>amello69/Bhutan&#95;ClimateSense</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/autoabacus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/autoabacus/PublicUtilitySplitter"><b>autoabacus/PublicUtilitySplitter</b></a><br><sub>Splits Ethers sent from A to B and C 50/50</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/bythos14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bythos14/VFPVector"><b>bythos14/VFPVector</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/Calixte-Williams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calixte-Williams/set08801"><b>Calixte-Williams/set08801</b></a><br><sub>Contains the Edinburgh Napier module work for SET08801 2022-3 TR2 001 - Web Technologies</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/nostr-relay"><b>peakshift/nostr-relay</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/SiyuLiu0329.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SiyuLiu0329/SiyuLiu0329.github.io"><b>SiyuLiu0329/SiyuLiu0329.github.io</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/uqleiguo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uqleiguo/reit6811"><b>uqleiguo/reit6811</b></a><br><sub>REIT6811 at UQ</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,33 +728,33 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by Python (17 repositories)</summary>
+<summary><b>23 languages</b> — led by Python (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 17 | ████████ | 43 | #14 <a href="https://github.com/uqleiguo/NN-DBIM">uqleiguo/NN-DBIM</a> |
-| No language detected | 15 | ███████ | 31 | #6 <a href="https://github.com/peakshift/awesome-ldk">peakshift/awesome-ldk</a> |
-| TypeScript | 12 | █████▋ | 103 | #1 <a href="https://github.com/peakshift/bitcoin-ux">peakshift/bitcoin-ux</a> |
-| JavaScript | 12 | █████▋ | 59 | #2 <a href="https://github.com/destinydriven/cakephp-highcharts">destinydriven/cakephp-highcharts</a> |
-| PHP | 9 | ████▎ | 43 | #5 <a href="https://github.com/UVLabs/wordpress-plugin-boilerplate">UVLabs/wordpress-plugin-boilerplate</a> |
-| HTML | 7 | ███▎ | 11 | #20 <a href="https://github.com/peakshift/bed.money">peakshift/bed.money</a> |
-| Jupyter Notebook | 4 | █▉ | 23 | #4 <a href="https://github.com/SiyuLiu0329/python-3d-image-augmentation">SiyuLiu0329/python-3d-image-augmentation</a> |
-| C | 4 | █▉ | 18 | #12 <a href="https://github.com/bythos14/SceShaccCgExt">bythos14/SceShaccCgExt</a> |
-| Java | 3 | █▍ | 3 | #54 <a href="https://github.com/Calixte-Williams/SALCC_Events">Calixte-Williams/SALCC&#95;Events</a> |
-| R | 2 | █ | 10 | #11 <a href="https://github.com/OB-lab/James_et_al._2021-MBE">OB-lab/James&#95;et&#95;al.&#95;2021-MBE</a> |
-| Shell | 2 | █ | 3 | #33 <a href="https://github.com/ec-intl/dotfiles">ec-intl/dotfiles</a> |
-| C++ | 2 | █ | 2 | #80 <a href="https://github.com/Pendu1699/itch-orderbook">Pendu1699/itch-orderbook</a> |
-| SCSS | 1 | ▌ | 10 | #9 <a href="https://github.com/peakshift/bolt.fun">peakshift/bolt.fun</a> |
-| Gherkin | 1 | ▌ | 4 | #22 <a href="https://github.com/peakshift/peakshift-contracts">peakshift/peakshift-contracts</a> |
-| MATLAB | 1 | ▌ | 4 | #24 <a href="https://github.com/uqleiguo/Rotation-of-MR-images">uqleiguo/Rotation-of-MR-images</a> |
-| Pascal | 1 | ▌ | 3 | #26 <a href="https://github.com/DavidPacio/TARI-PriorArt">DavidPacio/TARI-PriorArt</a> |
-| Rust | 1 | ▌ | 3 | #35 <a href="https://github.com/n0dal/inkroot">n0dal/inkroot</a> |
-| Swift | 1 | ▌ | 3 | #30 <a href="https://github.com/SiyuLiu0329/CoreData_Training_brian_voong">SiyuLiu0329/CoreData&#95;Training&#95;brian&#95;voo…</a> |
-| CSS | 1 | ▌ | 2 | #47 <a href="https://github.com/Ojasva77/MicoudSec">Ojasva77/MicoudSec</a> |
-| Julia | 1 | ▌ | 2 | #45 <a href="https://github.com/ec-intl/PTColors.jl">ec-intl/PTColors.jl</a> |
-| Kotlin | 1 | ▌ | 2 | #50 <a href="https://github.com/peakshift/wallet-messaging">peakshift/wallet-messaging</a> |
-| Lua | 1 | ▌ | 1 | #85 <a href="https://github.com/Thousandths/Blx-Tooling">Thousandths/Blx-Tooling</a> |
-| PowerShell | 1 | ▌ | 1 | #72 <a href="https://github.com/jeffgorrell/PADT-Template">jeffgorrell/PADT-Template</a> |
+| Python | 19 | ████████ | 45 | #14 <a href="https://github.com/uqleiguo/NN-DBIM">uqleiguo/NN-DBIM</a> |
+| No language detected | 15 | ██████▍ | 32 | #6 <a href="https://github.com/peakshift/awesome-ldk">peakshift/awesome-ldk</a> |
+| JavaScript | 12 | █████ | 59 | #2 <a href="https://github.com/destinydriven/cakephp-highcharts">destinydriven/cakephp-highcharts</a> |
+| TypeScript | 11 | ████▋ | 103 | #1 <a href="https://github.com/peakshift/bitcoin-ux">peakshift/bitcoin-ux</a> |
+| PHP | 9 | ███▊ | 43 | #5 <a href="https://github.com/UVLabs/wordpress-plugin-boilerplate">UVLabs/wordpress-plugin-boilerplate</a> |
+| HTML | 7 | ███ | 12 | #20 <a href="https://github.com/peakshift/bed.money">peakshift/bed.money</a> |
+| Jupyter Notebook | 4 | █▋ | 23 | #4 <a href="https://github.com/SiyuLiu0329/python-3d-image-augmentation">SiyuLiu0329/python-3d-image-augmentation</a> |
+| C | 4 | █▋ | 18 | #12 <a href="https://github.com/bythos14/SceShaccCgExt">bythos14/SceShaccCgExt</a> |
+| Java | 3 | █▎ | 3 | #55 <a href="https://github.com/Calixte-Williams/SALCC_Events">Calixte-Williams/SALCC&#95;Events</a> |
+| R | 2 | ▉ | 10 | #11 <a href="https://github.com/OB-lab/James_et_al._2021-MBE">OB-lab/James&#95;et&#95;al.&#95;2021-MBE</a> |
+| C++ | 2 | ▉ | 2 | #84 <a href="https://github.com/Pendu1699/itch-orderbook">Pendu1699/itch-orderbook</a> |
+| SCSS | 1 | ▍ | 10 | #9 <a href="https://github.com/peakshift/bolt.fun">peakshift/bolt.fun</a> |
+| Gherkin | 1 | ▍ | 4 | #22 <a href="https://github.com/peakshift/peakshift-contracts">peakshift/peakshift-contracts</a> |
+| MATLAB | 1 | ▍ | 4 | #24 <a href="https://github.com/uqleiguo/Rotation-of-MR-images">uqleiguo/Rotation-of-MR-images</a> |
+| Pascal | 1 | ▍ | 3 | #26 <a href="https://github.com/DavidPacio/TARI-PriorArt">DavidPacio/TARI-PriorArt</a> |
+| Rust | 1 | ▍ | 3 | #35 <a href="https://github.com/n0dal/inkroot">n0dal/inkroot</a> |
+| Shell | 1 | ▍ | 3 | #33 <a href="https://github.com/ec-intl/dotfiles">ec-intl/dotfiles</a> |
+| Swift | 1 | ▍ | 3 | #30 <a href="https://github.com/SiyuLiu0329/CoreData_Training_brian_voong">SiyuLiu0329/CoreData&#95;Training&#95;brian&#95;voo…</a> |
+| CSS | 1 | ▍ | 2 | #47 <a href="https://github.com/Ojasva77/MicoudSec">Ojasva77/MicoudSec</a> |
+| Julia | 1 | ▍ | 2 | #45 <a href="https://github.com/ec-intl/PTColors.jl">ec-intl/PTColors.jl</a> |
+| Kotlin | 1 | ▍ | 2 | #50 <a href="https://github.com/peakshift/wallet-messaging">peakshift/wallet-messaging</a> |
+| Lua | 1 | ▍ | 1 | #89 <a href="https://github.com/Thousandths/Blx-Tooling">Thousandths/Blx-Tooling</a> |
+| PowerShell | 1 | ▍ | 1 | #75 <a href="https://github.com/jeffgorrell/PADT-Template">jeffgorrell/PADT-Template</a> |
 
 </details>
 
@@ -764,7 +764,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 85 multi-repository owners are queued for expansion.
+- 81 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

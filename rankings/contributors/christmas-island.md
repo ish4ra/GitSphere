@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../christmas-island.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/christmas-island.md">👥<br><sub>Developers</sub><br><sub>🟢 67</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 18</sub> |
+| <a href="../christmas-island.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/christmas-island.md">👥<br><sub>Developers</sub><br><sub>🟢 67</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 17</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;06&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>17</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CX.json">JSON</a>
 
 </div>
 
@@ -62,6 +62,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/xcycx"><img src="https://avatars.githubusercontent.com/u/332356225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcycx"><b>xCy</b></a><br><sub>&#64;xcycx · 9 followers</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">58</td>
+<td align="right">37</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/Johnlyq"><img src="https://avatars.githubusercontent.com/u/33657623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johnlyq"><b>QQ强</b></a><br><sub>&#64;Johnlyq · 12 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">4</td>
@@ -70,7 +79,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/Asiando"><img src="https://avatars.githubusercontent.com/u/80435088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asiando"><b>Matthew Asiando</b></a><br><sub>&#64;Asiando · 1 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">10</td>
@@ -79,7 +88,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/Harlock-Space-Pirate"><img src="https://avatars.githubusercontent.com/u/307600468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Harlock-Space-Pirate"><b>Leeks</b></a><br><sub>&#64;Harlock-Space-Pirate · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
@@ -88,7 +97,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><a href="https://github.com/AnyKeyer"><img src="https://avatars.githubusercontent.com/u/26293105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnyKeyer"><b>ANYKEYER</b></a><br><sub>&#64;AnyKeyer · 0 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">6</td>
@@ -97,7 +106,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/j0nk0"><img src="https://avatars.githubusercontent.com/u/27250597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j0nk0"><b>j0nk0</b></a><br><sub>&#64;j0nk0 · 35 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
@@ -106,7 +115,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/0pen-crab"><img src="https://avatars.githubusercontent.com/u/263151756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0pen-crab"><b>Open Crab</b></a><br><sub>&#64;0pen-crab · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
@@ -115,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/flamychann"><img src="https://avatars.githubusercontent.com/u/156632530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flamychann"><b>Kashikoi Kawaii 光钻</b></a><br><sub>&#64;flamychann · 3 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
@@ -124,19 +133,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/AnjooWk"><img src="https://avatars.githubusercontent.com/u/328013708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnjooWk"><b>Anjo</b></a><br><sub>&#64;AnjooWk · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/xcycx"><img src="https://avatars.githubusercontent.com/u/332356225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcycx"><b>xCy</b></a><br><sub>&#64;xcycx · 9 followers</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -152,15 +152,6 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/louis1204"><img src="https://avatars.githubusercontent.com/u/1689575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louis1204"><b>louis1204</b></a><br><sub>&#64;louis1204 · 11 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/IFREADLI"><img src="https://avatars.githubusercontent.com/u/123625881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IFREADLI"><b>IFREAD</b></a><br><sub>&#64;IFREADLI · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -169,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/cyh20100625"><img src="https://avatars.githubusercontent.com/u/273579456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyh20100625"><b>凉弦</b></a><br><sub>&#64;cyh20100625 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -178,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/duckspiders"><img src="https://avatars.githubusercontent.com/u/246406308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duckspiders"><b>duckspiders</b></a><br><sub>&#64;duckspiders · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -198,8 +189,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **176** | #1 |
 | 🥈 | [Priscilla Y](https://github.com/ScriptKitKat) <sub>&#64;ScriptKitKat</sub> | **66** | #2 |
-| 🥉 | [Jakob](https://github.com/Altidias) <sub>&#64;Altidias</sub> | **23** | #4 |
-| 4 | [j0nk0](https://github.com/j0nk0) <sub>&#64;j0nk0</sub> | **2** | #9 |
+| 🥉 | [xCy](https://github.com/xcycx) <sub>&#64;xcycx</sub> | **37** | #5 |
+| 4 | [Jakob](https://github.com/Altidias) <sub>&#64;Altidias</sub> | **23** | #4 |
+| 5 | [j0nk0](https://github.com/j0nk0) <sub>&#64;j0nk0</sub> | **2** | #10 |
 
 </details>
 
@@ -221,9 +213,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [dee-dee-catorce](https://github.com/dee-dee-catorce) <sub>&#64;dee-dee-catorce</sub> | **2** | #3 |
 | 🥈 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **1** | #1 |
-| 🥉 | [QQ强](https://github.com/Johnlyq) <sub>&#64;Johnlyq</sub> | **1** | #5 |
+| 🥉 | [QQ强](https://github.com/Johnlyq) <sub>&#64;Johnlyq</sub> | **1** | #6 |
 | 4 | [nv4](https://github.com/nv4) <sub>&#64;nv4</sub> | **1** | #14 |
-| 5 | [duckspiders](https://github.com/duckspiders) <sub>&#64;duckspiders</sub> | **1** | #18 |
+| 5 | [duckspiders](https://github.com/duckspiders) <sub>&#64;duckspiders</sub> | **1** | #17 |
 
 </details>
 

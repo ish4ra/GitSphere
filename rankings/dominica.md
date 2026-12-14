@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;128 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;132 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DM.json">JSON</a>
 
 </div>
 
@@ -290,437 +290,437 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/CodeAriCos28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeAriCos28/CodeAriCos28"><b>CodeAriCos28/CodeAriCos28</b></a><br><sub>Soy un estudiante de Ingeniería en Sistemas y Desarrollador Full Stack impulsado por la intersección entre la innovació…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/CodeAriCos28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeAriCos28/MCL_FINANZA"><b>CodeAriCos28/MCL&#95;FINANZA</b></a><br><sub>Esto es un proyecto de M D Carmen Lantigua para gestios y convertir (US a RD) y tener una mejor organizacion</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
+<td><img src="https://github.com/CodeAriCos28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeAriCos28/Sistema_de_Prestamos"><b>CodeAriCos28/Sistema&#95;de&#95;Prestamos</b></a><br><sub>El Apoyo de la Tecnologia</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/CodeAriCos28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeAriCos28/webderej"><b>CodeAriCos28/webderej</b></a><br><sub>WebDerej es la plataforma web institucional desarrollada para DerejSoft. Su propósito principal es servir como carta de…</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/DerejSoftt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DerejSoftt/derej-press"><b>DerejSoftt/derej-press</b></a><br><sub>El poryecto Derej Press es un sistema integral para la gestión de préstamos, cobranzas y control de clientes. Centraliz…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">44</td>
 <td><img src="https://github.com/EERR26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EERR26/windows-server-vmware-lab"><b>EERR26/windows-server-vmware-lab</b></a><br><sub>Laboratorio de infraestructura con VMware: instalación y configuración de Windows 10 y Windows Server, incluyendo regla…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">45</td>
 <td><img src="https://github.com/enegetest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enegetest/PSeInt-College"><b>enegetest/PSeInt-College</b></a><br><sub>PSeInt-College&quot; is my educational journey into the world of PSeInt programming for my second semester at PUCMM.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Papyrus</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">46</td>
+<td><img src="https://github.com/hunterdr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hunterdr/html-bootstrap"><b>hunterdr/html-bootstrap</b></a><br><sub>pagina curso de bootstrap</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/hunterdr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hunterdr/python_django_blog"><b>hunterdr/python&#95;django&#95;blog</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">48</td>
 <td><img src="https://github.com/kingDebo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kingDebo/chrisitian-wordle"><b>kingDebo/chrisitian-wordle</b></a><br><sub>Christian-themed wordle clone</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">49</td>
 <td><img src="https://github.com/lazarusvc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lazarusvc/app_portal"><b>lazarusvc/app&#95;portal</b></a><br><sub>App portal - The Systems Admin&#39;s front page - based on ASP.NET (MVC5) web technology</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">50</td>
 <td><img src="https://github.com/robinsonassc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robinsonassc/polycom"><b>robinsonassc/polycom</b></a><br><sub>Polycom Auto Provision Server</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Robojohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Robojohn/hellogit"><b>Robojohn/hellogit</b></a><br><sub>learning git</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">52</td>
 <td><img src="https://github.com/theode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theode/Barbados-Fisheries"><b>theode/Barbados-Fisheries</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">53</td>
 <td><img src="https://github.com/theode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theode/JICA-R-training-Aug-2023"><b>theode/JICA-R-training-Aug-2023</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">54</td>
 <td><img src="https://github.com/theode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theode/UFD_Interactions"><b>theode/UFD&#95;Interactions</b></a><br><sub>Work on or relating to the Unified Fisheries Database of the Dominica Fisheries Division.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">55</td>
 <td><img src="https://github.com/xeno3dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeno3dev/portfolio"><b>xeno3dev/portfolio</b></a><br><sub>My porfolio</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">56</td>
 <td><img src="https://github.com/xeno3dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeno3dev/QMKCM2"><b>xeno3dev/QMKCM2</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">57</td>
 <td><img src="https://github.com/xeno3dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeno3dev/xeno32"><b>xeno3dev/xeno32</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">58</td>
 <td><img src="https://github.com/xeno3dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeno3dev/zenith"><b>xeno3dev/zenith</b></a><br><sub>School Day-to-Day Organizer</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">59</td>
 <td><img src="https://github.com/kingDebo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kingDebo/usc-campus-guide"><b>kingDebo/usc-campus-guide</b></a><br><sub>The USC Campus Guide is a helpful tool for new students to navigate USC main campus. It provides a detailed map, a sear…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">60</td>
 <td><img src="https://github.com/bigmountainideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigmountainideas/roq"><b>bigmountainideas/roq</b></a><br><sub>Web application development platform and CMS build on node.js, express and handlebars.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">61</td>
 <td><img src="https://github.com/sh-a-a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sh-a-a/GettingAndCleaningDataProject"><b>sh-a-a/GettingAndCleaningDataProject</b></a><br><sub>Getting and Cleaning Data Course Project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">62</td>
 <td><img src="https://github.com/AdrielMinyety.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrielMinyety/service-manager"><b>AdrielMinyety/service-manager</b></a><br><sub>basic logic for a service manager</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">63</td>
 <td><img src="https://github.com/animakuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/animakuz/fcc-url-shortener"><b>animakuz/fcc-url-shortener</b></a><br><sub>Simple URL shortener microservice for FreeCodeCamp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">64</td>
 <td><img src="https://github.com/Apis-Trg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Apis-Trg/Apis-Trg"><b>Apis-Trg/Apis-Trg</b></a><br><sub>&#91;email&#93;</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">65</td>
 <td><img src="https://github.com/ArSaRay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArSaRay/soufriere_dominica"><b>ArSaRay/soufriere&#95;dominica</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">66</td>
 <td><img src="https://github.com/BGBladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BGBladimir/agentes-de-ia"><b>BGBladimir/agentes-de-ia</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">67</td>
 <td><img src="https://github.com/BGBladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BGBladimir/API_RegistroMedico"><b>BGBladimir/API&#95;RegistroMedico</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">68</td>
 <td><img src="https://github.com/BGBladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BGBladimir/challengeForoAlura"><b>BGBladimir/challengeForoAlura</b></a><br><sub>Challenge BackEnd-Foro-Alura</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">69</td>
 <td><img src="https://github.com/BGBladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BGBladimir/ci-cd-final-project"><b>BGBladimir/ci-cd-final-project</b></a><br><sub>Final project for CI/CD course</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">70</td>
 <td><img src="https://github.com/BGBladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BGBladimir/Currency-Converter-Challenge-ONE-Java-Backend"><b>BGBladimir/Currency-Converter-Challenge-ONE-Java-Backend</b></a><br><sub>This project is a currency converter developed in Java as part of the ONE challenge. It uses the ExchangeRate-API to ob…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">71</td>
 <td><img src="https://github.com/BGBladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BGBladimir/Data-science-6-case-studies"><b>BGBladimir/Data-science-6-case-studies</b></a><br><sub>In the following tasks I apply data science techniques to the following 6 departments: 1-Human Resources, 2- Marketing,…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">72</td>
 <td><img src="https://github.com/BGBladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BGBladimir/github-final-project"><b>BGBladimir/github-final-project</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">73</td>
 <td><img src="https://github.com/BGBladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BGBladimir/IA-OpenCV-Project-"><b>BGBladimir/IA-OpenCV-Project-</b></a><br><sub>In this repository, I have small Python programs, as well as small projects applying the OpenCV library, and a more fin…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">74</td>
 <td><img src="https://github.com/BGBladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BGBladimir/IBM_Data-Engineering"><b>BGBladimir/IBM&#95;Data-Engineering</b></a><br><sub>Tools and Technologies: OLTP database - MySQL NoSql database - MongoDB Production Data warehouse – DB2 on Cloud Staging…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">75</td>
 <td><img src="https://github.com/BGBladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BGBladimir/IBM_Data-Science"><b>BGBladimir/IBM&#95;Data-Science</b></a><br><sub>The final project &quot;Applied Data Science Capstone: SpaceX&quot; by IBM analyzed and visualized SpaceX&#39;s space launch data. It…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">76</td>
 <td><img src="https://github.com/BGBladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BGBladimir/LiteraluraChallenge"><b>BGBladimir/LiteraluraChallenge</b></a><br><sub>A Book Catalog that offers textual interaction (via console) with users, providing at least 5 interaction options. Book…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">77</td>
 <td><img src="https://github.com/BGBladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BGBladimir/SimplePage-HTML5CSS3JS-"><b>BGBladimir/SimplePage-HTML5CSS3JS-</b></a><br><sub>Simple barbershop page, featuring location, pricing, and barbershop distinction</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">78</td>
 <td><img src="https://github.com/BGBladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BGBladimir/tdd-bdd-final-project"><b>BGBladimir/tdd-bdd-final-project</b></a><br><sub>Final project for the IBM Introduction to TDD/BDD course on Coursera.org</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">79</td>
 <td><img src="https://github.com/bigmountainideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigmountainideas/express-responder"><b>bigmountainideas/express-responder</b></a><br><sub>Express.js middleware abstracting error vs success responses.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">80</td>
 <td><img src="https://github.com/bigmountainideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigmountainideas/express-warrant"><b>bigmountainideas/express-warrant</b></a><br><sub>Express middleware to validate resource permissions.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">81</td>
 <td><img src="https://github.com/bigmountainideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigmountainideas/grunt-init-roq"><b>bigmountainideas/grunt-init-roq</b></a><br><sub>Grunt-Init for base roq application</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">82</td>
 <td><img src="https://github.com/bigmountainideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigmountainideas/mongoose-hookup"><b>bigmountainideas/mongoose-hookup</b></a><br><sub>Mongoose Hookup is a connection manager for Mongoose.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">83</td>
 <td><img src="https://github.com/bigmountainideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigmountainideas/roq-sample-app"><b>bigmountainideas/roq-sample-app</b></a><br><sub>Sample application for Roq Platform.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">84</td>
 <td><img src="https://github.com/bowetech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bowetech/airbnb-react-clone"><b>bowetech/airbnb-react-clone</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">85</td>
 <td><img src="https://github.com/bowetech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bowetech/next-auth-menu"><b>bowetech/next-auth-menu</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">86</td>
 <td><img src="https://github.com/bowetech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bowetech/rusttest"><b>bowetech/rusttest</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">87</td>
 <td><img src="https://github.com/bowetech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bowetech/stepper-with-zod"><b>bowetech/stepper-with-zod</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">88</td>
 <td><img src="https://github.com/bowetech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bowetech/Tailwind-Workflow"><b>bowetech/Tailwind-Workflow</b></a><br><sub>Starter build for TailwindCss, React App and Wordpress Websites using Webpack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">89</td>
 <td><img src="https://github.com/bowetech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bowetech/wp-vite-tailwind-theme"><b>bowetech/wp-vite-tailwind-theme</b></a><br><sub>WordPress Theme Starter Kit using Tailwind CSS and Vite</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/carlo-magno-global.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlo-magno-global/KairosSeed"><b>carlo-magno-global/KairosSeed</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Clatasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clatasha/Clatasha-Recall"><b>Clatasha/Clatasha-Recall</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Clatasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clatasha/Clatasha-Studio"><b>Clatasha/Clatasha-Studio</b></a><br><sub>Clatasha Studio is a browser based design and thumbnail editor built directly into Chrome. It gives creators a simple w…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Clatasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clatasha/PNGTuberMax"><b>Clatasha/PNGTuberMax</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Clatasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clatasha/Project-3DZomboid"><b>Clatasha/Project-3DZomboid</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Clatasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clatasha/ScreenPaintLab"><b>Clatasha/ScreenPaintLab</b></a><br><sub>screen paint lab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Clatasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clatasha/Static-GX"><b>Clatasha/Static-GX</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><img src="https://github.com/Cypher-ProjetX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cypher-ProjetX/SelfBot.py"><b>Cypher-ProjetX/SelfBot.py</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><img src="https://github.com/daedwards767.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daedwards767/xrp"><b>daedwards767/xrp</b></a><br><sub>Experimenting with xrp</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/DeanKayodeVidal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeanKayodeVidal/TypesOfVessels"><b>DeanKayodeVidal/TypesOfVessels</b></a><br><sub>This is a project by Team Dominica highlighting various types of vessels</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/Digital-Caribbean-Consortium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Digital-Caribbean-Consortium/.github"><b>Digital-Caribbean-Consortium/.github</b></a><br><sub>Github organization profile</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">97</td>
-<td><img src="https://github.com/dpnmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dpnmw/sysaru-push"><b>dpnmw/sysaru-push</b></a></td>
+<td><img src="https://github.com/CodeAriCos28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeAriCos28/Apuntes_de_Git"><b>CodeAriCos28/Apuntes&#95;de&#95;Git</b></a><br><sub>Son Algunos De Los Comnados Usados Tanto En Git Como Github</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Go</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/Dquan5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dquan5/dquan12"><b>Dquan5/dquan12</b></a><br><sub>Config files for my GitHub profile.</sub></td>
+<td><img src="https://github.com/CodeAriCos28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeAriCos28/http-status-code"><b>CodeAriCos28/http-status-code</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/DVDVideoSoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DVDVideoSoft/free3dphotomaker"><b>DVDVideoSoft/free3dphotomaker</b></a><br><sub>free3dphotomaker</sub></td>
+<td><img src="https://github.com/CodeAriCos28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeAriCos28/mlanfinance"><b>CodeAriCos28/mlanfinance</b></a><br><sub>Esto es un proyecto de M D Carmen Lantigua para gestios y convertir (US a RD) y tener una mejor organizacion</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>C#</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Emmanuel767-byte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Emmanuel767-byte/github-final-project"><b>Emmanuel767-byte/github-final-project</b></a></td>
+<td><img src="https://github.com/CodeAriCos28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodeAriCos28/prueva"><b>CodeAriCos28/prueva</b></a><br><sub>Esto es un Catalogo web para visualizar utilies de la cosina.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>Shell</td>
+<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -728,27 +728,25 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by JavaScript (30 repositories)</summary>
+<summary><b>15 languages</b> — led by JavaScript (29 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 30 | ████████ | 46 | #1 <a href="https://github.com/bigmountainideas/socializr">bigmountainideas/socializr</a> |
-| No language detected | 15 | ████ | 10 | #6 <a href="https://github.com/lazarusvc/vouchcast_mvc5">lazarusvc/vouchcast&#95;mvc5</a> |
-| HTML | 12 | ███▎ | 17 | #10 <a href="https://github.com/AdrielMinyety/--carrito-de-compras--Js.ecmascript6--">AdrielMinyety/--carrito-de-compras--Js.…</a> |
-| Python | 8 | ██▏ | 13 | #4 <a href="https://github.com/xeno3dev/atlas">xeno3dev/atlas</a> |
+| JavaScript | 29 | ████████ | 46 | #1 <a href="https://github.com/bigmountainideas/socializr">bigmountainideas/socializr</a> |
+| HTML | 19 | █████▎ | 20 | #10 <a href="https://github.com/AdrielMinyety/--carrito-de-compras--Js.ecmascript6--">AdrielMinyety/--carrito-de-compras--Js.…</a> |
+| No language detected | 13 | ███▋ | 11 | #6 <a href="https://github.com/lazarusvc/vouchcast_mvc5">lazarusvc/vouchcast&#95;mvc5</a> |
+| Python | 8 | ██▎ | 13 | #4 <a href="https://github.com/xeno3dev/atlas">xeno3dev/atlas</a> |
 | Java | 6 | █▋ | 3 | #19 <a href="https://github.com/Zormat/Final_diplomado">Zormat/Final&#95;diplomado</a> |
 | PHP | 5 | █▍ | 13 | #3 <a href="https://github.com/AdrielMinyety/Login-PHP-MySQL">AdrielMinyety/Login-PHP-MySQL</a> |
 | CSS | 5 | █▍ | 7 | #9 <a href="https://github.com/PabloAlmonte/BoxCodes">PabloAlmonte/BoxCodes</a> |
-| TypeScript | 3 | ▊ | 6 | #5 <a href="https://github.com/jaimonorle/formBuilder-ConditionalLogic">jaimonorle/formBuilder-ConditionalLogic</a> |
-| Jupyter Notebook | 3 | ▊ | 1 | #36 <a href="https://github.com/BGBladimir/IBM_Artificial-Intelligence-Engineering">BGBladimir/IBM&#95;Artificial-Intelligence-…</a> |
-| Shell | 3 | ▊ | 1 | #37 <a href="https://github.com/bigmountainideas/vagrant-shell-bootstrap">bigmountainideas/vagrant-shell-bootstrap</a> |
+| TypeScript | 3 | ▉ | 6 | #5 <a href="https://github.com/jaimonorle/formBuilder-ConditionalLogic">jaimonorle/formBuilder-ConditionalLogic</a> |
+| Jupyter Notebook | 3 | ▉ | 1 | #36 <a href="https://github.com/BGBladimir/IBM_Artificial-Intelligence-Engineering">BGBladimir/IBM&#95;Artificial-Intelligence-…</a> |
 | C++ | 2 | ▌ | 9 | #2 <a href="https://github.com/Clatasha/Clatasha-HUD">Clatasha/Clatasha-HUD</a> |
-| R | 2 | ▌ | 1 | #49 <a href="https://github.com/theode/JICA-R-training-Aug-2023">theode/JICA-R-training-Aug-2023</a> |
-| C# | 2 | ▌ | 0 | #95 <a href="https://github.com/DeanKayodeVidal/TypesOfVessels">DeanKayodeVidal/TypesOfVessels</a> |
-| Papyrus | 1 | ▎ | 1 | #42 <a href="https://github.com/enegetest/PSeInt-College">enegetest/PSeInt-College</a> |
-| C | 1 | ▎ | 0 | #89 <a href="https://github.com/Clatasha/PNGTuberMax">Clatasha/PNGTuberMax</a> |
-| Go | 1 | ▎ | 0 | #97 <a href="https://github.com/dpnmw/sysaru-push">dpnmw/sysaru-push</a> |
-| PowerShell | 1 | ▎ | 0 | #90 <a href="https://github.com/Clatasha/Project-3DZomboid">Clatasha/Project-3DZomboid</a> |
+| R | 2 | ▌ | 1 | #53 <a href="https://github.com/theode/JICA-R-training-Aug-2023">theode/JICA-R-training-Aug-2023</a> |
+| Shell | 2 | ▌ | 1 | #37 <a href="https://github.com/bigmountainideas/vagrant-shell-bootstrap">bigmountainideas/vagrant-shell-bootstrap</a> |
+| Papyrus | 1 | ▎ | 1 | #45 <a href="https://github.com/enegetest/PSeInt-College">enegetest/PSeInt-College</a> |
+| C | 1 | ▎ | 0 | #93 <a href="https://github.com/Clatasha/PNGTuberMax">Clatasha/PNGTuberMax</a> |
+| PowerShell | 1 | ▎ | 0 | #94 <a href="https://github.com/Clatasha/Project-3DZomboid">Clatasha/Project-3DZomboid</a> |
 
 </details>
 
@@ -758,7 +756,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
-- 48 multi-repository owners are queued for expansion.
+- 46 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

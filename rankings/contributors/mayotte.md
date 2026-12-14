@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mayotte.md">⭐<br><sub>Repositories</sub><br><sub>🟡 89</sub></a> | <a href="../developers/mayotte.md">👥<br><sub>Developers</sub><br><sub>🟡 66</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 18</sub> |
+| <a href="../mayotte.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/mayotte.md">👥<br><sub>Developers</sub><br><sub>🟡 66</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 18</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;05&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/YT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;07&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/YT.json">JSON</a>
 
 </div>
 
@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/bacardeveloper"><img src="https://avatars.githubusercontent.com/u/63006659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bacardeveloper"><b>niwradCodera</b></a><br><sub>&#64;bacardeveloper · 8 followers</sub></td>
+<td><a href="https://github.com/bacardeveloper"><img src="https://avatars.githubusercontent.com/u/63006659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bacardeveloper"><b>niwradCodera</b></a><br><sub>&#64;bacardeveloper · 9 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">12</td>
 <td align="right">0</td>
@@ -116,17 +116,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/Manar308263"><img src="https://avatars.githubusercontent.com/u/185671280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manar308263"><b>Manar Noman</b></a><br><sub>&#64;Manar308263 · 0 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td><a href="https://github.com/mirghaneoussenisamirdine-create"><img src="https://avatars.githubusercontent.com/u/335596210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirghaneoussenisamirdine-create"><b>Dessnay2.0</b></a><br><sub>&#64;mirghaneoussenisamirdine-create · 0 followers</sub></td>
+<td align="right"><b>3</b></td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/mirghaneoussenisamirdine-create"><img src="https://avatars.githubusercontent.com/u/335596210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirghaneoussenisamirdine-create"><b>Dessnay2.0</b></a><br><sub>&#64;mirghaneoussenisamirdine-create · 0 followers</sub></td>
-<td align="right"><b>3</b></td>
+<td><a href="https://github.com/Manar308263"><img src="https://avatars.githubusercontent.com/u/185671280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manar308263"><b>Manar Noman</b></a><br><sub>&#64;Manar308263 · 0 followers</sub></td>
+<td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -213,8 +213,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Feyçoil Mouhoussoune](https://github.com/feycoil) <sub>&#64;feycoil</sub> | **192** | #2 |
 | 🥈 | [Thanane Mamou](https://github.com/Thanane15M) <sub>&#64;Thanane15M</sub> | **9** | #4 |
-| 🥉 | [Manar Noman](https://github.com/Manar308263) <sub>&#64;Manar308263</sub> | **1** | #11 |
-| 4 | [Sebastian](https://github.com/ssrb) <sub>&#64;ssrb</sub> | **1** | #16 |
+| 🥉 | [Sebastian](https://github.com/ssrb) <sub>&#64;ssrb</sub> | **1** | #16 |
 
 </details>
 

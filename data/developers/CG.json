@@ -73,7 +73,7 @@
   {"rank":64,"id":"MDQ6VXNlcjg0MDgyNDI3","login":"jlerocher","name":"jlerocher","url":"https://github.com/jlerocher","avatarUrl":"https://avatars.githubusercontent.com/u/84082427?s=80&v=4","followers":10,"publicRepos":17,"location":"Brazzaville - Congo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":65,"id":"MDQ6VXNlcjgxNTc4Nzc3","login":"Johanna0815","name":null,"url":"https://github.com/Johanna0815","avatarUrl":"https://avatars.githubusercontent.com/u/81578777?s=80&v=4","followers":10,"publicRepos":14,"location":"Cuvette","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"},
   {"rank":66,"id":"MDQ6VXNlcjU3MTcwNzE2","login":"Stanislas-Web","name":"Stanislas","url":"https://github.com/Stanislas-Web","avatarUrl":"https://avatars.githubusercontent.com/u/57170716?s=80&v=4","followers":9,"publicRepos":137,"location":"congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
-  {"rank":67,"id":"U_kgDOCWZLzA","login":"IMANA47","name":"Nsengimana François","url":"https://github.com/IMANA47","avatarUrl":"https://avatars.githubusercontent.com/u/157699020?s=80&v=4","followers":9,"publicRepos":103,"location":"République du Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
+  {"rank":67,"id":"U_kgDOCWZLzA","login":"IMANA47","name":"Nsengimana François","url":"https://github.com/IMANA47","avatarUrl":"https://avatars.githubusercontent.com/u/157699020?s=80&v=4","followers":9,"publicRepos":103,"location":"République du Congo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-14"},
   {"rank":68,"id":"MDQ6VXNlcjMxNzg0NDU1","login":"didiamuri","name":"Didierson AMURI","url":"https://github.com/didiamuri","avatarUrl":"https://avatars.githubusercontent.com/u/31784455?s=80&v=4","followers":9,"publicRepos":65,"location":"Kinshasa, Congo DR","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":69,"id":"MDQ6VXNlcjEwNzgwNjg2","login":"lepresk","name":"Logan CodeMaker","url":"https://github.com/lepresk","avatarUrl":"https://avatars.githubusercontent.com/u/10780686?s=80&v=4","followers":9,"publicRepos":44,"location":"Brazzaville, Congo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
   {"rank":70,"id":"U_kgDOC2s3ng","login":"JBixx","name":"HIRWA Jean Baptiste","url":"https://github.com/JBixx","avatarUrl":"https://avatars.githubusercontent.com/u/191575966?s=80&v=4","followers":9,"publicRepos":38,"location":"Brazzaville, Republic of the Congo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-14"},
@@ -563,8 +563,8 @@
   {"rank":554,"id":"U_kgDODINSPQ","login":"Yann-MACKAY","name":"Yann MACKAY","url":"https://github.com/Yann-MACKAY","avatarUrl":"https://avatars.githubusercontent.com/u/209932861?s=80&v=4","followers":0,"publicRepos":0,"location":"Congo (République démocratique du)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-13"},
   {"rank":555,"id":"U_kgDOCpKBdQ","login":"ZeoxCode","name":"Zeoxcode","url":"https://github.com/ZeoxCode","avatarUrl":"https://avatars.githubusercontent.com/u/177373557?s=80&v=4","followers":0,"location":"Okasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-13"}
 ],
-"contentHash": "35d57759b741cfc6",
-"updatedAt": "2026-12-14T18:18:13.387Z",
+"contentHash": "8d2979de682733c4",
+"updatedAt": "2026-12-14T18:59:16.996Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-14T18:18:13.387Z"
+"generatedAt": "2026-12-14T18:59:16.996Z"
 }

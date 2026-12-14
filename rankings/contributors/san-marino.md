@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;04&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
 
 </div>
 
@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/bio71"><img src="https://avatars.githubusercontent.com/u/57481438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bio71"><b>Marco Biordi</b></a><br><sub>&#64;bio71 · 0 followers</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/salugea"><img src="https://avatars.githubusercontent.com/u/239292711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salugea"><b>Salugea</b></a><br><sub>&#64;salugea · 1 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/ellenico77"><img src="https://avatars.githubusercontent.com/u/1744861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ellenico77"><b>Lorenzo Nicoletti</b></a><br><sub>&#64;ellenico77 · 18 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
@@ -268,7 +277,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/eliapasqualini"><img src="https://avatars.githubusercontent.com/u/14938275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliapasqualini"><b>Elia Pasqualini</b></a><br><sub>&#64;eliapasqualini · 1 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
@@ -277,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/N1K0232"><img src="https://avatars.githubusercontent.com/u/60029977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1K0232"><b>Nico</b></a><br><sub>&#64;N1K0232 · 12 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
@@ -286,7 +295,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/mirkoleardini"><img src="https://avatars.githubusercontent.com/u/42940511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirkoleardini"><b>Mirko Leardini</b></a><br><sub>&#64;mirkoleardini · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
@@ -295,22 +304,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/sarpatil"><img src="https://avatars.githubusercontent.com/u/296710475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarpatil"><b>sarpatil</b></a><br><sub>&#64;sarpatil · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/bio71"><img src="https://avatars.githubusercontent.com/u/57481438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bio71"><b>Marco Biordi</b></a><br><sub>&#64;bio71 · 0 followers</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -562,10 +562,10 @@
 | 4 | [Elena Sarti](https://github.com/elena-sarti) <sub>&#64;elena-sarti</sub> | **11** | #8 |
 | 5 | [Luca](https://github.com/lucabio) <sub>&#64;lucabio</sub> | **4** | #13 |
 | 6 | [v1r](https://github.com/v1rx) <sub>&#64;v1rx</sub> | **4** | #18 |
-| 7 | [Mirko Leardini](https://github.com/mirkoleardini) <sub>&#64;mirkoleardini</sub> | **4** | #30 |
+| 7 | [Mirko Leardini](https://github.com/mirkoleardini) <sub>&#64;mirkoleardini</sub> | **4** | #31 |
 | 8 | [GioeEng](https://github.com/GioeEng) <sub>&#64;GioeEng</sub> | **3** | #33 |
 | 9 | [Giuliano Cardinali](https://github.com/gcardi) <sub>&#64;gcardi</sub> | **2** | #4 |
-| 10 | [Salugea](https://github.com/salugea) <sub>&#64;salugea</sub> | **2** | #26 |
+| 10 | [Salugea](https://github.com/salugea) <sub>&#64;salugea</sub> | **2** | #27 |
 
 </details>
 
@@ -587,8 +587,8 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **319** | #2 |
-| 🥈 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **5** | #11 |
-| 🥉 | [Marco Biordi](https://github.com/bio71) <sub>&#64;bio71</sub> | **4** | #32 |
+| 🥈 | [Marco Biordi](https://github.com/bio71) <sub>&#64;bio71</sub> | **8** | #26 |
+| 🥉 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **5** | #11 |
 | 4 | [Simone Gennari](https://github.com/gennaris) <sub>&#64;gennaris</sub> | **2** | #36 |
 | 5 | [Simone](https://github.com/simonefalcini) <sub>&#64;simonefalcini</sub> | **2** | #42 |
 | 6 | [Max Monterumisi](https://github.com/maxmonterumisi) <sub>&#64;maxmonterumisi</sub> | **2** | #44 |
